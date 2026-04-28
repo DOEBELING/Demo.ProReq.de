@@ -17,7 +17,17 @@ Das Logo besteht aus zwei Teilen: dem Bildzeichen, einem Fuß mit zwei kleinen F
 
 Farbvarianten: vollfarbig (Bildzeichen orange, Wortmarke Asphalt), einfarbig Asphalt und negativ in Weiß auf Asphalt oder Orange.
 
+![Logo Bleifuß in Farbe: oranger Fuß mit dunklen Flügeln an der Ferse, daneben die Wortmarke in Asphalt](bleifuss-logo.svg)
+
+![Logo Bleifuß in Weiß auf Asphalt, die Flügel in Orange](bleifuss-logo-weiss.svg)
+
+Auf hellem Grund steht das Logo in Farbe, auf dunklem Grund in Weiß mit orangen Flügeln. Das Bildzeichen allein ist das App-Icon der Fuhrpark-App: weißer Flügelfuß mit Flügeln in Asphalt auf Bleifuß-Orange, darunter ein kurzer Strich in Asphalt.
+
+![App-Icon der Fuhrpark-App: weißer Flügelfuß auf Bleifuß-Orange mit Strich in Asphalt](bleifuss-app-icon.svg)
+
 Schutzzone und Mindestgröße regelt eine Markenregel (CS#1792). Das Logo steht immer waagerecht (CS#1791).
+
+![Schutzzone: die halbe Höhe des Flügelfußes auf jeder Seite; Mindestgröße 24 px am Bildschirm und 12 mm im Druck](bleifuss-schutzzone.svg)
 
 Falsch sind zum Beispiel:
 
@@ -42,6 +52,8 @@ Falsch sind zum Beispiel:
 
 Bleifuß-Orange ist nur Akzent (CS#1790). Rot und Grün tragen nie allein eine Bedeutung; ein Icon oder ein Wort steht immer dabei, damit Menschen mit Rot-Grün-Schwäche sie unterscheiden.
 
+![Die neun Farben der Marke mit Hex-Wert, Zweck und Kontrast](bleifuss-farben.svg)
+
 ### Kontrast
 
 Gemessen nach WCAG 2.1. Für normalen Text gilt 4,5 : 1, für großen Text und Grafik 3 : 1. Die Anforderung selbst steht im Lasten- und Pflichtenheft, Kapitel 7.
@@ -64,7 +76,7 @@ Die beiden letzten Paare führten zu einer Klärung (CO#1881): Orange trägt kei
 
 ## Schrift
 
-Die Hausschrift ist „Bleifuß Grotesk“ (CS#1797).
+Die Hausschrift ist „Bleifuß Grotesk“ (CS#1797). Die Grafiken in diesem Buch nutzen an ihrer Stelle die frei lizenzierte Schrift Inter (SIL Open Font License) und als Ersatz die Systemschrift.
 
 | Ebene | Druck und Fahrzeug | Fuhrpark-App |
 |---|---|---|
@@ -79,6 +91,8 @@ Die Lizenz der Hausschrift deckt Druck, Fahrzeuge und Website, aber keine App. B
 Ein schräger Streifen in Bleifuß-Orange, der „Tempostreifen“, läuft an Fahrzeugen und auf Plakaten von links unten nach rechts oben. Er ist das einzige schräge Element der Marke. In der App erscheint er nur auf dem Startbildschirm.
 
 ## Bildsprache
+
+![Linien-Icons mit runden Enden: Fahrzeug, Schlüssel, Strafzettel, Schutzengel](bleifuss-icons.svg)
 
 - **Fotos:** echte Fahrzeuge im Depot und auf der Tour, bei Tag, mit Menschen nur, wenn sie zugestimmt haben. Keine Fotos von Blitzern, Unfällen oder Strafzetteln mit lesbaren Daten.
 - **Illustrationen:** flache Flächen in den Hausfarben, ohne Verlauf.
