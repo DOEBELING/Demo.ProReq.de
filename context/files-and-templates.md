@@ -3,7 +3,7 @@ type: context_page
 title: Ablage der Markendateien
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/52
 ---
-Diese Seite nennt die Dateien und Vorlagen der Marke Bleifuß, wofür sie da sind und wo sie liegen. Sie enthält keine Regeln; die stehen in den Kapiteln davor. Das Buch verlinkt die Dateien nur und hält keine Kopie.
+Diese Seite nennt die Dateien und Vorlagen der Marke Bleifuß, wofür sie da sind und wo sie liegen. Sie enthält keine Regeln; die stehen in den Kapiteln davor. Das Buch zeigt die Grundformen als Bild, damit man sie beim Lesen sieht; die verbindlichen Dateien liegen an den Orten unten.
 
 ## Wo die Dateien liegen
 

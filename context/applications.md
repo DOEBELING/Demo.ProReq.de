@@ -20,6 +20,8 @@ Kontrast und Schriftgröße sind Anforderungen des Lasten- und Pflichtenhefts, K
 
 ## Fahrzeuge
 
+![Transporter Sprinter 7 in der Seitenansicht: Logo, Claim und der schräge Tempostreifen in Orange](bleifuss-transporter.svg)
+
 Alle 38 Fahrzeuge tragen dieselbe Beschriftung:
 
 - **Seiten:** der Tempostreifen in Bleifuß-Orange über die ganze Länge, darüber das breite Logo.
