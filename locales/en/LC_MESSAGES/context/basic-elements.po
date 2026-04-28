@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-11 01:13+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/context/ci-basic-elements.md:6
+#: ../../source/context/basic-elements.md:6
 msgid "Logo, Farben und Schrift"
 msgstr "Logo, colours and font"
 
-#: ../../source/context/ci-basic-elements.md:8
+#: ../../source/context/basic-elements.md:8
 msgid ""
 "Diese Seite beschreibt die Grundelemente der Marke Bleifuß: Logo, Farben,"
 " Schrift und Icons. Jede Anwendung baut auf ihnen auf. Die Regeln für "
@@ -36,11 +36,11 @@ msgstr ""
 "their use are brand rules, which this page names; the colour values are "
 "only here."
 
-#: ../../source/context/ci-basic-elements.md:10
+#: ../../source/context/basic-elements.md:10
 msgid "Logo"
 msgstr "Logo"
 
-#: ../../source/context/ci-basic-elements.md:12
+#: ../../source/context/basic-elements.md:12
 msgid ""
 "Das Logo besteht aus zwei Teilen: dem Bildzeichen, einem Fuß mit zwei "
 "kleinen Flügeln an der Ferse, und der Wortmarke „Bleifuß“ rechts daneben."
@@ -48,39 +48,39 @@ msgstr ""
 "The logo has two parts: the figurative mark, a foot with two small wings "
 "at the heel, and the word mark “Bleifuß” to the right of it."
 
-#: ../../source/context/ci-basic-elements.md:14
+#: ../../source/context/basic-elements.md:14
 msgid "Variante"
 msgstr "Variant"
 
-#: ../../source/context/ci-basic-elements.md:14
+#: ../../source/context/basic-elements.md:14
 msgid "Einsatz"
 msgstr "Deployment"
 
-#: ../../source/context/ci-basic-elements.md:14
+#: ../../source/context/basic-elements.md:14
 msgid "Breit: Bildzeichen und Wortmarke nebeneinander"
 msgstr "Wide: figurative mark and word mark side by side"
 
-#: ../../source/context/ci-basic-elements.md:14
+#: ../../source/context/basic-elements.md:14
 msgid "Briefkopf, Website, Kopf der App"
 msgstr "Letterhead, website, header of the app"
 
-#: ../../source/context/ci-basic-elements.md:14
+#: ../../source/context/basic-elements.md:14
 msgid "Gestapelt: Bildzeichen über der Wortmarke"
 msgstr "Stacked: figurative mark above the word mark"
 
-#: ../../source/context/ci-basic-elements.md:14
+#: ../../source/context/basic-elements.md:14
 msgid "Heckaufkleber, Plakate"
 msgstr "Rear stickers, posters"
 
-#: ../../source/context/ci-basic-elements.md:14
+#: ../../source/context/basic-elements.md:14
 msgid "Nur Bildzeichen"
 msgstr "Symbol only"
 
-#: ../../source/context/ci-basic-elements.md:14
+#: ../../source/context/basic-elements.md:14
 msgid "App-Icon, Stempel, Favicon"
 msgstr "App icon, stamp, favicon"
 
-#: ../../source/context/ci-basic-elements.md:20
+#: ../../source/context/basic-elements.md:20
 msgid ""
 "Farbvarianten: vollfarbig (Bildzeichen orange, Wortmarke Asphalt), "
 "einfarbig Asphalt und negativ in Weiß auf Asphalt oder Orange."
@@ -88,7 +88,63 @@ msgstr ""
 "Colour variants: full colour (symbol orange, word mark Asphalt), single "
 "colour Asphalt, and negative in white on Asphalt or orange."
 
-#: ../../source/context/ci-basic-elements.md:22
+#: ../../source/context/basic-elements.md:22
+msgid ""
+"![Logo Bleifuß in Farbe: oranger Fuß mit dunklen Flügeln an der Ferse, "
+"daneben die Wortmarke in Asphalt](bleifuss-logo.svg)"
+msgstr ""
+"![Bleifuß logo in colour: an orange foot with dark wings at the heel, "
+"beside it the word mark in Asphalt](bleifuss-logo.svg)"
+
+#: ../../source/context/basic-elements.md:22
+msgid ""
+"Logo Bleifuß in Farbe: oranger Fuß mit dunklen Flügeln an der Ferse, "
+"daneben die Wortmarke in Asphalt"
+msgstr ""
+"Bleifuß logo in colour: an orange foot with dark wings at the heel, "
+"beside it the word mark in Asphalt"
+
+#: ../../source/context/basic-elements.md:24
+msgid ""
+"![Logo Bleifuß in Weiß auf Asphalt, die Flügel in Orange](bleifuss-logo-"
+"weiss.svg)"
+msgstr ""
+"![Bleifuß logo in white on Asphalt, the wings in orange](bleifuss-logo-"
+"weiss.svg)"
+
+#: ../../source/context/basic-elements.md:24
+msgid "Logo Bleifuß in Weiß auf Asphalt, die Flügel in Orange"
+msgstr "Bleifuß logo in white on Asphalt, the wings in orange"
+
+#: ../../source/context/basic-elements.md:26
+msgid ""
+"Auf hellem Grund steht das Logo in Farbe, auf dunklem Grund in Weiß mit "
+"orangen Flügeln. Das Bildzeichen allein ist das App-Icon der Fuhrpark-"
+"App: weißer Flügelfuß mit Flügeln in Asphalt auf Bleifuß-Orange, darunter"
+" ein kurzer Strich in Asphalt."
+msgstr ""
+"On a light ground the logo is in colour, on a dark ground in white with "
+"orange wings. The mark alone is the app icon of the Fleet App: a white "
+"winged foot with wings in Asphalt on Bleifuß Orange, with a short bar in "
+"Asphalt below it."
+
+#: ../../source/context/basic-elements.md:28
+msgid ""
+"![App-Icon der Fuhrpark-App: weißer Flügelfuß auf Bleifuß-Orange mit "
+"Strich in Asphalt](bleifuss-app-icon.svg)"
+msgstr ""
+"![App icon of the Fleet App: a white winged foot on Bleifuß Orange with a"
+" bar in Asphalt](bleifuss-app-icon.svg)"
+
+#: ../../source/context/basic-elements.md:28
+msgid ""
+"App-Icon der Fuhrpark-App: weißer Flügelfuß auf Bleifuß-Orange mit Strich"
+" in Asphalt"
+msgstr ""
+"App icon of the Fleet App: a white winged foot on Bleifuß Orange with a "
+"bar in Asphalt"
+
+#: ../../source/context/basic-elements.md:30
 msgid ""
 "Schutzzone und Mindestgröße regelt eine Markenregel (CS#1792). Das Logo "
 "steht immer waagerecht (CS#1791)."
@@ -96,231 +152,248 @@ msgstr ""
 "A brand rule sets the clear zone and the minimum size (CS#1792). The logo"
 " always stands horizontally (CS#1791)."
 
-#: ../../source/context/ci-basic-elements.md:24
+#: ../../source/context/basic-elements.md:32
+msgid ""
+"![Schutzzone: die halbe Höhe des Flügelfußes auf jeder Seite; "
+"Mindestgröße 24 px am Bildschirm und 12 mm im Druck](bleifuss-"
+"schutzzone.svg)"
+msgstr ""
+"![Protective zone: half the height of the winged foot on every side; "
+"minimum size 24 px on screen and 12 mm in print](bleifuss-schutzzone.svg)"
+
+#: ../../source/context/basic-elements.md:32
+msgid ""
+"Schutzzone: die halbe Höhe des Flügelfußes auf jeder Seite; Mindestgröße "
+"24 px am Bildschirm und 12 mm im Druck"
+msgstr ""
+"Protective zone: half the height of the winged foot on every side; "
+"minimum size 24 px on screen and 12 mm in print"
+
+#: ../../source/context/basic-elements.md:34
 msgid "Falsch sind zum Beispiel:"
 msgstr "Wrong are, for example:"
 
-#: ../../source/context/ci-basic-elements.md:26
+#: ../../source/context/basic-elements.md:36
 msgid "das Logo schräg stellen, damit es „schneller“ aussieht,"
 msgstr "tilting the logo so that it looks “faster”,"
 
-#: ../../source/context/ci-basic-elements.md:27
+#: ../../source/context/basic-elements.md:37
 msgid "den Fuß durch einen Fuß auf einem Gaspedal ersetzen,"
 msgstr "replace the foot with a foot on an accelerator pedal,"
 
-#: ../../source/context/ci-basic-elements.md:28
+#: ../../source/context/basic-elements.md:38
 msgid "die Flügel einzeln als Schmuck verwenden,"
 msgstr "use the wings alone as decoration,"
 
-#: ../../source/context/ci-basic-elements.md:29
+#: ../../source/context/basic-elements.md:39
 msgid "das Logo auf ein Foto ohne ruhige Fläche setzen."
 msgstr "put the logo on a photo without a calm area."
 
-#: ../../source/context/ci-basic-elements.md:31
+#: ../../source/context/basic-elements.md:41
 msgid "Farbpalette"
 msgstr "Colour palette"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Name"
-msgstr ""
+msgstr "Name"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Rolle"
-msgstr ""
+msgstr "Role"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Hex"
 msgstr "Hex"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "RGB"
 msgstr "RGB"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "CMYK"
 msgstr "CMYK"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Bleifuß-Orange"
 msgstr "Bleifuß Orange"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Akzent"
 msgstr "Accent"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "#F26A1B"
 msgstr "#F26A1B"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "242 106 27"
-msgstr ""
+msgstr "242 106 27"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "0 70 95 0"
-msgstr ""
+msgstr "0 70 95 0"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Asphalt"
 msgstr "Asphalt"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Hauptfarbe für Text und dunkle Flächen"
 msgstr "Main colour for text and dark areas"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "#1E2A32"
 msgstr "#1E2A32"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "30 42 50"
-msgstr ""
+msgstr "30 42 50"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "75 55 45 70"
-msgstr ""
+msgstr "75 55 45 70"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Flügelweiß"
 msgstr "Wing white"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Grund"
 msgstr "Reason"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "#FFFFFF"
 msgstr "#FFFFFF"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "255 255 255"
-msgstr ""
+msgstr "255 255 255"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "0 0 0 0"
-msgstr ""
+msgstr "0 0 0 0"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Nebelgrau"
 msgstr "Fog Grey"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "heller Grund für Karten und Listen"
 msgstr "light background for cards and lists"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "#F3F5F6"
 msgstr "#F3F5F6"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "243 245 246"
-msgstr ""
+msgstr "243 245 246"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "3 1 1 0"
-msgstr ""
+msgstr "3 1 1 0"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Kiesgrau"
 msgstr "Gravel grey"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Nebentext"
 msgstr "Secondary text"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "#5E6B73"
 msgstr "#5E6B73"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "94 107 115"
-msgstr ""
+msgstr "94 107 115"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "50 30 25 40"
-msgstr ""
+msgstr "50 30 25 40"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Rostorange"
 msgstr "Rust Orange"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "orange Links und Hinweise auf hellem Grund"
 msgstr "orange links and notices on a light background"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "#B84A0A"
 msgstr "#B84A0A"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "184 74 10"
-msgstr ""
+msgstr "184 74 10"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "10 75 100 20"
-msgstr ""
+msgstr "10 75 100 20"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Schutzengel-Blau"
 msgstr "Guardian angel blue"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Schutzengel des Monats"
-msgstr ""
+msgstr "Guardian Angel of the Month"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "#2C6EB5"
 msgstr "#2C6EB5"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "44 110 181"
-msgstr ""
+msgstr "44 110 181"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "85 50 0 0"
-msgstr ""
+msgstr "85 50 0 0"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Parkgrün"
 msgstr "Park green"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Erfolg, Fahrzeug frei"
 msgstr "Success, vehicle free"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "#2E7D4F"
 msgstr "#2E7D4F"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "46 125 79"
-msgstr ""
+msgstr "46 125 79"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "80 25 80 15"
-msgstr ""
+msgstr "80 25 80 15"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Signalrot"
 msgstr "Signal Red"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "Fehler, Frist läuft ab"
 msgstr "Error, deadline runs out"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "#C62828"
 msgstr "#C62828"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "198 40 40"
-msgstr ""
+msgstr "198 40 40"
 
-#: ../../source/context/ci-basic-elements.md:33
+#: ../../source/context/basic-elements.md:43
 msgid "10 100 95 5"
-msgstr ""
+msgstr "10 100 95 5"
 
-#: ../../source/context/ci-basic-elements.md:45
+#: ../../source/context/basic-elements.md:55
 msgid ""
 "Bleifuß-Orange ist nur Akzent (CS#1790). Rot und Grün tragen nie allein "
 "eine Bedeutung; ein Icon oder ein Wort steht immer dabei, damit Menschen "
@@ -330,12 +403,24 @@ msgstr ""
 "meaning alone; an icon or a word is always there too, so that people with"
 " red-green colour blindness can tell them apart."
 
-#: ../../source/context/ci-basic-elements.md:47
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:57
+msgid ""
+"![Die neun Farben der Marke mit Hex-Wert, Zweck und Kontrast](bleifuss-"
+"farben.svg)"
+msgstr ""
+"![The nine colours of the brand with hex value, purpose and contrast"
+"](bleifuss-farben.svg)"
+
+#: ../../source/context/basic-elements.md:57
+msgid "Die neun Farben der Marke mit Hex-Wert, Zweck und Kontrast"
+msgstr "The nine colours of the brand with hex value, purpose and contrast"
+
+#: ../../source/context/basic-elements.md:59
+#: ../../source/context/basic-elements.md:63
 msgid "Kontrast"
 msgstr "Contrast"
 
-#: ../../source/context/ci-basic-elements.md:49
+#: ../../source/context/basic-elements.md:61
 msgid ""
 "Gemessen nach WCAG 2.1. Für normalen Text gilt 4,5 : 1, für großen Text "
 "und Grafik 3 : 1. Die Anforderung selbst steht im Lasten- und "
@@ -345,114 +430,114 @@ msgstr ""
 " graphics 3 : 1. The requirement itself is in the tender and performance "
 "specification, chapter 7."
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Schrift auf Grund"
 msgstr "Text on background"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Normaler Text"
 msgstr "Normal text"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Großer Text, Grafik"
 msgstr "Large text, graphics"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Asphalt auf Flügelweiß"
 msgstr "Asphalt on Wing White"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "14,7 : 1"
-msgstr ""
+msgstr "14.7 : 1"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "ja"
 msgstr "yes"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Asphalt auf Nebelgrau"
 msgstr "Asphalt on Fog Grey"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "13,4 : 1"
-msgstr ""
+msgstr "13.4 : 1"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Asphalt auf Bleifuß-Orange"
 msgstr "Asphalt on Bleifuß orange"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "4,8 : 1"
-msgstr ""
+msgstr "4.8 : 1"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Kiesgrau auf Flügelweiß"
 msgstr "Gravel Grey on Wing White"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "5,5 : 1"
-msgstr ""
+msgstr "5.5 : 1"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Kiesgrau auf Nebelgrau"
 msgstr "Gravel Grey on Fog Grey"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "5,0 : 1"
-msgstr ""
+msgstr "5.0 : 1"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Rostorange auf Flügelweiß"
 msgstr "Rust Orange on Wing White"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "5,2 : 1"
-msgstr ""
+msgstr "5.2 : 1"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Schutzengel-Blau auf Flügelweiß"
 msgstr "Guardian Blue on Wing White"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Parkgrün auf Flügelweiß"
 msgstr "Park Green on Wing White"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "5,1 : 1"
-msgstr ""
+msgstr "5.1 : 1"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Signalrot auf Flügelweiß"
 msgstr "Signal Red on Wing White"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "5,6 : 1"
-msgstr ""
+msgstr "5.6 : 1"
 
-#: ../../source/context/ci-basic-elements.md:51
+#: ../../source/context/basic-elements.md:63
 msgid "Flügelweiß auf Bleifuß-Orange"
 msgstr "Wing White on Bleifuß Orange"
 
-#: ../../source/context/ci-basic-elements.md:51
-#: ../../source/context/ci-basic-elements.md:62
+#: ../../source/context/basic-elements.md:63
+#: ../../source/context/basic-elements.md:74
 msgid "3,1 : 1"
-msgstr ""
+msgstr "3.1 : 1"
 
-#: ../../source/context/ci-basic-elements.md:51
-#: ../../source/context/ci-basic-elements.md:62
+#: ../../source/context/basic-elements.md:63
+#: ../../source/context/basic-elements.md:74
 msgid "**nein**"
 msgstr "**no**"
 
-#: ../../source/context/ci-basic-elements.md:62
-#: ../../source/context/ci-basic-elements.md:63
+#: ../../source/context/basic-elements.md:74
+#: ../../source/context/basic-elements.md:75
 msgid "knapp ja"
 msgstr "just about yes"
 
-#: ../../source/context/ci-basic-elements.md:62
+#: ../../source/context/basic-elements.md:74
 msgid "Bleifuß-Orange auf Flügelweiß"
 msgstr "Bleifuß Orange on Wing White"
 
-#: ../../source/context/ci-basic-elements.md:65
+#: ../../source/context/basic-elements.md:77
 msgid ""
 "Die beiden letzten Paare führten zu einer Klärung (CO#1881): Orange trägt"
 " keinen Fließtext."
@@ -460,59 +545,65 @@ msgstr ""
 "The last two pairs led to a clarification (CO#1881): orange does not "
 "carry body text."
 
-#: ../../source/context/ci-basic-elements.md:67
+#: ../../source/context/basic-elements.md:79
 msgid "Schrift"
 msgstr "Typeface"
 
-#: ../../source/context/ci-basic-elements.md:69
-msgid "Die Hausschrift ist „Bleifuß Grotesk“ (CS#1797)."
-msgstr "The house font is “Bleifuß Grotesk” (CS#1797)."
-
-#: ../../source/context/ci-basic-elements.md:71
-msgid "Ebene"
+#: ../../source/context/basic-elements.md:81
+msgid ""
+"Die Hausschrift ist „Bleifuß Grotesk“ (CS#1797). Die Grafiken in diesem "
+"Buch nutzen an ihrer Stelle die frei lizenzierte Schrift Inter (SIL Open "
+"Font License) und als Ersatz die Systemschrift."
 msgstr ""
+"The house font is “Bleifuß Grotesk” (CS#1797). The graphics in this book "
+"use the freely licensed font Inter (SIL Open Font License) in its place, "
+"with the system font as fallback."
 
-#: ../../source/context/ci-basic-elements.md:71
+#: ../../source/context/basic-elements.md:83
+msgid "Ebene"
+msgstr "Level"
+
+#: ../../source/context/basic-elements.md:83
 msgid "Druck und Fahrzeug"
 msgstr "Print and vehicle"
 
-#: ../../source/context/ci-basic-elements.md:71
+#: ../../source/context/basic-elements.md:83
 msgid "Fuhrpark-App"
 msgstr "Fleet App"
 
-#: ../../source/context/ci-basic-elements.md:71
+#: ../../source/context/basic-elements.md:83
 msgid "Überschrift"
 msgstr "Heading"
 
-#: ../../source/context/ci-basic-elements.md:71
+#: ../../source/context/basic-elements.md:83
 msgid "Bleifuß Grotesk Bold"
 msgstr "Bleifuß Grotesk Bold"
 
-#: ../../source/context/ci-basic-elements.md:71
+#: ../../source/context/basic-elements.md:83
 msgid "Systemschrift, fett, 20 bis 28 pt"
 msgstr "System font, bold, 20 to 28 pt"
 
-#: ../../source/context/ci-basic-elements.md:71
+#: ../../source/context/basic-elements.md:83
 msgid "Fließtext"
 msgstr "Body text"
 
-#: ../../source/context/ci-basic-elements.md:71
+#: ../../source/context/basic-elements.md:83
 msgid "Bleifuß Grotesk Regular"
 msgstr "Bleifuß Grotesk Regular"
 
-#: ../../source/context/ci-basic-elements.md:71
+#: ../../source/context/basic-elements.md:83
 msgid "Systemschrift, normal, 16 pt"
 msgstr "System font, regular, 16 pt"
 
-#: ../../source/context/ci-basic-elements.md:71
+#: ../../source/context/basic-elements.md:83
 msgid "Kleingedrucktes"
 msgstr "Small print"
 
-#: ../../source/context/ci-basic-elements.md:71
+#: ../../source/context/basic-elements.md:83
 msgid "Systemschrift, normal, 13 pt"
 msgstr "System font, regular, 13 pt"
 
-#: ../../source/context/ci-basic-elements.md:77
+#: ../../source/context/basic-elements.md:89
 msgid ""
 "Die Lizenz der Hausschrift deckt Druck, Fahrzeuge und Website, aber keine"
 " App. Büroprogramme nutzen ihre serifenlose Standardschrift."
@@ -520,11 +611,11 @@ msgstr ""
 "The licence of the house font covers print, vehicles and website, but not"
 " an app. Office programs use their standard sans-serif font."
 
-#: ../../source/context/ci-basic-elements.md:79
+#: ../../source/context/basic-elements.md:91
 msgid "Gestaltungselemente"
 msgstr "Design elements"
 
-#: ../../source/context/ci-basic-elements.md:81
+#: ../../source/context/basic-elements.md:93
 msgid ""
 "Ein schräger Streifen in Bleifuß-Orange, der „Tempostreifen“, läuft an "
 "Fahrzeugen und auf Plakaten von links unten nach rechts oben. Er ist das "
@@ -535,11 +626,25 @@ msgstr ""
 "and posters from the bottom left to the top right. It is the only tilted "
 "element of the brand. In the app, it appears only on the start screen."
 
-#: ../../source/context/ci-basic-elements.md:83
+#: ../../source/context/basic-elements.md:95
 msgid "Bildsprache"
 msgstr "Imagery"
 
-#: ../../source/context/ci-basic-elements.md:85
+#: ../../source/context/basic-elements.md:97
+msgid ""
+"![Linien-Icons mit runden Enden: Fahrzeug, Schlüssel, Strafzettel, "
+"Schutzengel](bleifuss-icons.svg)"
+msgstr ""
+"![Line icons with round ends: vehicle, key, ticket, guardian angel"
+"](bleifuss-icons.svg)"
+
+#: ../../source/context/basic-elements.md:97
+msgid ""
+"Linien-Icons mit runden Enden: Fahrzeug, Schlüssel, Strafzettel, "
+"Schutzengel"
+msgstr "Line icons with round ends: vehicle, key, ticket, guardian angel"
+
+#: ../../source/context/basic-elements.md:99
 msgid ""
 "**Fotos:** echte Fahrzeuge im Depot und auf der Tour, bei Tag, mit "
 "Menschen nur, wenn sie zugestimmt haben. Keine Fotos von Blitzern, "
@@ -549,19 +654,22 @@ msgstr ""
 "people only if they have agreed. No photos of speed cameras, accidents or"
 " tickets with readable data."
 
-#: ../../source/context/ci-basic-elements.md:86
+#: ../../source/context/basic-elements.md:100
 msgid "**Illustrationen:** flache Flächen in den Hausfarben, ohne Verlauf."
 msgstr "**Illustrations:** flat areas in the house colours, without gradients."
 
-#: ../../source/context/ci-basic-elements.md:87
+#: ../../source/context/basic-elements.md:101
 msgid "**Icons:** Linien-Icons nach eigener Markenregel (CS#1795)."
 msgstr "**Icons:** line icons following a brand rule of our own (CS#1795)."
 
-#: ../../source/context/ci-basic-elements.md:89
+#: ../../source/context/basic-elements.md:103
 msgid ""
 "Die Rechte an den Fotos liegen beim Kurierdienst; sie gelten für alle "
 "eigenen Medien ohne Frist."
 msgstr ""
 "The rights to the photos belong to the courier service; they apply to all"
 " of its own media without a time limit."
+
+#~ msgid "Die Hausschrift ist „Bleifuß Grotesk“ (CS#1797)."
+#~ msgstr "The house font is “Bleifuß Grotesk” (CS#1797)."
 

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 23:16+0000\n"
+"POT-Creation-Date: 2026-12-11 01:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -107,10 +107,26 @@ msgid "Fahrzeuge"
 msgstr "Vehicles"
 
 #: ../../source/context/applications.md:28
+msgid ""
+"![Transporter Sprinter 7 in der Seitenansicht: Logo, Claim und der "
+"schräge Tempostreifen in Orange](bleifuss-transporter.svg)"
+msgstr ""
+"![Van Sprinter 7 seen from the side: logo, claim and the slanted orange "
+"speed stripe](bleifuss-transporter.svg)"
+
+#: ../../source/context/applications.md:28
+msgid ""
+"Transporter Sprinter 7 in der Seitenansicht: Logo, Claim und der schräge "
+"Tempostreifen in Orange"
+msgstr ""
+"Van Sprinter 7 seen from the side: logo, claim and the slanted orange "
+"speed stripe"
+
+#: ../../source/context/applications.md:30
 msgid "Alle 38 Fahrzeuge tragen dieselbe Beschriftung:"
 msgstr "All 38 vehicles carry the same lettering:"
 
-#: ../../source/context/applications.md:30
+#: ../../source/context/applications.md:32
 msgid ""
 "**Seiten:** der Tempostreifen in Bleifuß-Orange über die ganze Länge, "
 "darüber das breite Logo."
@@ -118,7 +134,7 @@ msgstr ""
 "**Sides:** the speed stripe in Bleifuß orange along the whole length, "
 "with the wide logo above it."
 
-#: ../../source/context/applications.md:31
+#: ../../source/context/applications.md:33
 msgid ""
 "**Heck:** das gestapelte Logo mit dem Claim „Schnell. Aber nicht zu "
 "schnell.“ und die interne Nummer des Fahrzeugs (CS#1801). Bei den "
@@ -130,7 +146,7 @@ msgstr ""
 "60 cm wide, on the small electric cars 40 cm. The number is at the bottom"
 " right, 8 cm high, in asphalt."
 
-#: ../../source/context/applications.md:32
+#: ../../source/context/applications.md:34
 msgid ""
 "**Schlüsselanhänger:** orange, mit derselben internen Nummer. So passen "
 "Haken am Schlüsselbrett, Anhänger, Heck und App zusammen."
@@ -138,7 +154,7 @@ msgstr ""
 "**Key tag:** orange, with the same internal number. This way the hook on "
 "the key board, the tag, the rear of the vehicle and the app all match."
 
-#: ../../source/context/applications.md:34
+#: ../../source/context/applications.md:36
 msgid ""
 "Der Claim am Heck hat sich in der Stadt herumgesprochen. Hupen auf der "
 "Autobahn ist seitdem seltener geworden, sagt die Disposition."
@@ -146,11 +162,11 @@ msgstr ""
 "The claim on the rear has spread around the city. Since then, there is "
 "less honking on the motorway, says dispatch."
 
-#: ../../source/context/applications.md:36
+#: ../../source/context/applications.md:38
 msgid "Geschäftsausstattung"
 msgstr "Stationery"
 
-#: ../../source/context/applications.md:38
+#: ../../source/context/applications.md:40
 msgid ""
 "**Brief:** breites Logo oben rechts, Fußzeile mit der Rechtsform und der "
 "Adresse in Kiesgrau. Die Vorlage für die Fahrerbenennung ist ein solcher "
@@ -160,7 +176,7 @@ msgstr ""
 "the address in gravel grey. The template for naming the driver is such a "
 "letter."
 
-#: ../../source/context/applications.md:39
+#: ../../source/context/applications.md:41
 msgid ""
 "**Mailsignatur:** Name, Funktion, Telefon nach der Markenregel zu "
 "Schreibweisen (CS#1802), ohne Logo-Grafik."
@@ -168,7 +184,7 @@ msgstr ""
 "**Email signature:** name, role, phone, following the brand rule on "
 "spelling (CS#1802), without a logo image."
 
-#: ../../source/context/applications.md:40
+#: ../../source/context/applications.md:42
 msgid ""
 "**Visitenkarte:** Vorderseite Asphalt mit negativem Logo, Rückseite "
 "Flügelweiß."
@@ -176,17 +192,21 @@ msgstr ""
 "**Business card:** front in Asphalt with a negative logo, back in Wing "
 "White."
 
-#: ../../source/context/applications.md:42
+#: ../../source/context/applications.md:44
 msgid "Aushänge im Depot"
 msgstr "Notices in the depot"
 
-#: ../../source/context/applications.md:44
+#: ../../source/context/applications.md:46
 msgid ""
 "Ein Aushang am Schlüsselbrett erklärt beim Go-live, wie man ein Fahrzeug "
 "in der App bucht. Er nutzt das gestapelte Logo, kurze Sätze mit „du“ und "
 "einen QR-Code zur App. Die Aktion selbst gehört zur "
 "Kommunikationsstrategie."
 msgstr ""
+"At go-live, a notice at the key board explains how to book a vehicle in "
+"the app. It uses the stacked logo, short sentences with the informal “du”"
+" and a QR code to the app. The action itself belongs to the communication"
+" strategy."
 
 #~ msgid "Vom Heckaufkleber bis zur App"
 #~ msgstr "From the rear sticker to the app"
