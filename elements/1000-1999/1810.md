@@ -4,7 +4,7 @@ type: ai_rule
 title: Modalverben im Deutschen
 statement: In Anforderungen und Regeln steht „muss“ für eine verbindliche Pflicht, „sollte“ für einen Wunsch und „kann“ für eine Erlaubnis.
 effectivity: "<=v1"
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/4
 ---
