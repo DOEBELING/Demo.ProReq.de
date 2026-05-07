@@ -5,7 +5,7 @@ title: Halter
 kind: term
 definition: Die Person oder Firma, auf die ein Fahrzeug zugelassen ist und die für seinen Betrieb verantwortlich ist.
 synonyms: [Fahrzeughalter]
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/9
 ---

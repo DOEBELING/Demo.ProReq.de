@@ -4,7 +4,7 @@ type: ai_rule
 title: Personen in Anforderungen nur mit ihrer Rolle
 statement: Anforderungen, Regeln und Testfälle nennen Menschen nur mit ihrer Rolle, z. B. „die Fuhrparkleitung“, nie mit einem Namen.
 effectivity: "<=v1"
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/4
 ---

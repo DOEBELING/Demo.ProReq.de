@@ -3,7 +3,7 @@ id: 1155
 type: sales_positioning
 title: Die Fuhrpark-App verbindet Buchung und Strafzettel für kleine Kurierflotten im eigenen Rechenzentrum
 basis: differentiation
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/24
 ---
