@@ -49,7 +49,9 @@ Der Kurierdienst nimmt jede Version nach sechs Wochen Betrieb ab. Abnahme ist ei
 3. Die Qualitätsanforderungen der Version sind gemessen, z. B. die Buchung im Morgenpeak (RQ#1630).
 4. Die Datenschutz-Folgenabschätzung deckt die Version ab.
 
-**Ablauf:** Petra Wendel (PE#1106) prüft die Kriterien mit Felix Rademacher und Clara Neumeier (PE#1101). Ein Fehler der Stufe „normal“ hält die Abnahme nicht auf; er kommt mit Termin in die nächste Version. Ein Fehler der Stufe „kritisch“ oder „hoch“ verschiebt die Abnahme, bis er behoben ist. Die Termine der Abnahme stehen in Kapitel 8.
+**Ablauf:** Petra Wendel (PE#1106) prüft die Kriterien mit Felix Rademacher und Clara Neumeier (PE#1101). Sind nur noch Fehler der Stufe „normal“ offen, kann der Kurierdienst unter Vorbehalt abnehmen. Der Vorbehalt nennt die Testfälle, die noch fehlen, und den Termin für den Nachtest. Ein Fehler der Stufe „kritisch“ oder „hoch“ verschiebt die Abnahme, bis er behoben ist. Die Termine der Abnahme stehen in Kapitel 8.
+
+**Stand von v1:** Seit dem 18. November 2026 ist v1 unter Vorbehalt abgenommen (EV#1015). Der Testbericht vom 30. November zeigt 25 bestandene Testfälle und zwei, die noch fehlen: Der Hinweis auf ein unlesbares Foto kommt zu spät (TC#1513), und der Bildschirmleser liest beim Buchen nicht alles vor (TC#1533). Beides sind Fehler der Stufe „normal“. Der Nachtest ist am 19. Januar 2027 (EV#2025). Die fünf Testfälle ohne Ergebnis gehören zu v2.
 
 - Fahrzeugdaten einmalig übernehmen (RQ#1935)
 - Probebetrieb vor dem Go-live (RQ#1936)

@@ -40,7 +40,8 @@ Fehlt eine Beistellung, verschiebt sich der Termin, der von ihr abhängt.
 Die Termine sind Meilensteine des Projektsteckbriefs; hier stehen nur die Verweise. Was bei der Abnahme geprüft wird, steht in Kapitel 6.
 
 - Konzeptfreigabe im Mai 2026 (EV#1011)
-- Abnahme von v1 im November 2026 nach sechs Wochen Betrieb (EV#1015)
+- Abnahme von v1 im November 2026 nach sechs Wochen Betrieb, unter Vorbehalt (EV#1015)
+- Nachtest und endgültige Abnahme von v1 am 19. Januar 2027 (EV#2025)
 - Abnahme von v2 sechs Wochen nach dem Go-live im April 2027 (EV#1017)
 
 - Eine Ansprechperson je Seite (RQ#1941)
