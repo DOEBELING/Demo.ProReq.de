@@ -18,7 +18,7 @@ Die Seite sagt, was der Kurierdienst von der Projektabwicklung verlangt und was 
 
 | Lieferung | Form | Termin |
 |---|---|---|
-| Konzept mit Lasten- und Pflichtenheft | dieses Buch; zum Vertrag ein Export der Baseline als PDF | zur Konzeptfreigabe (EV#1011) |
+| Konzept mit Lasten- und Pflichtenheft | dieses Buch; zum Vertrag ein Export des freigegebenen Stands als PDF | zur Konzeptfreigabe (EV#1011) |
 | App und Backend von v1 | signierte Versionen aus der Pipeline | zum Go-live von v1 (EV#1014) |
 | Kurzanleitung und Betriebshandbuch | PDF und in der App | zwei Wochen vor dem Go-live von v1 |
 | App und Backend von v2 | signierte Versionen aus der Pipeline | zum Go-live von v2 (EV#1017) |

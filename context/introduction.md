@@ -28,4 +28,4 @@ Wofür das gut ist, sagen das Produktziel „Jede Fahrt hat einen Namen“ (GO#1
 
 ## Wofür dieses Lastenheft gilt
 
-Das Lastenheft ist die Grundlage des Auftrags an DÖBELING Projektbüro für v1 und v2. Die Fuhrparkleitung hat es am 7. Mai 2026 abgenommen (EV#1031), die Geschäftsführung am 12. Mai 2026 freigegeben (EV#1032). Seitdem gilt die Baseline vom Mai 2026 als Vertragsstand; Änderungen daran laufen als Änderungsantrag.
+Das Lastenheft ist die Grundlage des Auftrags an DÖBELING Projektbüro für v1 und v2. Die Fuhrparkleitung hat es am 7. Mai 2026 abgenommen (EV#1031), die Geschäftsführung am 12. Mai 2026 freigegeben (EV#1032). Dieser freigegebene Stand ist die Grundlage des Vertrags; Änderungen daran laufen als Änderungsantrag.
