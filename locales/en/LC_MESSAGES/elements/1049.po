@@ -1,0 +1,58 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1049.md:3
+msgid "WA#1049 Eskalationsweg im Projekt"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1049.md:9
+msgid "Ein Problem, das das Team nicht selbst löst, geht diesen Weg:"
+msgstr "A problem that the team does not solve itself takes this path:"
+
+#: ../../../../../elements/1000-1999/1049.md:11
+msgid "Clara Neumeier und Petra Wendel klären es innerhalb von drei Arbeitstagen."
+msgstr "Clara Neumeier and Petra Wendel clear it up within three working days."
+
+#: ../../../../../elements/1000-1999/1049.md:12
+msgid ""
+"Gelingt das nicht, oder droht ein Meilenstein zu kippen, entscheidet "
+"Heiko Bleifuß mit der Geschäftsleitung von DÖBELING Projektbüro."
+msgstr ""
+"If this does not work, or if a milestone is at risk, Heiko Bleifuß "
+"decides together with the management of DÖBELING Projektbüro."
+
+#: ../../../../../elements/1000-1999/1049.md:13
+msgid ""
+"Berührt das Problem die Betriebsvereinbarung oder den Datenschutz, sind "
+"Uwe Kessler und Dr. Miriam Sauer von Anfang an dabei."
+msgstr ""
+"If the problem touches the works agreement or data protection, Uwe "
+"Kessler and Dr. Miriam Sauer take part from the start."
+
+#: ../../../../../elements/1000-1999/1049.md:15
+msgid "Wer eskaliert, schreibt die Frage als offenen Punkt in das Konzept."
+msgstr "Whoever escalates writes the question into the concept as an open point."
+
+#: ../../source/elements/1049.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

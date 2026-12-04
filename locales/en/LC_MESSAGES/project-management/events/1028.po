@@ -1,0 +1,114 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/events/1028.md:3
+msgid "EV#1028 Einigung mit Betriebsrat und Geschäftsführung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1028.md:12
+msgid "**Agenda**"
+msgstr "**Agenda**"
+
+#: ../../../../../elements/1000-1999/1028.md:14
+msgid "Die Rangliste „Bleifuß des Monats“: Vorschlag des Projekts"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1028.md:15
+msgid "Ergebnis der DSFA aus dem Datenschutz-Workshop (EV#1027)"
+msgstr "Result of the DPIA from the data protection workshop (EV#1027)"
+
+#: ../../../../../elements/1000-1999/1028.md:16
+msgid "Folgen für Versionen und Termine"
+msgstr "Consequences for versions and dates"
+
+#: ../../../../../elements/1000-1999/1028.md:18
+msgid "**Ergebnis**"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1028.md:20
+msgid ""
+"Die Rangliste mit Namen sieht nur die Fuhrparkleitung. Sie nutzt sie, um "
+"Bußgelder zu bearbeiten und mit dem Fahrer zu sprechen."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1028.md:21
+msgid "Jede Fahrerin sieht ihre eigenen Werte und den anonymen Wert des Teams."
+msgstr "Every driver sees her own values and the anonymous value of the team."
+
+#: ../../../../../elements/1000-1999/1028.md:22
+msgid ""
+"Öffentlich ist nur der „Schutzengel des Monats“: wer am wenigsten "
+"Verstöße hat und zugestimmt hat."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1028.md:23
+msgid ""
+"Der Änderungsantrag „Bleifuß des Monats öffentlich“ ist abgelehnt "
+"(CO#1060)."
+msgstr ""
+"The change request “Lead Foot of the Month in public” is rejected "
+"(CO#1060)."
+
+#: ../../../../../elements/1000-1999/1028.md:24
+msgid ""
+"Die Betriebsvereinbarung wird eine Randbedingung des Lastenhefts. Sie "
+"soll im Juli unterschrieben sein (MS#1012)."
+msgstr ""
+"The works agreement becomes a constraint of the tender specification. It "
+"should be signed in July (MS#1012)."
+
+#: ../../../../../elements/1000-1999/1028.md:25
+msgid ""
+"Die Monatsauswertung (UC#1327) und die Sicht auf eigene Verstöße "
+"(UC#1328) kommen in Version v2 (GO#1004)."
+msgstr ""
+"The monthly evaluation (UC#1327) and the view of one's own violations "
+"(UC#1328) come in version v2 (GO#1004)."
+
+#: ../../../../../elements/1000-1999/1028.md:26
+msgid ""
+"Heiko Bleifuß: „Dann eben Schutzengel. Klingt auf dem Plakat zur "
+"Weihnachtsfeier eh besser.“"
+msgstr ""
+
+#: ../../source/project-management/events/1028.md:12
+msgid "Ergebnisse"
+msgstr ""
+
+#: ../../source/project-management/events/1028.md:16
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/events/1028.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/project-management/events/1028.md:31
+msgid "follows up"
+msgstr ""
+
+#: ../../source/project-management/events/1028.md:32
+msgid ""
+"[Gespräch mit dem Betriebsrat zum Ranking<sup class=\"proreq-"
+"id\">EV#1025</sup>](1025.md)"
+msgstr ""
+

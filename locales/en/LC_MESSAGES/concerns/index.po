@@ -1,0 +1,1628 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/concerns/index.md:3
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/concerns/index.md:7
+msgid "31 Concerns, davon 17 offen; 1 offene blockieren ein Element."
+msgstr ""
+
+#: ../../source/concerns/index.md:9
+msgid ""
+"Zuerst stehen nur die offenen, die dringendsten oben, dann nach Art; die "
+"abgeschlossenen zeigt der Filter der Spalte Status."
+msgstr ""
+
+#: ../../source/concerns/index.md:15
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/concerns/index.md:16
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/concerns/index.md:17
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Open"
+" Point&quot;,1],[&quot;Risk&quot;,1],[&quot;Change "
+"Request&quot;,1],[&quot;Opportunity&quot;,1]],&quot;t&quot;:&quot;Danach "
+"nach Art sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/concerns/index.md:18
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1],[&quot;accepted&quot;,0],[&quot;rejected&quot;,0],[&quot;resolved&quot;,0],[&quot;occurred&quot;,1],[&quot;overcome&quot;,0]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/concerns/index.md:19
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;1&quot;,1],[&quot;2&quot;,1],[&quot;3&quot;,1],[&quot;4&quot;,1],[&quot;5&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/concerns/index.md:20
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1063\" data-t=\"26\" data-kd=\"0|0\""
+" data-st=\"3|3\" data-pr=\"1|0\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1063</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:21
+msgid "[Wer erstellt die Datenschutz-Folgenabschätzung?](../elements/1063.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:23 ../../source/concerns/index.md:41
+#: ../../source/concerns/index.md:59 ../../source/concerns/index.md:74
+#: ../../source/concerns/index.md:91 ../../source/concerns/index.md:102
+#: ../../source/concerns/index.md:118 ../../source/concerns/index.md:137
+#: ../../source/concerns/index.md:153 ../../source/concerns/index.md:166
+#: ../../source/concerns/index.md:179 ../../source/concerns/index.md:192
+#: ../../source/concerns/index.md:203 ../../source/concerns/index.md:220
+#: ../../source/concerns/index.md:234 ../../source/concerns/index.md:253
+#: ../../source/concerns/index.md:264 ../../source/concerns/index.md:275
+#: ../../source/concerns/index.md:286 ../../source/concerns/index.md:297
+#: ../../source/concerns/index.md:313 ../../source/concerns/index.md:326
+#: ../../source/concerns/index.md:337 ../../source/concerns/index.md:352
+#: ../../source/concerns/index.md:371 ../../source/concerns/index.md:384
+#: ../../source/concerns/index.md:397 ../../source/concerns/index.md:410
+#: ../../source/concerns/index.md:423 ../../source/concerns/index.md:434
+#: ../../source/concerns/index.md:445
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:25
+msgid ""
+"Die Monatsauswertung (UC#1327) braucht eine DSFA. Wer schreibt sie, und "
+"wer liefert was dazu?"
+msgstr ""
+"The monthly evaluation (UC#1327) needs a DPIA. Who writes it, and who "
+"provides what for it?"
+
+#: ../../source/concerns/index.md:27 ../../source/concerns/index.md:45
+#: ../../source/concerns/index.md:78 ../../source/concerns/index.md:106
+#: ../../source/concerns/index.md:122 ../../source/concerns/index.md:141
+#: ../../source/concerns/index.md:207 ../../source/concerns/index.md:224
+#: ../../source/concerns/index.md:240 ../../source/concerns/index.md:301
+msgid "**Optionen**"
+msgstr ""
+
+#: ../../source/concerns/index.md:29
+msgid ""
+"\\- **A (empfohlen):** Der Kurierdienst ist verantwortlich, Dr. Miriam "
+"Sauer berät, DÖBELING Projektbüro liefert die Beschreibung des Systems."
+msgstr ""
+"\\- **A (recommended):** The courier service is responsible, Dr. Miriam "
+"Sauer advises, DÖBELING Projektbüro delivers the description of the "
+"system."
+
+#: ../../source/concerns/index.md:30
+msgid ""
+"**B:** DÖBELING Projektbüro schreibt die DSFA allein. Das geht nicht, "
+"weil der Kurierdienst der Verantwortliche ist."
+msgstr ""
+"**B:** DÖBELING Projektbüro writes the DPIA alone. This does not work, "
+"because the courier service is the controller."
+
+#: ../../source/concerns/index.md:32
+msgid "**Vorläufige Annahme:** Option A."
+msgstr "**Provisional assumption:** Option A."
+
+#: ../../source/concerns/index.md:34
+msgid ""
+"**Entscheidung:** Option A, beschlossen im Datenschutz-Workshop am 26. "
+"März 2026 (EV#1027). Die DSFA lag im Juni 2026 vor."
+msgstr ""
+"**Decision:** Option A, decided in the data protection workshop on 26 "
+"March 2026 (EV#1027). The DPIA was ready in June 2026."
+
+#: ../../source/concerns/index.md:35 ../../source/concerns/index.md:53
+#: ../../source/concerns/index.md:68 ../../source/concerns/index.md:85
+#: ../../source/concerns/index.md:96 ../../source/concerns/index.md:112
+#: ../../source/concerns/index.md:131 ../../source/concerns/index.md:147
+#: ../../source/concerns/index.md:214 ../../source/concerns/index.md:228
+#: ../../source/concerns/index.md:247 ../../source/concerns/index.md:307
+msgid "Open Point"
+msgstr ""
+
+#: ../../source/concerns/index.md:36 ../../source/concerns/index.md:54
+#: ../../source/concerns/index.md:69 ../../source/concerns/index.md:97
+#: ../../source/concerns/index.md:148 ../../source/concerns/index.md:187
+#: ../../source/concerns/index.md:270
+msgid ""
+"<span class=\"c-st\" title=\"resolved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">resolved</span></span></span><span "
+"class=\"c-sw\">resolved</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"resolved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">resolved</span></span></span><span "
+"class=\"c-sw\">resolved</span>"
+
+#: ../../source/concerns/index.md:37
+msgid "1"
+msgstr ""
+
+#: ../../source/concerns/index.md:38
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1056\" data-t=\"16\" data-kd=\"0|0\""
+" data-st=\"3|3\" data-pr=\"2|1\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1056</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:39
+msgid "[Nur Android oder auch iOS in Version v1?](../elements/1056.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:43
+msgid ""
+"Die Firmenhandys sind Android-Geräte. Etwa ein Drittel der Fahrerinnen "
+"und Fahrer nutzt aber ein eigenes iPhone. Braucht Version v1 beide "
+"Plattformen (ARC5#1650)?"
+msgstr ""
+
+#: ../../source/concerns/index.md:47
+msgid ""
+"\\- **A (empfohlen):** iOS und Android mit einer gemeinsamen Codebasis. "
+"Alle können buchen; der Mehraufwand ist klein."
+msgstr ""
+"\\- **A (recommended):** iOS and Android with one shared code base. "
+"Everyone can book; the extra effort is small."
+
+#: ../../source/concerns/index.md:48
+msgid ""
+"**B:** nur Android in v1, iOS in v2. Ein Drittel der Fahrerinnen und "
+"Fahrer bliebe beim Schlüsselbrett."
+msgstr ""
+"**B:** only Android in v1, iOS in v2. A third of the drivers would stay "
+"with the key board."
+
+#: ../../source/concerns/index.md:50
+msgid ""
+"**Vorläufige Annahme:** beide Plattformen, bis Felix Rademacher "
+"entscheidet."
+msgstr ""
+"**Provisional assumption:** both platforms, until Felix Rademacher "
+"decides."
+
+#: ../../source/concerns/index.md:52
+msgid ""
+"**Entscheidung:** Option A. Felix Rademacher hat am 19. März 2026 "
+"zugestimmt (EV#1026)."
+msgstr ""
+"**Decision:** Option A. Felix Rademacher agreed on 19 March 2026 "
+"(EV#1026)."
+
+#: ../../source/concerns/index.md:55 ../../source/concerns/index.md:70
+#: ../../source/concerns/index.md:87 ../../source/concerns/index.md:98
+#: ../../source/concerns/index.md:114 ../../source/concerns/index.md:133
+#: ../../source/concerns/index.md:149 ../../source/concerns/index.md:162
+#: ../../source/concerns/index.md:175 ../../source/concerns/index.md:188
+#: ../../source/concerns/index.md:199
+msgid "2"
+msgstr ""
+
+#: ../../source/concerns/index.md:56
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1191\" data-t=\"29\" data-kd=\"0|0\""
+" data-st=\"3|3\" data-pr=\"2|1\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1191</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:57
+msgid ""
+"[Wie messen wir die Haltung der Fahrer, ohne sie zu "
+"überwachen?](../elements/1191.md)"
+msgstr ""
+"[How do we measure the drivers' attitude without watching "
+"them?](../elements/1191.md)"
+
+#: ../../source/concerns/index.md:61
+msgid ""
+"Die Ziele für die Pünktlichstarter und die Pranger-Gegner brauchen eine "
+"Messung. Eine Messung aus den Daten der App wäre selbst eine Auswertung "
+"von Verhalten und bräuchte die Zustimmung des Betriebsrats."
+msgstr ""
+"The goals for the punctual starters and the pillory opponents need a "
+"measurement. A measurement from the app's data would itself be an "
+"evaluation of behaviour and would need the works council's consent."
+
+#: ../../source/concerns/index.md:63
+msgid ""
+"\\- **A (empfohlen):** Eine anonyme Umfrage des Betriebsrats, im April "
+"und im Dezember 2026. Sie misst die Haltung und keine Person."
+msgstr ""
+"\\- **A (recommended):** An anonymous survey by the works council, in "
+"April and in December 2026. It measures the attitude and not a person."
+
+#: ../../source/concerns/index.md:64
+msgid ""
+"**B:** Eine kurze Umfrage per Handzeichen in der Frühbesprechung. Sie ist"
+" schnell, aber nicht anonym."
+msgstr ""
+"**B:** A short show of hands in the morning meeting. It is quick, but not"
+" anonymous."
+
+#: ../../source/concerns/index.md:65
+msgid ""
+"**C:** Die Zahl der Buchungen aus der App. Sie misst Verhalten, nicht die"
+" Haltung, und braucht eine Regel in der Betriebsvereinbarung."
+msgstr ""
+"**C:** The number of bookings from the app. It measures behaviour, not "
+"attitude, and needs a rule in the works agreement."
+
+#: ../../source/concerns/index.md:67
+msgid ""
+"**Entscheidung:** Am 23. April 2026 haben Petra Wendel und Uwe Kessler "
+"Option A gewählt (EV#1030). Für die Pünktlichstarter reicht eine anonyme "
+"Kurzumfrage auf Papier in der Frühbesprechung. Die App liefert keine "
+"Daten für die Messung."
+msgstr ""
+"**Decision:** On 23 April 2026, Petra Wendel and Uwe Kessler chose option"
+" A (EV#1030). For the punctual starters, a short anonymous paper survey "
+"in the morning meeting is enough. The app delivers no data for the "
+"measurement."
+
+#: ../../source/concerns/index.md:71
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1290\" data-t=\"24\" data-kd=\"0|0\""
+" data-st=\"0|0\" data-pr=\"2|1\"></span><span "
+"class=\"c-id\">CO#1290</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:72
+msgid "[Reservierungen verfallen öfter als erwartet](../elements/1290.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:76
+#, python-format
+msgid ""
+"In den ersten sechs Wochen nach dem Start sind 11 % der Reservierungen "
+"verfallen. Erwartet waren höchstens 5 %. In den meisten Fällen ist die "
+"Fahrerin trotzdem gefahren, hat das Fahrzeug aber nicht in der App "
+"übernommen. Die Buchung fehlt dann für die Suche nach dem Fahrer zur "
+"Tatzeit."
+msgstr ""
+"In the first six weeks after the start, 11 % of the reservations expired."
+" At most 5 % were expected. In most cases the driver drove anyway, but "
+"did not take over the vehicle in the app. The booking is then missing "
+"when looking for the driver at the time of the offence."
+
+#: ../../source/concerns/index.md:80
+msgid ""
+"\\- **A (empfohlen):** Die Frist bleibt bei 30 Minuten. Die Disposition "
+"erinnert in der Frühbesprechung an die Übernahme, und die Fuhrpark-App "
+"erinnert die Fahrerin 15 Minuten nach Beginn."
+msgstr ""
+"\\- **A (recommended):** The deadline stays at 30 minutes. Dispatch "
+"reminds the drivers about the takeover in the morning meeting, and the "
+"Fleet App reminds the driver 15 minutes after the start."
+
+#: ../../source/concerns/index.md:81
+msgid ""
+"**B:** Die Frist steigt auf 60 Minuten. Reservierte Fahrzeuge stehen dann"
+" länger ungenutzt."
+msgstr ""
+"**B:** The deadline goes up to 60 minutes. Reserved vehicles then stand "
+"unused for longer."
+
+#: ../../source/concerns/index.md:82
+msgid ""
+"**C:** Die Reservierung wird bei der Schlüsselentnahme automatisch "
+"übernommen. Das braucht einen elektronischen Schlüsselkasten."
+msgstr ""
+"**C:** The reservation is taken over automatically when the key is taken."
+" This needs an electronic key cabinet."
+
+#: ../../source/concerns/index.md:84
+msgid ""
+"**Vorläufige Annahme:** Die Regel bleibt bei 30 Minuten, bis Petra Wendel"
+" entscheidet."
+msgstr ""
+"**Provisional assumption:** The rule stays at 30 minutes until Petra "
+"Wendel decides."
+
+#: ../../source/concerns/index.md:86 ../../source/concerns/index.md:113
+#: ../../source/concerns/index.md:132 ../../source/concerns/index.md:174
+#: ../../source/concerns/index.md:215 ../../source/concerns/index.md:229
+#: ../../source/concerns/index.md:248 ../../source/concerns/index.md:259
+#: ../../source/concerns/index.md:281 ../../source/concerns/index.md:292
+#: ../../source/concerns/index.md:308 ../../source/concerns/index.md:332
+#: ../../source/concerns/index.md:366 ../../source/concerns/index.md:379
+#: ../../source/concerns/index.md:392 ../../source/concerns/index.md:418
+msgid ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+
+#: ../../source/concerns/index.md:88
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1292\" data-t=\"28\" data-kd=\"0|0\""
+" data-st=\"3|3\" data-pr=\"2|1\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1292</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:89
+msgid "[Wer zahlt das Bußgeld einer Privatfahrt?](../elements/1292.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:93
+msgid ""
+"Im Workshop zur User Journey fragte Lena Hofmann, wer bei einer "
+"Privatfahrt das Bußgeld zahlt. Bisher gab es dazu keine schriftliche "
+"Regel."
+msgstr ""
+"In the user journey workshop, Lena Hofmann asked who pays the fine on a "
+"private trip. Until then there was no written rule for this."
+
+#: ../../source/concerns/index.md:95
+msgid ""
+"**Entscheidung:** Heiko Bleifuß und Uwe Kessler haben am 9. April 2026 "
+"festgelegt: Das Bußgeld einer Privatfahrt zahlt die Fahrerin oder der "
+"Fahrer selbst (RQ#1234). Für Dienstfahrten gilt die Betriebsvereinbarung."
+msgstr ""
+
+#: ../../source/concerns/index.md:99
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1313\" data-t=\"12\" data-kd=\"0|0\""
+" data-st=\"0|0\" data-pr=\"2|1\"></span><span "
+"class=\"c-id\">CO#1313</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:100
+msgid ""
+"[Ist der Hinweis auf ein unlesbares Foto in 10 Sekunden "
+"machbar?](../elements/1313.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:104
+msgid ""
+"Der Testfall „Unlesbares Foto führt zur Eingabe von Hand“ (TC#1513) "
+"schlägt seit November 2026 fehl. Der Texterkennungsdienst antwortet bei "
+"schlechten Fotos erst nach bis zu 60 Sekunden, und die App wartet so "
+"lange."
+msgstr ""
+"The test case “Unreadable photo leads to manual entry” (TC#1513) has been"
+" failing since November 2026. With bad photos, the text recognition "
+"service answers only after up to 60 seconds, and the app waits that long."
+
+#: ../../source/concerns/index.md:108
+msgid ""
+"\\- **A (empfohlen):** Die App bricht die Texterkennung nach 10 Sekunden "
+"ab und zeigt die Felder für die Eingabe von Hand. Aufwand etwa ein "
+"Personentag."
+msgstr ""
+"\\- **A (recommended):** The app stops the text recognition after 10 "
+"seconds and shows the fields for manual entry. Effort about one person-"
+"day."
+
+#: ../../source/concerns/index.md:109
+msgid ""
+"**B:** Die Anforderung erlaubt 60 Sekunden. Petra wartet dann bei jedem "
+"schlechten Foto eine Minute."
+msgstr ""
+"**B:** The requirement allows 60 seconds. Petra then waits one minute for"
+" every bad photo."
+
+#: ../../source/concerns/index.md:111
+msgid "**Vorläufige Annahme:** Option A, bis Petra Wendel entscheidet."
+msgstr "**Provisional assumption:** Option A, until Petra Wendel decides."
+
+#: ../../source/concerns/index.md:115
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1704\" data-t=\"19\" data-kd=\"0|0\""
+" data-st=\"0|0\" data-pr=\"2|1\"></span><span "
+"class=\"c-id\">CO#1704</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:116
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../elements/1704.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:120
+msgid ""
+"Das Löschkonzept verlangt, das Foto eines Strafzettels drei Jahre nach "
+"dem Ende des Verfahrens zu löschen (RQ#1616). Ein bezahlter "
+"Bußgeldbescheid kann aber ein Buchungsbeleg sein. Buchungsbelege bewahrt "
+"der Kurierdienst nach § 147 AO acht Jahre auf. Sandra Okafor (PE#1113) "
+"braucht eine Antwort, bevor die erste Löschung im Herbst 2029 fällig "
+"wird."
+msgstr ""
+"The deletion concept requires deleting the photo of a ticket three years "
+"after the end of the proceedings (RQ#1616). But a paid penalty notice may"
+" be an accounting receipt. The courier service keeps accounting receipts "
+"for eight years under § 147 AO. Sandra Okafor (PE#1113) needs an answer "
+"before the first deletion is due in autumn 2029."
+
+#: ../../source/concerns/index.md:124
+msgid ""
+"\\- **A (empfohlen):** Die Buchhaltung legt den bezahlten Bescheid in "
+"ihrer eigenen Belegablage ab; die Fuhrpark-App löscht ihr Foto nach drei "
+"Jahren. Grund: Jede Ablage folgt ihrem eigenen Zweck, und die App hält "
+"nur, was sie braucht."
+msgstr ""
+
+#: ../../source/concerns/index.md:125
+msgid ""
+"**B:** Die Fuhrpark-App hält das Foto eines bezahlten Bescheids acht "
+"Jahre, alle anderen drei Jahre."
+msgstr ""
+"**B:** The Fleet App keeps the photo of a paid notice for eight years and"
+" all others for three years."
+
+#: ../../source/concerns/index.md:126
+msgid "**C:** Die Fuhrpark-App hält alle Fotos acht Jahre."
+msgstr "**C:** The Fleet App keeps all photos for eight years."
+
+#: ../../source/concerns/index.md:128
+msgid ""
+"**Vorläufige Annahme:** Bis zur Antwort löscht die Fuhrpark-App nichts. "
+"Bis Herbst 2029 ist keine Löschung fällig."
+msgstr ""
+"**Provisional assumption:** Until the answer comes, the Fleet App deletes"
+" nothing. No deletion is due before autumn 2029."
+
+#: ../../source/concerns/index.md:130
+msgid ""
+"Entscheiden müssen Petra Wendel (PE#1106) mit der Datenschutzbeauftragten"
+" Dr. Miriam Sauer (PE#1112)."
+msgstr ""
+"Petra Wendel (PE#1106) and the data protection officer Dr. Miriam Sauer "
+"(PE#1112) must decide."
+
+#: ../../source/concerns/index.md:134
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1881\" data-t=\"0\" data-kd=\"0|0\" "
+"data-st=\"3|3\" data-pr=\"2|1\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1881</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:135
+msgid ""
+"[Bleifuß-Orange auf Weiß hat zu wenig Kontrast für "
+"Text](../elements/1881.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:139
+msgid ""
+"Die Prüfung der Farbpalette zeigte einen Widerspruch: Weiße Schrift auf "
+"Bleifuß-Orange und orange Schrift auf Weiß erreichen nur etwa 3 : 1. Für "
+"normalen Text verlangt die Barrierefreiheit mindestens 4,5 : 1. Die "
+"Fahrzeugfarben sollten trotzdem gleich bleiben."
+msgstr ""
+
+#: ../../source/concerns/index.md:143
+msgid ""
+"\\- **A (empfohlen):** Orange bleibt Akzentfarbe ohne Fließtext. "
+"Schaltflächen in Orange tragen dunkle Schrift, und für Text auf hellem "
+"Grund kommt ein dunkleres Rostorange dazu."
+msgstr ""
+"\\- **A (recommended):** Orange stays an accent colour without body text."
+" Orange buttons have dark text, and a darker Rust Orange is added for "
+"text on a light background."
+
+#: ../../source/concerns/index.md:144
+msgid ""
+"**B:** Das Orange wird für alle Anwendungen dunkler. Dann passen App und "
+"Fahrzeuge nicht mehr zusammen."
+msgstr ""
+"**B:** The orange gets darker for all applications. Then the app and the "
+"vehicles no longer match."
+
+#: ../../source/concerns/index.md:146
+msgid ""
+"**Entscheidung:** Option A, bestätigt von der Fuhrparkleitung am 16. "
+"April 2026. Die Markenregel zum Orange hält es fest (CS#1790); die Seite "
+"„Logo, Farben und Schrift“ zeigt die geprüften Paare."
+msgstr ""
+"**Decision:** Option A, confirmed by fleet management on 16 April 2026. "
+"The brand rule for the orange records it (CS#1790); the page “Logo, "
+"colours and font” shows the checked pairs."
+
+#: ../../source/concerns/index.md:150
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1050\" data-t=\"5\" data-kd=\"1|1\" "
+"data-st=\"5|5\" data-pr=\"2|1\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1050</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:151
+msgid "[Die Product Owner des Kunden fehlt im Sommer](../elements/1050.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:155
+msgid ""
+"Petra Wendel (PE#1106) geht von Juli bis September 2026 in Elternzeit. In"
+" dieser Zeit fehlt die fachliche Freigabe, und Fragen zur Fuhrparkleitung"
+" bleiben liegen. Das träfe genau die Monate der Umsetzung und den Beta-"
+"Test (MS#1013)."
+msgstr ""
+"Petra Wendel (PE#1106) goes on parental leave from July to September "
+"2026. During this time the business approval is missing, and questions "
+"for fleet management stay open. This would hit exactly the months of the "
+"build and the beta test (MS#1013)."
+
+#: ../../source/concerns/index.md:157
+msgid ""
+"**Behandlung:** mindern. Gökhan Yılmaz (PE#1107) übernimmt ab Juli die "
+"fachliche Freigabe (WA#1043). Petra übergibt ihm im Juni alle offenen "
+"Fragen in zwei Terminen. Clara Neumeier prüft jeden Monat, ob Freigaben "
+"länger als eine Woche warten."
+msgstr ""
+"**Treatment:** reduce. Gökhan Yılmaz (PE#1107) takes over the business "
+"approval from July (WA#1043). In June, Petra hands all open questions "
+"over to him in two meetings. Every month, Clara Neumeier checks whether "
+"approvals wait longer than one week."
+
+#: ../../source/concerns/index.md:159
+msgid ""
+"**Entscheidung:** Das Risiko ist eingetreten und überstanden. Gökhan hat "
+"in den drei Monaten 41 Inhalte freigegeben; keine Freigabe wartete länger"
+" als vier Tage. Petra ist seit Oktober zurück."
+msgstr ""
+"**Decision:** The risk occurred and is over. In the three months, Gökhan "
+"approved 41 pieces of content; no approval waited longer than four days. "
+"Petra has been back since October."
+
+#: ../../source/concerns/index.md:160 ../../source/concerns/index.md:173
+#: ../../source/concerns/index.md:186 ../../source/concerns/index.md:258
+#: ../../source/concerns/index.md:320 ../../source/concerns/index.md:331
+#: ../../source/concerns/index.md:346 ../../source/concerns/index.md:365
+#: ../../source/concerns/index.md:378 ../../source/concerns/index.md:391
+#: ../../source/concerns/index.md:404 ../../source/concerns/index.md:417
+#: ../../source/concerns/index.md:428 ../../source/concerns/index.md:439
+#: ../../source/concerns/index.md:454
+msgid "Risk"
+msgstr ""
+
+#: ../../source/concerns/index.md:161
+msgid ""
+"<span class=\"c-st\" title=\"overcome\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">overcome</span></span></span><span "
+"class=\"c-sw\">overcome</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"overcome\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">overcome</span></span></span><span "
+"class=\"c-sw\">overcome</span>"
+
+#: ../../source/concerns/index.md:163
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1052\" data-t=\"9\" data-kd=\"1|1\" "
+"data-st=\"0|0\" data-pr=\"2|1\"></span><span "
+"class=\"c-id\">CO#1052</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:164
+msgid "[Fahrerinnen und Fahrer nutzen die App nicht](../elements/1052.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:168
+msgid ""
+"Wenn Fahrer weiter einfach den Schlüssel vom Brett nehmen, fehlt die "
+"Buchung (UC#1320). Dann findet die Fuhrparkleitung zu einem Strafzettel "
+"keinen Fahrer, und das Product Goal ist verfehlt (GO#1001). Ursache wären"
+" Zeitdruck am Morgen und Misstrauen gegen eine Überwachung."
+msgstr ""
+"If drivers keep simply taking the key from the board, the booking is "
+"missing (UC#1320). Then fleet management finds no driver for a ticket, "
+"and the Product Goal is missed (GO#1001). The causes would be time "
+"pressure in the morning and distrust of surveillance."
+
+#: ../../source/concerns/index.md:170
+msgid ""
+"**Behandlung:** mindern. Den Schlüssel gibt es ab November nur noch gegen"
+" eine Buchung in der App. Die Einführung läuft über die Frühbesprechung "
+"und über Kolleginnen wie Lena Hofmann (EV#1030). Petra Wendel misst jeden"
+" Monat den Anteil gebuchter Fahrten. Das Ziel ist mehr als 95 Prozent."
+msgstr ""
+"**Treatment:** reduce. From November the key is only given out against a "
+"booking in the app. The rollout runs through the morning meeting and "
+"through colleagues like Lena Hofmann (EV#1030). Petra Wendel measures the"
+" share of booked trips every month. The goal is more than 95 percent."
+
+#: ../../source/concerns/index.md:172
+msgid ""
+"Stand nach sechs Wochen: 87 Prozent (EV#1034). Vier Fahrer in Teilzeit "
+"buchen noch selten."
+msgstr ""
+
+#: ../../source/concerns/index.md:176
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1054\" data-t=\"17\" data-kd=\"1|1\""
+" data-st=\"3|3\" data-pr=\"2|1\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1054</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:177
+msgid ""
+"[Ohne Betriebsvereinbarung darf die Auswertung nicht "
+"starten](../elements/1054.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:181
+msgid ""
+"Die Auswertung der Tempoverstöße (UC#1327) überwacht Verhalten. Nach § 87"
+" Abs. 1 Nr. 6 BetrVG braucht sie die Zustimmung des Betriebsrats. Zieht "
+"sich die Betriebsvereinbarung hin, steht die Funktion fertig, aber "
+"abgeschaltet da."
+msgstr ""
+"The evaluation of speeding violations (UC#1327) monitors behaviour. Under"
+" § 87 Abs. 1 Nr. 6 BetrVG, it needs the consent of the works council. If "
+"the works agreement drags on, the function is ready but switched off."
+
+#: ../../source/concerns/index.md:183
+msgid ""
+"**Behandlung:** vermeiden. Die Auswertung kommt erst in Version v2. Die "
+"Betriebsvereinbarung wird parallel zur Umsetzung von v1 verhandelt."
+msgstr ""
+"**Treatment:** avoid. The evaluation only comes in version v2. The works "
+"agreement is negotiated while v1 is being built."
+
+#: ../../source/concerns/index.md:185
+msgid ""
+"**Entscheidung:** Geschäftsführung und Betriebsrat haben die "
+"Betriebsvereinbarung im Juli 2026 unterschrieben (MS#1012). Das Risiko "
+"besteht nicht mehr."
+msgstr ""
+"**Decision:** The management and the works council signed the works "
+"agreement in July 2026 (MS#1012). The risk no longer exists."
+
+#: ../../source/concerns/index.md:189
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1060\" data-t=\"21\" data-kd=\"2|2\""
+" data-st=\"2|2\" data-pr=\"2|1\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1060</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:190
+msgid "[Rangliste „Bleifuß des Monats“ öffentlich zeigen](../elements/1060.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:194
+msgid ""
+"Heiko Bleifuß (PE#1105) wünscht sich eine Rangliste mit Namen, die alle "
+"in der App sehen: wer im Monat die meisten Tempoverstöße hatte. Sie soll "
+"zu ruhigerem Fahren anspornen. Betroffen wären die Monatsauswertung "
+"(UC#1327) und die Betriebsvereinbarung."
+msgstr ""
+
+#: ../../source/concerns/index.md:196
+msgid ""
+"**Entscheidung:** abgelehnt am 9. April 2026 (EV#1028). Der Betriebsrat "
+"stimmt einer öffentlichen Rangliste mit Namen nicht zu, und die DSFA hält"
+" sie für unverhältnismäßig. Stattdessen sieht nur die Fuhrparkleitung die"
+" Rangliste mit Namen. Öffentlich ist der „Schutzengel des Monats“ mit den"
+" wenigsten Verstößen, nur mit Zustimmung. Heiko Bleifuß hat zugestimmt."
+msgstr ""
+"**Decision:** rejected on 9 April 2026 (EV#1028). The works council does "
+"not agree to a public ranking with names, and the DPIA finds it "
+"disproportionate. Instead, only fleet management sees the ranking with "
+"names. In public there is the “Guardian Angel of the Month” with the "
+"fewest violations, only with consent. Heiko Bleifuß has agreed."
+
+#: ../../source/concerns/index.md:197 ../../source/concerns/index.md:269
+#: ../../source/concerns/index.md:280
+msgid "Change Request"
+msgstr ""
+
+#: ../../source/concerns/index.md:198 ../../source/concerns/index.md:440
+msgid ""
+"<span class=\"c-st\" title=\"rejected\"><span class=\"status rej\"><span "
+"class=\"proreq-visually-hidden\">rejected</span></span></span><span "
+"class=\"c-sw\">rejected</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"rejected\"><span class=\"status rej\"><span "
+"class=\"proreq-visually-hidden\">rejected</span></span></span><span "
+"class=\"c-sw\">rejected</span>"
+
+#: ../../source/concerns/index.md:200
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1057\" data-t=\"27\" data-kd=\"0|0\""
+" data-st=\"0|0\" data-pr=\"3|2\"></span><span "
+"class=\"c-id\">CO#1057</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:201
+msgid ""
+"[Wer pflegt nach dem Projekt die Fahrzeuge in der "
+"App?](../elements/1057.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:205
+msgid ""
+"Neue Fahrzeuge kommen, alte gehen. Heute pflegt Petra Wendel die Excel-"
+"Datei. Wer legt nach dem Projekt Fahrzeuge in der App an und nimmt sie "
+"heraus?"
+msgstr ""
+"New vehicles come, old ones go. Today Petra Wendel maintains the Excel "
+"file. After the project, who adds vehicles to the app and removes them?"
+
+#: ../../source/concerns/index.md:209
+msgid ""
+"\\- **A (empfohlen):** die Fuhrparkleitung direkt in der App (CX#1303). "
+"Sie kennt jeden Zu- und Abgang zuerst."
+msgstr ""
+"\\- **A (recommended):** fleet management directly in the app (CX#1303). "
+"It knows about every person who joins or leaves first."
+
+#: ../../source/concerns/index.md:210
+msgid ""
+"**B:** die IT des Kurierdienstes per Import. Das ist sicher, aber "
+"langsamer."
+msgstr ""
+"**B:** the IT team of the courier service by import. This is safe, but "
+"slower."
+
+#: ../../source/concerns/index.md:211
+msgid ""
+"**C:** DÖBELING Projektbüro im Rahmen der Betreuung. Das kostet bei jeder"
+" Änderung."
+msgstr ""
+"**C:** DÖBELING Projektbüro as part of the support contract. Every change"
+" costs money."
+
+#: ../../source/concerns/index.md:213
+msgid ""
+"**Vorläufige Annahme:** Bis zur Antwort pflegt DÖBELING Projektbüro die "
+"Fahrzeuge auf Zuruf der Fuhrparkleitung."
+msgstr ""
+"**Provisional assumption:** Until the answer comes, DÖBELING Projektbüro "
+"maintains the vehicles when fleet management tells it to."
+
+#: ../../source/concerns/index.md:216 ../../source/concerns/index.md:230
+#: ../../source/concerns/index.md:249 ../../source/concerns/index.md:260
+#: ../../source/concerns/index.md:271 ../../source/concerns/index.md:282
+#: ../../source/concerns/index.md:293
+msgid "3"
+msgstr ""
+
+#: ../../source/concerns/index.md:217
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1291\" data-t=\"25\" data-kd=\"0|0\""
+" data-st=\"0|0\" data-pr=\"3|2\"></span><span "
+"class=\"c-id\">CO#1291</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:218
+msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](../elements/1291.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:222
+msgid ""
+"Die Führerscheinkontrolle läuft weiter auf Papier. Die Fuhrpark-App kennt"
+" nur das Datum der letzten Kontrolle, das die Fuhrparkleitung von Hand "
+"einträgt. Soll die Kontrolle selbst in die App, etwa mit einer Erinnerung"
+" an die Fahrer vor Ablauf der 6 Monate?"
+msgstr ""
+"The driving licence check stays on paper. The Fleet App knows only the "
+"date of the last check, which fleet management enters by hand. Should the"
+" check itself move into the app, for example with a reminder to the "
+"drivers before the 6 months run out?"
+
+#: ../../source/concerns/index.md:226
+msgid ""
+"\\- **A (empfohlen):** Für v2 einen Soll-Prozess beschreiben; die "
+"Erinnerung ist eine kleine Erweiterung."
+msgstr ""
+"\\- **A (recommended):** Describe a target process for v2; the reminder "
+"is a small extension."
+
+#: ../../source/concerns/index.md:227
+msgid ""
+"**B:** Bei Papier bleiben. Das Datum in der App reicht für die Sperre der"
+" Buchung."
+msgstr ""
+"**B:** Stay with paper. The date in the app is enough to block the "
+"booking."
+
+#: ../../source/concerns/index.md:231
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1880\" data-t=\"15\" data-kd=\"0|0\""
+" data-st=\"0|0\" data-pr=\"3|2\"></span><span "
+"class=\"c-id\">CO#1880</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:232
+msgid "[Name der Fuhrpark-App in den App-Stores](../elements/1880.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:236
+msgid ""
+"Die Stores verlangen für jede App einen Namen, den es dort noch nicht "
+"gibt. „Fuhrpark-App“ allein ist vergeben und sagt in der Suche nichts "
+"über den Absender. Für das Release v2 möchte die Fuhrparkleitung die App "
+"auch auf privaten Telefonen anbieten. Dann braucht sie einen Namen, unter"
+" dem Beschäftigte sie finden."
+msgstr ""
+"The stores require for every app a name that does not exist there yet. "
+"“Fuhrpark-App” alone is taken and says nothing about the sender in a "
+"search. For release v2, fleet management wants to offer the app on "
+"private phones too. Then it needs a name under which employees can find "
+"it."
+
+#: ../../source/concerns/index.md:238
+msgid ""
+"Im Rückblick nach sechs Wochen Betrieb (EV#1034) kam ein zweiter Punkt "
+"auf: Wer im Store nach „Bleifuß“ sucht, erwartet eher ein Rennspiel als "
+"eine Fuhrpark-App."
+msgstr ""
+
+#: ../../source/concerns/index.md:242
+msgid ""
+"\\- **A (empfohlen):** „Bleifuß Fuhrpark“. Der Name nennt Absender und "
+"Zweck, und in der App heißt sie weiter „Fuhrpark-App“ (CS#1799). Die "
+"Beschreibung im Store sagt im ersten Satz, dass die App nur für "
+"Beschäftigte ist."
+msgstr ""
+"\\- **A (recommended):** “Bleifuß Fuhrpark”. The name says who sends it "
+"and what it is for, and inside the app it is still called “Fleet App” "
+"(CS#1799). The first sentence of the store description says that the app "
+"is only for employees."
+
+#: ../../source/concerns/index.md:243
+msgid ""
+"**B:** „Fuhrpark-App Bleifuß“. Der Name in der App und im Store wäre fast"
+" gleich, ist aber lang und wird auf dem Startbildschirm abgeschnitten."
+msgstr ""
+"**B:** “Fuhrpark-App Bleifuß”. The name in the app and in the store would"
+" be almost the same, but it is long and gets cut off on the home screen."
+
+#: ../../source/concerns/index.md:244
+msgid ""
+"**C:** Ein eigener Produktname, z. B. „Flügelfuß“. Er wäre witzig, "
+"bräuchte aber eine eigene Markenregel und ein eigenes Icon."
+msgstr ""
+"**C:** A product name of its own, e.g. “Flügelfuß”. It would be funny, "
+"but it would need its own brand rule and its own icon."
+
+#: ../../source/concerns/index.md:246
+msgid ""
+"**Vorläufige Annahme:** A. Bis zur Antwort bleibt die App eine interne "
+"App, die nur über die Geräteverwaltung des Kurierdienstes kommt; der Name"
+" im Store ist dafür nicht öffentlich."
+msgstr ""
+"**Provisional assumption:** A. Until the answer comes, the app stays an "
+"internal app that comes only through the courier service's device "
+"management; for that, the name in the store is not public."
+
+#: ../../source/concerns/index.md:250
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1190\" data-t=\"8\" data-kd=\"1|1\" "
+"data-st=\"0|0\" data-pr=\"3|2\"></span><span "
+"class=\"c-id\">CO#1190</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:251
+msgid ""
+"[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
+"Schlüsselbrett](../elements/1190.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:255
+msgid ""
+"Viele Fahrerinnen und Fahrer haben vom Ranking „Bleifuß des Monats“ "
+"gehört, bevor die Einigung vom 9. April 2026 bekannt war. Wer der App "
+"misstraut, bucht weiter am Schlüsselbrett. Dann fehlt die Buchung, und "
+"die App findet den Fahrer zur Tatzeit nicht."
+msgstr ""
+"Many drivers heard about the “Lead Foot of the Month” ranking before the "
+"agreement of 9 April 2026 was known. Whoever distrusts the app keeps "
+"booking at the key board. Then the booking is missing, and the app cannot"
+" find the driver at the time of the offence."
+
+#: ../../source/concerns/index.md:257
+msgid ""
+"Gegenmaßnahme: Die Fragestunde (CS#1182) und das Merkblatt (CS#1183) "
+"kommen vor dem Go-live, und der Betriebsrat spricht, nicht die "
+"Geschäftsführung. Die zweite Umfrage des Betriebsrats im Dezember 2026 "
+"zeigt, ob das reicht."
+msgstr ""
+
+#: ../../source/concerns/index.md:261
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1061\" data-t=\"13\" data-kd=\"2|2\""
+" data-st=\"3|3\" data-pr=\"3|2\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1061</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:262
+msgid ""
+"[Kennzeichen statt interner Fahrzeugnamen in der "
+"Übersicht](../elements/1061.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:266
+msgid ""
+"Gökhan Yılmaz bittet im September 2026, in der Übersicht des Fuhrparks "
+"(UC#1322) das Kennzeichen groß zu zeigen. Die internen Namen wie "
+"„Sprinter 12“ kennen neue Fahrer nicht. Das Konzept war da schon "
+"freigegeben. Der Aufwand liegt bei etwa einem Personentag."
+msgstr ""
+"In September 2026, Gökhan Yılmaz asks to show the licence plate in large "
+"type in the fleet overview (UC#1322). New drivers do not know the "
+"internal names like “Sprinter 12”. The concept was already approved by "
+"then. The effort is about one person-day."
+
+#: ../../source/concerns/index.md:268
+msgid ""
+"**Entscheidung:** angenommen von Petra Wendel am 14. September 2026 und "
+"vor dem Go-live umgesetzt. Die Übersicht zeigt das Kennzeichen zuerst und"
+" den internen Namen klein darunter."
+msgstr ""
+"**Decision:** accepted by Petra Wendel on 14 September 2026 and put into "
+"practice before go-live. The overview shows the licence plate first and "
+"the internal name small below it."
+
+#: ../../source/concerns/index.md:272
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1062\" data-t=\"23\" data-kd=\"2|2\""
+" data-st=\"0|0\" data-pr=\"3|2\"></span><span "
+"class=\"c-id\">CO#1062</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:273
+msgid "[Reservierung über Nacht für Frühtouren](../elements/1062.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:277
+msgid ""
+"Dennis Brandt (PE#1109) fährt oft die Tour um 5:30 Uhr. Er möchte am "
+"Vorabend ein Fahrzeug für den nächsten Morgen reservieren (UC#1321). "
+"Heute ist eine Reservierung nur am selben Tag möglich. Der Aufwand liegt "
+"nach erster Schätzung bei zwei Personentagen; Version v1 bekäme die "
+"Änderung nach dem Änderungsstopp (MS#1016)."
+msgstr ""
+"Dennis Brandt (PE#1109) often drives the 5:30 route. He wants to reserve "
+"a vehicle for the next morning the evening before (UC#1321). Today, a "
+"reservation is only possible on the same day. A first estimate puts the "
+"effort at two person-days; version v1 would get the change after the "
+"change freeze (MS#1016)."
+
+#: ../../source/concerns/index.md:279
+msgid "Petra Wendel entscheidet im Januar 2027."
+msgstr "Petra Wendel decides in January 2027."
+
+#: ../../source/concerns/index.md:283
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1059\" data-t=\"3\" data-kd=\"3|3\" "
+"data-st=\"0|0\" data-pr=\"3|2\"></span><span "
+"class=\"c-id\">CO#1059</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:284
+msgid ""
+"[Der ruhige Januar kann den Beta-Test von v2 "
+"vorziehen](../elements/1059.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:288
+msgid ""
+"Nach dem Weihnachtsgeschäft hat das Depot im Januar wenig Touren. Fahrer "
+"und Fuhrparkleitung hätten Zeit, die Monatsauswertung (UC#1327) früh zu "
+"testen. Dann könnte Version v2 schon im März live gehen."
+msgstr ""
+"After the Christmas season, the depot has few routes in January. Drivers "
+"and fleet management would have time to test the monthly evaluation "
+"(UC#1327) early. Then version v2 could go live as early as March."
+
+#: ../../source/concerns/index.md:290
+msgid ""
+"**Nutzen:** Clara Neumeier plant einen Slice der Auswertung so, dass er "
+"Mitte Januar auf der Testumgebung läuft. Petra Wendel lädt dafür sechs "
+"Fahrerinnen und Fahrer ein."
+msgstr ""
+"**Benefit:** Clara Neumeier plans a slice of the evaluation so that it "
+"runs on the test environment in mid-January. Petra Wendel invites six "
+"drivers for it."
+
+#: ../../source/concerns/index.md:291
+msgid "Opportunity"
+msgstr ""
+
+#: ../../source/concerns/index.md:294
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1058\" data-t=\"11\" data-kd=\"0|0\""
+" data-st=\"0|0\" data-pr=\"4|3\"></span><span "
+"class=\"c-id\">CO#1058</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:295
+msgid "[Gehören die Telematik-Boxen in Version v2?](../elements/1058.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:299
+msgid ""
+"Die Erkundung E1 prüft, ob Telematik-Boxen Tempoverstöße selbst erkennen."
+" Dann käme die Monatsauswertung (UC#1327) ohne Strafzettel aus. Soll v2 "
+"darauf warten?"
+msgstr ""
+"Exploration E1 checks whether telematics boxes detect speeding violations"
+" themselves. Then the monthly evaluation (UC#1327) would work without "
+"tickets. Should v2 wait for this?"
+
+#: ../../source/concerns/index.md:303
+msgid ""
+"\\- **A (empfohlen):** nein. v2 wertet die Strafzettel aus, E1 läuft "
+"daneben. Die Entscheidung über die Boxen fällt 2027 (MS#1019)."
+msgstr ""
+"\\- **A (recommended):** no. v2 evaluates the tickets, E1 runs alongside."
+" The decision on the boxes is made in 2027 (MS#1019)."
+
+#: ../../source/concerns/index.md:304
+msgid "**B:** ja. v2 kommt erst mit den Boxen, frühestens im Herbst 2027."
+msgstr "**B:** yes. v2 only comes with the boxes, in autumn 2027 at the earliest."
+
+#: ../../source/concerns/index.md:306
+msgid "**Vorläufige Annahme:** Option A. Version v2 plant ohne Telematik."
+msgstr "**Provisional assumption:** Option A. Version v2 plans without telematics."
+
+#: ../../source/concerns/index.md:309 ../../source/concerns/index.md:322
+#: ../../source/concerns/index.md:333 ../../source/concerns/index.md:348
+#: ../../source/concerns/index.md:367 ../../source/concerns/index.md:380
+#: ../../source/concerns/index.md:393 ../../source/concerns/index.md:406
+#: ../../source/concerns/index.md:419 ../../source/concerns/index.md:430
+msgid "4"
+msgstr ""
+
+#: ../../source/concerns/index.md:310
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1051\" data-t=\"6\" data-kd=\"1|1\" "
+"data-st=\"1|1\" data-pr=\"4|3\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1051</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:311
+msgid ""
+"[Die Prüfung in den App-Stores kann den Go-live "
+"verzögern](../elements/1051.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:315
+msgid ""
+"Apple und Google prüfen jede neue App, bevor sie in den Stores erscheint "
+"(ARC5#1650). Eine erste Prüfung kann Tage dauern, und eine Ablehnung "
+"verlangt eine neue Einreichung. Der Go-live könnte so um eine Woche oder "
+"mehr rutschen."
+msgstr ""
+"Apple and Google check every new app before it appears in the stores "
+"(ARC5#1650). A first check can take days, and a rejection requires a new "
+"submission. This could delay the go-live by a week or more."
+
+#: ../../source/concerns/index.md:317
+msgid ""
+"**Behandlung:** akzeptieren, mit einer Vorkehrung. Felix Rademacher "
+"reicht jede Version zwei Wochen vor dem Go-live ein. Die App ist für "
+"interne Mitarbeiter gedacht und braucht keine öffentliche Werbung."
+msgstr ""
+"**Treatment:** accept, with one precaution. Felix Rademacher submits "
+"every version two weeks before go-live. The app is meant for internal "
+"employees and needs no public advertising."
+
+#: ../../source/concerns/index.md:319
+msgid ""
+"**Entscheidung:** Petra Wendel und Clara Neumeier akzeptieren das Risiko "
+"am 19. März 2026 (EV#1026). Der Vorlauf von zwei Wochen gilt auch für "
+"Version v2. Für v1 kam die Freigabe beider Stores nach vier Tagen."
+msgstr ""
+"**Decision:** Petra Wendel and Clara Neumeier accept the risk on 19 March"
+" 2026 (EV#1026). The two-week lead time also applies to version v2. For "
+"v1, both stores approved the app after four days."
+
+#: ../../source/concerns/index.md:321 ../../source/concerns/index.md:347
+#: ../../source/concerns/index.md:429 ../../source/concerns/index.md:455
+msgid ""
+"<span class=\"c-st\" title=\"accepted\"><span class=\"status acc\"><span "
+"class=\"proreq-visually-hidden\">accepted</span></span></span><span "
+"class=\"c-sw\">accepted</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"accepted\"><span class=\"status acc\"><span "
+"class=\"proreq-visually-hidden\">accepted</span></span></span><span "
+"class=\"c-sw\">accepted</span>"
+
+#: ../../source/concerns/index.md:323
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1053\" data-t=\"1\" data-kd=\"1|1\" "
+"data-st=\"0|0\" data-pr=\"4|3\"></span><span "
+"class=\"c-id\">CO#1053</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:324
+msgid "[Das Budget reicht womöglich nicht für Version v2](../elements/1053.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:328
+msgid ""
+"Das Budget des Kurierdienstes für 2027 ist noch nicht beschlossen. Fällt "
+"es knapper aus, könnte die Monatsauswertung (UC#1327) nur zum Teil in "
+"Version v2 kommen. Beträge stehen bewusst nicht im Konzept; sie stehen im"
+" Angebot."
+msgstr ""
+"The courier service's budget for 2027 is not decided yet. If it is "
+"tighter, the monthly evaluation (UC#1327) might only partly come in "
+"version v2. Amounts are left out of the concept on purpose; they are in "
+"the offer."
+
+#: ../../source/concerns/index.md:330
+msgid ""
+"**Behandlung:** mindern. Clara Neumeier schneidet v2 so, dass die Sicht "
+"auf eigene Verstöße (UC#1328) auch allein nützt. Heiko Bleifuß sagt bis "
+"Ende Januar 2027, welcher Rahmen gilt."
+msgstr ""
+"**Treatment:** reduce. Clara Neumeier cuts v2 so that the view of one's "
+"own violations (UC#1328) is useful on its own too. Heiko Bleifuß says by "
+"the end of January 2027 which framework applies."
+
+#: ../../source/concerns/index.md:334
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1701\" data-t=\"10\" data-kd=\"1|1\""
+" data-st=\"1|1\" data-pr=\"4|3\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1701</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:335
+msgid ""
+"[Fotos von Bescheiden verlassen kurz das "
+"Rechenzentrum](../elements/1701.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:339
+msgid ""
+"Für die Texterkennung geht das Foto eines Bescheids an einen Dienst in "
+"der EU (CX#1604). Ein Bescheid nennt Name, Anschrift und Verstoß einer "
+"Person. Ein Fehler beim Anbieter könnte diese Daten offenlegen."
+msgstr ""
+"For text recognition, the photo of a notice goes to a service in the EU "
+"(CX#1604). A notice names a person's name, address and violation. A "
+"mistake at the provider could disclose this data."
+
+#: ../../source/concerns/index.md:341
+msgid ""
+"**Wenn nichts geschieht:** Eine Datenpanne müsste der Kurierdienst nach "
+"Art. 33 DSGVO in 72 Stunden melden; das Vertrauen der Fahrerinnen und "
+"Fahrer litte."
+msgstr ""
+"**If nothing happens:** The courier service would have to report a data "
+"breach within 72 hours under Art. 33 GDPR; the drivers' trust would "
+"suffer."
+
+#: ../../source/concerns/index.md:343
+msgid ""
+"**Maßnahmen:** Vertrag zur Auftragsverarbeitung mit Speicherung null; "
+"Übertragung nur verschlüsselt; die App entfernt EXIF-Daten (ARC8#1662); "
+"der Dienst sieht weder Buchung noch Namen aus der App."
+msgstr ""
+"**Measures:** data processing agreement with zero storage; encrypted "
+"transfer only; the app removes EXIF data (ARC8#1662); the service sees "
+"neither the booking nor names from the app."
+
+#: ../../source/concerns/index.md:345
+msgid ""
+"**Entscheidung:** Heiko Bleifuß (PE#1105) trägt als Geschäftsführer das "
+"Risiko. Er hat es am 26. März 2026 auf Empfehlung der "
+"Datenschutzbeauftragten mit diesen Maßnahmen akzeptiert (EV#1027)."
+msgstr ""
+"**Decision:** Heiko Bleifuß (PE#1105) carries the risk as managing "
+"director. He accepted it on 26 March 2026 with these measures, on the "
+"advice of the data protection officer (EV#1027)."
+
+#: ../../source/concerns/index.md:349
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1702\" data-t=\"7\" data-kd=\"1|1\" "
+"data-st=\"0|0\" data-pr=\"4|3\"></span><span "
+"class=\"c-id\">CO#1702</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:350
+msgid ""
+"[Ein verlorenes Smartphone zeigt Buchungen und "
+"Strafzettel](../elements/1702.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:354
+msgid ""
+"Die App hält die eigenen Buchungen auch ohne Netz (RQ#1633). Die "
+"Fuhrparkleitung hat zudem Strafzettel mit Namen und Anschrift auf dem "
+"Gerät. Wer ein entsperrtes Firmen-Smartphone findet, sieht diese Daten."
+msgstr ""
+"The app keeps the driver's own bookings even without a network (RQ#1633)."
+" Fleet management also has tickets with names and addresses on the "
+"device. Anyone who finds an unlocked company smartphone sees this data."
+
+#: ../../source/concerns/index.md:356
+msgid ""
+"**Wenn nichts geschieht:** Personendaten von Beschäftigten werden "
+"offengelegt; der Kurierdienst müsste das nach Art. 33 DSGVO melden."
+msgstr ""
+"**If nothing happens:** Personal data of employees is disclosed; the "
+"courier service would have to report this under Art. 33 GDPR."
+
+#: ../../source/concerns/index.md:358
+msgid "**Vorgeschlagene Maßnahmen:**"
+msgstr "**Proposed measures:**"
+
+#: ../../source/concerns/index.md:360
+msgid ""
+"\\- Die App öffnet Strafzettel nur nach erneuter Entsperrung mit "
+"Fingerabdruck oder Gesicht."
+msgstr ""
+"\\- The app opens tickets only after a new unlock with fingerprint or "
+"face."
+
+#: ../../source/concerns/index.md:361
+msgid ""
+"Die IT sperrt ein gemeldetes Gerät aus der Ferne über die "
+"Geräteverwaltung."
+msgstr "IT locks a reported device remotely through device management."
+
+#: ../../source/concerns/index.md:362
+msgid "Die Sitzung endet nach 14 Stunden (RQ#1637)."
+msgstr "The session ends after 14 hours (RQ#1637)."
+
+#: ../../source/concerns/index.md:364
+msgid ""
+"Das Risiko gehört dem Kurierdienst; Petra Wendel (PE#1106) entscheidet "
+"über die Maßnahmen."
+msgstr ""
+"The risk belongs to the courier service; Petra Wendel (PE#1106) decides "
+"on the measures."
+
+#: ../../source/concerns/index.md:368
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1703\" data-t=\"20\" data-kd=\"1|1\""
+" data-st=\"0|0\" data-pr=\"4|3\"></span><span "
+"class=\"c-id\">CO#1703</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:369
+msgid "[Pseudonyme lassen sich in kleinen Gruppen erraten](../elements/1703.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:373
+msgid ""
+"Die Monatsauswertung zeigt jeder Fahrerin und jedem Fahrer den anonymen "
+"Teamwert (ARC9#1683). Die acht Fahrzeuge mit Elektroantrieb fahren oft "
+"dieselben vier Personen. Wer dort den Teamwert und die eigenen Verstöße "
+"kennt, kann auf die Verstöße der anderen schließen."
+msgstr ""
+"The monthly evaluation shows every driver the anonymous team value "
+"(ARC9#1683). The eight electric vehicles are often driven by the same "
+"four people. Whoever knows the team value there and their own violations "
+"can work out the violations of the others."
+
+#: ../../source/concerns/index.md:375
+msgid ""
+"**Wenn nichts geschieht:** Die Auswertung verletzt die "
+"Betriebsvereinbarung (RQ#1612). Der Betriebsrat könnte die "
+"Monatsauswertung stoppen."
+msgstr ""
+"**If nothing happens:** The evaluation breaks the works agreement "
+"(RQ#1612). The works council could stop the monthly evaluation."
+
+#: ../../source/concerns/index.md:377
+msgid ""
+"**Vorgeschlagene Maßnahme:** Ein Teamwert erscheint nur für Gruppen mit "
+"mindestens fünf Personen; kleinere Gruppen zählen zum ganzen Fuhrpark. "
+"Aufwand etwa ein Tag. Uwe Kessler (PE#1110) und Dr. Miriam Sauer "
+"(PE#1112) sollen die Grenze vor v2 bestätigen."
+msgstr ""
+"**Proposed measure:** A team value only appears for groups of at least "
+"five people; smaller groups count towards the whole fleet. Effort about "
+"one day. Uwe Kessler (PE#1110) and Dr. Miriam Sauer (PE#1112) should "
+"confirm the limit before v2."
+
+#: ../../source/concerns/index.md:381
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1705\" data-t=\"18\" data-kd=\"1|1\""
+" data-st=\"0|0\" data-pr=\"4|3\"></span><span "
+"class=\"c-id\">CO#1705</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:382
+msgid ""
+"[Ohne Verzeichnisdienst meldet sich am Morgen niemand "
+"an](../elements/1705.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:386
+msgid ""
+"Die Anmeldung hängt am Verzeichnisdienst des Kurierdienstes (CX#1601). "
+"Fällt er zwischen 6 und 7 Uhr aus, kann sich niemand neu anmelden und "
+"buchen."
+msgstr ""
+"Sign-in depends on the courier service's directory service (CX#1601). If "
+"it fails between 6 and 7 am, nobody can sign in again and book."
+
+#: ../../source/concerns/index.md:388
+msgid ""
+"**Wenn nichts geschieht:** Die Touren starten zu spät, wie früher bei der"
+" Suche nach Schlüsseln."
+msgstr ""
+"**If nothing happens:** The routes start late, as they used to when "
+"people searched for keys."
+
+#: ../../source/concerns/index.md:390
+msgid ""
+"**Vorgeschlagene Maßnahmen:** Eine Sitzung hält 14 Stunden (RQ#1637), "
+"also meldet sich am Morgen nur an, wer am Vortag nicht gefahren ist. Für "
+"den Notfall vergibt die Disposition die Fahrzeuge wie früher am "
+"Schlüsselbrett und trägt die Buchungen danach nach. Die IT des "
+"Kurierdienstes überwacht den Verzeichnisdienst ab 5 Uhr."
+msgstr ""
+"**Proposed measures:** A session lasts 14 hours (RQ#1637), so in the "
+"morning only those who did not drive the day before need to log in. In an"
+" emergency, dispatch hands out the vehicles at the key board as before "
+"and enters the bookings afterwards. The courier service's IT monitors the"
+" directory service from 5 a.m."
+
+#: ../../source/concerns/index.md:394
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1706\" data-t=\"2\" data-kd=\"1|1\" "
+"data-st=\"4|4\" data-pr=\"4|3\"></span><span "
+"class=\"c-id\">CO#1706</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:395
+msgid ""
+"[Der Mock der Texterkennung verhält sich anders als der echte "
+"Dienst](../elements/1706.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:399
+msgid ""
+"Auf der Testumgebung ersetzt ein Mock den Texterkennungsdienst "
+"(ARC8#1668). Neue Formulare von Bußgeldstellen fallen dort nicht auf."
+msgstr ""
+"In the test environment, a mock replaces the text recognition service "
+"(ARC8#1668). New forms from fine offices go unnoticed there."
+
+#: ../../source/concerns/index.md:401
+msgid ""
+"**Eingetreten:** Im November 2026 las der echte Dienst die Tatzeit auf "
+"dem neuen Formular einer Bußgeldstelle als Datum der Ausstellung "
+"(EV#1034). Die Fuhrparkleitung hat drei Bescheide von Hand korrigiert."
+msgstr ""
+"**Occurred:** In November 2026, the real service read the time of the "
+"offence on a fine office's new form as the date of issue (EV#1034). Fleet"
+" management corrected three notices by hand."
+
+#: ../../source/concerns/index.md:403
+msgid ""
+"**Maßnahmen:** Jedes neue Formular kommt als erfundenes Muster in die "
+"Tests der Abnahmeumgebung, die den echten Dienst nutzt. Die App zeigt die"
+" erkannte Tatzeit groß an, damit die Fuhrparkleitung sie vor dem "
+"Speichern prüft."
+msgstr ""
+"**Measures:** Every new form goes as an invented sample into the tests of"
+" the acceptance environment, which uses the real service. The app shows "
+"the recognised time of the offence in large type, so that fleet "
+"management checks it before saving."
+
+#: ../../source/concerns/index.md:405
+msgid ""
+"<span class=\"c-st\" title=\"occurred\"><span class=\"status crit\"><span"
+" class=\"proreq-visually-hidden\">occurred</span></span></span><span "
+"class=\"c-sw\">occurred</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"occurred\"><span class=\"status crit\"><span"
+" class=\"proreq-visually-hidden\">occurred</span></span></span><span "
+"class=\"c-sw\">occurred</span>"
+
+#: ../../source/concerns/index.md:407
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1707\" data-t=\"22\" data-kd=\"1|1\""
+" data-st=\"0|0\" data-pr=\"4|3\"></span><span "
+"class=\"c-id\">CO#1707</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:408
+msgid "[Rechte in der Pipeline erlauben signierte Versionen](../elements/1707.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:412
+msgid ""
+"Die Pipeline des Kurierdienstes signiert App und Backend (ARC8#1665). Wer"
+" dort Rechte zum Pflegen des Projekts hat, kann eine Version mit fremdem "
+"Code signieren lassen."
+msgstr ""
+"The courier service's pipeline signs the app and the backend (ARC8#1665)."
+" Whoever has rights to maintain the project there can have a version with"
+" foreign code signed."
+
+#: ../../source/concerns/index.md:414
+msgid ""
+"**Wenn nichts geschieht:** Eine manipulierte App auf 52 Smartphones "
+"könnte Buchungen und Bescheide abgreifen."
+msgstr ""
+"**If nothing happens:** A manipulated app on 52 smartphones could steal "
+"bookings and notices."
+
+#: ../../source/concerns/index.md:416
+msgid ""
+"**Vorgeschlagene Maßnahmen:** Geschützter Zweig main mit Review durch "
+"eine zweite Person; nur zwei Personen mit Rechten zum Pflegen; der "
+"Signaturschlüssel liegt im Tresor der Pipeline und ist nur im Schritt "
+"„Signieren“ lesbar. Felix Rademacher (PE#1111) prüft die Rechte jedes "
+"Quartal."
+msgstr ""
+"**Proposed measures:** Protected branch main with a review by a second "
+"person; only two people with maintainer rights; the signing key lies in "
+"the pipeline's vault and can be read only in the step \"Sign\". Felix "
+"Rademacher (PE#1111) checks the rights every quarter."
+
+#: ../../source/concerns/index.md:420
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1882\" data-t=\"30\" data-kd=\"1|1\""
+" data-st=\"1|1\" data-pr=\"4|3\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1882</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:421
+msgid ""
+"[Witze über den Namen könnten als Spott über die Fahrer verstanden "
+"werden](../elements/1882.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:425
+msgid ""
+"Die Marke spielt mit dem Namen: ein Fuß mit Flügeln, „Schnell. Aber nicht"
+" zu schnell.“ Dieselbe App zeigt Tempoverstöße. Ein Witz an der falschen "
+"Stelle, z. B. neben den eigenen Verstößen, kann wie Spott wirken. Dann "
+"verliert die App das Vertrauen der Fahrerinnen und Fahrer, und der "
+"Betriebsrat fühlt sich bestätigt."
+msgstr ""
+
+#: ../../source/concerns/index.md:427
+msgid ""
+"**Entscheidung:** Wir tragen das Risiko. Der Humor gehört zur Marke und "
+"macht die App sympathisch. Die Markenregel „Witze nie auf Kosten einer "
+"Person“ (CS#1796) begrenzt ihn, und in den Ansichten zu Verstößen steht "
+"kein Wortspiel. Wir sehen es neu an, wenn sich jemand beschwert."
+msgstr ""
+"**Decision:** We carry the risk. The humour belongs to the brand and "
+"makes the app likeable. The brand rule “Never joke at a person's expense”"
+" (CS#1796) limits it, and the views on violations contain no puns. We "
+"look at it again if someone complains."
+
+#: ../../source/concerns/index.md:431
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1064\" data-t=\"4\" data-kd=\"1|1\" "
+"data-st=\"2|2\" data-pr=\"5|4\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1064</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:432
+msgid "[Die Konzeptphase kollidiert mit den Osterferien](../elements/1064.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:436
+msgid ""
+"In den Osterferien Ende März und Anfang April fehlen in Bayern viele "
+"Eltern im Depot. Workshops könnten ausfallen, und die Konzeptfreigabe im "
+"Mai (MS#1011) geriete in Gefahr."
+msgstr ""
+"During the Easter holidays at the end of March and the start of April, "
+"many parents in Bavaria are away from the depot. Workshops could be "
+"cancelled, and the concept approval in May (MS#1011) would be at risk."
+
+#: ../../source/concerns/index.md:438
+msgid ""
+"**Entscheidung:** kein Risiko für dieses Projekt. Alle Workshops lagen "
+"schon vor den Ferien oder danach, und Petra Wendel hatte ihre Vertretung "
+"im Termin. Clara Neumeier hat das Risiko am 12. März 2026 verworfen."
+msgstr ""
+"**Decision:** no risk for this project. All workshops took place before "
+"or after the holidays, and Petra Wendel had her deputy in the meeting. "
+"Clara Neumeier rejected the risk on 12 March 2026."
+
+#: ../../source/concerns/index.md:441 ../../source/concerns/index.md:456
+msgid "5"
+msgstr ""
+
+#: ../../source/concerns/index.md:442
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1700\" data-t=\"14\" data-kd=\"1|1\""
+" data-st=\"1|1\" data-pr=\"5|4\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1700</span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:443
+msgid ""
+"[Konflikte nach Rückgaben ohne Netz löst nur eine einfache "
+"Regel](../elements/1700.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:447
+msgid ""
+"Der Buchungsdienst übernimmt Aktionen aus der Warteschlange einer App in "
+"der Reihenfolge ihres Eintreffens. Kommt eine Rückgabe erst nach der "
+"nächsten Buchung desselben Fahrzeugs an, zeigt die Übersicht kurz einen "
+"falschen Stand. Die Ermittlung des Fahrers zur Tatzeit kann dann eine "
+"falsche Zeit nutzen."
+msgstr ""
+"The booking service takes over actions from an app's queue in the order "
+"they arrive. If a return arrives only after the next booking of the same "
+"vehicle, the overview briefly shows a wrong state. Finding the driver at "
+"the time of the offence may then use a wrong time."
+
+#: ../../source/concerns/index.md:449
+msgid ""
+"**Wenn nichts geschieht:** Etwa zweimal im Monat muss die Disposition "
+"einen Stand von Hand korrigieren. Bei einem Strafzettel in dieser Zeit "
+"prüft die Fuhrparkleitung den Fahrer von Hand."
+msgstr ""
+"**If nothing happens:** About twice a month, dispatch must correct a "
+"status by hand. If a ticket arrives for this time, fleet management "
+"checks the driver by hand."
+
+#: ../../source/concerns/index.md:451
+msgid ""
+"**Maßnahme:** In v2 bekommt jede Aktion die Uhrzeit des Geräts, und der "
+"Buchungsdienst sortiert danach. Aufwand etwa drei Tage."
+msgstr ""
+"**Measure:** In v2, every action gets the time of the device, and the "
+"booking service sorts by it. Effort about three days."
+
+#: ../../source/concerns/index.md:453
+msgid ""
+"**Entscheidung:** Jonas Ebert (PE#1102) und Petra Wendel (PE#1106) nehmen"
+" die Schuld für v1 bewusst in Kauf. Der Fall ist selten, und der Go-live "
+"am 5. Oktober 2026 war wichtiger. Die Maßnahme ist für v2 geplant."
+msgstr ""
+"**Decision:** Jonas Ebert (PE#1102) and Petra Wendel (PE#1106) knowingly "
+"accept the debt for v1. The case is rare, and the go-live on 5 October "
+"2026 was more important. The measure is planned for v2."
+
+#: ../../source/concerns/index.md:459
+msgid "[Risikomatrix](../project-management/risk-matrix.md)"
+msgstr ""
+

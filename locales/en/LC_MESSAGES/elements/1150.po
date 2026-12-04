@@ -1,0 +1,125 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1150.md:3
+msgid "PE#1150 Die Pünktlichstarter"
+msgstr ""
+
+#: ../../source/elements/1150.md:8
+msgid "Psychologische Positionierung"
+msgstr ""
+
+#: ../../source/elements/1150.md:11
+msgid ""
+"Mit der Fuhrpark-App sehe ich morgens sofort, welcher Wagen frei ist. Ich"
+" buche ihn auf dem Weg ins Depot und bin als Erste vom Hof."
+msgstr ""
+"With the Fleet App, I see right away in the morning which van is free. I "
+"book it on my way to the depot and am the first one off the yard."
+
+#: ../../../../../elements/1000-1999/1150.md:15
+msgid ""
+"Fahrerinnen und Fahrer, die knapp vor dem Start der Tour ins Depot "
+"kommen, und Disponenten, die ihre Touren pünktlich vom Hof haben wollen. "
+"Sie haben wenig Geduld für neue Werkzeuge und probieren eine App genau "
+"einmal aus. Hilft sie beim ersten Mal, bleiben sie dabei."
+msgstr ""
+"Drivers who arrive at the depot shortly before their route starts, and "
+"dispatchers who want their routes off the yard on time. They have little "
+"patience for new tools and try an app exactly once. If it helps the first"
+" time, they stick with it."
+
+#: ../../../../../elements/1000-1999/1150.md:17
+msgid ""
+"Ihr Kernmotiv: Sie wollen pünktlich zur Tour, ohne Schlüssel zu suchen "
+"(CS#1140). Gegen das Schlüsselbrett gewinnt die App nur, wenn sie "
+"schneller ist."
+msgstr ""
+
+#: ../../source/elements/1150.md:14
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1150.md:22
+msgid "Positionierungsstrategie"
+msgstr ""
+
+#: ../../source/elements/1150.md:23
+msgid "Performancevorteil"
+msgstr ""
+
+#: ../../source/elements/1150.md:24
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source/elements/1150.md:25
+msgid "Kaufentscheidungsphase"
+msgstr ""
+
+#: ../../source/elements/1150.md:28
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1150.md:32
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1150.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1150.md:47
+msgid "Kernmotiv"
+msgstr ""
+
+#: ../../source/elements/1150.md:48
+msgid ""
+"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup class=\"proreq-"
+"id\">CS#1140</sup>](1140.md)"
+msgstr ""
+"[Wants to be on time for the route without looking for keys<sup class"
+"=\"proreq-id\">CS#1140</sup>](1140.md)"
+
+#: ../../source/elements/1150.md:49
+msgid "stammt aus"
+msgstr ""
+
+#: ../../source/elements/1150.md:50
+msgid ""
+"[Kurierfahrerinnen und Kurierfahrer<sup class=\"proreq-"
+"id\">PE#1120</sup>](1120.md)"
+msgstr ""
+
+#: ../../source/elements/1150.md:51
+msgid "[Disposition<sup class=\"proreq-id\">PE#1121</sup>](1121.md)"
+msgstr ""
+
+#: ../../source/elements/1150.md:52
+msgid "Ziel von"
+msgstr ""
+
+#: ../../source/elements/1150.md:53
+msgid ""
+"[Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett<sup"
+" class=\"proreq-id\">CS#1160</sup>](1160.md)"
+msgstr ""
+

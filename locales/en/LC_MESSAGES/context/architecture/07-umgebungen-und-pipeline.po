@@ -1,0 +1,340 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:6
+msgid "Umgebungen und Pipeline"
+msgstr "Environments and pipeline"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:8
+msgid ""
+"Die Fuhrpark-App läuft an zwei Orten: auf den Firmen-Smartphones und im "
+"Rechenzentrum des Kurierdienstes in Nürnberg. Gebaut und ausgeliefert "
+"wird nur über die GitLab-Pipeline des Kurierdienstes (RQ#1615). Die Seite"
+" zeigt, welcher Baustein wo läuft, welche Umgebungen es gibt und wie eine"
+" Version dorthin kommt."
+msgstr ""
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:10
+msgid "Wo die Bausteine laufen"
+msgstr "Where the building blocks run"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "Baustein"
+msgstr "Building block"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "Ort"
+msgstr "Place"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "Grund"
+msgstr "Reason"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "Fuhrpark-App (ARC5#1650)"
+msgstr "Fleet App (ARC5#1650)"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "Firmen-Smartphones mit iOS ab 17 und Android ab 12"
+msgstr "Company smartphones with iOS 17 or later and Android 12 or later"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "Vorgabe der Geräte (RQ#1613, RQ#1614)"
+msgstr "Device requirements (RQ#1613, RQ#1614)"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "Backend (ARC5#1651) mit allen Diensten"
+msgstr "Backend (ARC5#1651) with all services"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid ""
+"je ein Container auf der Container-Plattform des Kurierdienstes, zwei "
+"Server"
+msgstr ""
+"one container each on the courier service's container platform, two "
+"servers"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid ""
+"Speicherort (RQ#1610); zwei Server, damit ein Ausfall keinen Stillstand "
+"bringt"
+msgstr ""
+"Storage location (RQ#1610); two servers, so that a failure does not bring"
+" a standstill"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "Datenbank"
+msgstr "Database"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid ""
+"relationale Datenbank auf der Plattform, mit stündlicher Sicherung des "
+"Protokolls"
+msgstr "relational database on the platform, with an hourly backup of the log"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "höchstens eine Stunde Datenverlust (RQ#1641)"
+msgstr "at most one hour of data loss (RQ#1641)"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "Fotos der Strafzettel"
+msgstr "Photos of the tickets"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "verschlüsselte Dateiablage auf der Plattform"
+msgstr "encrypted file storage on the platform"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:12
+msgid "Verschlüsselung (RQ#1638)"
+msgstr "Encryption (RQ#1638)"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:19
+msgid ""
+"Die App erreicht das Backend aus dem Mobilnetz. Deshalb nimmt ein Proxy "
+"in der DMZ des Kurierdienstes nur HTTPS auf Port 443 an und leitet es an "
+"das Backend weiter. Die Kanäle zu den Nachbarsystemen stehen im "
+"technischen Kontext."
+msgstr ""
+"The app reaches the backend from the mobile network. That is why a proxy "
+"in the courier service's DMZ only accepts HTTPS on port 443 and forwards "
+"it to the backend. The channels to the neighbouring systems are in the "
+"technical context."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:21
+msgid ""
+"Die App kommt über die Verteilung der beiden App-Stores für Firmen auf "
+"die Geräte. Sie ist nur für Geräte des Kurierdienstes sichtbar, und die "
+"Geräteverwaltung der IT installiert sie."
+msgstr ""
+"The app reaches the devices through the business distribution of the two "
+"app stores. It is visible only to devices of the courier service, and "
+"IT's device management installs it."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:23
+msgid "Umgebungen"
+msgstr "Environments"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Zweck"
+msgstr "Purpose"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Nachbarsysteme"
+msgstr "Neighbouring systems"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Daten"
+msgstr "Data"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Entwicklung"
+msgstr ""
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Arbeit am eigenen Rechner"
+msgstr "Work on your own computer"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Mocks (ARC8#1668)"
+msgstr "Mocks (ARC8#1668)"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "erfundene Daten (ARC8#1667)"
+msgstr "invented data (ARC8#1667)"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Test"
+msgstr "Test"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "automatische Tests nach jedem Merge"
+msgstr "automatic tests after every merge"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Mocks"
+msgstr "Mocks"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid ""
+"erfundene Daten; echte Bescheide nur nach der Arbeitsvereinbarung zu "
+"Fahrerdaten (WA#1047)"
+msgstr ""
+"invented data; real notices only under the working agreement on driver "
+"data (WA#1047)"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Abnahme"
+msgstr "Acceptance"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Abnahme durch die Fuhrparkleitung, Lasttests"
+msgstr "Acceptance by fleet management, load tests"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "echter Texterkennungsdienst, Testmandant des Firmenkontos"
+msgstr "real text recognition service, test tenant of the company account"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "erfundene Daten"
+msgstr "invented data"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Produktion"
+msgstr "Production"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "Betrieb"
+msgstr "Operation"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "alle echten Dienste"
+msgstr "all real services"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
+msgid "echte Daten"
+msgstr "real data"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:32
+msgid ""
+"Test und Abnahme liegen auf derselben Plattform wie die Produktion, aber "
+"in eigenen Bereichen. Der wichtigste Unterschied: Die Testumgebung kennt "
+"die echte Texterkennung nicht. Dieses Risiko ist im November 2026 "
+"eingetreten (CO#1706); seitdem laufen Muster neuer Formulare auf der "
+"Abnahmeumgebung."
+msgstr ""
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:34
+msgid "Der Weg einer Version"
+msgstr "The path of a version"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:36
+msgid ""
+"Der Code liegt im Repository der Fuhrpark-App und wird in das GitLab des "
+"Kurierdienstes gespiegelt. Dort startet jeder Merge nach main die "
+"Pipeline (ARC8#1664):"
+msgstr ""
+"The code is in the Fleet App's repository and is mirrored to the courier "
+"service's GitLab. There, every merge to main starts the pipeline "
+"(ARC8#1664):"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:38
+msgid "**Bauen.** Die Pipeline baut App und Backend aus dem gespiegelten Stand."
+msgstr ""
+"**Build.** The pipeline builds the app and the backend from the mirrored "
+"code."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:39
+msgid "**Testen.** Unit- und Integrationstests laufen gegen die Mocks."
+msgstr "**Test.** Unit and integration tests run against the mocks."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:40
+msgid ""
+"**Sicherheit prüfen.** Eine statische Analyse (SAST) und eine Prüfung der"
+" Abhängigkeiten laufen; ein Fund der Stufe „hoch“ stoppt die Pipeline."
+msgstr ""
+"**Check security.** A static analysis (SAST) and a check of the "
+"dependencies run; a finding of level “high” stops the pipeline."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:41
+msgid ""
+"**Signieren.** Die Pipeline signiert App und Container; nur sie hat den "
+"Schlüssel (ARC8#1665)."
+msgstr ""
+"**Sign.** The pipeline signs the app and the containers; only the "
+"pipeline has the key (ARC8#1665)."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:42
+msgid ""
+"**Test ausrollen.** Jeder grüne Stand geht automatisch auf die "
+"Testumgebung."
+msgstr ""
+"**Roll out to test.** Every green build goes to the test environment "
+"automatically."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:43
+msgid ""
+"**Abnahme ausrollen.** Ein Tag mit einer Versionsnummer bringt den Stand "
+"auf die Abnahmeumgebung."
+msgstr ""
+"**Roll out for acceptance.** A tag with a version number puts the build "
+"on the acceptance environment."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:44
+msgid ""
+"**Produktion freigeben.** Die IT des Kurierdienstes gibt eine abgenommene"
+" Version frei. Dann rollt die Pipeline das Backend aus und lädt die App "
+"in die App-Stores."
+msgstr ""
+"**Release to production.** The courier service's IT releases an accepted "
+"version. Then the pipeline deploys the backend and uploads the app to the"
+" app stores."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:46
+msgid ""
+"Funktionen von v2 liegen bis zur Abnahme hinter Feature-Flags "
+"(ARC8#1666). So kann jede Version von v1 jederzeit ausgeliefert werden."
+msgstr ""
+"Functions of v2 stay behind feature flags until acceptance (ARC8#1666). "
+"This way, every version of v1 can be delivered at any time."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:48
+msgid "Für den Betrieb"
+msgstr "For operation"
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:50
+msgid ""
+"Die Datenbank wird jede Nacht vollständig und jede Stunde über ihr "
+"Protokoll gesichert."
+msgstr ""
+"The database is backed up in full every night and every hour through its "
+"log."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:51
+msgid ""
+"Die IT des Kurierdienstes überwacht Backend und Proxy ab 5 Uhr; die "
+"Zahlen dazu stehen in den Qualitätsanforderungen, z. B. zur Verfügbarkeit"
+" (RQ#1632)."
+msgstr ""
+"The courier service's IT monitors the backend and the proxy from 5 a.m.; "
+"the figures are in the quality requirements, e.g. on availability "
+"(RQ#1632)."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:52
+msgid ""
+"Das Zertifikat für die Verteilung der iOS-App läuft jedes Jahr ab. Die "
+"Pipeline warnt 30 Tage vorher."
+msgstr ""
+"The certificate for distributing the iOS app expires every year. The "
+"pipeline warns 30 days before."
+
+#: ../../source/context/architecture/07-umgebungen-und-pipeline.md:53
+msgid ""
+"Zugangsdaten liegen im Tresor der Pipeline, nie im Repository oder in "
+"diesem Buch."
+msgstr ""
+"Credentials are in the pipeline's vault, never in the repository or in "
+"this book."
+

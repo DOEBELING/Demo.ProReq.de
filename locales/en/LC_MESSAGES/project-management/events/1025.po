@@ -1,0 +1,99 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/events/1025.md:3
+msgid "EV#1025 Gespräch mit dem Betriebsrat zum Ranking"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1025.md:11
+msgid "**Agenda**"
+msgstr "**Agenda**"
+
+#: ../../../../../elements/1000-1999/1025.md:13
+msgid "Was speichert die App über Fahrten und Verstöße?"
+msgstr "What does the app store about trips and violations?"
+
+#: ../../../../../elements/1000-1999/1025.md:14
+msgid "Die Rangliste „Bleifuß des Monats“"
+msgstr "The ranking “Lead Foot of the Month”"
+
+#: ../../../../../elements/1000-1999/1025.md:15
+msgid "Mitbestimmung und Betriebsvereinbarung"
+msgstr "Co-determination and works agreement"
+
+#: ../../../../../elements/1000-1999/1025.md:17
+msgid "**Ergebnis**"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1025.md:19
+msgid ""
+"Uwe Kessler (PE#1110) verweist auf § 87 Abs. 1 Nr. 6 BetrVG: Eine "
+"technische Einrichtung, die Verhalten überwacht, braucht die Zustimmung "
+"des Betriebsrats."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1025.md:20
+msgid ""
+"Eine öffentliche Rangliste mit Namen lehnt der Betriebsrat ab. Zitat: "
+"„Ein Pranger mit App-Icon bleibt ein Pranger.“"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1025.md:21
+msgid ""
+"Gegen eigene Werte für jede Fahrerin hat der Betriebsrat nichts. Er "
+"verlangt eine Betriebsvereinbarung und eine Datenschutz-"
+"Folgenabschätzung."
+msgstr ""
+"The works council has nothing against each driver seeing their own "
+"figures. It demands a works agreement and a data protection impact "
+"assessment."
+
+#: ../../../../../elements/1000-1999/1025.md:22
+msgid ""
+"Der Wunsch der Geschäftsführung bleibt als Änderungsantrag offen "
+"(CO#1060). Eine zweite Runde mit der Geschäftsführung folgt (EV#1028)."
+msgstr ""
+"The management's wish stays open as a change request (CO#1060). A second "
+"round with the management follows (EV#1028)."
+
+#: ../../source/project-management/events/1025.md:12
+msgid "Ergebnisse"
+msgstr ""
+
+#: ../../source/project-management/events/1025.md:16
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/events/1025.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/project-management/events/1025.md:31
+msgid "followed up by"
+msgstr ""
+
+#: ../../source/project-management/events/1025.md:32
+msgid ""
+"[Einigung mit Betriebsrat und Geschäftsführung<sup class=\"proreq-"
+"id\">EV#1028</sup>](1028.md)"
+msgstr ""
+

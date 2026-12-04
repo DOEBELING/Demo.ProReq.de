@@ -1,0 +1,196 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1523.md:3
+msgid "TC#1523 Eigene Verstöße und Teamwert"
+msgstr ""
+
+#: ../../source/elements/1523.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/1523.md:11
+msgid ""
+"Wie in der Monatsauswertung: „fahrer-02“ hat 4 Verstöße im März 2027, der"
+" Teamwert ist 0,6."
+msgstr ""
+
+#: ../../source/elements/1523.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/1523.md:16
+msgid ""
+"Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst "
+"(ARC8#1668), nur erfundene Testdaten (ARC8#1667)."
+msgstr ""
+"Test environment with mocks for text recognition, company account and "
+"push service (ARC8#1668), only invented test data (ARC8#1667)."
+
+#: ../../source/elements/1523.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/1523.md:21
+msgid "Testkonto „fahrer-02“."
+msgstr "Test account “fahrer-02”."
+
+#: ../../source/elements/1523.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/1523.md:26
+msgid ""
+"Der Fahrer sieht seine 4 Verstöße mit Tatzeit, Tatort und Betrag und den "
+"Teamwert 0,6, aber keinen fremden Verstoß."
+msgstr ""
+"The driver sees his 4 violations with time of the offence, place of the "
+"offence and amount, and the team value 0.6, but no violation of anyone "
+"else."
+
+#: ../../../../../elements/1000-1999/1523.md:16
+msgid "Der Fahrer öffnet seine Verstöße."
+msgstr "The driver opens his violations."
+
+#: ../../../../../elements/1000-1999/1523.md:17
+msgid "Der Fahrer wählt März 2027."
+msgstr "The driver chooses March 2027."
+
+#: ../../source/elements/1523.md:29
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1523.md:43
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1523.md:44
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;ohne"
+" Kapitel&quot;,1]],&quot;q&quot;:1,&quot;a&quot;:[&quot;Reihenfolge des "
+"Buchs&quot;,&quot;Reihenfolge des Buchs "
+"umgekehrt&quot;]}\"></span>Anforderung"
+msgstr ""
+
+#: ../../source/elements/1523.md:45
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot"
+";pre-"
+"approved&quot;,1]],&quot;r&quot;:&quot;blockiert&quot;,&quot;p&quot;:&quot"
+";proreq-list-tip-s&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-s\">Status</button>"
+msgstr ""
+
+#: ../../source/elements/1523.md:46
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;im&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;not"
+" implemented&quot;,1]],&quot;p&quot;:&quot;proreq-list-"
+"tip-u&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-u\">Umsetzung</button>"
+msgstr ""
+
+#: ../../source/elements/1523.md:47
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pl&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;v2&quot;,1]],&quot;t&quot;:&quot;Spätere"
+" Versionen ans Ende&quot;,&quot;p&quot;:&quot;proreq-list-"
+"tip-g&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-g\">Planung</button>"
+msgstr ""
+
+#: ../../source/elements/1523.md:48
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1465\" data-t=\"1.07374e+09|0\" "
+"data-st=\"3|0\" data-im=\"0|0\" data-pl=\"1|0\"></span><span "
+"class=\"c-id\">RQ#1465</span>"
+msgstr ""
+
+#: ../../source/elements/1523.md:49
+msgid ""
+"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Fahrerin"
+" und Fahrer im Monat ohne Namen zeigen."
+msgstr ""
+"The Fleet App shall show the team value as the number of speeding "
+"violations per driver per month, without names."
+
+#: ../../source/elements/1523.md:50 ../../source/elements/1523.md:55
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\"><span class=\"status\"><span "
+"class=\"proreq-visually-hidden\">pre-approved</span></span></span>"
+msgstr ""
+
+#: ../../source/elements/1523.md:51 ../../source/elements/1523.md:56
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/1523.md:52 ../../source/elements/1523.md:57
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v2\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
+"at the latest</span></span>"
+
+#: ../../source/elements/1523.md:53
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1467\" data-t=\"1.07374e+09|0\" "
+"data-st=\"3|0\" data-im=\"0|0\" data-pl=\"1|0\"></span><span "
+"class=\"c-id\">RQ#1467</span>"
+msgstr ""
+
+#: ../../source/elements/1523.md:54
+msgid ""
+"Die Fahrerin oder der Fahrer muss die eigenen Tempoverstöße mit Tatzeit, "
+"Tatort und Betrag sehen können."
+msgstr ""
+"The driver shall be able to see their own speeding violations with time "
+"of the offence, place of the offence and amount."
+

@@ -1,0 +1,72 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1255.md:3
+msgid "CX#1255 Bußgeldbescheid"
+msgstr ""
+
+#: ../../source/elements/1255.md:8
+msgid ""
+"Bescheid der Bußgeldstelle, der eine Geldbuße und manchmal Punkte oder "
+"ein Fahrverbot gegen eine Person festsetzt."
+msgstr ""
+"Notice from the fine office that sets a fine and sometimes points or a "
+"driving ban against a person."
+
+#: ../../../../../elements/1000-1999/1255.md:12
+msgid ""
+"Ein Bußgeldbescheid gehört zu genau einem Verstoß (CX#1253). Nach der "
+"Benennung geht er meist direkt an den Fahrer. Er ist **eingegangen**, "
+"sobald die Fuhrparkleitung oder der Fahrer ihn hat. Er ist **bezahlt**, "
+"wenn die Geldbuße überwiesen ist. Legt der Fahrer Einspruch ein, ist "
+"**Einspruch eingelegt**; das Weitere regelt der Fahrer selbst."
+msgstr ""
+"A penalty notice belongs to exactly one violation (CX#1253). After the "
+"driver is named, it usually goes directly to the driver. It is "
+"**received** as soon as fleet management or the driver has it. It is "
+"**paid** when the fine has been transferred. If the driver objects, it is"
+" **objection filed**; the driver handles the rest himself."
+
+#: ../../../../../elements/1000-1999/1255.md:14
+msgid ""
+"Ein Verwarnungsgeld bis 55 Euro ist kein Bußgeldbescheid. Es hat aber "
+"denselben Weg durch die Buchhaltung."
+msgstr ""
+"A warning fine of up to 55 euros is not a penalty notice. But it takes "
+"the same path through accounting."
+
+#: ../../source/elements/1255.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1255.md:19
+msgid "Zustände"
+msgstr ""
+
+#: ../../source/elements/1255.md:20
+msgid "eingegangen, bezahlt, Einspruch eingelegt"
+msgstr "received, paid, objection filed"
+
+#: ../../source/elements/1255.md:23
+msgid "Verknüpfungen"
+msgstr ""
+

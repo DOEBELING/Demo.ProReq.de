@@ -1,0 +1,112 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1140.md:3
+msgid "CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu suchen"
+msgstr "CS#1140 Wants to start the route on time without searching for keys"
+
+#: ../../../../../elements/1000-1999/1140.md:9
+msgid ""
+"Die Fahrerin will um sieben Uhr vom Hof, weil die erste Lieferung um halb"
+" acht beim Kunden sein muss. Jede Minute am Schlüsselbrett fehlt ihr auf "
+"der Tour. Die Warum-Kette endet beim pünktlichen Start."
+msgstr ""
+"The driver wants to leave the yard at seven, because the first delivery "
+"must reach the customer at half past seven. Every minute at the key board"
+" is missing from her route. The chain of whys ends with a punctual start."
+
+#: ../../source/elements/1140.md:10
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1140.md:14
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1140.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1140.md:29
+msgid "Motiv von"
+msgstr ""
+
+#: ../../source/elements/1140.md:30
+msgid ""
+"[Kurierfahrerinnen und Kurierfahrer<sup class=\"proreq-"
+"id\">PE#1120</sup>](1120.md)"
+msgstr ""
+
+#: ../../source/elements/1140.md:31
+msgid "[Disposition<sup class=\"proreq-id\">PE#1121</sup>](1121.md)"
+msgstr ""
+
+#: ../../source/elements/1140.md:32
+msgid "Kernmotiv von"
+msgstr ""
+
+#: ../../source/elements/1140.md:33
+msgid "[Die Pünktlichstarter<sup class=\"proreq-id\">PE#1150</sup>](1150.md)"
+msgstr ""
+
+#: ../../source/elements/1140.md:34
+msgid "begründet"
+msgstr ""
+
+#: ../../source/elements/1140.md:35
+msgid ""
+"[Freie Fahrzeuge sofort sehen<sup class=\"proreq-"
+"id\">RQ#1400</sup>](1400.md)"
+msgstr ""
+
+#: ../../source/elements/1140.md:36
+msgid ""
+"[Freies Fahrzeug für einen Zeitraum buchen<sup class=\"proreq-"
+"id\">RQ#1402</sup>](1402.md)"
+msgstr ""
+
+#: ../../source/elements/1140.md:37
+msgid ""
+"[Haken des Schlüssels zeigen<sup class=\"proreq-"
+"id\">RQ#1403</sup>](1403.md)"
+msgstr ""
+
+#: ../../source/elements/1140.md:38
+msgid "[Reservierung übernehmen<sup class=\"proreq-id\">RQ#1409</sup>](1409.md)"
+msgstr ""
+
+#: ../../source/elements/1140.md:39
+msgid ""
+"[Nächstes freies Fahrzeug nennen<sup class=\"proreq-"
+"id\">RQ#1410</sup>](1410.md)"
+msgstr ""
+
+#: ../../source/elements/1140.md:40
+msgid "[Reservierung melden<sup class=\"proreq-id\">RQ#1418</sup>](1418.md)"
+msgstr ""
+
+#: ../../source/elements/1140.md:41
+msgid ""
+"[Fahrzeug nach der Rückgabe freigeben<sup class=\"proreq-"
+"id\">RQ#1429</sup>](1429.md)"
+msgstr ""
+

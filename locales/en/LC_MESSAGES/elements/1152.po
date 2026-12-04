@@ -1,0 +1,132 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1152.md:3
+msgid "PE#1152 Die Fristenwahrer"
+msgstr ""
+
+#: ../../source/elements/1152.md:8
+msgid "Psychologische Positionierung"
+msgstr ""
+
+#: ../../source/elements/1152.md:11
+msgid ""
+"Seit wir die Fuhrpark-App haben, weiß ich am Tag des Briefs, wer gefahren"
+" ist. Keine Frist der Bußgeldstelle läuft mir mehr ab."
+msgstr ""
+"Since we have had the Fleet App, I know who drove on the day the letter "
+"arrives. No deadline of the fine office runs out on me any more."
+
+#: ../../../../../elements/1000-1999/1152.md:16
+msgid ""
+"Die Fuhrparkleiterin und der Geschäftsführer. Sie haben die App gewollt "
+"und freigegeben und tragen das Risiko einer Fahrtenbuchauflage. Nach dem "
+"Go-live fragen sie sich, ob sich das Projekt lohnt. Zahlen und Fristen "
+"überzeugen sie mehr als Bilder."
+msgstr ""
+"The fleet manager and the managing director. They wanted the app, "
+"approved it and carry the risk of a logbook order. After go-live, they "
+"ask themselves whether the project pays off. Figures and deadlines "
+"convince them more than pictures."
+
+#: ../../../../../elements/1000-1999/1152.md:18
+msgid ""
+"Ihr Kernmotiv: Sie wollen keinen Ärger mit der Bußgeldstelle (CS#1142). "
+"Kosten und Haftung zu senken (CS#1143) kommt an zweiter Stelle."
+msgstr ""
+
+#: ../../source/elements/1152.md:14
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1152.md:22
+msgid "Positionierungsstrategie"
+msgstr ""
+
+#: ../../source/elements/1152.md:23
+msgid "Performancevorteil"
+msgstr ""
+
+#: ../../source/elements/1152.md:24
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source/elements/1152.md:25
+msgid "Dissonanzphase"
+msgstr ""
+
+#: ../../source/elements/1152.md:28
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1152.md:32
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1152.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1152.md:47
+msgid "Kernmotiv"
+msgstr ""
+
+#: ../../source/elements/1152.md:48
+msgid ""
+"[Will keinen Ärger mit der Bußgeldstelle<sup class=\"proreq-"
+"id\">CS#1142</sup>](1142.md)"
+msgstr ""
+
+#: ../../source/elements/1152.md:49
+msgid "Nebenmotiv"
+msgstr ""
+
+#: ../../source/elements/1152.md:50
+msgid ""
+"[Will Kosten und Haftung senken<sup class=\"proreq-"
+"id\">CS#1143</sup>](1143.md)"
+msgstr ""
+
+#: ../../source/elements/1152.md:51
+msgid "stammt aus"
+msgstr ""
+
+#: ../../source/elements/1152.md:52
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgstr ""
+
+#: ../../source/elements/1152.md:53
+msgid "[Geschäftsführung<sup class=\"proreq-id\">PE#1123</sup>](1123.md)"
+msgstr ""
+
+#: ../../source/elements/1152.md:54
+msgid "Ziel von"
+msgstr ""
+
+#: ../../source/elements/1152.md:55
+msgid ""
+"[Die Fristenwahrer sind sicher, dass die App jede Frist hält<sup class"
+"=\"proreq-id\">CS#1163</sup>](1163.md)"
+msgstr ""
+"[The Deadline Keepers are sure that the app meets every deadline<sup "
+"class=\"proreq-id\">CS#1163</sup>](1163.md)"
+

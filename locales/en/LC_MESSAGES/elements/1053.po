@@ -1,0 +1,78 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1053.md:3
+msgid "CO#1053 Das Budget reicht womöglich nicht für Version v2"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1053.md:14
+msgid ""
+"Das Budget des Kurierdienstes für 2027 ist noch nicht beschlossen. Fällt "
+"es knapper aus, könnte die Monatsauswertung (UC#1327) nur zum Teil in "
+"Version v2 kommen. Beträge stehen bewusst nicht im Konzept; sie stehen im"
+" Angebot."
+msgstr ""
+"The courier service's budget for 2027 is not decided yet. If it is "
+"tighter, the monthly evaluation (UC#1327) might only partly come in "
+"version v2. Amounts are left out of the concept on purpose; they are in "
+"the offer."
+
+#: ../../../../../elements/1000-1999/1053.md:16
+msgid ""
+"**Behandlung:** mindern. Clara Neumeier schneidet v2 so, dass die Sicht "
+"auf eigene Verstöße (UC#1328) auch allein nützt. Heiko Bleifuß sagt bis "
+"Ende Januar 2027, welcher Rahmen gilt."
+msgstr ""
+"**Treatment:** reduce. Clara Neumeier cuts v2 so that the view of one's "
+"own violations (UC#1328) is useful on its own too. Heiko Bleifuß says by "
+"the end of January 2027 which framework applies."
+
+#: ../../source/elements/1053.md:12
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1053.md:20
+msgid "Kategorie"
+msgstr ""
+
+#: ../../source/elements/1053.md:21
+msgid "kaufmännisch"
+msgstr ""
+
+#: ../../source/elements/1053.md:24
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1053.md
+msgid "Betreffend"
+msgstr ""
+
+#: ../../source/elements/1053.md:39
+msgid "betrifft"
+msgstr ""
+
+#: ../../source/elements/1053.md:40
+msgid ""
+"[Tempoverstöße des Monats auswerten<sup class=\"proreq-"
+"id\">UC#1327</sup>](1327.md)"
+msgstr ""
+

@@ -1,0 +1,180 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1324.md:3
+msgid "UC#1324 Strafzettel hochladen"
+msgstr ""
+
+#: ../../source/elements/1324.md:8
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/elements/1324.md:11
+msgid ""
+"Petra hat den Strafzettel mit seinen Angaben als Beleg erfasst, und die "
+"Frist läuft sichtbar mit."
+msgstr ""
+"Petra has captured the ticket with its details as a receipt, and the "
+"deadline is visible."
+
+#: ../../../../../elements/1000-1999/1324.md:23
+msgid ""
+"Die Fuhrparkleitung fotografiert einen Strafzettel am Tag des Eingangs. "
+"Die App liest die Angaben zum Verstoß und legt den Fall mit dem Foto als "
+"Beleg an."
+msgstr ""
+"Fleet management takes a photo of a ticket on the day it arrives. The app"
+" reads the details of the violation and creates the case with the photo "
+"as a receipt."
+
+#: ../../source/elements/1324.md:14
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1324.md:22
+msgid "Prozessschritte"
+msgstr ""
+
+#: ../../source/elements/1324.md:23
+msgid "[BP#1204 Bußgeldbearbeitung mit der App](1204.md): 2, 3"
+msgstr ""
+
+#: ../../source/elements/1324.md:28
+msgid "Flows"
+msgstr ""
+
+#: ../../source/elements/1324.md:34
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Anhörungsbogen fotografieren und "
+"erfassen](1350.md)</span> `FL#1350`"
+msgstr ""
+
+#: ../../source/elements/1324.md:38
+msgid ""
+"Am 17.03.2026 gibt Sandra Petra einen Anhörungsbogen der Stadt Fürth. Er "
+"betrifft „N-BF 412“ am 03.03.2026 um 14:37 Uhr."
+msgstr ""
+"On 17.03.2026 Sandra gives Petra a hearing form from the city of Fürth. "
+"It concerns “N-BF 412” on 03.03.2026 at 14:37."
+
+#: ../../source/elements/1324.md:46
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Foto ist nicht "
+"lesbar](1351.md)</span> `FL#1351`"
+msgstr ""
+
+#: ../../source/elements/1324.md:54
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Folgebrief zu einem bestehenden "
+"Fall](1352.md)</span> `FL#1352`"
+msgstr ""
+
+#: ../../source/elements/1324.md:62
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Strafzettel kommt von der "
+"Fahrerin](1353.md)</span> `FL#1353`"
+msgstr ""
+
+#: ../../source/elements/1324.md:68
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1324.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1324.md:83
+msgid "bindet ein"
+msgstr ""
+
+#: ../../source/elements/1324.md:84
+msgid ""
+"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
+"id\">UC#1329</sup>](1329.md)"
+msgstr ""
+
+#: ../../source/elements/1324.md:85
+msgid "erfüllt"
+msgstr ""
+
+#: ../../source/elements/1324.md:86
+msgid ""
+"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup class"
+"=\"proreq-id\">CS#1132</sup>](1132.md)"
+msgstr ""
+
+#: ../../source/elements/1324.md:87
+msgid ""
+"[Bußgelder sauber verbuchen<sup class=\"proreq-"
+"id\">CS#1135</sup>](1135.md)"
+msgstr ""
+
+#: ../../source/elements/1324.md:88
+msgid ""
+"[Strafzettel erreichen den Fahrer zu spät<sup class=\"proreq-"
+"id\">CS#1210</sup>](1210.md)"
+msgstr ""
+
+#: ../../source/elements/1324.md:89
+msgid "enthält"
+msgstr ""
+
+#: ../../source/elements/1324.md:90
+msgid ""
+"[Strafzettel hochladen: Realisierung<sup class=\"proreq-"
+"id\">ARC6#1591</sup>](1591.md)"
+msgstr ""
+
+#: ../../source/elements/1324.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1324.md:97
+msgid "Supporting Actor"
+msgstr ""
+
+#: ../../source/elements/1324.md:98
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgstr ""
+
+#: ../../source/elements/1324.md:99
+msgid "[Texterkennungsdienst<sup class=\"proreq-id\">CX#1604</sup>](1604.md)"
+msgstr ""
+
+#: ../../source/elements/1324.md:100
+msgid "unterstützt"
+msgstr ""
+
+#: ../../source/elements/1324.md:101
+msgid ""
+"[Bußgeldbearbeitung mit der App<sup class=\"proreq-"
+"id\">BP#1204</sup>](1204.md)"
+msgstr ""
+
+#: ../../source/elements/1324.md:102
+msgid "Primary Actor"
+msgstr ""
+
+#: ../../source/elements/1324.md:103
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgstr ""
+

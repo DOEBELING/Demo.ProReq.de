@@ -1,0 +1,121 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/scrum.md:6
+msgid "Vorgehen nach Scrum"
+msgstr "Approach following Scrum"
+
+#: ../../source/context/scrum.md:10
+msgid ""
+"Das Team von DÖBELING Projektbüro arbeitet nach dem Scrum Guide 2020, mit"
+" wenigen Anpassungen. Diese Seite zeigt, wer welche Verantwortung trägt "
+"und wo Artefakte und Events des Projekts beschrieben sind. Die Regeln "
+"selbst stehen in den Teamvereinbarungen."
+msgstr ""
+"The DÖBELING Projektbüro team works according to the Scrum Guide 2020, "
+"with a few changes. This page shows who has which responsibility and "
+"where the artifacts and events of the project are described. The rules "
+"themselves are in the team agreements."
+
+#: ../../source/context/scrum.md:12
+msgid "Verantwortlichkeiten"
+msgstr "Responsibilities"
+
+#: ../../source/context/scrum.md:14
+msgid ""
+"**Product Owner:** Clara Neumeier als Projektleiterin ordnet die Arbeit. "
+"Petra Wendel gibt als Product Owner auf Kundenseite die Inhalte frei und "
+"setzt das Product Goal. Das ist eine bewusste Abweichung vom Scrum Guide,"
+" der eine einzige Person vorsieht."
+msgstr ""
+"**Product Owner:** Clara Neumeier, as project lead, orders the work. "
+"Petra Wendel, as Product Owner on the customer side, approves the content"
+" and sets the Product Goal. This is a deliberate difference from the "
+"Scrum Guide, which expects one single person."
+
+#: ../../source/context/scrum.md:15
+msgid "**Scrum Master:** Jonas Ebert, neben seiner Rolle als Architekt."
+msgstr "**Scrum Master:** Jonas Ebert, next to his role as architect."
+
+#: ../../source/context/scrum.md:16
+msgid "**Developers:** Mira Haas, Timo Brandl und Jonas Ebert."
+msgstr "**Developers:** Mira Haas, Timo Brandl and Jonas Ebert."
+
+#: ../../source/context/scrum.md:18
+msgid "Artefakte"
+msgstr "Artefacts"
+
+#: ../../source/context/scrum.md:20
+msgid ""
+"**Product Backlog:** die Tickets im Repository der App (`APP`), mit dem "
+"Product Goal „Jede Fahrt hat einen Namen“ (GO#1001)."
+msgstr ""
+"**Product Backlog:** the tickets in the app's repository (`APP`), with "
+"the Product Goal “Every trip has a name” (GO#1001)."
+
+#: ../../source/context/scrum.md:21
+msgid "**Sprint Backlog:** auf dem Board; das Sprint-Ziel steht nur dort."
+msgstr "**Sprint Backlog:** on the board; the Sprint Goal is written only there."
+
+#: ../../source/context/scrum.md:22
+msgid ""
+"**Increment:** mit der Definition of Done der Fuhrpark-App (WA#1040). Für"
+" Slices gilt zusätzlich die Definition of Ready (WA#1041)."
+msgstr ""
+"**Increment:** with the Definition of Done of the Fleet App (WA#1040). "
+"Slices must also meet the Definition of Ready (WA#1041)."
+
+#: ../../source/context/scrum.md:24
+msgid "Events"
+msgstr ""
+
+#: ../../source/context/scrum.md:26
+msgid "Der Sprint dauert zwei Wochen (WA#1042)."
+msgstr "The sprint lasts two weeks (WA#1042)."
+
+#: ../../source/context/scrum.md:27
+msgid "Das Sprint Planning findet am ersten Montag statt (WA#1048)."
+msgstr "Sprint Planning takes place on the first Monday (WA#1048)."
+
+#: ../../source/context/scrum.md:28
+msgid "Das Daily Scrum beginnt um 9:15 Uhr (WA#1045)."
+msgstr "The Daily Scrum starts at 9:15 (WA#1045)."
+
+#: ../../source/context/scrum.md:29
+msgid ""
+"Das Sprint Review läuft mit der Fuhrparkleitung, jedes zweite Mal im "
+"Depot (WA#1044)."
+msgstr ""
+"The Sprint Review takes place with fleet management, every second time in"
+" the depot (WA#1044)."
+
+#: ../../source/context/scrum.md:30
+msgid "Die Sprint Retrospective folgt direkt auf das Review (WA#1046)."
+msgstr "The Sprint Retrospective follows directly after the Review (WA#1046)."
+
+#: ../../source/context/scrum.md:32
+msgid ""
+"Wichtige Termine mit dem Kunden stehen im Kalender. Nach acht Monaten "
+"gilt im Team: Die beste Retrospektive ist die, nach der das "
+"Schlüsselbrett leerer ist."
+msgstr ""
+

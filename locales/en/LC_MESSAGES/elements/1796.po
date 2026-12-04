@@ -1,0 +1,164 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1796.md:3
+msgid "CS#1796 Witze nie auf Kosten einer Person"
+msgstr ""
+
+#: ../../source/elements/1796.md:8
+msgid ""
+"Ein Wortspiel mit „Bleifuß“ meint immer die Marke oder den Kurierdienst, "
+"nie eine einzelne Fahrerin oder einen einzelnen Fahrer."
+msgstr ""
+"A pun on “Bleifuß” always means the brand or the courier service, never a"
+" single driver."
+
+#: ../../../../../elements/1000-1999/1796.md:10
+msgid ""
+"Der Name lädt zu Witzen ein, und die Marke nutzt das: „Schnell. Aber "
+"nicht zu schnell.“ Sobald ein Witz eine Person trifft, wird er zum "
+"Pranger. Genau das wollten Betriebsrat und Geschäftsführung mit der "
+"Einigung vom 9. April 2026 vermeiden."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1796.md:12
+msgid "Passt: „Bleifuß bringt’s. Pünktlich und mit Abstand.“"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1796.md:13
+msgid "Passt nicht: „Wer ist diesen Monat unser Bleifuß?“"
+msgstr ""
+
+#: ../../source/elements/1796.md:11
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1796.md:21
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1796.md:29
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1796.md:30
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1796.md:31
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Risk&quot;,1]],&quot;t&quot;:&quot;Danach"
+" nach Art sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1796.md:32
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;accepted&quot;,0]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1796.md:33
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;4&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1796.md:34
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1882\" data-t=\"0\" data-kd=\"1|0\" "
+"data-st=\"1|0\" data-pr=\"4|0\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1882</span>"
+msgstr ""
+
+#: ../../source/elements/1796.md:35
+msgid ""
+"[Witze über den Namen könnten als Spott über die Fahrer verstanden "
+"werden](1882.md)"
+msgstr ""
+
+#: ../../source/elements/1796.md:37
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1796.md:39
+msgid ""
+"Die Marke spielt mit dem Namen: ein Fuß mit Flügeln, „Schnell. Aber nicht"
+" zu schnell.“ Dieselbe App zeigt Tempoverstöße. Ein Witz an der falschen "
+"Stelle, z. B. neben den eigenen Verstößen, kann wie Spott wirken. Dann "
+"verliert die App das Vertrauen der Fahrerinnen und Fahrer, und der "
+"Betriebsrat fühlt sich bestätigt."
+msgstr ""
+
+#: ../../source/elements/1796.md:41
+msgid ""
+"**Entscheidung:** Wir tragen das Risiko. Der Humor gehört zur Marke und "
+"macht die App sympathisch. Die Markenregel „Witze nie auf Kosten einer "
+"Person“ (CS#1796) begrenzt ihn, und in den Ansichten zu Verstößen steht "
+"kein Wortspiel. Wir sehen es neu an, wenn sich jemand beschwert."
+msgstr ""
+"**Decision:** We carry the risk. The humour belongs to the brand and "
+"makes the app likeable. The brand rule “Never joke at a person's expense”"
+" (CS#1796) limits it, and the views on violations contain no puns. We "
+"look at it again if someone complains."
+
+#: ../../source/elements/1796.md:42
+msgid "Risk"
+msgstr ""
+
+#: ../../source/elements/1796.md:43
+msgid ""
+"<span class=\"c-st\" title=\"accepted\"><span class=\"status acc\"><span "
+"class=\"proreq-visually-hidden\">accepted</span></span></span><span "
+"class=\"c-sw\">accepted</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"accepted\"><span class=\"status acc\"><span "
+"class=\"proreq-visually-hidden\">accepted</span></span></span><span "
+"class=\"c-sw\">accepted</span>"
+
+#: ../../source/elements/1796.md:44
+msgid "4"
+msgstr ""
+

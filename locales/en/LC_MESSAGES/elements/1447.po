@@ -1,0 +1,103 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1447.md:3
+msgid "RQ#1447 Über einen zugeordneten Fall informieren"
+msgstr ""
+
+#: ../../source/elements/1447.md:8
+msgid ""
+"Wenn die Fuhrparkleitung einen Fall zuordnet, muss die Fuhrpark-App die "
+"Fahrerin oder den Fahrer innerhalb von 5 Minuten benachrichtigen."
+msgstr ""
+"When fleet management assigns a case, the Fleet App shall notify the "
+"driver within 5 minutes."
+
+#: ../../source/elements/1447.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1447.md:19
+msgid "Kano-Kategorie"
+msgstr ""
+
+#: ../../source/elements/1447.md:20
+msgid "Leistungsmerkmal"
+msgstr ""
+
+#: ../../source/elements/1447.md:21
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1447.md:22
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/64>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/3f9c2a1/backend/documents/src/main/kotlin/CaseNotifier.kt#L12>"
+msgstr ""
+
+#: ../../source/elements/1447.md:23
+msgid "Kundennutzen"
+msgstr ""
+
+#: ../../source/elements/1447.md:24
+msgid ""
+"[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Dennis "
+"erfährt vom Verstoß zuerst selbst, nicht über den Flurfunk."
+msgstr ""
+
+#: ../../source/elements/1447.md:27
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1447.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1447.md:42
+msgid "begründet durch"
+msgstr ""
+
+#: ../../source/elements/1447.md:43
+msgid ""
+"[Will nicht an den Pranger gestellt werden<sup class=\"proreq-"
+"id\">CS#1144</sup>](1144.md)"
+msgstr ""
+
+#: ../../source/elements/1447.md:44
+msgid "geprüft durch"
+msgstr ""
+
+#: ../../source/elements/1447.md:45
+msgid ""
+"[Fahrer zur Tatzeit aus der Buchung<sup class=\"proreq-"
+"id\">TC#1516</sup>](1516.md)"
+msgstr ""
+
+#: ../../source/elements/1447.md:46
+msgid "realisiert durch"
+msgstr ""
+
+#: ../../source/elements/1447.md:47
+msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgstr ""
+

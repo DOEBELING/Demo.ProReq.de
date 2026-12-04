@@ -1,0 +1,71 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1041.md:3
+msgid "WA#1041 Definition of Ready für Slices"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1041.md:9
+msgid ""
+"Die Definition of Ready ist eine ergänzende Praxis, kein Teil von Scrum. "
+"Ein Slice ist bereit für einen Sprint, wenn alle diese Bedingungen "
+"erfüllt sind:"
+msgstr ""
+"The Definition of Ready is a complementary practice, not part of Scrum. A"
+" slice is ready for a sprint when all these conditions are met:"
+
+#: ../../../../../elements/1000-1999/1041.md:11
+msgid "Jeder Flow des Slices hat mindestens einen Testfall."
+msgstr "Every flow of the slice has at least one test case."
+
+#: ../../../../../elements/1000-1999/1041.md:12
+msgid "Die Anforderungen der Flows sind mindestens `pre_approved`."
+msgstr "The requirements of the flows are at least `pre_approved`."
+
+#: ../../../../../elements/1000-1999/1041.md:13
+msgid "Die Größe ist geschätzt und liegt unter sechs Personentagen."
+msgstr "The size is estimated and is below six person-days."
+
+#: ../../../../../elements/1000-1999/1041.md:14
+msgid "Kein offener Punkt blockiert einen seiner Flows."
+msgstr "No open point blocks any of its flows."
+
+#: ../../../../../elements/1000-1999/1041.md:15
+msgid ""
+"Für Auswertungen von Tempoverstößen gilt zusätzlich: Die "
+"Betriebsvereinbarung deckt sie ab."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1041.md:17
+msgid ""
+"**Übernahme:** übernommen. Entschieden von Clara Neumeier beim Kick-off "
+"am 10. Februar 2026 (EV#1021); die letzte Bedingung kam nach der Einigung"
+" mit dem Betriebsrat dazu (EV#1028)."
+msgstr ""
+"**Adoption:** adopted. Decided by Clara Neumeier at the kick-off on 10 "
+"February 2026 (EV#1021); the last condition was added after the agreement"
+" with the works council (EV#1028)."
+
+#: ../../source/elements/1041.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

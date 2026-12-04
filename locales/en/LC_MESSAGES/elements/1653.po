@@ -1,0 +1,184 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1653.md:3
+msgid "ARC5#1653 Belegdienst"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1653.md:11
+msgid ""
+"Der Belegdienst nimmt Fotos von Strafzetteln an, lässt sie vom "
+"Texterkennungsdienst lesen (CX#1604) und überwacht die Fristen. Er "
+"erzeugt die Monatsliste für die Lohnbuchhaltung (CX#1603)."
+msgstr ""
+"The receipt service accepts photos of tickets, has the text recognition "
+"service read them (CX#1604) and watches the deadlines. It creates the "
+"monthly list for payroll (CX#1603)."
+
+#: ../../../../../elements/1000-1999/1653.md:13
+msgid ""
+"**Er verbirgt:** die Ablage der Fotos, ihre Verschlüsselung und ihre "
+"Löschung nach Ablauf der Frist."
+msgstr ""
+"**It hides:** where the photos are stored, how they are encrypted and how"
+" they are deleted when the period ends."
+
+#: ../../../../../elements/1000-1999/1653.md:15
+msgid ""
+"Den Fahrer zur Tatzeit fragt er beim Buchungsdienst ab (ARC5#1652). Er "
+"speichert nur das Ergebnis, nicht die Buchung."
+msgstr ""
+"It asks the booking service for the driver at the time of the offence "
+"(ARC5#1652). It stores only the result, not the booking."
+
+#: ../../source/elements/1653.md:10
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1653.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1653.md:25
+msgid "realisiert"
+msgstr ""
+
+#: ../../source/elements/1653.md:26
+msgid ""
+"[Strafzettel als Foto hochladen<sup class=\"proreq-"
+"id\">RQ#1435</sup>](1435.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:27
+msgid ""
+"[Angaben aus dem Foto erkennen<sup class=\"proreq-"
+"id\">RQ#1436</sup>](1436.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:28
+msgid "[Erkannte Angaben prüfen<sup class=\"proreq-id\">RQ#1437</sup>](1437.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:29
+msgid "[Antwortfrist zeigen<sup class=\"proreq-id\">RQ#1438</sup>](1438.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:30
+msgid "[Foto als Beleg speichern<sup class=\"proreq-id\">RQ#1439</sup>](1439.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:31
+msgid "[Unlesbares Foto melden<sup class=\"proreq-id\">RQ#1440</sup>](1440.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:32
+msgid "[Angaben von Hand eingeben<sup class=\"proreq-id\">RQ#1441</sup>](1441.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:33
+msgid ""
+"[Folgebrief dem Fall zuordnen<sup class=\"proreq-"
+"id\">RQ#1442</sup>](1442.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:34
+msgid ""
+"[Absender im Eingang zeigen<sup class=\"proreq-"
+"id\">RQ#1444</sup>](1444.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:35
+msgid ""
+"[Fall einer Person zuordnen<sup class=\"proreq-"
+"id\">RQ#1446</sup>](1446.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:36
+msgid ""
+"[Über einen zugeordneten Fall informieren<sup class=\"proreq-"
+"id\">RQ#1447</sup>](1447.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:37
+msgid ""
+"[Fahrt bestätigen oder bestreiten<sup class=\"proreq-"
+"id\">RQ#1448</sup>](1448.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:38
+msgid ""
+"[Rückfrage an die Disposition<sup class=\"proreq-"
+"id\">RQ#1450</sup>](1450.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:39
+msgid ""
+"[Begründung beim Bestreiten<sup class=\"proreq-"
+"id\">RQ#1451</sup>](1451.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:40
+msgid ""
+"[Angaben zur Person vorausfüllen<sup class=\"proreq-"
+"id\">RQ#1455</sup>](1455.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:41
+msgid ""
+"[Versanddatum der Antwort festhalten<sup class=\"proreq-"
+"id\">RQ#1456</sup>](1456.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:42
+msgid ""
+"[Fall an die Buchhaltung geben<sup class=\"proreq-"
+"id\">RQ#1457</sup>](1457.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:43
+msgid ""
+"[Bußgeld einer Privatfahrt für die Lohnbuchhaltung<sup class=\"proreq-"
+"id\">RQ#1459</sup>](1459.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:44
+msgid "[Vor dem Fristende warnen<sup class=\"proreq-id\">RQ#1460</sup>](1460.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:45
+msgid ""
+"[Fotos von Strafzetteln drei Jahre nach Verfahrensende löschen<sup class"
+"=\"proreq-id\">RQ#1616</sup>](1616.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:46
+msgid ""
+"[Fotos von Strafzetteln verschlüsselt speichern<sup class=\"proreq-"
+"id\">RQ#1638</sup>](1638.md)"
+msgstr ""
+
+#: ../../source/elements/1653.md:47
+msgid ""
+"[Zugriffe auf Strafzettel protokollieren<sup class=\"proreq-"
+"id\">RQ#1639</sup>](1639.md)"
+msgstr ""
+

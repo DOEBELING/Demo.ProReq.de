@@ -1,0 +1,186 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/ci-applications.md:6
+msgid "Vom Heckaufkleber bis zur App"
+msgstr "From the rear sticker to the app"
+
+#: ../../source/context/ci-applications.md:8
+msgid ""
+"Diese Seite zeigt, wie die Grundelemente auf den Medien des "
+"Kurierdienstes aussehen: in der Fuhrpark-App, auf den Fahrzeugen und auf "
+"Papier. Farben, Schrift und Logo selbst beschreibt die Seite „Logo, "
+"Farben und Schrift“; hier steht nur, was zum Medium gehört."
+msgstr ""
+
+#: ../../source/context/ci-applications.md:10
+msgid "Oberfläche der Fuhrpark-App"
+msgstr "User interface of the Fleet App"
+
+#: ../../source/context/ci-applications.md:12
+msgid "**App-Icon:** das Bildzeichen in Weiß auf Bleifuß-Orange (CS#1792)."
+msgstr "**App icon:** the symbol in white on Bleifuß Orange (CS#1792)."
+
+#: ../../source/context/ci-applications.md:13
+msgid ""
+"**Startbildschirm:** das breite Logo auf Asphalt, darunter der "
+"Tempostreifen. Er ist der einzige Ort der App mit dem Claim."
+msgstr ""
+"**Start screen:** the wide logo on asphalt, with the speed stripe below. "
+"It is the only place in the app with the claim."
+
+#: ../../source/context/ci-applications.md:14
+msgid "**Kopf jeder Ansicht:** Titel in Asphalt auf Flügelweiß, ohne Logo."
+msgstr "**Header of every view:** title in Asphalt on Wing White, without a logo."
+
+#: ../../source/context/ci-applications.md:15
+msgid ""
+"**Untere Leiste:** vier Reiter mit Linien-Icons (CS#1795); der aktive "
+"Reiter ist Bleifuß-Orange."
+msgstr ""
+"**Bottom bar:** four tabs with line icons (CS#1795); the active tab is "
+"Bleifuß orange."
+
+#: ../../source/context/ci-applications.md:16
+msgid ""
+"**Hauptschaltfläche:** Bleifuß-Orange mit Beschriftung in Asphalt "
+"(CS#1790)."
+msgstr "**Main button:** Bleifuß orange with a label in asphalt (CS#1790)."
+
+#: ../../source/context/ci-applications.md:17
+msgid ""
+"**Fahrzeugkarte:** Nebelgrau, mit interner Nummer groß und Kennzeichen "
+"klein. Der Zustand „frei“ steht in Parkgrün mit Haken-Icon."
+msgstr ""
+"**Vehicle card:** fog grey, with the internal number large and the "
+"licence plate small. The state “free” is in park green with a tick icon."
+
+#: ../../source/context/ci-applications.md:18
+msgid ""
+"**Strafzettel:** keine Akzentfarbe, kein Wortspiel. Eine Frist, die in "
+"drei Tagen abläuft, steht in Signalrot mit Uhr-Icon."
+msgstr ""
+"**Ticket:** no accent colour, no word play. A deadline that ends in three"
+" days is shown in signal red with a clock icon."
+
+#: ../../source/context/ci-applications.md:19
+msgid "**Schutzengel des Monats:** Schutzengel-Blau mit dem Flügel-Icon."
+msgstr "**Guardian Angel of the Month:** guardian angel blue with the wing icon."
+
+#: ../../source/context/ci-applications.md:21
+msgid ""
+"Kontrast und Schriftgröße sind Anforderungen des Lasten- und "
+"Pflichtenhefts, Kapitel 7. Wie die Farben im Code als Variablen stehen, "
+"beschreibt die Architektur; die Datei liegt im Repository der App (siehe "
+"„Ablage der Markendateien“)."
+msgstr ""
+"Contrast and font size are requirements of the tender and performance "
+"specification, chapter 7. The architecture describes how the colours "
+"appear as variables in the code; the file is in the app's repository (see"
+" “Storage of the brand files”)."
+
+#: ../../source/context/ci-applications.md:23
+msgid "Fahrzeuge"
+msgstr "Vehicles"
+
+#: ../../source/context/ci-applications.md:25
+msgid "Alle 38 Fahrzeuge tragen dieselbe Beschriftung:"
+msgstr "All 38 vehicles carry the same lettering:"
+
+#: ../../source/context/ci-applications.md:27
+msgid ""
+"**Seiten:** der Tempostreifen in Bleifuß-Orange über die ganze Länge, "
+"darüber das breite Logo."
+msgstr ""
+"**Sides:** the speed stripe in Bleifuß orange along the whole length, "
+"with the wide logo above it."
+
+#: ../../source/context/ci-applications.md:28
+msgid ""
+"**Heck:** das gestapelte Logo mit dem Claim „Schnell. Aber nicht zu "
+"schnell.“ und die interne Nummer des Fahrzeugs (CS#1801). Bei den "
+"Transportern ist der Aufkleber 60 cm breit, bei den kleinen Elektroautos "
+"40 cm. Die Nummer steht rechts unten, 8 cm hoch, in Asphalt."
+msgstr ""
+"**Rear:** the stacked logo with the claim “Fast. But not too fast.” and "
+"the internal number of the vehicle (CS#1801). On the vans the sticker is "
+"60 cm wide, on the small electric cars 40 cm. The number is at the bottom"
+" right, 8 cm high, in asphalt."
+
+#: ../../source/context/ci-applications.md:29
+msgid ""
+"**Schlüsselanhänger:** orange, mit derselben internen Nummer. So passen "
+"Haken am Schlüsselbrett, Anhänger, Heck und App zusammen."
+msgstr ""
+"**Key tag:** orange, with the same internal number. This way the hook on "
+"the key board, the tag, the rear of the vehicle and the app all match."
+
+#: ../../source/context/ci-applications.md:31
+msgid ""
+"Der Claim am Heck hat sich in der Stadt herumgesprochen. Hupen auf der "
+"Autobahn ist seitdem seltener geworden, sagt die Disposition."
+msgstr ""
+"The claim on the rear has spread around the city. Since then, there is "
+"less honking on the motorway, says dispatch."
+
+#: ../../source/context/ci-applications.md:33
+msgid "Geschäftsausstattung"
+msgstr "Stationery"
+
+#: ../../source/context/ci-applications.md:35
+msgid ""
+"**Brief:** breites Logo oben rechts, Fußzeile mit der Rechtsform und der "
+"Adresse in Kiesgrau. Die Vorlage für die Fahrerbenennung ist ein solcher "
+"Brief."
+msgstr ""
+"**Letter:** wide logo at the top right, footer with the legal form and "
+"the address in gravel grey. The template for naming the driver is such a "
+"letter."
+
+#: ../../source/context/ci-applications.md:36
+msgid ""
+"**Mailsignatur:** Name, Funktion, Telefon nach der Markenregel zu "
+"Schreibweisen (CS#1802), ohne Logo-Grafik."
+msgstr ""
+"**Email signature:** name, role, phone, following the brand rule on "
+"spelling (CS#1802), without a logo image."
+
+#: ../../source/context/ci-applications.md:37
+msgid ""
+"**Visitenkarte:** Vorderseite Asphalt mit negativem Logo, Rückseite "
+"Flügelweiß."
+msgstr ""
+"**Business card:** front in Asphalt with a negative logo, back in Wing "
+"White."
+
+#: ../../source/context/ci-applications.md:39
+msgid "Aushänge im Depot"
+msgstr "Notices in the depot"
+
+#: ../../source/context/ci-applications.md:41
+msgid ""
+"Ein Aushang am Schlüsselbrett erklärt beim Go-live, wie man ein Fahrzeug "
+"in der App bucht. Er nutzt das gestapelte Logo, kurze Sätze mit „du“ und "
+"einen QR-Code zur App. Die Aktion selbst gehört zur "
+"Kommunikationsstrategie."
+msgstr ""
+

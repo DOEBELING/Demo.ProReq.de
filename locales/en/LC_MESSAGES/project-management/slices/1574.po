@@ -1,0 +1,435 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/slices/1574.md:3
+msgid "SL#1574 Fuhrpark-Übersicht"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1574.md:13
+#: ../../source/project-management/slices/1574.md:117
+msgid ""
+"Gökhan sieht alle Fahrzeuge mit Zustand und verlängert überfällige "
+"Buchungen."
+msgstr "Gökhan sees all vehicles with their state and extends overdue bookings."
+
+#: ../../source/project-management/slices/1574.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:18
+msgid "Größe (Personentage)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:19
+msgid "4.0"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:20
+msgid "Ticket"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:21
+msgid "<https://github.com/example-bleifuss/fuhrpark-app/issues/20>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:24
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:39
+msgid "deckt ab"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:40
+msgid ""
+"[Den Fuhrpark auf einen Blick sehen<sup class=\"proreq-"
+"id\">FL#1340</sup>](../../elements/1340.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:41
+msgid ""
+"[Fahrzeug ist überfällig<sup class=\"proreq-"
+"id\">FL#1341</sup>](../../elements/1341.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:53
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:54
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;ohne"
+" Kapitel&quot;,1]],&quot;q&quot;:1,&quot;a&quot;:[&quot;Reihenfolge des "
+"Buchs&quot;,&quot;Reihenfolge des Buchs "
+"umgekehrt&quot;]}\"></span>Anforderung"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:55
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;specified&quot;,1],[&quot;approved&quot;,1]],&quot;r&quot;:&quot;blockiert&quot;,&quot;p&quot;:&quot"
+";proreq-list-tip-s&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-s\">Status</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:56
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;im&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;not"
+" "
+"implemented&quot;,1],[&quot;implemented&quot;,1],[&quot;verified&quot;,1]],&quot;p&quot;:&quot"
+";proreq-list-tip-u&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-u\">Umsetzung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:57
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pl&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;v1&quot;,1],[&quot;v2&quot;,1]],&quot;t&quot;:&quot;Spätere"
+" Versionen ans Ende&quot;,&quot;p&quot;:&quot;proreq-list-"
+"tip-g&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-g\">Planung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:58
+#: ../../source/project-management/slices/1574.md:92
+msgid "<span class=\"tt-g\" data-l=\"1\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:59
+msgid "Den Fuhrpark auf einen Blick sehen (FL#1340)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:63
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1420\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|1\" data-im=\"3|2\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1420</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:64
+msgid ""
+"Die Disponentin oder der Disponent muss für jedes Fahrzeug sehen können, "
+"ob es frei, gebucht, reserviert oder gesperrt ist."
+msgstr ""
+"The dispatcher shall be able to see for each vehicle whether it is free, "
+"booked, reserved or blocked."
+
+#: ../../source/project-management/slices/1574.md:65
+#: ../../source/project-management/slices/1574.md:70
+#: ../../source/project-management/slices/1574.md:75
+#: ../../source/project-management/slices/1574.md:80
+#: ../../source/project-management/slices/1574.md:99
+#: ../../source/project-management/slices/1574.md:104
+msgid ""
+"<span class=\"c-st\" title=\"approved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">approved</span></span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:66
+#: ../../source/project-management/slices/1574.md:71
+#: ../../source/project-management/slices/1574.md:76
+#: ../../source/project-management/slices/1574.md:81
+msgid ""
+"<span class=\"c-im\" title=\"verified\"><span class=\"impl\" "
+"data-v=\"verified\"><i></i><svg class=\"mk ok\" viewBox=\"0 0 12 12\" "
+"width=\"12\" height=\"12\" aria-hidden=\"true\"><path d=\"M2 6.4 4.8 9.2 "
+"10.2 3\" fill=\"none\" stroke=\"currentColor\" stroke-"
+"width=\"2\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">verified</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:67
+#: ../../source/project-management/slices/1574.md:72
+#: ../../source/project-management/slices/1574.md:77
+#: ../../source/project-management/slices/1574.md:82
+#: ../../source/project-management/slices/1574.md:101
+#: ../../source/project-management/slices/1574.md:106
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v1\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v1</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v1 at the latest\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-hidden\">in v1 "
+"at the latest</span></span>"
+
+#: ../../source/project-management/slices/1574.md:68
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1421\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|1\" data-im=\"3|2\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1421</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:69
+msgid ""
+"Die Disponentin oder der Disponent muss zu jedem gebuchten Fahrzeug die "
+"buchende Person und das Ende der Buchung sehen können."
+msgstr ""
+"The dispatcher shall be able to see, for each booked vehicle, the person "
+"who booked it and the end of the booking."
+
+#: ../../source/project-management/slices/1574.md:73
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1422\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|1\" data-im=\"3|2\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1422</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:74
+msgid ""
+"Die Fuhrpark-App muss den Namen der buchenden Person nur der Disposition "
+"und der Fuhrparkleitung zeigen."
+msgstr ""
+"The Fleet App shall show the name of the booking person only to dispatch "
+"and fleet management."
+
+#: ../../source/project-management/slices/1574.md:78
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1423\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|1\" data-im=\"3|2\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1423</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:79
+msgid ""
+"Die Fuhrpark-App muss eine neue Buchung innerhalb von 10 Sekunden in "
+"jeder offenen Übersicht zeigen."
+msgstr ""
+"The Fleet App shall show a new booking in every open overview within 10 "
+"seconds."
+
+#: ../../source/project-management/slices/1574.md:83
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1424\" "
+"data-t=\"1.07374e+09|0\" data-st=\"2|0\" data-im=\"0|0\" data-"
+"pl=\"1|1\"></span><span class=\"c-id\">RQ#1424</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:84
+msgid ""
+"Die Disponentin oder der Disponent sollte sehen können, wie viele Stunden"
+" jede Fahrzeugklasse in den letzten 30 Tagen gebucht war."
+msgstr ""
+"The dispatcher should be able to see how many hours each vehicle class "
+"was booked in the last 30 days."
+
+#: ../../source/project-management/slices/1574.md:86
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:88
+msgid ""
+"Die Zahlen zeigen, ob der Kurierdienst zu viele oder zu wenige "
+"Transporter hat."
+msgstr "The figures show whether the courier service has too many or too few vans."
+
+#: ../../source/project-management/slices/1574.md:89
+msgid ""
+"<span class=\"c-st\" title=\"specified\"><span class=\"status\"><span "
+"class=\"proreq-visually-hidden\">specified</span></span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:90
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:91
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v2\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
+"at the latest</span></span>"
+
+#: ../../source/project-management/slices/1574.md:93
+msgid "Fahrzeug ist überfällig (FL#1341)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:97
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"6 6.5\" data-n=\"1425\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|1\" data-im=\"2|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1425</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:98
+msgid ""
+"Wenn ein Fahrzeug 30 Minuten nach dem Ende der Buchung nicht "
+"zurückgegeben ist, muss die Fuhrpark-App es in der Übersicht als "
+"überfällig markieren."
+msgstr ""
+"When a vehicle has not been returned 30 minutes after the end of the "
+"booking, the Fleet App shall mark it as overdue in the overview."
+
+#: ../../source/project-management/slices/1574.md:100
+#: ../../source/project-management/slices/1574.md:105
+msgid ""
+"<span class=\"c-im\" title=\"implemented\"><span class=\"impl\" "
+"data-v=\"implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">implemented</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:102
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"6 6.5\" data-n=\"1426\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|1\" data-im=\"2|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1426</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:103
+msgid ""
+"Die Disponentin oder der Disponent muss das Ende einer laufenden Buchung "
+"verschieben können."
+msgstr "The dispatcher shall be able to move the end of a running booking."
+
+#: ../../source/project-management/slices/1574.md:113
+msgid ""
+"**Größe:** 4 Personentage · **Ticket:** <https://github.com/example-"
+"bleifuss/fuhrpark-app/issues/20>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:115
+msgid "Umfang"
+msgstr "Scope"
+
+#: ../../source/project-management/slices/1574.md:119
+msgid "Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:121
+msgid "Flow"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:121
+msgid "Teil"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:121
+msgid "Release"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:121
+msgid "Status"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:121
+msgid "Umsetzung"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:121
+#, python-brace-format
+msgid "{need}`FL#1340 [[title]] <1340>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:121
+#: ../../source/project-management/slices/1574.md:123
+msgid "ganzer Flow"
+msgstr "whole flow"
+
+#: ../../source/project-management/slices/1574.md:121
+#: ../../source/project-management/slices/1574.md:123
+msgid "`<=v1` (spätestens in v1)"
+msgstr "`<=v1` (in v1 at the latest)"
+
+#: ../../source/project-management/slices/1574.md:123
+#: ../../source/project-management/slices/1574.md:124
+msgid "approved"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:123
+msgid "verified"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:123
+#, python-brace-format
+msgid "{need}`FL#1341 [[title]] <1341>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:124
+msgid "implemented"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:126
+msgid "Umsetzung der Flows: 1 verified, 1 implemented."
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:128
+msgid "Akzeptanzkriterien"
+msgstr "Acceptance criteria"
+
+#: ../../source/project-management/slices/1574.md:130
+#, python-brace-format
+msgid ""
+"{need}`TC#1507 [[title]] <1507>`. Erwartet: Die Disponentin sieht 38 "
+"Fahrzeuge mit Zustand, bei „N-TE 107“ die buchende Person und 17:00 Uhr. "
+"Die neue Buchung erscheint in höchstens 10 Sekunden. Die Fahrerin sieht "
+"die Zustände, aber keine Namen."
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:131
+#, python-brace-format
+msgid ""
+"{need}`TC#1508 [[title]] <1508>`. Erwartet: Um 17:29 Uhr ist „N-TE 107“ "
+"nicht markiert, ab 17:30 Uhr als überfällig. Nach der Verlängerung endet "
+"die Buchung um 18:30 Uhr, und die Markierung ist weg."
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:133
+msgid ""
+"Zum Teilen, Zusammenlegen oder neu Schätzen dieses Slices den Auftrag in "
+"ein Ticket schreiben, z. B. „Teile SL#1574 in zwei Slices“."
+msgstr ""
+"To split, merge or re-estimate this slice, write the task into a ticket, "
+"e.g. \"Split SL#1574 into two slices\"."
+

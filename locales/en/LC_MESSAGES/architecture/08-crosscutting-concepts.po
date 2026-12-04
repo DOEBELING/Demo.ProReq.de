@@ -1,0 +1,154 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/architecture/08-crosscutting-concepts.md:3
+msgid "8. Querschnittliche Konzepte"
+msgstr ""
+
+#: ../../source/architecture/08-crosscutting-concepts.md:5
+msgid "Thema: Anmeldung"
+msgstr ""
+
+#: ../../source/architecture/08-crosscutting-concepts.md:8
+msgid ""
+"Das Backend prüft bei jeder Anfrage Signatur, Ablauf, Aussteller und "
+"Zielgruppe des Tokens."
+msgstr ""
+"On every request, the backend checks the token's signature, expiry, "
+"issuer and audience."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:13
+msgid "Thema: Auswertung"
+msgstr ""
+
+#: ../../source/architecture/08-crosscutting-concepts.md:16
+msgid ""
+"Der Auswertungsdienst liest Verstöße nur mit Pseudonym; einen Namen löst "
+"nur der Buchungsdienst für die Fuhrparkleitung auf."
+msgstr ""
+"The evaluation service reads violations only with a pseudonym; only the "
+"booking service resolves a name, and only for fleet management."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:21
+msgid "Thema: Barrierefreiheit"
+msgstr ""
+
+#: ../../source/architecture/08-crosscutting-concepts.md:24
+msgid ""
+"Jeder Pull Request mit einem neuen oder geänderten Bildschirm enthält "
+"eine Prüfung mit dem Screenreader auf iOS und Android."
+msgstr ""
+"Every pull request with a new or changed screen includes a check with the"
+" screen reader on iOS and Android."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:29
+msgid "Thema: Datenschutz"
+msgstr ""
+
+#: ../../source/architecture/08-crosscutting-concepts.md:32
+msgid "Die App entfernt alle EXIF-Daten aus einem Foto, bevor sie es hochlädt."
+msgstr "The app removes all EXIF data from a photo before it uploads it."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:35
+msgid ""
+"Push-Hinweise und technische Protokolle enthalten weder Namen noch "
+"Kennzeichen, sondern nur interne Nummern."
+msgstr ""
+"Push notifications and technical logs contain no names or licence plates,"
+" only internal numbers."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:40
+msgid "Thema: Feature-Flags"
+msgstr ""
+
+#: ../../source/architecture/08-crosscutting-concepts.md:43
+msgid ""
+"Code für eine Funktion von v2 liegt hinter einem Feature-Flag, das in "
+"Produktion ausgeschaltet bleibt, bis v2 abgenommen ist."
+msgstr ""
+"Code for a feature of v2 is behind a feature flag that stays off in "
+"production until v2 is accepted."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:48
+msgid "Thema: Offline"
+msgstr ""
+
+#: ../../source/architecture/08-crosscutting-concepts.md:51
+msgid ""
+"Die App speichert Aktionen ohne Netz in einer lokalen Warteschlange und "
+"überträgt sie in der Reihenfolge ihrer Entstehung."
+msgstr ""
+"Without a network, the app stores actions in a local queue and transfers "
+"them in the order in which they were created."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:56
+msgid "Thema: Pipeline"
+msgstr ""
+
+#: ../../source/architecture/08-crosscutting-concepts.md:59
+msgid ""
+"Jeder Merge nach main startet die Pipeline des Kurierdienstes mit Tests, "
+"statischer Sicherheitsanalyse (SAST) und Signatur."
+msgstr ""
+"Every merge to main starts the pipeline of the courier service with "
+"tests, static security analysis (SAST) and signing."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:62
+msgid ""
+"Nur die Pipeline des Kurierdienstes signiert App und Backend; kein "
+"Rechner im Team hält einen Signaturschlüssel."
+msgstr ""
+"Only the courier service's pipeline signs the app and the backend; no "
+"computer in the team holds a signing key."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:67
+msgid "Thema: Test"
+msgstr ""
+
+#: ../../source/architecture/08-crosscutting-concepts.md:70
+msgid ""
+"Automatische Tests und Lasttests nutzen nur erfundene Personen, "
+"Kennzeichen und Strafzettel."
+msgstr ""
+"Automated tests and load tests use only invented people, licence plates "
+"and tickets."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:73
+msgid ""
+"Auf der Testumgebung ersetzt je ein Mock den Texterkennungsdienst, das "
+"Firmenkonto und den Push-Dienst."
+msgstr ""
+"In the test environment, one mock each replaces the text recognition "
+"service, the company account and the push service."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:78
+msgid "Thema: Zeit"
+msgstr ""
+
+#: ../../source/architecture/08-crosscutting-concepts.md:81
+msgid "Backend und App speichern jeden Zeitpunkt in UTC."
+msgstr "The backend and the app store every point in time in UTC."
+
+#: ../../source/architecture/08-crosscutting-concepts.md:84
+msgid "Die App zeigt jeden Zeitpunkt in der Zeitzone Europe/Berlin an."
+msgstr "The app shows every point in time in the time zone Europe/Berlin."
+

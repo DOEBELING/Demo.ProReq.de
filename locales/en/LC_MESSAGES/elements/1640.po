@@ -1,0 +1,81 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1640.md:3
+msgid "RQ#1640 Backend nach Ausfall in vier Stunden zurück"
+msgstr ""
+
+#: ../../source/elements/1640.md:8
+msgid ""
+"Nach dem Ausfall eines Servers muss der Betrieb das Backend in höchstens "
+"vier Stunden wieder bereitstellen."
+msgstr ""
+"After a server outage, operations shall make the back end available again"
+" within four hours at most."
+
+#: ../../source/elements/1640.md:10
+msgid "Beschreibung"
+msgstr ""
+
+#: ../../source/elements/1640.md:13
+msgid ""
+"Szenario des Ausfalls. Bis dahin sehen Fahrerinnen und Fahrer ihre "
+"eigenen Buchungen ohne Netz (RQ#1633). Nachweis: Test der "
+"Wiederherstellung durch die IT des Kurierdienstes einmal im Jahr."
+msgstr ""
+
+#: ../../source/elements/1640.md:16
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1640.md:24
+msgid "Art"
+msgstr ""
+
+#: ../../source/elements/1640.md:25
+msgid "Qualität"
+msgstr ""
+
+#: ../../source/elements/1640.md:26
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1640.md:27
+msgid "<https://github.com/example-bleifuss/fuhrpark-app/pull/40>"
+msgstr ""
+
+#: ../../source/elements/1640.md:30
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1640.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1640.md:45
+msgid "realisiert durch"
+msgstr ""
+
+#: ../../source/elements/1640.md:46
+msgid "[Backend<sup class=\"proreq-id\">ARC5#1651</sup>](1651.md)"
+msgstr ""
+

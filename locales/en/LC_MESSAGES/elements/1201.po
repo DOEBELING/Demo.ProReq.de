@@ -1,0 +1,172 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1201.md:3
+msgid "BP#1201 Fahrzeugvergabe heute"
+msgstr ""
+
+#: ../../source/elements/1201.md:8
+msgid "Auslöser"
+msgstr ""
+
+#: ../../source/elements/1201.md:11
+msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."
+msgstr "A driver needs a vehicle for the next route."
+
+#: ../../../../../elements/1000-1999/1201.md:12
+msgid ""
+"So läuft die Vergabe vor der Fuhrpark-App. Die Fuhrpark-App ändert diesen"
+" Ablauf in der Fahrzeugvergabe mit der App (BP#1202)."
+msgstr ""
+"This is how vehicles are assigned before the Fleet App. The Fleet App "
+"changes this flow in the vehicle assignment with the app (BP#1202)."
+
+#: ../../../../../elements/1000-1999/1201.md:14
+msgid "Die Fahrerin ruft die Disposition an und fragt nach einem freien Fahrzeug."
+msgstr "The driver calls dispatch and asks for a free vehicle."
+
+#: ../../../../../elements/1000-1999/1201.md:15
+msgid ""
+"Der Disponent sucht in der Datei `Fuhrpark_FINAL_v7.xlsx` ein freies "
+"Fahrzeug."
+msgstr ""
+"The dispatcher searches the file `Fuhrpark_FINAL_v7.xlsx` for a free "
+"vehicle."
+
+#: ../../../../../elements/1000-1999/1201.md:16
+msgid "Der Disponent sagt der Fahrerin ein Fahrzeug zu."
+msgstr "The dispatcher promises the driver a vehicle."
+
+#: ../../../../../elements/1000-1999/1201.md:17
+msgid "Der Disponent trägt den Namen der Fahrerin in die Excel-Liste ein."
+msgstr "The dispatcher enters the driver's name in the Excel list."
+
+#: ../../../../../elements/1000-1999/1201.md:18
+msgid "Die Fahrerin holt den Schlüssel am Schlüsselbrett im Depot."
+msgstr "The driver gets the key from the key board at the depot."
+
+#: ../../../../../elements/1000-1999/1201.md:19
+msgid "Die Fahrerin sucht das Fahrzeug auf dem Hof."
+msgstr "The driver looks for the vehicle in the yard."
+
+#: ../../../../../elements/1000-1999/1201.md:20
+msgid "Die Fahrerin fährt die Tour."
+msgstr "The driver drives the route."
+
+#: ../../../../../elements/1000-1999/1201.md:21
+msgid "Die Fahrerin hängt den Schlüssel an das Schlüsselbrett zurück."
+msgstr "The driver hangs the key back on the key board."
+
+#: ../../../../../elements/1000-1999/1201.md:22
+msgid "Der Disponent trägt die Rückgabe in die Excel-Liste ein."
+msgstr "The dispatcher enters the return in the Excel list."
+
+#: ../../../../../elements/1000-1999/1201.md:24
+msgid "**Schwachstellen**"
+msgstr "**Weaknesses**"
+
+#: ../../../../../elements/1000-1999/1201.md:26
+msgid ""
+"**Schritt 1:** In der Frühschicht zwischen 6:00 und 7:30 Uhr klingelt das"
+" Telefon der Disposition etwa 25-mal. Jeder Anruf kostet zwei bis drei "
+"Minuten."
+msgstr ""
+"**Step 1:** In the early shift between 6:00 and 7:30, the dispatch phone "
+"rings about 25 times. Each call takes two to three minutes."
+
+#: ../../../../../elements/1000-1999/1201.md:27
+msgid ""
+"**Schritt 2:** Die Excel-Liste ist oft nicht aktuell. Ein Fahrzeug gilt "
+"als frei, obwohl jemand es gerade fährt."
+msgstr ""
+"**Step 2:** The Excel list is often out of date. A vehicle counts as free"
+" although someone is driving it right now."
+
+#: ../../../../../elements/1000-1999/1201.md:28
+msgid ""
+"**Schritt 3:** Niemand prüft hier, ob der Führerschein der Fahrerin "
+"kontrolliert ist (RQ#1231)."
+msgstr ""
+"**Step 3:** Nobody checks here whether the driver's licence has been "
+"checked (RQ#1231)."
+
+#: ../../../../../elements/1000-1999/1201.md:29
+msgid ""
+"**Schritt 5:** Etwa zweimal pro Woche fehlt ein Schlüssel. Die Suche "
+"dauert dann 15 bis 30 Minuten."
+msgstr ""
+"**Step 5:** About twice a week a key is missing. The search then takes 15"
+" to 30 minutes."
+
+#: ../../../../../elements/1000-1999/1201.md:30
+msgid ""
+"**Schritt 9:** Die Rückgabe fehlt in etwa jedem fünften Fall in der "
+"Liste. Genau diese Lücken machen später die Suche nach dem Fahrer zur "
+"Tatzeit schwer (BP#1203)."
+msgstr ""
+"**Step 9:** The return is missing from the list in about one case in "
+"five. Exactly these gaps later make it hard to find the driver at the "
+"time of the offence (BP#1203)."
+
+#: ../../../../../elements/1000-1999/1201.md:32
+msgid ""
+"Aus diesem Ablauf entstehen zwei Geschäftsbedarfe: Fahrzeuge stehen, "
+"während andere suchen (CS#1211), und die Buchungsdaten zeigen den wahren "
+"Bedarf an Fahrzeugen (CS#1213)."
+msgstr ""
+
+#: ../../source/elements/1201.md:14
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1201.md:22
+msgid "Ergebnis"
+msgstr ""
+
+#: ../../source/elements/1201.md:23
+msgid ""
+"Die Fahrerin fährt mit einem Fahrzeug los, und die Excel-Liste nennt sie "
+"meistens als Nutzerin."
+msgstr ""
+"The driver drives off with a vehicle, and the Excel list mostly names her"
+" as the user."
+
+#: ../../source/elements/1201.md:26
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1201.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1201.md:41
+msgid "Ursprung von"
+msgstr ""
+
+#: ../../source/elements/1201.md:42
+msgid ""
+"[Fahrzeuge stehen, während andere suchen<sup class=\"proreq-"
+"id\">CS#1211</sup>](1211.md)"
+msgstr ""
+"[Vehicles stand idle while others search<sup class=\"proreq-"
+"id\">CS#1211</sup>](1211.md)"
+

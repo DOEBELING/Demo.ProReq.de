@@ -1,0 +1,97 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1212.md:3
+msgid "CS#1212 Tempoverstöße sind ein Kostentreiber"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1212.md:11
+msgid ""
+"2025 bekam der Kurierdienst 146 Schreiben wegen zu hoher Geschwindigkeit."
+" Dazu kommen die Arbeitszeit der Fuhrparkleitung für jeden Fall, "
+"Fahrverbote, die eine Tour ausfallen lassen, und das Risiko für Unfälle. "
+"Die Versicherung hat bei der letzten Verlängerung nach den Verstößen "
+"gefragt."
+msgstr ""
+"In 2025, the courier service received 146 letters for driving too fast. "
+"On top of that come the working time of fleet management for each case, "
+"driving bans that cancel a route, and the risk of accidents. At the last "
+"renewal, the insurer asked about the violations."
+
+#: ../../../../../elements/1000-1999/1212.md:13
+msgid ""
+"Ein Teil der Ursache ist Zeitdruck auf der Tour. Diese Ursache ist eine "
+"Annahme aus dem Workshop und noch nicht belegt. Eine Auswertung je Fahrer"
+" gab es bisher nicht. So konnte die Fuhrparkleitung mit einzelnen Fahrern"
+" nicht gezielt sprechen."
+msgstr ""
+"Part of the cause is time pressure on the route. This cause is an "
+"assumption from the workshop and not yet proven. Until now, there was no "
+"evaluation per driver. So fleet management could not talk to individual "
+"drivers in a targeted way."
+
+#: ../../source/elements/1212.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1212.md:18
+msgid "Bedarfsart"
+msgstr ""
+
+#: ../../source/elements/1212.md:19
+msgid "Problem"
+msgstr "Problem"
+
+#: ../../source/elements/1212.md:22
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1212.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1212.md:37
+msgid "erfüllt durch"
+msgstr ""
+
+#: ../../source/elements/1212.md:38
+msgid ""
+"[Tempoverstöße des Monats auswerten<sup class=\"proreq-"
+"id\">UC#1327</sup>](1327.md)"
+msgstr ""
+
+#: ../../source/elements/1212.md:39
+msgid "[Eigene Verstöße einsehen<sup class=\"proreq-id\">UC#1328</sup>](1328.md)"
+msgstr ""
+
+#: ../../source/elements/1212.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1212.md:46
+msgid "entsteht in"
+msgstr ""
+
+#: ../../source/elements/1212.md:47
+msgid "[Bußgeldbearbeitung heute<sup class=\"proreq-id\">BP#1203</sup>](1203.md)"
+msgstr ""
+

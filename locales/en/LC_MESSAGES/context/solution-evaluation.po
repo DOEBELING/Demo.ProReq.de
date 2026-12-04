@@ -1,0 +1,325 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/solution-evaluation.md:7
+msgid "Lösungsbewertung"
+msgstr "Solution assessment"
+
+#: ../../source/context/solution-evaluation.md:11
+msgid ""
+"Diese Seite bewertet, ob die Fuhrpark-App den erhofften Wert bringt. Sie "
+"misst gegen die Zielvorgaben der Geschäftsziele. Die Abnahme der App nach"
+" Vertrag ist davon getrennt."
+msgstr ""
+"This page assesses whether the Fleet App brings the hoped-for value. It "
+"measures against the targets of the business goals. The acceptance of the"
+" app under the contract is separate from this."
+
+#: ../../source/context/solution-evaluation.md:13
+msgid "Messgrößen"
+msgstr "Metrics"
+
+#: ../../source/context/solution-evaluation.md:15
+msgid ""
+"Die Fuhrparkleitung und die Disposition haben die Messgrößen im Rückblick"
+" nach sechs Wochen Betrieb festgelegt (EV#1034). Jede Messung bleibt "
+"stehen; eine neue Messung kommt als neue Zeile dazu."
+msgstr ""
+"Fleet management and dispatch set the measures in the retrospective after"
+" six weeks of operation (EV#1034). Every measurement stays; a new "
+"measurement is added as a new row."
+
+#: ../../source/context/solution-evaluation.md:17
+#: ../../source/context/solution-evaluation.md:30
+msgid "Messgröße"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Quelle"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Anhörungsbögen, nach höchstens 5 Arbeitstagen beantwortet"
+msgstr "Hearing forms, answered within 5 working days at most"
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "95 % (GO#1220)"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Verstöße in der Fuhrpark-App"
+msgstr "Violations in the Fleet App"
+
+#: ../../source/context/solution-evaluation.md:17
+#: ../../source/context/solution-evaluation.md:30
+msgid "verpasste Fristen"
+msgstr "missed deadlines"
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "null (GO#1221)"
+msgstr "zero (GO#1221)"
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Fuhrparkleitung"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Anrufe wegen eines Fahrzeugs in der Frühschicht"
+msgstr "Calls about a vehicle in the early shift"
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "höchstens 3 pro Morgen (GO#1223)"
+msgstr "at most 3 per morning (GO#1223)"
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Strichliste der Disposition"
+msgstr "Dispatch's tally sheet"
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Schlüsselsuchen pro Woche"
+msgstr "Key searches per week"
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "null (GO#1223)"
+msgstr "zero (GO#1223)"
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Bußgelder mit Beleg beim Monatsabschluss"
+msgstr "Fines with receipts at the monthly closing"
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "100 % (GO#1225)"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Buchhaltung"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Fahrten ohne Buchung (nur Zettel)"
+msgstr "Trips without a booking (only a note)"
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "kein Ziel, nur beobachtet"
+msgstr "no target, only observed"
+
+#: ../../source/context/solution-evaluation.md:17
+msgid "Zettel am Schlüsselbrett"
+msgstr "Note on the key board"
+
+#: ../../source/context/solution-evaluation.md:26
+msgid "Ergebnisse"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:28
+msgid "Gemessen an v1. Stand der Messung in der Spalte „Zeitraum“."
+msgstr "Measured on v1. Status of the measurement in the column “Period”."
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "Zeitraum"
+msgstr "Period"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "Ergebnis"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "Ziel erreicht?"
+msgstr "Goal reached?"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "5.10.–31.10.2026"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "Anhörungsbögen in 5 Arbeitstagen"
+msgstr "Hearing forms within 5 working days"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "7 von 8 (88 %)"
+msgstr "7 of 8 (88 %)"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "nein, knapp"
+msgstr "no, narrowly"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "1.11.–15.11.2026"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "6 von 6 (100 %)"
+msgstr "6 of 6 (100 %)"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "ja"
+msgstr "yes"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "5.10.–15.11.2026"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "0"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "Oktober 2026"
+msgstr "October 2026"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "Anrufe wegen eines Fahrzeugs"
+msgstr "Calls about a vehicle"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "etwa 6 pro Morgen"
+msgstr "about 6 per morning"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "nein"
+msgstr "no"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "etwa 3 pro Morgen"
+msgstr "about 3 per morning"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "Schlüsselsuchen"
+msgstr "Searching for keys"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "1 (Schlüssel am falschen Haken)"
+msgstr "1 (key on the wrong hook)"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "Monatsabschluss Oktober 2026"
+msgstr "Month-end closing October 2026"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "Bußgelder mit Beleg"
+msgstr "Fines with a receipt"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "100 %"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "Fahrten nur auf dem Zettel"
+msgstr "Trips only on paper"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "4 % aller Fahrten"
+msgstr "4 % of all trips"
+
+#: ../../source/context/solution-evaluation.md:30
+msgid "–"
+msgstr ""
+
+#: ../../source/context/solution-evaluation.md:41
+msgid ""
+"Der Rückgang der Tempoverstöße (GO#1222) lässt sich erst nach dem Start "
+"von v2 messen. Die Auslastung der Fahrzeuge (GO#1224) wertet die "
+"Fuhrparkleitung erstmals im März 2027 aus."
+msgstr ""
+"The drop in speeding violations (GO#1222) can only be measured after the "
+"start of v2. Fleet management evaluates the use of the vehicles (GO#1224)"
+" for the first time in March 2027."
+
+#: ../../source/context/solution-evaluation.md:43
+msgid "Einschränkungen"
+msgstr "Restrictions"
+
+#: ../../source/context/solution-evaluation.md:45
+msgid ""
+"**In der Lösung:** Die Texterkennung liest das Kennzeichen auf Fotos aus "
+"dem Handschuhfach oft nicht. Die Fuhrparkleiterin tippt es dann ab. Das "
+"kostet Minuten, gefährdet aber keine Frist."
+msgstr ""
+"**In the solution:** Text recognition often cannot read the licence plate"
+" on photos from the glove box. The fleet manager then types it in. This "
+"costs minutes, but puts no deadline at risk."
+
+#: ../../source/context/solution-evaluation.md:46
+#, python-format
+msgid ""
+"**In der Lösung:** 11 % der Reservierungen verfallen, weil die Fahrerin "
+"das Fahrzeug nicht in der App übernimmt (CO#1290)."
+msgstr ""
+"**In the solution:** 11 % of reservations expire because the driver does "
+"not take over the vehicle in the app (CO#1290)."
+
+#: ../../source/context/solution-evaluation.md:47
+msgid ""
+"**In der Organisation:** Der eine Fall im Oktober kam zu spät, weil der "
+"Brief vier Tage in der Post der Buchhaltung lag. Die Weitergabe am Tag "
+"des Eingangs (BP#1204, Schritt 1) war noch nicht eingeübt."
+msgstr ""
+"**In the organisation:** The one case in October came too late because "
+"the letter lay in accounting's post for four days. Passing it on on the "
+"day it arrives (BP#1204, step 1) was not yet practised."
+
+#: ../../source/context/solution-evaluation.md:49
+msgid "Empfohlene Maßnahmen"
+msgstr "Recommended measures"
+
+#: ../../source/context/solution-evaluation.md:51
+msgid ""
+"**Behalten:** die Bußgeldbearbeitung mit der App. Sie trifft das "
+"wichtigste Ziel schon im zweiten Monat."
+msgstr ""
+"**Keep:** handling fines with the app. It meets the most important goal "
+"already in the second month."
+
+#: ../../source/context/solution-evaluation.md:52
+msgid ""
+"**Ändern:** eine Erinnerung zur Übernahme des Fahrzeugs (Vorschlag in "
+"CO#1290)."
+msgstr "**Change:** a reminder to take over the vehicle (proposal in CO#1290)."
+
+#: ../../source/context/solution-evaluation.md:53
+msgid ""
+"**Ändern:** Die Buchhaltung legt Briefe der Bußgeldstelle in ein eigenes,"
+" rotes Fach. Ganz ohne App, aber wirksam."
+msgstr ""
+"**Change:** Accounting puts letters from the fine office in a separate "
+"red tray. No app at all, but it works."
+
+#: ../../source/context/solution-evaluation.md:54
+msgid ""
+"**Prüfen:** die Texterkennung mit Fotos aus dem Alltag; das ist eine "
+"Aufgabe für den Betrieb."
+msgstr ""
+"**Check:** the text recognition with photos from everyday work; this is a"
+" task for operations."
+
+#: ../../source/context/solution-evaluation.md:56
+msgid ""
+"Jede Empfehlung wird erst über die Product Ownerin Petra Wendel zur "
+"Arbeit."
+msgstr ""
+"Every recommendation becomes work only through the Product Owner Petra "
+"Wendel."
+

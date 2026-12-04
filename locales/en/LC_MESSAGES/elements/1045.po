@@ -1,0 +1,46 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1045.md:3
+msgid "WA#1045 Daily Scrum um 9:15 Uhr"
+msgstr "WA#1045 Daily Scrum at 9:15"
+
+#: ../../../../../elements/1000-1999/1045.md:9
+msgid ""
+"Die Developers treffen sich jeden Arbeitstag um 9:15 Uhr für höchstens 15"
+" Minuten per Video. Die Kundenseite nimmt nicht teil."
+msgstr ""
+"The Developers meet every working day at 9:15 for at most 15 minutes by "
+"video. The customer side does not take part."
+
+#: ../../../../../elements/1000-1999/1045.md:11
+msgid ""
+"**Übernahme:** übernommen. Entschieden vom Team beim Kick-off am 10. "
+"Februar 2026 (EV#1021)."
+msgstr ""
+"**Adoption:** adopted. Decided by the team at the kick-off on 10 February"
+" 2026 (EV#1021)."
+
+#: ../../source/elements/1045.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

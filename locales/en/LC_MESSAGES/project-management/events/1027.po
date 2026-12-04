@@ -1,0 +1,84 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/events/1027.md:3
+msgid "EV#1027 Datenschutz-Workshop mit Dr. Miriam Sauer (DSFA)"
+msgstr "EV#1027 Data protection workshop with Dr. Miriam Sauer (DPIA)"
+
+#: ../../../../../elements/1000-1999/1027.md:11
+msgid "**Agenda**"
+msgstr "**Agenda**"
+
+#: ../../../../../elements/1000-1999/1027.md:13
+msgid "Welche personenbezogenen Daten verarbeitet die App?"
+msgstr "Which personal data does the app process?"
+
+#: ../../../../../elements/1000-1999/1027.md:14
+msgid "Braucht es eine Datenschutz-Folgenabschätzung (DSFA)?"
+msgstr "Is a data protection impact assessment (DPIA) needed?"
+
+#: ../../../../../elements/1000-1999/1027.md:15
+msgid "Wer darf welche Auswertung sehen?"
+msgstr "Who may see which evaluation?"
+
+#: ../../../../../elements/1000-1999/1027.md:17
+msgid "**Ergebnis**"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1027.md:19
+msgid ""
+"Dr. Miriam Sauer (PE#1112) hält eine DSFA nach Art. 35 DSGVO für nötig, "
+"weil die App Verhalten am Steuer auswertet."
+msgstr ""
+"Dr. Miriam Sauer (PE#1112) considers a DPIA under Art. 35 GDPR necessary "
+"because the app evaluates behaviour at the wheel."
+
+#: ../../../../../elements/1000-1999/1027.md:20
+msgid ""
+"Verantwortlich für die DSFA ist der Kurierdienst. DÖBELING Projektbüro "
+"liefert die Beschreibung des Systems zu (CO#1063)."
+msgstr ""
+"The courier service is responsible for the DPIA. DÖBELING Projektbüro "
+"supplies the description of the system (CO#1063)."
+
+#: ../../../../../elements/1000-1999/1027.md:21
+msgid ""
+"Fotos von Strafzetteln bleiben nur so lange gespeichert, wie das "
+"Verfahren läuft. Die genaue Frist legen Datenschutz und Buchhaltung fest."
+msgstr ""
+"Photos of tickets are stored only as long as the proceedings run. Data "
+"protection and accounting set the exact period."
+
+#: ../../../../../elements/1000-1999/1027.md:22
+msgid ""
+"Eine Rangliste mit Namen ist nur für einen engen Zweck vertretbar: "
+"Bußgelder bearbeiten und mit dem Fahrer sprechen."
+msgstr ""
+
+#: ../../source/project-management/events/1027.md:12
+msgid "Ergebnisse"
+msgstr ""
+
+#: ../../source/project-management/events/1027.md:16
+msgid "Verknüpfungen"
+msgstr ""
+

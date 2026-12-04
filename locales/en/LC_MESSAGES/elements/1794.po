@@ -1,0 +1,58 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1794.md:3
+msgid "CS#1794 Verstoß statt Vergehen"
+msgstr ""
+
+#: ../../source/elements/1794.md:8
+msgid ""
+"Texte der Marke nennen eine Ordnungswidrigkeit im Straßenverkehr "
+"„Verstoß“, nie „Vergehen“, „Delikt“ oder „Sünde“."
+msgstr ""
+"Brand texts call a traffic offence a “violation”, never an “offence”, a "
+"“crime” or a “sin”."
+
+#: ../../../../../elements/1000-1999/1794.md:10
+msgid ""
+"„Vergehen“ und „Delikt“ sind Wörter des Strafrechts und klingen nach "
+"Gericht. Ein Tempoverstoß ist eine Ordnungswidrigkeit, ärgerlich und "
+"teuer, aber kein Verbrechen. „Sünde“ klingt nach Moral; die Fuhrpark-App "
+"urteilt nicht."
+msgstr ""
+"“Misdemeanour” and “delict” are words of criminal law and sound like "
+"court. A speeding violation is an administrative offence: annoying and "
+"expensive, but no crime. “Sin” sounds like morals; the Fleet App does not"
+" judge."
+
+#: ../../../../../elements/1000-1999/1794.md:12
+msgid ""
+"Die Regel setzt für die Texte der App um, was für die Texte des Konzepts "
+"gilt (CX#1813)."
+msgstr ""
+"The rule applies to the app's texts what applies to the concept's texts "
+"(CX#1813)."
+
+#: ../../source/elements/1794.md:11
+msgid "Verknüpfungen"
+msgstr ""
+

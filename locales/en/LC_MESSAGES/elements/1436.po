@@ -1,0 +1,89 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1436.md:3
+msgid "RQ#1436 Angaben aus dem Foto erkennen"
+msgstr ""
+
+#: ../../source/elements/1436.md:8
+msgid ""
+"Die Fuhrpark-App sollte Kennzeichen, Tatzeit, Tatort und Art des "
+"Verstoßes aus dem Foto eines Strafzettels erkennen."
+msgstr ""
+"The Fleet App should recognise the licence plate, time of the offence, "
+"place of the offence and type of violation from the photo of a ticket."
+
+#: ../../source/elements/1436.md:10
+msgid "Beschreibung"
+msgstr ""
+
+#: ../../source/elements/1436.md:13
+msgid "Die Texterkennung übernimmt ein externer Dienst in der EU (CX#1604)."
+msgstr "An external service in the EU does the text recognition (CX#1604)."
+
+#: ../../source/elements/1436.md:16
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1436.md:24
+msgid "Kano-Kategorie"
+msgstr ""
+
+#: ../../source/elements/1436.md:25
+msgid "Begeisterungsmerkmal"
+msgstr ""
+
+#: ../../source/elements/1436.md:26
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1436.md:27
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/55>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/3f9c2a1/backend/documents/src/main/kotlin/OcrClient.kt#L31>"
+msgstr ""
+
+#: ../../source/elements/1436.md:30
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1436.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1436.md:45
+msgid "geprüft durch"
+msgstr ""
+
+#: ../../source/elements/1436.md:46
+msgid "[Anhörungsbogen erfassen<sup class=\"proreq-id\">TC#1512</sup>](1512.md)"
+msgstr ""
+
+#: ../../source/elements/1436.md:47
+msgid "realisiert durch"
+msgstr ""
+
+#: ../../source/elements/1436.md:48
+msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgstr ""
+

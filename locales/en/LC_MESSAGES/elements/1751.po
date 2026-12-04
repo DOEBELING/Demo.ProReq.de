@@ -1,0 +1,48 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1751.md:3
+msgid "CX#1751 Tatzeit"
+msgstr ""
+
+#: ../../source/elements/1751.md:8
+msgid ""
+"Datum und Uhrzeit, zu denen eine Ordnungswidrigkeit nach Angabe der "
+"Behörde begangen wurde."
+msgstr ""
+"Date and time at which, according to the authority, an administrative "
+"offence was committed."
+
+#: ../../../../../elements/1000-1999/1751.md:11
+msgid ""
+"Die Tatzeit steht auf jedem Schreiben der Bußgeldstelle. Mit ihr und dem "
+"Kennzeichen sucht die Fuhrpark-App die Buchung, die zu diesem Zeitpunkt "
+"lief (UC#1325)."
+msgstr ""
+"The time of the offence is on every letter from the fine office. With it "
+"and the licence plate, the Fleet App searches for the booking that was "
+"running at that time (UC#1325)."
+
+#: ../../source/elements/1751.md:11
+msgid "Verknüpfungen"
+msgstr ""
+

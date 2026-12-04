@@ -1,0 +1,382 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1652.md:3
+msgid "ARC5#1652 Buchungsdienst"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1652.md:11
+msgid ""
+"Der Buchungsdienst verwaltet Fahrzeuge, Buchungen, Reservierungen und "
+"Rückgaben. Er beantwortet die Frage „Wer hatte das Fahrzeug zu dieser "
+"Zeit?“ für den Belegdienst (ARC5#1653)."
+msgstr ""
+"The booking service manages vehicles, bookings, reservations and returns."
+" It answers the question “Who had the vehicle at this time?” for the "
+"receipt service (ARC5#1653)."
+
+#: ../../../../../elements/1000-1999/1652.md:13
+msgid ""
+"**Er verbirgt:** wie Buchungen ohne Netz nachträglich eingespielt und "
+"Konflikte gelöst werden (ARC9#1685)."
+msgstr ""
+"**It hides:** how bookings made without a network are added later and how"
+" conflicts are solved (ARC9#1685)."
+
+#: ../../../../../elements/1000-1999/1652.md:15
+msgid ""
+"Er ist der einzige Baustein, der eine Buchung einem Namen zuordnet. Der "
+"Auswertungsdienst bekommt von ihm nur Pseudonyme (ARC8#1669)."
+msgstr ""
+"It is the only building block that links a booking to a name. The "
+"evaluation service gets only pseudonyms from it (ARC8#1669)."
+
+#: ../../source/elements/1652.md:10
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1652.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1652.md:25
+msgid "realisiert"
+msgstr ""
+
+#: ../../source/elements/1652.md:26
+msgid ""
+"[Freie Fahrzeuge sofort sehen<sup class=\"proreq-"
+"id\">RQ#1400</sup>](1400.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:27
+msgid ""
+"[Ende der Fahrt beim Buchen angeben<sup class=\"proreq-"
+"id\">RQ#1401</sup>](1401.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:28
+msgid ""
+"[Freies Fahrzeug für einen Zeitraum buchen<sup class=\"proreq-"
+"id\">RQ#1402</sup>](1402.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:29
+msgid "[Privatfahrt kennzeichnen<sup class=\"proreq-id\">RQ#1404</sup>](1404.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:30
+msgid ""
+"[Überschneidende Buchung ablehnen<sup class=\"proreq-"
+"id\">RQ#1405</sup>](1405.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:31
+msgid ""
+"[Eigene Reservierung zuerst zeigen<sup class=\"proreq-"
+"id\">RQ#1408</sup>](1408.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:32
+msgid "[Reservierung übernehmen<sup class=\"proreq-id\">RQ#1409</sup>](1409.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:33
+msgid ""
+"[Nächstes freies Fahrzeug nennen<sup class=\"proreq-"
+"id\">RQ#1410</sup>](1410.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:34
+msgid ""
+"[Nachricht, wenn ein Fahrzeug frei wird<sup class=\"proreq-"
+"id\">RQ#1411</sup>](1411.md)"
+msgstr ""
+"[Message when a vehicle becomes free<sup class=\"proreq-"
+"id\">RQ#1411</sup>](1411.md)"
+
+#: ../../source/elements/1652.md:35
+msgid ""
+"[Fahrzeug ohne Schlüssel sperren<sup class=\"proreq-"
+"id\">RQ#1413</sup>](1413.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:36
+msgid ""
+"[Disposition über fehlenden Schlüssel informieren<sup class=\"proreq-"
+"id\">RQ#1414</sup>](1414.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:37
+msgid ""
+"[Reservierung für denselben Tag<sup class=\"proreq-"
+"id\">RQ#1415</sup>](1415.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:38
+msgid ""
+"[Freie Fahrzeuge ab dem Beginn zeigen<sup class=\"proreq-"
+"id\">RQ#1416</sup>](1416.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:39
+msgid ""
+"[Für eine Fahrerin oder einen Fahrer reservieren<sup class=\"proreq-"
+"id\">RQ#1417</sup>](1417.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:40
+msgid "[Reservierung melden<sup class=\"proreq-id\">RQ#1418</sup>](1418.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:41
+msgid ""
+"[Fahrzeug derselben Klasse vorschlagen<sup class=\"proreq-"
+"id\">RQ#1419</sup>](1419.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:42
+msgid ""
+"[Zustand jedes Fahrzeugs zeigen<sup class=\"proreq-"
+"id\">RQ#1420</sup>](1420.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:43
+msgid ""
+"[Buchende Person und Ende zeigen<sup class=\"proreq-"
+"id\">RQ#1421</sup>](1421.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:44
+msgid ""
+"[Namen nur für Disposition und Fuhrparkleitung<sup class=\"proreq-"
+"id\">RQ#1422</sup>](1422.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:45
+msgid ""
+"[Übersicht ohne Neuladen aktuell<sup class=\"proreq-"
+"id\">RQ#1423</sup>](1423.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:46
+msgid ""
+"[Auslastung je Fahrzeugklasse<sup class=\"proreq-"
+"id\">RQ#1424</sup>](1424.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:47
+msgid ""
+"[Überfälliges Fahrzeug markieren<sup class=\"proreq-"
+"id\">RQ#1425</sup>](1425.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:48
+msgid ""
+"[Buchung durch die Disposition verlängern<sup class=\"proreq-"
+"id\">RQ#1426</sup>](1426.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:49
+msgid "[Buchung beenden<sup class=\"proreq-id\">RQ#1427</sup>](1427.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:50
+msgid ""
+"[Kilometerstand bei der Rückgabe<sup class=\"proreq-"
+"id\">RQ#1428</sup>](1428.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:51
+msgid ""
+"[Fahrzeug nach der Rückgabe freigeben<sup class=\"proreq-"
+"id\">RQ#1429</sup>](1429.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:52
+msgid ""
+"[Schadensmeldung an die Fuhrparkleitung<sup class=\"proreq-"
+"id\">RQ#1431</sup>](1431.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:53
+msgid "[An die Rückgabe erinnern<sup class=\"proreq-id\">RQ#1432</sup>](1432.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:54
+msgid ""
+"[Buchung zur Tatzeit finden<sup class=\"proreq-"
+"id\">RQ#1445</sup>](1445.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:55
+msgid ""
+"[Buchungen um die Tatzeit zeigen<sup class=\"proreq-"
+"id\">RQ#1449</sup>](1449.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:56
+msgid ""
+"[Privatfahrt beim Fall zeigen<sup class=\"proreq-"
+"id\">RQ#1458</sup>](1458.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:57
+msgid ""
+"[Buchung im Morgenpeak in zwei Sekunden<sup class=\"proreq-"
+"id\">RQ#1630</sup>](1630.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:58
+msgid ""
+"[Fuhrpark-Übersicht in drei Sekunden<sup class=\"proreq-"
+"id\">RQ#1631</sup>](1631.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:66
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1652.md:74
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1652.md:75
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1652.md:76
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Risk&quot;,1]],&quot;t&quot;:&quot;Danach"
+" nach Art sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1652.md:77
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;accepted&quot;,0]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1652.md:78
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;5&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1652.md:79
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1700\" data-t=\"0\" data-kd=\"1|0\" "
+"data-st=\"1|0\" data-pr=\"5|0\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1700</span>"
+msgstr ""
+
+#: ../../source/elements/1652.md:80
+msgid "[Konflikte nach Rückgaben ohne Netz löst nur eine einfache Regel](1700.md)"
+msgstr ""
+
+#: ../../source/elements/1652.md:82
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1652.md:84
+msgid ""
+"Der Buchungsdienst übernimmt Aktionen aus der Warteschlange einer App in "
+"der Reihenfolge ihres Eintreffens. Kommt eine Rückgabe erst nach der "
+"nächsten Buchung desselben Fahrzeugs an, zeigt die Übersicht kurz einen "
+"falschen Stand. Die Ermittlung des Fahrers zur Tatzeit kann dann eine "
+"falsche Zeit nutzen."
+msgstr ""
+"The booking service takes over actions from an app's queue in the order "
+"they arrive. If a return arrives only after the next booking of the same "
+"vehicle, the overview briefly shows a wrong state. Finding the driver at "
+"the time of the offence may then use a wrong time."
+
+#: ../../source/elements/1652.md:86
+msgid ""
+"**Wenn nichts geschieht:** Etwa zweimal im Monat muss die Disposition "
+"einen Stand von Hand korrigieren. Bei einem Strafzettel in dieser Zeit "
+"prüft die Fuhrparkleitung den Fahrer von Hand."
+msgstr ""
+"**If nothing happens:** About twice a month, dispatch must correct a "
+"status by hand. If a ticket arrives for this time, fleet management "
+"checks the driver by hand."
+
+#: ../../source/elements/1652.md:88
+msgid ""
+"**Maßnahme:** In v2 bekommt jede Aktion die Uhrzeit des Geräts, und der "
+"Buchungsdienst sortiert danach. Aufwand etwa drei Tage."
+msgstr ""
+"**Measure:** In v2, every action gets the time of the device, and the "
+"booking service sorts by it. Effort about three days."
+
+#: ../../source/elements/1652.md:90
+msgid ""
+"**Entscheidung:** Jonas Ebert (PE#1102) und Petra Wendel (PE#1106) nehmen"
+" die Schuld für v1 bewusst in Kauf. Der Fall ist selten, und der Go-live "
+"am 5. Oktober 2026 war wichtiger. Die Maßnahme ist für v2 geplant."
+msgstr ""
+"**Decision:** Jonas Ebert (PE#1102) and Petra Wendel (PE#1106) knowingly "
+"accept the debt for v1. The case is rare, and the go-live on 5 October "
+"2026 was more important. The measure is planned for v2."
+
+#: ../../source/elements/1652.md:91
+msgid "Risk"
+msgstr ""
+
+#: ../../source/elements/1652.md:92
+msgid ""
+"<span class=\"c-st\" title=\"accepted\"><span class=\"status acc\"><span "
+"class=\"proreq-visually-hidden\">accepted</span></span></span><span "
+"class=\"c-sw\">accepted</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"accepted\"><span class=\"status acc\"><span "
+"class=\"proreq-visually-hidden\">accepted</span></span></span><span "
+"class=\"c-sw\">accepted</span>"
+
+#: ../../source/elements/1652.md:93
+msgid "5"
+msgstr ""
+

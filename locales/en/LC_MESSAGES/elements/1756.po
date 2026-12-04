@@ -1,0 +1,61 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1756.md:3
+msgid "CX#1756 Strafzettel"
+msgstr ""
+
+#: ../../source/elements/1756.md:8
+msgid ""
+"Alltagswort im Projekt für jedes Schreiben einer Behörde zu einem "
+"Verkehrsverstoß mit einem Firmenfahrzeug."
+msgstr ""
+"Everyday word in the project for any letter from an authority about a "
+"traffic violation with a company vehicle."
+
+#: ../../../../../elements/1000-1999/1756.md:12
+msgid ""
+"Der Strafzettel ist der Oberbegriff. Wo die Art des Schreibens zählt, "
+"nennt der Text das genaue Schreiben, z. B. den Anhörungsbogen oder den "
+"Bußgeldbescheid. Auch ein Verwarnungsgeld (CX#1757) kommt als Strafzettel"
+" an."
+msgstr ""
+"\"Ticket\" is the general term. Where the type of letter matters, the "
+"text names the exact letter, e.g. the hearing form or the penalty notice."
+" A warning fine (CX#1757) also arrives as a ticket."
+
+#: ../../source/elements/1756.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1756.md:19
+msgid "Synonyms"
+msgstr "Synonyms"
+
+#: ../../source/elements/1756.md:20
+msgid "Knöllchen, Bußgeldschreiben"
+msgstr "Parking tickets, fine letters"
+
+#: ../../source/elements/1756.md:23
+msgid "Verknüpfungen"
+msgstr ""
+

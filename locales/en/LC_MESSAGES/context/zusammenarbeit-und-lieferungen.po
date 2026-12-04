@@ -1,0 +1,210 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:7
+msgid "8. Projektabwicklung"
+msgstr "8. Project execution"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:11
+msgid ""
+"Die Seite sagt, was der Kurierdienst von der Projektabwicklung verlangt "
+"und was er selbst beisteuert. Wie das Team intern arbeitet, steht in den "
+"Arbeitsvereinbarungen in Bereich 2; wer welche Rolle hat, auf der Seite "
+"der Beteiligten."
+msgstr ""
+"The page says what the courier service expects from the running of the "
+"project and what it contributes itself. How the team works internally is "
+"in the working agreements in area 2; who has which role is on the page of"
+" the stakeholders."
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:13
+msgid "Was der Kurierdienst verlangt"
+msgstr "What the courier service requires"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:15
+msgid ""
+"**Eine Ansprechperson je Seite.** Für DÖBELING ist das Clara Neumeier "
+"(PE#1101), für den Kurierdienst Petra Wendel (PE#1106)."
+msgstr ""
+"**One contact person on each side.** For DÖBELING this is Clara Neumeier "
+"(PE#1101), for the courier service Petra Wendel (PE#1106)."
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:16
+msgid ""
+"**Ein Review alle zwei Wochen.** Die Fuhrparkleitung sieht den Stand im "
+"Sprint Review (WA#1044)."
+msgstr ""
+"**A review every two weeks.** Fleet management sees the progress in the "
+"Sprint Review (WA#1044)."
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:17
+msgid ""
+"**Der Code beim Kunden.** Gebaut wird nur in der Pipeline des "
+"Kurierdienstes (RQ#1615); der Code wird dorthin gespiegelt."
+msgstr ""
+"**The code at the customer.** Builds happen only in the courier service's"
+" pipeline (RQ#1615); the code is mirrored there."
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:18
+msgid ""
+"**Umgang mit den Daten des Kunden.** Er folgt der Arbeitsvereinbarung zu "
+"Fahrer- und Bußgelddaten (WA#1047)."
+msgstr ""
+"**Handling the customer's data.** He follows the working agreement on "
+"driver and fine data (WA#1047)."
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:20
+msgid "Lieferungen"
+msgstr "Deliveries"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "Lieferung"
+msgstr "Delivery"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "Form"
+msgstr "Form"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "Termin"
+msgstr ""
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "Konzept mit Lasten- und Pflichtenheft"
+msgstr "Concept with tender and performance specification"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "dieses Buch; zum Vertrag ein Export der Baseline als PDF"
+msgstr "this book; for the contract, an export of the baseline as PDF"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "zur Konzeptfreigabe (MS#1011)"
+msgstr "for the concept approval (MS#1011)"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "App und Backend von v1"
+msgstr "App and backend of v1"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "signierte Versionen aus der Pipeline"
+msgstr "signed versions from the pipeline"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "zum Go-live von v1 (MS#1014)"
+msgstr "at the go-live of v1 (MS#1014)"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "Kurzanleitung und Betriebshandbuch"
+msgstr "Quick guide and operations manual"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "PDF und in der App"
+msgstr "PDF and in the app"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "zwei Wochen vor dem Go-live von v1"
+msgstr "two weeks before the go-live of v1"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "App und Backend von v2"
+msgstr "App and backend of v2"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:22
+msgid "zum Go-live von v2 (MS#1017)"
+msgstr "at the go-live of v2 (MS#1017)"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:29
+msgid "Was der Kurierdienst beisteuert"
+msgstr "What the courier service contributes"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:31
+msgid "Beistellung"
+msgstr "Provision by the customer"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:31
+msgid "Gebraucht ab"
+msgstr "Needed from"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:31
+msgid "Zugang zum GitLab und zur Container-Plattform für das Team"
+msgstr "Access to GitLab and to the container platform for the team"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:31
+msgid "April 2026"
+msgstr "April 2026"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:31
+msgid "40 alte Bescheide zur Erprobung der Texterkennung"
+msgstr "40 old notices for testing the text recognition"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:31
+msgid "Testmandant des Firmenkontos"
+msgstr "Test tenant of the company account"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:31
+msgid "Mai 2026"
+msgstr "May 2026"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:31
+msgid "Firmenkonto mit zweitem Faktor für alle Fahrerinnen und Fahrer (RQ#1622)"
+msgstr "Company account with a second factor for all drivers (RQ#1622)"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:31
+msgid "August 2026"
+msgstr "August 2026"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:31
+msgid "Schlüsselbrett mit nummerierten Haken, je Fahrzeug einer (RQ#1620)"
+msgstr "Key board with numbered hooks, one per vehicle (RQ#1620)"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:31
+msgid "vor dem Probebetrieb im September 2026"
+msgstr "before the trial run in September 2026"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:39
+msgid "Fehlt eine Beistellung, verschiebt sich der Termin, der von ihr abhängt."
+msgstr "If a contribution is missing, the date that depends on it moves."
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:41
+msgid "Termine der Abnahme"
+msgstr "Acceptance dates"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:43
+msgid ""
+"Die Termine sind Meilensteine des Projektsteckbriefs; hier stehen nur die"
+" Verweise. Was bei der Abnahme geprüft wird, steht in Kapitel 6."
+msgstr ""
+"The dates are milestones of the project profile; only the references are "
+"here. What is checked at acceptance is in chapter 6."
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:45
+msgid "Konzeptfreigabe im Mai 2026 (MS#1011)"
+msgstr "Concept approval in May 2026 (MS#1011)"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:46
+msgid "Abnahme von v1 im November 2026 nach sechs Wochen Betrieb (MS#1015)"
+msgstr "Acceptance of v1 in November 2026 after six weeks of operation (MS#1015)"
+
+#: ../../source/context/zusammenarbeit-und-lieferungen.md:47
+msgid "Abnahme von v2 sechs Wochen nach dem Go-live im April 2027 (MS#1017)"
+msgstr "Acceptance of v2 six weeks after the go-live in April 2027 (MS#1017)"
+

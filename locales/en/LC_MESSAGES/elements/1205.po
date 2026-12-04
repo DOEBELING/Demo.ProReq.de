@@ -1,0 +1,130 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1205.md:3
+msgid "BP#1205 Führerscheinkontrolle"
+msgstr ""
+
+#: ../../source/elements/1205.md:8
+msgid "Auslöser"
+msgstr ""
+
+#: ../../source/elements/1205.md:11
+msgid ""
+"Das Halbjahr beginnt im Januar oder Juli, oder eine neue Fahrerin fängt "
+"an."
+msgstr "The half-year starts in January or July, or a new driver starts work."
+
+#: ../../../../../elements/1000-1999/1205.md:12
+msgid ""
+"Der Halter muss prüfen, ob die Fahrer seiner Fahrzeuge eine gültige "
+"Fahrerlaubnis haben. Beim Kurierdienst Bleifuß läuft das so:"
+msgstr ""
+"The keeper must check whether the drivers of their vehicles hold a valid "
+"driving licence. At Kurierdienst Bleifuß it works like this:"
+
+#: ../../../../../elements/1000-1999/1205.md:14
+msgid ""
+"Die Fuhrparkleiterin hängt im Depot einen Aushang mit den Terminen der "
+"Kontrolle auf."
+msgstr ""
+"The fleet manager puts up a notice in the depot with the dates of the "
+"check."
+
+#: ../../../../../elements/1000-1999/1205.md:15
+msgid "Die Fahrerin zeigt ihren Führerschein im Büro der Fuhrparkleitung vor."
+msgstr "The driver shows her driving licence in the fleet management office."
+
+#: ../../../../../elements/1000-1999/1205.md:16
+msgid ""
+"Die Fuhrparkleiterin prüft Klasse, Gültigkeit und Auflagen des "
+"Führerscheins."
+msgstr ""
+"The fleet manager checks the class, validity and conditions of the "
+"driving licence."
+
+#: ../../../../../elements/1000-1999/1205.md:17
+msgid "Die Fuhrparkleiterin trägt Datum und Ergebnis in die Kontrollliste ein."
+msgstr "The fleet manager enters the date and the result in the check list."
+
+#: ../../../../../elements/1000-1999/1205.md:18
+msgid "Die Fuhrparkleiterin erinnert alle, die nach zwei Wochen noch fehlen."
+msgstr "The fleet manager reminds everyone who is still missing after two weeks."
+
+#: ../../../../../elements/1000-1999/1205.md:19
+msgid ""
+"Die Fuhrparkleiterin gibt die Liste der kontrollierten Fahrer an die "
+"Disposition."
+msgstr "The fleet manager gives the list of checked drivers to dispatch."
+
+#: ../../../../../elements/1000-1999/1205.md:21
+msgid ""
+"Die Regeln dazu: Die Kontrolle findet spätestens alle 6 Monate statt "
+"(RQ#1232). Ohne gültige Kontrolle bucht niemand ein Fahrzeug (RQ#1231)."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1205.md:23
+msgid "**Schwachstellen**"
+msgstr "**Weaknesses**"
+
+#: ../../../../../elements/1000-1999/1205.md:25
+msgid ""
+"**Schritt 4:** Die Kontrollliste ist aus Papier. Die Disposition sieht "
+"sie nicht."
+msgstr "**Step 4:** The checklist is on paper. Dispatch does not see it."
+
+#: ../../../../../elements/1000-1999/1205.md:26
+msgid ""
+"**Schritt 6:** Die Liste kommt bei der Disposition oft erst Wochen später"
+" an. Bis dahin vergibt die Disposition Fahrzeuge ohne Prüfung."
+msgstr ""
+"**Step 6:** The list often reaches dispatch only weeks later. Until then,"
+" dispatch gives out vehicles without a check."
+
+#: ../../../../../elements/1000-1999/1205.md:28
+msgid ""
+"Einen eigenen Soll-Prozess gibt es noch nicht. Die Fuhrpark-App übernimmt"
+" seit v1 nur das Datum der letzten Kontrolle und sperrt die Buchung "
+"danach. Ob die Kontrolle selbst in die App wandert, ist offen (CO#1291)."
+msgstr ""
+"There is no target process of its own yet. Since v1, the Fleet App only "
+"takes over the date of the last check and blocks booking after it. "
+"Whether the check itself moves into the app is open (CO#1291)."
+
+#: ../../source/elements/1205.md:14
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1205.md:22
+msgid "Ergebnis"
+msgstr ""
+
+#: ../../source/elements/1205.md:23
+msgid ""
+"Für jede Fahrerin und jeden Fahrer liegt eine Kontrolle vor, die "
+"höchstens 6 Monate alt ist."
+msgstr "For each driver there is a check that is at most 6 months old."
+
+#: ../../source/elements/1205.md:26
+msgid "Verknüpfungen"
+msgstr ""
+

@@ -1,0 +1,66 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1254.md:3
+msgid "CX#1254 Anhörungsbogen"
+msgstr ""
+
+#: ../../source/elements/1254.md:8
+msgid ""
+"Schreiben der Bußgeldstelle an den Halter, das nach dem Fahrer zur "
+"Tatzeit fragt und eine Frist für die Antwort setzt."
+msgstr ""
+"Letter from the fine office to the keeper that asks for the driver at the"
+" time of the offence and sets a deadline for the answer."
+
+#: ../../../../../elements/1000-1999/1254.md:12
+msgid ""
+"Ein Anhörungsbogen gehört zu genau einem Verstoß (CX#1253). Er kommt "
+"meist zwei bis drei Wochen nach der Tat und lässt 2 Wochen Frist. Er ist "
+"**eingegangen** mit dem Datum des Posteingangs. Die Fuhrparkleitung "
+"antwortet innerhalb von 5 Arbeitstagen (RQ#1236); dann ist er "
+"**beantwortet**. Ohne Antwort ist am Ende die **Frist verstrichen**, und "
+"eine Fahrtenbuchauflage droht."
+msgstr ""
+"A hearing form belongs to exactly one violation (CX#1253). It usually "
+"comes two to three weeks after the offence and allows 2 weeks. It is "
+"**received** with the date it arrived in the mail. Fleet management "
+"answers within 5 working days (RQ#1236); then it is **answered**. Without"
+" an answer, the **deadline has passed** at the end, and a logbook order "
+"is a threat."
+
+#: ../../source/elements/1254.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1254.md:19
+msgid "Zustände"
+msgstr ""
+
+#: ../../source/elements/1254.md:20
+msgid "eingegangen, beantwortet, Frist verstrichen"
+msgstr "received, answered, deadline missed"
+
+#: ../../source/elements/1254.md:23
+msgid "Verknüpfungen"
+msgstr ""
+

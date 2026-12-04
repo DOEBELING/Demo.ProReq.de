@@ -1,0 +1,188 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1231.md:3
+msgid "RQ#1231 Nur mit kontrolliertem Führerschein buchen"
+msgstr ""
+
+#: ../../source/elements/1231.md:8
+msgid ""
+"Wer ein Fahrzeug bucht, muss eine Führerscheinkontrolle haben, die "
+"höchstens 6 Monate alt ist."
+msgstr ""
+"Whoever books a vehicle shall have a driving licence check that is at "
+"most 6 months old."
+
+#: ../../source/elements/1231.md:10
+msgid "Beschreibung"
+msgstr ""
+
+#: ../../source/elements/1231.md:13
+msgid ""
+"Verhaltensregel. Der Halter haftet, wenn er ein Fahrzeug an jemanden ohne"
+" gültige Fahrerlaubnis gibt. Die Kontrolle selbst regelt die "
+"Führerscheinkontrolle (BP#1205). Ändern darf die Regel die "
+"Geschäftsführung."
+msgstr ""
+"Rule of conduct. The keeper is liable if he gives a vehicle to someone "
+"without a valid driving licence. The check itself is ruled by the driving"
+" licence check (BP#1205). Management may change the rule."
+
+#: ../../source/elements/1231.md:16
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1231.md:24
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1231.md:25
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/47>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/3f9c2a1/backend/booking/rules.py#L42>"
+msgstr ""
+
+#: ../../source/elements/1231.md:28
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1231.md:38
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1231.md:46
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1231.md:47
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1231.md:48
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Open"
+" Point&quot;,1]],&quot;t&quot;:&quot;Danach nach Art "
+"sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1231.md:49
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1231.md:50
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;3&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1231.md:51
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1291\" data-t=\"0\" data-kd=\"0|0\" "
+"data-st=\"0|0\" data-pr=\"3|0\"></span><span "
+"class=\"c-id\">CO#1291</span>"
+msgstr ""
+
+#: ../../source/elements/1231.md:52
+msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](1291.md)"
+msgstr ""
+
+#: ../../source/elements/1231.md:54
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1231.md:56
+msgid ""
+"Die Führerscheinkontrolle läuft weiter auf Papier. Die Fuhrpark-App kennt"
+" nur das Datum der letzten Kontrolle, das die Fuhrparkleitung von Hand "
+"einträgt. Soll die Kontrolle selbst in die App, etwa mit einer Erinnerung"
+" an die Fahrer vor Ablauf der 6 Monate?"
+msgstr ""
+"The driving licence check stays on paper. The Fleet App knows only the "
+"date of the last check, which fleet management enters by hand. Should the"
+" check itself move into the app, for example with a reminder to the "
+"drivers before the 6 months run out?"
+
+#: ../../source/elements/1231.md:58
+msgid "**Optionen**"
+msgstr ""
+
+#: ../../source/elements/1231.md:60
+msgid ""
+"\\- **A (empfohlen):** Für v2 einen Soll-Prozess beschreiben; die "
+"Erinnerung ist eine kleine Erweiterung."
+msgstr ""
+"\\- **A (recommended):** Describe a target process for v2; the reminder "
+"is a small extension."
+
+#: ../../source/elements/1231.md:61
+msgid ""
+"**B:** Bei Papier bleiben. Das Datum in der App reicht für die Sperre der"
+" Buchung."
+msgstr ""
+"**B:** Stay with paper. The date in the app is enough to block the "
+"booking."
+
+#: ../../source/elements/1231.md:62
+msgid "Open Point"
+msgstr ""
+
+#: ../../source/elements/1231.md:63
+msgid ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+
+#: ../../source/elements/1231.md:64
+msgid "3"
+msgstr ""
+

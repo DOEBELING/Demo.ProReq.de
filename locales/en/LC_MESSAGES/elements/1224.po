@@ -1,0 +1,47 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1224.md:3
+msgid "GO#1224 Der Fuhrpark hat die richtige Größe"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1224.md:10
+msgid ""
+"Die Geschäftsführung entscheidet über die Zahl der Fahrzeuge nach den "
+"gebuchten Stunden, nicht nach Gefühl."
+msgstr ""
+"The management decides on the number of vehicles by the booked hours, not"
+" by gut feeling."
+
+#: ../../../../../elements/1000-1999/1224.md:12
+#, python-format
+msgid ""
+"**Zielvorgabe:** Auslastung der Fahrzeuge zwischen 6:00 und 18:00 Uhr; "
+"Ausgangswert unbekannt, Ziel: mindestens 75 % im Mittel. Die Entscheidung"
+" über die Leasingverträge fällt bis 30.09.2027, nach sechs Monaten "
+"Buchungsdaten."
+msgstr ""
+
+#: ../../source/elements/1224.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

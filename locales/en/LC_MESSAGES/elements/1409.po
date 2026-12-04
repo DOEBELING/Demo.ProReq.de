@@ -1,0 +1,103 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1409.md:3
+msgid "RQ#1409 Reservierung übernehmen"
+msgstr ""
+
+#: ../../source/elements/1409.md:8
+msgid ""
+"Die Fahrerin oder der Fahrer muss eine eigene offene Reservierung mit "
+"einem Schritt übernehmen können."
+msgstr "The driver shall be able to take over an own open reservation in one step."
+
+#: ../../source/elements/1409.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1409.md:19
+msgid "Kano-Kategorie"
+msgstr ""
+
+#: ../../source/elements/1409.md:20
+msgid "Basismerkmal"
+msgstr ""
+
+#: ../../source/elements/1409.md:21
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1409.md:22
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/31>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/3f9c2a1/backend/booking/src/main/kotlin/ReservationService.kt#L101>"
+msgstr ""
+
+#: ../../source/elements/1409.md:23
+msgid "Kundennutzen"
+msgstr ""
+
+#: ../../source/elements/1409.md:24
+msgid ""
+"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu suchen](1140.md): "
+"Lena fährt los, ohne Daten noch einmal einzugeben."
+msgstr ""
+
+#: ../../source/elements/1409.md:27
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1409.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1409.md:42
+msgid "begründet durch"
+msgstr ""
+
+#: ../../source/elements/1409.md:43
+msgid ""
+"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup class=\"proreq-"
+"id\">CS#1140</sup>](1140.md)"
+msgstr ""
+"[Wants to be on time for the route without looking for keys<sup class"
+"=\"proreq-id\">CS#1140</sup>](1140.md)"
+
+#: ../../source/elements/1409.md:44
+msgid "geprüft durch"
+msgstr ""
+
+#: ../../source/elements/1409.md:45
+msgid ""
+"[Reservierung innerhalb von 30 Minuten übernehmen<sup class=\"proreq-"
+"id\">TC#1502</sup>](1502.md)"
+msgstr ""
+
+#: ../../source/elements/1409.md:46
+msgid "realisiert durch"
+msgstr ""
+
+#: ../../source/elements/1409.md:47
+msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgstr ""
+

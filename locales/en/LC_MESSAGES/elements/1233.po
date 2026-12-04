@@ -1,0 +1,69 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1233.md:3
+msgid "RQ#1233 Fahrer zur Tatzeit ist, wer gebucht hat"
+msgstr "RQ#1233 The driver at the time of the offence is the person who booked"
+
+#: ../../source/elements/1233.md:8
+msgid ""
+"Als Fahrer zur Tatzeit muss die Person gelten, deren Buchung des "
+"Fahrzeugs die Tatzeit umfasst."
+msgstr ""
+"The driver at the time of the offence shall be the person whose booking "
+"of the vehicle covers the time of the offence."
+
+#: ../../source/elements/1233.md:10
+msgid "Beschreibung"
+msgstr ""
+
+#: ../../source/elements/1233.md:13
+msgid ""
+"Definitorische Regel. Hat zur Tatzeit niemand gebucht, ermittelt die "
+"Fuhrparkleitung den Fahrer wie bisher durch Nachfragen. Die Person "
+"bekommt vor der Benennung die Gelegenheit, sich zu äußern. Ändern darf "
+"die Regel die Fuhrparkleitung, nach Rücksprache mit dem Betriebsrat."
+msgstr ""
+"Definitional rule. If nobody booked at the time of the offence, fleet "
+"management finds the driver as before by asking around. The person gets "
+"the chance to comment before being named. Fleet management may change the"
+" rule after consulting the works council."
+
+#: ../../source/elements/1233.md:16
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1233.md:24
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1233.md:25
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/63>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/8d1e07b/backend/fines/driver_lookup.py#L12>"
+msgstr ""
+
+#: ../../source/elements/1233.md:28
+msgid "Verknüpfungen"
+msgstr ""
+

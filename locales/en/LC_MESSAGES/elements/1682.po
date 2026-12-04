@@ -1,0 +1,152 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1682.md:3
+msgid "ARC9#1682 Betrieb im Rechenzentrum des Kurierdienstes statt in einer Cloud"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1682.md:10
+msgid "Kontext"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1682.md:12
+msgid ""
+"Das Backend braucht einen Ort zum Betrieb. Der Kurierdienst betreibt in "
+"Nürnberg ein kleines Rechenzentrum mit einer Container-Plattform für "
+"seine Tourenplanung. Die IT hat mit Felix Rademacher (PE#1111) eine "
+"Person für den Betrieb."
+msgstr ""
+"The backend needs a place to run. The courier service runs a small data "
+"centre in Nuremberg with a container platform for its route planning. "
+"With Felix Rademacher (PE#1111), IT has one person for operations."
+
+#: ../../../../../elements/1000-1999/1682.md:14
+msgid "Entscheidungstreiber"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1682.md:16
+msgid ""
+"Personendaten liegen im Rechenzentrum des Kurierdienstes in Nürnberg "
+"(RQ#1610)."
+msgstr ""
+"Personal data is stored in the courier service's data centre in Nuremberg"
+" (RQ#1610)."
+
+#: ../../../../../elements/1000-1999/1682.md:17
+msgid "Gebaut und ausgeliefert wird nur über die Pipeline des Kunden (RQ#1615)."
+msgstr ""
+"Building and delivery happen only through the customer's pipeline "
+"(RQ#1615)."
+
+#: ../../../../../elements/1000-1999/1682.md:18
+msgid "Das Backend ist von 5 bis 22 Uhr zu 99,5 % verfügbar (RQ#1632)."
+msgstr "The backend is available from 5:00 to 22:00 at 99.5 % (RQ#1632)."
+
+#: ../../../../../elements/1000-1999/1682.md:20
+msgid "Optionen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1682.md:22
+msgid "**A:** die Container-Plattform im Rechenzentrum des Kurierdienstes."
+msgstr "**A:** the container platform in the courier service's data centre."
+
+#: ../../../../../elements/1000-1999/1682.md:23
+msgid "**B:** eine Cloud mit Rechenzentrum in der EU, betrieben von DÖBELING."
+msgstr "**B:** a cloud with a data centre in the EU, run by DÖBELING."
+
+#: ../../../../../elements/1000-1999/1682.md:24
+msgid "**C:** ein gemieteter Server bei einem Hoster in Deutschland."
+msgstr "**C:** a rented server at a hosting provider in Germany."
+
+#: ../../../../../elements/1000-1999/1682.md:26
+msgid "Entscheidung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1682.md:28
+msgid ""
+"A. Nur A erfüllt die Vorgabe zum Speicherort ohne Ausnahme. Die Pipeline "
+"des Kunden liefert schon heute auf diese Plattform aus."
+msgstr ""
+"A. Only A meets the rule on the storage location without exception. The "
+"customer's pipeline already delivers to this platform today."
+
+#: ../../../../../elements/1000-1999/1682.md:30
+msgid ""
+"B wäre nach der Vorgabe nicht erlaubt. Die Geschäftsführung wollte die "
+"Vorgabe für die Fuhrpark-App auch nicht ändern. C verliert, weil die IT "
+"einen zweiten Ort für Sicherung und Überwachung einrichten müsste."
+msgstr ""
+"B would not be allowed by the rule. The management also did not want to "
+"change the rule for the Fleet App. C loses because IT would have to set "
+"up a second place for backup and monitoring."
+
+#: ../../../../../elements/1000-1999/1682.md:32
+msgid "Konsequenzen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1682.md:34
+msgid ""
+"Gut: Sicherung, Überwachung und Updates laufen wie für die anderen "
+"Systeme des Kurierdienstes."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1682.md:35
+msgid "Gut: Kein weiterer Vertrag zur Auftragsverarbeitung für den Betrieb."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1682.md:36
+msgid ""
+"Schlecht: Die Verfügbarkeit hängt am einzigen Rechenzentrum; es gibt "
+"keinen zweiten Standort. Die eigene Buchung ohne Netz (RQ#1633) und das "
+"Schlüsselbrett überbrücken einen Ausfall am Morgen."
+msgstr ""
+
+#: ../../source/elements/1682.md:10
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1682.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1682.md:25
+msgid "adressiert"
+msgstr ""
+
+#: ../../source/elements/1682.md:26
+msgid ""
+"[Daten im EU-Rechenzentrum in Nürnberg<sup class=\"proreq-"
+"id\">RQ#1610</sup>](1610.md)"
+msgstr ""
+
+#: ../../source/elements/1682.md:27
+msgid ""
+"[Bauen und Ausliefern nur über die Pipeline des Kunden<sup class"
+"=\"proreq-id\">RQ#1615</sup>](1615.md)"
+msgstr ""
+
+#: ../../source/elements/1682.md:28
+msgid ""
+"[Verfügbarkeit von 5 bis 22 Uhr<sup class=\"proreq-"
+"id\">RQ#1632</sup>](1632.md)"
+msgstr ""
+

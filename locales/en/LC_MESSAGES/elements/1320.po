@@ -1,0 +1,297 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1320.md:3
+msgid "UC#1320 Fahrzeug buchen"
+msgstr ""
+
+#: ../../source/elements/1320.md:8
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/elements/1320.md:11
+msgid ""
+"Lena hat für ihre Tour ein freies Fahrzeug gebucht und hält den Schlüssel"
+" in der Hand."
+msgstr ""
+"Lena has booked a free vehicle for her route and holds the key in her "
+"hand."
+
+#: ../../../../../elements/1000-1999/1320.md:23
+msgid ""
+"Die Fahrerin oder der Fahrer bucht im Depot ein freies Fahrzeug für die "
+"Tour und übernimmt es. Die App zeigt, an welchem Haken der Schlüssel "
+"hängt. Niemand muss dafür die Disposition anrufen."
+msgstr ""
+"In the depot, the driver books a free vehicle for the route and takes it "
+"over. The app shows on which hook the key hangs. Nobody has to call "
+"dispatch for this."
+
+#: ../../source/elements/1320.md:14
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1320.md:22
+msgid "Prozessschritte"
+msgstr ""
+
+#: ../../source/elements/1320.md:23
+msgid "[BP#1202 Fahrzeugvergabe mit der App](1202.md): 1, 2, 4"
+msgstr ""
+
+#: ../../source/elements/1320.md:28
+msgid "Flows"
+msgstr ""
+
+#: ../../source/elements/1320.md:34
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Ein freies Fahrzeug sofort "
+"buchen](1330.md)</span> `FL#1330`"
+msgstr ""
+
+#: ../../source/elements/1320.md:38
+msgid ""
+"Lena kommt am Dienstag um 6:40 Uhr ins Depot Nürnberg. Ihre Tour nach "
+"Fürth beginnt um 7:00 Uhr."
+msgstr ""
+"Lena arrives at the Nuremberg depot on Tuesday at 6:40. Her route to "
+"Fürth starts at 7:00."
+
+#: ../../source/elements/1320.md:46
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Reserviertes Fahrzeug "
+"übernehmen](1331.md)</span> `FL#1331`"
+msgstr ""
+
+#: ../../source/elements/1320.md:54
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Kein Fahrzeug frei](1332.md)</span> "
+"`FL#1332`"
+msgstr ""
+
+#: ../../source/elements/1320.md:62
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Schlüssel hängt nicht am "
+"Haken](1333.md)</span> `FL#1333`"
+msgstr ""
+
+#: ../../source/elements/1320.md:68
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1320.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1320.md:83
+msgid "bindet ein"
+msgstr ""
+
+#: ../../source/elements/1320.md:84
+msgid ""
+"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
+"id\">UC#1329</sup>](1329.md)"
+msgstr ""
+
+#: ../../source/elements/1320.md:85
+msgid "erfüllt"
+msgstr ""
+
+#: ../../source/elements/1320.md:86
+msgid ""
+"[Sofort ein freies Fahrzeug finden<sup class=\"proreq-"
+"id\">CS#1130</sup>](1130.md)"
+msgstr ""
+
+#: ../../source/elements/1320.md:87
+msgid ""
+"[Fahrzeuge stehen, während andere suchen<sup class=\"proreq-"
+"id\">CS#1211</sup>](1211.md)"
+msgstr ""
+"[Vehicles stand idle while others search<sup class=\"proreq-"
+"id\">CS#1211</sup>](1211.md)"
+
+#: ../../source/elements/1320.md:88
+msgid "enthält"
+msgstr ""
+
+#: ../../source/elements/1320.md:89
+msgid ""
+"[Fahrzeug buchen: Realisierung<sup class=\"proreq-"
+"id\">ARC6#1590</sup>](1590.md)"
+msgstr ""
+
+#: ../../source/elements/1320.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1320.md:96
+msgid "Supporting Actor"
+msgstr ""
+
+#: ../../source/elements/1320.md:97
+msgid ""
+"[Disponentin oder Disponent<sup class=\"proreq-"
+"id\">CX#1302</sup>](1302.md)"
+msgstr ""
+
+#: ../../source/elements/1320.md:98
+msgid ""
+"[Push-Dienst der Mobilplattformen<sup class=\"proreq-"
+"id\">CX#1602</sup>](1602.md)"
+msgstr ""
+
+#: ../../source/elements/1320.md:99
+msgid "unterstützt"
+msgstr ""
+
+#: ../../source/elements/1320.md:100
+msgid ""
+"[Fahrzeugvergabe mit der App<sup class=\"proreq-"
+"id\">BP#1202</sup>](1202.md)"
+msgstr ""
+
+#: ../../source/elements/1320.md:101
+msgid "Primary Actor"
+msgstr ""
+
+#: ../../source/elements/1320.md:102
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgstr ""
+
+#: ../../source/elements/1320.md:110
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1320.md:118
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1320.md:119
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1320.md:120
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Risk&quot;,1]],&quot;t&quot;:&quot;Danach"
+" nach Art sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1320.md:121
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1320.md:122
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;2&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1320.md:123
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1052\" data-t=\"0\" data-kd=\"1|0\" "
+"data-st=\"0|0\" data-pr=\"2|0\"></span><span "
+"class=\"c-id\">CO#1052</span>"
+msgstr ""
+
+#: ../../source/elements/1320.md:124
+msgid "[Fahrerinnen und Fahrer nutzen die App nicht](1052.md)"
+msgstr ""
+
+#: ../../source/elements/1320.md:126
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1320.md:128
+msgid ""
+"Wenn Fahrer weiter einfach den Schlüssel vom Brett nehmen, fehlt die "
+"Buchung (UC#1320). Dann findet die Fuhrparkleitung zu einem Strafzettel "
+"keinen Fahrer, und das Product Goal ist verfehlt (GO#1001). Ursache wären"
+" Zeitdruck am Morgen und Misstrauen gegen eine Überwachung."
+msgstr ""
+"If drivers keep simply taking the key from the board, the booking is "
+"missing (UC#1320). Then fleet management finds no driver for a ticket, "
+"and the Product Goal is missed (GO#1001). The causes would be time "
+"pressure in the morning and distrust of surveillance."
+
+#: ../../source/elements/1320.md:130
+msgid ""
+"**Behandlung:** mindern. Den Schlüssel gibt es ab November nur noch gegen"
+" eine Buchung in der App. Die Einführung läuft über die Frühbesprechung "
+"und über Kolleginnen wie Lena Hofmann (EV#1030). Petra Wendel misst jeden"
+" Monat den Anteil gebuchter Fahrten. Das Ziel ist mehr als 95 Prozent."
+msgstr ""
+"**Treatment:** reduce. From November the key is only given out against a "
+"booking in the app. The rollout runs through the morning meeting and "
+"through colleagues like Lena Hofmann (EV#1030). Petra Wendel measures the"
+" share of booked trips every month. The goal is more than 95 percent."
+
+#: ../../source/elements/1320.md:132
+msgid ""
+"Stand nach sechs Wochen: 87 Prozent (EV#1034). Vier Fahrer in Teilzeit "
+"buchen noch selten."
+msgstr ""
+
+#: ../../source/elements/1320.md:133
+msgid "Risk"
+msgstr ""
+
+#: ../../source/elements/1320.md:134
+msgid ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+
+#: ../../source/elements/1320.md:135
+msgid "2"
+msgstr ""
+

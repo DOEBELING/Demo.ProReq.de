@@ -1,0 +1,253 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1120.md:3
+msgid "PE#1120 Kurierfahrerinnen und Kurierfahrer"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1120.md:15
+msgid ""
+"Die 52 Fahrerinnen und Fahrer holen morgens ein Fahrzeug im Depot und "
+"bringen es abends zurück. Viele kommen kurz vor dem Start der Tour und "
+"wollen ohne Umweg losfahren. Ein Smartphone hat jede und jeder; Apps "
+"nutzen sie zum Navigieren und für die Lieferscheine. Einige haben schon "
+"Anhörungsbögen bekommen. Das Gerücht vom Ranking „Bleifuß des Monats“ hat"
+" viele misstrauisch gemacht."
+msgstr ""
+"The 52 drivers pick up a vehicle at the depot in the morning and bring it"
+" back in the evening. Many arrive shortly before the route starts and "
+"want to leave without a detour. Everyone has a smartphone; they use apps "
+"for navigation and for delivery notes. Some have already received hearing"
+" forms. The rumour of a \"Lead Foot of the Month\" ranking has made many "
+"suspicious."
+
+#: ../../source/elements/1120.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1120.md:18
+msgid "Rolle im Buying Center"
+msgstr ""
+
+#: ../../source/elements/1120.md:19
+msgid "Anwender"
+msgstr ""
+
+#: ../../source/elements/1120.md:22
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1120.md:26
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1120.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1120.md:41
+msgid "hat Bedarf"
+msgstr ""
+
+#: ../../source/elements/1120.md:42
+msgid ""
+"[Sofort ein freies Fahrzeug finden<sup class=\"proreq-"
+"id\">CS#1130</sup>](1130.md)"
+msgstr ""
+
+#: ../../source/elements/1120.md:43
+msgid ""
+"[Fair und nachvollziehbar behandelt werden<sup class=\"proreq-"
+"id\">CS#1134</sup>](1134.md)"
+msgstr ""
+
+#: ../../source/elements/1120.md:44
+msgid "hat Motiv"
+msgstr ""
+
+#: ../../source/elements/1120.md:45
+msgid ""
+"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup class=\"proreq-"
+"id\">CS#1140</sup>](1140.md)"
+msgstr ""
+"[Wants to be on time for the route without looking for keys<sup class"
+"=\"proreq-id\">CS#1140</sup>](1140.md)"
+
+#: ../../source/elements/1120.md:46
+msgid ""
+"[Will nicht an den Pranger gestellt werden<sup class=\"proreq-"
+"id\">CS#1144</sup>](1144.md)"
+msgstr ""
+
+#: ../../source/elements/1120.md:47
+msgid "Herkunft von"
+msgstr ""
+
+#: ../../source/elements/1120.md:48
+msgid "[Die Pünktlichstarter<sup class=\"proreq-id\">PE#1150</sup>](1150.md)"
+msgstr ""
+
+#: ../../source/elements/1120.md:49
+msgid "[Die Pranger-Gegner<sup class=\"proreq-id\">PE#1151</sup>](1151.md)"
+msgstr ""
+
+#: ../../source/elements/1120.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1120.md:56
+msgid "spielt"
+msgstr ""
+
+#: ../../source/elements/1120.md:57
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgstr ""
+
+#: ../../source/elements/1120.md:58
+msgid "Mitglieder"
+msgstr ""
+
+#: ../../source/elements/1120.md:59
+msgid "[Lena Hofmann<sup class=\"proreq-id\">PE#1108</sup>](1108.md)"
+msgstr ""
+
+#: ../../source/elements/1120.md:60
+msgid "[Dennis Brandt<sup class=\"proreq-id\">PE#1109</sup>](1109.md)"
+msgstr ""
+
+#: ../../source/elements/1120.md:68
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1120.md:76
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1120.md:77
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1120.md:78
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Risk&quot;,1]],&quot;t&quot;:&quot;Danach"
+" nach Art sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1120.md:79
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1120.md:80
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;2&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1120.md:81
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1052\" data-t=\"0\" data-kd=\"1|0\" "
+"data-st=\"0|0\" data-pr=\"2|0\"></span><span "
+"class=\"c-id\">CO#1052</span>"
+msgstr ""
+
+#: ../../source/elements/1120.md:82
+msgid "[Fahrerinnen und Fahrer nutzen die App nicht](1052.md)"
+msgstr ""
+
+#: ../../source/elements/1120.md:84
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1120.md:86
+msgid ""
+"Wenn Fahrer weiter einfach den Schlüssel vom Brett nehmen, fehlt die "
+"Buchung (UC#1320). Dann findet die Fuhrparkleitung zu einem Strafzettel "
+"keinen Fahrer, und das Product Goal ist verfehlt (GO#1001). Ursache wären"
+" Zeitdruck am Morgen und Misstrauen gegen eine Überwachung."
+msgstr ""
+"If drivers keep simply taking the key from the board, the booking is "
+"missing (UC#1320). Then fleet management finds no driver for a ticket, "
+"and the Product Goal is missed (GO#1001). The causes would be time "
+"pressure in the morning and distrust of surveillance."
+
+#: ../../source/elements/1120.md:88
+msgid ""
+"**Behandlung:** mindern. Den Schlüssel gibt es ab November nur noch gegen"
+" eine Buchung in der App. Die Einführung läuft über die Frühbesprechung "
+"und über Kolleginnen wie Lena Hofmann (EV#1030). Petra Wendel misst jeden"
+" Monat den Anteil gebuchter Fahrten. Das Ziel ist mehr als 95 Prozent."
+msgstr ""
+"**Treatment:** reduce. From November the key is only given out against a "
+"booking in the app. The rollout runs through the morning meeting and "
+"through colleagues like Lena Hofmann (EV#1030). Petra Wendel measures the"
+" share of booked trips every month. The goal is more than 95 percent."
+
+#: ../../source/elements/1120.md:90
+msgid ""
+"Stand nach sechs Wochen: 87 Prozent (EV#1034). Vier Fahrer in Teilzeit "
+"buchen noch selten."
+msgstr ""
+
+#: ../../source/elements/1120.md:91
+msgid "Risk"
+msgstr ""
+
+#: ../../source/elements/1120.md:92
+msgid ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+
+#: ../../source/elements/1120.md:93
+msgid "2"
+msgstr ""
+

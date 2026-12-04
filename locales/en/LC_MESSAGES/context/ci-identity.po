@@ -1,0 +1,190 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/ci-identity.md:6
+msgid "Wofür Bleifuß steht"
+msgstr "What Bleifuß stands for"
+
+#: ../../source/context/ci-identity.md:8
+msgid ""
+"Diese Seite hält fest, wie sich der Kurierdienst Bleifuß selbst sieht und"
+" wie er sich verhält. Sie ist die Grundlage für Farben, Schrift und Ton "
+"der Fuhrpark-App. Mission und Vision des Projekts stehen im "
+"Projektsteckbrief; hier steht nur die Marke."
+msgstr ""
+"This page records how Kurierdienst Bleifuß sees itself and how it "
+"behaves. It is the basis for the colours, type and tone of the Fleet App."
+" The project's mission and vision are in the project profile; this page "
+"only covers the brand."
+
+#: ../../source/context/ci-identity.md:10
+msgid "Wie der Kurierdienst sich beschreibt"
+msgstr "How the courier service describes itself"
+
+#: ../../source/context/ci-identity.md:12
+msgid ""
+"So hat die Geschäftsführung die Marke im Kick-off am 10. Februar 2026 "
+"beschrieben (EV#1021):"
+msgstr ""
+"This is how the management described the brand at the kick-off on 10 "
+"February 2026 (EV#1021):"
+
+#: ../../source/context/ci-identity.md:14
+msgid ""
+"Der Name ist der Familienname des Gründers. Das Team macht Witze darüber,"
+" und die Familie macht mit."
+msgstr ""
+"The name is the founder's family name. The team makes jokes about it, and"
+" the family joins in."
+
+#: ../../source/context/ci-identity.md:15
+msgid ""
+"Bleifuß ist schnell, weil die Touren gut geplant sind, nicht weil jemand "
+"rast."
+msgstr ""
+"Bleifuß is fast because the routes are well planned, not because someone "
+"speeds."
+
+#: ../../source/context/ci-identity.md:16
+msgid "Pakete kommen pünktlich an, und Fahrzeuge kommen heil zurück."
+msgstr "Parcels arrive on time, and vehicles come back in one piece."
+
+#: ../../source/context/ci-identity.md:18
+msgid ""
+"Die Schwäche hat die Geschäftsführung gleich mitgenannt: Bei so einem "
+"Namen glauben manche, die Firma belohne Rasen. Zwei knapp verpasste "
+"Fahrtenbuchauflagen im Jahr 2025 haben das nicht leichter gemacht."
+msgstr ""
+
+#: ../../source/context/ci-identity.md:20
+msgid "Markenkern"
+msgstr "Brand core"
+
+#: ../../source/context/ci-identity.md:22
+msgid "**Schnell. Aber nicht zu schnell.**"
+msgstr "**Fast. But not too fast.**"
+
+#: ../../source/context/ci-identity.md:24
+msgid ""
+"Der Claim fasst den Markenkern in fünf Wörtern. Bleifuß verspricht "
+"Kundinnen und Kunden Tempo bei der Zustellung. Den eigenen Leuten "
+"verspricht Bleifuß, dass niemand für dieses Tempo seinen Führerschein "
+"riskieren muss."
+msgstr ""
+"The claim sums up the brand core in five words. Bleifuß promises "
+"customers speed in delivery. To its own people, Bleifuß promises that "
+"nobody has to risk their driving licence for this speed."
+
+#: ../../source/context/ci-identity.md:26
+msgid ""
+"Das Logo erzählt dasselbe: ein Fuß mit kleinen Flügeln. Er ist leicht und"
+" flink, aber er tritt nicht aufs Gas. Und er steht immer gerade "
+"(CS#1791)."
+msgstr ""
+
+#: ../../source/context/ci-identity.md:28
+msgid "Werte"
+msgstr ""
+
+#: ../../source/context/ci-identity.md:30
+msgid "Wert"
+msgstr "Value"
+
+#: ../../source/context/ci-identity.md:30
+msgid "Was er im Alltag heißt"
+msgstr "What it means in everyday life"
+
+#: ../../source/context/ci-identity.md:30
+msgid "Pünktlich"
+msgstr "On time"
+
+#: ../../source/context/ci-identity.md:30
+msgid "Die Tour fängt rechtzeitig an, weil das Fahrzeug bereitsteht."
+msgstr "The route starts on time because the vehicle is ready."
+
+#: ../../source/context/ci-identity.md:30
+msgid "Fair"
+msgstr "Fair"
+
+#: ../../source/context/ci-identity.md:30
+msgid ""
+"Jede Person wird nach den gleichen Regeln behandelt, auch bei "
+"Strafzetteln."
+msgstr "Every person is treated by the same rules, also for tickets."
+
+#: ../../source/context/ci-identity.md:30
+msgid "Offen"
+msgstr "Open"
+
+#: ../../source/context/ci-identity.md:30
+msgid "Wer etwas über sich erfasst, kann es selbst einsehen."
+msgstr "Whoever records something about themselves can view it themselves."
+
+#: ../../source/context/ci-identity.md:30
+msgid "Mit Humor"
+msgstr "With humour"
+
+#: ../../source/context/ci-identity.md:30
+msgid "Witze über den Namen gern, über Menschen nie."
+msgstr "Jokes about the name, yes; about people, never."
+
+#: ../../source/context/ci-identity.md:37
+msgid "Verhalten"
+msgstr "Behaviour"
+
+#: ../../source/context/ci-identity.md:39
+msgid ""
+"Das Verhalten des Kurierdienstes zeigt die Marke stärker als jedes Logo. "
+"Für die Fuhrpark-App heißt das:"
+msgstr ""
+"The courier service's behaviour shows the brand more strongly than any "
+"logo. For the Fleet App, this means:"
+
+#: ../../source/context/ci-identity.md:41
+msgid ""
+"Ein Strafzettel ist kein Urteil über eine Person. Die Fuhrparkleitung "
+"spricht zuerst mit der Fahrerin oder dem Fahrer, bevor sie ihren Namen "
+"der Bußgeldstelle nennt."
+msgstr ""
+"A ticket is not a judgement about a person. Fleet management first talks "
+"to the driver before it gives their name to the fine office."
+
+#: ../../source/context/ci-identity.md:42
+msgid ""
+"Niemand wird öffentlich mit seinen Verstößen gezeigt. Gewürdigt wird, wer"
+" gut fährt: der Schutzengel des Monats (CX#1767)."
+msgstr ""
+
+#: ../../source/context/ci-identity.md:43
+msgid "Ein Witz trifft nie eine Person (CS#1796)."
+msgstr "A joke never targets a person (CS#1796)."
+
+#: ../../source/context/ci-identity.md:45
+msgid ""
+"Wie diese Haltung in Anforderungen wird, steht in den Use Cases der "
+"Bußgeldbearbeitung und der Monatsauswertung. Das Kapitel „Sprache und "
+"Tonalität“ sagt, wie die Marke dabei spricht."
+msgstr ""
+"How this attitude becomes requirements is in the use cases of fine "
+"handling and of the monthly evaluation. The chapter “Language and tone” "
+"says how the brand speaks there."
+

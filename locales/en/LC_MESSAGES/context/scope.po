@@ -1,0 +1,186 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/scope.md:6
+msgid "Umfang und Abgrenzung"
+msgstr "Scope and boundaries"
+
+#: ../../source/context/scope.md:10
+msgid ""
+"Diese Seite sagt, was das Projekt liefert, was ausdrücklich nicht, und "
+"wer wofür verantwortlich ist. Einzelheiten stehen in den Anwendungsfällen"
+" und im Lasten- und Pflichtenheft."
+msgstr ""
+"This page says what the project delivers, what it explicitly does not, "
+"and who is responsible for what. Details are in the use cases and in the "
+"tender and performance specification."
+
+#: ../../source/context/scope.md:12
+msgid "Was das Projekt umfasst"
+msgstr "What the project includes"
+
+#: ../../source/context/scope.md:14
+msgid ""
+"Fahrzeuge buchen, reservieren und zurückgeben, mit einer Übersicht des "
+"ganzen Fuhrparks (UJ#1310)."
+msgstr ""
+"Book, reserve and return vehicles, with an overview of the whole fleet "
+"(UJ#1310)."
+
+#: ../../source/context/scope.md:15
+msgid ""
+"Strafzettel als Foto erfassen, den Fahrer zur Tatzeit ermitteln und ihn "
+"der Bußgeldstelle benennen (UJ#1311)."
+msgstr ""
+"Record tickets as a photo, find the driver at the time of the offence and"
+" name them to the fine office (UJ#1311)."
+
+#: ../../source/context/scope.md:16
+msgid ""
+"Ab Version v2: die Tempoverstöße des Monats auswerten, die eigenen "
+"Verstöße einsehen und den „Schutzengel des Monats“ küren (UJ#1312)."
+msgstr ""
+
+#: ../../source/context/scope.md:17
+msgid ""
+"Die App für iOS und Android und ihr Backend, mit Anmeldung über das "
+"Firmenkonto."
+msgstr ""
+"The app for iOS and Android and its back end, with sign-in through the "
+"company account."
+
+#: ../../source/context/scope.md:18
+msgid "Die Betreuung der App bis Ende 2029 (MS#1018)."
+msgstr "Support of the app until the end of 2029 (MS#1018)."
+
+#: ../../source/context/scope.md:20
+msgid "Was nicht dazugehört"
+msgstr "What is not part of it"
+
+#: ../../source/context/scope.md:22
+msgid "Routenplanung und die Verteilung der Sendungen auf Touren."
+msgstr "Route planning and the distribution of the parcels to routes."
+
+#: ../../source/context/scope.md:23
+msgid "Tankkarten und die Abrechnung von Kraftstoff oder Strom."
+msgstr "Fuel cards and the billing of fuel or electricity."
+
+#: ../../source/context/scope.md:24
+msgid "Wartung, Werkstatt und Hauptuntersuchung der Fahrzeuge."
+msgstr "Maintenance, workshop and main inspection of the vehicles."
+
+#: ../../source/context/scope.md:25
+msgid ""
+"Der Abzug von Bußgeldern vom Lohn. Die App übergibt nur die Belege an die"
+" Lohnbuchhaltung (CX#1603)."
+msgstr ""
+"Deducting fines from wages. The app only passes the receipts to payroll "
+"(CX#1603)."
+
+#: ../../source/context/scope.md:26
+msgid ""
+"Die Erkennung von Tempoverstößen durch Telematik. Das prüft erst die "
+"Erkundung E1."
+msgstr ""
+"Detecting speeding violations with telematics. Only exploration E1 tests "
+"this."
+
+#: ../../source/context/scope.md:27
+msgid "Eine öffentliche Rangliste mit Namen. Sie ist abgelehnt (CO#1060)."
+msgstr "A public ranking with names. It is rejected (CO#1060)."
+
+#: ../../source/context/scope.md:29
+msgid "Wer wofür verantwortlich ist"
+msgstr "Who is responsible for what"
+
+#: ../../source/context/scope.md:31
+msgid ""
+"**DÖBELING Projektbüro:** Konzept, Entwicklung von App und Backend, "
+"Tests, Betreuung."
+msgstr ""
+"**DÖBELING Projektbüro:** concept, development of app and backend, tests,"
+" support."
+
+#: ../../source/context/scope.md:32
+msgid ""
+"**Kurierdienst Bleifuß, Fuhrparkleitung:** fachliche Freigabe, Pflege der"
+" Fahrzeugdaten, Bearbeitung der Bußgelder."
+msgstr ""
+"**Kurierdienst Bleifuß, fleet management:** business approval, upkeep of "
+"the vehicle data, handling of the fines."
+
+#: ../../source/context/scope.md:33
+msgid ""
+"**Kurierdienst Bleifuß, IT:** GitLab mit Bauen, Signieren und Hochladen "
+"in die Stores, Betrieb im Rechenzentrum in Nürnberg, die Konten in den "
+"App-Stores."
+msgstr ""
+"**Kurierdienst Bleifuß, IT:** GitLab with building, signing and uploading"
+" to the stores, operation in the data centre in Nuremberg, the accounts "
+"in the app stores."
+
+#: ../../source/context/scope.md:34
+msgid ""
+"**Kurierdienst Bleifuß, Geschäftsführung und Betriebsrat:** die "
+"Betriebsvereinbarung (MS#1012)."
+msgstr ""
+"**Kurierdienst Bleifuß, management and works council:** the works "
+"agreement (MS#1012)."
+
+#: ../../source/context/scope.md:35
+msgid ""
+"**Kurierdienst Bleifuß mit der Datenschutzbeauftragten:** die "
+"Datenschutz-Folgenabschätzung (CO#1063)."
+msgstr ""
+"**Kurierdienst Bleifuß with the data protection officer:** the data "
+"protection impact assessment (CO#1063)."
+
+#: ../../source/context/scope.md:37
+msgid "Wovon der Umfang abhängt"
+msgstr "What the scope depends on"
+
+#: ../../source/context/scope.md:39
+msgid ""
+"**Gesetze:** die Straßenverkehrs-Zulassungs-Ordnung mit der "
+"Fahrtenbuchauflage, das Ordnungswidrigkeitenrecht mit den Fristen der "
+"Anhörung, die DSGVO und das Betriebsverfassungsgesetz."
+msgstr ""
+"**Laws:** the German Road Traffic Licensing Regulations (StVZO) with the "
+"logbook order, the law on administrative offences with the deadlines of "
+"the hearing, the GDPR and the Works Constitution Act."
+
+#: ../../source/context/scope.md:40
+msgid ""
+"**Teile, die andere liefern:** das Firmenkonto (CX#1601), der Push-Dienst"
+" der Mobilplattformen (CX#1602) und der Texterkennungsdienst in der EU "
+"(CX#1604)."
+msgstr ""
+"**Parts that others deliver:** the company account (CX#1601), the push "
+"service of the mobile platforms (CX#1602) and the text recognition "
+"service in the EU (CX#1604)."
+
+#: ../../source/context/scope.md:41
+msgid ""
+"**Einsatz:** nur im eigenen Betrieb; die App ist kein Produkt für den "
+"Markt."
+msgstr "**Use:** only within the company; the app is not a product for the market."
+

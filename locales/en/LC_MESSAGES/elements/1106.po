@@ -1,0 +1,213 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1106.md:3
+msgid "PE#1106 Petra Wendel"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1106.md:13
+msgid ""
+"Petra ist auf Seite des Kurierdienstes die Product Owner. Sie gibt die "
+"fachlichen Inhalte frei und koordiniert die Einführung im Depot. Bisher "
+"pflegt sie die Datei `Fuhrpark_FINAL_v7.xlsx`."
+msgstr ""
+"On the courier service's side, Petra is the Product Owner. She approves "
+"the business content and coordinates the introduction in the depot. So "
+"far she maintains the file `Fuhrpark_FINAL_v7.xlsx`."
+
+#: ../../source/elements/1106.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1106.md:18
+msgid "Funktion"
+msgstr ""
+
+#: ../../source/elements/1106.md:19
+msgid "Fuhrparkleiterin, Kurierdienst Bleifuß GmbH"
+msgstr "Fleet manager, Kurierdienst Bleifuß GmbH"
+
+#: ../../source/elements/1106.md:20
+msgid "Rollen"
+msgstr ""
+
+#: ../../source/elements/1106.md:21
+msgid "customer product owner, Stakeholder"
+msgstr "customer product owner, stakeholder"
+
+#: ../../source/elements/1106.md:22
+msgid "E-Mail"
+msgstr ""
+
+#: ../../source/elements/1106.md:23
+msgid ""
+"[petra.wendel@kurierdienst-bleifuss.example](<mailto:petra.wendel"
+"@kurierdienst-bleifuss.example>)"
+msgstr ""
+"[petra.wendel@kurierdienst-bleifuss.example](<mailto:petra.wendel"
+"@kurierdienst-bleifuss.example>)"
+
+#: ../../source/elements/1106.md:24
+msgid "Telefon"
+msgstr ""
+
+#: ../../source/elements/1106.md:25
+msgid "[+49 911 555 0106](<tel:+499115550106>)"
+msgstr ""
+
+#: ../../source/elements/1106.md:28
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1106.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1106.md:43
+msgid "gehört zu"
+msgstr ""
+
+#: ../../source/elements/1106.md:44
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgstr ""
+
+#: ../../source/elements/1106.md:52
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1106.md:60
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1106.md:61
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1106.md:62
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Risk&quot;,1]],&quot;t&quot;:&quot;Danach"
+" nach Art sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1106.md:63
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;overcome&quot;,0]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1106.md:64
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;2&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1106.md:65
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1050\" data-t=\"0\" data-kd=\"1|0\" "
+"data-st=\"5|0\" data-pr=\"2|0\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1050</span>"
+msgstr ""
+
+#: ../../source/elements/1106.md:66
+msgid "[Die Product Owner des Kunden fehlt im Sommer](1050.md)"
+msgstr ""
+
+#: ../../source/elements/1106.md:68
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1106.md:70
+msgid ""
+"Petra Wendel (PE#1106) geht von Juli bis September 2026 in Elternzeit. In"
+" dieser Zeit fehlt die fachliche Freigabe, und Fragen zur Fuhrparkleitung"
+" bleiben liegen. Das träfe genau die Monate der Umsetzung und den Beta-"
+"Test (MS#1013)."
+msgstr ""
+"Petra Wendel (PE#1106) goes on parental leave from July to September "
+"2026. During this time the business approval is missing, and questions "
+"for fleet management stay open. This would hit exactly the months of the "
+"build and the beta test (MS#1013)."
+
+#: ../../source/elements/1106.md:72
+msgid ""
+"**Behandlung:** mindern. Gökhan Yılmaz (PE#1107) übernimmt ab Juli die "
+"fachliche Freigabe (WA#1043). Petra übergibt ihm im Juni alle offenen "
+"Fragen in zwei Terminen. Clara Neumeier prüft jeden Monat, ob Freigaben "
+"länger als eine Woche warten."
+msgstr ""
+"**Treatment:** reduce. Gökhan Yılmaz (PE#1107) takes over the business "
+"approval from July (WA#1043). In June, Petra hands all open questions "
+"over to him in two meetings. Every month, Clara Neumeier checks whether "
+"approvals wait longer than one week."
+
+#: ../../source/elements/1106.md:74
+msgid ""
+"**Entscheidung:** Das Risiko ist eingetreten und überstanden. Gökhan hat "
+"in den drei Monaten 41 Inhalte freigegeben; keine Freigabe wartete länger"
+" als vier Tage. Petra ist seit Oktober zurück."
+msgstr ""
+"**Decision:** The risk occurred and is over. In the three months, Gökhan "
+"approved 41 pieces of content; no approval waited longer than four days. "
+"Petra has been back since October."
+
+#: ../../source/elements/1106.md:75
+msgid "Risk"
+msgstr ""
+
+#: ../../source/elements/1106.md:76
+msgid ""
+"<span class=\"c-st\" title=\"overcome\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">overcome</span></span></span><span "
+"class=\"c-sw\">overcome</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"overcome\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">overcome</span></span></span><span "
+"class=\"c-sw\">overcome</span>"
+
+#: ../../source/elements/1106.md:77
+msgid "2"
+msgstr ""
+

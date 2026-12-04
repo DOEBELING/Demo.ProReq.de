@@ -1,0 +1,94 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1141.md:3
+msgid "CS#1141 Will den Überblick, ohne herumzutelefonieren"
+msgstr "CS#1141 Wants the overview without phoning around"
+
+#: ../../../../../elements/1000-1999/1141.md:9
+msgid ""
+"Der Disponent will in einer ruhigen Minute wissen, wo jedes Fahrzeug ist."
+" Heute kostet ihn jede Frage einen Anruf. Er will seine Zeit für die "
+"Touren nutzen, nicht für die Suche."
+msgstr ""
+"In a quiet minute, the dispatcher wants to know where every vehicle is. "
+"Today every question costs him a phone call. He wants to use his time for"
+" the routes, not for searching."
+
+#: ../../source/elements/1141.md:10
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1141.md:14
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1141.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1141.md:29
+msgid "Motiv von"
+msgstr ""
+
+#: ../../source/elements/1141.md:30
+msgid "[Disposition<sup class=\"proreq-id\">PE#1121</sup>](1121.md)"
+msgstr ""
+
+#: ../../source/elements/1141.md:31
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgstr ""
+
+#: ../../source/elements/1141.md:32
+msgid "begründet"
+msgstr ""
+
+#: ../../source/elements/1141.md:33
+msgid ""
+"[Disposition über fehlenden Schlüssel informieren<sup class=\"proreq-"
+"id\">RQ#1414</sup>](1414.md)"
+msgstr ""
+
+#: ../../source/elements/1141.md:34
+msgid ""
+"[Für eine Fahrerin oder einen Fahrer reservieren<sup class=\"proreq-"
+"id\">RQ#1417</sup>](1417.md)"
+msgstr ""
+
+#: ../../source/elements/1141.md:35
+msgid ""
+"[Zustand jedes Fahrzeugs zeigen<sup class=\"proreq-"
+"id\">RQ#1420</sup>](1420.md)"
+msgstr ""
+
+#: ../../source/elements/1141.md:36
+msgid ""
+"[Buchende Person und Ende zeigen<sup class=\"proreq-"
+"id\">RQ#1421</sup>](1421.md)"
+msgstr ""
+
+#: ../../source/elements/1141.md:37
+msgid ""
+"[Übersicht ohne Neuladen aktuell<sup class=\"proreq-"
+"id\">RQ#1423</sup>](1423.md)"
+msgstr ""
+

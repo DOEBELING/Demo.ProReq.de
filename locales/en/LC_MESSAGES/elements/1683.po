@@ -1,0 +1,293 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1683.md:3
+msgid "ARC9#1683 Pseudonyme Auswertung der Tempoverstöße"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:10
+msgid "Kontext"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:12
+msgid ""
+"In v2 zählt die Fuhrpark-App die Tempoverstöße je Monat. Die "
+"Geschäftsführung wollte eine öffentliche Rangliste „Bleifuß des Monats“. "
+"Betriebsrat und Datenschutz haben widersprochen. Die Einigung vom 9. "
+"April 2026 erlaubt die namentliche Sicht nur der Fuhrparkleitung "
+"(EV#1028)."
+msgstr ""
+"In v2, the Fleet App counts the speeding violations per month. The "
+"management wanted a public ranking “Lead Foot of the Month”. The works "
+"council and data protection objected. The agreement of 9 April 2026 "
+"allows the view by name only for fleet management (EV#1028)."
+
+#: ../../../../../elements/1000-1999/1683.md:14
+msgid "Entscheidungstreiber"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:16
+msgid "Die Auswertung folgt der Betriebsvereinbarung (RQ#1612)."
+msgstr "The evaluation follows the works agreement (RQ#1612)."
+
+#: ../../../../../elements/1000-1999/1683.md:17
+msgid "Buchungsdaten dienen nur festgelegten Zwecken (RQ#1611)."
+msgstr "Booking data serves only set purposes (RQ#1611)."
+
+#: ../../../../../elements/1000-1999/1683.md:18
+msgid "Fremde Verstöße bleiben Fahrerinnen und Fahrern verborgen (RQ#1644)."
+msgstr "Other people's violations stay hidden from drivers (RQ#1644)."
+
+#: ../../../../../elements/1000-1999/1683.md:20
+msgid "Optionen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:22
+msgid ""
+"**A:** Der Auswertungsdienst rechnet mit Namen; die Rechte der Rollen "
+"filtern die Anzeige."
+msgstr ""
+"**A:** The evaluation service works with names; the role rights filter "
+"what is shown."
+
+#: ../../../../../elements/1000-1999/1683.md:23
+msgid ""
+"**B:** Der Auswertungsdienst rechnet nur mit Pseudonymen. Einen Namen "
+"löst nur der Buchungsdienst auf, und nur für die Fuhrparkleitung."
+msgstr ""
+"**B:** The evaluation service only works with pseudonyms. Only the "
+"booking service resolves a name, and only for fleet management."
+
+#: ../../../../../elements/1000-1999/1683.md:24
+msgid ""
+"**C:** Der Auswertungsdienst rechnet nur anonyme Summen und kennt keine "
+"einzelnen Personen."
+msgstr ""
+"**C:** The evaluation service only calculates anonymous totals and knows "
+"no single persons."
+
+#: ../../../../../elements/1000-1999/1683.md:26
+msgid "Entscheidung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:28
+msgid ""
+"B. Ein Fehler in den Rechten kann so keine Namen zeigen, weil der "
+"Auswertungsdienst keine kennt. Die Fuhrparkleitung sieht trotzdem, mit "
+"wem sie sprechen muss."
+msgstr ""
+"B. This way, an error in the rights cannot show names, because the "
+"evaluation service knows none. Fleet management still sees whom it needs "
+"to talk to."
+
+#: ../../../../../elements/1000-1999/1683.md:30
+msgid ""
+"A verliert, weil ein einziger Fehler in den Rechten alle Namen offenlegt."
+" C verliert, weil die Fuhrparkleitung nach der Betriebsvereinbarung "
+"namentlich auswerten darf. Auch den „Schutzengel des Monats“ mit Opt-in "
+"könnte C nicht zeigen."
+msgstr ""
+"A loses because a single error in the access rights reveals all names. C "
+"loses because, under the works agreement, fleet management may evaluate "
+"by name. C also could not show the “Guardian Angel of the Month” with "
+"opt-in."
+
+#: ../../../../../elements/1000-1999/1683.md:32
+msgid "Konsequenzen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:34
+msgid ""
+"Gut: Der Betriebsrat kann prüfen, dass nur ein Baustein Namen auflöst "
+"(ARC5#1652)."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:35
+msgid ""
+"Gut: Die Datenschutz-Folgenabschätzung bewertet das Risiko der Auswertung"
+" als gering."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:36
+msgid "Schlecht: In kleinen Gruppen lassen sich Pseudonyme erraten (CO#1703)."
+msgstr ""
+
+#: ../../source/elements/1683.md:10
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1683.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1683.md:25
+msgid "adressiert"
+msgstr ""
+
+#: ../../source/elements/1683.md:26
+msgid ""
+"[Buchungsdaten nur für festgelegte Zwecke<sup class=\"proreq-"
+"id\">RQ#1611</sup>](1611.md)"
+msgstr ""
+
+#: ../../source/elements/1683.md:27
+msgid ""
+"[Auswertung nur nach der Betriebsvereinbarung<sup class=\"proreq-"
+"id\">RQ#1612</sup>](1612.md)"
+msgstr ""
+
+#: ../../source/elements/1683.md:28
+msgid ""
+"[Fremde Verstöße bleiben verborgen<sup class=\"proreq-"
+"id\">RQ#1644</sup>](1644.md)"
+msgstr ""
+
+#: ../../source/elements/1683.md:29
+msgid "führt zu"
+msgstr ""
+
+#: ../../source/elements/1683.md:30
+msgid ""
+"[Die Auswertung kennt nur Pseudonyme<sup class=\"proreq-"
+"id\">ARC8#1669</sup>](1669.md)"
+msgstr ""
+
+#: ../../source/elements/1683.md:38
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1683.md:46
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1683.md:47
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1683.md:48
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Risk&quot;,1]],&quot;t&quot;:&quot;Danach"
+" nach Art sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1683.md:49
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1683.md:50
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;4&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1683.md:51
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1703\" data-t=\"0\" data-kd=\"1|0\" "
+"data-st=\"0|0\" data-pr=\"4|0\"></span><span "
+"class=\"c-id\">CO#1703</span>"
+msgstr ""
+
+#: ../../source/elements/1683.md:52
+msgid "[Pseudonyme lassen sich in kleinen Gruppen erraten](1703.md)"
+msgstr ""
+
+#: ../../source/elements/1683.md:54
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1683.md:56
+msgid ""
+"Die Monatsauswertung zeigt jeder Fahrerin und jedem Fahrer den anonymen "
+"Teamwert (ARC9#1683). Die acht Fahrzeuge mit Elektroantrieb fahren oft "
+"dieselben vier Personen. Wer dort den Teamwert und die eigenen Verstöße "
+"kennt, kann auf die Verstöße der anderen schließen."
+msgstr ""
+"The monthly evaluation shows every driver the anonymous team value "
+"(ARC9#1683). The eight electric vehicles are often driven by the same "
+"four people. Whoever knows the team value there and their own violations "
+"can work out the violations of the others."
+
+#: ../../source/elements/1683.md:58
+msgid ""
+"**Wenn nichts geschieht:** Die Auswertung verletzt die "
+"Betriebsvereinbarung (RQ#1612). Der Betriebsrat könnte die "
+"Monatsauswertung stoppen."
+msgstr ""
+"**If nothing happens:** The evaluation breaks the works agreement "
+"(RQ#1612). The works council could stop the monthly evaluation."
+
+#: ../../source/elements/1683.md:60
+msgid ""
+"**Vorgeschlagene Maßnahme:** Ein Teamwert erscheint nur für Gruppen mit "
+"mindestens fünf Personen; kleinere Gruppen zählen zum ganzen Fuhrpark. "
+"Aufwand etwa ein Tag. Uwe Kessler (PE#1110) und Dr. Miriam Sauer "
+"(PE#1112) sollen die Grenze vor v2 bestätigen."
+msgstr ""
+"**Proposed measure:** A team value only appears for groups of at least "
+"five people; smaller groups count towards the whole fleet. Effort about "
+"one day. Uwe Kessler (PE#1110) and Dr. Miriam Sauer (PE#1112) should "
+"confirm the limit before v2."
+
+#: ../../source/elements/1683.md:61
+msgid "Risk"
+msgstr ""
+
+#: ../../source/elements/1683.md:62
+msgid ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+
+#: ../../source/elements/1683.md:63
+msgid "4"
+msgstr ""
+

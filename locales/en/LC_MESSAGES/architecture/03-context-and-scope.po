@@ -1,0 +1,204 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/architecture/03-context-and-scope.md:3
+msgid "3. Kontextabgrenzung"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:5
+msgid ""
+"Der fachliche Kontext ist das Use-Case-Modell mit seinen Actors und "
+"External Systems."
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:7
+msgid "[User Journeys und Use-Case-Modell](../use-case-model/index.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:9
+msgid "Kontextdiagramm"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:35
+msgid "Textfassung des Diagramms"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:38
+msgid "[CX#1301 Fahrerin oder Fahrer](../elements/1301.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:39
+msgid "[CX#1302 Disponentin oder Disponent](../elements/1302.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:40
+msgid "[CX#1303 Fuhrparkleitung](../elements/1303.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:41
+msgid "[CX#1304 Buchhaltung](../elements/1304.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:42
+msgid "[CX#1601 Firmenkonto](../elements/1601.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:43
+msgid "[CX#1602 Push-Dienst der Mobilplattformen](../elements/1602.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:44
+msgid "[CX#1603 Lohnbuchhaltung](../elements/1603.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:45
+msgid "[CX#1604 Texterkennungsdienst](../elements/1604.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:47
+msgid "Actors"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:53
+#: ../../source/architecture/03-context-and-scope.md:81
+msgid "Titel"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:54
+#: ../../source/architecture/03-context-and-scope.md:82
+msgid "ID"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:55
+#: ../../source/architecture/03-context-and-scope.md:83
+msgid "Status"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:56
+#: ../../source/architecture/03-context-and-scope.md:84
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:57
+msgid "[Fahrerin oder Fahrer](../elements/1301.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:58
+msgid "<span class=\"c-id\">CX#1301</span>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:59
+#: ../../source/architecture/03-context-and-scope.md:63
+#: ../../source/architecture/03-context-and-scope.md:67
+#: ../../source/architecture/03-context-and-scope.md:71
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\"><span class=\"status\"><span "
+"class=\"proreq-visually-hidden\">pre-approved</span></span></span>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:61
+msgid "[Disponentin oder Disponent](../elements/1302.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:62
+msgid "<span class=\"c-id\">CX#1302</span>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:65
+msgid "[Fuhrparkleitung](../elements/1303.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:66
+msgid "<span class=\"c-id\">CX#1303</span>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:68
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1057.html\"><span class=\"c-n\">1 "
+"offen</span></a>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:69
+msgid "[Buchhaltung](../elements/1304.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:70
+msgid "<span class=\"c-id\">CX#1304</span>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:75
+msgid "External Systems"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:85
+msgid "[Firmenkonto](../elements/1601.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:86
+msgid "<span class=\"c-id\">CX#1601</span>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:87
+#: ../../source/architecture/03-context-and-scope.md:91
+#: ../../source/architecture/03-context-and-scope.md:95
+#: ../../source/architecture/03-context-and-scope.md:99
+msgid ""
+"<span class=\"c-st\" title=\"approved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">approved</span></span></span>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:88
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1705.html\"><span class=\"c-n\">1 "
+"offen</span></a>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:89
+msgid "[Push-Dienst der Mobilplattformen](../elements/1602.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:90
+msgid "<span class=\"c-id\">CX#1602</span>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:93
+msgid "[Lohnbuchhaltung](../elements/1603.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:94
+msgid "<span class=\"c-id\">CX#1603</span>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:97
+msgid "[Texterkennungsdienst](../elements/1604.md)"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:98
+msgid "<span class=\"c-id\">CX#1604</span>"
+msgstr ""
+
+#: ../../source/architecture/03-context-and-scope.md:100
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1706.html\"><span class=\"c-n\">1 "
+"offen</span></a>"
+msgstr ""
+

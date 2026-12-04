@@ -1,0 +1,487 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/slices/1570.md:3
+msgid "SL#1570 Freies oder reserviertes Fahrzeug buchen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1570.md:13
+#: ../../source/project-management/slices/1570.md:140
+msgid ""
+"Lena bucht ein freies Fahrzeug oder übernimmt ihre Reservierung und sieht"
+" den Haken des Schlüssels."
+msgstr ""
+"Lena books a free vehicle or takes over her reservation and sees the hook"
+" of the key."
+
+#: ../../source/project-management/slices/1570.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:18
+msgid "Größe (Personentage)"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:19
+msgid "4.0"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:20
+msgid "Ticket"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:21
+msgid "<https://github.com/example-bleifuss/fuhrpark-app/issues/12>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:24
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:39
+msgid "deckt ab"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:40
+msgid ""
+"[Ein freies Fahrzeug sofort buchen<sup class=\"proreq-"
+"id\">FL#1330</sup>](../../elements/1330.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:41
+msgid ""
+"[Reserviertes Fahrzeug übernehmen<sup class=\"proreq-"
+"id\">FL#1331</sup>](../../elements/1331.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:53
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:54
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;ohne"
+" Kapitel&quot;,1]],&quot;q&quot;:1,&quot;a&quot;:[&quot;Reihenfolge des "
+"Buchs&quot;,&quot;Reihenfolge des Buchs "
+"umgekehrt&quot;]}\"></span>Anforderung"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:55
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;approved&quot;,1],[&quot;tolerated&quot;,1]],&quot;r&quot;:&quot;blockiert&quot;,&quot;p&quot;:&quot"
+";proreq-list-tip-s&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-s\">Status</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:56
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;im&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;implemented&quot;,1],[&quot;verified&quot;,1]],&quot;p&quot;:&quot"
+";proreq-list-tip-u&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-u\">Umsetzung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:57
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pl&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;v1&quot;,1],[&quot;v2&quot;,1]],&quot;t&quot;:&quot;Spätere"
+" Versionen ans Ende&quot;,&quot;p&quot;:&quot;proreq-list-"
+"tip-g&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-g\">Planung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:58
+#: ../../source/project-management/slices/1570.md:115
+msgid "<span class=\"tt-g\" data-l=\"1\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:59
+msgid "Ein freies Fahrzeug sofort buchen (FL#1330)"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:63
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1400\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1400</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:64
+msgid ""
+"Die Fahrerin oder der Fahrer muss alle Fahrzeuge sehen können, die zum "
+"aktuellen Zeitpunkt frei sind."
+msgstr ""
+"The driver shall be able to see all vehicles that are free at the current"
+" time."
+
+#: ../../source/project-management/slices/1570.md:65
+#: ../../source/project-management/slices/1570.md:70
+#: ../../source/project-management/slices/1570.md:75
+#: ../../source/project-management/slices/1570.md:80
+#: ../../source/project-management/slices/1570.md:89
+#: ../../source/project-management/slices/1570.md:94
+#: ../../source/project-management/slices/1570.md:112
+#: ../../source/project-management/slices/1570.md:122
+#: ../../source/project-management/slices/1570.md:127
+msgid ""
+"<span class=\"c-st\" title=\"approved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">approved</span></span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:66
+#: ../../source/project-management/slices/1570.md:71
+#: ../../source/project-management/slices/1570.md:76
+#: ../../source/project-management/slices/1570.md:81
+#: ../../source/project-management/slices/1570.md:90
+#: ../../source/project-management/slices/1570.md:95
+#: ../../source/project-management/slices/1570.md:113
+#: ../../source/project-management/slices/1570.md:123
+#: ../../source/project-management/slices/1570.md:128
+msgid ""
+"<span class=\"c-im\" title=\"verified\"><span class=\"impl\" "
+"data-v=\"verified\"><i></i><svg class=\"mk ok\" viewBox=\"0 0 12 12\" "
+"width=\"12\" height=\"12\" aria-hidden=\"true\"><path d=\"M2 6.4 4.8 9.2 "
+"10.2 3\" fill=\"none\" stroke=\"currentColor\" stroke-"
+"width=\"2\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">verified</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:67
+#: ../../source/project-management/slices/1570.md:72
+#: ../../source/project-management/slices/1570.md:77
+#: ../../source/project-management/slices/1570.md:82
+#: ../../source/project-management/slices/1570.md:91
+#: ../../source/project-management/slices/1570.md:96
+#: ../../source/project-management/slices/1570.md:105
+#: ../../source/project-management/slices/1570.md:114
+#: ../../source/project-management/slices/1570.md:124
+#: ../../source/project-management/slices/1570.md:129
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v1\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v1</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v1 at the latest\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-hidden\">in v1 "
+"at the latest</span></span>"
+
+#: ../../source/project-management/slices/1570.md:68
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1401\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1401</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:69
+msgid ""
+"Die Fahrerin oder der Fahrer muss beim Buchen das geplante Ende der Fahrt"
+" angeben."
+msgstr "When booking, the driver shall enter the planned end of the trip."
+
+#: ../../source/project-management/slices/1570.md:73
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1402\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1402</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:74
+msgid ""
+"Die Fahrerin oder der Fahrer muss ein freies Fahrzeug für einen Zeitraum "
+"buchen können."
+msgstr "The driver shall be able to book a free vehicle for a period of time."
+
+#: ../../source/project-management/slices/1570.md:78
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1403\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1403</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:79
+msgid ""
+"Wenn eine Buchung gespeichert ist, muss die Fuhrpark-App den Haken am "
+"Schlüsselbrett zeigen, an dem der Schlüssel des Fahrzeugs hängt."
+msgstr ""
+"When a booking is saved, the Fleet App shall show the hook on the key "
+"board where the vehicle's key hangs."
+
+#: ../../source/project-management/slices/1570.md:83
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1404\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1404</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:84
+msgid ""
+"Die Fahrerin oder der Fahrer muss eine Buchung als Privatfahrt "
+"kennzeichnen können."
+msgstr "The driver shall be able to mark a booking as a private trip."
+
+#: ../../source/project-management/slices/1570.md:86
+#: ../../source/project-management/slices/1570.md:100
+#: ../../source/project-management/slices/1570.md:109
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:88
+msgid ""
+"Der Zweck steht beim Buchen auf „Dienstfahrt“. Die Kennzeichnung "
+"entscheidet später, wer ein Bußgeld zahlt (RQ#1234)."
+msgstr ""
+"When booking, the purpose is set to “business trip”. Later, this marking "
+"decides who pays a fine (RQ#1234)."
+
+#: ../../source/project-management/slices/1570.md:92
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1405\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1405</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:93
+msgid ""
+"Die Fuhrpark-App muss eine Buchung ablehnen, die sich mit einer anderen "
+"Buchung oder Reservierung desselben Fahrzeugs überschneidet."
+msgstr ""
+"The Fleet App shall reject a booking that overlaps with another booking "
+"or reservation of the same vehicle."
+
+#: ../../source/project-management/slices/1570.md:97
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1406\" "
+"data-t=\"1.07374e+09|0\" data-st=\"5|1\" data-im=\"2|0\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1406</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:98
+msgid ""
+"Die Fuhrpark-App kann das gewählte Fahrzeug als Bild in seiner Lackfarbe "
+"zeigen."
+msgstr ""
+"The Fleet App may show the chosen vehicle as a picture in its paint "
+"colour."
+
+#: ../../source/project-management/slices/1570.md:102
+msgid ""
+"Mira Haas hat das Bild beim Bau der Buchung ergänzt; bestellt hat es "
+"niemand. Petra Wendel im Review am 14.09.2026: „Stört nicht, darf "
+"bleiben.“"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:103
+msgid ""
+"<span class=\"c-st\" title=\"tolerated\"><span class=\"status acc\"><span"
+" class=\"proreq-visually-hidden\">tolerated</span></span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:104
+msgid ""
+"<span class=\"c-im\" title=\"implemented\"><span class=\"impl\" "
+"data-v=\"implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">implemented</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:106
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1407\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1407</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:107
+msgid ""
+"Die Fahrerin oder der Fahrer muss ein gebuchtes Fahrzeug bei der Abfahrt "
+"in der Fuhrpark-App übernehmen können."
+msgstr ""
+"The driver shall be able to take over a booked vehicle in the Fleet App "
+"when leaving."
+
+#: ../../source/project-management/slices/1570.md:111
+msgid "Erst mit der Übernahme ist die Buchung laufend (CX#1251)."
+msgstr "Only with the takeover is the booking running (CX#1251)."
+
+#: ../../source/project-management/slices/1570.md:116
+msgid "Reserviertes Fahrzeug übernehmen (FL#1331)"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:120
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"9 9.5\" data-n=\"1408\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1408</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:121
+msgid ""
+"Wenn die Fahrerin oder der Fahrer für heute eine Reservierung hat, muss "
+"die Fuhrpark-App diese Reservierung vor den freien Fahrzeugen zeigen."
+msgstr ""
+"If the driver has a reservation for today, the Fleet App shall show this "
+"reservation before the free vehicles."
+
+#: ../../source/project-management/slices/1570.md:125
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"9 9.5\" data-n=\"1409\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1409</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:126
+msgid ""
+"Die Fahrerin oder der Fahrer muss eine eigene offene Reservierung mit "
+"einem Schritt übernehmen können."
+msgstr "The driver shall be able to take over an own open reservation in one step."
+
+#: ../../source/project-management/slices/1570.md:136
+msgid ""
+"**Größe:** 4 Personentage · **Ticket:** <https://github.com/example-"
+"bleifuss/fuhrpark-app/issues/12>"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:138
+msgid "Umfang"
+msgstr "Scope"
+
+#: ../../source/project-management/slices/1570.md:142
+msgid "Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:144
+msgid "Flow"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:144
+msgid "Teil"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:144
+msgid "Release"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:144
+msgid "Status"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:144
+msgid "Umsetzung"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:144
+#, python-brace-format
+msgid "{need}`FL#1330 [[title]] <1330>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:144
+#: ../../source/project-management/slices/1570.md:146
+msgid "ganzer Flow"
+msgstr "whole flow"
+
+#: ../../source/project-management/slices/1570.md:144
+#: ../../source/project-management/slices/1570.md:146
+msgid "`<=v1` (spätestens in v1)"
+msgstr "`<=v1` (in v1 at the latest)"
+
+#: ../../source/project-management/slices/1570.md:146
+#: ../../source/project-management/slices/1570.md:147
+msgid "approved"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:146
+#: ../../source/project-management/slices/1570.md:147
+msgid "verified"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:146
+#, python-brace-format
+msgid "{need}`FL#1331 [[title]] <1331>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:149
+msgid "Umsetzung der Flows: 2 verified."
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:151
+msgid "Akzeptanzkriterien"
+msgstr "Acceptance criteria"
+
+#: ../../source/project-management/slices/1570.md:153
+#, python-brace-format
+msgid ""
+"{need}`TC#1500 [[title]] <1500>`. Erwartet: Die Liste zeigt genau 5 freie"
+" Fahrzeuge. Nach dem Speichern zeigt die App Haken 12. Die Übersicht der "
+"Disposition zeigt „N-TE 107“ als gebucht bis 17:00 Uhr, Zweck "
+"Dienstfahrt, und nach der Übernahme als laufend."
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:154
+#, python-brace-format
+msgid ""
+"{need}`TC#1501 [[title]] <1501>`. Erwartet: Die Buchungen 6:40–8:00 Uhr "
+"und 12:00–14:00 Uhr werden gespeichert. Die Buchung 6:40–8:01 Uhr lehnt "
+"die App mit dem Hinweis auf die Reservierung ab."
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:155
+#, python-brace-format
+msgid ""
+"{need}`TC#1502 [[title]] <1502>`. Erwartet: Die Reservierung steht über "
+"den freien Fahrzeugen. Nach der Übernahme ist sie eine laufende Buchung, "
+"und die App zeigt Haken 12."
+msgstr ""
+
+#: ../../source/project-management/slices/1570.md:157
+msgid ""
+"Zum Teilen, Zusammenlegen oder neu Schätzen dieses Slices den Auftrag in "
+"ein Ticket schreiben, z. B. „Teile SL#1570 in zwei Slices“."
+msgstr ""
+"To split, merge or re-estimate this slice, write the request in a ticket,"
+" e.g. “Split SL#1570 into two slices”."
+

@@ -1,0 +1,246 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1310.md:3
+msgid "UJ#1310 Vom Schlüsselbrett zur Tour"
+msgstr ""
+
+#: ../../source/elements/1310.md:15
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/elements/1310.md:18
+msgid ""
+"Lena fährt pünktlich los und gibt das Fahrzeug abends ohne Rückfragen "
+"zurück."
+msgstr ""
+"Lena leaves on time and returns the vehicle in the evening without any "
+"questions."
+
+#: ../../source/elements/1310.md:27
+msgid "Ablauf"
+msgstr ""
+
+#: ../../source/elements/1310.md:12
+msgid ""
+"Lena kommt um 6:40 Uhr ins Depot und braucht für ihre Tour einen "
+"Transporter."
+msgstr "Lena arrives at the depot at 6:40 and needs a van for her route."
+
+#: ../../../../../elements/1000-1999/1310.md:20
+msgid ""
+"**Fahrzeug finden.** Lena will wissen, welches Fahrzeug heute frei ist. "
+"Die Disposition sieht dazu den ganzen Fuhrpark auf einen Blick."
+msgstr ""
+"**Find a vehicle.** Lena wants to know which vehicle is free today. For "
+"this, dispatch sees the whole fleet at a glance."
+
+#: ../../../../../elements/1000-1999/1310.md:22
+msgid ""
+"**Buchen.** Für geplante Touren sichert die Disposition ein Fahrzeug "
+"schon vorher. So wartet der Transporter auf Lena, wenn sie kommt."
+msgstr ""
+"**Book.** For planned routes, dispatch secures a vehicle in advance. So "
+"the van waits for Lena when she arrives."
+
+#: ../../../../../elements/1000-1999/1310.md:24
+msgid ""
+"**Abholen.** Im Depot bucht Lena ein freies Fahrzeug oder übernimmt ihre "
+"Reservierung. Sie nimmt den Schlüssel vom Haken und fährt los."
+msgstr ""
+"**Pick up.** At the depot, Lena books a free vehicle or takes over her "
+"reservation. She takes the key from the hook and drives off."
+
+#: ../../../../../elements/1000-1999/1310.md:26
+msgid ""
+"**Zurückgeben.** Nach der Tour gibt Lena das Fahrzeug in der App zurück "
+"und hängt den Schlüssel an seinen Haken. Das Fahrzeug ist sofort wieder "
+"frei."
+msgstr ""
+"**Return.** After the route, Lena returns the vehicle in the app and "
+"hangs the key on its hook. The vehicle is free again at once."
+
+#: ../../source/elements/1310.md:24
+msgid ""
+"Das Fahrzeug ist gebucht, abgeholt und zurückgegeben. Jede Fahrt hat "
+"einen Namen."
+msgstr "The vehicle is booked, picked up and returned. Every trip has a name."
+
+#: ../../source/elements/1310.md:31
+msgid "Etappen"
+msgstr ""
+
+#: ../../source/elements/1310.md:34
+msgid "Fahrzeug finden"
+msgstr "Find a vehicle"
+
+#: ../../source/elements/1310.md:40
+msgid ""
+"Gökhan weiß, wer welches Fahrzeug hat und welches frei ist, ohne "
+"herumzutelefonieren."
+msgstr ""
+"Gökhan knows who has which vehicle and which one is free, without calling"
+" around."
+
+#: ../../source/elements/1310.md:47
+msgid "Buchen"
+msgstr "Book"
+
+#: ../../source/elements/1310.md:53
+msgid ""
+"Gökhan hat für eine geplante Tour ein Fahrzeug gesichert, das bei "
+"Tourbeginn bereitsteht."
+msgstr ""
+"Gökhan has secured a vehicle for a planned route that is ready when the "
+"route starts."
+
+#: ../../source/elements/1310.md:60
+msgid "Abholen"
+msgstr "Pick up"
+
+#: ../../source/elements/1310.md:66
+msgid ""
+"Lena hat für ihre Tour ein freies Fahrzeug gebucht und hält den Schlüssel"
+" in der Hand."
+msgstr ""
+"Lena has booked a free vehicle for her route and holds the key in her "
+"hand."
+
+#: ../../source/elements/1310.md:73
+msgid "Zurückgeben"
+msgstr "Return"
+
+#: ../../source/elements/1310.md:79
+msgid ""
+"Lena hat ihre Fahrt beendet, und das Fahrzeug ist für die nächste Tour "
+"frei."
+msgstr "Lena has ended her trip, and the vehicle is free for the next route."
+
+#: ../../source/elements/1310.md:85
+msgid "Use-Case-Diagramm"
+msgstr ""
+
+#: ../../source/elements/1310.md:128 ../../source/elements/1310.md:151
+msgid "[CX#1302 Disponentin oder Disponent](1302.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:129 ../../source/elements/1310.md:133
+msgid "Primary Actor von"
+msgstr ""
+
+#: ../../source/elements/1310.md:130 ../../source/elements/1310.md:136
+#: ../../source/elements/1310.md:139
+msgid "[UC#1322 Fuhrpark-Übersicht ansehen](1322.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:131 ../../source/elements/1310.md:142
+#: ../../source/elements/1310.md:146
+msgid "[UC#1321 Fahrzeug reservieren](1321.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:132 ../../source/elements/1310.md:138
+#: ../../source/elements/1310.md:144
+msgid "[CX#1301 Fahrerin oder Fahrer](1301.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:134 ../../source/elements/1310.md:149
+#: ../../source/elements/1310.md:153
+msgid "[UC#1320 Fahrzeug buchen](1320.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:135 ../../source/elements/1310.md:156
+#: ../../source/elements/1310.md:160
+msgid "[UC#1323 Fahrzeug zurückgeben](1323.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:137 ../../source/elements/1310.md:143
+#: ../../source/elements/1310.md:150 ../../source/elements/1310.md:157
+#: ../../source/elements/1310.md:164
+msgid "Supporting Actor"
+msgstr ""
+
+#: ../../source/elements/1310.md:140 ../../source/elements/1310.md:147
+#: ../../source/elements/1310.md:154 ../../source/elements/1310.md:161
+msgid "bindet ein"
+msgstr ""
+
+#: ../../source/elements/1310.md:141 ../../source/elements/1310.md:148
+#: ../../source/elements/1310.md:155 ../../source/elements/1310.md:162
+#: ../../source/elements/1310.md:163
+msgid "[UC#1329 Mit dem Firmenkonto anmelden](1329.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:145 ../../source/elements/1310.md:152
+#: ../../source/elements/1310.md:159
+msgid "[CX#1602 Push-Dienst der Mobilplattformen](1602.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:158
+msgid "[CX#1303 Fuhrparkleitung](1303.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:165
+msgid "[CX#1601 Firmenkonto](1601.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:169
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1310.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1310.md:184
+msgid "bedient durch"
+msgstr ""
+
+#: ../../source/elements/1310.md:185
+msgid "[Fahrzeug buchen<sup class=\"proreq-id\">UC#1320</sup>](1320.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:186
+msgid "[Fahrzeug reservieren<sup class=\"proreq-id\">UC#1321</sup>](1321.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:187
+msgid ""
+"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
+"id\">UC#1322</sup>](1322.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md:188
+msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">UC#1323</sup>](1323.md)"
+msgstr ""
+
+#: ../../source/elements/1310.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1310.md:195
+msgid "Actor"
+msgstr ""
+
+#: ../../source/elements/1310.md:196
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgstr ""
+

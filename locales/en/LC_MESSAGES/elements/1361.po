@@ -1,0 +1,225 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1361.md:3
+msgid "FL#1361 Verstoß auf einer Privatfahrt"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1361.md:18
+msgid ""
+"Zweigt ab in Schritt 6 des Basic Flows „Fahrer fristgerecht benennen“ "
+"(FL#1360), wenn Dennis den Sprinter 7 für seinen Umzug am Samstag als "
+"Privatfahrt gebucht hatte."
+msgstr ""
+"Branches off in step 6 of the basic flow “Name the driver in time” "
+"(FL#1360) if Dennis had booked Sprinter 7 as a private trip for his move "
+"on Saturday."
+
+#: ../../../../../elements/1000-1999/1361.md:20
+msgid ""
+"**Privatfahrt erkennen.** Die Fuhrpark-App zeigt beim Fall, dass die "
+"Buchung zur Tatzeit eine Privatfahrt war (RQ#1458)."
+msgstr ""
+"**Detect a private trip.** For the case, the Fleet App shows that the "
+"booking at the time of the offence was a private trip (RQ#1458)."
+
+#: ../../../../../elements/1000-1999/1361.md:21
+msgid ""
+"**Abzug bereitstellen.** Die Fuhrpark-App stellt das Bußgeld als Abzug "
+"für die Lohnbuchhaltung bereit (RQ#1459, RQ#1234)."
+msgstr ""
+"**Provide the deduction.** The Fleet App provides the fine as a deduction"
+" for payroll (RQ#1459, RQ#1234)."
+
+#: ../../../../../elements/1000-1999/1361.md:22
+msgid "**Abzug buchen.** Sandra übernimmt den Abzug in die Lohnbuchhaltung."
+msgstr ""
+"**Book the deduction.** Sandra passes the deduction on to payroll "
+"accounting."
+
+#: ../../../../../elements/1000-1999/1361.md:24
+msgid "Der Use Case endet; Dennis zahlt das Bußgeld selbst."
+msgstr "The use case ends; Dennis pays the fine himself."
+
+#: ../../source/elements/1361.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1361.md:18
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1361.md:19
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/79>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/3f9c2a1/backend/documents/src/main/kotlin/PayrollExport.kt#L40>"
+msgstr ""
+
+#: ../../source/elements/1361.md:22
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1361.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1361.md:37
+msgid "erfüllt"
+msgstr ""
+
+#: ../../source/elements/1361.md:38
+msgid ""
+"[Bußgelder sauber verbuchen<sup class=\"proreq-"
+"id\">CS#1135</sup>](1135.md)"
+msgstr ""
+
+#: ../../source/elements/1361.md:39
+msgid "enthält"
+msgstr ""
+
+#: ../../source/elements/1361.md:40
+msgid "[Bußgeld einer Privatfahrt<sup class=\"proreq-id\">TC#1520</sup>](1520.md)"
+msgstr ""
+
+#: ../../source/elements/1361.md:41
+msgid "abgedeckt durch"
+msgstr ""
+
+#: ../../source/elements/1361.md:42
+msgid ""
+"[Fahrer benennen<sup class=\"proreq-id\">SL#1579</sup>](../project-"
+"management/slices/1579.md)"
+msgstr ""
+
+#: ../../source/elements/1361.md:54
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1361.md:55
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;ohne"
+" Kapitel&quot;,1]],&quot;q&quot;:1,&quot;a&quot;:[&quot;Reihenfolge des "
+"Buchs&quot;,&quot;Reihenfolge des Buchs "
+"umgekehrt&quot;]}\"></span>Anforderung"
+msgstr ""
+
+#: ../../source/elements/1361.md:56
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;approved&quot;,1]],&quot;r&quot;:&quot;blockiert&quot;,&quot;p&quot;:&quot"
+";proreq-list-tip-s&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-s\">Status</button>"
+msgstr ""
+
+#: ../../source/elements/1361.md:57
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;im&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;implemented&quot;,1]],&quot;p&quot;:&quot"
+";proreq-list-tip-u&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-u\">Umsetzung</button>"
+msgstr ""
+
+#: ../../source/elements/1361.md:58
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pl&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;v1&quot;,1],[&quot;v2&quot;,1]],&quot;t&quot;:&quot;Spätere"
+" Versionen ans Ende&quot;,&quot;p&quot;:&quot;proreq-list-"
+"tip-g&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-g\">Planung</button>"
+msgstr ""
+
+#: ../../source/elements/1361.md:59
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1458\" data-t=\"1.07374e+09|0\" "
+"data-st=\"4|0\" data-im=\"2|0\" data-pl=\"0|0 1\"></span><span "
+"class=\"c-id\">RQ#1458</span>"
+msgstr ""
+
+#: ../../source/elements/1361.md:60
+msgid ""
+"Die Fuhrpark-App muss bei jedem Fall zeigen, ob die Buchung zur Tatzeit "
+"eine Privatfahrt war."
+msgstr ""
+"For every case, the Fleet App shall show whether the booking at the time "
+"of the offence was a private trip."
+
+#: ../../source/elements/1361.md:61 ../../source/elements/1361.md:66
+msgid ""
+"<span class=\"c-st\" title=\"approved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">approved</span></span></span>"
+msgstr ""
+
+#: ../../source/elements/1361.md:62 ../../source/elements/1361.md:67
+msgid ""
+"<span class=\"c-im\" title=\"implemented\"><span class=\"impl\" "
+"data-v=\"implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/1361.md:63 ../../source/elements/1361.md:68
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v1\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v1</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v1 at the latest\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-hidden\">in v1 "
+"at the latest</span></span>"
+
+#: ../../source/elements/1361.md:64
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1459\" data-t=\"1.07374e+09|0\" "
+"data-st=\"4|0\" data-im=\"2|0\" data-pl=\"0|0 1\"></span><span "
+"class=\"c-id\">RQ#1459</span>"
+msgstr ""
+
+#: ../../source/elements/1361.md:65
+msgid ""
+"Wenn ein Verstoß auf einer Privatfahrt geschah, muss die Fuhrpark-App das"
+" Bußgeld als Abzug für die Lohnbuchhaltung bereitstellen."
+msgstr ""
+"When a violation happened on a private trip, the Fleet App shall provide "
+"the fine as a deduction for payroll."
+

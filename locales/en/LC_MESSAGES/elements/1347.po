@@ -1,0 +1,196 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1347.md:3
+msgid "FL#1347 Rückgabe vergessen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1347.md:17
+msgid ""
+"Zweigt ab vor Schritt 1 des Basic Flows „Fahrzeug nach der Tour "
+"zurückgeben“ (FL#1345), wenn Lena um 17:05 Uhr den Schlüssel aufhängt, "
+"die Buchung aber nicht beendet."
+msgstr ""
+"Branches off before step 1 of the basic flow “Return the vehicle after "
+"the route” (FL#1345) if Lena hangs up the key at 17:05 but does not end "
+"the booking."
+
+#: ../../../../../elements/1000-1999/1347.md:19
+msgid ""
+"**Erinnerung erhalten.** Um 17:15 Uhr erinnert die Fuhrpark-App Lena mit "
+"einer Push-Nachricht an die Rückgabe (RQ#1432)."
+msgstr ""
+"**Get a reminder.** At 17:15, the Fleet App reminds Lena with a push "
+"message to return the vehicle (RQ#1432)."
+
+#: ../../../../../elements/1000-1999/1347.md:20
+msgid ""
+"**Rückgabe nachholen.** Lena öffnet die Nachricht und beendet ihre "
+"Buchung."
+msgstr ""
+"**Complete the return later.** Lena opens the message and ends her "
+"booking."
+
+#: ../../../../../elements/1000-1999/1347.md:22
+msgid "Weiter mit Schritt 2 des Basic Flows."
+msgstr "Continue with step 2 of the basic flow."
+
+#: ../../source/elements/1347.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1347.md:18
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1347.md:19
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/49>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/3f9c2a1/backend/booking/src/main/kotlin/ReturnReminder.kt#L19>"
+msgstr ""
+
+#: ../../source/elements/1347.md:22
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1347.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1347.md:37
+msgid "enthält"
+msgstr ""
+
+#: ../../source/elements/1347.md:38
+msgid ""
+"[Erinnerung an die Rückgabe<sup class=\"proreq-"
+"id\">TC#1511</sup>](1511.md)"
+msgstr ""
+
+#: ../../source/elements/1347.md:39
+msgid "abgedeckt durch"
+msgstr ""
+
+#: ../../source/elements/1347.md:40
+msgid ""
+"[Fahrzeug zurückgeben<sup class=\"proreq-id\">SL#1575</sup>](../project-"
+"management/slices/1575.md)"
+msgstr ""
+
+#: ../../source/elements/1347.md:52
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1347.md:53
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;ohne"
+" Kapitel&quot;,1]],&quot;q&quot;:1,&quot;a&quot;:[&quot;Reihenfolge des "
+"Buchs&quot;,&quot;Reihenfolge des Buchs "
+"umgekehrt&quot;]}\"></span>Anforderung"
+msgstr ""
+
+#: ../../source/elements/1347.md:54
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;approved&quot;,1]],&quot;r&quot;:&quot;blockiert&quot;,&quot;p&quot;:&quot"
+";proreq-list-tip-s&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-s\">Status</button>"
+msgstr ""
+
+#: ../../source/elements/1347.md:55
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;im&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;implemented&quot;,1]],&quot;p&quot;:&quot"
+";proreq-list-tip-u&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-u\">Umsetzung</button>"
+msgstr ""
+
+#: ../../source/elements/1347.md:56
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pl&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;v1&quot;,1],[&quot;v2&quot;,1]],&quot;t&quot;:&quot;Spätere"
+" Versionen ans Ende&quot;,&quot;p&quot;:&quot;proreq-list-"
+"tip-g&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-g\">Planung</button>"
+msgstr ""
+
+#: ../../source/elements/1347.md:57
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1432\" data-t=\"1.07374e+09|0\" "
+"data-st=\"4|0\" data-im=\"2|0\" data-pl=\"0|0 1\"></span><span "
+"class=\"c-id\">RQ#1432</span>"
+msgstr ""
+
+#: ../../source/elements/1347.md:58
+msgid ""
+"Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App "
+"die Fahrerin oder den Fahrer per Push-Nachricht an die Rückgabe erinnern."
+msgstr ""
+"If a booking has been over for 15 minutes, the Fleet App shall remind the"
+" driver to return the vehicle by push message."
+
+#: ../../source/elements/1347.md:59
+msgid ""
+"<span class=\"c-st\" title=\"approved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">approved</span></span></span>"
+msgstr ""
+
+#: ../../source/elements/1347.md:60
+msgid ""
+"<span class=\"c-im\" title=\"implemented\"><span class=\"impl\" "
+"data-v=\"implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/1347.md:61
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v1\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v1</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v1 at the latest\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-hidden\">in v1 "
+"at the latest</span></span>"
+

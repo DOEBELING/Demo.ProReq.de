@@ -1,0 +1,220 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1440.md:3
+msgid "RQ#1440 Unlesbares Foto melden"
+msgstr ""
+
+#: ../../source/elements/1440.md:8
+msgid ""
+"Wenn die Texterkennung keine Tatzeit findet, muss die Fuhrpark-App die "
+"Fuhrparkleitung innerhalb von 10 Sekunden darauf hinweisen."
+msgstr ""
+"When the text recognition finds no time of the offence, the Fleet App "
+"shall point this out to fleet management within 10 seconds."
+
+#: ../../source/elements/1440.md:10
+msgid "Beschreibung"
+msgstr ""
+
+#: ../../source/elements/1440.md:13
+msgid ""
+"Der Testfall des Flows schlägt seit November 2026 fehl, weil die App bis "
+"zu 60 Sekunden auf die Texterkennung wartet (CO#1313)."
+msgstr ""
+"The test case of the flow has failed since November 2026 because the app "
+"waits up to 60 seconds for text recognition (CO#1313)."
+
+#: ../../source/elements/1440.md:16
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1440.md:24
+msgid "Kano-Kategorie"
+msgstr ""
+
+#: ../../source/elements/1440.md:25
+msgid "Leistungsmerkmal"
+msgstr ""
+
+#: ../../source/elements/1440.md:26
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1440.md:27
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/58>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/3f9c2a1/backend/documents/src/main/kotlin/OcrClient.kt#L77>"
+msgstr ""
+
+#: ../../source/elements/1440.md:30
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1440.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1440.md:45
+msgid "geprüft durch"
+msgstr ""
+
+#: ../../source/elements/1440.md:46
+msgid ""
+"[Unlesbares Foto führt zur Eingabe von Hand<sup class=\"proreq-"
+"id\">TC#1513</sup>](1513.md)"
+msgstr ""
+
+#: ../../source/elements/1440.md:47
+msgid "realisiert durch"
+msgstr ""
+
+#: ../../source/elements/1440.md:48
+msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgstr ""
+
+#: ../../source/elements/1440.md:56
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1440.md:64
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1440.md:65
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1440.md:66
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Open"
+" Point&quot;,1]],&quot;t&quot;:&quot;Danach nach Art "
+"sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1440.md:67
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1440.md:68
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;2&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1440.md:69
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1313\" data-t=\"0\" data-kd=\"0|0\" "
+"data-st=\"0|0\" data-pr=\"2|0\"></span><span "
+"class=\"c-id\">CO#1313</span>"
+msgstr ""
+
+#: ../../source/elements/1440.md:70
+msgid "[Ist der Hinweis auf ein unlesbares Foto in 10 Sekunden machbar?](1313.md)"
+msgstr ""
+
+#: ../../source/elements/1440.md:72
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1440.md:74
+msgid ""
+"Der Testfall „Unlesbares Foto führt zur Eingabe von Hand“ (TC#1513) "
+"schlägt seit November 2026 fehl. Der Texterkennungsdienst antwortet bei "
+"schlechten Fotos erst nach bis zu 60 Sekunden, und die App wartet so "
+"lange."
+msgstr ""
+"The test case “Unreadable photo leads to manual entry” (TC#1513) has been"
+" failing since November 2026. With bad photos, the text recognition "
+"service answers only after up to 60 seconds, and the app waits that long."
+
+#: ../../source/elements/1440.md:76
+msgid "**Optionen**"
+msgstr ""
+
+#: ../../source/elements/1440.md:78
+msgid ""
+"\\- **A (empfohlen):** Die App bricht die Texterkennung nach 10 Sekunden "
+"ab und zeigt die Felder für die Eingabe von Hand. Aufwand etwa ein "
+"Personentag."
+msgstr ""
+"\\- **A (recommended):** The app stops the text recognition after 10 "
+"seconds and shows the fields for manual entry. Effort about one person-"
+"day."
+
+#: ../../source/elements/1440.md:79
+msgid ""
+"**B:** Die Anforderung erlaubt 60 Sekunden. Petra wartet dann bei jedem "
+"schlechten Foto eine Minute."
+msgstr ""
+"**B:** The requirement allows 60 seconds. Petra then waits one minute for"
+" every bad photo."
+
+#: ../../source/elements/1440.md:81
+msgid "**Vorläufige Annahme:** Option A, bis Petra Wendel entscheidet."
+msgstr "**Provisional assumption:** Option A, until Petra Wendel decides."
+
+#: ../../source/elements/1440.md:82
+msgid "Open Point"
+msgstr ""
+
+#: ../../source/elements/1440.md:83
+msgid ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+
+#: ../../source/elements/1440.md:84
+msgid "2"
+msgstr ""
+

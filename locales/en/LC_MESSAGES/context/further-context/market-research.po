@@ -1,0 +1,421 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/further-context/market-research.md:6
+msgid "Markt- und Wettbewerbsrecherche"
+msgstr "Market and competitor research"
+
+#: ../../source/context/further-context/market-research.md:8
+msgid ""
+"„Gibt es so eine App nicht schon?“ Das war die erste Frage der "
+"Geschäftsführung im Kick-off. Diese Seite zeigt die Antwort: welche Arten"
+" von Lösungen es gibt, wie fünf Produkte abschneiden und warum der "
+"Kurierdienst trotzdem baut. Das Projektteam hat die Recherche im Februar "
+"2026 gemacht und am 5. März 2026 mit Fuhrparkleitung und Geschäftsführung"
+" besprochen (EV#1024)."
+msgstr ""
+
+#: ../../source/context/further-context/market-research.md:10
+msgid ""
+"**Hinweis:** Alle Produktnamen auf dieser Seite sind erfunden. "
+"Ähnlichkeiten mit echten Produkten sind Zufall."
+msgstr ""
+"**Note:** All product names on this page are invented. Any likeness to "
+"real products is chance."
+
+#: ../../source/context/further-context/market-research.md:12
+msgid "Was der Kurierdienst braucht"
+msgstr "What the courier service needs"
+
+#: ../../source/context/further-context/market-research.md:14
+msgid "Die Recherche hat jedes Produkt an den drei Zielen des Projekts gemessen:"
+msgstr "The research measured each product against the three goals of the project:"
+
+#: ../../source/context/further-context/market-research.md:16
+msgid "Sehen, wer welches Fahrzeug gerade gebucht oder reserviert hat."
+msgstr "See who has currently booked or reserved which vehicle."
+
+#: ../../source/context/further-context/market-research.md:17
+msgid "Tempoverstöße im Monat auswerten, ohne jemanden an den Pranger zu stellen."
+msgstr "Evaluate speeding violations in the month without pillorying anyone."
+
+#: ../../source/context/further-context/market-research.md:18
+msgid ""
+"Strafzettel als Foto erfassen und den Fahrer zur Tatzeit aus der Buchung "
+"finden."
+msgstr ""
+"Record tickets as a photo and find the driver at the time of the offence "
+"from the booking."
+
+#: ../../source/context/further-context/market-research.md:20
+msgid ""
+"Dazu kommen zwei Randbedingungen des Kurierdienstes: Die Daten liegen im "
+"eigenen Rechenzentrum in Nürnberg, und die App wird über das eigene "
+"GitLab gebaut und ausgeliefert."
+msgstr ""
+
+#: ../../source/context/further-context/market-research.md:22
+msgid "Arten von Lösungen"
+msgstr "Kinds of solutions"
+
+#: ../../source/context/further-context/market-research.md:24
+#: ../../source/context/further-context/market-research.md:33
+msgid "Art"
+msgstr ""
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "Typisch für"
+msgstr "Typical for"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "Stärke"
+msgstr "Strength"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "Schwäche für den Kurierdienst"
+msgstr "Weakness for the courier service"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "Große Fuhrpark-Suiten"
+msgstr "Large fleet suites"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "Firmen ab etwa 200 Fahrzeugen"
+msgstr "Companies with about 200 vehicles or more"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "alles in einem: Leasing, Wartung, Tankkarten, Schäden"
+msgstr ""
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "teuer, viele Funktionen ohne Nutzen, Daten in der Cloud des Anbieters"
+msgstr "expensive, many functions without use, data in the provider's cloud"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "Schlüsselbox-Systeme"
+msgstr "Key box systems"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "Autohäuser, Fahrzeugpools"
+msgstr "Car dealers, vehicle pools"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "der Schlüssel ist sicher, jede Entnahme ist gespeichert"
+msgstr "the key is safe, every removal is stored"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "kein Strafzettel, keine Reservierung, teure Hardware im Depot"
+msgstr "no ticket, no reservation, expensive hardware at the depot"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "Tabellenkalkulation"
+msgstr "Spreadsheet"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "kleine Firmen, auch der Kurierdienst heute"
+msgstr "small companies, including the courier service today"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "billig, jeder kann sie"
+msgstr "cheap, everyone can use it"
+
+#: ../../source/context/further-context/market-research.md:24
+msgid "Lücken, Versionen wie `Fuhrpark_FINAL_v7.xlsx`, kein Zugriff unterwegs"
+msgstr "Gaps, versions like `Fuhrpark_FINAL_v7.xlsx`, no access on the road"
+
+#: ../../source/context/further-context/market-research.md:28
+#: ../../source/context/further-context/market-research.md:33
+msgid "Telematik"
+msgstr "Telematics"
+
+#: ../../source/context/further-context/market-research.md:28
+msgid "Speditionen, Lieferflotten"
+msgstr "Freight forwarders, delivery fleets"
+
+#: ../../source/context/further-context/market-research.md:28
+msgid "misst Ort und Tempo automatisch"
+msgstr "measures place and speed automatically"
+
+#: ../../source/context/further-context/market-research.md:28
+msgid "überwacht laufend; ohne Betriebsvereinbarung kaum einführbar"
+msgstr ""
+"monitors constantly; hardly possible to introduce without a works "
+"agreement"
+
+#: ../../source/context/further-context/market-research.md:31
+msgid "Fünf Produkte im Vergleich"
+msgstr "Five products compared"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Produkt (erfunden)"
+msgstr "Product (invented)"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Buchung und Reservierung"
+msgstr "Booking and reservation"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Strafzettel hochladen"
+msgstr ""
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Fahrer zur Tatzeit"
+msgstr "Driver at the time of the offence"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Rangliste"
+msgstr ""
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Datenschutz"
+msgstr ""
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Preis für 38 Fahrzeuge"
+msgstr "Price for 38 vehicles"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "FlottenFuchs"
+msgstr "FlottenFuchs"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Fuhrpark-Suite"
+msgstr "Fleet Suite"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "ja"
+msgstr "yes"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "ja, als PDF, kein Foto"
+msgstr "yes, as a PDF, not a photo"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "ja, aus dem Fahrtenbuch"
+msgstr "yes, from the logbook"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "nein"
+msgstr "no"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Cloud in der EU, Daten beim Anbieter"
+msgstr "Cloud in the EU, data with the provider"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "etwa 9 € je Fahrzeug und Monat"
+msgstr "about 9 € per vehicle and month"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Fuhrwerk 360"
+msgstr "Fuhrwerk 360"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "ja, mit Texterkennung"
+msgstr "yes, with text recognition"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "ja, aus der Buchung"
+msgstr "yes, from the booking"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "ja, öffentlich für alle, nicht abschaltbar"
+msgstr "yes, public for everyone, cannot be switched off"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Cloud außerhalb der EU möglich"
+msgstr "Cloud outside the EU possible"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "etwa 14 € je Fahrzeug und Monat plus Einrichtung"
+msgstr "about 14 € per vehicle and month plus setup"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Schlüsselmeister 3000"
+msgstr "Schlüsselmeister 3000"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Schlüsselbox"
+msgstr ""
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "nur Entnahme, keine Reservierung"
+msgstr "only taking a vehicle, no reservation"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "ja, aus der Entnahme des Schlüssels"
+msgstr "yes, from the removal of the key"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Daten in der Box im Depot"
+msgstr "Data in the box in the depot"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "etwa 11.000 € einmalig plus Wartung"
+msgstr "about 11,000 € once plus maintenance"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "TelemaTrack"
+msgstr "TelemaTrack"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "ja, aus der Fahrerkarte"
+msgstr "yes, from the driver card"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "ja, mit Fahrstil-Punkten"
+msgstr "yes, with driving style points"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "laufende Ortung, DSFA zwingend"
+msgstr "continuous tracking, DPIA mandatory"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Box je Fahrzeug plus etwa 20 € im Monat"
+msgstr "Box per vehicle plus about 20 € per month"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "PoolPilot"
+msgstr "PoolPilot"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Buchungs-App"
+msgstr "Booking app"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "Cloud in der EU"
+msgstr "Cloud in the EU"
+
+#: ../../source/context/further-context/market-research.md:33
+msgid "etwa 4 € je Person und Monat"
+msgstr "about €4 per person and month"
+
+#: ../../source/context/further-context/market-research.md:41
+msgid "Die Preise sind Listenpreise vom Februar 2026, gerundet."
+msgstr "The prices are list prices from February 2026, rounded."
+
+#: ../../source/context/further-context/market-research.md:43
+msgid "Was die Recherche zeigt"
+msgstr "What the research shows"
+
+#: ../../source/context/further-context/market-research.md:45
+msgid ""
+"**Kein Produkt erfüllt alle drei Ziele.** Fuhrwerk 360 kommt am nächsten,"
+" zeigt die Rangliste aber allen Beschäftigten mit Namen. Genau das lehnen"
+" Betriebsrat und Datenschutz ab (siehe „Rechtlicher Rahmen“)."
+msgstr ""
+"**No product meets all three goals.** Fuhrwerk 360 comes closest, but it "
+"shows the ranking with names to all employees. This is exactly what the "
+"works council and data protection reject (see \"Legal framework\")."
+
+#: ../../source/context/further-context/market-research.md:46
+msgid ""
+"**Die Suiten sind zu groß.** Leasing, Tankkarten und Wartung macht der "
+"Kurierdienst bereits mit seiner Werkstatt. Er würde für Funktionen "
+"zahlen, die niemand nutzt."
+msgstr ""
+"**The suites are too big.** The courier service already handles leasing, "
+"fuel cards and maintenance with its workshop. It would pay for functions "
+"that nobody uses."
+
+#: ../../source/context/further-context/market-research.md:47
+msgid ""
+"**Die Randbedingungen schließen die Cloud-Produkte aus.** Keines davon "
+"läuft im Rechenzentrum des Kurierdienstes oder lässt sich über sein "
+"GitLab ausliefern."
+msgstr ""
+"**The constraints rule out the cloud products.** None of them runs in the"
+" courier service's data centre or can be delivered through its GitLab."
+
+#: ../../source/context/further-context/market-research.md:48
+msgid ""
+"**Telematik ist eine andere Frage.** Sie misst Tempo automatisch, "
+"überwacht aber jede Fahrt. Das Projekt prüft sie getrennt als Erkundung "
+"für später; für das Release v1 ist sie keine Lösung."
+msgstr ""
+"**Telematics is a different question.** It measures speed automatically, "
+"but it monitors every trip. The project examines it separately as an "
+"exploration for later; for release v1 it is not a solution."
+
+#: ../../source/context/further-context/market-research.md:49
+msgid ""
+"**Die Schlüsselbox löst das falsche Problem.** Schlüssel gehen im Depot "
+"nicht verloren; sie sind nur keinem Namen zugeordnet. Eine Buchung in der"
+" App leistet das ohne neue Hardware."
+msgstr ""
+"**The key box solves the wrong problem.** Keys do not get lost at the "
+"depot; they are just not linked to a name. A booking in the app does that"
+" without new hardware."
+
+#: ../../source/context/further-context/market-research.md:51
+msgid "Ergebnis: bauen statt kaufen"
+msgstr ""
+
+#: ../../source/context/further-context/market-research.md:53
+msgid ""
+"Am 5. März 2026 haben Geschäftsführung und Fuhrparkleitung entschieden, "
+"die Fuhrpark-App bauen zu lassen. Die Gründe:"
+msgstr ""
+"On 5 March 2026 the management and fleet management decided to have the "
+"Fleet App built. The reasons:"
+
+#: ../../source/context/further-context/market-research.md:55
+msgid ""
+"Nur eine eigene App kann die Einigung mit dem Betriebsrat genau umsetzen:"
+" die Rangliste nur für die Fuhrparkleitung, der Teamwert für alle, der "
+"Schutzengel mit Opt-in."
+msgstr ""
+
+#: ../../source/context/further-context/market-research.md:56
+msgid ""
+"Die Daten bleiben im eigenen Rechenzentrum, und die Auslieferung läuft "
+"über das eigene GitLab."
+msgstr ""
+"The data stays in the company's own data centre, and delivery runs "
+"through its own GitLab."
+
+#: ../../source/context/further-context/market-research.md:57
+msgid ""
+"Bei 38 Fahrzeugen kostet die nächstbeste Suite über fünf Jahre etwa so "
+"viel wie Bau und Betrieb der eigenen App. Die eigene App gehört danach "
+"dem Kurierdienst."
+msgstr ""
+"With 38 vehicles, the next best suite costs about as much over five years"
+" as building and running our own app. After that, the app belongs to the "
+"courier service."
+
+#: ../../source/context/further-context/market-research.md:58
+msgid ""
+"Das Foto vom Strafzettel aus dem Handschuhfach ist der Alltag des "
+"Kurierdienstes; kein Produkt kann es."
+msgstr ""
+"The photo of the ticket from the glove box is the courier service's "
+"everyday life; no product can handle it."
+
+#: ../../source/context/further-context/market-research.md:60
+msgid ""
+"Der Preis der Entscheidung: Der Kurierdienst trägt Wartung und "
+"Weiterentwicklung selbst. Die Geschäftsführung hat das bewusst in Kauf "
+"genommen. Die Datei `Fuhrpark_FINAL_v7.xlsx` bekommt nach Jahren treuer "
+"Dienste eine ehrenvolle Entlassung."
+msgstr ""
+

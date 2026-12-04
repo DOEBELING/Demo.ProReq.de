@@ -1,0 +1,72 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/explorations/E1.md:3
+msgid "E1 Tempoverstöße aus der Telematikbox"
+msgstr "E1 Speeding violations from the telematics box"
+
+#: ../../source/explorations/E1.md:8
+msgid "Hypothese"
+msgstr ""
+
+#: ../../source/explorations/E1.md:11
+msgid ""
+"Eine Telematikbox im Fahrzeug erkennt Tempoverstöße zuverlässig genug, "
+"dass die Monatsauswertung nicht mehr auf Strafzettel warten muss."
+msgstr ""
+"A telematics box in the vehicle detects speeding violations reliably "
+"enough that the monthly evaluation no longer has to wait for tickets."
+
+#: ../../source/explorations/E1.md:13
+msgid "Erfolgskriterium"
+msgstr ""
+
+#: ../../source/explorations/E1.md:16
+#, python-format
+msgid ""
+"In einem Test mit 5 Transportern über 8 Wochen findet die Box jeden "
+"Verstoß, zu dem später ein Strafzettel kommt, bei höchstens 10 % "
+"Fehlalarmen."
+msgstr ""
+"In a test with 5 vans over 8 weeks, the box finds every violation for "
+"which a ticket comes later, with at most 10 % false alarms."
+
+#: ../../../../../explorations/E1.md:11
+msgid ""
+"Wir probieren die Telematik aus, ohne das Konzept von v2 zu ändern. Zwei "
+"Anforderungen tragen `E1` in ihrer Effektivität: Die App zählt erkannte "
+"Verstöße mit (RQ#1480) und weist die Fahrerin oder den Fahrer nach der "
+"Fahrt darauf hin (RQ#1481)."
+msgstr ""
+
+#: ../../../../../explorations/E1.md:13
+msgid ""
+"Ob die Boxen in v2 gehören, ist offen (CO#1058). Vor einem Test braucht "
+"es die Zustimmung des Betriebsrats, denn die Box misst Verhalten."
+msgstr ""
+"Whether the boxes belong in v2 is open (CO#1058). Before a test, the "
+"works council must agree, because the box measures behaviour."
+
+#: ../../source/explorations/E1.md:19
+msgid "Verknüpfungen"
+msgstr ""
+

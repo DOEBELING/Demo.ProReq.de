@@ -1,0 +1,92 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1611.md:3
+msgid "RQ#1611 Buchungsdaten nur für festgelegte Zwecke"
+msgstr ""
+
+#: ../../source/elements/1611.md:8
+msgid ""
+"Die Fuhrpark-App muss Buchungsdaten nur zur Fahrzeugvergabe, zur "
+"Ermittlung des Fahrers bei einem Verstoß und zur vereinbarten "
+"Monatsauswertung verarbeiten."
+msgstr ""
+"The Fleet App shall process booking data only to assign vehicles, to find"
+" the driver for a violation and for the agreed monthly evaluation."
+
+#: ../../source/elements/1611.md:10
+msgid "Beschreibung"
+msgstr ""
+
+#: ../../source/elements/1611.md:13
+msgid ""
+"Zweckbindung nach Art. 5 Abs. 1 lit. b DSGVO; die Zwecke stehen im "
+"Verzeichnis der Verarbeitungstätigkeiten des Kurierdienstes. Folge für "
+"die Architektur: Es gibt keine freie Abfrage über Buchungen, etwa „Wo war"
+" Dennis am Dienstag?“. Jede Abfrage im Backend gehört zu einem der drei "
+"Zwecke."
+msgstr ""
+
+#: ../../source/elements/1611.md:16
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1611.md:24
+msgid "Art"
+msgstr ""
+
+#: ../../source/elements/1611.md:25
+msgid "Randbedingung"
+msgstr ""
+
+#: ../../source/elements/1611.md:26
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1611.md:27
+msgid "<https://github.com/example-bleifuss/fuhrpark-app/pull/27>"
+msgstr ""
+
+#: ../../source/elements/1611.md:30
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1611.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1611.md:45
+msgid "adressiert durch"
+msgstr ""
+
+#: ../../source/elements/1611.md:46
+msgid ""
+"[Texterkennung über einen EU-Dienst statt auf dem Gerät<sup class"
+"=\"proreq-id\">ARC9#1681</sup>](1681.md)"
+msgstr ""
+
+#: ../../source/elements/1611.md:47
+msgid ""
+"[Pseudonyme Auswertung der Tempoverstöße<sup class=\"proreq-"
+"id\">ARC9#1683</sup>](1683.md)"
+msgstr ""
+

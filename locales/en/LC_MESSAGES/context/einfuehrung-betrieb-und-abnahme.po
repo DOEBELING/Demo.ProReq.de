@@ -1,0 +1,303 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:7
+msgid "6. Inbetriebnahme und Einsatz"
+msgstr "6. Commissioning and use"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:11
+msgid ""
+"Die Seite sagt, wie die Fuhrpark-App in den Einsatz kommt, wer sie danach"
+" betreibt und wie der Kurierdienst eine Version abnimmt. Die Zahlen zum "
+"Betrieb sind Qualitätsanforderungen in Kapitel 7, z. B. die Verfügbarkeit"
+" (RQ#1632); hier stehen sie nicht noch einmal."
+msgstr ""
+"This page says how the Fleet App goes into use, who runs it afterwards "
+"and how the courier service accepts a version. The figures for operation "
+"are quality requirements in chapter 7, e.g. availability (RQ#1632); they "
+"are not repeated here."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:13
+msgid "Von der Lieferung bis zum Einsatz"
+msgstr "From delivery to use"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid "Schritt"
+msgstr "Step"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid "Vereinbart"
+msgstr "Agreed"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid "Lieferung"
+msgstr "Delivery"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid ""
+"Die Pipeline des Kurierdienstes lädt die App in die Verteilung der App-"
+"Stores für Firmen und rollt das Backend aus (RQ#1615)."
+msgstr ""
+"The pipeline of the courier service loads the app into the distribution "
+"of the app stores for companies and rolls out the backend (RQ#1615)."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid "Installation"
+msgstr "Installation"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid ""
+"Die Geräteverwaltung der IT installiert die App auf allen Firmen-"
+"Smartphones."
+msgstr "IT's device management installs the app on all company smartphones."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid "Übernahme der Daten"
+msgstr "Data migration"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid ""
+"Die 38 Fahrzeuge kommen einmal aus der Datei „Fuhrpark_FINAL_v7.xlsx“ in "
+"die App. Die Fuhrparkleitung prüft die Liste vor dem Go-live. Alte "
+"Buchungen werden nicht übernommen."
+msgstr ""
+"The 38 vehicles are moved once from the file “Fuhrpark_FINAL_v7.xlsx” "
+"into the app. Fleet management checks the list before the go-live. Old "
+"bookings are not taken over."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid "Ablösung"
+msgstr "Replacement"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid ""
+"Ab dem Go-live wird nur noch in der App gebucht; das Schlüsselbrett "
+"bleibt. Die Excel-Datei wird nur noch gelesen und nach vier Wochen "
+"archiviert."
+msgstr ""
+"From the go-live, bookings are made only in the app; the key board stays."
+" The Excel file is only read and is archived after four weeks."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid "Probebetrieb"
+msgstr "Trial operation"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid ""
+"Zehn Fahrerinnen und Fahrer nutzen die App vier Wochen vor dem Go-live "
+"(MS#1013). Er soll zeigen, dass Buchen am Morgen ohne Anruf klappt."
+msgstr ""
+"Ten drivers use the app four weeks before go-live (MS#1013). It should "
+"show that booking in the morning works without a phone call."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid "Schulung"
+msgstr "Training"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid ""
+"Zwei Termine von 20 Minuten in der Frühbesprechung im Depot für alle "
+"Fahrerinnen und Fahrer, auf Deutsch; ein Termin von einer Stunde für "
+"Disposition, Fuhrparkleitung und Buchhaltung."
+msgstr ""
+"Two sessions of 20 minutes in the morning meeting in the depot for all "
+"drivers, in German; one session of one hour for dispatch, fleet "
+"management and accounting."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid "Dokumentation"
+msgstr "Documentation"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid ""
+"Eine Kurzanleitung als PDF und in der App; ein Betriebshandbuch für die "
+"IT."
+msgstr "A short guide as a PDF and in the app; an operations manual for IT."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid "Wartung"
+msgstr "Maintenance"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
+msgid "DÖBELING Projektbüro pflegt die App bis Ende 2029 (MS#1018)."
+msgstr "DÖBELING Projektbüro maintains the app until the end of 2029 (MS#1018)."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:26
+msgid "Betrieb nach dem Go-live"
+msgstr "Operation after go-live"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:28
+msgid ""
+"Den Betrieb übernimmt die IT des Kurierdienstes mit Felix Rademacher "
+"(PE#1111) seit dem Go-live am 5. Oktober 2026. DÖBELING ist die zweite "
+"Stufe für Fehler in App und Backend."
+msgstr ""
+"Since go-live on 5 October 2026, the courier service's IT with Felix "
+"Rademacher (PE#1111) runs the system. DÖBELING is the second level for "
+"errors in the app and the back end."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:30
+msgid ""
+"**Servicedesk:** die Hotline der IT des Kurierdienstes, Montag bis "
+"Samstag von 5 bis 22 Uhr, per Telefon unter +49 911 555 0150 und per "
+"Mail."
+msgstr ""
+"**Service desk:** the hotline of the courier service's IT, Monday to "
+"Saturday from 5 am to 10 pm, by phone at +49 911 555 0150 and by email."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:31
+msgid ""
+"**Abhängigkeiten:** Den Vertrag mit dem Texterkennungsdienst hält der "
+"Kurierdienst, ebenso die Konten der App-Stores. Plattform und "
+"Rechenzentrum gehören der IT."
+msgstr ""
+"**Dependencies:** The courier service holds the contract with the text "
+"recognition service, and also the accounts for the app stores. The "
+"platform and the data centre belong to IT."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:32
+msgid ""
+"**Änderungen:** Jede neue Version kommt nur über die Pipeline. Im "
+"Weihnachtsgeschäft gilt ein Änderungsstopp (MS#1016)."
+msgstr ""
+"**Changes:** Every new version comes only through the pipeline. A change "
+"freeze applies during the Christmas season (MS#1016)."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:34
+msgid ""
+"Störungen bekommen eine Stufe. Einzelne Störungen sind Tickets im System "
+"der IT, nie Elemente dieses Buchs."
+msgstr ""
+"Incidents get a level. Single incidents are tickets in IT's system, never"
+" elements of this book."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "Stufe"
+msgstr "Level"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "Beispiel"
+msgstr "Example"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "Annahme"
+msgstr "Assumption"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "kritisch"
+msgstr "critical"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "Niemand kann buchen."
+msgstr "Nobody can book."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "in 30 Minuten (RQ#1643)"
+msgstr ""
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "hoch"
+msgstr ""
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "Strafzettel lassen sich nicht hochladen."
+msgstr "Tickets cannot be uploaded."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "am selben Tag"
+msgstr "on the same day"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "normal"
+msgstr "regular"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "Ein Text ist falsch, eine Liste sortiert falsch."
+msgstr "A text is wrong, a list sorts wrongly."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:36
+msgid "mit der nächsten Version"
+msgstr "with the next version"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:42
+msgid ""
+"Eine kritische Störung bekommt nach der Behebung eine Ursachenanalyse "
+"durch DÖBELING, innerhalb von fünf Arbeitstagen."
+msgstr ""
+"After a critical incident is fixed, DÖBELING does a root cause analysis "
+"within five working days."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:44
+msgid "Abnahme"
+msgstr "Acceptance"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:46
+msgid ""
+"Der Kurierdienst nimmt jede Version nach sechs Wochen Betrieb ab. Abnahme"
+" ist ein Akt des Kunden; ein grüner Test ist nur ein Nachweis dafür."
+msgstr ""
+"The courier service accepts each version after six weeks of operation. "
+"Acceptance is an act of the customer; a green test is only evidence for "
+"it."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:48
+msgid "**Kriterien:**"
+msgstr "**Criteria:**"
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:50
+msgid ""
+"Alle Testfälle der Version sind auf der Abnahmeumgebung bestanden; der "
+"Testbericht dieses Buchs zeigt das."
+msgstr ""
+"All test cases of the version have passed on the acceptance environment; "
+"the test report of this book shows this."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:51
+msgid "Es gibt keinen offenen Fehler der Stufe „kritisch“ oder „hoch“."
+msgstr "There is no open defect of level “critical” or “high”."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:52
+msgid ""
+"Die Qualitätsanforderungen der Version sind gemessen, z. B. die Buchung "
+"im Morgenpeak (RQ#1630)."
+msgstr ""
+"The quality requirements of the version are measured, e.g. booking in the"
+" morning peak (RQ#1630)."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:53
+msgid "Die Datenschutz-Folgenabschätzung deckt die Version ab."
+msgstr "The data protection impact assessment covers the version."
+
+#: ../../source/context/einfuehrung-betrieb-und-abnahme.md:55
+msgid ""
+"**Ablauf:** Petra Wendel (PE#1106) prüft die Kriterien mit Felix "
+"Rademacher und Clara Neumeier (PE#1101). Ein Fehler der Stufe „normal“ "
+"hält die Abnahme nicht auf; er kommt mit Termin in die nächste Version. "
+"Ein Fehler der Stufe „kritisch“ oder „hoch“ verschiebt die Abnahme, bis "
+"er behoben ist. Die Termine der Abnahme stehen in Kapitel 8."
+msgstr ""
+"**Procedure:** Petra Wendel (PE#1106) checks the criteria with Felix "
+"Rademacher and Clara Neumeier (PE#1101). A bug of level “normal” does not"
+" stop the acceptance; it goes into the next version with a due date. A "
+"bug of level “critical” or “high” delays the acceptance until it is "
+"fixed. The acceptance dates are in chapter 8."
+

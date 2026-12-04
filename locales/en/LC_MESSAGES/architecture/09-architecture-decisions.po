@@ -1,0 +1,119 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/architecture/09-architecture-decisions.md:3
+msgid "9. Architekturentscheidungen"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:9
+msgid "Titel"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:10
+msgid "ID"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:11
+msgid "Status"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:12
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:13
+msgid "[Kotlin Multiplatform statt zwei nativer Apps](../elements/1680.md)"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:14
+msgid "<span class=\"c-id\">ARC9#1680</span>"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:15
+#: ../../source/architecture/09-architecture-decisions.md:19
+#: ../../source/architecture/09-architecture-decisions.md:23
+#: ../../source/architecture/09-architecture-decisions.md:27
+#: ../../source/architecture/09-architecture-decisions.md:31
+#: ../../source/architecture/09-architecture-decisions.md:35
+msgid ""
+"<span class=\"c-st\" title=\"approved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">approved</span></span></span>"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:17
+msgid ""
+"[Texterkennung über einen EU-Dienst statt auf dem "
+"Gerät](../elements/1681.md)"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:18
+msgid "<span class=\"c-id\">ARC9#1681</span>"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:21
+msgid ""
+"[Betrieb im Rechenzentrum des Kurierdienstes statt in einer "
+"Cloud](../elements/1682.md)"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:22
+msgid "<span class=\"c-id\">ARC9#1682</span>"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:25
+msgid "[Pseudonyme Auswertung der Tempoverstöße](../elements/1683.md)"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:26
+msgid "<span class=\"c-id\">ARC9#1683</span>"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:28
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1703.html\"><span class=\"c-n\">1 "
+"offen</span></a>"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:29
+msgid "[Anmeldung über OpenID Connect mit dem Firmenkonto](../elements/1684.md)"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:30
+msgid "<span class=\"c-id\">ARC9#1684</span>"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:32
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1705.html\"><span class=\"c-n\">1 "
+"offen</span></a>"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:33
+msgid ""
+"[Schlüssel und Rückgabe ohne Netz mit lokaler "
+"Warteschlange](../elements/1685.md)"
+msgstr ""
+
+#: ../../source/architecture/09-architecture-decisions.md:34
+msgid "<span class=\"c-id\">ARC9#1685</span>"
+msgstr ""
+

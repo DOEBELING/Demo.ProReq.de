@@ -1,0 +1,78 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1061.md:3
+msgid "CO#1061 Kennzeichen statt interner Fahrzeugnamen in der Übersicht"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1061.md:13
+msgid ""
+"Gökhan Yılmaz bittet im September 2026, in der Übersicht des Fuhrparks "
+"(UC#1322) das Kennzeichen groß zu zeigen. Die internen Namen wie "
+"„Sprinter 12“ kennen neue Fahrer nicht. Das Konzept war da schon "
+"freigegeben. Der Aufwand liegt bei etwa einem Personentag."
+msgstr ""
+"In September 2026, Gökhan Yılmaz asks to show the licence plate in large "
+"type in the fleet overview (UC#1322). New drivers do not know the "
+"internal names like “Sprinter 12”. The concept was already approved by "
+"then. The effort is about one person-day."
+
+#: ../../../../../elements/1000-1999/1061.md:15
+msgid ""
+"**Entscheidung:** angenommen von Petra Wendel am 14. September 2026 und "
+"vor dem Go-live umgesetzt. Die Übersicht zeigt das Kennzeichen zuerst und"
+" den internen Namen klein darunter."
+msgstr ""
+"**Decision:** accepted by Petra Wendel on 14 September 2026 and put into "
+"practice before go-live. The overview shows the licence plate first and "
+"the internal name small below it."
+
+#: ../../source/elements/1061.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1061.md:18
+msgid "Kategorie"
+msgstr ""
+
+#: ../../source/elements/1061.md:19
+msgid "fachlich"
+msgstr ""
+
+#: ../../source/elements/1061.md:22
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1061.md
+msgid "Betreffend"
+msgstr ""
+
+#: ../../source/elements/1061.md:37
+msgid "betrifft"
+msgstr ""
+
+#: ../../source/elements/1061.md:38
+msgid ""
+"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
+"id\">UC#1322</sup>](1322.md)"
+msgstr ""
+

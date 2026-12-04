@@ -1,0 +1,168 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1366.md:3
+msgid "FL#1366 Verstoß wird nachträglich zugeordnet"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1366.md:15
+msgid ""
+"Zweigt ab in Schritt 3 des Basic Flows „Tempoverstöße eines Monats "
+"auswerten“ (FL#1365), wenn im April ein Anhörungsbogen zu einem Verstoß "
+"im Februar kommt."
+msgstr ""
+"Branches off in step 3 of the basic flow “Evaluate the speeding "
+"violations of a month” (FL#1365) when a hearing form arrives in April for"
+" a violation in February."
+
+#: ../../../../../elements/1000-1999/1366.md:17
+msgid ""
+"**Änderung sehen.** Die Fuhrpark-App kennzeichnet den Februar als "
+"nachträglich geändert (RQ#1466)."
+msgstr ""
+"**See the change.** The Fleet App marks February as changed afterwards "
+"(RQ#1466)."
+
+#: ../../../../../elements/1000-1999/1366.md:18
+msgid "**Monat neu öffnen.** Petra öffnet den Februar erneut."
+msgstr "**Reopen the month.** Petra opens February again."
+
+#: ../../../../../elements/1000-1999/1366.md:20
+msgid "Weiter mit Schritt 3 des Basic Flows, jetzt für den Februar."
+msgstr "Continue with step 3 of the basic flow, now for February."
+
+#: ../../source/elements/1366.md:10
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1366.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1366.md:25
+msgid "abgedeckt durch"
+msgstr ""
+
+#: ../../source/elements/1366.md:26
+msgid ""
+"[Monatsauswertung<sup class=\"proreq-id\">SL#1581</sup>](../project-"
+"management/slices/1581.md)"
+msgstr ""
+
+#: ../../source/elements/1366.md:38
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1366.md:39
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;ohne"
+" Kapitel&quot;,1]],&quot;q&quot;:1,&quot;a&quot;:[&quot;Reihenfolge des "
+"Buchs&quot;,&quot;Reihenfolge des Buchs "
+"umgekehrt&quot;]}\"></span>Anforderung"
+msgstr ""
+
+#: ../../source/elements/1366.md:40
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;draft&quot;,1]],&quot;r&quot;:&quot;blockiert&quot;,&quot;p&quot;:&quot"
+";proreq-list-tip-s&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-s\">Status</button>"
+msgstr ""
+
+#: ../../source/elements/1366.md:41
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;im&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;not"
+" implemented&quot;,1]],&quot;p&quot;:&quot;proreq-list-"
+"tip-u&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-u\">Umsetzung</button>"
+msgstr ""
+
+#: ../../source/elements/1366.md:42
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pl&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;v2&quot;,1]],&quot;t&quot;:&quot;Spätere"
+" Versionen ans Ende&quot;,&quot;p&quot;:&quot;proreq-list-"
+"tip-g&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-g\">Planung</button>"
+msgstr ""
+
+#: ../../source/elements/1366.md:43
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1466\" data-t=\"1.07374e+09|0\" "
+"data-st=\"1|0\" data-im=\"0|0\" data-pl=\"1|0\"></span><span "
+"class=\"c-id\">RQ#1466</span>"
+msgstr ""
+
+#: ../../source/elements/1366.md:44
+msgid ""
+"Wenn ein Verstoß nach dem Ende eines Monats diesem Monat zugeordnet wird,"
+" muss die Fuhrpark-App den Monat als nachträglich geändert kennzeichnen."
+msgstr ""
+"If a violation is assigned to a month after that month has ended, the "
+"Fleet App shall mark the month as changed afterwards."
+
+#: ../../source/elements/1366.md:45
+msgid ""
+"<span class=\"c-st\" title=\"draft\"><span class=\"status open\"><span "
+"class=\"proreq-visually-hidden\">draft</span></span></span>"
+msgstr ""
+
+#: ../../source/elements/1366.md:46
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/1366.md:47
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v2\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
+"at the latest</span></span>"
+

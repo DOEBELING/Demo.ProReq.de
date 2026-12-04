@@ -1,0 +1,91 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1133.md:3
+msgid "CS#1133 Weniger Bußgelder zahlen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1133.md:10
+msgid ""
+"Niemand im Kurierdienst zählt heute zusammen, was Tempoverstöße im Monat "
+"kosten. Erst eine Auswertung macht den Bedarf sichtbar. Darum ist er "
+"latent: Die Kommunikation muss das Problem erst bewusst machen."
+msgstr ""
+
+#: ../../source/elements/1133.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1133.md:18
+msgid "Bedarfsart"
+msgstr ""
+
+#: ../../source/elements/1133.md:19
+msgid "latenter Bedarf"
+msgstr ""
+
+#: ../../source/elements/1133.md:22
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1133.md:26
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1133.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1133.md:41
+msgid "Bedarf von"
+msgstr ""
+
+#: ../../source/elements/1133.md:42
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgstr ""
+
+#: ../../source/elements/1133.md:43
+msgid "[Geschäftsführung<sup class=\"proreq-id\">PE#1123</sup>](1123.md)"
+msgstr ""
+
+#: ../../source/elements/1133.md:44
+msgid "erfüllt durch"
+msgstr ""
+
+#: ../../source/elements/1133.md:45
+msgid ""
+"[Schutzengel des Monats ehren<sup class=\"proreq-"
+"id\">UC#1319</sup>](1319.md)"
+msgstr ""
+
+#: ../../source/elements/1133.md:46
+msgid ""
+"[Tempoverstöße des Monats auswerten<sup class=\"proreq-"
+"id\">UC#1327</sup>](1327.md)"
+msgstr ""
+
+#: ../../source/elements/1133.md:47
+msgid ""
+"[Tempoverstöße eines Monats auswerten<sup class=\"proreq-"
+"id\">FL#1365</sup>](1365.md)"
+msgstr ""
+
