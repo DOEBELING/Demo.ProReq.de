@@ -1,0 +1,304 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/appendix/lists/done.md:3
+msgid "Fertig: approved und verified"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:5
+msgid ""
+"[Eine Buchung dauert höchstens 12 Stunden<sup class=\"proreq-"
+"id\">RQ#1230</sup>](../../elements/1230.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:6
+msgid ""
+"[Fahrer zur Tatzeit ist, wer gebucht hat<sup class=\"proreq-"
+"id\">RQ#1233</sup>](../../elements/1233.md)"
+msgstr ""
+"[The driver at the time of the offence is whoever booked<sup class"
+"=\"proreq-id\">RQ#1233</sup>](../../elements/1233.md)"
+
+#: ../../source/appendix/lists/done.md:7
+msgid ""
+"[Ein freies Fahrzeug sofort buchen<sup class=\"proreq-"
+"id\">FL#1330</sup>](../../elements/1330.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:8
+msgid ""
+"[Reserviertes Fahrzeug übernehmen<sup class=\"proreq-"
+"id\">FL#1331</sup>](../../elements/1331.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:9
+msgid ""
+"[Fahrzeug für eine geplante Tour reservieren<sup class=\"proreq-"
+"id\">FL#1335</sup>](../../elements/1335.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:10
+msgid ""
+"[Den Fuhrpark auf einen Blick sehen<sup class=\"proreq-"
+"id\">FL#1340</sup>](../../elements/1340.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:11
+msgid ""
+"[Fahrzeug nach der Tour zurückgeben<sup class=\"proreq-"
+"id\">FL#1345</sup>](../../elements/1345.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:12
+msgid ""
+"[Anhörungsbogen fotografieren und erfassen<sup class=\"proreq-"
+"id\">FL#1350</sup>](../../elements/1350.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:13
+msgid ""
+"[Fahrer aus der Buchung ermitteln<sup class=\"proreq-"
+"id\">FL#1355</sup>](../../elements/1355.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:14
+msgid ""
+"[Fahrer fristgerecht benennen<sup class=\"proreq-"
+"id\">FL#1360</sup>](../../elements/1360.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:15
+msgid ""
+"[Frist läuft bald ab<sup class=\"proreq-"
+"id\">FL#1362</sup>](../../elements/1362.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:16
+msgid ""
+"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
+"id\">FL#1380</sup>](../../elements/1380.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:17
+msgid ""
+"[Freie Fahrzeuge sofort sehen<sup class=\"proreq-"
+"id\">RQ#1400</sup>](../../elements/1400.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:18
+msgid ""
+"[Ende der Fahrt beim Buchen angeben<sup class=\"proreq-"
+"id\">RQ#1401</sup>](../../elements/1401.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:19
+msgid ""
+"[Freies Fahrzeug für einen Zeitraum buchen<sup class=\"proreq-"
+"id\">RQ#1402</sup>](../../elements/1402.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:20
+msgid ""
+"[Haken des Schlüssels zeigen<sup class=\"proreq-"
+"id\">RQ#1403</sup>](../../elements/1403.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:21
+msgid ""
+"[Privatfahrt kennzeichnen<sup class=\"proreq-"
+"id\">RQ#1404</sup>](../../elements/1404.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:22
+msgid ""
+"[Überschneidende Buchung ablehnen<sup class=\"proreq-"
+"id\">RQ#1405</sup>](../../elements/1405.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:23
+msgid ""
+"[Fahrzeug in der App übernehmen<sup class=\"proreq-"
+"id\">RQ#1407</sup>](../../elements/1407.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:24
+msgid ""
+"[Eigene Reservierung zuerst zeigen<sup class=\"proreq-"
+"id\">RQ#1408</sup>](../../elements/1408.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:25
+msgid ""
+"[Reservierung übernehmen<sup class=\"proreq-"
+"id\">RQ#1409</sup>](../../elements/1409.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:26
+msgid ""
+"[Reservierung für denselben Tag<sup class=\"proreq-"
+"id\">RQ#1415</sup>](../../elements/1415.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:27
+msgid ""
+"[Freie Fahrzeuge ab dem Beginn zeigen<sup class=\"proreq-"
+"id\">RQ#1416</sup>](../../elements/1416.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:28
+msgid ""
+"[Für eine Fahrerin oder einen Fahrer reservieren<sup class=\"proreq-"
+"id\">RQ#1417</sup>](../../elements/1417.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:29
+msgid ""
+"[Reservierung melden<sup class=\"proreq-"
+"id\">RQ#1418</sup>](../../elements/1418.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:30
+msgid ""
+"[Zustand jedes Fahrzeugs zeigen<sup class=\"proreq-"
+"id\">RQ#1420</sup>](../../elements/1420.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:31
+msgid ""
+"[Buchende Person und Ende zeigen<sup class=\"proreq-"
+"id\">RQ#1421</sup>](../../elements/1421.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:32
+msgid ""
+"[Namen nur für Disposition und Fuhrparkleitung<sup class=\"proreq-"
+"id\">RQ#1422</sup>](../../elements/1422.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:33
+msgid ""
+"[Übersicht ohne Neuladen aktuell<sup class=\"proreq-"
+"id\">RQ#1423</sup>](../../elements/1423.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:34
+msgid ""
+"[Buchung beenden<sup class=\"proreq-"
+"id\">RQ#1427</sup>](../../elements/1427.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:35
+msgid ""
+"[Kilometerstand bei der Rückgabe<sup class=\"proreq-"
+"id\">RQ#1428</sup>](../../elements/1428.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:36
+msgid ""
+"[Fahrzeug nach der Rückgabe freigeben<sup class=\"proreq-"
+"id\">RQ#1429</sup>](../../elements/1429.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:37
+msgid ""
+"[Strafzettel als Foto hochladen<sup class=\"proreq-"
+"id\">RQ#1435</sup>](../../elements/1435.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:38
+msgid ""
+"[Angaben aus dem Foto erkennen<sup class=\"proreq-"
+"id\">RQ#1436</sup>](../../elements/1436.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:39
+msgid ""
+"[Erkannte Angaben prüfen<sup class=\"proreq-"
+"id\">RQ#1437</sup>](../../elements/1437.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:40
+msgid ""
+"[Antwortfrist zeigen<sup class=\"proreq-"
+"id\">RQ#1438</sup>](../../elements/1438.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:41
+msgid ""
+"[Foto als Beleg speichern<sup class=\"proreq-"
+"id\">RQ#1439</sup>](../../elements/1439.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:42
+msgid ""
+"[Buchung zur Tatzeit finden<sup class=\"proreq-"
+"id\">RQ#1445</sup>](../../elements/1445.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:43
+msgid ""
+"[Fall einer Person zuordnen<sup class=\"proreq-"
+"id\">RQ#1446</sup>](../../elements/1446.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:44
+msgid ""
+"[Über einen zugeordneten Fall informieren<sup class=\"proreq-"
+"id\">RQ#1447</sup>](../../elements/1447.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:45
+msgid ""
+"[Fahrt bestätigen oder bestreiten<sup class=\"proreq-"
+"id\">RQ#1448</sup>](../../elements/1448.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:46
+msgid ""
+"[Angaben zur Person vorausfüllen<sup class=\"proreq-"
+"id\">RQ#1455</sup>](../../elements/1455.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:47
+msgid ""
+"[Versanddatum der Antwort festhalten<sup class=\"proreq-"
+"id\">RQ#1456</sup>](../../elements/1456.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:48
+msgid ""
+"[Fall an die Buchhaltung geben<sup class=\"proreq-"
+"id\">RQ#1457</sup>](../../elements/1457.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:49
+msgid ""
+"[Vor dem Fristende warnen<sup class=\"proreq-"
+"id\">RQ#1460</sup>](../../elements/1460.md)"
+msgstr ""
+
+#: ../../source/appendix/lists/done.md:50
+msgid ""
+"[Rolle aus dem Firmenkonto übernehmen<sup class=\"proreq-"
+"id\">RQ#1476</sup>](../../elements/1476.md)"
+msgstr ""
+

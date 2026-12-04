@@ -1,0 +1,80 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1302.md:3
+msgid "CX#1302 Disponentin oder Disponent"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1302.md:9
+msgid ""
+"Eine Person der Disposition, die die Touren plant, z. B. Gökhan. Sie will"
+" jederzeit wissen, wer welches Fahrzeug hat, und Fahrzeuge für geplante "
+"Touren sichern."
+msgstr ""
+"A person in dispatch who plans the routes, e.g. Gökhan. He wants to know "
+"at any time who has which vehicle, and to secure vehicles for planned "
+"routes."
+
+#: ../../source/elements/1302.md:10
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1302.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1302.md:25
+msgid "Supporting Actor von"
+msgstr ""
+
+#: ../../source/elements/1302.md:26
+msgid "[Fahrzeug buchen<sup class=\"proreq-id\">UC#1320</sup>](1320.md)"
+msgstr ""
+
+#: ../../source/elements/1302.md:27
+msgid ""
+"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
+"id\">UC#1325</sup>](1325.md)"
+msgstr ""
+
+#: ../../source/elements/1302.md:28
+msgid "gespielt von"
+msgstr ""
+
+#: ../../source/elements/1302.md:29
+msgid "[Disposition<sup class=\"proreq-id\">PE#1121</sup>](1121.md)"
+msgstr ""
+
+#: ../../source/elements/1302.md:30
+msgid "Primary Actor von"
+msgstr ""
+
+#: ../../source/elements/1302.md:31
+msgid "[Fahrzeug reservieren<sup class=\"proreq-id\">UC#1321</sup>](1321.md)"
+msgstr ""
+
+#: ../../source/elements/1302.md:32
+msgid ""
+"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
+"id\">UC#1322</sup>](1322.md)"
+msgstr ""
+

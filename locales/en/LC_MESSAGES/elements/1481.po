@@ -1,0 +1,84 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1481.md:3
+msgid "RQ#1481 Hinweis auf erkannten Verstoß nach der Fahrt"
+msgstr ""
+
+#: ../../source/elements/1481.md:8
+msgid ""
+"Wenn die Telematikbox einen Tempoverstoß erkannt hat, muss die Fuhrpark-"
+"App die Fahrerin oder den Fahrer am Ende der Fahrt darauf hinweisen."
+msgstr ""
+"If the telematics box has detected a speeding violation, the Fleet App "
+"shall point this out to the driver at the end of the trip."
+
+#: ../../source/elements/1481.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1481.md:19
+msgid "Kano-Kategorie"
+msgstr ""
+
+#: ../../source/elements/1481.md:20
+msgid "Leistungsmerkmal"
+msgstr ""
+
+#: ../../source/elements/1481.md:21
+msgid "Kundennutzen"
+msgstr ""
+
+#: ../../source/elements/1481.md:22
+msgid ""
+"[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Lena "
+"erfährt es zuerst selbst und nicht Wochen später aus einem Brief."
+msgstr ""
+
+#: ../../source/elements/1481.md:25
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1481.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1481.md:40
+msgid "gehört zu"
+msgstr ""
+
+#: ../../source/elements/1481.md:41
+msgid ""
+"[Eigene Tempoverstöße ansehen<sup class=\"proreq-"
+"id\">FL#1370</sup>](1370.md)"
+msgstr ""
+
+#: ../../source/elements/1481.md:42
+msgid "begründet durch"
+msgstr ""
+
+#: ../../source/elements/1481.md:43
+msgid ""
+"[Will nicht an den Pranger gestellt werden<sup class=\"proreq-"
+"id\">CS#1144</sup>](1144.md)"
+msgstr ""
+

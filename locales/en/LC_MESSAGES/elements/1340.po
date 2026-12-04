@@ -1,0 +1,333 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1340.md:3
+msgid "FL#1340 Den Fuhrpark auf einen Blick sehen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1340.md:18
+msgid "Um 7:05 Uhr ruft ein Kunde an und braucht eine Eiltour nach Fürth."
+msgstr "At 7:05, a customer calls and needs an express route to Fürth."
+
+#: ../../../../../elements/1000-1999/1340.md:20
+msgid "**Anmelden.** Gökhan meldet sich mit seinem Firmenkonto an (UC#1329)."
+msgstr "**Sign in.** Gökhan signs in with his company account (UC#1329)."
+
+#: ../../../../../elements/1000-1999/1340.md:21
+msgid ""
+"**Übersicht öffnen.** Die Fuhrpark-App zeigt Gökhan alle 38 Fahrzeuge mit"
+" Kennzeichen und Zustand: frei, gebucht, reserviert oder gesperrt "
+"(RQ#1420, RQ#1631)."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1340.md:22
+msgid ""
+"**Fahrzeug prüfen.** Gökhan sieht beim Sprinter 7, dass Lena ihn bis "
+"17:00 Uhr gebucht hat (RQ#1421, RQ#1422)."
+msgstr ""
+"**Check the vehicle.** Gökhan sees at Sprinter 7 that Lena has booked it "
+"until 17:00 (RQ#1421, RQ#1422)."
+
+#: ../../../../../elements/1000-1999/1340.md:23
+msgid ""
+"**Neue Buchung sehen.** Bucht jemand ein Fahrzeug, zeigt die Fuhrpark-App"
+" die Änderung in der offenen Übersicht (RQ#1423)."
+msgstr ""
+"**See a new booking.** When someone books a vehicle, the Fleet App shows "
+"the change in the open overview (RQ#1423)."
+
+#: ../../../../../elements/1000-1999/1340.md:24
+msgid ""
+"**Auslastung ansehen.** Gökhan sieht in der Übersicht auch, wie oft jede "
+"Fahrzeugklasse in den letzten 30 Tagen gebucht war (RQ#1424)."
+msgstr ""
+"**Look at the usage.** In the overview Gökhan also sees how often each "
+"vehicle class was booked in the last 30 days (RQ#1424)."
+
+#: ../../../../../elements/1000-1999/1340.md:25
+msgid ""
+"**Tour planen.** Gökhan plant die Eiltour mit dem freien Caddy 3. Er "
+"musste dafür niemanden anrufen."
+msgstr ""
+"**Plan the route.** Gökhan plans the express route with the free Caddy 3."
+" He did not have to call anyone for it."
+
+#: ../../source/elements/1340.md:8
+msgid ""
+"Gökhan weiß, wer welches Fahrzeug hat und welches frei ist, ohne "
+"herumzutelefonieren."
+msgstr ""
+"Gökhan knows who has which vehicle and which one is free, without calling"
+" around."
+
+#: ../../source/elements/1340.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1340.md:18
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1340.md:19
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/27>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/3f9c2a1/app/src/fleet/FleetOverview.kt#L64>"
+msgstr ""
+
+#: ../../source/elements/1340.md:22
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1340.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1340.md:37
+msgid "erfüllt"
+msgstr ""
+
+#: ../../source/elements/1340.md:38
+msgid ""
+"[Wissen, wer welches Fahrzeug hat<sup class=\"proreq-"
+"id\">CS#1131</sup>](1131.md)"
+msgstr ""
+"[Know who has which vehicle<sup class=\"proreq-"
+"id\">CS#1131</sup>](1131.md)"
+
+#: ../../source/elements/1340.md:39
+msgid "enthält"
+msgstr ""
+
+#: ../../source/elements/1340.md:40
+msgid ""
+"[Fuhrpark-Übersicht mit Namen nur für berechtigte Rollen<sup class"
+"=\"proreq-id\">TC#1507</sup>](1507.md)"
+msgstr ""
+
+#: ../../source/elements/1340.md:41
+msgid "abgedeckt durch"
+msgstr ""
+
+#: ../../source/elements/1340.md:42
+msgid ""
+"[Fuhrpark-Übersicht<sup class=\"proreq-id\">SL#1574</sup>](../project-"
+"management/slices/1574.md)"
+msgstr ""
+
+#: ../../source/elements/1340.md:54
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1340.md:55
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;ohne"
+" Kapitel&quot;,1]],&quot;q&quot;:1,&quot;a&quot;:[&quot;Reihenfolge des "
+"Buchs&quot;,&quot;Reihenfolge des Buchs "
+"umgekehrt&quot;]}\"></span>Anforderung"
+msgstr ""
+
+#: ../../source/elements/1340.md:56
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;specified&quot;,1],[&quot;approved&quot;,1]],&quot;r&quot;:&quot;blockiert&quot;,&quot;p&quot;:&quot"
+";proreq-list-tip-s&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-s\">Status</button>"
+msgstr ""
+
+#: ../../source/elements/1340.md:57
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;im&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;not"
+" implemented&quot;,1],[&quot;verified&quot;,1]],&quot;p&quot;:&quot"
+";proreq-list-tip-u&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-u\">Umsetzung</button>"
+msgstr ""
+
+#: ../../source/elements/1340.md:58
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pl&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;v1&quot;,1],[&quot;v2&quot;,1]],&quot;t&quot;:&quot;Spätere"
+" Versionen ans Ende&quot;,&quot;p&quot;:&quot;proreq-list-"
+"tip-g&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-g\">Planung</button>"
+msgstr ""
+
+#: ../../source/elements/1340.md:59
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1420\" data-t=\"1.07374e+09|0\" "
+"data-st=\"4|1\" data-im=\"3|1\" data-pl=\"0|0 1\"></span><span "
+"class=\"c-id\">RQ#1420</span>"
+msgstr ""
+
+#: ../../source/elements/1340.md:60
+msgid ""
+"Die Disponentin oder der Disponent muss für jedes Fahrzeug sehen können, "
+"ob es frei, gebucht, reserviert oder gesperrt ist."
+msgstr ""
+"The dispatcher shall be able to see for each vehicle whether it is free, "
+"booked, reserved or blocked."
+
+#: ../../source/elements/1340.md:61 ../../source/elements/1340.md:66
+#: ../../source/elements/1340.md:71 ../../source/elements/1340.md:76
+msgid ""
+"<span class=\"c-st\" title=\"approved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">approved</span></span></span>"
+msgstr ""
+
+#: ../../source/elements/1340.md:62 ../../source/elements/1340.md:67
+#: ../../source/elements/1340.md:72 ../../source/elements/1340.md:77
+msgid ""
+"<span class=\"c-im\" title=\"verified\"><span class=\"impl\" "
+"data-v=\"verified\"><i></i><svg class=\"mk ok\" viewBox=\"0 0 12 12\" "
+"width=\"12\" height=\"12\" aria-hidden=\"true\"><path d=\"M2 6.4 4.8 9.2 "
+"10.2 3\" fill=\"none\" stroke=\"currentColor\" stroke-"
+"width=\"2\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">verified</span></span>"
+msgstr ""
+
+#: ../../source/elements/1340.md:63 ../../source/elements/1340.md:68
+#: ../../source/elements/1340.md:73 ../../source/elements/1340.md:78
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v1\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v1</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v1 at the latest\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-hidden\">in v1 "
+"at the latest</span></span>"
+
+#: ../../source/elements/1340.md:64
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1421\" data-t=\"1.07374e+09|0\" "
+"data-st=\"4|1\" data-im=\"3|1\" data-pl=\"0|0 1\"></span><span "
+"class=\"c-id\">RQ#1421</span>"
+msgstr ""
+
+#: ../../source/elements/1340.md:65
+msgid ""
+"Die Disponentin oder der Disponent muss zu jedem gebuchten Fahrzeug die "
+"buchende Person und das Ende der Buchung sehen können."
+msgstr ""
+"The dispatcher shall be able to see, for each booked vehicle, the person "
+"who booked it and the end of the booking."
+
+#: ../../source/elements/1340.md:69
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1422\" data-t=\"1.07374e+09|0\" "
+"data-st=\"4|1\" data-im=\"3|1\" data-pl=\"0|0 1\"></span><span "
+"class=\"c-id\">RQ#1422</span>"
+msgstr ""
+
+#: ../../source/elements/1340.md:70
+msgid ""
+"Die Fuhrpark-App muss den Namen der buchenden Person nur der Disposition "
+"und der Fuhrparkleitung zeigen."
+msgstr ""
+"The Fleet App shall show the name of the booking person only to dispatch "
+"and fleet management."
+
+#: ../../source/elements/1340.md:74
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1423\" data-t=\"1.07374e+09|0\" "
+"data-st=\"4|1\" data-im=\"3|1\" data-pl=\"0|0 1\"></span><span "
+"class=\"c-id\">RQ#1423</span>"
+msgstr ""
+
+#: ../../source/elements/1340.md:75
+msgid ""
+"Die Fuhrpark-App muss eine neue Buchung innerhalb von 10 Sekunden in "
+"jeder offenen Übersicht zeigen."
+msgstr ""
+"The Fleet App shall show a new booking in every open overview within 10 "
+"seconds."
+
+#: ../../source/elements/1340.md:79
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1424\" data-t=\"1.07374e+09|0\" "
+"data-st=\"2|0\" data-im=\"0|0\" data-pl=\"1|1\"></span><span "
+"class=\"c-id\">RQ#1424</span>"
+msgstr ""
+
+#: ../../source/elements/1340.md:80
+msgid ""
+"Die Disponentin oder der Disponent sollte sehen können, wie viele Stunden"
+" jede Fahrzeugklasse in den letzten 30 Tagen gebucht war."
+msgstr ""
+"The dispatcher should be able to see how many hours each vehicle class "
+"was booked in the last 30 days."
+
+#: ../../source/elements/1340.md:82
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1340.md:84
+msgid ""
+"Die Zahlen zeigen, ob der Kurierdienst zu viele oder zu wenige "
+"Transporter hat."
+msgstr "The figures show whether the courier service has too many or too few vans."
+
+#: ../../source/elements/1340.md:85
+msgid ""
+"<span class=\"c-st\" title=\"specified\"><span class=\"status\"><span "
+"class=\"proreq-visually-hidden\">specified</span></span></span>"
+msgstr ""
+
+#: ../../source/elements/1340.md:86
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/1340.md:87
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v2\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
+"at the latest</span></span>"
+

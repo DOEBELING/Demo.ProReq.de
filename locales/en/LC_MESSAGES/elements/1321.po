@@ -1,0 +1,264 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1321.md:3
+msgid "UC#1321 Fahrzeug reservieren"
+msgstr ""
+
+#: ../../source/elements/1321.md:8
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/elements/1321.md:11
+msgid ""
+"Gökhan hat für eine geplante Tour ein Fahrzeug gesichert, das bei "
+"Tourbeginn bereitsteht."
+msgstr ""
+"Gökhan has secured a vehicle for a planned route that is ready when the "
+"route starts."
+
+#: ../../../../../elements/1000-1999/1321.md:23
+msgid ""
+"Die Disposition reserviert ein Fahrzeug für eine geplante Tour am selben "
+"Tag. Die Fahrerin oder der Fahrer übernimmt die Reservierung später beim "
+"Abholen. Eine Reservierung über Nacht ist noch offen (CO#1062)."
+msgstr ""
+"Dispatch reserves a vehicle for a planned route on the same day. The "
+"driver takes over the reservation later when picking it up. A reservation"
+" overnight is still open (CO#1062)."
+
+#: ../../source/elements/1321.md:14
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1321.md:22
+msgid "Prozessschritte"
+msgstr ""
+
+#: ../../source/elements/1321.md:23
+msgid "[BP#1202 Fahrzeugvergabe mit der App](1202.md): 2, 4"
+msgstr ""
+
+#: ../../source/elements/1321.md:28
+msgid "Flows"
+msgstr ""
+
+#: ../../source/elements/1321.md:34
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Fahrzeug für eine geplante Tour "
+"reservieren](1335.md)</span> `FL#1335`"
+msgstr ""
+
+#: ../../source/elements/1321.md:38
+msgid ""
+"Um 5:50 Uhr plant Gökhan die Tour nach Erlangen. Sie startet um 6:30 Uhr,"
+" und Lena fährt sie."
+msgstr ""
+"At 5:50, Gökhan plans the route to Erlangen. It starts at 6:30, and Lena "
+"drives it."
+
+#: ../../source/elements/1321.md:46
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Wunschfahrzeug ist schon "
+"vergeben](1336.md)</span> `FL#1336`"
+msgstr ""
+
+#: ../../source/elements/1321.md:52
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1321.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1321.md:67
+msgid "bindet ein"
+msgstr ""
+
+#: ../../source/elements/1321.md:68
+msgid ""
+"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
+"id\">UC#1329</sup>](1329.md)"
+msgstr ""
+
+#: ../../source/elements/1321.md:69
+msgid "erfüllt"
+msgstr ""
+
+#: ../../source/elements/1321.md:70
+msgid ""
+"[Sofort ein freies Fahrzeug finden<sup class=\"proreq-"
+"id\">CS#1130</sup>](1130.md)"
+msgstr ""
+
+#: ../../source/elements/1321.md:71
+msgid ""
+"[Fahrzeuge stehen, während andere suchen<sup class=\"proreq-"
+"id\">CS#1211</sup>](1211.md)"
+msgstr ""
+"[Vehicles stand idle while others search<sup class=\"proreq-"
+"id\">CS#1211</sup>](1211.md)"
+
+#: ../../source/elements/1321.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1321.md:78
+msgid "Supporting Actor"
+msgstr ""
+
+#: ../../source/elements/1321.md:79
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgstr ""
+
+#: ../../source/elements/1321.md:80
+msgid ""
+"[Push-Dienst der Mobilplattformen<sup class=\"proreq-"
+"id\">CX#1602</sup>](1602.md)"
+msgstr ""
+
+#: ../../source/elements/1321.md:81
+msgid "unterstützt"
+msgstr ""
+
+#: ../../source/elements/1321.md:82
+msgid ""
+"[Fahrzeugvergabe mit der App<sup class=\"proreq-"
+"id\">BP#1202</sup>](1202.md)"
+msgstr ""
+
+#: ../../source/elements/1321.md:83
+msgid "Primary Actor"
+msgstr ""
+
+#: ../../source/elements/1321.md:84
+msgid ""
+"[Disponentin oder Disponent<sup class=\"proreq-"
+"id\">CX#1302</sup>](1302.md)"
+msgstr ""
+
+#: ../../source/elements/1321.md:92
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1321.md:100
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1321.md:101
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1321.md:102
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Change"
+" Request&quot;,1]],&quot;t&quot;:&quot;Danach nach Art "
+"sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1321.md:103
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1321.md:104
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;3&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1321.md:105
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1062\" data-t=\"0\" data-kd=\"2|0\" "
+"data-st=\"0|0\" data-pr=\"3|0\"></span><span "
+"class=\"c-id\">CO#1062</span>"
+msgstr ""
+
+#: ../../source/elements/1321.md:106
+msgid "[Reservierung über Nacht für Frühtouren](1062.md)"
+msgstr ""
+
+#: ../../source/elements/1321.md:108
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1321.md:110
+msgid ""
+"Dennis Brandt (PE#1109) fährt oft die Tour um 5:30 Uhr. Er möchte am "
+"Vorabend ein Fahrzeug für den nächsten Morgen reservieren (UC#1321). "
+"Heute ist eine Reservierung nur am selben Tag möglich. Der Aufwand liegt "
+"nach erster Schätzung bei zwei Personentagen; Version v1 bekäme die "
+"Änderung nach dem Änderungsstopp (MS#1016)."
+msgstr ""
+"Dennis Brandt (PE#1109) often drives the 5:30 route. He wants to reserve "
+"a vehicle for the next morning the evening before (UC#1321). Today, a "
+"reservation is only possible on the same day. A first estimate puts the "
+"effort at two person-days; version v1 would get the change after the "
+"change freeze (MS#1016)."
+
+#: ../../source/elements/1321.md:112
+msgid "Petra Wendel entscheidet im Januar 2027."
+msgstr "Petra Wendel decides in January 2027."
+
+#: ../../source/elements/1321.md:113
+msgid "Change Request"
+msgstr ""
+
+#: ../../source/elements/1321.md:114
+msgid ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+
+#: ../../source/elements/1321.md:115
+msgid "3"
+msgstr ""
+

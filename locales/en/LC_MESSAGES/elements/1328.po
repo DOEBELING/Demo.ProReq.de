@@ -1,0 +1,116 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1328.md:3
+msgid "UC#1328 Eigene Verstöße einsehen"
+msgstr ""
+
+#: ../../source/elements/1328.md:8
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/elements/1328.md:11
+msgid ""
+"Dennis kennt seine eigenen Tempoverstöße und den anonymen Teamwert, bevor"
+" er mit Petra spricht."
+msgstr ""
+"Dennis knows his own speeding violations and the anonymous team value "
+"before he talks to Petra."
+
+#: ../../../../../elements/1000-1999/1328.md:19
+msgid ""
+"Die Fahrerin oder der Fahrer sieht nur die eigenen Verstöße und den "
+"Teamwert. Hier meldet sie sich auch für den Schutzengel des Monats an."
+msgstr ""
+"The driver sees only their own violations and the team value. This is "
+"also where they sign up for the Guardian Angel of the Month."
+
+#: ../../source/elements/1328.md:16
+msgid "Flows"
+msgstr ""
+
+#: ../../source/elements/1328.md:22
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Eigene Tempoverstöße "
+"ansehen](1370.md)</span> `FL#1370`"
+msgstr ""
+
+#: ../../source/elements/1328.md:26
+msgid ""
+"Petra hat Dennis zu einem Gespräch am 03.04. eingeladen. Er will vorher "
+"seine Zahlen kennen."
+msgstr ""
+"Petra has invited Dennis to a talk on 03.04. He wants to know his numbers"
+" beforehand."
+
+#: ../../source/elements/1328.md:34
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Am Schutzengel des Monats "
+"teilnehmen](1371.md)</span> `FL#1371`"
+msgstr ""
+
+#: ../../source/elements/1328.md:40
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1328.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1328.md:55
+msgid "bindet ein"
+msgstr ""
+
+#: ../../source/elements/1328.md:56
+msgid ""
+"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
+"id\">UC#1329</sup>](1329.md)"
+msgstr ""
+
+#: ../../source/elements/1328.md:57
+msgid "erfüllt"
+msgstr ""
+
+#: ../../source/elements/1328.md:58
+msgid ""
+"[Fair und nachvollziehbar behandelt werden<sup class=\"proreq-"
+"id\">CS#1134</sup>](1134.md)"
+msgstr ""
+
+#: ../../source/elements/1328.md:59
+msgid ""
+"[Tempoverstöße sind ein Kostentreiber<sup class=\"proreq-"
+"id\">CS#1212</sup>](1212.md)"
+msgstr ""
+
+#: ../../source/elements/1328.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1328.md:66
+msgid "Primary Actor"
+msgstr ""
+
+#: ../../source/elements/1328.md:67
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgstr ""
+

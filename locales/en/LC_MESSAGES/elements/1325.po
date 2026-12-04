@@ -1,0 +1,182 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1325.md:3
+msgid "UC#1325 Fahrer zur Tatzeit ermitteln"
+msgstr ""
+
+#: ../../source/elements/1325.md:8
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/elements/1325.md:11
+msgid ""
+"Petra weiß, wer das Fahrzeug zur Tatzeit gefahren hat, und Dennis weiß es"
+" auch."
+msgstr ""
+"Petra knows who drove the vehicle at the time of the offence, and Dennis "
+"knows it too."
+
+#: ../../../../../elements/1000-1999/1325.md:23
+msgid ""
+"Die Fuhrparkleitung findet zur Tatzeit die Buchung des Fahrzeugs und "
+"damit den Fahrer zur Tatzeit. Die Fahrerin oder der Fahrer bestätigt die "
+"Fahrt oder widerspricht mit einer Begründung."
+msgstr ""
+"Fleet management finds the vehicle's booking at the time of the offence "
+"and with it the driver at the time of the offence. The driver confirms "
+"the trip or objects with a reason."
+
+#: ../../source/elements/1325.md:14
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1325.md:22
+msgid "Prozessschritte"
+msgstr ""
+
+#: ../../source/elements/1325.md:23
+msgid "[BP#1204 Bußgeldbearbeitung mit der App](1204.md): 4, 5"
+msgstr ""
+
+#: ../../source/elements/1325.md:28
+msgid "Flows"
+msgstr ""
+
+#: ../../source/elements/1325.md:34
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Fahrer aus der Buchung "
+"ermitteln](1355.md)</span> `FL#1355`"
+msgstr ""
+
+#: ../../source/elements/1325.md:38
+msgid ""
+"Der Fall „N-BF 412, 03.03.2026, 14:37 Uhr“ ist erfasst. Petra will "
+"wissen, wer gefahren ist."
+msgstr ""
+"The case “N-BF 412, 03.03.2026, 14:37” is recorded. Petra wants to know "
+"who was driving."
+
+#: ../../source/elements/1325.md:46
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Keine Buchung zur "
+"Tatzeit](1356.md)</span> `FL#1356`"
+msgstr ""
+
+#: ../../source/elements/1325.md:54
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Fahrer bestreitet den "
+"Verstoß](1357.md)</span> `FL#1357`"
+msgstr ""
+
+#: ../../source/elements/1325.md:60
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1325.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1325.md:75
+msgid "bindet ein"
+msgstr ""
+
+#: ../../source/elements/1325.md:76
+msgid ""
+"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
+"id\">UC#1329</sup>](1329.md)"
+msgstr ""
+
+#: ../../source/elements/1325.md:77
+msgid "erfüllt"
+msgstr ""
+
+#: ../../source/elements/1325.md:78
+msgid ""
+"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup class"
+"=\"proreq-id\">CS#1132</sup>](1132.md)"
+msgstr ""
+
+#: ../../source/elements/1325.md:79
+msgid ""
+"[Fair und nachvollziehbar behandelt werden<sup class=\"proreq-"
+"id\">CS#1134</sup>](1134.md)"
+msgstr ""
+
+#: ../../source/elements/1325.md:80
+msgid ""
+"[Strafzettel erreichen den Fahrer zu spät<sup class=\"proreq-"
+"id\">CS#1210</sup>](1210.md)"
+msgstr ""
+
+#: ../../source/elements/1325.md:81
+msgid "enthält"
+msgstr ""
+
+#: ../../source/elements/1325.md:82
+msgid ""
+"[Fahrer zur Tatzeit ermitteln: Realisierung<sup class=\"proreq-"
+"id\">ARC6#1592</sup>](1592.md)"
+msgstr ""
+
+#: ../../source/elements/1325.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1325.md:89
+msgid "Supporting Actor"
+msgstr ""
+
+#: ../../source/elements/1325.md:90
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgstr ""
+
+#: ../../source/elements/1325.md:91
+msgid ""
+"[Disponentin oder Disponent<sup class=\"proreq-"
+"id\">CX#1302</sup>](1302.md)"
+msgstr ""
+
+#: ../../source/elements/1325.md:92
+msgid ""
+"[Push-Dienst der Mobilplattformen<sup class=\"proreq-"
+"id\">CX#1602</sup>](1602.md)"
+msgstr ""
+
+#: ../../source/elements/1325.md:93
+msgid "unterstützt"
+msgstr ""
+
+#: ../../source/elements/1325.md:94
+msgid ""
+"[Bußgeldbearbeitung mit der App<sup class=\"proreq-"
+"id\">BP#1204</sup>](1204.md)"
+msgstr ""
+
+#: ../../source/elements/1325.md:95
+msgid "Primary Actor"
+msgstr ""
+
+#: ../../source/elements/1325.md:96
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgstr ""
+

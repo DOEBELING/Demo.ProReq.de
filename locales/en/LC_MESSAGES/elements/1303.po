@@ -1,0 +1,241 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1303.md:3
+msgid "CX#1303 Fuhrparkleitung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1303.md:9
+msgid ""
+"Die Rolle, die den Fuhrpark verantwortet und Strafzettel bearbeitet, z. "
+"B. Petra. Sie will den Fahrer zur Tatzeit schnell finden und fristgerecht"
+" benennen."
+msgstr ""
+"The role that is responsible for the fleet and handles tickets, e.g. "
+"Petra. She wants to find the driver at the time of the offence quickly "
+"and name them on time."
+
+#: ../../source/elements/1303.md:10
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1303.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1303.md:25
+msgid "Supporting Actor von"
+msgstr ""
+
+#: ../../source/elements/1303.md:26
+msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">UC#1323</sup>](1323.md)"
+msgstr ""
+
+#: ../../source/elements/1303.md:27
+msgid "gespielt von"
+msgstr ""
+
+#: ../../source/elements/1303.md:28
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgstr ""
+
+#: ../../source/elements/1303.md:29
+msgid "Actor von"
+msgstr ""
+
+#: ../../source/elements/1303.md:30
+msgid ""
+"[Der Brief von der Bußgeldstelle<sup class=\"proreq-"
+"id\">UJ#1311</sup>](1311.md)"
+msgstr ""
+
+#: ../../source/elements/1303.md:31
+msgid ""
+"[Der Monatsabschluss im Fuhrpark<sup class=\"proreq-"
+"id\">UJ#1312</sup>](1312.md)"
+msgstr ""
+
+#: ../../source/elements/1303.md:32
+msgid "Primary Actor von"
+msgstr ""
+
+#: ../../source/elements/1303.md:33
+msgid ""
+"[Schutzengel des Monats ehren<sup class=\"proreq-"
+"id\">UC#1319</sup>](1319.md)"
+msgstr ""
+
+#: ../../source/elements/1303.md:34
+msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
+msgstr ""
+
+#: ../../source/elements/1303.md:35
+msgid ""
+"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
+"id\">UC#1325</sup>](1325.md)"
+msgstr ""
+
+#: ../../source/elements/1303.md:36
+msgid ""
+"[Fahrer der Bußgeldstelle benennen<sup class=\"proreq-"
+"id\">UC#1326</sup>](1326.md)"
+msgstr ""
+
+#: ../../source/elements/1303.md:37
+msgid ""
+"[Tempoverstöße des Monats auswerten<sup class=\"proreq-"
+"id\">UC#1327</sup>](1327.md)"
+msgstr ""
+
+#: ../../source/elements/1303.md:45
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1303.md:53
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1303.md:54
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1303.md:55
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Open"
+" Point&quot;,1]],&quot;t&quot;:&quot;Danach nach Art "
+"sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1303.md:56
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1303.md:57
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;3&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1303.md:58
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1057\" data-t=\"0\" data-kd=\"0|0\" "
+"data-st=\"0|0\" data-pr=\"3|0\"></span><span "
+"class=\"c-id\">CO#1057</span>"
+msgstr ""
+
+#: ../../source/elements/1303.md:59
+msgid "[Wer pflegt nach dem Projekt die Fahrzeuge in der App?](1057.md)"
+msgstr ""
+
+#: ../../source/elements/1303.md:61
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1303.md:63
+msgid ""
+"Neue Fahrzeuge kommen, alte gehen. Heute pflegt Petra Wendel die Excel-"
+"Datei. Wer legt nach dem Projekt Fahrzeuge in der App an und nimmt sie "
+"heraus?"
+msgstr ""
+"New vehicles come, old ones go. Today Petra Wendel maintains the Excel "
+"file. After the project, who adds vehicles to the app and removes them?"
+
+#: ../../source/elements/1303.md:65
+msgid "**Optionen**"
+msgstr ""
+
+#: ../../source/elements/1303.md:67
+msgid ""
+"\\- **A (empfohlen):** die Fuhrparkleitung direkt in der App (CX#1303). "
+"Sie kennt jeden Zu- und Abgang zuerst."
+msgstr ""
+"\\- **A (recommended):** fleet management directly in the app (CX#1303). "
+"It knows about every person who joins or leaves first."
+
+#: ../../source/elements/1303.md:68
+msgid ""
+"**B:** die IT des Kurierdienstes per Import. Das ist sicher, aber "
+"langsamer."
+msgstr ""
+"**B:** the IT team of the courier service by import. This is safe, but "
+"slower."
+
+#: ../../source/elements/1303.md:69
+msgid ""
+"**C:** DÖBELING Projektbüro im Rahmen der Betreuung. Das kostet bei jeder"
+" Änderung."
+msgstr ""
+"**C:** DÖBELING Projektbüro as part of the support contract. Every change"
+" costs money."
+
+#: ../../source/elements/1303.md:71
+msgid ""
+"**Vorläufige Annahme:** Bis zur Antwort pflegt DÖBELING Projektbüro die "
+"Fahrzeuge auf Zuruf der Fuhrparkleitung."
+msgstr ""
+"**Provisional assumption:** Until the answer comes, DÖBELING Projektbüro "
+"maintains the vehicles when fleet management tells it to."
+
+#: ../../source/elements/1303.md:72
+msgid "Open Point"
+msgstr ""
+
+#: ../../source/elements/1303.md:73
+msgid ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+
+#: ../../source/elements/1303.md:74
+msgid "3"
+msgstr ""
+

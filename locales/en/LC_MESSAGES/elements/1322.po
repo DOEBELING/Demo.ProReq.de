@@ -1,0 +1,265 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1322.md:3
+msgid "UC#1322 Fuhrpark-Übersicht ansehen"
+msgstr ""
+
+#: ../../source/elements/1322.md:8
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/elements/1322.md:11
+msgid ""
+"Gökhan weiß, wer welches Fahrzeug hat und welches frei ist, ohne "
+"herumzutelefonieren."
+msgstr ""
+"Gökhan knows who has which vehicle and which one is free, without calling"
+" around."
+
+#: ../../../../../elements/1000-1999/1322.md:23
+msgid ""
+"Die Disposition sieht alle 38 Fahrzeuge mit ihrem Zustand und der "
+"buchenden Person. Sie erkennt überfällige Fahrzeuge und plant die Touren "
+"mit den freien."
+msgstr ""
+"Dispatch sees all 38 vehicles with their state and the person who booked "
+"them. It spots overdue vehicles and plans the routes with the free ones."
+
+#: ../../source/elements/1322.md:14
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1322.md:22
+msgid "Prozessschritte"
+msgstr ""
+
+#: ../../source/elements/1322.md:23
+msgid "[BP#1202 Fahrzeugvergabe mit der App](1202.md): 1"
+msgstr ""
+
+#: ../../source/elements/1322.md:28
+msgid "Flows"
+msgstr ""
+
+#: ../../source/elements/1322.md:34
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Den Fuhrpark auf einen Blick "
+"sehen](1340.md)</span> `FL#1340`"
+msgstr ""
+
+#: ../../source/elements/1322.md:38
+msgid "Um 7:05 Uhr ruft ein Kunde an und braucht eine Eiltour nach Fürth."
+msgstr "At 7:05, a customer calls and needs an express route to Fürth."
+
+#: ../../source/elements/1322.md:46
+msgid ""
+"<span class=\"proreq-flow-tile-t\">[Fahrzeug ist "
+"überfällig](1341.md)</span> `FL#1341`"
+msgstr ""
+
+#: ../../source/elements/1322.md:52
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1322.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1322.md:67
+msgid "bindet ein"
+msgstr ""
+
+#: ../../source/elements/1322.md:68
+msgid ""
+"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
+"id\">UC#1329</sup>](1329.md)"
+msgstr ""
+
+#: ../../source/elements/1322.md:69
+msgid "erfüllt"
+msgstr ""
+
+#: ../../source/elements/1322.md:70
+msgid ""
+"[Wissen, wer welches Fahrzeug hat<sup class=\"proreq-"
+"id\">CS#1131</sup>](1131.md)"
+msgstr ""
+"[Know who has which vehicle<sup class=\"proreq-"
+"id\">CS#1131</sup>](1131.md)"
+
+#: ../../source/elements/1322.md:71
+msgid ""
+"[Fahrzeuge stehen, während andere suchen<sup class=\"proreq-"
+"id\">CS#1211</sup>](1211.md)"
+msgstr ""
+"[Vehicles stand idle while others search<sup class=\"proreq-"
+"id\">CS#1211</sup>](1211.md)"
+
+#: ../../source/elements/1322.md:72
+msgid ""
+"[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen<sup class"
+"=\"proreq-id\">CS#1213</sup>](1213.md)"
+msgstr ""
+
+#: ../../source/elements/1322.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1322.md:79
+msgid "Supporting Actor"
+msgstr ""
+
+#: ../../source/elements/1322.md:80
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgstr ""
+
+#: ../../source/elements/1322.md:81
+msgid "unterstützt"
+msgstr ""
+
+#: ../../source/elements/1322.md:82
+msgid ""
+"[Fahrzeugvergabe mit der App<sup class=\"proreq-"
+"id\">BP#1202</sup>](1202.md)"
+msgstr ""
+
+#: ../../source/elements/1322.md:83
+msgid "Primary Actor"
+msgstr ""
+
+#: ../../source/elements/1322.md:84
+msgid ""
+"[Disponentin oder Disponent<sup class=\"proreq-"
+"id\">CX#1302</sup>](1302.md)"
+msgstr ""
+
+#: ../../source/elements/1322.md:92
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1322.md:100
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1322.md:101
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1322.md:102
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Change"
+" Request&quot;,1]],&quot;t&quot;:&quot;Danach nach Art "
+"sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1322.md:103
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;resolved&quot;,0]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1322.md:104
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;3&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1322.md:105
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1061\" data-t=\"0\" data-kd=\"2|0\" "
+"data-st=\"3|0\" data-pr=\"3|0\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1061</span>"
+msgstr ""
+
+#: ../../source/elements/1322.md:106
+msgid "[Kennzeichen statt interner Fahrzeugnamen in der Übersicht](1061.md)"
+msgstr ""
+
+#: ../../source/elements/1322.md:108
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1322.md:110
+msgid ""
+"Gökhan Yılmaz bittet im September 2026, in der Übersicht des Fuhrparks "
+"(UC#1322) das Kennzeichen groß zu zeigen. Die internen Namen wie "
+"„Sprinter 12“ kennen neue Fahrer nicht. Das Konzept war da schon "
+"freigegeben. Der Aufwand liegt bei etwa einem Personentag."
+msgstr ""
+"In September 2026, Gökhan Yılmaz asks to show the licence plate in large "
+"type in the fleet overview (UC#1322). New drivers do not know the "
+"internal names like “Sprinter 12”. The concept was already approved by "
+"then. The effort is about one person-day."
+
+#: ../../source/elements/1322.md:112
+msgid ""
+"**Entscheidung:** angenommen von Petra Wendel am 14. September 2026 und "
+"vor dem Go-live umgesetzt. Die Übersicht zeigt das Kennzeichen zuerst und"
+" den internen Namen klein darunter."
+msgstr ""
+"**Decision:** accepted by Petra Wendel on 14 September 2026 and put into "
+"practice before go-live. The overview shows the licence plate first and "
+"the internal name small below it."
+
+#: ../../source/elements/1322.md:113
+msgid "Change Request"
+msgstr ""
+
+#: ../../source/elements/1322.md:114
+msgid ""
+"<span class=\"c-st\" title=\"resolved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">resolved</span></span></span><span "
+"class=\"c-sw\">resolved</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"resolved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">resolved</span></span></span><span "
+"class=\"c-sw\">resolved</span>"
+
+#: ../../source/elements/1322.md:115
+msgid "3"
+msgstr ""
+

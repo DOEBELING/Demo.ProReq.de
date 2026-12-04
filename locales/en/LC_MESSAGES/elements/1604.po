@@ -1,0 +1,261 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1604.md:3
+msgid "CX#1604 Texterkennungsdienst"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1604.md:9
+msgid ""
+"Ein Dienst zur Texterkennung (OCR) mit Rechenzentren nur in der EU. Er "
+"liest aus dem Foto eines Strafzettels die Felder heraus."
+msgstr ""
+"A text recognition (OCR) service with data centres only in the EU. It "
+"reads the fields from the photo of a ticket."
+
+#: ../../../../../elements/1000-1999/1604.md:11
+msgid ""
+"**Die Fuhrpark-App sendet:** das Foto eines Anhörungsbogens, "
+"Verwarnungsgelds oder Bußgeldbescheids, ohne EXIF-Daten (ARC8#1662)."
+msgstr ""
+"**The Fleet App sends:** the photo of a hearing form, warning fine or "
+"penalty notice, without EXIF data (ARC8#1662)."
+
+#: ../../../../../elements/1000-1999/1604.md:12
+msgid ""
+"**Die Fuhrpark-App erhält:** Kennzeichen, Tatzeit, Tatort, Aktenzeichen, "
+"Betrag und Frist als Vorschlag, den die Fuhrparkleitung prüft."
+msgstr ""
+"**The Fleet App receives:** licence plate, time of the offence, place of "
+"the offence, file number, amount and deadline as a proposal that fleet "
+"management checks."
+
+#: ../../../../../elements/1000-1999/1604.md:13
+msgid ""
+"**Verantwortlich:** ein Anbieter mit Vertrag zur Auftragsverarbeitung "
+"nach Art. 28 DSGVO; den Vertrag hält der Kurierdienst."
+msgstr ""
+"**Responsible:** a provider with a data processing agreement under Art. "
+"28 GDPR; the courier service holds the contract."
+
+#: ../../../../../elements/1000-1999/1604.md:15
+msgid ""
+"Warum die App einen Dienst nutzt und nicht auf dem Gerät erkennt, sagt "
+"die Entscheidung zur Texterkennung (ARC9#1681)."
+msgstr ""
+
+#: ../../source/elements/1604.md:10
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1604.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1604.md:25
+msgid "Supporting Actor von"
+msgstr ""
+
+#: ../../source/elements/1604.md:26
+msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
+msgstr ""
+
+#: ../../source/elements/1604.md:34
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1604.md:42
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1604.md:43
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1604.md:44
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Risk&quot;,1]],&quot;t&quot;:&quot;Danach"
+" nach Art sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1604.md:45
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;accepted&quot;,0],[&quot;occurred&quot;,1]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1604.md:46
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;4&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1604.md:47
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1701\" data-t=\"1\" data-kd=\"1|0\" "
+"data-st=\"1|0\" data-pr=\"4|0\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1701</span>"
+msgstr ""
+
+#: ../../source/elements/1604.md:48
+msgid "[Fotos von Bescheiden verlassen kurz das Rechenzentrum](1701.md)"
+msgstr ""
+
+#: ../../source/elements/1604.md:50 ../../source/elements/1604.md:65
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1604.md:52
+msgid ""
+"Für die Texterkennung geht das Foto eines Bescheids an einen Dienst in "
+"der EU (CX#1604). Ein Bescheid nennt Name, Anschrift und Verstoß einer "
+"Person. Ein Fehler beim Anbieter könnte diese Daten offenlegen."
+msgstr ""
+"For text recognition, the photo of a notice goes to a service in the EU "
+"(CX#1604). A notice names a person's name, address and violation. A "
+"mistake at the provider could disclose this data."
+
+#: ../../source/elements/1604.md:54
+msgid ""
+"**Wenn nichts geschieht:** Eine Datenpanne müsste der Kurierdienst nach "
+"Art. 33 DSGVO in 72 Stunden melden; das Vertrauen der Fahrerinnen und "
+"Fahrer litte."
+msgstr ""
+"**If nothing happens:** The courier service would have to report a data "
+"breach within 72 hours under Art. 33 GDPR; the drivers' trust would "
+"suffer."
+
+#: ../../source/elements/1604.md:56
+msgid ""
+"**Maßnahmen:** Vertrag zur Auftragsverarbeitung mit Speicherung null; "
+"Übertragung nur verschlüsselt; die App entfernt EXIF-Daten (ARC8#1662); "
+"der Dienst sieht weder Buchung noch Namen aus der App."
+msgstr ""
+"**Measures:** data processing agreement with zero storage; encrypted "
+"transfer only; the app removes EXIF data (ARC8#1662); the service sees "
+"neither the booking nor names from the app."
+
+#: ../../source/elements/1604.md:58
+msgid ""
+"**Entscheidung:** Heiko Bleifuß (PE#1105) trägt als Geschäftsführer das "
+"Risiko. Er hat es am 26. März 2026 auf Empfehlung der "
+"Datenschutzbeauftragten mit diesen Maßnahmen akzeptiert (EV#1027)."
+msgstr ""
+"**Decision:** Heiko Bleifuß (PE#1105) carries the risk as managing "
+"director. He accepted it on 26 March 2026 with these measures, on the "
+"advice of the data protection officer (EV#1027)."
+
+#: ../../source/elements/1604.md:59 ../../source/elements/1604.md:72
+msgid "Risk"
+msgstr ""
+
+#: ../../source/elements/1604.md:60
+msgid ""
+"<span class=\"c-st\" title=\"accepted\"><span class=\"status acc\"><span "
+"class=\"proreq-visually-hidden\">accepted</span></span></span><span "
+"class=\"c-sw\">accepted</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"accepted\"><span class=\"status acc\"><span "
+"class=\"proreq-visually-hidden\">accepted</span></span></span><span "
+"class=\"c-sw\">accepted</span>"
+
+#: ../../source/elements/1604.md:61 ../../source/elements/1604.md:74
+msgid "4"
+msgstr ""
+
+#: ../../source/elements/1604.md:62
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1706\" data-t=\"0\" data-kd=\"1|0\" "
+"data-st=\"4|1\" data-pr=\"4|0\"></span><span "
+"class=\"c-id\">CO#1706</span>"
+msgstr ""
+
+#: ../../source/elements/1604.md:63
+msgid ""
+"[Der Mock der Texterkennung verhält sich anders als der echte "
+"Dienst](1706.md)"
+msgstr ""
+
+#: ../../source/elements/1604.md:67
+msgid ""
+"Auf der Testumgebung ersetzt ein Mock den Texterkennungsdienst "
+"(ARC8#1668). Neue Formulare von Bußgeldstellen fallen dort nicht auf."
+msgstr ""
+"In the test environment, a mock replaces the text recognition service "
+"(ARC8#1668). New forms from fine offices go unnoticed there."
+
+#: ../../source/elements/1604.md:69
+msgid ""
+"**Eingetreten:** Im November 2026 las der echte Dienst die Tatzeit auf "
+"dem neuen Formular einer Bußgeldstelle als Datum der Ausstellung "
+"(EV#1034). Die Fuhrparkleitung hat drei Bescheide von Hand korrigiert."
+msgstr ""
+"**Occurred:** In November 2026, the real service read the time of the "
+"offence on a fine office's new form as the date of issue (EV#1034). Fleet"
+" management corrected three notices by hand."
+
+#: ../../source/elements/1604.md:71
+msgid ""
+"**Maßnahmen:** Jedes neue Formular kommt als erfundenes Muster in die "
+"Tests der Abnahmeumgebung, die den echten Dienst nutzt. Die App zeigt die"
+" erkannte Tatzeit groß an, damit die Fuhrparkleitung sie vor dem "
+"Speichern prüft."
+msgstr ""
+"**Measures:** Every new form goes as an invented sample into the tests of"
+" the acceptance environment, which uses the real service. The app shows "
+"the recognised time of the offence in large type, so that fleet "
+"management checks it before saving."
+
+#: ../../source/elements/1604.md:73
+msgid ""
+"<span class=\"c-st\" title=\"occurred\"><span class=\"status crit\"><span"
+" class=\"proreq-visually-hidden\">occurred</span></span></span><span "
+"class=\"c-sw\">occurred</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"occurred\"><span class=\"status crit\"><span"
+" class=\"proreq-visually-hidden\">occurred</span></span></span><span "
+"class=\"c-sw\">occurred</span>"
+

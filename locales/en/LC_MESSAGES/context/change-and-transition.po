@@ -1,0 +1,232 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/change-and-transition.md:7
+msgid "Veränderung und Übergang"
+msgstr "Change and transition"
+
+#: ../../source/context/change-and-transition.md:11
+msgid ""
+"Diese Seite beschreibt, wie der Kurierdienst von der Excel-Liste und dem "
+"Schlüsselbrett zur Fuhrpark-App wechselt. Den technischen Teil des "
+"Wechsels, etwa die Übernahme der Fahrzeugdaten, beschreibt das Lasten- "
+"und Pflichtenheft."
+msgstr ""
+"This page describes how the courier service moves from the Excel list and"
+" the key board to the Fleet App. The tender and performance specification"
+" describes the technical part of the change, such as taking over the "
+"vehicle data."
+
+#: ../../source/context/change-and-transition.md:13
+msgid "Veränderungsstrategie"
+msgstr "Change strategy"
+
+#: ../../source/context/change-and-transition.md:15
+msgid "Im Konzept standen drei Wege zur Wahl:"
+msgstr "The concept offered three ways to choose from:"
+
+#: ../../source/context/change-and-transition.md:17
+msgid "Weg"
+msgstr "Channel"
+
+#: ../../source/context/change-and-transition.md:17
+msgid "Vorteil"
+msgstr "Advantage"
+
+#: ../../source/context/change-and-transition.md:17
+msgid "Risiko"
+msgstr "Risk"
+
+#: ../../source/context/change-and-transition.md:17
+msgid "Pilot mit 10 Fahrern und 8 Fahrzeugen"
+msgstr "Pilot with 10 drivers and 8 vehicles"
+
+#: ../../source/context/change-and-transition.md:17
+msgid "wenig Schaden bei Fehlern"
+msgstr "little damage in case of errors"
+
+#: ../../source/context/change-and-transition.md:17
+msgid "zwei Systeme für dieselben Fahrzeuge, Doppelbuchungen"
+msgstr "two systems for the same vehicles, double bookings"
+
+#: ../../source/context/change-and-transition.md:17
+msgid "Wechsel an einem Tag ohne Rückfallebene"
+msgstr "Switch on one day without a fallback"
+
+#: ../../source/context/change-and-transition.md:17
+msgid "klarer Schnitt"
+msgstr "clean cut"
+
+#: ../../source/context/change-and-transition.md:17
+msgid "höchstes Risiko: fällt die App aus, steht der Fuhrpark"
+msgstr ""
+
+#: ../../source/context/change-and-transition.md:17
+msgid "**Wechsel an einem Tag mit Rückfallebene (gewählt)**"
+msgstr "**Switch on one day with a fallback (chosen)**"
+
+#: ../../source/context/change-and-transition.md:21
+msgid "alle Fahrzeuge an einer Stelle"
+msgstr "all vehicles in one place"
+
+#: ../../source/context/change-and-transition.md:21
+msgid "etwas Disziplin bei der Rückfallebene nötig"
+msgstr "needs some discipline for the fallback"
+
+#: ../../source/context/change-and-transition.md:23
+msgid ""
+"Die Fuhrparkleitung und die Geschäftsführung wählten den Wechsel an einem"
+" Tag mit Rückfallebene. Ein Pilot hätte dieselben Fahrzeuge in zwei "
+"Listen geführt. Genau diese Lücken machen heute die Suche nach dem Fahrer"
+" zur Tatzeit schwer."
+msgstr ""
+"Fleet management and the management chose to switch on one day with a "
+"fallback. A pilot would have kept the same vehicles in two lists. Exactly"
+" these gaps make finding the driver at the time of the offence hard "
+"today."
+
+#: ../../source/context/change-and-transition.md:25
+msgid "Übergangszustände"
+msgstr "Transition states"
+
+#: ../../source/context/change-and-transition.md:27
+msgid ""
+"**Bis 4. Oktober 2026:** Die Excel-Liste und das Schlüsselbrett gelten "
+"wie bisher (BP#1201)."
+msgstr ""
+"**Until 4 October 2026:** The Excel list and the key board apply as "
+"before (BP#1201)."
+
+#: ../../source/context/change-and-transition.md:28
+msgid ""
+"**5. Oktober 2026 bis 4. Januar 2027:** v1 ist live (EV#1033). Jede Fahrt"
+" wird in der Fuhrpark-App gebucht (BP#1202). Fällt die App aus, schreibt "
+"die Fahrerin Name, Fahrzeug und Uhrzeit auf den Zettel am Schlüsselbrett."
+" Die Disposition trägt den Zettel am selben Tag in der App nach. Die "
+"Excel-Liste ist ab dem 5. Oktober schreibgeschützt."
+msgstr ""
+"**5 October 2026 to 4 January 2027:** v1 is live (EV#1033). Every trip is"
+" booked in the Fleet App (BP#1202). If the app is down, the driver writes"
+" name, vehicle and time on the slip at the key board. Dispatch enters the"
+" slip in the app on the same day. The Excel list is read-only from 5 "
+"October."
+
+#: ../../source/context/change-and-transition.md:29
+msgid ""
+"**Ab 5. Januar 2027:** Der Zettel am Schlüsselbrett fällt weg. Die Haken "
+"mit den Nummern der Fahrzeuge bleiben."
+msgstr ""
+"**From 5 January 2027:** The slip at the key board goes away. The hooks "
+"with the vehicle numbers stay."
+
+#: ../../source/context/change-and-transition.md:30
+msgid ""
+"**Ab v2, geplant April 2027:** Die Monatsauswertung der Tempoverstöße "
+"kommt dazu, nach der Betriebsvereinbarung."
+msgstr ""
+"**From v2, planned for April 2027:** The monthly evaluation of speeding "
+"violations is added, following the works agreement."
+
+#: ../../source/context/change-and-transition.md:32
+msgid "Übergangsanforderungen"
+msgstr "Transition requirements"
+
+#: ../../source/context/change-and-transition.md:34
+msgid "Diese Aufgaben enden mit dem Wechsel:"
+msgstr "These tasks end with the change:"
+
+#: ../../source/context/change-and-transition.md:36
+msgid ""
+"**Schulung:** Die Disposition zeigt jeder Fahrerin in der Frühbesprechung"
+" in fünf Minuten, wie Buchen und Zurückgeben geht. Endet, wenn alle 52 "
+"Fahrer einmal gebucht haben."
+msgstr ""
+"**Training:** In the morning meeting, dispatch shows every driver in five"
+" minutes how booking and returning work. Ends when all 52 drivers have "
+"made one booking."
+
+#: ../../source/context/change-and-transition.md:37
+msgid ""
+"**Schulung der Fuhrparkleitung:** eine Stunde für Strafzettel hochladen "
+"und Fahrer benennen. Endet mit dem ersten echten Fall."
+msgstr ""
+"**Training for fleet management:** one hour on uploading tickets and "
+"naming drivers. Ends with the first real case."
+
+#: ../../source/context/change-and-transition.md:38
+msgid ""
+"**Bereinigen der Excel-Liste:** Die Fuhrparkleitung prüft bis zum 25. "
+"September 2026 Kennzeichen, Stellplatz und Haken jedes Fahrzeugs. Endet "
+"mit der Übernahme in die App."
+msgstr ""
+"**Clean up the Excel list:** By 25 September 2026, fleet management "
+"checks the licence plate, parking space and hook of every vehicle. Ends "
+"with the transfer into the app."
+
+#: ../../source/context/change-and-transition.md:39
+msgid ""
+"**Offene Strafzettel:** Fälle mit Tatzeit vor dem 5. Oktober bearbeitet "
+"die Fuhrparkleitung weiter mit der Excel-Liste (BP#1203). Endet mit dem "
+"letzten alten Fall."
+msgstr ""
+"**Open tickets:** Fleet management keeps handling cases with a time of "
+"the offence before 5 October in the Excel list (BP#1203). Ends with the "
+"last old case."
+
+#: ../../source/context/change-and-transition.md:40
+msgid ""
+"**Rückfallebene:** Zettel am Schlüsselbrett, wie oben. Endet am 4. Januar"
+" 2027."
+msgstr "**Fallback:** notes on the key board, as above. Ends on 4 January 2027."
+
+#: ../../source/context/change-and-transition.md:42
+msgid "Veränderungsbereitschaft"
+msgstr "Readiness for change"
+
+#: ../../source/context/change-and-transition.md:44
+msgid ""
+"**Menschen:** Vier Fahrer hatten kein eigenes Smartphone. Sie bekommen "
+"ein Diensthandy. Einige Fahrer fürchteten eine öffentliche Rangliste. Die"
+" Einigung vom 9. April 2026 (EV#1028) und die Betriebsvereinbarung haben "
+"diese Sorge weitgehend genommen."
+msgstr ""
+"**People:** Four drivers had no smartphone of their own. They get a "
+"company phone. Some drivers feared a public ranking. The agreement of 9 "
+"April 2026 (EV#1028) and the works agreement have largely removed this "
+"worry."
+
+#: ../../source/context/change-and-transition.md:45
+msgid ""
+"**Abläufe:** Die Disposition gibt die Vergabe der Fahrzeuge zum großen "
+"Teil ab. Sie behält die Reservierung für geplante Touren."
+msgstr ""
+"**Processes:** Dispatch hands over most of the vehicle allocation. It "
+"keeps the reservation for planned routes."
+
+#: ../../source/context/change-and-transition.md:46
+msgid ""
+"**Infrastruktur:** Das Depot hat WLAN nur im Büro. Auf dem Hof reicht der"
+" Mobilfunk; die IT hat das im September 2026 gemessen."
+msgstr ""
+"**Infrastructure:** The depot has Wi-Fi only in the office. In the yard, "
+"the mobile network is good enough; IT measured this in September 2026."
+

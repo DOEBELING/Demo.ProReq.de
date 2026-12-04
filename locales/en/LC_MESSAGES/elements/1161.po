@@ -1,0 +1,320 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1161.md:3
+msgid "CS#1161 Die Pranger-Gegner sehen die App nicht mehr als Überwachung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1161.md:17
+msgid ""
+"Aufgabe: das Bild korrigieren. Das Gefühl „die App überwacht mich“ ist "
+"falsch und muss korrigiert werden. Die zweite Umfrage des Betriebsrats "
+"folgt im Dezember 2026."
+msgstr ""
+
+#: ../../source/elements/1161.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1161.md:18
+msgid "Kommunikative Aufgabe"
+msgstr ""
+
+#: ../../source/elements/1161.md:19
+msgid "Image aufbauen oder verbessern"
+msgstr ""
+
+#: ../../source/elements/1161.md:20
+msgid "Einstellungskomponente"
+msgstr ""
+
+#: ../../source/elements/1161.md:21
+msgid "emotionale Komponente"
+msgstr ""
+
+#: ../../source/elements/1161.md:22
+msgid "Art der Veränderung"
+msgstr ""
+
+#: ../../source/elements/1161.md:23
+msgid "Korrektur"
+msgstr ""
+
+#: ../../source/elements/1161.md:24
+msgid "Messgröße"
+msgstr ""
+
+#: ../../source/elements/1161.md:25
+msgid ""
+"Anteil der Fahrerinnen und Fahrer, die in der anonymen Umfrage des "
+"Betriebsrats der Aussage zustimmen: Die App dient der Überwachung"
+msgstr ""
+
+#: ../../source/elements/1161.md:26
+msgid "Ausgangswert"
+msgstr ""
+
+#: ../../source/elements/1161.md:27
+msgid "58 % (Umfrage des Betriebsrats, April 2026)"
+msgstr "58 % (survey of the works council, April 2026)"
+
+#: ../../source/elements/1161.md:28
+msgid "Zielwert"
+msgstr ""
+
+#: ../../source/elements/1161.md:29
+msgid "höchstens 20 %"
+msgstr "at most 20 %"
+
+#: ../../source/elements/1161.md:30
+msgid "Termin"
+msgstr ""
+
+#: ../../source/elements/1161.md:31
+msgid "2026-12-31"
+msgstr ""
+
+#: ../../source/elements/1161.md:34
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1161.md:38
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1161.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1161.md:53
+msgid "zielt auf"
+msgstr ""
+
+#: ../../source/elements/1161.md:54
+msgid "[Die Pranger-Gegner<sup class=\"proreq-id\">PE#1151</sup>](1151.md)"
+msgstr ""
+
+#: ../../source/elements/1161.md:55
+msgid "enthält"
+msgstr ""
+
+#: ../../source/elements/1161.md:56
+msgid ""
+"[Die Pranger-Gegner erleben den Schutzengel des Monats als "
+"Anerkennung<sup class=\"proreq-id\">CS#1162</sup>](1162.md)"
+msgstr ""
+
+#: ../../source/elements/1161.md:57
+msgid "verfolgt durch"
+msgstr ""
+
+#: ../../source/elements/1161.md:58
+msgid "[Deine Werte siehst nur du<sup class=\"proreq-id\">CS#1171</sup>](1171.md)"
+msgstr ""
+
+#: ../../source/elements/1161.md:66
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1161.md:74
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1161.md:75
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1161.md:76
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Open"
+" Point&quot;,1],[&quot;Risk&quot;,1]],&quot;t&quot;:&quot;Danach nach Art"
+" sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1161.md:77
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1],[&quot;resolved&quot;,0]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1161.md:78
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;2&quot;,1],[&quot;3&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1161.md:79
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1191\" data-t=\"1\" data-kd=\"0|0\" "
+"data-st=\"3|1\" data-pr=\"2|0\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1191</span>"
+msgstr ""
+
+#: ../../source/elements/1161.md:80
+msgid "[Wie messen wir die Haltung der Fahrer, ohne sie zu überwachen?](1191.md)"
+msgstr ""
+"[How do we measure the drivers' attitude without monitoring "
+"them?](1191.md)"
+
+#: ../../source/elements/1161.md:82 ../../source/elements/1161.md:97
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1161.md:84
+msgid ""
+"Die Ziele für die Pünktlichstarter und die Pranger-Gegner brauchen eine "
+"Messung. Eine Messung aus den Daten der App wäre selbst eine Auswertung "
+"von Verhalten und bräuchte die Zustimmung des Betriebsrats."
+msgstr ""
+"The goals for the punctual starters and the pillory opponents need a "
+"measurement. A measurement from the app's data would itself be an "
+"evaluation of behaviour and would need the works council's consent."
+
+#: ../../source/elements/1161.md:86
+msgid ""
+"\\- **A (empfohlen):** Eine anonyme Umfrage des Betriebsrats, im April "
+"und im Dezember 2026. Sie misst die Haltung und keine Person."
+msgstr ""
+"\\- **A (recommended):** An anonymous survey by the works council, in "
+"April and in December 2026. It measures the attitude and not a person."
+
+#: ../../source/elements/1161.md:87
+msgid ""
+"**B:** Eine kurze Umfrage per Handzeichen in der Frühbesprechung. Sie ist"
+" schnell, aber nicht anonym."
+msgstr ""
+"**B:** A short show of hands in the morning meeting. It is quick, but not"
+" anonymous."
+
+#: ../../source/elements/1161.md:88
+msgid ""
+"**C:** Die Zahl der Buchungen aus der App. Sie misst Verhalten, nicht die"
+" Haltung, und braucht eine Regel in der Betriebsvereinbarung."
+msgstr ""
+"**C:** The number of bookings from the app. It measures behaviour, not "
+"attitude, and needs a rule in the works agreement."
+
+#: ../../source/elements/1161.md:90
+msgid ""
+"**Entscheidung:** Am 23. April 2026 haben Petra Wendel und Uwe Kessler "
+"Option A gewählt (EV#1030). Für die Pünktlichstarter reicht eine anonyme "
+"Kurzumfrage auf Papier in der Frühbesprechung. Die App liefert keine "
+"Daten für die Messung."
+msgstr ""
+"**Decision:** On 23 April 2026, Petra Wendel and Uwe Kessler chose option"
+" A (EV#1030). For the punctual starters, a short anonymous paper survey "
+"in the morning meeting is enough. The app delivers no data for the "
+"measurement."
+
+#: ../../source/elements/1161.md:91
+msgid "Open Point"
+msgstr ""
+
+#: ../../source/elements/1161.md:92
+msgid ""
+"<span class=\"c-st\" title=\"resolved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">resolved</span></span></span><span "
+"class=\"c-sw\">resolved</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"resolved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">resolved</span></span></span><span "
+"class=\"c-sw\">resolved</span>"
+
+#: ../../source/elements/1161.md:93
+msgid "2"
+msgstr ""
+
+#: ../../source/elements/1161.md:94
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1190\" data-t=\"0\" data-kd=\"1|1\" "
+"data-st=\"0|0\" data-pr=\"3|1\"></span><span "
+"class=\"c-id\">CO#1190</span>"
+msgstr ""
+
+#: ../../source/elements/1161.md:95
+msgid ""
+"[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
+"Schlüsselbrett](1190.md)"
+msgstr ""
+
+#: ../../source/elements/1161.md:99
+msgid ""
+"Viele Fahrerinnen und Fahrer haben vom Ranking „Bleifuß des Monats“ "
+"gehört, bevor die Einigung vom 9. April 2026 bekannt war. Wer der App "
+"misstraut, bucht weiter am Schlüsselbrett. Dann fehlt die Buchung, und "
+"die App findet den Fahrer zur Tatzeit nicht."
+msgstr ""
+"Many drivers heard about the “Lead Foot of the Month” ranking before the "
+"agreement of 9 April 2026 was known. Whoever distrusts the app keeps "
+"booking at the key board. Then the booking is missing, and the app cannot"
+" find the driver at the time of the offence."
+
+#: ../../source/elements/1161.md:101
+msgid ""
+"Gegenmaßnahme: Die Fragestunde (CS#1182) und das Merkblatt (CS#1183) "
+"kommen vor dem Go-live, und der Betriebsrat spricht, nicht die "
+"Geschäftsführung. Die zweite Umfrage des Betriebsrats im Dezember 2026 "
+"zeigt, ob das reicht."
+msgstr ""
+
+#: ../../source/elements/1161.md:102
+msgid "Risk"
+msgstr ""
+
+#: ../../source/elements/1161.md:103
+msgid ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+
+#: ../../source/elements/1161.md:104
+msgid "3"
+msgstr ""
+

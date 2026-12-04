@@ -1,0 +1,129 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:6
+msgid "Sicherheitskonzept"
+msgstr "Security concept"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:8
+msgid ""
+"Die Seite zeigt, wie sich die Fuhrpark-App gegen Angriffe und Fehler "
+"schützt. Was der Kurierdienst an Sicherheit verlangt, steht in Kapitel 7 "
+"des Lastenhefts. Wie das Team mit den Daten des Kunden umgeht, regelt die"
+" Arbeitsvereinbarung zum Umgang mit Fahrer- und Bußgelddaten (WA#1047)."
+msgstr ""
+"This page shows how the Fleet App protects itself against attacks and "
+"errors. What the courier service requires for security is in chapter 7 of"
+" the tender specification. How the team handles the customer's data is "
+"set out in the working agreement on handling driver and fine data "
+"(WA#1047)."
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:10
+msgid "Schutzziele und Ansätze"
+msgstr "Protection goals and approaches"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid "Schutzziel"
+msgstr "Protection goal"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid "Was geschützt wird"
+msgstr "What is protected"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid "Ansatz"
+msgstr "Approach"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid "Vertraulichkeit"
+msgstr "Confidentiality"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid "Verstöße, Bescheide, Buchungen"
+msgstr "Violations, notices, bookings"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid ""
+"Anmeldung mit Firmenkonto und zweitem Faktor (ARC9#1684); jedes Token "
+"wird voll geprüft (ARC8#1670); Rollen im Backend, nicht in der App"
+msgstr ""
+"Sign-in with company account and second factor (ARC9#1684); every token "
+"is fully checked (ARC8#1670); roles in the back end, not in the app"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid "Integrität"
+msgstr "Integrity"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid "Buchungen, Tatzeit, Fahrerbenennung"
+msgstr "Bookings, time of the offence, naming the driver"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid ""
+"Zeitpunkte in UTC (ARC8#1660); signierte Versionen nur aus der Pipeline "
+"(ARC8#1665)"
+msgstr ""
+"Points in time in UTC (ARC8#1660); signed versions only from the pipeline"
+" (ARC8#1665)"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid "Verfügbarkeit"
+msgstr "Availability"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid "Buchen am Morgen"
+msgstr "Booking in the morning"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:12
+msgid "zwei Server, stündliche Sicherung, eigene Buchung ohne Netz (ARC9#1685)"
+msgstr "two servers, hourly backup, own booking without network (ARC9#1685)"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:18
+msgid "Die Rechte liegen im Backend"
+msgstr "The rights are in the backend"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:20
+msgid ""
+"Die App zeigt nur, was das Backend ihr liefert. Fragt eine Fahrerin oder "
+"ein Fahrer fremde Verstöße direkt an der Schnittstelle ab, weist das "
+"Backend die Anfrage ab (RQ#1644). Ein Test der Schnittstelle prüft das "
+"vor jeder Abnahme."
+msgstr ""
+"The app shows only what the backend delivers to it. If a driver asks the "
+"interface directly for other people's violations, the backend rejects the"
+" request (RQ#1644). A test of the interface checks this before every "
+"acceptance."
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:22
+msgid "Sichere Entwicklung"
+msgstr "Secure development"
+
+#: ../../source/context/architecture/08-sicherheitskonzept.md:24
+msgid ""
+"Jeder Merge nach main läuft durch die statische Analyse und die Prüfung "
+"der Abhängigkeiten in der Pipeline (ARC8#1664). Die offenen Risiken der "
+"Sicherheit führt Kapitel 11, z. B. die Rechte in der Pipeline (CO#1707)."
+msgstr ""
+"Every merge to main runs through static analysis and the dependency check"
+" in the pipeline (ARC8#1664). Chapter 11 lists the open security risks, "
+"e.g. the rights in the pipeline (CO#1707)."
+

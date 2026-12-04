@@ -1,0 +1,125 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1163.md:3
+msgid "CS#1163 Die Fristenwahrer sind sicher, dass die App jede Frist hält"
+msgstr "CS#1163 The deadline keepers are sure that the app meets every deadline"
+
+#: ../../../../../elements/1000-1999/1163.md:17
+msgid ""
+"Aufgabe: Zweifel nach der Entscheidung vermeiden. Das Wissen, dass die "
+"Entscheidung richtig war, soll bestätigt und verankert werden. Gemessen "
+"wird im Rückblick nach sechs Wochen Betrieb (EV#1034)."
+msgstr ""
+
+#: ../../source/elements/1163.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1163.md:18
+msgid "Kommunikative Aufgabe"
+msgstr ""
+
+#: ../../source/elements/1163.md:19
+msgid "Dissonanzen abbauen"
+msgstr ""
+
+#: ../../source/elements/1163.md:20
+msgid "Einstellungskomponente"
+msgstr ""
+
+#: ../../source/elements/1163.md:21
+msgid "kognitive Komponente"
+msgstr ""
+
+#: ../../source/elements/1163.md:22
+msgid "Art der Veränderung"
+msgstr ""
+
+#: ../../source/elements/1163.md:23
+msgid "Bestätigung"
+msgstr ""
+
+#: ../../source/elements/1163.md:24
+msgid "Messgröße"
+msgstr ""
+
+#: ../../source/elements/1163.md:25
+msgid ""
+"Zustimmung von Fuhrparkleitung und Geschäftsführung zur Aussage: Mit der "
+"App halten wir jede Frist der Bußgeldstelle (Skala 1 bis 5)"
+msgstr ""
+
+#: ../../source/elements/1163.md:26
+msgid "Ausgangswert"
+msgstr ""
+
+#: ../../source/elements/1163.md:27
+msgid "3 von 5 (Konzeptabnahme, Mai 2026)"
+msgstr "3 of 5 (concept acceptance, May 2026)"
+
+#: ../../source/elements/1163.md:28
+msgid "Zielwert"
+msgstr ""
+
+#: ../../source/elements/1163.md:29
+msgid "mindestens 4 von 5"
+msgstr "at least 4 of 5"
+
+#: ../../source/elements/1163.md:30
+msgid "Termin"
+msgstr ""
+
+#: ../../source/elements/1163.md:31
+msgid "2026-11-18"
+msgstr ""
+
+#: ../../source/elements/1163.md:34
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1163.md:38
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1163.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1163.md:53
+msgid "zielt auf"
+msgstr ""
+
+#: ../../source/elements/1163.md:54
+msgid "[Die Fristenwahrer<sup class=\"proreq-id\">PE#1152</sup>](1152.md)"
+msgstr ""
+
+#: ../../source/elements/1163.md:55
+msgid "verfolgt durch"
+msgstr ""
+
+#: ../../source/elements/1163.md:56
+msgid ""
+"[Jeder Brief findet seinen Fahrer<sup class=\"proreq-"
+"id\">CS#1172</sup>](1172.md)"
+msgstr ""
+

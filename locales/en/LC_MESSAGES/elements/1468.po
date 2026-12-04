@@ -1,0 +1,62 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1468.md:3
+msgid "RQ#1468 Verlauf der eigenen Verstöße"
+msgstr ""
+
+#: ../../source/elements/1468.md:8
+msgid ""
+"Die Fahrerin oder der Fahrer sollte den Verlauf der eigenen Tempoverstöße"
+" der letzten zwölf Monate sehen können."
+msgstr ""
+"The driver should be able to see the history of their own speeding "
+"violations of the last twelve months."
+
+#: ../../source/elements/1468.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1468.md:19
+msgid "Kano-Kategorie"
+msgstr ""
+
+#: ../../source/elements/1468.md:20
+msgid "Begeisterungsmerkmal"
+msgstr ""
+
+#: ../../source/elements/1468.md:23
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1468.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1468.md:38
+msgid "realisiert durch"
+msgstr ""
+
+#: ../../source/elements/1468.md:39
+msgid "[Auswertungsdienst<sup class=\"proreq-id\">ARC5#1654</sup>](1654.md)"
+msgstr ""
+

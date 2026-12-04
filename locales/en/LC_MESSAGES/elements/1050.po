@@ -1,0 +1,88 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1050.md:3
+msgid "CO#1050 Die Product Owner des Kunden fehlt im Sommer"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1050.md:14
+msgid ""
+"Petra Wendel (PE#1106) geht von Juli bis September 2026 in Elternzeit. In"
+" dieser Zeit fehlt die fachliche Freigabe, und Fragen zur Fuhrparkleitung"
+" bleiben liegen. Das träfe genau die Monate der Umsetzung und den Beta-"
+"Test (MS#1013)."
+msgstr ""
+"Petra Wendel (PE#1106) goes on parental leave from July to September "
+"2026. During this time the business approval is missing, and questions "
+"for fleet management stay open. This would hit exactly the months of the "
+"build and the beta test (MS#1013)."
+
+#: ../../../../../elements/1000-1999/1050.md:16
+msgid ""
+"**Behandlung:** mindern. Gökhan Yılmaz (PE#1107) übernimmt ab Juli die "
+"fachliche Freigabe (WA#1043). Petra übergibt ihm im Juni alle offenen "
+"Fragen in zwei Terminen. Clara Neumeier prüft jeden Monat, ob Freigaben "
+"länger als eine Woche warten."
+msgstr ""
+"**Treatment:** reduce. Gökhan Yılmaz (PE#1107) takes over the business "
+"approval from July (WA#1043). In June, Petra hands all open questions "
+"over to him in two meetings. Every month, Clara Neumeier checks whether "
+"approvals wait longer than one week."
+
+#: ../../../../../elements/1000-1999/1050.md:18
+msgid ""
+"**Entscheidung:** Das Risiko ist eingetreten und überstanden. Gökhan hat "
+"in den drei Monaten 41 Inhalte freigegeben; keine Freigabe wartete länger"
+" als vier Tage. Petra ist seit Oktober zurück."
+msgstr ""
+"**Decision:** The risk occurred and is over. In the three months, Gökhan "
+"approved 41 pieces of content; no approval waited longer than four days. "
+"Petra has been back since October."
+
+#: ../../source/elements/1050.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1050.md:18
+msgid "Kategorie"
+msgstr ""
+
+#: ../../source/elements/1050.md:19
+msgid "fachlich"
+msgstr ""
+
+#: ../../source/elements/1050.md:22
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1050.md
+msgid "Betreffend"
+msgstr ""
+
+#: ../../source/elements/1050.md:37
+msgid "betrifft"
+msgstr ""
+
+#: ../../source/elements/1050.md:38
+msgid "[Petra Wendel<sup class=\"proreq-id\">PE#1106</sup>](1106.md)"
+msgstr ""
+

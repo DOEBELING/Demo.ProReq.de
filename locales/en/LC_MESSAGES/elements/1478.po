@@ -1,0 +1,95 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1478.md:3
+msgid "RQ#1478 Gesperrtes Konto abweisen"
+msgstr ""
+
+#: ../../source/elements/1478.md:8
+msgid ""
+"Wenn ein Firmenkonto gesperrt ist, muss die Fuhrpark-App die Anmeldung "
+"innerhalb von 5 Minuten nach der Sperre ablehnen."
+msgstr ""
+"When a company account is locked, the Fleet App shall reject the sign-in "
+"within 5 minutes after the lock."
+
+#: ../../source/elements/1478.md:10
+msgid "Beschreibung"
+msgstr ""
+
+#: ../../source/elements/1478.md:13
+msgid ""
+"Die Ablehnung nennt die Disposition als Ansprechpartnerin, damit niemand "
+"ratlos vor dem Depot steht."
+msgstr ""
+"The rejection names dispatch as the contact, so that nobody stands "
+"helpless in front of the depot."
+
+#: ../../source/elements/1478.md:16
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1478.md:24
+msgid "Kano-Kategorie"
+msgstr ""
+
+#: ../../source/elements/1478.md:25
+msgid "Basismerkmal"
+msgstr ""
+
+#: ../../source/elements/1478.md:26
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1478.md:27
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/17>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/3f9c2a1/backend/auth/src/main/kotlin/AccountStatus.kt#L13>"
+msgstr ""
+
+#: ../../source/elements/1478.md:30
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1478.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1478.md:45
+msgid "geprüft durch"
+msgstr ""
+
+#: ../../source/elements/1478.md:46
+msgid ""
+"[Gesperrtes Konto wird abgewiesen<sup class=\"proreq-"
+"id\">TC#1527</sup>](1527.md)"
+msgstr ""
+
+#: ../../source/elements/1478.md:47
+msgid "realisiert durch"
+msgstr ""
+
+#: ../../source/elements/1478.md:48
+msgid "[Anmeldung<sup class=\"proreq-id\">ARC5#1655</sup>](1655.md)"
+msgstr ""
+

@@ -1,0 +1,432 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/slices/1578.md:3
+msgid "SL#1578 Fahrer zur Tatzeit ermitteln"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1578.md:13
+#: ../../source/project-management/slices/1578.md:119
+msgid ""
+"Petra findet den Fahrer zur Tatzeit, fragt bei Lücken die Disposition, "
+"und Dennis kann widersprechen."
+msgstr ""
+"Petra finds the driver at the time of the offence, asks dispatch when "
+"there are gaps, and Dennis can object."
+
+#: ../../source/project-management/slices/1578.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:18
+msgid "Größe (Personentage)"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:19
+msgid "5.0"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:20
+msgid "Ticket"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:21
+msgid "<https://github.com/example-bleifuss/fuhrpark-app/issues/35>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:24
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:39
+msgid "deckt ab"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:40
+msgid ""
+"[Fahrer aus der Buchung ermitteln<sup class=\"proreq-"
+"id\">FL#1355</sup>](../../elements/1355.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:41
+msgid ""
+"[Keine Buchung zur Tatzeit<sup class=\"proreq-"
+"id\">FL#1356</sup>](../../elements/1356.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:42
+msgid ""
+"[Fahrer bestreitet den Verstoß<sup class=\"proreq-"
+"id\">FL#1357</sup>](../../elements/1357.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:54
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:55
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;ohne"
+" Kapitel&quot;,1]],&quot;q&quot;:1,&quot;a&quot;:[&quot;Reihenfolge des "
+"Buchs&quot;,&quot;Reihenfolge des Buchs "
+"umgekehrt&quot;]}\"></span>Anforderung"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:56
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;approved&quot;,1]],&quot;r&quot;:&quot;blockiert&quot;,&quot;p&quot;:&quot"
+";proreq-list-tip-s&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-s\">Status</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:57
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;im&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;implemented&quot;,1],[&quot;verified&quot;,1]],&quot;p&quot;:&quot"
+";proreq-list-tip-u&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-u\">Umsetzung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:58
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pl&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;v1&quot;,1],[&quot;v2&quot;,1]],&quot;t&quot;:&quot;Spätere"
+" Versionen ans Ende&quot;,&quot;p&quot;:&quot;proreq-list-"
+"tip-g&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-g\">Planung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:59
+#: ../../source/project-management/slices/1578.md:84
+#: ../../source/project-management/slices/1578.md:99
+msgid "<span class=\"tt-g\" data-l=\"1\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:60
+msgid "Fahrer aus der Buchung ermitteln (FL#1355)"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:64
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1445\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1445</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:65
+msgid ""
+"Die Fuhrpark-App muss zu Kennzeichen und Tatzeit eines Falls die Buchung "
+"finden, in der die Tatzeit liegt."
+msgstr ""
+"For the licence plate and time of the offence of a case, the Fleet App "
+"shall find the booking that contains the time of the offence."
+
+#: ../../source/project-management/slices/1578.md:66
+#: ../../source/project-management/slices/1578.md:71
+#: ../../source/project-management/slices/1578.md:76
+#: ../../source/project-management/slices/1578.md:81
+#: ../../source/project-management/slices/1578.md:91
+#: ../../source/project-management/slices/1578.md:96
+#: ../../source/project-management/slices/1578.md:106
+msgid ""
+"<span class=\"c-st\" title=\"approved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">approved</span></span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:67
+#: ../../source/project-management/slices/1578.md:72
+#: ../../source/project-management/slices/1578.md:77
+#: ../../source/project-management/slices/1578.md:82
+msgid ""
+"<span class=\"c-im\" title=\"verified\"><span class=\"impl\" "
+"data-v=\"verified\"><i></i><svg class=\"mk ok\" viewBox=\"0 0 12 12\" "
+"width=\"12\" height=\"12\" aria-hidden=\"true\"><path d=\"M2 6.4 4.8 9.2 "
+"10.2 3\" fill=\"none\" stroke=\"currentColor\" stroke-"
+"width=\"2\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">verified</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:68
+#: ../../source/project-management/slices/1578.md:73
+#: ../../source/project-management/slices/1578.md:78
+#: ../../source/project-management/slices/1578.md:83
+#: ../../source/project-management/slices/1578.md:93
+#: ../../source/project-management/slices/1578.md:98
+#: ../../source/project-management/slices/1578.md:108
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v1\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v1</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v1 at the latest\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-hidden\">in v1 "
+"at the latest</span></span>"
+
+#: ../../source/project-management/slices/1578.md:69
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1446\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1446</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:70
+msgid ""
+"Die Fuhrparkleitung muss einen Fall der Fahrerin oder dem Fahrer zur "
+"Tatzeit zuordnen können."
+msgstr ""
+"Fleet management shall be able to assign a case to the driver at the time"
+" of the offence."
+
+#: ../../source/project-management/slices/1578.md:74
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1447\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1447</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:75
+msgid ""
+"Wenn die Fuhrparkleitung einen Fall zuordnet, muss die Fuhrpark-App die "
+"Fahrerin oder den Fahrer innerhalb von 5 Minuten benachrichtigen."
+msgstr ""
+"When fleet management assigns a case, the Fleet App shall notify the "
+"driver within 5 minutes."
+
+#: ../../source/project-management/slices/1578.md:79
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1448\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1448</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:80
+msgid ""
+"Die Fahrerin oder der Fahrer muss auf einen zugeordneten Fall mit „Ich "
+"bin gefahren“ oder „Ich bin nicht gefahren“ antworten können."
+msgstr ""
+"The driver shall be able to answer a case assigned to them with “I drove”"
+" or “I did not drive”."
+
+#: ../../source/project-management/slices/1578.md:85
+msgid "Keine Buchung zur Tatzeit (FL#1356)"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:89
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"5 5.5\" data-n=\"1449\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"2|0\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1449</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:90
+msgid ""
+"Wenn zur Tatzeit keine Buchung besteht, muss die Fuhrpark-App die letzte "
+"Buchung davor und die erste danach zeigen."
+msgstr ""
+"If there is no booking at the time of the offence, the Fleet App shall "
+"show the last booking before it and the first one after it."
+
+#: ../../source/project-management/slices/1578.md:92
+#: ../../source/project-management/slices/1578.md:97
+#: ../../source/project-management/slices/1578.md:107
+msgid ""
+"<span class=\"c-im\" title=\"implemented\"><span class=\"impl\" "
+"data-v=\"implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">implemented</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:94
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"5 5.5\" data-n=\"1450\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"2|0\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1450</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:95
+msgid ""
+"Die Fuhrparkleitung muss aus einem Fall eine Rückfrage an die Disposition"
+" schicken können."
+msgstr "Fleet management shall be able to send a question to dispatch from a case."
+
+#: ../../source/project-management/slices/1578.md:100
+msgid "Fahrer bestreitet den Verstoß (FL#1357)"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:104
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"8 8.5\" data-n=\"1451\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"2|0\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1451</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:105
+msgid ""
+"Wenn die Fahrerin oder der Fahrer einen Fall bestreitet, muss die "
+"Fuhrpark-App eine Begründung von mindestens 10 Zeichen verlangen."
+msgstr ""
+"If the driver disputes a case, the Fleet App shall require a reason of at"
+" least 10 characters."
+
+#: ../../source/project-management/slices/1578.md:115
+msgid ""
+"**Größe:** 5 Personentage · **Ticket:** <https://github.com/example-"
+"bleifuss/fuhrpark-app/issues/35>"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:117
+msgid "Umfang"
+msgstr "Scope"
+
+#: ../../source/project-management/slices/1578.md:121
+msgid "Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:123
+msgid "Flow"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:123
+msgid "Teil"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:123
+msgid "Release"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:123
+msgid "Status"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:123
+msgid "Umsetzung"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:123
+#, python-brace-format
+msgid "{need}`FL#1355 [[title]] <1355>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:123
+#: ../../source/project-management/slices/1578.md:125
+#: ../../source/project-management/slices/1578.md:126
+msgid "ganzer Flow"
+msgstr "whole flow"
+
+#: ../../source/project-management/slices/1578.md:123
+#: ../../source/project-management/slices/1578.md:125
+#: ../../source/project-management/slices/1578.md:126
+msgid "`<=v1` (spätestens in v1)"
+msgstr "`<=v1` (in v1 at the latest)"
+
+#: ../../source/project-management/slices/1578.md:125
+#: ../../source/project-management/slices/1578.md:126
+#: ../../source/project-management/slices/1578.md:127
+msgid "approved"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:125
+msgid "verified"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:125
+#, python-brace-format
+msgid "{need}`FL#1356 [[title]] <1356>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:126
+#: ../../source/project-management/slices/1578.md:127
+msgid "implemented"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:126
+#, python-brace-format
+msgid "{need}`FL#1357 [[title]] <1357>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:129
+msgid "Umsetzung der Flows: 1 verified, 2 implemented."
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:131
+msgid "Akzeptanzkriterien"
+msgstr "Acceptance criteria"
+
+#: ../../source/project-management/slices/1578.md:133
+#, python-brace-format
+msgid ""
+"{need}`TC#1516 [[title]] <1516>`. Erwartet: Die App nennt die Buchung von"
+" „fahrer-02“. Nach der Zuordnung kommt innerhalb von 5 Minuten eine "
+"Nachricht für „fahrer-02“ an. Nach seiner Antwort steht der Fall auf "
+"„Fahrer ermittelt“."
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:134
+#, python-brace-format
+msgid ""
+"{need}`TC#1517 [[title]] <1517>`. Erwartet: Die App zeigt „keine Buchung "
+"zur Tatzeit“ und die Buchungen bis 6:00 Uhr und ab 9:30 Uhr. Die "
+"Rückfrage erscheint bei „dispo-01“."
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:135
+#, python-brace-format
+msgid ""
+"{need}`TC#1518 [[title]] <1518>`. Erwartet: Die App lehnt „nein“ ab und "
+"nimmt „Übergabe 14 Uhr“ an. Die Fuhrparkleitung sieht die Begründung "
+"neben der Buchung."
+msgstr ""
+
+#: ../../source/project-management/slices/1578.md:137
+msgid ""
+"Zum Teilen, Zusammenlegen oder neu Schätzen dieses Slices den Auftrag in "
+"ein Ticket schreiben, z. B. „Teile SL#1578 in zwei Slices“."
+msgstr ""
+"To split, merge or re-estimate this slice, write the request into a "
+"ticket, e.g. “Split SL#1578 into two slices”."
+

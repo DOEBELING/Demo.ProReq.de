@@ -1,0 +1,107 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/events/1034.md:3
+msgid "EV#1034 Rückblick nach sechs Wochen Betrieb"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1034.md:12
+msgid "**Agenda**"
+msgstr "**Agenda**"
+
+#: ../../../../../elements/1000-1999/1034.md:14
+msgid "Wie wird die App genutzt?"
+msgstr "How is the app used?"
+
+#: ../../../../../elements/1000-1999/1034.md:15
+msgid "Strafzettel seit dem Go-live"
+msgstr "Tickets since the go-live"
+
+#: ../../../../../elements/1000-1999/1034.md:16
+msgid "Wünsche für die nächsten Sprints"
+msgstr "Wishes for the next sprints"
+
+#: ../../../../../elements/1000-1999/1034.md:18
+msgid "**Ergebnis**"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1034.md:20
+msgid ""
+"87 Prozent der Fahrten sind in der App gebucht. Vier Fahrer in Teilzeit "
+"nutzen noch das Schlüsselbrett (CO#1052)."
+msgstr ""
+"87 per cent of trips are booked in the app. Four part-time drivers still "
+"use the key board (CO#1052)."
+
+#: ../../../../../elements/1000-1999/1034.md:21
+msgid "Die Disposition bekommt statt rund 40 nur noch etwa 8 Anrufe am Tag."
+msgstr "Dispatch gets only about 8 calls a day instead of around 40."
+
+#: ../../../../../elements/1000-1999/1034.md:22
+msgid ""
+"23 Strafzettel sind hochgeladen. Für jeden war der Fahrer zur Tatzeit in "
+"Minuten gefunden; keine Frist ist verstrichen."
+msgstr ""
+"23 tickets are uploaded. For each one, the driver at the time of the "
+"offence was found in minutes; no deadline has passed."
+
+#: ../../../../../elements/1000-1999/1034.md:23
+msgid ""
+"Frühtouren brauchen eine Reservierung über Nacht. Dennis Brandt stellt "
+"dazu einen Änderungsantrag (CO#1062)."
+msgstr ""
+"Early routes need a reservation overnight. Dennis Brandt files a change "
+"request for this (CO#1062)."
+
+#: ../../../../../elements/1000-1999/1034.md:24
+msgid ""
+"Bis Jahresende gilt der Änderungsstopp im Weihnachtsgeschäft (MS#1016). "
+"Petra Wendel bestätigt die Abnahme von Version v1 (MS#1015)."
+msgstr ""
+"Until the end of the year, the change freeze for the Christmas business "
+"applies (MS#1016). Petra Wendel confirms the acceptance of version v1 "
+"(MS#1015)."
+
+#: ../../source/project-management/events/1034.md:12
+msgid "Ergebnisse"
+msgstr ""
+
+#: ../../source/project-management/events/1034.md:16
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/events/1034.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/project-management/events/1034.md:31
+msgid "follows up"
+msgstr ""
+
+#: ../../source/project-management/events/1034.md:32
+msgid ""
+"[Go-live v1 (Frühbesprechung im Depot)<sup class=\"proreq-"
+"id\">EV#1033</sup>](1033.md)"
+msgstr ""
+"[Go-live v1 (morning meeting in the depot)<sup class=\"proreq-"
+"id\">EV#1033</sup>](1033.md)"
+

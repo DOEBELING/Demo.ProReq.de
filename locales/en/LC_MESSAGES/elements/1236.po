@@ -1,0 +1,52 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1236.md:3
+msgid "RQ#1236 Den Fahrer innerhalb von 5 Arbeitstagen benennen"
+msgstr ""
+
+#: ../../source/elements/1236.md:8
+msgid ""
+"Wenn ein Anhörungsbogen eingeht, muss die Fuhrparkleitung den Fahrer zur "
+"Tatzeit innerhalb von 5 Arbeitstagen der Bußgeldstelle benennen."
+msgstr ""
+"When a hearing form arrives, fleet management shall name the driver at "
+"the time of the offence to the fine office within 5 working days."
+
+#: ../../source/elements/1236.md:10
+msgid "Beschreibung"
+msgstr ""
+
+#: ../../source/elements/1236.md:13
+msgid ""
+"Verhaltensregel. Die Frist des Anhörungsbogens beträgt 2 Wochen. Die "
+"eigene Frist von 5 Arbeitstagen lässt Luft für Urlaub und Rückfragen. "
+"Ändern darf die Regel die Fuhrparkleitung."
+msgstr ""
+"Rule of conduct. The deadline of the hearing form is 2 weeks. Our own "
+"deadline of 5 working days leaves room for holidays and questions. Fleet "
+"management may change the rule."
+
+#: ../../source/elements/1236.md:16
+msgid "Verknüpfungen"
+msgstr ""
+

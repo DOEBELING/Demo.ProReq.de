@@ -1,0 +1,82 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/events/1031.md:3
+msgid "EV#1031 Konzeptabnahme"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1031.md:11
+msgid "**Agenda**"
+msgstr "**Agenda**"
+
+#: ../../../../../elements/1000-1999/1031.md:13
+msgid "Durchgang durch das Konzept, Bereich für Bereich"
+msgstr "Walk through the concept, area by area"
+
+#: ../../../../../elements/1000-1999/1031.md:14
+msgid "Offene Punkte und Befunde"
+msgstr "Open points and findings"
+
+#: ../../../../../elements/1000-1999/1031.md:15
+msgid "Empfehlung an die Geschäftsführung"
+msgstr "Recommendation to the management"
+
+#: ../../../../../elements/1000-1999/1031.md:17
+msgid "**Ergebnis**"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1031.md:19
+msgid ""
+"Petra Wendel und Clara Neumeier prüfen das Konzept im Vier-Augen-Prinzip "
+"(WA#1043). Gökhan Yılmaz prüft die Abläufe der Disposition mit."
+msgstr ""
+"Petra Wendel and Clara Neumeier review the concept under the four-eyes "
+"principle (WA#1043). Gökhan Yılmaz also reviews the dispatch processes."
+
+#: ../../../../../elements/1000-1999/1031.md:20
+msgid ""
+"Drei Befunde betreffen Texte von Anforderungen. Clara behebt sie bis zum "
+"11. Mai."
+msgstr ""
+"Three findings concern the texts of requirements. Clara fixes them by 11 "
+"May."
+
+#: ../../../../../elements/1000-1999/1031.md:21
+msgid ""
+"Die Fuhrparkleitung soll Kennzeichen statt interner Fahrzeugnamen sehen. "
+"Das kommt erst später als Änderungsantrag (CO#1061)."
+msgstr ""
+"Fleet management should see licence plates instead of internal vehicle "
+"names. This comes only later as a change request (CO#1061)."
+
+#: ../../../../../elements/1000-1999/1031.md:22
+msgid "Petra empfiehlt der Geschäftsführung die Freigabe (EV#1032)."
+msgstr "Petra recommends the approval to the management (EV#1032)."
+
+#: ../../source/project-management/events/1031.md:12
+msgid "Ergebnisse"
+msgstr ""
+
+#: ../../source/project-management/events/1031.md:16
+msgid "Verknüpfungen"
+msgstr ""
+

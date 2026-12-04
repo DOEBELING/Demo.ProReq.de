@@ -1,0 +1,51 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1592.md:3
+msgid "ARC6#1592 Fahrer zur Tatzeit ermitteln: Realisierung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1592.md:10
+msgid ""
+"Der Belegdienst (ARC5#1653) fragt den Buchungsdienst (ARC5#1652) nach der"
+" Buchung zu Kennzeichen und Tatzeit. Der Buchungsdienst ist der einzige "
+"Baustein, der eine Buchung einer Person zuordnet."
+msgstr ""
+"The receipt service (ARC5#1653) asks the booking service (ARC5#1652) for "
+"the booking for a licence plate and a time of the offence. The booking "
+"service is the only building block that links a booking to a person."
+
+#: ../../../../../elements/1000-1999/1592.md:12
+msgid ""
+"Ordnet die Fuhrparkleitung den Fall zu, schickt das Backend (ARC5#1651) "
+"eine Nachricht ohne Namen und Kennzeichen über den Push-Dienst (CX#1602)."
+" Die Antwort der Fahrerin oder des Fahrers speichert der Belegdienst am "
+"Fall."
+msgstr ""
+"When fleet management assigns the case, the back end (ARC5#1651) sends a "
+"message without name and licence plate through the push service "
+"(CX#1602). The receipt service stores the driver's answer with the case."
+
+#: ../../source/elements/1592.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

@@ -1,0 +1,80 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/events/1066.md:3
+msgid "EV#1066 Sprint Review 2: Reservieren und Übersicht"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1066.md:12
+msgid "**Agenda**"
+msgstr "**Agenda**"
+
+#: ../../../../../elements/1000-1999/1066.md:14
+msgid ""
+"Vorführung: Reservierung am selben Tag (UC#1321) und Fuhrpark-Übersicht "
+"(UC#1322)"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1066.md:15
+msgid "Offene Punkte aus Sprint Review 1"
+msgstr "Open points from Sprint Review 1"
+
+#: ../../../../../elements/1000-1999/1066.md:17
+msgid "**Ergebnis**"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1066.md:19
+msgid ""
+"Die Übersicht lädt im Depot-WLAN in unter einer Sekunde. Gökhan Yılmaz "
+"will sie trotzdem „noch bunter“; es bleibt bei den drei Farben der Marke."
+msgstr ""
+"The overview loads in under one second on the depot Wi-Fi. Gökhan Yılmaz "
+"still wants it “more colourful”; it stays with the three brand colours."
+
+#: ../../../../../elements/1000-1999/1066.md:20
+msgid ""
+"Die Hakennummer ist jetzt groß genug, dass man sie „auch ohne Brille“ "
+"liest."
+msgstr "The hook number is now big enough to read it “even without glasses”."
+
+#: ../../source/project-management/events/1066.md:12
+msgid "Ergebnisse"
+msgstr ""
+
+#: ../../source/project-management/events/1066.md:16
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/events/1066.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/project-management/events/1066.md:31
+msgid "follows up"
+msgstr ""
+
+#: ../../source/project-management/events/1066.md:32
+msgid ""
+"[Sprint Review 1: Buchen und Zurückgeben<sup class=\"proreq-"
+"id\">EV#1065</sup>](1065.md)"
+msgstr ""
+

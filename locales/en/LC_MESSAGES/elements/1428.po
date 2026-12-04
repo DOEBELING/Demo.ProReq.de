@@ -1,0 +1,81 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1428.md:3
+msgid "RQ#1428 Kilometerstand bei der Rückgabe"
+msgstr ""
+
+#: ../../source/elements/1428.md:8
+msgid ""
+"Die Fuhrpark-App muss bei der Rückgabe einen Kilometerstand verlangen, "
+"der nicht kleiner ist als der letzte."
+msgstr ""
+"On return, the Fleet App shall ask for a mileage that is not lower than "
+"the last one."
+
+#: ../../source/elements/1428.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1428.md:19
+msgid "Kano-Kategorie"
+msgstr ""
+
+#: ../../source/elements/1428.md:20
+msgid "Basismerkmal"
+msgstr ""
+
+#: ../../source/elements/1428.md:21
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1428.md:22
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/35>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/3f9c2a1/app/src/booking/Odometer.kt#L17>"
+msgstr ""
+
+#: ../../source/elements/1428.md:25
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1428.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1428.md:40
+msgid "geprüft durch"
+msgstr ""
+
+#: ../../source/elements/1428.md:41
+msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">TC#1509</sup>](1509.md)"
+msgstr ""
+
+#: ../../source/elements/1428.md:42
+msgid "realisiert durch"
+msgstr ""
+
+#: ../../source/elements/1428.md:43
+msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgstr ""
+

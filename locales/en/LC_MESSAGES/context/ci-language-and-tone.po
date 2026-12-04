@@ -1,0 +1,221 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/ci-language-and-tone.md:6
+msgid "Wie Bleifuß spricht"
+msgstr "How Bleifuß speaks"
+
+#: ../../source/context/ci-language-and-tone.md:8
+msgid ""
+"Diese Seite beschreibt, wie die Marke Bleifuß spricht und schreibt: "
+"Anrede, Ton, geschlechtergerechte Sprache und Schreibweisen. Sie gilt für"
+" die Texte der Fuhrpark-App und der eigenen Medien. Für die Sätze des "
+"Konzepts selbst gelten die KI-Regeln des Projekts."
+msgstr ""
+
+#: ../../source/context/ci-language-and-tone.md:10
+#: ../../source/context/ci-language-and-tone.md:12
+msgid "Anrede"
+msgstr "Form of address"
+
+#: ../../source/context/ci-language-and-tone.md:12
+msgid "Kanal"
+msgstr "Channel"
+
+#: ../../source/context/ci-language-and-tone.md:12
+msgid "Fuhrpark-App, Push-Nachrichten, Aushänge im Depot"
+msgstr "Fleet App, push messages, notices in the depot"
+
+#: ../../source/context/ci-language-and-tone.md:12
+msgid "„du“ (CS#1793)"
+msgstr "informal “you” (“du”, CS#1793)"
+
+#: ../../source/context/ci-language-and-tone.md:12
+msgid "Briefe und Mails an Kundinnen und Kunden"
+msgstr "Letters and emails to customers"
+
+#: ../../source/context/ci-language-and-tone.md:12
+msgid "„Sie“"
+msgstr "“Sie” (formal you)"
+
+#: ../../source/context/ci-language-and-tone.md:12
+msgid "Schreiben an Behörden, z. B. die Fahrerbenennung"
+msgstr "Letters to authorities, e.g. naming the driver"
+
+#: ../../source/context/ci-language-and-tone.md:12
+msgid "„Sie“, sachlich, ohne Witz"
+msgstr "formal “Sie”, factual, without jokes"
+
+#: ../../source/context/ci-language-and-tone.md:18
+msgid "Ton"
+msgstr "Tone"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "Merkmal"
+msgstr "Feature"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "Passt"
+msgstr "Fits"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "Passt nicht"
+msgstr "Does not fit"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "Kurz"
+msgstr "Short"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "„Fahrzeug gebucht. Gute Tour!“"
+msgstr "\"Vehicle booked. Have a good route!\""
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "„Ihre Buchungsanfrage wurde erfolgreich verarbeitet.“"
+msgstr "“Your booking request has been processed successfully.”"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "Freundlich"
+msgstr "Friendly"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "„Der Schlüssel hängt am Haken 7.“"
+msgstr "\"The key hangs on hook 7.\""
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "„Schlüssel entnehmen!“"
+msgstr "“Take the key!”"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "Sachlich bei Verstößen"
+msgstr "Factual about violations"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "„Neuer Strafzettel zu deiner Fahrt am 14.03.2026.“"
+msgstr "“New ticket for your trip on 14.03.2026.”"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "„Erwischt! Da war wohl jemand zu schnell.“"
+msgstr "“Caught! Looks like someone was a bit too fast.”"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "Mit Augenzwinkern, wo nichts auf dem Spiel steht"
+msgstr "With a wink, where nothing is at stake"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "„Schnell. Aber nicht zu schnell.“"
+msgstr "“Fast. But not too fast.”"
+
+#: ../../source/context/ci-language-and-tone.md:20
+msgid "Ein Wortspiel neben den eigenen Verstößen"
+msgstr "A play on words next to your own violations"
+
+#: ../../source/context/ci-language-and-tone.md:27
+msgid ""
+"Der Humor gilt der Marke, nie einer Person (CS#1796). Ein Verstoß heißt "
+"„Verstoß“ (CS#1794)."
+msgstr ""
+"The humour is aimed at the brand, never at a person (CS#1796). A "
+"violation is called a “violation” (CS#1794)."
+
+#: ../../source/context/ci-language-and-tone.md:29
+msgid "Geschlechtergerechte Sprache"
+msgstr "Gender-fair language"
+
+#: ../../source/context/ci-language-and-tone.md:31
+msgid ""
+"Die Marke schreibt Paarformen oder neutrale Formen, nie ein "
+"Gendersternchen (CS#1800). In der App ist die direkte Anrede oft der "
+"kürzeste Weg: „Dein Fahrzeug“ statt „Fahrzeug der Fahrerin oder des "
+"Fahrers“."
+msgstr ""
+
+#: ../../source/context/ci-language-and-tone.md:33
+msgid "Schreibweisen"
+msgstr "Spellings"
+
+#: ../../source/context/ci-language-and-tone.md:35
+msgid ""
+"Datum, Uhrzeit, Beträge und Telefonnummern schreibt die Marke einheitlich"
+" (CS#1802). Den Namen schreibt sie nach der Markenregel zum Namen "
+"(CS#1798)."
+msgstr ""
+"The brand writes date, time, amounts and phone numbers in one consistent "
+"way (CS#1802). It writes the name according to the brand rule for the "
+"name (CS#1798)."
+
+#: ../../source/context/ci-language-and-tone.md:37
+msgid "Sprachen"
+msgstr "Languages"
+
+#: ../../source/context/ci-language-and-tone.md:39
+msgid ""
+"Die Fuhrpark-App spricht Deutsch. Etwa ein Viertel des Fahrpersonals "
+"spricht Deutsch als zweite Sprache; deshalb kommen einfache Wörter vor "
+"Fachwörtern. Eine englische Fassung der App ist für das Release v2 im "
+"Gespräch. Feste Übersetzungen der Markenbegriffe:"
+msgstr ""
+"The Fleet App speaks German. About a quarter of the driving staff speak "
+"German as a second language; so simple words come before technical terms."
+" An English version of the app is under discussion for release v2. Fixed "
+"translations of the brand terms:"
+
+#: ../../source/context/ci-language-and-tone.md:41
+msgid "Deutsch"
+msgstr "German"
+
+#: ../../source/context/ci-language-and-tone.md:41
+msgid "Englisch"
+msgstr "English"
+
+#: ../../source/context/ci-language-and-tone.md:41
+msgid "Fuhrpark-App"
+msgstr "Fleet App"
+
+#: ../../source/context/ci-language-and-tone.md:41
+msgid "Fleet app"
+msgstr "Fleet app"
+
+#: ../../source/context/ci-language-and-tone.md:41
+msgid "Schutzengel des Monats"
+msgstr ""
+
+#: ../../source/context/ci-language-and-tone.md:41
+msgid "Guardian angel of the month"
+msgstr "Guardian angel of the month"
+
+#: ../../source/context/ci-language-and-tone.md:41
+msgid "Schnell. Aber nicht zu schnell."
+msgstr "Fast. But not too fast."
+
+#: ../../source/context/ci-language-and-tone.md:41
+msgid "Fast. But not too fast."
+msgstr "Fast. But not too fast."
+
+#: ../../source/context/ci-language-and-tone.md:47
+msgid ""
+"Der Name „Bleifuß“ wird nie übersetzt. Die Übersetzung des Buchs ins "
+"Englische übernimmt ProReq."
+msgstr ""
+"The name \"Bleifuß\" is never translated. ProReq takes care of "
+"translating the book into English."
+

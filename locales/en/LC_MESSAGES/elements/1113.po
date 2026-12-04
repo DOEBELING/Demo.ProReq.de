@@ -1,0 +1,90 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1113.md:3
+msgid "PE#1113 Sandra Okafor"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1113.md:13
+msgid ""
+"Sandra verbucht die Bußgelder und gibt sie an die Lohnbuchhaltung weiter."
+" Sie braucht zu jedem Bescheid den Beleg und den Namen des Fahrers."
+msgstr ""
+"Sandra books the fines and passes them on to payroll. For every notice, "
+"she needs the receipt and the driver's name."
+
+#: ../../source/elements/1113.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1113.md:18
+msgid "Funktion"
+msgstr ""
+
+#: ../../source/elements/1113.md:19
+msgid "Buchhalterin, Kurierdienst Bleifuß GmbH"
+msgstr "Accountant, Kurierdienst Bleifuß GmbH"
+
+#: ../../source/elements/1113.md:20
+msgid "Rollen"
+msgstr ""
+
+#: ../../source/elements/1113.md:21
+msgid "Stakeholder"
+msgstr ""
+
+#: ../../source/elements/1113.md:22
+msgid "E-Mail"
+msgstr ""
+
+#: ../../source/elements/1113.md:23
+msgid ""
+"[sandra.okafor@kurierdienst-bleifuss.example](<mailto:sandra.okafor"
+"@kurierdienst-bleifuss.example>)"
+msgstr ""
+"[sandra.okafor@kurierdienst-bleifuss.example](<mailto:sandra.okafor"
+"@kurierdienst-bleifuss.example>)"
+
+#: ../../source/elements/1113.md:24
+msgid "Telefon"
+msgstr ""
+
+#: ../../source/elements/1113.md:25
+msgid "[+49 911 555 0113](<tel:+499115550113>)"
+msgstr ""
+
+#: ../../source/elements/1113.md:28
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1113.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1113.md:43
+msgid "gehört zu"
+msgstr ""
+
+#: ../../source/elements/1113.md:44
+msgid "[Buchhaltung<sup class=\"proreq-id\">PE#1125</sup>](1125.md)"
+msgstr ""
+

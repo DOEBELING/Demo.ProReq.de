@@ -1,0 +1,467 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/slices/1581.md:3
+msgid "SL#1581 Monatsauswertung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1581.md:13
+#: ../../source/project-management/slices/1581.md:120
+msgid ""
+"Petra wertet die Tempoverstöße eines Monats aus, auch nach nachträglichen"
+" Änderungen."
+msgstr ""
+"Petra evaluates the speeding violations of a month, also after later "
+"changes."
+
+#: ../../source/project-management/slices/1581.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:18
+msgid "Größe (Personentage)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:19
+msgid "5.0"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:20
+msgid "Rang"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:21
+msgid "1"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:24
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:39
+msgid "deckt ab"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:40
+msgid ""
+"[Tempoverstöße eines Monats auswerten<sup class=\"proreq-"
+"id\">FL#1365</sup>](../../elements/1365.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:41
+msgid ""
+"[Verstoß wird nachträglich zugeordnet<sup class=\"proreq-"
+"id\">FL#1366</sup>](../../elements/1366.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:53
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:54
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;ohne"
+" Kapitel&quot;,1]],&quot;q&quot;:1,&quot;a&quot;:[&quot;Reihenfolge des "
+"Buchs&quot;,&quot;Reihenfolge des Buchs "
+"umgekehrt&quot;]}\"></span>Anforderung"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:55
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;idea&quot;,1],[&quot;draft&quot;,1],[&quot"
+";pre-"
+"approved&quot;,1],[&quot;rejected&quot;,0]],&quot;r&quot;:&quot;blockiert&quot;,&quot;p&quot;:&quot"
+";proreq-list-tip-s&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-s\">Status</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:56
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;im&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;not"
+" implemented&quot;,1]],&quot;p&quot;:&quot;proreq-list-"
+"tip-u&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-u\">Umsetzung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:57
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pl&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;v2&quot;,1],[&quot;E1"
+" Tempoverstöße aus der Telematikbox&quot;,1],[&quot;ohne "
+"Planung&quot;,1]],&quot;t&quot;:&quot;Spätere Versionen ans "
+"Ende&quot;,&quot;p&quot;:&quot;proreq-list-tip-g&quot;}\"></span><button "
+"type=\"button\" class=\"th-tip\" popovertarget=\"proreq-list-"
+"tip-g\">Planung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:58
+#: ../../source/project-management/slices/1581.md:96
+msgid "<span class=\"tt-g\" data-l=\"1\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:59
+msgid "Tempoverstöße eines Monats auswerten (FL#1365)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:63
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1462\" "
+"data-t=\"1.07374e+09|0\" data-st=\"3|2\" data-im=\"0|0\" data-"
+"pl=\"1|0\"></span><span class=\"c-id\">RQ#1462</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:64
+msgid ""
+"Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je "
+"Fahrerin und Fahrer auswerten können."
+msgstr ""
+"Fleet management shall be able to evaluate the speeding violations of a "
+"calendar month per driver."
+
+#: ../../source/project-management/slices/1581.md:65
+#: ../../source/project-management/slices/1581.md:74
+#: ../../source/project-management/slices/1581.md:79
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\"><span class=\"status\"><span "
+"class=\"proreq-visually-hidden\">pre-approved</span></span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:66
+#: ../../source/project-management/slices/1581.md:75
+#: ../../source/project-management/slices/1581.md:80
+#: ../../source/project-management/slices/1581.md:85
+#: ../../source/project-management/slices/1581.md:94
+#: ../../source/project-management/slices/1581.md:104
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:67
+#: ../../source/project-management/slices/1581.md:81
+#: ../../source/project-management/slices/1581.md:105
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v2\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
+"at the latest</span></span>"
+
+#: ../../source/project-management/slices/1581.md:68
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1463\" "
+"data-t=\"1.07374e+09|0\" data-st=\"3|2\" data-im=\"0|0\" data-"
+"pl=\"1|0\"></span><span class=\"c-id\">RQ#1463</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:69
+msgid ""
+"Die Fuhrpark-App muss die Rangliste der Tempoverstöße mit Namen nur der "
+"Fuhrparkleitung zeigen."
+msgstr ""
+"The Fleet App shall show the ranking of speeding violations with names "
+"only to fleet management."
+
+#: ../../source/project-management/slices/1581.md:71
+#: ../../source/project-management/slices/1581.md:90
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:73
+msgid ""
+"Ergebnis der Einigung mit Betriebsrat und Geschäftsführung am 09.04.2026 "
+"(EV#1028). Die Auswertung folgt der Betriebsvereinbarung (RQ#1612)."
+msgstr ""
+"Result of the agreement with the works council and the management on "
+"09.04.2026 (EV#1028). The evaluation follows the works agreement "
+"(RQ#1612)."
+
+#: ../../source/project-management/slices/1581.md:76
+msgid ""
+"<span class=\"c-pl\" title=\"nicht vor v2\"><span aria-hidden=\"true\">≥ "
+"v2</span><span class=\"proreq-visually-hidden\">nicht vor "
+"v2</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"not before v2\"><span aria-hidden=\"true\">≥"
+" v2</span><span class=\"proreq-visually-hidden\">not before "
+"v2</span></span>"
+
+#: ../../source/project-management/slices/1581.md:77
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1465\" "
+"data-t=\"1.07374e+09|0\" data-st=\"3|2\" data-im=\"0|0\" data-"
+"pl=\"1|0\"></span><span class=\"c-id\">RQ#1465</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:78
+msgid ""
+"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Fahrerin"
+" und Fahrer im Monat ohne Namen zeigen."
+msgstr ""
+"The Fleet App shall show the team value as the number of speeding "
+"violations per driver per month, without names."
+
+#: ../../source/project-management/slices/1581.md:82
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1480\" "
+"data-t=\"1.07374e+09|0\" data-st=\"0|0\" data-im=\"0|0\" data-"
+"pl=\"3|1\"></span><span class=\"c-id\">RQ#1480</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:83
+msgid ""
+"Die Fuhrpark-App kann Tempoverstöße zählen, die eine Telematikbox im "
+"Fahrzeug erkannt hat."
+msgstr ""
+"The Fleet App may count speeding violations that a telematics box in the "
+"vehicle has detected."
+
+#: ../../source/project-management/slices/1581.md:84
+msgid ""
+"<span class=\"c-st\" title=\"idea\"><span class=\"status open\"><span "
+"class=\"proreq-visually-hidden\">idea</span></span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:86
+msgid ""
+"<span class=\"c-pl\" title=\"Teil der Exploration E1\"><span aria-"
+"hidden=\"true\">E1</span><span class=\"proreq-visually-hidden\">Teil der "
+"Exploration E1</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"Part of exploration E1\"><span aria-"
+"hidden=\"true\">E1</span><span class=\"proreq-visually-hidden\">Part of "
+"exploration E1</span></span>"
+
+#: ../../source/project-management/slices/1581.md:87
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1464\" "
+"data-t=\"1.07374e+09|0\" data-st=\"6|3\" data-im=\"0|0\" data-pl=\"4|2\" "
+"data-h=\"1\"></span><span class=\"c-id\">RQ#1464</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:88
+msgid ""
+"Die Fuhrpark-App muss allen Beschäftigten die Person mit den meisten "
+"Tempoverstößen des Monats als „Bleifuß des Monats“ zeigen."
+msgstr ""
+"The Fleet App shall show the person with the most speeding violations of "
+"the month to all employees as “Lead Foot of the Month”."
+
+#: ../../source/project-management/slices/1581.md:92
+msgid ""
+"Wunsch der Geschäftsführung. Abgelehnt am 09.04.2026 (CO#1060): Der "
+"Betriebsrat stimmt nicht zu, und die DSFA hält die Liste für "
+"unverhältnismäßig. An ihre Stelle tritt der Schutzengel des Monats "
+"(CX#1767)."
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:93
+msgid ""
+"<span class=\"c-st\" title=\"rejected\"><span class=\"status rej\"><span "
+"class=\"proreq-visually-hidden\">rejected</span></span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:97
+msgid "Verstoß wird nachträglich zugeordnet (FL#1366)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:101
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"6 6.5\" data-n=\"1466\" "
+"data-t=\"1.07374e+09|0\" data-st=\"1|1\" data-im=\"0|0\" data-"
+"pl=\"1|0\"></span><span class=\"c-id\">RQ#1466</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:102
+msgid ""
+"Wenn ein Verstoß nach dem Ende eines Monats diesem Monat zugeordnet wird,"
+" muss die Fuhrpark-App den Monat als nachträglich geändert kennzeichnen."
+msgstr ""
+"If a violation is assigned to a month after that month has ended, the "
+"Fleet App shall mark the month as changed afterwards."
+
+#: ../../source/project-management/slices/1581.md:103
+msgid ""
+"<span class=\"c-st\" title=\"draft\"><span class=\"status open\"><span "
+"class=\"proreq-visually-hidden\">draft</span></span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:112
+msgid "**Größe:** 5 Personentage · **Rang:** 1"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:115
+msgid "**Nicht bereit.** FL#1366 hat noch keinen Test Case."
+msgstr "**Not ready.** FL#1366 has no test case yet."
+
+#: ../../source/project-management/slices/1581.md:118
+msgid "Umfang"
+msgstr "Scope"
+
+#: ../../source/project-management/slices/1581.md:122
+msgid "Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:124
+msgid "Flow"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:124
+msgid "Teil"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:124
+msgid "Release"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:124
+msgid "Status"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:124
+msgid "Umsetzung"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:124
+#, python-brace-format
+msgid "{need}`FL#1365 [[title]] <1365>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:124
+#: ../../source/project-management/slices/1581.md:126
+msgid "ganzer Flow"
+msgstr "whole flow"
+
+#: ../../source/project-management/slices/1581.md:124
+msgid "`>=v2` (nicht vor v2)"
+msgstr "`>=v2` (not before v2)"
+
+#: ../../source/project-management/slices/1581.md:126
+msgid "pre-approved"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:126
+#: ../../source/project-management/slices/1581.md:127
+msgid "not implemented"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:126
+#, python-brace-format
+msgid "{need}`FL#1366 [[title]] <1366>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:126
+msgid "`<=v2` (spätestens in v2)"
+msgstr "`<=v2` (in v2 at the latest)"
+
+#: ../../source/project-management/slices/1581.md:127
+msgid "draft"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:129
+msgid "Umsetzung der Flows: 2 not implemented."
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:131
+msgid "Akzeptanzkriterien"
+msgstr "Acceptance criteria"
+
+#: ../../source/project-management/slices/1581.md:133
+#, python-brace-format
+msgid ""
+"{need}`TC#1522 [[title]] <1522>`. Erwartet: Die Fuhrparkleitung sieht "
+"„fahrer-02“ mit 4 Verstößen oben und den Teamwert 0,6. Die Fahrerin sieht"
+" keine Rangliste."
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:135
+msgid "Ticket anlegen"
+msgstr "Create a ticket"
+
+#: ../../source/project-management/slices/1581.md:138
+#, python-format
+msgid ""
+"[Ticket anlegen](https://github.com/example-bleifuss/fuhrpark-"
+"app/issues/new?title=Monatsauswertung&body=Specification%3A%20SL%231581%0A%0ASlice%20im%20Buch%3A%20%5BSL%231581%20Monatsauswertung%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde"
+"%2Fproject-"
+"management%2Fslices%2F1581.html%29%0A%0AGr%C3%B6%C3%9Fe%3A%205%20Personentage%20%28Entwickler%20mit"
+"%20KI-"
+"Unterst%C3%BCtzung%29%0A%0A%23%23%20Flows%0A%0A-%20%5BFL%231365%20Tempoverst%C3%B6%C3%9Fe%20eines%20Monats%20auswerten%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1365.html%29%20%28Use%20Case%20UC%231327%20Tempoverst%C3%B6%C3%9Fe%20des%20Monats%20auswerten%29%0A-%20%5BFL%231366%20Versto%C3%9F%20wird%20nachtr%C3%A4glich%20zugeordnet%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1366.html%29%20%28Use%20Case%20UC%231327%20Tempoverst%C3%B6%C3%9Fe%20des%20Monats%20auswerten%29%0A%0A%23%23%20Akzeptanzkriterien%0A%0A-%20%5B%20%5D%20%5BTC%231522%20Monatsauswertung%20mit%20Namen%20nur%20f%C3%BCr%20die%20Fuhrparkleitung%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1522.html%29.%20Erwartet%3A%20Die%20Fuhrparkleitung%20sieht%20%E2%80%9Efahrer-02%E2%80%9C%20mit%204%20Verst%C3%B6%C3%9Fen%20oben%20und%20den%20Teamwert%200%2C6.%20Die%20Fahrerin%20sieht%20keine%20Rangliste.)"
+msgstr ""
+"[Create ticket](https://github.com/example-bleifuss/fuhrpark-"
+"app/issues/new?title=Monatsauswertung&body=Specification%3A%20SL%231581%0A%0ASlice%20im%20Buch%3A%20%5BSL%231581%20Monatsauswertung%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde"
+"%2Fproject-"
+"management%2Fslices%2F1581.html%29%0A%0AGr%C3%B6%C3%9Fe%3A%205%20Personentage%20%28Entwickler%20mit"
+"%20KI-"
+"Unterst%C3%BCtzung%29%0A%0A%23%23%20Flows%0A%0A-%20%5BFL%231365%20Tempoverst%C3%B6%C3%9Fe%20eines%20Monats%20auswerten%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1365.html%29%20%28Use%20Case%20UC%231327%20Tempoverst%C3%B6%C3%9Fe%20des%20Monats%20auswerten%29%0A-%20%5BFL%231366%20Versto%C3%9F%20wird%20nachtr%C3%A4glich%20zugeordnet%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1366.html%29%20%28Use%20Case%20UC%231327%20Tempoverst%C3%B6%C3%9Fe%20des%20Monats%20auswerten%29%0A%0A%23%23%20Akzeptanzkriterien%0A%0A-%20%5B%20%5D%20%5BTC%231522%20Monatsauswertung%20mit%20Namen%20nur%20f%C3%BCr%20die%20Fuhrparkleitung%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1522.html%29.%20Erwartet%3A%20Die%20Fuhrparkleitung%20sieht%20%E2%80%9Efahrer-02%E2%80%9C%20mit%204%20Verst%C3%B6%C3%9Fen%20oben%20und%20den%20Teamwert%200%2C6.%20Die%20Fahrerin%20sieht%20keine%20Rangliste.)"
+
+#: ../../source/project-management/slices/1581.md:141
+msgid ""
+"Der Link öffnet ein neues Ticket, in dem Titel, Feld „Specification“, "
+"Flows, Akzeptanzkriterien und Größe schon ausgefüllt sind. Eine Person "
+"prüft es und legt es an. ProReq legt nie selbst ein Ticket an."
+msgstr ""
+"The link opens a new ticket in which the title, the field "
+"“Specification”, flows, acceptance criteria and size are already filled "
+"in. A person checks it and creates it. ProReq never creates a ticket "
+"itself."
+
+#: ../../source/project-management/slices/1581.md:143
+msgid ""
+"Zum Teilen, Zusammenlegen, neu Schätzen oder neu Einreihen dieses Slices "
+"den Auftrag in ein Ticket schreiben, z. B. „Teile SL#1581 in zwei "
+"Slices“."
+msgstr ""
+"To split, merge, re-estimate or re-queue this slice, write the task into "
+"a ticket, e.g. \"Split SL#1581 into two slices\"."
+

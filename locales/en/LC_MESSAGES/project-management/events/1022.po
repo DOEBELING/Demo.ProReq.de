@@ -1,0 +1,45 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/events/1022.md:3
+msgid "EV#1022 Fuhrparkliste als Excel von Petra Wendel"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1022.md:11
+msgid ""
+"Petra Wendel schickt die Datei `Fuhrpark_FINAL_v7.xlsx`. Sie listet 38 "
+"Fahrzeuge: 30 Transporter und 8 elektrische Kleinwagen, jeweils mit "
+"Kennzeichen, Typ, Standort und nächster Hauptuntersuchung. Ein zweites "
+"Blatt „Strafzettel 2025“ hält 61 Fälle mit Namen von Fahrern. Das Team "
+"speichert die Datei nur nach der Teamvereinbarung zu den Daten des "
+"Kurierdienstes (WA#1047). Der Dateiname verspricht „FINAL“; die "
+"Versionsnummer 7 widerspricht leise."
+msgstr ""
+
+#: ../../source/project-management/events/1022.md:12
+msgid "Ergebnisse"
+msgstr ""
+
+#: ../../source/project-management/events/1022.md:16
+msgid "Verknüpfungen"
+msgstr ""
+

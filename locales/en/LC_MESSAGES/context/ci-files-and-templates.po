@@ -1,0 +1,290 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/ci-files-and-templates.md:7
+msgid "Dateien und Vorlagen"
+msgstr "Files and templates"
+
+#: ../../source/context/ci-files-and-templates.md:11
+msgid ""
+"Diese Seite nennt die Dateien und Vorlagen der Marke Bleifuß, wofür sie "
+"da sind und wo sie liegen. Sie enthält keine Regeln; die stehen in den "
+"Kapiteln davor. Das Buch verlinkt die Dateien nur und hält keine Kopie."
+msgstr ""
+"This page lists the files and templates of the Bleifuß brand, what they "
+"are for and where they are. It contains no rules; those are in the "
+"chapters before. The book only links the files and keeps no copy."
+
+#: ../../source/context/ci-files-and-templates.md:13
+msgid "Wo die Dateien liegen"
+msgstr "Where the files are"
+
+#: ../../source/context/ci-files-and-templates.md:15
+msgid ""
+"**Marke allgemein:** im Ordner „Marke“ des Firmenlaufwerks im Depot. "
+"Ändern darf ihn nur die Geschäftsführung (PE#1123); alle Beschäftigten "
+"dürfen lesen."
+msgstr ""
+"**Brand in general:** in the folder “Marke” on the company drive in the "
+"depot. Only the management (PE#1123) may change it; all employees may "
+"read it."
+
+#: ../../source/context/ci-files-and-templates.md:16
+msgid ""
+"**Dateien der Fuhrpark-App:** im Repository der App, Ordner "
+"`assets/brand`. Die Version, die das Release v1 trägt, liegt bei [Commit "
+"4e1b9c2](https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/4e1b9c2/assets/brand/README.md#L1). Änderungen dort gehen über "
+"einen Pull Request, den die Fuhrparkleitung freigibt."
+msgstr ""
+"**Files of the Fleet App:** in the app's repository, folder "
+"`assets/brand`. The version that release v1 carries is at [Commit "
+"4e1b9c2](https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/4e1b9c2/assets/brand/README.md#L1). Changes there go through a "
+"pull request that fleet management approves."
+
+#: ../../source/context/ci-files-and-templates.md:18
+msgid "Dateien"
+msgstr "Files"
+
+#: ../../source/context/ci-files-and-templates.md:20
+msgid "Datei"
+msgstr "File"
+
+#: ../../source/context/ci-files-and-templates.md:20
+msgid "Formate"
+msgstr "Formats"
+
+#: ../../source/context/ci-files-and-templates.md:20
+msgid "Zweck"
+msgstr "Purpose"
+
+#: ../../source/context/ci-files-and-templates.md:20
+msgid "Ablage"
+msgstr "Filing"
+
+#: ../../source/context/ci-files-and-templates.md:20
+msgid "`bleifuss-logo-breit_v3`"
+msgstr ""
+
+#: ../../source/context/ci-files-and-templates.md:22
+#: ../../source/context/ci-files-and-templates.md:23
+msgid "SVG, PDF, PNG"
+msgstr "SVG, PDF, PNG"
+
+#: ../../source/context/ci-files-and-templates.md:22
+msgid "Briefe, Website, Kopf der App"
+msgstr "Letters, website, header of the app"
+
+#: ../../source/context/ci-files-and-templates.md:22
+#: ../../source/context/ci-files-and-templates.md:23
+#: ../../source/context/ci-files-and-templates.md:28
+#: ../../source/context/ci-files-and-templates.md:29
+msgid "Firmenlaufwerk"
+msgstr "Company drive"
+
+#: ../../source/context/ci-files-and-templates.md:22
+msgid "`bleifuss-logo-gestapelt_v3`"
+msgstr ""
+
+#: ../../source/context/ci-files-and-templates.md:23
+msgid "Heckaufkleber, Plakate"
+msgstr "Rear stickers, posters"
+
+#: ../../source/context/ci-files-and-templates.md:23
+msgid "`bleifuss-bildzeichen_v3`"
+msgstr ""
+
+#: ../../source/context/ci-files-and-templates.md:24
+msgid "SVG, PNG"
+msgstr "SVG, PNG"
+
+#: ../../source/context/ci-files-and-templates.md:24
+msgid "App-Icon, Stempel"
+msgstr "App icon, stamp"
+
+#: ../../source/context/ci-files-and-templates.md:24
+msgid "Firmenlaufwerk und App"
+msgstr "Company drive and app"
+
+#: ../../source/context/ci-files-and-templates.md:24
+msgid "`app-icon_v1`"
+msgstr ""
+
+#: ../../source/context/ci-files-and-templates.md:25
+msgid "PNG in allen Größen der Stores"
+msgstr "PNG in all store sizes"
+
+#: ../../source/context/ci-files-and-templates.md:25
+msgid "App-Icon"
+msgstr "App icon"
+
+#: ../../source/context/ci-files-and-templates.md:25
+#: ../../source/context/ci-files-and-templates.md:26
+#: ../../source/context/ci-files-and-templates.md:27
+msgid "App"
+msgstr "App"
+
+#: ../../source/context/ci-files-and-templates.md:25
+msgid "`farben_v2`"
+msgstr ""
+
+#: ../../source/context/ci-files-and-templates.md:26
+msgid "JSON, ASE"
+msgstr "JSON, ASE"
+
+#: ../../source/context/ci-files-and-templates.md:26
+msgid "Farbwerte für Code und Grafikprogramme"
+msgstr "Colour values for code and graphics programs"
+
+#: ../../source/context/ci-files-and-templates.md:26
+msgid "`icons_v1`"
+msgstr ""
+
+#: ../../source/context/ci-files-and-templates.md:27
+msgid "SVG"
+msgstr "SVG"
+
+#: ../../source/context/ci-files-and-templates.md:27
+msgid "Linien-Icons der App"
+msgstr "Line icons of the app"
+
+#: ../../source/context/ci-files-and-templates.md:27
+msgid "`bleifuss-grotesk_v1`"
+msgstr ""
+
+#: ../../source/context/ci-files-and-templates.md:28
+msgid "OTF"
+msgstr "OTF"
+
+#: ../../source/context/ci-files-and-templates.md:28
+msgid "Hausschrift für Druck und Fahrzeuge"
+msgstr "House typeface for print and vehicles"
+
+#: ../../source/context/ci-files-and-templates.md:28
+msgid "`heckaufkleber_transporter_v2`, `heckaufkleber_kleinwagen_v2`"
+msgstr ""
+
+#: ../../source/context/ci-files-and-templates.md:29
+msgid "PDF mit Schnittlinie"
+msgstr "PDF with cut line"
+
+#: ../../source/context/ci-files-and-templates.md:29
+msgid "Druckdaten der Folie"
+msgstr "Print data of the foil"
+
+#: ../../source/context/ci-files-and-templates.md:31
+msgid "Vorlagen"
+msgstr "Templates"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Vorlage"
+msgstr "Template"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Programm"
+msgstr "Program"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Geschützte Teile"
+msgstr "Protected parts"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Brief mit Logo"
+msgstr "Letter with logo"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Textverarbeitung"
+msgstr "Word processing"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Logo, Fußzeile"
+msgstr "Logo, footer"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Fahrerbenennung an die Bußgeldstelle"
+msgstr "Naming the driver to the fine office"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Logo, Fußzeile, Absender"
+msgstr "Logo, footer, sender"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Aushang im Depot"
+msgstr "Notice in the depot"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Logo, Tempostreifen"
+msgstr "Logo, speed stripes"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Präsentation"
+msgstr "Presentation"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Präsentationsprogramm"
+msgstr "Presentation program"
+
+#: ../../source/context/ci-files-and-templates.md:33
+msgid "Titelfolie, Logo auf jeder Folie"
+msgstr "Title slide, logo on every slide"
+
+#: ../../source/context/ci-files-and-templates.md:40
+msgid ""
+"Die geschützten Teile darf nur die Geschäftsführung ändern; den Rest "
+"füllen alle Beschäftigten aus."
+msgstr ""
+"Only management may change the protected parts; all employees fill in the"
+" rest."
+
+#: ../../source/context/ci-files-and-templates.md:42
+msgid "Rechte"
+msgstr "Rights"
+
+#: ../../source/context/ci-files-and-templates.md:44
+msgid "Logo und Bildzeichen gehören dem Kurierdienst."
+msgstr "The logo and the symbol belong to the courier service."
+
+#: ../../source/context/ci-files-and-templates.md:45
+msgid ""
+"Die Hausschrift ist für Druck, Fahrzeuge und Website lizenziert, nicht "
+"für Apps (CS#1797)."
+msgstr ""
+"The house font is licensed for print, vehicles and the website, not for "
+"apps (CS#1797)."
+
+#: ../../source/context/ci-files-and-templates.md:46
+msgid ""
+"Die Fotos gehören dem Kurierdienst; Personen auf Fotos haben schriftlich "
+"zugestimmt."
+msgstr ""
+"The photos belong to the courier service; people in photos have agreed in"
+" writing."
+
+#: ../../source/context/ci-files-and-templates.md:47
+msgid ""
+"Die Icons der App hat das DÖBELING Projektbüro für den Kurierdienst "
+"gezeichnet; die Rechte gingen mit der Abnahme an den Kurierdienst über."
+msgstr ""
+"DÖBELING Projektbüro drew the app's icons for the courier service; the "
+"rights passed to the courier service with the acceptance."
+

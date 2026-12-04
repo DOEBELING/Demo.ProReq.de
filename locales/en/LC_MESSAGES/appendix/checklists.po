@@ -1,0 +1,2783 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/appendix/checklists.md:3
+msgid "Checklisten je Typ"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:5
+msgid ""
+"Die Checklisten von ProReq je Typ (D81). Die Punkte sind der englische "
+"Text von ProReq; die Namen der Zustände sind die des Use-Case-3.0-Buchs."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:7
+msgid "User Journey"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:9
+msgid ""
+"Typ `user_journey`. Eine User Journey ist das übergeordnete Ziel, für das"
+" eine Person zum Produkt kommt, erzählt in Etappen (D73, D114). Ein "
+"Element dieses Typs bekommt den Status „specified“ erst, wenn jeder Punkt"
+" im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI folgt "
+"dieser Liste, wenn sie schreibt, in der Plausibilitätsprüfung und für die"
+" Entscheidung über den Status; wer als Mensch prüft, nutzt dieselbe "
+"Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:11
+#: ../../source/appendix/checklists.md:27
+#: ../../source/appendix/checklists.md:46
+#: ../../source/appendix/checklists.md:61
+#: ../../source/appendix/checklists.md:77
+#: ../../source/appendix/checklists.md:92
+#: ../../source/appendix/checklists.md:111
+#: ../../source/appendix/checklists.md:126
+#: ../../source/appendix/checklists.md:140
+#: ../../source/appendix/checklists.md:155
+#: ../../source/appendix/checklists.md:168
+#: ../../source/appendix/checklists.md:182
+#: ../../source/appendix/checklists.md:198
+#: ../../source/appendix/checklists.md:208
+#: ../../source/appendix/checklists.md:218
+#: ../../source/appendix/checklists.md:231
+#: ../../source/appendix/checklists.md:245
+#: ../../source/appendix/checklists.md:259
+#: ../../source/appendix/checklists.md:274
+#: ../../source/appendix/checklists.md:290
+#: ../../source/appendix/checklists.md:303
+#: ../../source/appendix/checklists.md:343
+#: ../../source/appendix/checklists.md:357
+#: ../../source/appendix/checklists.md:372
+#: ../../source/appendix/checklists.md:385
+#: ../../source/appendix/checklists.md:397
+#: ../../source/appendix/checklists.md:412
+#: ../../source/appendix/checklists.md:424
+#: ../../source/appendix/checklists.md:438
+#: ../../source/appendix/checklists.md:451
+#: ../../source/appendix/checklists.md:464
+#: ../../source/appendix/checklists.md:475
+#: ../../source/appendix/checklists.md:489
+#: ../../source/appendix/checklists.md:505
+#: ../../source/appendix/checklists.md:520
+#: ../../source/appendix/checklists.md:535
+#: ../../source/appendix/checklists.md:551
+msgid "Vor „specified“"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:13
+msgid ""
+"[ ] DPR#654 The title names a summary goal that nobody finishes in one "
+"sitting."
+msgstr ""
+"[ ] DPR#654 The title names a summary goal that nobody finishes in one "
+"sitting."
+
+#: ../../source/appendix/checklists.md:14
+msgid "[ ] DPR#655 `actor` names the actor who has the goal."
+msgstr "[ ] DPR#655 `actor` names the actor who has the goal."
+
+#: ../../source/appendix/checklists.md:15
+msgid ""
+"[ ] DPR#656 `trigger`, `goal` and `success` say why the journey starts, "
+"what the actor wants and how one sees it is reached."
+msgstr ""
+"[ ] DPR#656 `trigger`, `goal` and `success` say why the journey starts, "
+"what the actor wants and how one sees it is reached."
+
+#: ../../source/appendix/checklists.md:16
+msgid ""
+"[ ] DPR#657 `stages` lists the stage names in their order, and each stage"
+" is told in the body from the actor's view."
+msgstr ""
+"[ ] DPR#657 `stages` lists the stage names in their order, and each stage"
+" is told in the body from the actor's view."
+
+#: ../../source/appendix/checklists.md:17
+msgid ""
+"[ ] DPR#658 At least one use case serves the journey and names one of its"
+" stages."
+msgstr ""
+"[ ] DPR#658 At least one use case serves the journey and names one of its"
+" stages."
+
+#: ../../source/appendix/checklists.md:18
+msgid "[ ] DPR#659 `priority` is set (must, should, could, wont)."
+msgstr "[ ] DPR#659 `priority` is set (must, should, could, wont)."
+
+#: ../../source/appendix/checklists.md:19
+msgid ""
+"[ ] DPR#660 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#660 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:20
+msgid "[ ] DPR#661 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#661 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:21
+msgid ""
+"[ ] DPR#662 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#662 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:23
+msgid "Use Case"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:25
+msgid ""
+"Typ `use_case`. Ein Use Case nennt ein Nutzerziel, das der Hauptakteur in"
+" einer Sitzung erreicht (Use-Case 3.0). Seine Zustände nach Use-Case 3.0,"
+" von „Goal Established“ bis „All Flows Fulfilled“, sind keine Punkte der "
+"Checkliste: Das Skript berechnet sie bei jedem Build, ohne KI, und "
+"speichert sie nie (D127). Ein Element dieses Typs bekommt den Status "
+"„specified“ erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt"
+" ist (D81, D102). Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:29
+msgid ""
+"[ ] DPR#642 The title states the goal of the primary actor, as a verb and"
+" an object, e.g. \"Reserve a book\"."
+msgstr ""
+"[ ] DPR#642 The title states the goal of the primary actor, as a verb and"
+" an object, e.g. \"Reserve a book\"."
+
+#: ../../source/appendix/checklists.md:30
+msgid ""
+"[ ] DPR#643 The coffee-break test holds: one sitting, and the actor "
+"leaves happy (D74)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:31
+msgid ""
+"[ ] DPR#644 `primary_actor` names the actor, and `goal` says what the "
+"actor gets."
+msgstr ""
+"[ ] DPR#644 `primary_actor` names the actor, and `goal` says what the "
+"actor gets."
+
+#: ../../source/appendix/checklists.md:32
+msgid ""
+"[ ] DPR#645 The use case serves at least one user journey and names its "
+"stage in `journey_stages` (D73, D114)."
+msgstr ""
+"[ ] DPR#645 The use case serves at least one user journey and names its "
+"stage in `journey_stages` (D73, D114)."
+
+#: ../../source/appendix/checklists.md:33
+msgid "[ ] DPR#646 The body is the brief description in a few sentences."
+msgstr "[ ] DPR#646 The body is the brief description in a few sentences."
+
+#: ../../source/appendix/checklists.md:34
+msgid ""
+"[ ] DPR#647 The basic flow exists and is told from start to end; the "
+"alternate flows are named."
+msgstr ""
+"[ ] DPR#647 The basic flow exists and is told from start to end; the "
+"alternate flows are named."
+
+#: ../../source/appendix/checklists.md:35
+msgid ""
+"[ ] DPR#648 Time, a customer project or a second frontend is no reason "
+"for an own use case (D74)."
+msgstr ""
+"[ ] DPR#648 Time, a customer project or a second frontend is no reason "
+"for an own use case (D74)."
+
+#: ../../source/appendix/checklists.md:36
+msgid "[ ] DPR#649 `priority` and `narrative_level` are set."
+msgstr "[ ] DPR#649 `priority` and `narrative_level` are set."
+
+#: ../../source/appendix/checklists.md:37
+msgid ""
+"[ ] DPR#650 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#650 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:38
+msgid "[ ] DPR#651 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#651 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:39
+msgid ""
+"[ ] DPR#652 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#652 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:40
+msgid ""
+"[ ] DPR#653 `links.supporting_actor` names every actor and external "
+"system that the system calls on in the flows, and never the primary actor"
+" (D125)."
+msgstr ""
+"[ ] DPR#653 `links.supporting_actor` names every actor and external "
+"system that the system calls on in the flows, and never the primary actor"
+" (D125)."
+
+#: ../../source/appendix/checklists.md:42
+msgid "Supporting Use Case"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:44
+msgid ""
+"Typ `supporting_use_case`. Ein Supporting Use Case hat kein eigenes "
+"Nutzerziel; andere Use Cases binden ihn ein (Use-Case 3.0). Ein Element "
+"dieses Typs bekommt den Status „specified“ erst, wenn jeder Punkt im "
+"Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser "
+"Liste, wenn sie schreibt, in der Plausibilitätsprüfung und für die "
+"Entscheidung über den Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:48
+msgid ""
+"[ ] DPR#602 The title names the shared behaviour, e.g. \"Sign in with a "
+"library card\"."
+msgstr ""
+"[ ] DPR#602 The title names the shared behaviour, e.g. \"Sign in with a "
+"library card\"."
+
+#: ../../source/appendix/checklists.md:49
+msgid ""
+"[ ] DPR#603 At least one use case includes it with `links.includes`, or "
+"it extends one with `links.extends`."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:50
+msgid ""
+"[ ] DPR#604 It holds behaviour that more than one use case needs, not a "
+"step of only one flow."
+msgstr ""
+"[ ] DPR#604 It holds behaviour that more than one use case needs, not a "
+"step of only one flow."
+
+#: ../../source/appendix/checklists.md:51
+msgid "[ ] DPR#605 The body is the brief description in a few sentences."
+msgstr "[ ] DPR#605 The body is the brief description in a few sentences."
+
+#: ../../source/appendix/checklists.md:52
+msgid "[ ] DPR#606 Its basic flow exists and is told from start to end."
+msgstr "[ ] DPR#606 Its basic flow exists and is told from start to end."
+
+#: ../../source/appendix/checklists.md:53
+msgid ""
+"[ ] DPR#607 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#607 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:54
+msgid "[ ] DPR#608 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#608 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:55
+msgid ""
+"[ ] DPR#609 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#609 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:57
+msgid "Basic Flow"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:59
+msgid ""
+"Typ `basic_flow`. Der Basic Flow ist der normale Verlauf eines Use Case "
+"(Use-Case 3.0). Ein Element dieses Typs bekommt den Status „specified“ "
+"erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, "
+"D102). Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:63
+msgid "[ ] DPR#451 It is told from the actor's view, in numbered steps."
+msgstr "[ ] DPR#451 It is told from the actor's view, in numbered steps."
+
+#: ../../source/appendix/checklists.md:64
+msgid ""
+"[ ] DPR#452 It has a clear start (the trigger) and a clear end (the actor"
+" reaches the goal)."
+msgstr ""
+"[ ] DPR#452 It has a clear start (the trigger) and a clear end (the actor"
+" reaches the goal)."
+
+#: ../../source/appendix/checklists.md:65
+msgid ""
+"[ ] DPR#453 It names no technical how: no screens, buttons, tables or "
+"services, unless the customer imposed them (D56)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:66
+msgid ""
+"[ ] DPR#454 Each step is one action of the actor or one answer of the "
+"system."
+msgstr ""
+"[ ] DPR#454 Each step is one action of the actor or one answer of the "
+"system."
+
+#: ../../source/appendix/checklists.md:67
+msgid ""
+"[ ] DPR#455 It belongs to exactly one use case, and every detail that "
+"must be built is a requirement below it."
+msgstr ""
+"[ ] DPR#455 It belongs to exactly one use case, and every detail that "
+"must be built is a requirement below it."
+
+#: ../../source/appendix/checklists.md:68
+msgid ""
+"[ ] DPR#456 Inline references such as `RQ#1001` point to elements that "
+"exist."
+msgstr ""
+"[ ] DPR#456 Inline references such as `RQ#1001` point to elements that "
+"exist."
+
+#: ../../source/appendix/checklists.md:69
+msgid ""
+"[ ] DPR#457 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#457 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:70
+msgid "[ ] DPR#458 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#458 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:71
+msgid ""
+"[ ] DPR#459 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#459 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:73
+msgid "Alternate Flow"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:75
+msgid ""
+"Typ `alternate_flow`. Ein Alternate Flow ist ein anderer Verlauf oder ein"
+" Fehlerverlauf eines Use Case (Use-Case 3.0). Ein Element dieses Typs "
+"bekommt den Status „specified“ erst, wenn jeder Punkt im Abschnitt „Vor "
+"‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie"
+" schreibt, in der Plausibilitätsprüfung und für die Entscheidung über den"
+" Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:79
+msgid "[ ] DPR#428 It is told from the actor's view, in numbered steps."
+msgstr "[ ] DPR#428 It is told from the actor's view, in numbered steps."
+
+#: ../../source/appendix/checklists.md:80
+msgid ""
+"[ ] DPR#429 The text says in which step of which flow it branches off and"
+" where it returns or ends (D29)."
+msgstr ""
+"[ ] DPR#429 The text says in which step of which flow it branches off and"
+" where it returns or ends (D29)."
+
+#: ../../source/appendix/checklists.md:81
+msgid "[ ] DPR#430 It has a clear start (the condition) and a clear end."
+msgstr "[ ] DPR#430 It has a clear start (the condition) and a clear end."
+
+#: ../../source/appendix/checklists.md:82
+msgid ""
+"[ ] DPR#431 It names no technical how, unless the customer imposed it "
+"(D56)."
+msgstr ""
+"[ ] DPR#431 It names no technical how, unless the customer imposed it "
+"(D56)."
+
+#: ../../source/appendix/checklists.md:83
+msgid "[ ] DPR#432 It belongs to exactly one use case."
+msgstr "[ ] DPR#432 It belongs to exactly one use case."
+
+#: ../../source/appendix/checklists.md:84
+msgid ""
+"[ ] DPR#433 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#433 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:85
+msgid "[ ] DPR#434 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#434 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:86
+msgid ""
+"[ ] DPR#435 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#435 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:88
+msgid "Requirement"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:90
+msgid ""
+"Typ `requirement`. Ein Requirement ist ein einzelner, atomarer Bedarf "
+"unterhalb eines Flows (D45). Ein Element dieses Typs bekommt den Status "
+"„specified“ erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt"
+" ist (D81, D102). Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:94
+msgid ""
+"[ ] DPR#576 The statement says exactly one thing; \"and\" between two "
+"needs means two requirements."
+msgstr ""
+"[ ] DPR#576 The statement says exactly one thing; \"and\" between two "
+"needs means two requirements."
+
+#: ../../source/appendix/checklists.md:95
+msgid ""
+"[ ] DPR#577 The obligation is in the grammar: shall, should or may "
+"(ISO/IEC/IEEE 29148), or the modal verbs of the project language (D47)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:96
+msgid "[ ] DPR#578 It is testable: a test case can show whether it is met."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:97
+msgid ""
+"[ ] DPR#579 It belongs to the flow it details (`links.belongs_to`), or an"
+" open concern affects it."
+msgstr ""
+"[ ] DPR#579 It belongs to the flow it details (`links.belongs_to`), or an"
+" open concern affects it."
+
+#: ../../source/appendix/checklists.md:98
+msgid "[ ] DPR#580 `level` is set: system or software (D86)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:99
+msgid ""
+"[ ] DPR#581 It describes what, not how, unless the customer imposed the "
+"how (D56)."
+msgstr ""
+"[ ] DPR#581 It describes what, not how, unless the customer imposed the "
+"how (D56)."
+
+#: ../../source/appendix/checklists.md:100
+msgid ""
+"[ ] DPR#582 An assumption it rests on is linked with `links.assumes` "
+"(D48)."
+msgstr ""
+"[ ] DPR#582 An assumption it rests on is linked with `links.assumes` "
+"(D48)."
+
+#: ../../source/appendix/checklists.md:101
+msgid ""
+"[ ] DPR#583 If it serves a motive (`links.motivated_by`), `benefits` "
+"names the customer benefit for each such motive (D155)."
+msgstr ""
+"[ ] DPR#583 If it serves a motive (`links.motivated_by`), `benefits` "
+"names the customer benefit for each such motive (D155)."
+
+#: ../../source/appendix/checklists.md:102
+msgid "[ ] DPR#584 The body is empty."
+msgstr "[ ] DPR#584 The body is empty."
+
+#: ../../source/appendix/checklists.md:103
+msgid ""
+"[ ] DPR#585 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#585 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:104
+msgid "[ ] DPR#586 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#586 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:105
+msgid ""
+"[ ] DPR#587 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#587 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:107
+msgid "System Requirement"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:109
+msgid ""
+"Typ `system_requirement`. Ein System Requirement gilt für das ganze "
+"System (Supporting Information, D45, D53). Ein Element dieses Typs "
+"bekommt den Status „specified“ erst, wenn jeder Punkt im Abschnitt „Vor "
+"‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie"
+" schreibt, in der Plausibilitätsprüfung und für die Entscheidung über den"
+" Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:113
+msgid ""
+"[ ] DPR#610 The statement says exactly one thing and holds for the whole "
+"system, not for one flow."
+msgstr ""
+"[ ] DPR#610 The statement says exactly one thing and holds for the whole "
+"system, not for one flow."
+
+#: ../../source/appendix/checklists.md:114
+msgid ""
+"[ ] DPR#611 `kind` is set: `constraint` for what the customer or the law "
+"imposes, `quality` for a quality requirement (D53, D75)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:115
+msgid ""
+"[ ] DPR#612 A quality requirement is a concrete, measurable scenario "
+"where possible, e.g. a load and a time limit (D55)."
+msgstr ""
+"[ ] DPR#612 A quality requirement is a concrete, measurable scenario "
+"where possible, e.g. a load and a time limit (D55)."
+
+#: ../../source/appendix/checklists.md:116
+msgid "[ ] DPR#613 The obligation is in the grammar: shall, should or may (D47)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:117
+msgid "[ ] DPR#614 It is testable, and `level` is set (D86)."
+msgstr "[ ] DPR#614 It is testable, and `level` is set (D86)."
+
+#: ../../source/appendix/checklists.md:118
+msgid ""
+"[ ] DPR#615 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#615 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:119
+msgid "[ ] DPR#616 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#616 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:120
+msgid ""
+"[ ] DPR#617 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#617 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:122
+msgid "Business Rule"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:124
+msgid ""
+"Typ `business_rule`. Eine Business Rule ist eine Regel des Geschäfts, der"
+" das Produkt folgt (Supporting Information). Ein Element dieses Typs "
+"bekommt den Status „specified“ erst, wenn jeder Punkt im Abschnitt „Vor "
+"‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie"
+" schreibt, in der Plausibilitätsprüfung und für die Entscheidung über den"
+" Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:128
+msgid ""
+"[ ] DPR#471 The statement states the rule of the business, independent of"
+" any screen or technique."
+msgstr ""
+"[ ] DPR#471 The statement states the rule of the business, independent of"
+" any screen or technique."
+
+#: ../../source/appendix/checklists.md:129
+msgid ""
+"[ ] DPR#472 It is no architecture decision: a business decision is a "
+"business rule or a requirement (D52)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:130
+msgid "[ ] DPR#473 The obligation is in the grammar: shall, should or may (D47)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:131
+msgid "[ ] DPR#474 It is testable, and `level` is set (D86)."
+msgstr "[ ] DPR#474 It is testable, and `level` is set (D86)."
+
+#: ../../source/appendix/checklists.md:132
+msgid ""
+"[ ] DPR#475 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#475 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:133
+msgid "[ ] DPR#476 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#476 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:134
+msgid ""
+"[ ] DPR#477 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#477 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:136
+msgid "Business process"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:138
+msgid ""
+"Typ `business_process`. A business process (\"Geschäftsprozess\") is one "
+"trigger, its steps and one result, as the organisation works today "
+"(`as_is`) or will work (`to_be`), after BABOK v3 (D208). It describes the"
+" organisation, not the system. Ein Element dieses Typs bekommt den Status"
+" „specified“ erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ "
+"erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie schreibt, in"
+" der Plausibilitätsprüfung und für die Entscheidung über den Status; wer "
+"als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:142
+msgid ""
+"[ ] DPR#1261 The process starts with one trigger, an event, and ends with"
+" one result of value for a customer inside or outside the organisation "
+"(BABOK v3; IIBA glossary \"business process\"; D208)."
+msgstr ""
+"[ ] DPR#1261 The process starts with one trigger, an event, and ends with"
+" one result of value for a customer inside or outside the organisation "
+"(BABOK v3; IIBA glossary \"business process\"; D208)."
+
+#: ../../source/appendix/checklists.md:143
+msgid ""
+"[ ] DPR#1262 `kind` says whether the process is the current state "
+"(`as_is`) or the future state (`to_be`); the two states are two elements "
+"that name each other, never one mixed model (DPR#908, D208)."
+msgstr ""
+"[ ] DPR#1262 `kind` says whether the process is the current state "
+"(`as_is`) or the future state (`to_be`); the two states are two elements "
+"that name each other, never one mixed model (DPR#908, D208)."
+
+#: ../../source/appendix/checklists.md:144
+msgid ""
+"[ ] DPR#1263 The steps are the numbered list of the text, each with verb "
+"and object, e.g. \"1. The member asks for a book at the counter.\"; one "
+"level with about ten steps at most, details in a further process "
+"(DPR#910, DPR#911)."
+msgstr ""
+"[ ] DPR#1263 The steps are the numbered list of the text, each with verb "
+"and object, e.g. \"1. The member asks for a book at the counter.\"; one "
+"level with about ten steps at most, details in a further process "
+"(DPR#910, DPR#911)."
+
+#: ../../source/appendix/checklists.md:145
+msgid ""
+"[ ] DPR#1264 A step that a system supports is named by the use case of "
+"that work in `process_steps`; the process never repeats the flow of a use"
+" case (DPR#914, D208)."
+msgstr ""
+"[ ] DPR#1264 A step that a system supports is named by the use case of "
+"that work in `process_steps`; the process never repeats the flow of a use"
+" case (DPR#914, D208)."
+
+#: ../../source/appendix/checklists.md:146
+msgid ""
+"[ ] DPR#1265 A rule that the process follows is a business rule that the "
+"step references, and a weak point stands at the step where it occurs "
+"(DPR#915, DPR#916)."
+msgstr ""
+"[ ] DPR#1265 A rule that the process follows is a business rule that the "
+"step references, and a weak point stands at the step where it occurs "
+"(DPR#915, DPR#916)."
+
+#: ../../source/appendix/checklists.md:147
+msgid ""
+"[ ] DPR#1266 A diagram, if there is one, says the same as the text "
+"(DPR#913)."
+msgstr ""
+"[ ] DPR#1266 A diagram, if there is one, says the same as the text "
+"(DPR#913)."
+
+#: ../../source/appendix/checklists.md:148
+msgid ""
+"[ ] DPR#1267 Every sentence holds one thought, in the sentence template "
+"of the project."
+msgstr ""
+"[ ] DPR#1267 Every sentence holds one thought, in the sentence template "
+"of the project."
+
+#: ../../source/appendix/checklists.md:149
+msgid ""
+"[ ] DPR#1268 The header fits the schema of the type, and `source` points "
+"to where the content comes from."
+msgstr ""
+"[ ] DPR#1268 The header fits the schema of the type, and `source` points "
+"to where the content comes from."
+
+#: ../../source/appendix/checklists.md:151
+msgid "Glossary Term"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:153
+msgid ""
+"Typ `glossary_term`. Ein Glossary Term definiert ein Wort der Domäne; es "
+"gibt genau ein Glossar (D54). Ein Element dieses Typs bekommt den Status "
+"„specified“ erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt"
+" ist (D81, D102). Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:157
+msgid "[ ] DPR#525 The title is the term in its usual spelling, singular."
+msgstr "[ ] DPR#525 The title is the term in its usual spelling, singular."
+
+#: ../../source/appendix/checklists.md:158
+msgid ""
+"[ ] DPR#526 `definition` explains the term in one or two sentences, "
+"without the term itself."
+msgstr ""
+"[ ] DPR#526 `definition` explains the term in one or two sentences, "
+"without the term itself."
+
+#: ../../source/appendix/checklists.md:159
+msgid "[ ] DPR#527 It is no person and no role of a person (D54)."
+msgstr "[ ] DPR#527 It is no person and no role of a person (D54)."
+
+#: ../../source/appendix/checklists.md:160
+msgid "[ ] DPR#528 The term is used with this meaning everywhere in the concept."
+msgstr "[ ] DPR#528 The term is used with this meaning everywhere in the concept."
+
+#: ../../source/appendix/checklists.md:161
+msgid ""
+"[ ] DPR#1269 A thing or document that the organisation works with, e.g. a"
+" loan or an invoice, has `kind: business_object` and lists its `states` "
+"in the order of its life where the business knows them; a plain term has "
+"no `states` (D208)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:162
+msgid ""
+"[ ] DPR#529 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#529 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:164
+msgid "Assumption"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:166
+msgid ""
+"Typ `assumption`. Eine Assumption ist eine Voraussetzung, die sich als "
+"falsch erweisen kann (D48). Ein Element dieses Typs bekommt den Status "
+"„specified“ erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt"
+" ist (D81, D102). Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:170
+msgid ""
+"[ ] DPR#444 The statement is written with \"is\", e.g. \"Most members "
+"open the app on a smartphone.\""
+msgstr ""
+"[ ] DPR#444 The statement is written with \"is\", e.g. \"Most members "
+"open the app on a smartphone.\""
+
+#: ../../source/appendix/checklists.md:171
+msgid ""
+"[ ] DPR#445 It is a premise, not a fact: a fact goes to a context page or"
+" the people page (D48)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:172
+msgid ""
+"[ ] DPR#446 The requirements that rest on it link to it with "
+"`links.assumes`."
+msgstr ""
+"[ ] DPR#446 The requirements that rest on it link to it with "
+"`links.assumes`."
+
+#: ../../source/appendix/checklists.md:173
+msgid "[ ] DPR#447 One can see how it could turn out wrong."
+msgstr "[ ] DPR#447 One can see how it could turn out wrong."
+
+#: ../../source/appendix/checklists.md:174
+msgid ""
+"[ ] DPR#448 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#448 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:175
+msgid "[ ] DPR#449 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#449 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:176
+msgid ""
+"[ ] DPR#450 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#450 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:178
+msgid "Test Case"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:180
+msgid ""
+"Typ `test_case`. Ein Test Case ist ein Abnahmetest aus Sicht des Nutzers,"
+" nach ISTQB und ISO/IEC/IEEE 29119 (D85, D94). Ein Element dieses Typs "
+"bekommt den Status „specified“ erst, wenn jeder Punkt im Abschnitt „Vor "
+"‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie"
+" schreibt, in der Plausibilitätsprüfung und für die Entscheidung über den"
+" Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:184
+msgid ""
+"[ ] DPR#633 It belongs to exactly one flow or exactly one system "
+"requirement (`links.belongs_to`, D126) and verifies the requirements it "
+"checks (`links.verifies`); a test case of a system requirement verifies "
+"that requirement."
+msgstr ""
+"[ ] DPR#633 It belongs to exactly one flow or exactly one system "
+"requirement (`links.belongs_to`, D126) and verifies the requirements it "
+"checks (`links.verifies`); a test case of a system requirement verifies "
+"that requirement."
+
+#: ../../source/appendix/checklists.md:185
+msgid ""
+"[ ] DPR#634 `preconditions`, `environment` and `test_data` are fixed, "
+"concrete values."
+msgstr ""
+"[ ] DPR#634 `preconditions`, `environment` and `test_data` are fixed, "
+"concrete values."
+
+#: ../../source/appendix/checklists.md:186
+msgid ""
+"[ ] DPR#635 The steps in the body are numbered and told from the user's "
+"view; a test case of a system requirement may be a manual test, told from"
+" the view of the person who runs it, e.g. a restore test by operations "
+"(D126)."
+msgstr ""
+"[ ] DPR#635 The steps in the body are numbered and told from the user's "
+"view; a test case of a system requirement may be a manual test, told from"
+" the view of the person who runs it, e.g. a restore test by operations "
+"(D126)."
+
+#: ../../source/appendix/checklists.md:187
+msgid ""
+"[ ] DPR#636 `expected_result` is concrete and observable, e.g. \"Leo sees"
+" one reservation\"."
+msgstr ""
+"[ ] DPR#636 `expected_result` is concrete and observable, e.g. \"Leo sees"
+" one reservation\"."
+
+#: ../../source/appendix/checklists.md:188
+msgid ""
+"[ ] DPR#637 A rule for many tests is a technical rule that the test case "
+"refers to, not a repeated text (D94)."
+msgstr ""
+"[ ] DPR#637 A rule for many tests is a technical rule that the test case "
+"refers to, not a repeated text (D94)."
+
+#: ../../source/appendix/checklists.md:189
+msgid "[ ] DPR#638 It is no unit test; unit tests live in the code."
+msgstr "[ ] DPR#638 It is no unit test; unit tests live in the code."
+
+#: ../../source/appendix/checklists.md:190
+msgid ""
+"[ ] DPR#639 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#639 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:191
+msgid "[ ] DPR#640 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#640 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:192
+msgid ""
+"[ ] DPR#641 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#641 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:194
+msgid "Actor"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:196
+msgid ""
+"Typ `actor`. Ein Actor ist eine Rolle einer Person oder eines anderen "
+"Systems, die mit dem Produkt handelt (D31). Ob er Primary Actor oder "
+"Supporting Actor ist, ist keine Eigenschaft des Actors; jeder Use Case "
+"sagt es mit `primary_actor` und `links.supporting_actor` (D125). Ein "
+"Element dieses Typs bekommt den Status „specified“ erst, wenn jeder Punkt"
+" im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI folgt "
+"dieser Liste, wenn sie schreibt, in der Plausibilitätsprüfung und für die"
+" Entscheidung über den Status; wer als Mensch prüft, nutzt dieselbe "
+"Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:200
+msgid "[ ] DPR#419 The title names a role, not a person."
+msgstr "[ ] DPR#419 The title names a role, not a person."
+
+#: ../../source/appendix/checklists.md:201
+msgid "[ ] DPR#420 The body says what the actor wants from the product."
+msgstr "[ ] DPR#420 The body says what the actor wants from the product."
+
+#: ../../source/appendix/checklists.md:202
+msgid ""
+"[ ] DPR#421 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#421 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:204
+msgid "External System"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:206
+msgid ""
+"Typ `external_system`. Ein External System ist ein System außerhalb des "
+"Produkts, mit dem das Produkt arbeitet (D31). Ein Element dieses Typs "
+"bekommt den Status „specified“ erst, wenn jeder Punkt im Abschnitt „Vor "
+"‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie"
+" schreibt, in der Plausibilitätsprüfung und für die Entscheidung über den"
+" Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:210
+msgid ""
+"[ ] DPR#522 The title names the system by its role, and the product does "
+"not build it."
+msgstr ""
+"[ ] DPR#522 The title names the system by its role, and the product does "
+"not build it."
+
+#: ../../source/appendix/checklists.md:211
+msgid ""
+"[ ] DPR#523 The body says what the product exchanges with it and who is "
+"responsible for it."
+msgstr ""
+"[ ] DPR#523 The body says what the product exchanges with it and who is "
+"responsible for it."
+
+#: ../../source/appendix/checklists.md:212
+msgid ""
+"[ ] DPR#524 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#524 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:214
+msgid "Realization"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:216
+msgid ""
+"Typ `realization`. Eine Realization ist die Sicht der Entwicklung auf "
+"einen Use Case (D53, arc42 Kapitel 6). Ein Element dieses Typs bekommt "
+"den Status „specified“ erst, wenn jeder Punkt im Abschnitt „Vor "
+"‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie"
+" schreibt, in der Plausibilitätsprüfung und für die Entscheidung über den"
+" Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:220
+msgid "[ ] DPR#570 It belongs to exactly one use case."
+msgstr "[ ] DPR#570 It belongs to exactly one use case."
+
+#: ../../source/appendix/checklists.md:221
+msgid ""
+"[ ] DPR#571 The body shows how the building blocks work together for the "
+"flows of the use case."
+msgstr ""
+"[ ] DPR#571 The body shows how the building blocks work together for the "
+"flows of the use case."
+
+#: ../../source/appendix/checklists.md:222
+msgid ""
+"[ ] DPR#572 It names the building blocks by inline reference and repeats "
+"no requirement."
+msgstr ""
+"[ ] DPR#572 It names the building blocks by inline reference and repeats "
+"no requirement."
+
+#: ../../source/appendix/checklists.md:223
+msgid ""
+"[ ] DPR#573 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#573 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:224
+msgid "[ ] DPR#574 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#574 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:225
+msgid ""
+"[ ] DPR#575 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#575 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:227
+msgid "Building Block"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:229
+msgid ""
+"Typ `building_block`. Ein Building Block ist ein Teil der Software (arc42"
+" Kapitel 5). Ein Element dieses Typs bekommt den Status „specified“ erst,"
+" wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102)."
+" Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:233
+msgid "[ ] DPR#464 The title names the part by its responsibility."
+msgstr "[ ] DPR#464 The title names the part by its responsibility."
+
+#: ../../source/appendix/checklists.md:234
+msgid ""
+"[ ] DPR#465 The body says what the block is responsible for and what it "
+"hides."
+msgstr ""
+"[ ] DPR#465 The body says what the block is responsible for and what it "
+"hides."
+
+#: ../../source/appendix/checklists.md:235
+msgid "[ ] DPR#466 `links.realizes` names the requirements it implements (D86)."
+msgstr "[ ] DPR#466 `links.realizes` names the requirements it implements (D86)."
+
+#: ../../source/appendix/checklists.md:236
+msgid ""
+"[ ] DPR#467 A block inside another block belongs to it with "
+"`links.belongs_to`."
+msgstr ""
+"[ ] DPR#467 A block inside another block belongs to it with "
+"`links.belongs_to`."
+
+#: ../../source/appendix/checklists.md:237
+msgid ""
+"[ ] DPR#468 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#468 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:238
+msgid "[ ] DPR#469 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#469 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:239
+msgid ""
+"[ ] DPR#470 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#470 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:241
+msgid "Technical Rule"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:243
+msgid ""
+"Typ `technical_rule`. Eine Technical Rule legt das Team für alle fest, "
+"die entwickeln, Mensch oder KI (D75, arc42 Kapitel 8). Ein Element dieses"
+" Typs bekommt den Status „specified“ erst, wenn jeder Punkt im Abschnitt "
+"„Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser Liste, "
+"wenn sie schreibt, in der Plausibilitätsprüfung und für die Entscheidung "
+"über den Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:247
+msgid ""
+"[ ] DPR#626 `topic` groups the rule, and `statement` says the rule in one"
+" sentence."
+msgstr ""
+"[ ] DPR#626 `topic` groups the rule, and `statement` says the rule in one"
+" sentence."
+
+#: ../../source/appendix/checklists.md:248
+msgid ""
+"[ ] DPR#627 The body holds a short reason; for an answer to a detail "
+"question also the question and the answer (D75)."
+msgstr ""
+"[ ] DPR#627 The body holds a short reason; for an answer to a detail "
+"question also the question and the answer (D75)."
+
+#: ../../source/appendix/checklists.md:249
+msgid ""
+"[ ] DPR#628 It is no constraint of the customer (that is a system "
+"requirement) and no significant decision with real alternatives (that is "
+"an architecture decision, D75)."
+msgstr ""
+"[ ] DPR#628 It is no constraint of the customer (that is a system "
+"requirement) and no significant decision with real alternatives (that is "
+"an architecture decision, D75)."
+
+#: ../../source/appendix/checklists.md:250
+msgid ""
+"[ ] DPR#629 A rule that results from an architecture decision names it "
+"with `links.follows_from` (D124)."
+msgstr ""
+"[ ] DPR#629 A rule that results from an architecture decision names it "
+"with `links.follows_from` (D124)."
+
+#: ../../source/appendix/checklists.md:251
+msgid ""
+"[ ] DPR#630 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#630 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:252
+msgid "[ ] DPR#631 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#631 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:253
+msgid ""
+"[ ] DPR#632 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#632 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:255
+msgid "Architecture Decision"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:257
+msgid ""
+"Typ `architecture_decision`. Eine Architecture Decision folgt MADR (D52, "
+"arc42 Kapitel 9). Ein Element dieses Typs bekommt den Status „specified“ "
+"erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, "
+"D102). Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:261
+msgid ""
+"[ ] DPR#436 The decision is technical; a business decision is a business "
+"rule or a requirement (D52)."
+msgstr ""
+"[ ] DPR#436 The decision is technical; a business decision is a business "
+"rule or a requirement (D52)."
+
+#: ../../source/appendix/checklists.md:262
+msgid ""
+"[ ] DPR#437 The body has the sections Context, Decision Drivers, Options,"
+" Decision (with reasons) and Consequences (good and bad)."
+msgstr ""
+"[ ] DPR#437 The body has the sections Context, Decision Drivers, Options,"
+" Decision (with reasons) and Consequences (good and bad)."
+
+#: ../../source/appendix/checklists.md:263
+msgid "[ ] DPR#438 There were real alternatives, and the options name them."
+msgstr "[ ] DPR#438 There were real alternatives, and the options name them."
+
+#: ../../source/appendix/checklists.md:264
+msgid ""
+"[ ] DPR#439 `links.addresses` names the requirements, system requirements"
+" and business rules of the section Decision Drivers (D124)."
+msgstr ""
+"[ ] DPR#439 `links.addresses` names the requirements, system requirements"
+" and business rules of the section Decision Drivers (D124)."
+
+#: ../../source/appendix/checklists.md:265
+msgid ""
+"[ ] DPR#440 A decision that replaces an older one links to it with "
+"`links.supersedes`; nothing is deleted."
+msgstr ""
+"[ ] DPR#440 A decision that replaces an older one links to it with "
+"`links.supersedes`; nothing is deleted."
+
+#: ../../source/appendix/checklists.md:266
+msgid ""
+"[ ] DPR#441 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#441 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:267
+msgid "[ ] DPR#442 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#442 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:268
+msgid ""
+"[ ] DPR#443 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#443 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:270
+msgid "Concern"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:272
+msgid ""
+"Typ `concern`. Ein Concern ist etwas, das zu klären oder zu behandeln "
+"ist: ein Open Point, ein Risk oder ein Change Request (D45, D57, D103). "
+"Ein Element dieses Typs bekommt den Status „specified“ erst, wenn jeder "
+"Punkt im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI "
+"folgt dieser Liste, wenn sie schreibt, in der Plausibilitätsprüfung und "
+"für die Entscheidung über den Status; wer als Mensch prüft, nutzt "
+"dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:276
+msgid ""
+"[ ] DPR#491 `kind` fits: `risk` while it is unclear whether it happens, "
+"`open_point` as soon as someone must decide, `change_request` for a "
+"proposal by someone without responsibility (D103, D57)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:277
+msgid "[ ] DPR#492 The body states the question or the risk in a few sentences."
+msgstr "[ ] DPR#492 The body states the question or the risk in a few sentences."
+
+#: ../../source/appendix/checklists.md:278
+msgid ""
+"[ ] DPR#493 An open point offers options A, B, C …, with the "
+"recommendation first and its reason."
+msgstr ""
+"[ ] DPR#493 An open point offers options A, B, C …, with the "
+"recommendation first and its reason."
+
+#: ../../source/appendix/checklists.md:279
+msgid "[ ] DPR#494 A provisional assumption says what holds until the answer."
+msgstr "[ ] DPR#494 A provisional assumption says what holds until the answer."
+
+#: ../../source/appendix/checklists.md:280
+msgid ""
+"[ ] DPR#495 `links.affects` names the element it is about, and "
+"`links.blocks` the elements that wait for it."
+msgstr ""
+"[ ] DPR#495 `links.affects` names the element it is about, and "
+"`links.blocks` the elements that wait for it."
+
+#: ../../source/appendix/checklists.md:281
+msgid ""
+"[ ] DPR#496 `priority` and `category` are set; an operational obstacle is"
+" no concern (D103)."
+msgstr ""
+"[ ] DPR#496 `priority` and `category` are set; an operational obstacle is"
+" no concern (D103)."
+
+#: ../../source/appendix/checklists.md:282
+msgid ""
+"[ ] DPR#497 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#497 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:283
+msgid "[ ] DPR#498 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#498 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:284
+msgid ""
+"[ ] DPR#499 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#499 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:286
+msgid "AI Rule"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:288
+msgid ""
+"Typ `ai_rule`. Eine AI Rule ist eine Regel für die Arbeit am Buch, der "
+"vor allem die KI folgt (D45, D64). Ein Element dieses Typs bekommt den "
+"Status „specified“ erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ "
+"erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie schreibt, in"
+" der Plausibilitätsprüfung und für die Entscheidung über den Status; wer "
+"als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:292
+msgid ""
+"[ ] DPR#422 `statement` says the rule in one sentence that an AI can "
+"follow without guessing."
+msgstr ""
+"[ ] DPR#422 `statement` says the rule in one sentence that an AI can "
+"follow without guessing."
+
+#: ../../source/appendix/checklists.md:293
+msgid ""
+"[ ] DPR#423 It holds for the work with the book, not for the product; a "
+"rule for the product is a requirement or a technical rule."
+msgstr ""
+"[ ] DPR#423 It holds for the work with the book, not for the product; a "
+"rule for the product is a requirement or a technical rule."
+
+#: ../../source/appendix/checklists.md:294
+msgid "[ ] DPR#424 The body gives the reason and, where it helps, an example."
+msgstr "[ ] DPR#424 The body gives the reason and, where it helps, an example."
+
+#: ../../source/appendix/checklists.md:295
+msgid ""
+"[ ] DPR#425 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#425 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:296
+msgid "[ ] DPR#426 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#426 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:297
+msgid ""
+"[ ] DPR#427 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#427 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:299
+msgid "Slice"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:301
+msgid ""
+"Typ `slice`. Ein Slice ist ein Arbeitspaket aus ganzen Flows, mit seiner "
+"Größe und seinem Rang (Use-Case 3.0, D116). Er ist ein Arbeitsergebnis "
+"des Projektmanagements, kein Requirement. Ein Element dieses Typs bekommt"
+" den Status „specified“ erst, wenn jeder Punkt im Abschnitt „Vor "
+"‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie"
+" schreibt, in der Plausibilitätsprüfung und für die Entscheidung über den"
+" Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:305
+msgid "[ ] DPR#588 `links.covers` names at least one flow and only flows."
+msgstr "[ ] DPR#588 `links.covers` names at least one flow and only flows."
+
+#: ../../source/appendix/checklists.md:306
+msgid ""
+"[ ] DPR#589 It normally covers whole flows; a flow shared with other "
+"slices is named in `parts` of each of them (D116)."
+msgstr ""
+"[ ] DPR#589 It normally covers whole flows; a flow shared with other "
+"slices is named in `parts` of each of them (D116)."
+
+#: ../../source/appendix/checklists.md:307
+msgid ""
+"[ ] DPR#590 `size_days` is estimated in developer person-days with AI "
+"assistance and is not above `slices.max_days`; above "
+"`slices.warning_days` the reply proposes a split."
+msgstr ""
+"[ ] DPR#590 `size_days` is estimated in developer person-days with AI "
+"assistance and is not above `slices.max_days`; above "
+"`slices.warning_days` the reply proposes a split."
+
+#: ../../source/appendix/checklists.md:308
+msgid ""
+"[ ] DPR#591 `rank` is set while `ticket` is empty, and no other slice "
+"without ticket has the same rank."
+msgstr ""
+"[ ] DPR#591 `rank` is set while `ticket` is empty, and no other slice "
+"without ticket has the same rank."
+
+#: ../../source/appendix/checklists.md:309
+msgid ""
+"[ ] DPR#592 The covered flows have test cases; they are the acceptance "
+"criteria and are not stored."
+msgstr ""
+"[ ] DPR#592 The covered flows have test cases; they are the acceptance "
+"criteria and are not stored."
+
+#: ../../source/appendix/checklists.md:310
+msgid ""
+"[ ] DPR#593 The body summarises the scope and names no sprint, assignee "
+"or ticket status (D103, D116)."
+msgstr ""
+"[ ] DPR#593 The body summarises the scope and names no sprint, assignee "
+"or ticket status (D103, D116)."
+
+#: ../../source/appendix/checklists.md:311
+msgid ""
+"[ ] DPR#594 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#594 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:312
+msgid "[ ] DPR#595 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#595 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:313
+msgid ""
+"[ ] DPR#596 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#596 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:315
+msgid "Zustände des Use-Case-3.0-Buchs"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:317
+msgid ""
+"Die Zustände sind kein Feld (D102). Die Punkte folgen den Zuständen des "
+"Use-Case-Slice im Use-Case-3.0-Buch."
+msgstr ""
+"The statuses are not a field (D102). The dots follow the statuses of the "
+"use-case slice in the Use-Case 3.0 book."
+
+#: ../../source/appendix/checklists.md:319
+msgid "Scoped"
+msgstr "Scoped"
+
+#: ../../source/appendix/checklists.md:321
+msgid ""
+"[ ] DPR#597 The flows it covers are chosen, and their test cases are "
+"known."
+msgstr ""
+"[ ] DPR#597 The flows it covers are chosen, and their test cases are "
+"known."
+
+#: ../../source/appendix/checklists.md:323
+msgid "Prepared"
+msgstr "Prepared"
+
+#: ../../source/appendix/checklists.md:325
+msgid ""
+"[ ] DPR#598 The size is estimated, and the slice is small enough to be "
+"built in one go."
+msgstr ""
+"[ ] DPR#598 The size is estimated, and the slice is small enough to be "
+"built in one go."
+
+#: ../../source/appendix/checklists.md:327
+msgid "Analyzed"
+msgstr "Analyzed"
+
+#: ../../source/appendix/checklists.md:329
+msgid "[ ] DPR#599 The realization shows which building blocks change."
+msgstr "[ ] DPR#599 The realization shows which building blocks change."
+
+#: ../../source/appendix/checklists.md:331
+msgid "Implemented"
+msgstr "Implemented"
+
+#: ../../source/appendix/checklists.md:333
+msgid "[ ] DPR#600 The software of the slice is built and integrated."
+msgstr "[ ] DPR#600 The software of the slice is built and integrated."
+
+#: ../../source/appendix/checklists.md:335
+msgid "Verified"
+msgstr "Verified"
+
+#: ../../source/appendix/checklists.md:337
+msgid "[ ] DPR#601 The test cases of the covered flows pass."
+msgstr "[ ] DPR#601 The test cases of the covered flows pass."
+
+#: ../../source/appendix/checklists.md:339
+msgid "Person"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:341
+msgid ""
+"Typ `person`. Eine Person ist ein konkreter Mensch mit einer Funktion in "
+"seiner Organisation und Rollen im Projekt, z. B. Stakeholder oder "
+"Projektmitglied (D156). Ein Element dieses Typs bekommt den Status "
+"„specified“ erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt"
+" ist (D81, D102). Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:345
+msgid ""
+"[ ] DPR#555 The title is the name of one real person, not a role and not "
+"a group."
+msgstr ""
+"[ ] DPR#555 The title is the name of one real person, not a role and not "
+"a group."
+
+#: ../../source/appendix/checklists.md:346
+msgid ""
+"[ ] DPR#556 `function` names the function in the person's own "
+"organisation, e.g. \"Head of the reading room\"."
+msgstr ""
+"[ ] DPR#556 `function` names the function in the person's own "
+"organisation, e.g. \"Head of the reading room\"."
+
+#: ../../source/appendix/checklists.md:347
+msgid ""
+"[ ] DPR#557 `roles` lists the roles in the project, e.g. `stakeholder` or"
+" `project_member`; a role is no type, and a change of role keeps the "
+"number (D156)."
+msgstr ""
+"[ ] DPR#557 `roles` lists the roles in the project, e.g. `stakeholder` or"
+" `project_member`; a role is no type, and a change of role keeps the "
+"number (D156)."
+
+#: ../../source/appendix/checklists.md:348
+msgid ""
+"[ ] DPR#558 The person belongs to its person groups (`links.member_of`), "
+"unless it is only a member of the project team."
+msgstr ""
+"[ ] DPR#558 The person belongs to its person groups (`links.member_of`), "
+"unless it is only a member of the project team."
+
+#: ../../source/appendix/checklists.md:349
+msgid ""
+"[ ] DPR#559 A known mail address stands in `email`, a known phone number "
+"in `phone` (one each, e.g. \"+49 30 1234567\"), so the book links them "
+"(D156). Who may do what stays in `people-and-roles.md` (D51)."
+msgstr ""
+"[ ] DPR#559 A known mail address stands in `email`, a known phone number "
+"in `phone` (one each, e.g. \"+49 30 1234567\"), so the book links them "
+"(D156). Who may do what stays in `people-and-roles.md` (D51)."
+
+#: ../../source/appendix/checklists.md:350
+msgid ""
+"[ ] DPR#560 The body says only what the person contributes to the project"
+" or expects from it, in their business role."
+msgstr ""
+"[ ] DPR#560 The body says only what the person contributes to the project"
+" or expects from it, in their business role."
+
+#: ../../source/appendix/checklists.md:351
+msgid ""
+"[ ] DPR#561 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#561 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:353
+msgid "Person Group"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:355
+msgid ""
+"Typ `person_group`. Eine Person Group ist eine Gruppe von Bedarfsträgern,"
+" gebildet nach dem Angebot, oder eine weitere für die Kommunikation "
+"relevante Personengruppe (D155, Hartleben 2.8, 3.2.2). Sie hat kein "
+"gemeinsames Kernmotiv und ist nie eine Zielgruppe. Ein Element dieses "
+"Typs bekommt den Status „specified“ erst, wenn jeder Punkt im Abschnitt "
+"„Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser Liste, "
+"wenn sie schreibt, in der Plausibilitätsprüfung und für die Entscheidung "
+"über den Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:359
+msgid ""
+"[ ] DPR#562 The title names the group by the offer: by use, customer "
+"relation, kind of need or branch, never by a motive (DPR#238)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:360
+msgid ""
+"[ ] DPR#563 `kind` is `direct_need_owner` (uses the offer for an own "
+"need), `indirect_need_owner` (takes part on the way of the offer without "
+"using it) or `other_relevant` (no need owner, but relevant for the "
+"communication)."
+msgstr ""
+"[ ] DPR#563 `kind` is `direct_need_owner` (uses the offer for an own "
+"need), `indirect_need_owner` (takes part on the way of the offer without "
+"using it) or `other_relevant` (no need owner, but relevant for the "
+"communication)."
+
+#: ../../source/appendix/checklists.md:361
+msgid ""
+"[ ] DPR#564 A group of need owners names its needs (`links.has_need`); a "
+"further relevant group names none."
+msgstr ""
+"[ ] DPR#564 A group of need owners names its needs (`links.has_need`); a "
+"further relevant group names none."
+
+#: ../../source/appendix/checklists.md:362
+msgid ""
+"[ ] DPR#565 The group names its motives from the motive analysis "
+"(`links.has_motive`), or an open concern asks for the motive analysis."
+msgstr ""
+"[ ] DPR#565 The group names its motives from the motive analysis "
+"(`links.has_motive`), or an open concern asks for the motive analysis."
+
+#: ../../source/appendix/checklists.md:363
+msgid ""
+"[ ] DPR#566 `purchase_role` is set where the group holds a role in a "
+"buying center (DPR#245)."
+msgstr ""
+"[ ] DPR#566 `purchase_role` is set where the group holds a role in a "
+"buying center (DPR#245)."
+
+#: ../../source/appendix/checklists.md:364
+msgid ""
+"[ ] DPR#567 `priority` says whether the group is addressed first, later "
+"or not at all."
+msgstr ""
+"[ ] DPR#567 `priority` says whether the group is addressed first, later "
+"or not at all."
+
+#: ../../source/appendix/checklists.md:365
+msgid ""
+"[ ] DPR#568 The body describes the people related to the offer, not only "
+"by demographic features (DPR#242)."
+msgstr ""
+"[ ] DPR#568 The body describes the people related to the offer, not only "
+"by demographic features (DPR#242)."
+
+#: ../../source/appendix/checklists.md:366
+msgid ""
+"[ ] DPR#569 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#569 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:368
+msgid "Need"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:370
+msgid ""
+"Typ `need`. Ein Need ist ein Bedarf: die allgemeine Lösungsebene, die "
+"Bedarfsträger brauchen, noch vor jedem Produkt, z. B. „eine Leseliste für"
+" das Semester“ (D155, Hartleben 3.2.4). Er entspricht einer Stakeholder-"
+"Anforderung nach ISO/IEC/IEEE 29148. Ein Element dieses Typs bekommt den "
+"Status „specified“ erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ "
+"erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie schreibt, in"
+" der Plausibilitätsprüfung und für die Entscheidung über den Status; wer "
+"als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:374
+msgid ""
+"[ ] DPR#549 The title names a general solution without a product or brand"
+" name; no want (the felt problem) and no demand (the wish for a concrete "
+"offer)."
+msgstr ""
+"[ ] DPR#549 The title names a general solution without a product or brand"
+" name; no want (the felt problem) and no demand (the wish for a concrete "
+"offer)."
+
+#: ../../source/appendix/checklists.md:375
+msgid ""
+"[ ] DPR#550 The body names the want behind it: the problem the need "
+"owners feel."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:376
+msgid ""
+"[ ] DPR#551 `need_kind` is set where it is known (one of the nine kinds "
+"of need, Hartleben Checkliste 4)."
+msgstr ""
+"[ ] DPR#551 `need_kind` is set where it is known (one of the nine kinds "
+"of need, Hartleben Checkliste 4)."
+
+#: ../../source/appendix/checklists.md:377
+msgid ""
+"[ ] DPR#552 At least one person group of need owners has it "
+"(`links.has_need` of the group)."
+msgstr ""
+"[ ] DPR#552 At least one person group of need owners has it "
+"(`links.has_need` of the group)."
+
+#: ../../source/appendix/checklists.md:378
+msgid ""
+"[ ] DPR#553 The use cases or flows that fulfil it link to it "
+"(`links.fulfils`), or the need is still an `idea`."
+msgstr ""
+"[ ] DPR#553 The use cases or flows that fulfil it link to it "
+"(`links.fulfils`), or the need is still an `idea`."
+
+#: ../../source/appendix/checklists.md:379
+msgid ""
+"[ ] DPR#554 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#554 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:381
+msgid "Motive"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:383
+msgid ""
+"Typ `motive`. Ein Motive ist ein Motiv: der Beweggrund hinter einem "
+"Verhalten, formuliert als konkretes Streben einer Person (D155, Hartleben"
+" 3.2.3). Merkmale und Nutzen sind keine Motive. Ein Element dieses Typs "
+"bekommt den Status „specified“ erst, wenn jeder Punkt im Abschnitt „Vor "
+"‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie"
+" schreibt, in der Plausibilitätsprüfung und für die Entscheidung über den"
+" Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:387
+msgid ""
+"[ ] DPR#544 The title is a striving from the view of the person, e.g. "
+"\"wants to pass exams without buying books\"."
+msgstr ""
+"[ ] DPR#544 The title is a striving from the view of the person, e.g. "
+"\"wants to pass exams without buying books\"."
+
+#: ../../source/appendix/checklists.md:388
+msgid ""
+"[ ] DPR#545 It is no feature of the offer (what it is or can do) and no "
+"customer benefit (what a feature does for the customer) (DPR#266)."
+msgstr ""
+"[ ] DPR#545 It is no feature of the offer (what it is or can do) and no "
+"customer benefit (what a feature does for the customer) (DPR#266)."
+
+#: ../../source/appendix/checklists.md:389
+msgid ""
+"[ ] DPR#546 It is concrete: no bundle word such as \"safety\" or "
+"\"convenience\" (DPR#267)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:390
+msgid ""
+"[ ] DPR#547 It comes from the motive analysis: at least one person group "
+"has it (`links.has_motive` of the group), or the body names the source of"
+" the assumption."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:391
+msgid ""
+"[ ] DPR#548 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#548 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:393
+msgid "Target Group"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:395
+msgid ""
+"Typ `target_group`. Eine Target Group ist eine Zielgruppe: alle Personen "
+"mit demselben Kernmotiv, egal aus welcher Personengruppe (D155, Hartleben"
+" 3.2.7). Ihre psychologische Positionierung ist ein Feld, kein Element "
+"(Hartleben 3.4). Ein Element dieses Typs bekommt den Status „specified“ "
+"erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, "
+"D102). Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:399
+msgid ""
+"[ ] DPR#618 It names exactly one core motive (`links.core_motive`) and "
+"its secondary motives, if any, in the order of their rank "
+"(`links.secondary_motive`)."
+msgstr ""
+"[ ] DPR#618 It names exactly one core motive (`links.core_motive`) and "
+"its secondary motives, if any, in the order of their rank "
+"(`links.secondary_motive`)."
+
+#: ../../source/appendix/checklists.md:400
+msgid ""
+"[ ] DPR#619 The title expresses the core motive, e.g. \"The exam "
+"savers\"; no first name, no figure, no demographic label (DPR#281)."
+msgstr ""
+"[ ] DPR#619 The title expresses the core motive, e.g. \"The exam "
+"savers\"; no first name, no figure, no demographic label (DPR#281)."
+
+#: ../../source/appendix/checklists.md:401
+msgid ""
+"[ ] DPR#620 `positioning` is direct speech of the target person, names "
+"motives and no market criteria, and does not contradict the sales "
+"positioning (DPR#324)."
+msgstr ""
+"[ ] DPR#620 `positioning` is direct speech of the target person, names "
+"motives and no market criteria, and does not contradict the sales "
+"positioning (DPR#324)."
+
+#: ../../source/appendix/checklists.md:402
+msgid "[ ] DPR#621 `positioning_strategy` names one of the six basic strategies."
+msgstr "[ ] DPR#621 `positioning_strategy` names one of the six basic strategies."
+
+#: ../../source/appendix/checklists.md:403
+msgid ""
+"[ ] DPR#622 `priority` says whether it is addressed first, later or not "
+"at all; `purchase_phase` says in which phase of the buying process it is "
+"addressed."
+msgstr ""
+"[ ] DPR#622 `priority` says whether it is addressed first, later or not "
+"at all; `purchase_phase` says in which phase of the buying process it is "
+"addressed."
+
+#: ../../source/appendix/checklists.md:404
+msgid ""
+"[ ] DPR#623 The body describes the people briefly and vividly and states "
+"the core motive once more (DPR#287)."
+msgstr ""
+"[ ] DPR#623 The body describes the people briefly and vividly and states "
+"the core motive once more (DPR#287)."
+
+#: ../../source/appendix/checklists.md:405
+msgid "[ ] DPR#624 `links.drawn_from` is only a hint where its people come from."
+msgstr "[ ] DPR#624 `links.drawn_from` is only a hint where its people come from."
+
+#: ../../source/appendix/checklists.md:406
+msgid ""
+"[ ] DPR#625 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#625 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:408
+msgid "Sales Positioning"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:410
+msgid ""
+"Typ `sales_positioning`. Eine Sales Positioning ist eine "
+"Verkaufspositionierung: sie ordnet das Angebot im Markt nach Kriterien "
+"der Segmentierung ein, z. B. Preis, Branche oder Einsatzgebiet (D227, "
+"Hartleben 2.4.2, 3.4). Es gibt eine je Angebot, dieselbe für jede "
+"Zielgruppe; die psychologische Positionierung bleibt ein Feld jeder "
+"Zielgruppe. Ein Element dieses Typs bekommt den Status „specified“ erst, "
+"wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102). "
+"Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:414
+msgid ""
+"[ ] DPR#1296 The title states the place of the offer in the market in one"
+" short sentence, e.g. \"The free lending library of the city for students"
+" and families\"; no direct speech of a target person (DPR#324)."
+msgstr ""
+"[ ] DPR#1296 The title states the place of the offer in the market in one"
+" short sentence, e.g. \"The free lending library of the city for students"
+" and families\"; no direct speech of a target person (DPR#324)."
+
+#: ../../source/appendix/checklists.md:415
+msgid ""
+"[ ] DPR#1297 It is the only sales positioning of its offer; a second "
+"element for the same offer is a duplicate (DPR#1295)."
+msgstr ""
+"[ ] DPR#1297 It is the only sales positioning of its offer; a second "
+"element for the same offer is a duplicate (DPR#1295)."
+
+#: ../../source/appendix/checklists.md:416
+msgid ""
+"[ ] DPR#1298 The body names the market segments and the criteria of "
+"segmentation that place the offer, e.g. price, branch or field of use, "
+"and the competitors it is set against (DPR#191, DPR#192)."
+msgstr ""
+"[ ] DPR#1298 The body names the market segments and the criteria of "
+"segmentation that place the offer, e.g. price, branch or field of use, "
+"and the competitors it is set against (DPR#191, DPR#192)."
+
+#: ../../source/appendix/checklists.md:417
+msgid ""
+"[ ] DPR#1299 `basis` says whether the offer starts as me-too or with a "
+"difference in benefit, as soon as the competition is known (DPR#318)."
+msgstr ""
+"[ ] DPR#1299 `basis` says whether the offer starts as me-too or with a "
+"difference in benefit, as soon as the competition is known (DPR#318)."
+
+#: ../../source/appendix/checklists.md:418
+msgid ""
+"[ ] DPR#1300 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#1300 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:420
+msgid "Communication Goal"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:422
+msgid ""
+"Typ `communication_goal`. Ein Communication Goal ist ein "
+"Kommunikationsziel: eine messbare Einstellungsveränderung bei genau einer"
+" Zielgruppe (D155, Hartleben 3.3). Ins Buch kommen nur Zielwerte, nie "
+"Ist-Zahlen. Ein Element dieses Typs bekommt den Status „specified“ erst, "
+"wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102). "
+"Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:426
+msgid "[ ] DPR#484 It aims at exactly one target group (`links.aims_at`)."
+msgstr "[ ] DPR#484 It aims at exactly one target group (`links.aims_at`)."
+
+#: ../../source/appendix/checklists.md:427
+msgid ""
+"[ ] DPR#485 It names the effect, not only the task: `task`, `component` "
+"and `change` are set (DPR#301)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:428
+msgid ""
+"[ ] DPR#486 `measure`, `start_value`, `target_value` and `due` are set: "
+"what is measured, the value when the goal is set, the value to reach and "
+"the date (DPR#302)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:429
+msgid "[ ] DPR#487 It is no marketing goal such as \"500 new members\" (DPR#310)."
+msgstr "[ ] DPR#487 It is no marketing goal such as \"500 new members\" (DPR#310)."
+
+#: ../../source/appendix/checklists.md:430
+msgid ""
+"[ ] DPR#488 No budget and no actual figures in header or body (principles"
+" 6 and 7 of the communication strategy)."
+msgstr ""
+"[ ] DPR#488 No budget and no actual figures in header or body (principles"
+" 6 and 7 of the communication strategy)."
+
+#: ../../source/appendix/checklists.md:431
+msgid ""
+"[ ] DPR#489 A sub-goal belongs to its goal of the same type "
+"(`links.belongs_to`)."
+msgstr ""
+"[ ] DPR#489 A sub-goal belongs to its goal of the same type "
+"(`links.belongs_to`)."
+
+#: ../../source/appendix/checklists.md:432
+msgid ""
+"[ ] DPR#490 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#490 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:434
+msgid "Key Message"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:436
+msgid ""
+"Typ `key_message`. Eine Key Message ist eine Kernbotschaft: das zentrale "
+"Versprechen an eine Zielgruppe in höchstens zwei bis drei kurzen Sätzen, "
+"mit zwei bis drei Argumenten (D155, Hartleben 4.1.2, 4.1.3). Ein Element "
+"dieses Typs bekommt den Status „specified“ erst, wenn jeder Punkt im "
+"Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser "
+"Liste, wenn sie schreibt, in der Plausibilitätsprüfung und für die "
+"Entscheidung über den Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:440
+msgid ""
+"[ ] DPR#530 `statement` holds at most three short sentences and one "
+"central statement (`communication-strategy/copy-strategy`)."
+msgstr ""
+"[ ] DPR#530 `statement` holds at most three short sentences and one "
+"central statement (`communication-strategy/copy-strategy`)."
+
+#: ../../source/appendix/checklists.md:441
+msgid ""
+"[ ] DPR#531 It promises a benefit with a reason why; it is no \"we about "
+"us\"."
+msgstr ""
+"[ ] DPR#531 It promises a benefit with a reason why; it is no \"we about "
+"us\"."
+
+#: ../../source/appendix/checklists.md:442
+msgid ""
+"[ ] DPR#532 `arguments` holds at least two arguments, rational or "
+"emotional."
+msgstr ""
+"[ ] DPR#532 `arguments` holds at least two arguments, rational or "
+"emotional."
+
+#: ../../source/appendix/checklists.md:443
+msgid ""
+"[ ] DPR#533 It pursues a communication goal (`links.pursues`), and "
+"through goal and target group it embodies the positioning of that target "
+"group."
+msgstr ""
+"[ ] DPR#533 It pursues a communication goal (`links.pursues`), and "
+"through goal and target group it embodies the positioning of that target "
+"group."
+
+#: ../../source/appendix/checklists.md:444
+msgid ""
+"[ ] DPR#534 `purchase_phase` is set where the message is meant for one "
+"phase of the buying process."
+msgstr ""
+"[ ] DPR#534 `purchase_phase` is set where the message is meant for one "
+"phase of the buying process."
+
+#: ../../source/appendix/checklists.md:445
+msgid ""
+"[ ] DPR#535 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#535 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:447
+msgid "Communication Action"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:449
+msgid ""
+"Typ `communication_action`. Eine Communication Action ist eine geplante "
+"Maßnahme im Kommunikations-Mix: Kommunikationsinstrument, "
+"Kommunikationsmittel und Kommunikationsträger (D155, Hartleben 4.2). Sie "
+"enthält nie ein Budget und keine laufende Kampagne. Ein Element dieses "
+"Typs bekommt den Status „specified“ erst, wenn jeder Punkt im Abschnitt "
+"„Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser Liste, "
+"wenn sie schreibt, in der Plausibilitätsprüfung und für die Entscheidung "
+"über den Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:453
+msgid ""
+"[ ] DPR#478 It carries a key message (`links.carries`), or it belongs to "
+"an action that does (`links.belongs_to`); otherwise it is a single action"
+" without a strategy."
+msgstr ""
+"[ ] DPR#478 It carries a key message (`links.carries`), or it belongs to "
+"an action that does (`links.belongs_to`); otherwise it is a single action"
+" without a strategy."
+
+#: ../../source/appendix/checklists.md:454
+msgid "[ ] DPR#479 `instrument`, `means` and `media` are set."
+msgstr "[ ] DPR#479 `instrument`, `means` and `media` are set."
+
+#: ../../source/appendix/checklists.md:455
+msgid ""
+"[ ] DPR#480 `purchase_phase` names the phase of the buying process it is "
+"meant for."
+msgstr ""
+"[ ] DPR#480 `purchase_phase` names the phase of the buying process it is "
+"meant for."
+
+#: ../../source/appendix/checklists.md:456
+msgid ""
+"[ ] DPR#481 It observes the brand rules that apply to it "
+"(`links.observes`)."
+msgstr ""
+"[ ] DPR#481 It observes the brand rules that apply to it "
+"(`links.observes`)."
+
+#: ../../source/appendix/checklists.md:457
+msgid ""
+"[ ] DPR#482 No budget, no actual figures and no state of a running "
+"campaign in header or body (principles 6 and 7 of the communication "
+"strategy)."
+msgstr ""
+"[ ] DPR#482 No budget, no actual figures and no state of a running "
+"campaign in header or body (principles 6 and 7 of the communication "
+"strategy)."
+
+#: ../../source/appendix/checklists.md:458
+msgid ""
+"[ ] DPR#483 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#483 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:460
+msgid "Brand Rule"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:462
+msgid ""
+"Typ `brand_rule`. Eine Brand Rule ist eine Markenregel aus dem Corporate "
+"Design oder der Corporate Identity, die die Kommunikation beachtet, z. B."
+" Farben, Schriften oder die Schutzzone des Logos (D155, Hartleben 3.1.3)."
+" Ein Element dieses Typs bekommt den Status „specified“ erst, wenn jeder "
+"Punkt im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI "
+"folgt dieser Liste, wenn sie schreibt, in der Plausibilitätsprüfung und "
+"für die Entscheidung über den Status; wer als Mensch prüft, nutzt "
+"dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:466
+msgid ""
+"[ ] DPR#460 `statement` says one rule that can be checked, e.g. \"The "
+"logo keeps a free zone of half its height on every side.\""
+msgstr ""
+"[ ] DPR#460 `statement` says one rule that can be checked, e.g. \"The "
+"logo keeps a free zone of half its height on every side.\""
+
+#: ../../source/appendix/checklists.md:467
+msgid ""
+"[ ] DPR#461 It comes from the brand of the client, not from taste; the "
+"source names the corporate design or the decision."
+msgstr ""
+"[ ] DPR#461 It comes from the brand of the client, not from taste; the "
+"source names the corporate design or the decision."
+
+#: ../../source/appendix/checklists.md:468
+msgid "[ ] DPR#462 The body gives the reason or the exact values, if any."
+msgstr "[ ] DPR#462 The body gives the reason or the exact values, if any."
+
+#: ../../source/appendix/checklists.md:469
+msgid ""
+"[ ] DPR#463 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#463 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:471
+msgid "Exploration"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:473
+msgid ""
+"Typ `exploration`. Eine Exploration probiert etwas aus, ohne das Konzept "
+"in Zweige aufzuteilen (D91). Ein Element dieses Typs bekommt den Status "
+"„specified“ erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt"
+" ist (D81, D102). Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:477
+msgid ""
+"[ ] DPR#515 `hypothesis` states what one expects to see, e.g. \"Members "
+"like to reserve with a voice message\"."
+msgstr ""
+"[ ] DPR#515 `hypothesis` states what one expects to see, e.g. \"Members "
+"like to reserve with a voice message\"."
+
+#: ../../source/appendix/checklists.md:478
+msgid ""
+"[ ] DPR#516 `success_criterion` is measurable and says when the "
+"hypothesis holds."
+msgstr ""
+"[ ] DPR#516 `success_criterion` is measurable and says when the "
+"hypothesis holds."
+
+#: ../../source/appendix/checklists.md:479
+msgid ""
+"[ ] DPR#517 The elements of the exploration carry its name in "
+"`effectivity`."
+msgstr ""
+"[ ] DPR#517 The elements of the exploration carry its name in "
+"`effectivity`."
+
+#: ../../source/appendix/checklists.md:480
+msgid ""
+"[ ] DPR#518 When it is adopted, `adopted_into` names the version; when it"
+" is rejected, its elements get the status `rejected` and nothing is "
+"deleted."
+msgstr ""
+"[ ] DPR#518 When it is adopted, `adopted_into` names the version; when it"
+" is rejected, its elements get the status `rejected` and nothing is "
+"deleted."
+
+#: ../../source/appendix/checklists.md:481
+msgid ""
+"[ ] DPR#519 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#519 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:482
+msgid "[ ] DPR#520 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#520 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:483
+msgid ""
+"[ ] DPR#521 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#521 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+
+#: ../../source/appendix/checklists.md:485
+msgid "Goal"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:487
+msgid ""
+"Typ `goal`. A goal is an objective of the project (`project_goal`), the "
+"Product Goal of Scrum (`product_goal`) or a goal of the organisation that"
+" the project serves (`business_goal`) (D206). It is no requirement. Ein "
+"Element dieses Typs bekommt den Status „specified“ erst, wenn jeder Punkt"
+" im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI folgt "
+"dieser Liste, wenn sie schreibt, in der Plausibilitätsprüfung und für die"
+" Entscheidung über den Status; wer als Mensch prüft, nutzt dieselbe "
+"Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:491
+msgid ""
+"[ ] DPR#1243 The goal is one objective, e.g. a date, a cost or a scope "
+"for a project goal, a long-term objective of the product for the Product "
+"Goal, an aim of the organisation for a business goal; a wish of one "
+"stakeholder is a need (D206)."
+msgstr ""
+"[ ] DPR#1243 The goal is one objective, e.g. a date, a cost or a scope "
+"for a project goal, a long-term objective of the product for the Product "
+"Goal, an aim of the organisation for a business goal; a wish of one "
+"stakeholder is a need (D206)."
+
+#: ../../source/appendix/checklists.md:492
+msgid ""
+"[ ] DPR#1244 `kind` fits the objective: `project_goal` for the project, "
+"`product_goal` for the product, `business_goal` for the organisation that"
+" the project serves (D206)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:493
+msgid ""
+"[ ] DPR#1245 At most one goal of kind `product_goal` is active; an "
+"earlier Product Goal has an `outcome` (Scrum Guide 2020, Product Backlog;"
+" D206)."
+msgstr ""
+"[ ] DPR#1245 At most one goal of kind `product_goal` is active; an "
+"earlier Product Goal has an `outcome` (Scrum Guide 2020, Product Backlog;"
+" D206)."
+
+#: ../../source/appendix/checklists.md:494
+msgid ""
+"[ ] DPR#1246 The title states the target state, not an activity, e.g. "
+"\"Every member reserves online\" and not \"Introduce online "
+"reservation\"."
+msgstr ""
+"[ ] DPR#1246 The title states the target state, not an activity, e.g. "
+"\"Every member reserves online\" and not \"Introduce online "
+"reservation\"."
+
+#: ../../source/appendix/checklists.md:495
+msgid ""
+"[ ] DPR#1247 The body says in one to three sentences what is reached and,"
+" where it is known, by when; it holds no plan and no measure of progress."
+msgstr ""
+"[ ] DPR#1247 The body says in one to three sentences what is reached and,"
+" where it is known, by when; it holds no plan and no measure of progress."
+
+#: ../../source/appendix/checklists.md:496
+msgid ""
+"[ ] DPR#1248 A goal that has ended keeps its file with `outcome` "
+"(`achieved` or `abandoned`) and `outcome_date`; nothing is deleted "
+"(D206)."
+msgstr ""
+"[ ] DPR#1248 A goal that has ended keeps its file with `outcome` "
+"(`achieved` or `abandoned`) and `outcome_date`; nothing is deleted "
+"(D206)."
+
+#: ../../source/appendix/checklists.md:497
+msgid ""
+"[ ] DPR#1249 A goal of the communication strategy is a "
+"`communication_goal`, not a `goal` (D155)."
+msgstr ""
+"[ ] DPR#1249 A goal of the communication strategy is a "
+"`communication_goal`, not a `goal` (D155)."
+
+#: ../../source/appendix/checklists.md:498
+msgid ""
+"[ ] DPR#1250 Every sentence holds one thought, in the sentence template "
+"of the project."
+msgstr ""
+"[ ] DPR#1250 Every sentence holds one thought, in the sentence template "
+"of the project."
+
+#: ../../source/appendix/checklists.md:499
+msgid ""
+"[ ] DPR#1251 The header fits the schema of the type, and `source` points "
+"to where the content comes from."
+msgstr ""
+"[ ] DPR#1251 The header fits the schema of the type, and `source` points "
+"to where the content comes from."
+
+#: ../../source/appendix/checklists.md:501
+msgid "Working agreement"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:503
+msgid ""
+"Typ `working_agreement`. A working agreement (\"Teamvereinbarung\") is a "
+"rule that the team agrees on for its way of working, e.g. the Definition "
+"of Ready, the Definition of Done or a WIP limit (D207). It is no "
+"requirement on the product. Ein Element dieses Typs bekommt den Status "
+"„specified“ erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“ erfüllt"
+" ist (D81, D102). Die KI folgt dieser Liste, wenn sie schreibt, in der "
+"Plausibilitätsprüfung und für die Entscheidung über den Status; wer als "
+"Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:507
+msgid ""
+"[ ] DPR#1253 The agreement is a rule on how the team works, e.g. the "
+"Definition of Done or a WIP limit. A rule on the product is a "
+"requirement, a rule for the AI an `ai_rule` (DPR#776, D207)."
+msgstr ""
+"[ ] DPR#1253 The agreement is a rule on how the team works, e.g. the "
+"Definition of Done or a WIP limit. A rule on the product is a "
+"requirement, a rule for the AI an `ai_rule` (DPR#776, D207)."
+
+#: ../../source/appendix/checklists.md:508
+msgid ""
+"[ ] DPR#1254 One agreement per element. The Definition of Ready and the "
+"Definition of Done are one element each and list their conditions in the "
+"body (D207)."
+msgstr ""
+"[ ] DPR#1254 One agreement per element. The Definition of Ready and the "
+"Definition of Done are one element each and list their conditions in the "
+"body (D207)."
+
+#: ../../source/appendix/checklists.md:509
+msgid ""
+"[ ] DPR#1255 Each condition can be checked, e.g. \"each flow of the slice"
+" has a test case\" and not \"the slice is well prepared\"."
+msgstr ""
+"[ ] DPR#1255 Each condition can be checked, e.g. \"each flow of the slice"
+" has a test case\" and not \"the slice is well prepared\"."
+
+#: ../../source/appendix/checklists.md:510
+msgid ""
+"[ ] DPR#1256 The agreement holds no state of a single ticket, no assignee"
+" and no dates of a Sprint; these stay on the board (D103, D115)."
+msgstr ""
+"[ ] DPR#1256 The agreement holds no state of a single ticket, no assignee"
+" and no dates of a Sprint; these stay on the board (D103, D115)."
+
+#: ../../source/appendix/checklists.md:511
+msgid ""
+"[ ] DPR#1257 A process demand of the customer by contract is a constraint"
+" of the tender specification, chapter 8; the agreement names it "
+"(DPR#777)."
+msgstr ""
+"[ ] DPR#1257 A process demand of the customer by contract is a constraint"
+" of the tender specification, chapter 8; the agreement names it "
+"(DPR#777)."
+
+#: ../../source/appendix/checklists.md:512
+msgid ""
+"[ ] DPR#1258 A changed agreement changes this element; the old rule stays"
+" in the history, and nothing is deleted (DPR#786)."
+msgstr ""
+"[ ] DPR#1258 A changed agreement changes this element; the old rule stays"
+" in the history, and nothing is deleted (DPR#786)."
+
+#: ../../source/appendix/checklists.md:513
+msgid ""
+"[ ] DPR#1259 Every sentence holds one thought, in the sentence template "
+"of the project."
+msgstr ""
+"[ ] DPR#1259 Every sentence holds one thought, in the sentence template "
+"of the project."
+
+#: ../../source/appendix/checklists.md:514
+msgid ""
+"[ ] DPR#1260 The header fits the schema of the type, and `source` points "
+"to where the content comes from."
+msgstr ""
+"[ ] DPR#1260 The header fits the schema of the type, and `source` points "
+"to where the content comes from."
+
+#: ../../source/appendix/checklists.md:516
+msgid "Milestone"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:518
+msgid ""
+"Typ `milestone`. A milestone is a big date that gives the project its "
+"structure, e.g. a presentation to the customer or the end of the support "
+"(D153). It is no requirement and no appointment of daily business. Ein "
+"Element dieses Typs bekommt den Status „specified“ erst, wenn jeder Punkt"
+" im Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI folgt "
+"dieser Liste, wenn sie schreibt, in der Plausibilitätsprüfung und für die"
+" Entscheidung über den Status; wer als Mensch prüft, nutzt dieselbe "
+"Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:522
+msgid ""
+"[ ] DPR#536 The date structures the project; an appointment of daily "
+"business is no milestone and stays out of the book (D103, D153)."
+msgstr ""
+"[ ] DPR#536 The date structures the project; an appointment of daily "
+"business is no milestone and stays out of the book (D103, D153)."
+
+#: ../../source/appendix/checklists.md:523
+msgid ""
+"[ ] DPR#537 `date` is as exact as it is known: a year, a month or a day; "
+"no day is invented."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:524
+msgid "[ ] DPR#538 A period has `end`, not before `date`."
+msgstr "[ ] DPR#538 A period has `end`, not before `date`."
+
+#: ../../source/appendix/checklists.md:525
+msgid ""
+"[ ] DPR#539 The body says in one to three sentences what the milestone is"
+" about."
+msgstr ""
+"[ ] DPR#539 The body says in one to three sentences what the milestone is"
+" about."
+
+#: ../../source/appendix/checklists.md:526
+msgid ""
+"[ ] DPR#540 The body compares no planned with an actual date and counts "
+"no shifts; a new date is a change in the history (D153)."
+msgstr ""
+"[ ] DPR#540 The body compares no planned with an actual date and counts "
+"no shifts; a new date is a change in the history (D153)."
+
+#: ../../source/appendix/checklists.md:527
+msgid ""
+"[ ] DPR#541 A dropped milestone keeps its file with `status: rejected`; "
+"nothing is deleted."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:528
+msgid ""
+"[ ] DPR#542 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#542 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:529
+msgid ""
+"[ ] DPR#543 The header fits the schema of the type, and `source` points "
+"to where the content comes from."
+msgstr ""
+"[ ] DPR#543 The header fits the schema of the type, and `source` points "
+"to where the content comes from."
+
+#: ../../source/appendix/checklists.md:531
+msgid "Event"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:533
+msgid ""
+"Typ `event`. An event is a workshop, a meeting, a remote meeting, a call,"
+" a mail or a ticket of the project (D153). Its text is the agenda before "
+"and the result after the evaluation. It is no requirement. Ein Element "
+"dieses Typs bekommt den Status „specified“ erst, wenn jeder Punkt im "
+"Abschnitt „Vor ‚specified‘“ erfüllt ist (D81, D102). Die KI folgt dieser "
+"Liste, wenn sie schreibt, in der Plausibilitätsprüfung und für die "
+"Entscheidung über den Status; wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:537
+msgid ""
+"[ ] DPR#506 `event_kind` is `workshop`, `meeting` (in person; an "
+"interview too), `remote_meeting`, `call`, `mail` or `ticket`."
+msgstr ""
+"[ ] DPR#506 `event_kind` is `workshop`, `meeting` (in person; an "
+"interview too), `remote_meeting`, `call`, `mail` or `ticket`."
+
+#: ../../source/appendix/checklists.md:538
+msgid ""
+"[ ] DPR#507 `date` is the day of the event, the date of the mail or the "
+"day the ticket was put into the calendar; `end` only for a workshop of "
+"several days, not before `date`."
+msgstr ""
+"[ ] DPR#507 `date` is the day of the event, the date of the mail or the "
+"day the ticket was put into the calendar; `end` only for a workshop of "
+"several days, not before `date`."
+
+#: ../../source/appendix/checklists.md:539
+msgid ""
+"[ ] DPR#508 `source` is the ticket with the material, for a planned event"
+" the ticket that planned it, for a `ticket` event the ticket itself."
+msgstr ""
+"[ ] DPR#508 `source` is the ticket with the material, for a planned event"
+" the ticket that planned it, for a `ticket` event the ticket itself."
+
+#: ../../source/appendix/checklists.md:540
+msgid ""
+"[ ] DPR#509 A follow-up names the earlier event in `links.follows_up`; a "
+"mail or a ticket has no follow-up and is followed up by none."
+msgstr ""
+"[ ] DPR#509 A follow-up names the earlier event in `links.follows_up`; a "
+"mail or a ticket has no follow-up and is followed up by none."
+
+#: ../../source/appendix/checklists.md:541
+msgid ""
+"[ ] DPR#510 The body holds the agenda and, after the evaluation, the "
+"result; a mail or a ticket holds a short summary."
+msgstr ""
+"[ ] DPR#510 The body holds the agenda and, after the evaluation, the "
+"result; a mail or a ticket holds a short summary."
+
+#: ../../source/appendix/checklists.md:542
+msgid ""
+"[ ] DPR#511 The raw transcript is not in the body; only a summary, short "
+"quotes and links."
+msgstr ""
+"[ ] DPR#511 The raw transcript is not in the body; only a summary, short "
+"quotes and links."
+
+#: ../../source/appendix/checklists.md:543
+msgid ""
+"[ ] DPR#512 A cancelled event keeps its file with `status: rejected`; its"
+" other states are computed, not written (D153)."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:544
+msgid ""
+"[ ] DPR#513 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#513 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:545
+msgid ""
+"[ ] DPR#514 The header fits the schema of the type, and `source` points "
+"to where the content comes from."
+msgstr ""
+"[ ] DPR#514 The header fits the schema of the type, and `source` points "
+"to where the content comes from."
+
+#: ../../source/appendix/checklists.md:547
+msgid "Context Page"
+msgstr ""
+
+#: ../../source/appendix/checklists.md:549
+msgid ""
+"Typ `context_page`. Eine Context Page erklärt den Kontext ohne ID, z. B. "
+"Vision, Markt oder Zielgruppen (D45). Ein Element dieses Typs bekommt den"
+" Status „specified“ erst, wenn jeder Punkt im Abschnitt „Vor ‚specified‘“"
+" erfüllt ist (D81, D102). Die KI folgt dieser Liste, wenn sie schreibt, "
+"in der Plausibilitätsprüfung und für die Entscheidung über den Status; "
+"wer als Mensch prüft, nutzt dieselbe Liste."
+msgstr ""
+
+#: ../../source/appendix/checklists.md:553
+msgid ""
+"[ ] DPR#500 `title` names the topic, and the page explains context, not "
+"requirements."
+msgstr ""
+"[ ] DPR#500 `title` names the topic, and the page explains context, not "
+"requirements."
+
+#: ../../source/appendix/checklists.md:554
+msgid ""
+"[ ] DPR#501 A requirement, a rule or a decision found in the text is "
+"written as its own element instead."
+msgstr ""
+"[ ] DPR#501 A requirement, a rule or a decision found in the text is "
+"written as its own element instead."
+
+#: ../../source/appendix/checklists.md:555
+msgid ""
+"[ ] DPR#502 The page links to the elements it is about by inline "
+"reference."
+msgstr ""
+"[ ] DPR#502 The page links to the elements it is about by inline "
+"reference."
+
+#: ../../source/appendix/checklists.md:556
+msgid ""
+"[ ] DPR#503 Every sentence holds one thought, in the sentence template of"
+" the project."
+msgstr ""
+"[ ] DPR#503 Every sentence holds one thought, in the sentence template of"
+" the project."
+
+#: ../../source/appendix/checklists.md:557
+msgid "[ ] DPR#504 Only terms of the glossary are used for things of the domain."
+msgstr "[ ] DPR#504 Only terms of the glossary are used for things of the domain."
+
+#: ../../source/appendix/checklists.md:558
+msgid ""
+"[ ] DPR#505 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+msgstr ""
+"[ ] DPR#505 The header fits the schema of the type, and `source` points "
+"to where the content was known or decided (a ticket, comment, transcript "
+"or archive place; a file at a commit), never to a working document of a "
+"migration (D147)."
+

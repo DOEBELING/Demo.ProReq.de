@@ -1,0 +1,86 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1813.md:3
+msgid "CX#1813 Verstöße sachlich beschreiben"
+msgstr ""
+
+#: ../../source/elements/1813.md:8
+msgid ""
+"Texte des Konzepts beschreiben einen Verstoß mit Tatzeit, Art und Betrag,"
+" ohne die Person zu werten, die ihn begangen hat."
+msgstr ""
+"Texts of the concept describe a violation with the time of the offence, "
+"type and amount, without judging the person who committed it."
+
+#: ../../../../../elements/1000-1999/1813.md:13
+msgid ""
+"Der Betriebsrat hat im Gespräch vom 12. März 2026 befürchtet, dass die "
+"Fuhrpark-App Menschen an den Pranger stellt. Das Konzept zeigt schon in "
+"seiner Sprache, dass es das nicht tut."
+msgstr ""
+"In the meeting on 12 March 2026, the works council feared that the Fleet "
+"App would put people in the pillory. The concept shows already in its "
+"language that it does not do this."
+
+#: ../../../../../elements/1000-1999/1813.md:15
+msgid ""
+"Ja: „Am 14.03.2026 um 9:42 Uhr war ein Fahrzeug 18 km/h zu schnell; das "
+"Verwarnungsgeld beträgt 50 Euro.“"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1813.md:16
+msgid ""
+"Nein: „Ein Raser hat wieder zugeschlagen.“ Auch nicht: „Temposünder“, "
+"„Wiederholungstäter“, „Bleifuß“ für eine Person."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1813.md:18
+msgid ""
+"Witze über den Namen „Bleifuß“ beziehen sich auf die Marke, nie auf eine "
+"Person (CS#1796). Für die Texte der Fuhrpark-App gilt dieselbe Wortwahl "
+"als Markenregel (CS#1794)."
+msgstr ""
+"Jokes about the name “Bleifuß” refer to the brand, never to a person "
+"(CS#1796). The same choice of words applies to the texts of the Fleet App"
+" as a brand rule (CS#1794)."
+
+#: ../../source/elements/1813.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1813.md:19
+msgid "Questions"
+msgstr "Questions"
+
+#: ../../source/elements/1813.md:20
+msgid ""
+"Does the text talk about a traffic violation, a fine or the driving "
+"behaviour of a person?"
+msgstr ""
+"Does the text talk about a traffic violation, a fine or the driving "
+"behaviour of a person?"
+
+#: ../../source/elements/1813.md:23
+msgid "Verknüpfungen"
+msgstr ""
+

@@ -1,0 +1,114 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1182.md:3
+msgid "CS#1182 Fragestunde mit Betriebsrat und Datenschutz"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1182.md:16
+msgid ""
+"Uwe Kessler (PE#1110) und Dr. Miriam Sauer (PE#1112) beantworten die "
+"Fragen, nicht die Geschäftsführung. Clara Neumeier (PE#1101) zeigt die "
+"Ansicht der Fahrerin und die der Fuhrparkleitung nebeneinander."
+msgstr ""
+"Uwe Kessler (PE#1110) and Dr. Miriam Sauer (PE#1112) answer the "
+"questions, not the management. Clara Neumeier (PE#1101) shows the view of"
+" the driver and that of fleet management side by side."
+
+#: ../../source/elements/1182.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1182.md:18
+msgid "Kommunikationsinstrument"
+msgstr ""
+
+#: ../../source/elements/1182.md:19
+msgid "interne Kommunikation"
+msgstr ""
+
+#: ../../source/elements/1182.md:20
+msgid "Kommunikationsmittel"
+msgstr ""
+
+#: ../../source/elements/1182.md:21
+msgid "Fragestunde: Was speichert die App, und wer sieht es?"
+msgstr ""
+
+#: ../../source/elements/1182.md:22
+msgid "Kommunikationsträger"
+msgstr ""
+
+#: ../../source/elements/1182.md:23
+msgid "Betriebsversammlung"
+msgstr "Staff meeting"
+
+#: ../../source/elements/1182.md:24
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source/elements/1182.md:25
+msgid "Vorauswahlphase"
+msgstr ""
+
+#: ../../source/elements/1182.md:26
+msgid "Zeitpunkt"
+msgstr ""
+
+#: ../../source/elements/1182.md:27
+msgid "Betriebsversammlung im September 2026, vor dem Go-live"
+msgstr "Staff meeting in September 2026, before go-live"
+
+#: ../../source/elements/1182.md:30
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1182.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1182.md:45
+msgid "transportiert"
+msgstr ""
+
+#: ../../source/elements/1182.md:46
+msgid "[Deine Werte siehst nur du<sup class=\"proreq-id\">CS#1171</sup>](1171.md)"
+msgstr ""
+
+#: ../../source/elements/1182.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1182.md:53
+msgid "beachtet"
+msgstr ""
+
+#: ../../source/elements/1182.md:54
+msgid ""
+"[Bleifuß-Orange nur als Akzent<sup class=\"proreq-"
+"id\">CS#1790</sup>](1790.md)"
+msgstr ""
+
+#: ../../source/elements/1182.md:55
+msgid "[Das Logo steht nie schräg<sup class=\"proreq-id\">CS#1791</sup>](1791.md)"
+msgstr ""
+

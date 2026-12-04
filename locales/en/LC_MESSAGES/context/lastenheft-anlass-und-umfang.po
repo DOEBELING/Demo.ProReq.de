@@ -1,0 +1,174 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:7
+msgid "1. Einführung in das Projekt"
+msgstr "1. Introduction to the project"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:11
+msgid ""
+"Der Kurierdienst Bleifuß vergibt seine 38 Fahrzeuge heute über eine "
+"Excel-Datei, ein Schlüsselbrett und viele Anrufe. Strafzettel erreichen "
+"den richtigen Fahrer zu spät (CS#1210), und Fahrzeuge stehen, während "
+"andere suchen (CS#1211). Zweimal im Jahr 2025 wurde die Frist eines "
+"Anhörungsbogens knapp, und eine Fahrtenbuchauflage drohte."
+msgstr ""
+"Today, Kurierdienst Bleifuß assigns its 38 vehicles through an Excel "
+"file, a key board and many phone calls. Tickets reach the right driver "
+"too late (CS#1210), and vehicles stand idle while others search "
+"(CS#1211). Twice in 2025, the deadline of a hearing form got tight, and a"
+" logbook order was looming."
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:13
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:15
+msgid "Die Fuhrpark-App übernimmt drei Aufgaben:"
+msgstr "The Fleet App takes on three tasks:"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:17
+msgid "Sie zeigt, welches Fahrzeug wer gerade gebucht oder reserviert hat."
+msgstr "It shows which vehicle someone has currently booked or reserved."
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:18
+msgid ""
+"Sie findet zu einem Strafzettel den Fahrer zur Tatzeit und hilft, ihn der"
+" Bußgeldstelle zu benennen."
+msgstr ""
+"For a ticket, it finds the driver at the time of the offence and helps to"
+" name them to the fine office."
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:19
+msgid ""
+"Ab v2 wertet sie die Tempoverstöße eines Monats aus, so wie es die "
+"Betriebsvereinbarung erlaubt (RQ#1612)."
+msgstr ""
+"From v2, it evaluates the speeding violations of a month, as the works "
+"agreement allows (RQ#1612)."
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:21
+msgid ""
+"Wofür das gut ist, sagen das Produktziel „Jede Fahrt hat einen Namen“ "
+"(GO#1001) und die Geschäftsziele in Bereich 5."
+msgstr ""
+"The product goal “Every trip has a name” (GO#1001) and the business goals"
+" in area 5 say what this is good for."
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:23
+msgid "Umfang im Detail"
+msgstr "Scope in detail"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid "Bereich"
+msgstr ""
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid "Enthalten"
+msgstr "Included"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid "Nicht enthalten, mit Grund"
+msgstr "Not included, with reason"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid "Funktionen"
+msgstr "Functions"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid ""
+"Fahrzeugvergabe mit Buchung, Reservierung für denselben Tag, Rückgabe und"
+" Übersicht; Strafzettel mit Foto, Fahrerermittlung, Fahrerbenennung und "
+"Monatsliste für die Lohnbuchhaltung; ab v2 die Monatsauswertung"
+msgstr ""
+"Vehicle allocation with booking, same-day reservation, return and "
+"overview; tickets with photo, finding the driver, naming the driver and "
+"monthly list for payroll accounting; from v2 the monthly evaluation"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid ""
+"Telematik-Boxen zur automatischen Erkennung von Tempoverstößen: erst eine"
+" Erprobung, Entscheidung 2027 (MS#1019); Tourenplanung: bleibt im eigenen"
+" System des Kurierdienstes; Reservierung für spätere Tage: nicht in v1 "
+"(CO#1062); Schlüsselbox mit Code: hat der Kurierdienst nicht (CX#1764)"
+msgstr ""
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid "Standorte"
+msgstr "Locations"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid "das Depot in Nürnberg"
+msgstr "the depot in Nuremberg"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid "weitere Standorte: es gibt keine"
+msgstr ""
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid "Nutzergruppen"
+msgstr "User groups"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid ""
+"Kurierfahrerinnen und Kurierfahrer, Disposition, Fuhrparkleitung, "
+"Buchhaltung"
+msgstr ""
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid "Kunden des Kurierdienstes: Sie sehen die App nie"
+msgstr ""
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid "Bestehende Systeme"
+msgstr "Existing systems"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid ""
+"Firmenkonto und Lohnbuchhaltung werden angebunden; die Excel-Datei wird "
+"abgelöst; das Schlüsselbrett bleibt, die App nennt den Haken"
+msgstr ""
+"Company account and payroll are connected; the Excel file is replaced; "
+"the key board stays, the app names the hook"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:25
+msgid "Tankkarten und Werkstattrechnungen: bleiben in der Buchhaltung"
+msgstr ""
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:32
+msgid "Wofür dieses Lastenheft gilt"
+msgstr "What this tender specification applies to"
+
+#: ../../source/context/lastenheft-anlass-und-umfang.md:34
+msgid ""
+"Das Lastenheft ist die Grundlage des Auftrags an DÖBELING Projektbüro für"
+" v1 und v2. Die Fuhrparkleitung hat es am 7. Mai 2026 abgenommen "
+"(EV#1031), die Geschäftsführung am 12. Mai 2026 freigegeben (EV#1032). "
+"Seitdem gilt die Baseline vom Mai 2026 als Vertragsstand; Änderungen "
+"daran laufen als Änderungsantrag."
+msgstr ""
+"The tender specification is the basis of the contract with DÖBELING "
+"Projektbüro for v1 and v2. Fleet management accepted it on 7 May 2026 "
+"(EV#1031), and the management approved it on 12 May 2026 (EV#1032). Since"
+" then, the baseline of May 2026 is the contract state; changes to it go "
+"through a change request."
+

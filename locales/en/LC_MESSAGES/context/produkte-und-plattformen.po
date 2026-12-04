@@ -1,0 +1,220 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/produkte-und-plattformen.md:7
+msgid "10. Systemtechnik (Ausprägung)"
+msgstr "10. System technology (instance)"
+
+#: ../../source/context/produkte-und-plattformen.md:11
+msgid ""
+"Die Seite nennt die konkrete Technik der Lösung. Vorgaben des Kunden "
+"stehen in Kapitel 5 und werden hier nur verlinkt; die genauen Versionen "
+"der Bibliotheken stehen in den Lock-Dateien des Repositorys."
+msgstr ""
+"This page names the concrete technology of the solution. The customer's "
+"requirements are in chapter 5 and are only linked here; the exact "
+"versions of the libraries are in the lock files of the repository."
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Teil"
+msgstr ""
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Technik"
+msgstr "Technology"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Version"
+msgstr "Version"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Lizenz und Vertrag"
+msgstr "Licence and contract"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "App (ARC5#1650)"
+msgstr "App (ARC5#1650)"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid ""
+"Kotlin Multiplatform mit gemeinsamer Logik; Oberfläche je Plattform "
+"(ARC9#1680)"
+msgstr ""
+"Kotlin Multiplatform with shared logic; user interface per platform "
+"(ARC9#1680)"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "stabile Version, festgelegt in der Lock-Datei"
+msgstr "stable version, fixed in the lock file"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Open Source"
+msgstr "Open source"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Mobile Betriebssysteme"
+msgstr "Mobile operating systems"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "iOS und Android"
+msgstr "iOS and Android"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "ab 17 und ab 12 (RQ#1613, RQ#1614)"
+msgstr "from 17 and from 12 (RQ#1613, RQ#1614)"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Geräte des Kurierdienstes"
+msgstr "Devices of the courier service"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Backend (ARC5#1651)"
+msgstr ""
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid ""
+"Kotlin auf der Java-Laufzeit mit Langzeitpflege, als Container auf Basis "
+"eines schlanken Linux-Images"
+msgstr ""
+"Kotlin on the Java runtime with long-term support, as a container based "
+"on a slim Linux image"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "jede Version mit Sicherheitsupdates"
+msgstr "every version with security updates"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Datenbank"
+msgstr "Database"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "relationale Open-Source-Datenbank"
+msgstr "relational open-source database"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "16"
+msgstr ""
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Dateiablage"
+msgstr "File storage"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "verschlüsselte Ablage der Container-Plattform"
+msgstr "encrypted storage of the container platform"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Stand der Plattform"
+msgstr "State of the platform"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Plattform des Kurierdienstes"
+msgstr "Platform of the courier service"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Anmeldung"
+msgstr ""
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Verzeichnisdienst des Kurierdienstes mit OpenID Connect (ARC9#1684)"
+msgstr "The courier service's directory service with OpenID Connect (ARC9#1684)"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Stand der IT"
+msgstr "Status of IT"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Lizenz des Kurierdienstes"
+msgstr "Licence of the courier service"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Texterkennung"
+msgstr "Text recognition"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Dienst eines Anbieters mit Rechenzentrum in der EU (ARC9#1681)"
+msgstr "Service of a provider with a data centre in the EU (ARC9#1681)"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Schnittstelle Version 3"
+msgstr "Interface version 3"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid ""
+"Abrechnung je Seite, etwa 40 Seiten im Monat; Vertrag zur "
+"Auftragsverarbeitung des Kurierdienstes"
+msgstr ""
+"Billing per page, about 40 pages a month; the courier service's data "
+"processing agreement"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Pipeline"
+msgstr "Pipeline"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "GitLab des Kurierdienstes (RQ#1615)"
+msgstr "The courier service's GitLab (RQ#1615)"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Verteilung der App"
+msgstr "Distribution of the app"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Verteilung der App-Stores für Firmen"
+msgstr "Business distribution of the app stores"
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "–"
+msgstr ""
+
+#: ../../source/context/produkte-und-plattformen.md:13
+msgid "Konten des Kurierdienstes"
+msgstr "Accounts of the courier service"
+
+#: ../../source/context/produkte-und-plattformen.md:25
+msgid "Mengen"
+msgstr "Quantities"
+
+#: ../../source/context/produkte-und-plattformen.md:27
+msgid ""
+"38 Fahrzeuge, 52 Fahrerinnen und Fahrer, drei Personen in der "
+"Disposition, dazu Fuhrparkleitung und Buchhaltung."
+msgstr ""
+"38 vehicles, 52 drivers, three people in dispatch, plus fleet management "
+"and accounting."
+
+#: ../../source/context/produkte-und-plattformen.md:28
+msgid ""
+"Etwa 40 Strafzettel im Monat und bis zu 30 Buchungen in der halben Stunde"
+" vor 7 Uhr."
+msgstr ""
+"About 40 tickets a month and up to 30 bookings in the half hour before "
+"7:00."
+
+#: ../../source/context/produkte-und-plattformen.md:29
+msgid ""
+"Zwei Server der Container-Plattform für das Backend; Test und Abnahme "
+"teilen sich einen dritten."
+msgstr ""
+"Two servers of the container platform for the backend; test and "
+"acceptance share a third one."
+

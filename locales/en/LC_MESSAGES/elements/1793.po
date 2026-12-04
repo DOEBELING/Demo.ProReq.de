@@ -1,0 +1,51 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1793.md:3
+msgid "CS#1793 Du in der App"
+msgstr ""
+
+#: ../../source/elements/1793.md:8
+msgid "Die Texte der Fuhrpark-App sprechen alle Beschäftigten mit „du“ an."
+msgstr "The texts of the Fleet App address all employees with the informal “du”."
+
+#: ../../../../../elements/1000-1999/1793.md:10
+msgid ""
+"Im Kurierdienst duzen sich alle, von der Geschäftsführung bis zur "
+"Aushilfe. Eine App, die siezt, wirkt da wie ein Brief vom Amt."
+msgstr ""
+"At the courier service, everyone uses the informal \"du\", from "
+"management to temporary staff. An app that uses the formal \"Sie\" feels "
+"like a letter from the authorities."
+
+#: ../../../../../elements/1000-1999/1793.md:12
+msgid ""
+"Briefe und Mails an Kundinnen, Kunden und Behörden bleiben beim „Sie“. "
+"Die Fahrerbenennung an die Bußgeldstelle (CX#1754) ist ein solcher Brief."
+msgstr ""
+"Letters and emails to customers and authorities stay formal (“Sie”). "
+"Naming the driver to the fine office (CX#1754) is such a letter."
+
+#: ../../source/elements/1793.md:11
+msgid "Verknüpfungen"
+msgstr ""
+

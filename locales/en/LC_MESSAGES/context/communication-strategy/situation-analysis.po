@@ -1,0 +1,314 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:6
+msgid "Situationsanalyse der Einführung"
+msgstr "Situation analysis of the rollout"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:8
+msgid ""
+"Diese Seite sammelt nur, was für die Kommunikation zur Einführung Folgen "
+"hat. Jeder Abschnitt endet mit seiner Folge für die Strategie."
+msgstr ""
+"This page collects only what has consequences for the communication of "
+"the rollout. Each section ends with its consequence for the strategy."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:10
+msgid "Handlungsanlass"
+msgstr "Trigger for action"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:12
+msgid ""
+"Am 5. Oktober 2026 geht die Fuhrpark-App mit v1 live. Sie ersetzt das "
+"Schlüsselbrett im Depot und die Datei `Fuhrpark_FINAL_v7.xlsx`. Ein neues"
+" Angebot muss bekannt werden, und die Gewohnheit muss sich ändern."
+msgstr ""
+"On 5 October 2026, the Fleet App goes live with v1. It replaces the key "
+"board in the depot and the file `Fuhrpark_FINAL_v7.xlsx`. A new offer "
+"must become known, and a habit must change."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:14
+msgid ""
+"Ein zweiter Anlass kam im März 2026 dazu. Der Wunsch nach einem "
+"öffentlichen Ranking „Bleifuß des Monats“ sprach sich im Depot herum, "
+"bevor die Einigung vom 9. April 2026 stand (EV#1028). Seitdem gilt die "
+"App bei vielen als Werkzeug der Überwachung."
+msgstr ""
+"A second reason came up in March 2026. The wish for a public ranking "
+"“Lead Foot of the Month” spread around the depot before the agreement of "
+"9 April 2026 was reached (EV#1028). Since then, many see the app as a "
+"tool for surveillance."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:16
+msgid ""
+"**Folge:** Die Einführung hat zwei Aufgaben. Sie muss zum Handeln anregen"
+" und ein falsches Bild korrigieren."
+msgstr ""
+"**Consequence:** The roll-out has two tasks. It must prompt action and "
+"correct a false picture."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:18
+msgid "Vermarktungsziel"
+msgstr "Marketing goal"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:20
+msgid ""
+"Die Kommunikation dient den Geschäftszielen des Kurierdienstes in Bereich"
+" 5. Am nächsten liegen die Ziele, dass niemand mehr nach Schlüssel oder "
+"Fahrzeug sucht (GO#1223) und dass der Fahrer schnell benannt ist "
+"(GO#1220). Beide erreicht der Kurierdienst nur, wenn jede Fahrt gebucht "
+"ist."
+msgstr ""
+"The communication serves the courier service's business goals in area 5. "
+"Closest are the goals that nobody searches for a key or a vehicle any "
+"more (GO#1223) and that the driver is named quickly (GO#1220). The "
+"courier service reaches both only if every trip is booked."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:22
+msgid ""
+"**Folge:** Die Ziele der Kommunikation messen die Haltung der "
+"Zielgruppen, nicht die Zahl der Buchungen."
+msgstr ""
+"**Consequence:** The goals of the communication measure the attitude of "
+"the target groups, not the number of bookings."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:24
+msgid "Das Angebot"
+msgstr "The offer"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:26
+msgid ""
+"Die App zeigt, welches Fahrzeug frei ist, und bucht es (UC#1320). Die "
+"Fuhrparkleitung lädt Strafzettel als Foto hoch (UC#1324), und die App "
+"findet den Fahrer zur Tatzeit aus der Buchung (UC#1325). Die "
+"Monatsauswertung der Tempoverstöße kommt erst mit v2 im April 2027."
+msgstr ""
+"The app shows which vehicle is free and books it (UC#1320). Fleet "
+"management uploads tickets as a photo (UC#1324), and the app finds the "
+"driver at the time of the offence from the booking (UC#1325). The monthly"
+" evaluation of speeding violations comes only with v2 in April 2027."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:28
+msgid ""
+"**Folge:** In der ersten Phase spricht die Kommunikation über Buchung und"
+" Strafzettel. Über Tempoverstöße spricht sie erst mit v2, und dann nur "
+"über den Schutzengel des Monats."
+msgstr ""
+"**Consequence:** In the first phase, the communication talks about "
+"booking and tickets. It talks about speeding violations only with v2, and"
+" then only about the Guardian Angel of the Month."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:30
+msgid "Auftraggeber"
+msgstr "Client"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:32
+msgid ""
+"Heiko Bleifuß (PE#1105) gibt das Projekt in Auftrag und haftet als "
+"Halter. Petra Wendel (PE#1106) hat die App angestoßen und koordiniert die"
+" Einführung. Annahme: Für Heiko zählt nach dem Streit um das Ranking "
+"auch, dass die Einführung ohne Unruhe im Betrieb gelingt."
+msgstr ""
+
+#: ../../source/context/communication-strategy/situation-analysis.md:34
+msgid ""
+"**Folge:** Die Geschäftsführung tritt in der Einführung leise auf. "
+"Betriebsrat und Datenschutz sprechen über die Daten."
+msgstr ""
+"**Consequence:** Management keeps a low profile during the rollout. The "
+"works council and data protection talk about the data."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:36
+msgid "Wettbewerb"
+msgstr "Competition"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:38
+msgid ""
+"Die App konkurriert im Kopf der Beschäftigten nicht mit anderen Apps. Sie"
+" konkurriert mit dem Schlüsselbrett, der Excel-Datei und dem Anruf in der"
+" Disposition. Diese Wege sind gewohnt, kosten nichts und überwachen "
+"niemanden. Die Standard-Software der Marktrecherche spielt nur für die "
+"Entscheidung der Geschäftsführung eine Rolle. Die Verkaufspositionierung "
+"hält den Platz der App im Markt fest (CS#1155)."
+msgstr ""
+"In the employees' minds, the app does not compete with other apps. It "
+"competes with the key board, the Excel file and the call to dispatch. "
+"These ways are familiar, cost nothing and monitor nobody. The standard "
+"software from the market research matters only for the management's "
+"decision. The sales positioning records the app's place in the market "
+"(CS#1155)."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:40
+msgid ""
+"**Folge:** Die App muss bei der Buchung schneller sein als das "
+"Schlüsselbrett. Bei den Daten muss sie fairer sein, als die Beschäftigten"
+" befürchten."
+msgstr ""
+"**Consequence:** For bookings, the app must be faster than the key board."
+" With data, it must be fairer than the employees fear."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:42
+msgid "Bedarfsträger und weitere Gruppen"
+msgstr "Need owners and other groups"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:44
+msgid ""
+"Direkte Bedarfsträger sind die Fahrerinnen und Fahrer (PE#1120), die "
+"Disposition (PE#1121), die Fuhrparkleitung (PE#1122) und die Buchhaltung "
+"(PE#1125). Indirekter Bedarfsträger ist die Geschäftsführung (PE#1123). "
+"Weitere relevante Gruppen sind der Betriebsrat (PE#1124), die IT "
+"(PE#1126) und der Datenschutz (PE#1127)."
+msgstr ""
+"Direct need owners are the drivers (PE#1120), dispatch (PE#1121), fleet "
+"management (PE#1122) and accounting (PE#1125). The indirect need owner is"
+" the management (PE#1123). Other relevant groups are the works council "
+"(PE#1124), IT (PE#1126) and data protection (PE#1127)."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:46
+msgid ""
+"**Folge:** Die Buchhaltung und die IT erreicht das Projekt im "
+"persönlichen Gespräch. Sie bekommen keine eigene Zielgruppe."
+msgstr ""
+"**Consequence:** The project reaches accounting and IT in personal talks."
+" They do not get a target group of their own."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:48
+msgid "Bisherige Kommunikation"
+msgstr "Communication so far"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:50
+msgid ""
+"Neues erfährt man im Kurierdienst aus der Frühbesprechung im Depot, vom "
+"Aushang im Aufenthaltsraum und vom Betriebsrat. Eine Rundmail lesen die "
+"wenigsten, weil viele Fahrerinnen und Fahrer keine Firmenadresse nutzen. "
+"Das Gerücht vom Ranking zeigt, wie schnell sich eine Nachricht im Depot "
+"verbreitet."
+msgstr ""
+"At the courier service, people learn news from the morning meeting at the"
+" depot, from the notice in the break room and from the works council. Few"
+" read a group email, because many drivers do not use a company address. "
+"The ranking rumour shows how fast a message spreads at the depot."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:52
+msgid ""
+"**Folge:** Die Maßnahmen nutzen die Frühbesprechung, den Aushang und die "
+"Betriebsversammlung, keine Rundmail."
+msgstr ""
+"**Consequence:** The measures use the morning meeting, the notice board "
+"and the staff meeting, not a group email."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:54
+msgid "Rahmenbedingungen"
+msgstr "Conditions"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:56
+msgid ""
+"Die Betriebsvereinbarung zur App regelt, wer welche Daten sieht. "
+"Grundlage ist § 87 Abs. 1 Nr. 6 BetrVG."
+msgstr ""
+"The works agreement on the app rules who sees which data. It is based on "
+"§ 87 Abs. 1 Nr. 6 BetrVG."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:57
+msgid ""
+"Die Datenschutz-Folgenabschätzung nach Art. 35 DSGVO begleitet Dr. Miriam"
+" Sauer (PE#1112)."
+msgstr ""
+"Dr. Miriam Sauer (PE#1112) supports the data protection impact assessment"
+" under Art. 35 GDPR."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:58
+msgid ""
+"Das Corporate Design des Kurierdienstes setzt Orange nur als Akzent ein "
+"(CS#1790). Das Logo steht nie schräg (CS#1791)."
+msgstr ""
+"The courier service's corporate design uses orange only as an accent "
+"(CS#1790). The logo is never tilted (CS#1791)."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:59
+msgid ""
+"Ein Budget steht nicht im Buch; die Einstellung des Projekts lässt keine "
+"Zahlen zu."
+msgstr "The book contains no budget; the project's settings do not allow figures."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:61
+msgid ""
+"**Folge:** Jede Maßnahme beachtet die Regeln der Marke. Keine Maßnahme "
+"zeigt Namen zusammen mit Verstößen."
+msgstr ""
+"**Consequence:** Every measure follows the brand rules. No measure shows "
+"names together with violations."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:63
+msgid "Stärken, Schwächen, Chancen, Risiken"
+msgstr "Strengths, weaknesses, opportunities, threats"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:65
+msgid "Positiv"
+msgstr "Positive"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:65
+msgid "Negativ"
+msgstr "Negative"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:65
+msgid "**Intern**"
+msgstr "**Internal**"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:67
+msgid ""
+"Die App ist schneller als das Schlüsselbrett; der Betriebsrat trägt die "
+"Lösung mit."
+msgstr ""
+"The app is faster than the key board; the works council supports the "
+"solution."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:67
+msgid ""
+"Die Monatsauswertung fehlt bis v2; das Misstrauen aus dem Streit ums "
+"Ranking wirkt nach."
+msgstr ""
+"The monthly evaluation is missing until v2; the distrust from the dispute"
+" about the ranking still lingers."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:67
+msgid "**Extern**"
+msgstr "**External**"
+
+#: ../../source/context/communication-strategy/situation-analysis.md:68
+msgid "Briefe der Bußgeldstelle zeigen jeden Monat, wozu die App gut ist."
+msgstr "Every month, letters from the fine office show what the app is good for."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:68
+msgid ""
+"Eine verpasste Frist in der ersten Woche würde das Vertrauen der "
+"Geschäftsführung kosten."
+msgstr "A missed deadline in the first week would cost the management's trust."
+
+#: ../../source/context/communication-strategy/situation-analysis.md:70
+msgid ""
+"**Folge:** Die Strategie setzt auf drei Zielgruppen mit je eigenem "
+"Kernmotiv: die Pünktlichstarter (PE#1150), die Pranger-Gegner (PE#1151) "
+"und die Fristenwahrer (PE#1152). Das Risiko des Misstrauens hält eine "
+"eigene Sorge fest (CO#1190)."
+msgstr ""
+

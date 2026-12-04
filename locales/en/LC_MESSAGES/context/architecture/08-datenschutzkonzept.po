@@ -1,0 +1,279 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:6
+msgid "Datenschutzkonzept mit DSFA"
+msgstr "Data protection concept with DPIA"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:8
+msgid ""
+"Die Fuhrpark-App verarbeitet Daten über Beschäftigte: wer wann welches "
+"Fahrzeug fuhr und wer welchen Verstoß beging. Die Seite erklärt, wie die "
+"Bausteine diese Daten schützen, und fasst die Datenschutz-"
+"Folgenabschätzung (DSFA) nach Art. 35 DSGVO zusammen. Verantwortlicher "
+"ist der Kurierdienst; DÖBELING Projektbüro verarbeitet im Auftrag."
+msgstr ""
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:10
+msgid "Welche Daten wofür"
+msgstr "Which data for what"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Daten"
+msgstr "Data"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Zweck"
+msgstr "Purpose"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Rechtsgrundlage nach Prüfung der Datenschutzbeauftragten"
+msgstr "Legal basis after review by the data protection officer"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Buchungen und Rückgaben"
+msgstr "Bookings and returns"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Fahrzeugvergabe"
+msgstr "Vehicle allocation"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Art. 6 Abs. 1 lit. b DSGVO, Arbeitsvertrag"
+msgstr "Art. 6(1)(b) GDPR, employment contract"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Strafzettel mit Foto"
+msgstr "Ticket with photo"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Fahrerermittlung und Fahrerbenennung"
+msgstr "Finding the driver and naming the driver"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid ""
+"Art. 6 Abs. 1 lit. f DSGVO, berechtigtes Interesse: keine "
+"Fahrtenbuchauflage"
+msgstr ""
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Tempoverstöße je Monat (v2)"
+msgstr "Speeding violations per month (v2)"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Monatsauswertung"
+msgstr ""
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid ""
+"Betriebsvereinbarung als Kollektivvereinbarung nach Art. 88 DSGVO "
+"(RQ#1612)"
+msgstr "Works agreement as a collective agreement under Art. 88 GDPR (RQ#1612)"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Teilnahme am „Schutzengel des Monats“ (v2)"
+msgstr "Taking part in the “Guardian Angel of the Month” (v2)"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "öffentliche Würdigung"
+msgstr "public recognition"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+msgid "Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO, als Opt-in"
+msgstr "Consent under Art. 6(1)(a) GDPR, as opt-in"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:19
+msgid ""
+"Andere Zwecke sind ausgeschlossen (RQ#1611). Die App kann deshalb nicht "
+"beantworten, wo jemand am Dienstag war."
+msgstr ""
+"Other purposes are excluded (RQ#1611). So the app cannot answer where "
+"someone was on Tuesday."
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:21
+msgid "Wie die Architektur schützt"
+msgstr "How the architecture protects"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:23
+msgid ""
+"**Pseudonyme in der Auswertung.** Der Auswertungsdienst kennt keine Namen"
+" (ARC9#1683); nur der Buchungsdienst löst sie auf (ARC8#1669)."
+msgstr ""
+"**Pseudonyms in the evaluation.** The evaluation service knows no names "
+"(ARC9#1683); only the booking service resolves them (ARC8#1669)."
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:24
+msgid ""
+"**Anmeldung mit zweitem Faktor.** Jede Person meldet sich mit ihrem "
+"Firmenkonto an (ARC9#1684)."
+msgstr ""
+"**Login with a second factor.** Every person logs in with their company "
+"account (ARC9#1684)."
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:25
+msgid ""
+"**Verschlüsselte Fotos.** Fotos liegen verschlüsselt auf dem Gerät und im"
+" Backend (RQ#1638); vor dem Hochladen fallen die EXIF-Daten weg "
+"(ARC8#1662)."
+msgstr ""
+"**Encrypted photos.** Photos are stored encrypted on the device and in "
+"the backend (RQ#1638); the EXIF data is removed before upload "
+"(ARC8#1662)."
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:26
+msgid ""
+"**Protokoll jedes Zugriffs.** Jeder Blick auf einen Strafzettel ist "
+"protokolliert (RQ#1639)."
+msgstr "**A log of every access.** Every look at a ticket is logged (RQ#1639)."
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:27
+msgid ""
+"**Keine Namen in Hinweisen und Protokollen.** Push-Hinweise und "
+"technische Protokolle tragen nur Nummern (ARC8#1663)."
+msgstr ""
+"**No names in notices and logs.** Push notices and technical logs carry "
+"only numbers (ARC8#1663)."
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:28
+msgid ""
+"**Speicherort.** Alle Daten liegen in Nürnberg (RQ#1610); nur die "
+"Texterkennung arbeitet für Sekunden in einem EU-Rechenzentrum "
+"(ARC9#1681)."
+msgstr ""
+"**Storage location.** All data is stored in Nuremberg (RQ#1610); only "
+"text recognition works for a few seconds in an EU data centre "
+"(ARC9#1681)."
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:29
+msgid ""
+"**Löschen.** Fotos verschwinden drei Jahre nach dem Ende des Verfahrens "
+"(RQ#1616). Ob das zur Aufbewahrung von Buchungsbelegen passt, ist offen "
+"(CO#1704)."
+msgstr ""
+"**Delete.** Photos are removed three years after the end of the "
+"proceedings (RQ#1616). Whether this fits the retention of accounting "
+"receipts is open (CO#1704)."
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:31
+msgid "Zusammenfassung der DSFA"
+msgstr "Summary of the DPIA"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:33
+msgid ""
+"Eine DSFA war nötig, weil die Monatsauswertung das Verhalten von "
+"Beschäftigten systematisch auswertet. Der Kurierdienst hat sie "
+"verantwortet; Dr. Miriam Sauer (PE#1112) hat beraten, und DÖBELING hat "
+"das System beschrieben (CO#1063). Erarbeitet wurde sie im Datenschutz-"
+"Workshop am 26. März 2026 (EV#1027). Nach der Einigung mit dem "
+"Betriebsrat (EV#1028) lag sie im Juni 2026 vor."
+msgstr ""
+"A DPIA was needed because the monthly evaluation systematically evaluates"
+" the behaviour of employees. The courier service was responsible for it; "
+"Dr. Miriam Sauer (PE#1112) advised, and DÖBELING described the system "
+"(CO#1063). It was worked out in the data protection workshop on 26 March "
+"2026 (EV#1027). After the agreement with the works council (EV#1028), it "
+"was ready in June 2026."
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "Risiko für die Beschäftigten"
+msgstr "Risk for the employees"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "Maßnahme"
+msgstr "Measure"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "Restrisiko"
+msgstr "Residual risk"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "Bloßstellung durch eine öffentliche Rangliste"
+msgstr "Exposure through a public ranking"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid ""
+"keine öffentliche Rangliste; namentlich sieht nur die Fuhrparkleitung "
+"(RQ#1612)"
+msgstr "no public ranking; only fleet management sees names (RQ#1612)"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "gering"
+msgstr ""
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "Überwachung über den Zweck hinaus, z. B. von Aufenthaltsorten"
+msgstr "Monitoring beyond the purpose, e.g. of whereabouts"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "Zweckbindung ohne freie Abfrage (RQ#1611)"
+msgstr "Purpose limitation without free queries (RQ#1611)"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "Unbefugter Zugriff auf Bescheide"
+msgstr "Unauthorised access to notices"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "zweiter Faktor, Rollen, Protokoll, Verschlüsselung"
+msgstr "second factor, roles, log, encryption"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "Weitergabe an den Texterkennungsdienst"
+msgstr "Passing data to the text recognition service"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid ""
+"Vertrag zur Auftragsverarbeitung, keine Speicherung, Rechenzentrum in der"
+" EU (CO#1701)"
+msgstr "Data processing agreement, no storage, data centre in the EU (CO#1701)"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "Erraten von Pseudonymen in kleinen Gruppen"
+msgstr "Guessing pseudonyms in small groups"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "Teamwert erst ab fünf Personen, noch zu bestätigen (CO#1703)"
+msgstr "Team value only from five people, still to be confirmed (CO#1703)"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "mittel"
+msgstr ""
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "Verlorenes Smartphone"
+msgstr "Lost smartphone"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+msgid "erneute Entsperrung, Sperre aus der Ferne, Ende der Sitzung (CO#1702)"
+msgstr "new unlock, remote lock, end of the session (CO#1702)"
+
+#: ../../source/context/architecture/08-datenschutzkonzept.md:44
+msgid ""
+"**Ergebnis:** Das Risiko ist mit den Maßnahmen vertretbar. Eine "
+"Konsultation der Aufsichtsbehörde nach Art. 36 DSGVO ist nicht nötig. Die"
+" DSFA wird vor dem Go-live von v2 erneut geprüft, weil erst v2 die "
+"Monatsauswertung bringt."
+msgstr ""
+"**Result:** With the measures, the risk is acceptable. A consultation of "
+"the supervisory authority under Art. 36 GDPR is not needed. The DPIA is "
+"checked again before the go-live of v2, because only v2 brings the "
+"monthly evaluation."
+

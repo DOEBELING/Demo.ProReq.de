@@ -1,0 +1,229 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1790.md:3
+msgid "CS#1790 Bleifuß-Orange nur als Akzent"
+msgstr ""
+
+#: ../../source/elements/1790.md:8
+msgid ""
+"Bleifuß-Orange füllt höchstens ein Zehntel einer Fläche und färbt nie "
+"Fließtext auf hellem Grund."
+msgstr ""
+"Bleifuß orange fills at most one tenth of an area and never colours body "
+"text on a light background."
+
+#: ../../../../../elements/1000-1999/1790.md:10
+msgid ""
+"Orange ist die Farbe, an der man Bleifuß erkennt: das Logo, der aktive "
+"Reiter in der App, der Streifen am Fahrzeug. Viel davon wirkt laut und "
+"verliert seine Wirkung."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1790.md:12
+msgid ""
+"Auf Weiß erreicht das Orange zu wenig Kontrast für normalen Text; die "
+"Werte stehen in der Farbpalette auf der Seite „Logo, Farben und Schrift“."
+" Für orangefarbene Links und kurze Hinweise auf hellem Grund gibt es "
+"deshalb das dunklere Rostorange. Eine Schaltfläche in Bleifuß-Orange "
+"trägt ihre Beschriftung in Asphalt, nicht in Weiß."
+msgstr ""
+"On white, the orange does not reach enough contrast for normal text; the "
+"values are in the colour palette on the page “Logo, colours and font”. "
+"For orange links and short notices on a light background there is "
+"therefore the darker Rust Orange. A button in Bleifuß Orange carries its "
+"label in Asphalt, not in white."
+
+#: ../../source/elements/1790.md:11
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1790.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1790.md:26
+msgid "beachtet von"
+msgstr ""
+
+#: ../../source/elements/1790.md:27
+msgid ""
+"[Vorführung in der Frühbesprechung zum Go-live<sup class=\"proreq-"
+"id\">CS#1180</sup>](1180.md)"
+msgstr ""
+
+#: ../../source/elements/1790.md:28
+msgid ""
+"[Plakat „Das Schlüsselbrett zieht in die App“<sup class=\"proreq-"
+"id\">CS#1181</sup>](1181.md)"
+msgstr ""
+
+#: ../../source/elements/1790.md:29
+msgid ""
+"[Fragestunde mit Betriebsrat und Datenschutz<sup class=\"proreq-"
+"id\">CS#1182</sup>](1182.md)"
+msgstr ""
+
+#: ../../source/elements/1790.md:30
+msgid ""
+"[Merkblatt „Wer sieht was?“<sup class=\"proreq-"
+"id\">CS#1183</sup>](1183.md)"
+msgstr ""
+
+#: ../../source/elements/1790.md:31
+msgid "[Schutzengel des Monats<sup class=\"proreq-id\">CS#1184</sup>](1184.md)"
+msgstr ""
+
+#: ../../source/elements/1790.md:32
+msgid ""
+"[Rückblick nach sechs Wochen Betrieb<sup class=\"proreq-"
+"id\">CS#1185</sup>](1185.md)"
+msgstr ""
+
+#: ../../source/elements/1790.md:40
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1790.md:48
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1790.md:49
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1790.md:50
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Open"
+" Point&quot;,1]],&quot;t&quot;:&quot;Danach nach Art "
+"sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1790.md:51
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;resolved&quot;,0]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1790.md:52
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;2&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1790.md:53
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1881\" data-t=\"0\" data-kd=\"0|0\" "
+"data-st=\"3|0\" data-pr=\"2|0\" data-h=\"1\"></span><span "
+"class=\"c-id\">CO#1881</span>"
+msgstr ""
+
+#: ../../source/elements/1790.md:54
+msgid "[Bleifuß-Orange auf Weiß hat zu wenig Kontrast für Text](1881.md)"
+msgstr ""
+
+#: ../../source/elements/1790.md:56
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1790.md:58
+msgid ""
+"Die Prüfung der Farbpalette zeigte einen Widerspruch: Weiße Schrift auf "
+"Bleifuß-Orange und orange Schrift auf Weiß erreichen nur etwa 3 : 1. Für "
+"normalen Text verlangt die Barrierefreiheit mindestens 4,5 : 1. Die "
+"Fahrzeugfarben sollten trotzdem gleich bleiben."
+msgstr ""
+
+#: ../../source/elements/1790.md:60
+msgid "**Optionen**"
+msgstr ""
+
+#: ../../source/elements/1790.md:62
+msgid ""
+"\\- **A (empfohlen):** Orange bleibt Akzentfarbe ohne Fließtext. "
+"Schaltflächen in Orange tragen dunkle Schrift, und für Text auf hellem "
+"Grund kommt ein dunkleres Rostorange dazu."
+msgstr ""
+"\\- **A (recommended):** Orange stays an accent colour without body text."
+" Orange buttons have dark text, and a darker Rust Orange is added for "
+"text on a light background."
+
+#: ../../source/elements/1790.md:63
+msgid ""
+"**B:** Das Orange wird für alle Anwendungen dunkler. Dann passen App und "
+"Fahrzeuge nicht mehr zusammen."
+msgstr ""
+"**B:** The orange gets darker for all applications. Then the app and the "
+"vehicles no longer match."
+
+#: ../../source/elements/1790.md:65
+msgid ""
+"**Entscheidung:** Option A, bestätigt von der Fuhrparkleitung am 16. "
+"April 2026. Die Markenregel zum Orange hält es fest (CS#1790); die Seite "
+"„Logo, Farben und Schrift“ zeigt die geprüften Paare."
+msgstr ""
+"**Decision:** Option A, confirmed by fleet management on 16 April 2026. "
+"The brand rule for the orange records it (CS#1790); the page “Logo, "
+"colours and font” shows the checked pairs."
+
+#: ../../source/elements/1790.md:66
+msgid "Open Point"
+msgstr ""
+
+#: ../../source/elements/1790.md:67
+msgid ""
+"<span class=\"c-st\" title=\"resolved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">resolved</span></span></span><span "
+"class=\"c-sw\">resolved</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"resolved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">resolved</span></span></span><span "
+"class=\"c-sw\">resolved</span>"
+
+#: ../../source/elements/1790.md:68
+msgid "2"
+msgstr ""
+

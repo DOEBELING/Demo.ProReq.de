@@ -1,0 +1,107 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1170.md:3
+msgid "CS#1170 Freier Wagen auf einen Blick"
+msgstr ""
+
+#: ../../source/elements/1170.md:8
+msgid ""
+"Du siehst morgens auf einen Blick, welcher Wagen frei ist, und buchst ihn"
+" mit zwei Tipps. Kein Suchen am Schlüsselbrett, kein Anruf in der "
+"Disposition."
+msgstr ""
+"In the morning you see at a glance which van is free, and you book it "
+"with two taps. No searching at the key board, no call to dispatch."
+
+#: ../../../../../elements/1000-1999/1170.md:16
+msgid ""
+"Argumentationslinie: sachlich. Die Pünktlichstarter glauben, was sie "
+"selbst ausprobieren."
+msgstr ""
+
+#: ../../source/elements/1170.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1170.md:19
+msgid "Argumente"
+msgstr ""
+
+#: ../../source/elements/1170.md:20
+msgid ""
+"Die App zeigt alle 38 Fahrzeuge mit dem Stand frei, gebucht oder "
+"reserviert., Im Test dauerte eine Buchung unter 20 Sekunden, vom Öffnen "
+"bis zur Bestätigung., Die Disposition sieht jede Buchung sofort und ruft "
+"nicht mehr nach."
+msgstr ""
+"The app shows all 38 vehicles with the status free, booked or reserved., "
+"In the test, a booking took less than 20 seconds, from opening to "
+"confirmation., Dispatch sees every booking at once and no longer calls to"
+" ask."
+
+#: ../../source/elements/1170.md:21
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source/elements/1170.md:22
+msgid "Kaufentscheidungsphase"
+msgstr ""
+
+#: ../../source/elements/1170.md:25
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1170.md:29
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1170.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1170.md:44
+msgid "verfolgt"
+msgstr ""
+
+#: ../../source/elements/1170.md:45
+msgid ""
+"[Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett<sup"
+" class=\"proreq-id\">CS#1160</sup>](1160.md)"
+msgstr ""
+
+#: ../../source/elements/1170.md:46
+msgid "transportiert durch"
+msgstr ""
+
+#: ../../source/elements/1170.md:47
+msgid ""
+"[Vorführung in der Frühbesprechung zum Go-live<sup class=\"proreq-"
+"id\">CS#1180</sup>](1180.md)"
+msgstr ""
+
+#: ../../source/elements/1170.md:48
+msgid ""
+"[Plakat „Das Schlüsselbrett zieht in die App“<sup class=\"proreq-"
+"id\">CS#1181</sup>](1181.md)"
+msgstr ""
+

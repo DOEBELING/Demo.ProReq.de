@@ -1,0 +1,414 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/slices/1575.md:3
+msgid "SL#1575 Fahrzeug zurückgeben"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1575.md:13
+#: ../../source/project-management/slices/1575.md:114
+msgid ""
+"Lena gibt das Fahrzeug zurück, meldet Schäden und wird an eine vergessene"
+" Rückgabe erinnert."
+msgstr ""
+"Lena returns the vehicle, reports damage and is reminded of a forgotten "
+"return."
+
+#: ../../source/project-management/slices/1575.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:18
+msgid "Größe (Personentage)"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:19
+msgid "5.0"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:20
+msgid "Ticket"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:21
+msgid "<https://github.com/example-bleifuss/fuhrpark-app/issues/22>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:24
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:39
+msgid "deckt ab"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:40
+msgid ""
+"[Fahrzeug nach der Tour zurückgeben<sup class=\"proreq-"
+"id\">FL#1345</sup>](../../elements/1345.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:41
+msgid ""
+"[Schaden bei der Rückgabe melden<sup class=\"proreq-"
+"id\">FL#1346</sup>](../../elements/1346.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:42
+msgid ""
+"[Rückgabe vergessen<sup class=\"proreq-"
+"id\">FL#1347</sup>](../../elements/1347.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:54
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:55
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;ohne"
+" Kapitel&quot;,1]],&quot;q&quot;:1,&quot;a&quot;:[&quot;Reihenfolge des "
+"Buchs&quot;,&quot;Reihenfolge des Buchs "
+"umgekehrt&quot;]}\"></span>Anforderung"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:56
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;approved&quot;,1]],&quot;r&quot;:&quot;blockiert&quot;,&quot;p&quot;:&quot"
+";proreq-list-tip-s&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-s\">Status</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:57
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;im&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;implemented&quot;,1],[&quot;verified&quot;,1]],&quot;p&quot;:&quot"
+";proreq-list-tip-u&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-u\">Umsetzung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:58
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pl&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;v1&quot;,1],[&quot;v2&quot;,1]],&quot;t&quot;:&quot;Spätere"
+" Versionen ans Ende&quot;,&quot;p&quot;:&quot;proreq-list-"
+"tip-g&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-g\">Planung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:59
+#: ../../source/project-management/slices/1575.md:79
+#: ../../source/project-management/slices/1575.md:94
+msgid "<span class=\"tt-g\" data-l=\"1\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:60
+msgid "Fahrzeug nach der Tour zurückgeben (FL#1345)"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:64
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1427\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1427</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:65
+msgid ""
+"Die Fahrerin oder der Fahrer muss die eigene laufende Buchung jederzeit "
+"beenden können."
+msgstr "The driver shall be able to end their own current booking at any time."
+
+#: ../../source/project-management/slices/1575.md:66
+#: ../../source/project-management/slices/1575.md:71
+#: ../../source/project-management/slices/1575.md:76
+#: ../../source/project-management/slices/1575.md:86
+#: ../../source/project-management/slices/1575.md:91
+#: ../../source/project-management/slices/1575.md:101
+msgid ""
+"<span class=\"c-st\" title=\"approved\"><span class=\"status ok\"><span "
+"class=\"proreq-visually-hidden\">approved</span></span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:67
+#: ../../source/project-management/slices/1575.md:72
+#: ../../source/project-management/slices/1575.md:77
+msgid ""
+"<span class=\"c-im\" title=\"verified\"><span class=\"impl\" "
+"data-v=\"verified\"><i></i><svg class=\"mk ok\" viewBox=\"0 0 12 12\" "
+"width=\"12\" height=\"12\" aria-hidden=\"true\"><path d=\"M2 6.4 4.8 9.2 "
+"10.2 3\" fill=\"none\" stroke=\"currentColor\" stroke-"
+"width=\"2\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">verified</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:68
+#: ../../source/project-management/slices/1575.md:73
+#: ../../source/project-management/slices/1575.md:78
+#: ../../source/project-management/slices/1575.md:88
+#: ../../source/project-management/slices/1575.md:93
+#: ../../source/project-management/slices/1575.md:103
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v1\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v1</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v1 at the latest\"><span aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-hidden\">in v1 "
+"at the latest</span></span>"
+
+#: ../../source/project-management/slices/1575.md:69
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1428\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1428</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:70
+msgid ""
+"Die Fuhrpark-App muss bei der Rückgabe einen Kilometerstand verlangen, "
+"der nicht kleiner ist als der letzte."
+msgstr ""
+"On return, the Fleet App shall ask for a mileage that is not lower than "
+"the last one."
+
+#: ../../source/project-management/slices/1575.md:74
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"0 0.5\" data-n=\"1429\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"3|1\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1429</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:75
+msgid ""
+"Wenn die Fahrerin oder der Fahrer eine Buchung beendet, muss die "
+"Fuhrpark-App das Fahrzeug innerhalb von 10 Sekunden für neue Buchungen "
+"freigeben."
+msgstr ""
+"When the driver ends a booking, the Fleet App shall release the vehicle "
+"for new bookings within 10 seconds."
+
+#: ../../source/project-management/slices/1575.md:80
+msgid "Schaden bei der Rückgabe melden (FL#1346)"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:84
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"4 4.5\" data-n=\"1430\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"2|0\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1430</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:85
+msgid ""
+"Die Fahrerin oder der Fahrer muss bei der Rückgabe einen Schaden mit bis "
+"zu fünf Fotos melden können."
+msgstr ""
+"On return, the driver shall be able to report damage with up to five "
+"photos."
+
+#: ../../source/project-management/slices/1575.md:87
+#: ../../source/project-management/slices/1575.md:92
+#: ../../source/project-management/slices/1575.md:102
+msgid ""
+"<span class=\"c-im\" title=\"implemented\"><span class=\"impl\" "
+"data-v=\"implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">implemented</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:89
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"4 4.5\" data-n=\"1431\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"2|0\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1431</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:90
+msgid ""
+"Wenn ein Schaden gemeldet ist, muss die Fuhrpark-App die Fuhrparkleitung "
+"am selben Tag benachrichtigen."
+msgstr ""
+"When damage is reported, the Fleet App shall notify fleet management on "
+"the same day."
+
+#: ../../source/project-management/slices/1575.md:95
+msgid "Rückgabe vergessen (FL#1347)"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:99
+msgid ""
+"<span class=\"tt-r\" hidden data-g=\"7 7.5\" data-n=\"1432\" "
+"data-t=\"1.07374e+09|0\" data-st=\"4|0\" data-im=\"2|0\" data-pl=\"0|0 "
+"1\"></span><span class=\"c-id\">RQ#1432</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:100
+msgid ""
+"Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App "
+"die Fahrerin oder den Fahrer per Push-Nachricht an die Rückgabe erinnern."
+msgstr ""
+"If a booking has been over for 15 minutes, the Fleet App shall remind the"
+" driver to return the vehicle by push message."
+
+#: ../../source/project-management/slices/1575.md:110
+msgid ""
+"**Größe:** 5 Personentage · **Ticket:** <https://github.com/example-"
+"bleifuss/fuhrpark-app/issues/22>"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:112
+msgid "Umfang"
+msgstr "Scope"
+
+#: ../../source/project-management/slices/1575.md:116
+msgid "Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:118
+msgid "Flow"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:118
+msgid "Teil"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:118
+msgid "Release"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:118
+msgid "Status"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:118
+msgid "Umsetzung"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:118
+#, python-brace-format
+msgid "{need}`FL#1345 [[title]] <1345>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:118
+#: ../../source/project-management/slices/1575.md:120
+#: ../../source/project-management/slices/1575.md:121
+msgid "ganzer Flow"
+msgstr "whole flow"
+
+#: ../../source/project-management/slices/1575.md:118
+#: ../../source/project-management/slices/1575.md:120
+#: ../../source/project-management/slices/1575.md:121
+msgid "`<=v1` (spätestens in v1)"
+msgstr "`<=v1` (in v1 at the latest)"
+
+#: ../../source/project-management/slices/1575.md:120
+#: ../../source/project-management/slices/1575.md:121
+#: ../../source/project-management/slices/1575.md:122
+msgid "approved"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:120
+msgid "verified"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:120
+#, python-brace-format
+msgid "{need}`FL#1346 [[title]] <1346>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:121
+#: ../../source/project-management/slices/1575.md:122
+msgid "implemented"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:121
+#, python-brace-format
+msgid "{need}`FL#1347 [[title]] <1347>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:124
+msgid "Umsetzung der Flows: 1 verified, 2 implemented."
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:126
+msgid "Akzeptanzkriterien"
+msgstr "Acceptance criteria"
+
+#: ../../source/project-management/slices/1575.md:128
+#, python-brace-format
+msgid ""
+"{need}`TC#1509 [[title]] <1509>`. Erwartet: Die App lehnt 47.999 ab und "
+"nimmt 48.213 an. „N-TE 107“ ist nach höchstens 10 Sekunden in der "
+"Übersicht frei."
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:129
+#, python-brace-format
+msgid ""
+"{need}`TC#1510 [[title]] <1510>`. Erwartet: Die App nimmt fünf Fotos an "
+"und lehnt das sechste ab. Die Fuhrparkleitung hat am selben Tag eine "
+"Nachricht mit fünf Fotos."
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:130
+#, python-brace-format
+msgid ""
+"{need}`TC#1511 [[title]] <1511>`. Erwartet: Um 17:14 Uhr kommt keine "
+"Nachricht, um 17:15 Uhr genau eine Nachricht für „fahrerin-01“ beim Mock "
+"des Push-Dienstes an."
+msgstr ""
+
+#: ../../source/project-management/slices/1575.md:132
+msgid ""
+"Zum Teilen, Zusammenlegen oder neu Schätzen dieses Slices den Auftrag in "
+"ein Ticket schreiben, z. B. „Teile SL#1575 in zwei Slices“."
+msgstr ""
+"To split, merge or re-estimate this slice, write the request into a "
+"ticket, e.g. “Split SL#1575 into two slices”."
+

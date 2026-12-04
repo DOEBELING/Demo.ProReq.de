@@ -1,0 +1,132 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1812.md:3
+msgid "CX#1812 Geschlechtergerechte Sprache mit Paarform"
+msgstr ""
+
+#: ../../source/elements/1812.md:8
+msgid ""
+"Texte des Konzepts nennen Personengruppen und Rollen in der Paarform, z. "
+"B. „die Fahrerin oder der Fahrer“, oder in einer neutralen Form, z. B. "
+"„die Fuhrparkleitung“."
+msgstr ""
+"Texts of the concept name groups of people and roles in the pair form, "
+"e.g. “die Fahrerin oder der Fahrer” (the driver), or in a neutral form, "
+"e.g. “die Fuhrparkleitung” (fleet management)."
+
+#: ../../../../../elements/1000-1999/1812.md:13
+msgid ""
+"**Entscheidung:** Das Konzept schreibt Paarformen und neutrale Formen. Es"
+" schreibt kein Gendersternchen, keinen Doppelpunkt, keinen Unterstrich "
+"und kein Binnen-I. Das generische Maskulinum gilt nicht als "
+"geschlechtergerecht und steht nicht für eine gemischte Gruppe."
+msgstr ""
+"**Decision:** The concept uses pair forms and neutral forms. It uses no "
+"gender star, no colon, no underscore and no internal capital I. The "
+"generic masculine does not count as gender-fair and does not stand for a "
+"mixed group."
+
+#: ../../../../../elements/1000-1999/1812.md:15
+msgid "**Gründe:**"
+msgstr "**Reasons:**"
+
+#: ../../../../../elements/1000-1999/1812.md:17
+msgid ""
+"Paarformen liest jeder ohne Übung, auch eine Vorlesefunktion. "
+"Sonderzeichen im Wort stören beides."
+msgstr ""
+"Everyone reads pair forms without practice, also a read-aloud function. "
+"Special characters inside the word disturb both."
+
+#: ../../../../../elements/1000-1999/1812.md:18
+msgid ""
+"Die Texte der Fuhrpark-App folgen derselben Wahl (CS#1800). So spricht "
+"das Konzept wie das Produkt."
+msgstr ""
+"The texts of the Fleet App follow the same choice (CS#1800). So the "
+"concept speaks like the product."
+
+#: ../../../../../elements/1000-1999/1812.md:19
+msgid ""
+"Die Geschäftsführung und der Betriebsrat haben die Wahl im Kick-off ohne "
+"Gegenstimme bestätigt."
+msgstr ""
+"The management and the works council confirmed the choice at the kick-off"
+" without a vote against."
+
+#: ../../../../../elements/1000-1999/1812.md:21
+msgid "**So wird es angewendet:**"
+msgstr "**How it is applied:**"
+
+#: ../../../../../elements/1000-1999/1812.md:23
+msgid ""
+"Eine neutrale Form geht vor, wenn es sie natürlich gibt: "
+"„Fuhrparkleitung“, „Disposition“, „Beschäftigte“, „alle, die fahren“."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1812.md:24
+msgid ""
+"Die Paarform nennt die weibliche Form zuerst: „Fahrerinnen und Fahrer“, "
+"„die Disponentin oder der Disponent“."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1812.md:25
+msgid ""
+"In einer Anforderung steht die Paarform als Subjekt: „Die Fahrerin oder "
+"der Fahrer muss …“. Bei einem Pronomen danach steht „sie oder er“ nur, "
+"wenn der Satz sonst unklar wird; besser ist es, den Satz umzustellen."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1812.md:26
+msgid ""
+"Ein Flow nennt eine benannte Person, z. B. Lena Hofmann; dort gilt ihr "
+"Geschlecht."
+msgstr "A flow names a named person, e.g. Lena Hofmann; there, her gender applies."
+
+#: ../../../../../elements/1000-1999/1812.md:27
+msgid ""
+"Feste Begriffe des Rechts bleiben unverändert: „Halter“ (CX#1752), "
+"„Fahrer zur Tatzeit“, „Fahrzeugführer“. Sie bezeichnen eine "
+"Rechtsstellung, keine Person des Projekts."
+msgstr ""
+
+#: ../../source/elements/1812.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1812.md:19
+msgid "Questions"
+msgstr "Questions"
+
+#: ../../source/elements/1812.md:20
+msgid ""
+"Does the text name a person, a role or a group of people by a noun that "
+"has a female and a male form?"
+msgstr ""
+"Does the text name a person, a role or a group of people by a noun that "
+"has a female and a male form?"
+
+#: ../../source/elements/1812.md:23
+msgid "Verknüpfungen"
+msgstr ""
+

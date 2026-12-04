@@ -1,0 +1,93 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1703.md:3
+msgid "CO#1703 Pseudonyme lassen sich in kleinen Gruppen erraten"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1703.md:14
+msgid ""
+"Die Monatsauswertung zeigt jeder Fahrerin und jedem Fahrer den anonymen "
+"Teamwert (ARC9#1683). Die acht Fahrzeuge mit Elektroantrieb fahren oft "
+"dieselben vier Personen. Wer dort den Teamwert und die eigenen Verstöße "
+"kennt, kann auf die Verstöße der anderen schließen."
+msgstr ""
+"The monthly evaluation shows every driver the anonymous team value "
+"(ARC9#1683). The eight electric vehicles are often driven by the same "
+"four people. Whoever knows the team value there and their own violations "
+"can work out the violations of the others."
+
+#: ../../../../../elements/1000-1999/1703.md:16
+msgid ""
+"**Wenn nichts geschieht:** Die Auswertung verletzt die "
+"Betriebsvereinbarung (RQ#1612). Der Betriebsrat könnte die "
+"Monatsauswertung stoppen."
+msgstr ""
+"**If nothing happens:** The evaluation breaks the works agreement "
+"(RQ#1612). The works council could stop the monthly evaluation."
+
+#: ../../../../../elements/1000-1999/1703.md:18
+msgid ""
+"**Vorgeschlagene Maßnahme:** Ein Teamwert erscheint nur für Gruppen mit "
+"mindestens fünf Personen; kleinere Gruppen zählen zum ganzen Fuhrpark. "
+"Aufwand etwa ein Tag. Uwe Kessler (PE#1110) und Dr. Miriam Sauer "
+"(PE#1112) sollen die Grenze vor v2 bestätigen."
+msgstr ""
+"**Proposed measure:** A team value only appears for groups of at least "
+"five people; smaller groups count towards the whole fleet. Effort about "
+"one day. Uwe Kessler (PE#1110) and Dr. Miriam Sauer (PE#1112) should "
+"confirm the limit before v2."
+
+#: ../../source/elements/1703.md:12
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1703.md:20
+msgid "Kategorie"
+msgstr ""
+
+#: ../../source/elements/1703.md:21
+msgid "Sicherheit"
+msgstr ""
+
+#: ../../source/elements/1703.md:24
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1703.md
+msgid "Betreffend"
+msgstr ""
+
+#: ../../source/elements/1703.md:39
+msgid "betrifft"
+msgstr ""
+
+#: ../../source/elements/1703.md:40
+msgid ""
+"[Pseudonyme Auswertung der Tempoverstöße<sup class=\"proreq-"
+"id\">ARC9#1683</sup>](1683.md)"
+msgstr ""
+
+#: ../../source/elements/1703.md:41
+msgid "[Auswertungsdienst<sup class=\"proreq-id\">ARC5#1654</sup>](1654.md)"
+msgstr ""
+

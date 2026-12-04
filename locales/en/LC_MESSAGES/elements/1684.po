@@ -1,0 +1,275 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1684.md:3
+msgid "ARC9#1684 Anmeldung über OpenID Connect mit dem Firmenkonto"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1684.md:10
+msgid "Kontext"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1684.md:12
+msgid ""
+"Die Fuhrpark-App braucht eine Anmeldung mit Rollen. Der Verzeichnisdienst"
+" des Kurierdienstes (CX#1601) bietet OpenID Connect und SAML an."
+msgstr ""
+"The Fleet App needs a sign-in with roles. The courier service's directory"
+" service (CX#1601) offers OpenID Connect and SAML."
+
+#: ../../../../../elements/1000-1999/1684.md:14
+msgid "Entscheidungstreiber"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1684.md:16
+msgid "Jede Person meldet sich mit dem Firmenkonto an (RQ#1617)."
+msgstr "Every person signs in with the company account (RQ#1617)."
+
+#: ../../../../../elements/1000-1999/1684.md:17
+msgid "Jede Anmeldung verlangt einen zweiten Faktor (RQ#1636)."
+msgstr "Every sign-in asks for a second factor (RQ#1636)."
+
+#: ../../../../../elements/1000-1999/1684.md:18
+msgid "Eine Sitzung endet nach 14 Stunden (RQ#1637)."
+msgstr "A session ends after 14 hours (RQ#1637)."
+
+#: ../../../../../elements/1000-1999/1684.md:20
+msgid "Optionen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1684.md:22
+msgid ""
+"**A:** OpenID Connect mit dem Ablauf für mobile Apps (Authorization Code "
+"mit PKCE)."
+msgstr ""
+"**A:** OpenID Connect with the flow for mobile apps (Authorization Code "
+"with PKCE)."
+
+#: ../../../../../elements/1000-1999/1684.md:23
+msgid "**B:** SAML über eine Web-Ansicht in der App."
+msgstr "**B:** SAML through a web view in the app."
+
+#: ../../../../../elements/1000-1999/1684.md:24
+msgid "**C:** eigene Konten mit Passwort in der Fuhrpark-App."
+msgstr "**C:** separate accounts with a password in the Fleet App."
+
+#: ../../../../../elements/1000-1999/1684.md:26
+msgid "Entscheidung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1684.md:28
+msgid ""
+"A. OpenID Connect ist für mobile Apps gemacht. Der zweite Faktor und die "
+"Dauer der Sitzung kommen aus dem Firmenkonto; die App setzt sie nicht "
+"selbst um."
+msgstr ""
+"A. OpenID Connect is made for mobile apps. The second factor and the "
+"session length come from the company account; the app does not implement "
+"them itself."
+
+#: ../../../../../elements/1000-1999/1684.md:30
+msgid ""
+"B verliert, weil SAML für Browser gemacht ist und in einer App "
+"umständlich bleibt. C verstößt gegen die Vorgabe zum Firmenkonto "
+"(RQ#1617)."
+msgstr ""
+"B loses, because SAML is made for browsers and stays awkward in an app. C"
+" breaks the rule on the company account (RQ#1617)."
+
+#: ../../../../../elements/1000-1999/1684.md:32
+msgid "Konsequenzen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1684.md:34
+msgid ""
+"Gut: Verlässt eine Person den Kurierdienst, sperrt die IT ein Konto, und "
+"die App ist mit gesperrt."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1684.md:35
+msgid "Gut: Die App speichert keine Passwörter."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1684.md:36
+msgid ""
+"Schlecht: Fällt der Verzeichnisdienst aus, kann sich niemand neu anmelden"
+" (CO#1705)."
+msgstr ""
+
+#: ../../source/elements/1684.md:10
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1684.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1684.md:25
+msgid "adressiert"
+msgstr ""
+
+#: ../../source/elements/1684.md:26
+msgid ""
+"[Anmeldung nur mit dem Firmenkonto<sup class=\"proreq-"
+"id\">RQ#1617</sup>](1617.md)"
+msgstr ""
+
+#: ../../source/elements/1684.md:27
+msgid ""
+"[Anmeldung mit zweitem Faktor<sup class=\"proreq-"
+"id\">RQ#1636</sup>](1636.md)"
+msgstr ""
+
+#: ../../source/elements/1684.md:28
+msgid ""
+"[Sitzung endet nach 14 Stunden<sup class=\"proreq-"
+"id\">RQ#1637</sup>](1637.md)"
+msgstr ""
+
+#: ../../source/elements/1684.md:29
+msgid "führt zu"
+msgstr ""
+
+#: ../../source/elements/1684.md:30
+msgid ""
+"[Jedes Token wird vollständig geprüft<sup class=\"proreq-"
+"id\">ARC8#1670</sup>](1670.md)"
+msgstr ""
+
+#: ../../source/elements/1684.md:38
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1684.md:46
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1684.md:47
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1684.md:48
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Risk&quot;,1]],&quot;t&quot;:&quot;Danach"
+" nach Art sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1684.md:49
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1684.md:50
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;4&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1684.md:51
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1705\" data-t=\"0\" data-kd=\"1|0\" "
+"data-st=\"0|0\" data-pr=\"4|0\"></span><span "
+"class=\"c-id\">CO#1705</span>"
+msgstr ""
+
+#: ../../source/elements/1684.md:52
+msgid "[Ohne Verzeichnisdienst meldet sich am Morgen niemand an](1705.md)"
+msgstr ""
+
+#: ../../source/elements/1684.md:54
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1684.md:56
+msgid ""
+"Die Anmeldung hängt am Verzeichnisdienst des Kurierdienstes (CX#1601). "
+"Fällt er zwischen 6 und 7 Uhr aus, kann sich niemand neu anmelden und "
+"buchen."
+msgstr ""
+"Sign-in depends on the courier service's directory service (CX#1601). If "
+"it fails between 6 and 7 am, nobody can sign in again and book."
+
+#: ../../source/elements/1684.md:58
+msgid ""
+"**Wenn nichts geschieht:** Die Touren starten zu spät, wie früher bei der"
+" Suche nach Schlüsseln."
+msgstr ""
+"**If nothing happens:** The routes start late, as they used to when "
+"people searched for keys."
+
+#: ../../source/elements/1684.md:60
+msgid ""
+"**Vorgeschlagene Maßnahmen:** Eine Sitzung hält 14 Stunden (RQ#1637), "
+"also meldet sich am Morgen nur an, wer am Vortag nicht gefahren ist. Für "
+"den Notfall vergibt die Disposition die Fahrzeuge wie früher am "
+"Schlüsselbrett und trägt die Buchungen danach nach. Die IT des "
+"Kurierdienstes überwacht den Verzeichnisdienst ab 5 Uhr."
+msgstr ""
+"**Proposed measures:** A session lasts 14 hours (RQ#1637), so in the "
+"morning only those who did not drive the day before need to log in. In an"
+" emergency, dispatch hands out the vehicles at the key board as before "
+"and enters the bookings afterwards. The courier service's IT monitors the"
+" directory service from 5 a.m."
+
+#: ../../source/elements/1684.md:61
+msgid "Risk"
+msgstr ""
+
+#: ../../source/elements/1684.md:62
+msgid ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+
+#: ../../source/elements/1684.md:63
+msgid "4"
+msgstr ""
+

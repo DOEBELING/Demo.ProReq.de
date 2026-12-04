@@ -1,0 +1,114 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1183.md:3
+msgid "CS#1183 Merkblatt „Wer sieht was?“"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1183.md:16
+msgid ""
+"Das Merkblatt nennt die Ansprechpartner beim Betriebsrat und beim "
+"Datenschutz mit Telefon und E-Mail. So kann jede Fahrerin nachfragen, "
+"ohne zur Geschäftsführung zu gehen."
+msgstr ""
+"The leaflet names the contacts at the works council and at data "
+"protection, with phone and email. So every driver can ask without going "
+"to the management."
+
+#: ../../source/elements/1183.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1183.md:18
+msgid "Kommunikationsinstrument"
+msgstr ""
+
+#: ../../source/elements/1183.md:19
+msgid "interne Kommunikation"
+msgstr ""
+
+#: ../../source/elements/1183.md:20
+msgid "Kommunikationsmittel"
+msgstr ""
+
+#: ../../source/elements/1183.md:21
+msgid "Merkblatt auf einer Seite mit der Tabelle, welche Rolle welche Daten sieht"
+msgstr "One-page leaflet with the table of which role sees which data"
+
+#: ../../source/elements/1183.md:22
+msgid "Kommunikationsträger"
+msgstr ""
+
+#: ../../source/elements/1183.md:23
+msgid "Beilage zur Lohnabrechnung, Info-Seite der App"
+msgstr "Insert with the payslip, info page of the app"
+
+#: ../../source/elements/1183.md:24
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source/elements/1183.md:25
+msgid "Vorauswahlphase"
+msgstr ""
+
+#: ../../source/elements/1183.md:26
+msgid "Zeitpunkt"
+msgstr ""
+
+#: ../../source/elements/1183.md:27
+msgid "mit der Lohnabrechnung für September 2026"
+msgstr "with the payroll for September 2026"
+
+#: ../../source/elements/1183.md:30
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1183.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1183.md:45
+msgid "transportiert"
+msgstr ""
+
+#: ../../source/elements/1183.md:46
+msgid "[Deine Werte siehst nur du<sup class=\"proreq-id\">CS#1171</sup>](1171.md)"
+msgstr ""
+
+#: ../../source/elements/1183.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1183.md:53
+msgid "beachtet"
+msgstr ""
+
+#: ../../source/elements/1183.md:54
+msgid ""
+"[Bleifuß-Orange nur als Akzent<sup class=\"proreq-"
+"id\">CS#1790</sup>](1790.md)"
+msgstr ""
+
+#: ../../source/elements/1183.md:55
+msgid "[Das Logo steht nie schräg<sup class=\"proreq-id\">CS#1791</sup>](1791.md)"
+msgstr ""
+

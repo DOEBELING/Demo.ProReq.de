@@ -1,0 +1,299 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/slices/1583.md:3
+msgid "SL#1583 Am Schutzengel teilnehmen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1583.md:13
+#: ../../source/project-management/slices/1583.md:77
+msgid ""
+"Fahrerinnen und Fahrer melden sich für den Schutzengel des Monats an und "
+"wieder ab."
+msgstr "Drivers sign up for the Guardian Angel of the Month and sign off again."
+
+#: ../../source/project-management/slices/1583.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:18
+msgid "Größe (Personentage)"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:19
+msgid "1.5"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:20
+msgid "Rang"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:21
+msgid "3"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:24
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:39
+msgid "deckt ab"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:40
+msgid ""
+"[Am Schutzengel des Monats teilnehmen<sup class=\"proreq-"
+"id\">FL#1371</sup>](../../elements/1371.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:52
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:53
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;ohne"
+" Kapitel&quot;,1]],&quot;q&quot;:1,&quot;a&quot;:[&quot;Reihenfolge des "
+"Buchs&quot;,&quot;Reihenfolge des Buchs "
+"umgekehrt&quot;]}\"></span>Anforderung"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:54
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot"
+";pre-"
+"approved&quot;,1]],&quot;r&quot;:&quot;blockiert&quot;,&quot;p&quot;:&quot"
+";proreq-list-tip-s&quot;}\"></span><button type=\"button\" class=\"th-"
+"tip\" popovertarget=\"proreq-list-tip-s\">Status</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:55
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;im&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;not"
+" implemented&quot;,1]],&quot;p&quot;:&quot;proreq-list-"
+"tip-u&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-u\">Umsetzung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:56
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pl&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;v2&quot;,1]],&quot;t&quot;:&quot;Spätere"
+" Versionen ans Ende&quot;,&quot;p&quot;:&quot;proreq-list-"
+"tip-g&quot;}\"></span><button type=\"button\" class=\"th-tip\" "
+"popovertarget=\"proreq-list-tip-g\">Planung</button>"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:57
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1469\" data-t=\"1.07374e+09|0\" "
+"data-st=\"3|0\" data-im=\"0|0\" data-pl=\"1|0\"></span><span "
+"class=\"c-id\">RQ#1469</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:58
+msgid ""
+"Die Fuhrpark-App muss eine Fahrerin oder einen Fahrer nur nach eigener "
+"Zustimmung am Schutzengel des Monats teilnehmen lassen."
+msgstr ""
+"The Fleet App shall let a driver take part in Guardian Angel of the Month"
+" only with their own consent."
+
+#: ../../source/project-management/slices/1583.md:59
+#: ../../source/project-management/slices/1583.md:64
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\"><span class=\"status\"><span "
+"class=\"proreq-visually-hidden\">pre-approved</span></span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:60
+#: ../../source/project-management/slices/1583.md:65
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:61
+#: ../../source/project-management/slices/1583.md:66
+msgid ""
+"<span class=\"c-pl\" title=\"spätestens in v2\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
+"at the latest</span></span>"
+
+#: ../../source/project-management/slices/1583.md:62
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1470\" data-t=\"1.07374e+09|0\" "
+"data-st=\"3|0\" data-im=\"0|0\" data-pl=\"1|0\"></span><span "
+"class=\"c-id\">RQ#1470</span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:63
+msgid ""
+"Die Fahrerin oder der Fahrer muss die Teilnahme am Schutzengel des Monats"
+" jederzeit beenden können."
+msgstr ""
+"The driver shall be able to end taking part in the Guardian Angel of the "
+"Month at any time."
+
+#: ../../source/project-management/slices/1583.md:73
+msgid "**Größe:** 1,5 Personentage · **Rang:** 3"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:75
+msgid "Umfang"
+msgstr "Scope"
+
+#: ../../source/project-management/slices/1583.md:79
+msgid "Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:81
+msgid "Flow"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:81
+msgid "Teil"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:81
+msgid "Release"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:81
+msgid "Status"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:81
+msgid "Umsetzung"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:81
+#, python-brace-format
+msgid "{need}`FL#1371 [[title]] <1371>`"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:81
+msgid "ganzer Flow"
+msgstr "whole flow"
+
+#: ../../source/project-management/slices/1583.md:81
+msgid "`<=v2` (spätestens in v2)"
+msgstr "`<=v2` (in v2 at the latest)"
+
+#: ../../source/project-management/slices/1583.md:83
+msgid "pre-approved"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:83
+msgid "not implemented"
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:85
+msgid "Umsetzung der Flows: 1 not implemented."
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:87
+msgid "Akzeptanzkriterien"
+msgstr "Acceptance criteria"
+
+#: ../../source/project-management/slices/1583.md:89
+#, python-brace-format
+msgid ""
+"{need}`TC#1524 [[title]] <1524>`. Erwartet: Nach der Anmeldung nimmt die "
+"Fahrerin teil; nach dem Austritt ist sie nicht mehr unter den Kandidaten "
+"der Fuhrparkleitung."
+msgstr ""
+
+#: ../../source/project-management/slices/1583.md:91
+msgid "Ticket anlegen"
+msgstr "Create a ticket"
+
+#: ../../source/project-management/slices/1583.md:94
+#, python-format
+msgid ""
+"[Ticket anlegen](https://github.com/example-bleifuss/fuhrpark-"
+"app/issues/new?title=Am%20Schutzengel%20teilnehmen&body=Specification%3A%20SL%231583%0A%0ASlice%20im%20Buch%3A%20%5BSL%231583%20Am%20Schutzengel%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde"
+"%2Fproject-"
+"management%2Fslices%2F1583.html%29%0A%0AGr%C3%B6%C3%9Fe%3A%201%2C5%20Personentage%20%28Entwickler%20mit"
+"%20KI-"
+"Unterst%C3%BCtzung%29%0A%0A%23%23%20Flows%0A%0A-%20%5BFL%231371%20Am%20Schutzengel%20des%20Monats%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1371.html%29%20%28Use%20Case%20UC%231328%20Eigene%20Verst%C3%B6%C3%9Fe%20einsehen%29%0A%0A%23%23%20Akzeptanzkriterien%0A%0A-%20%5B%20%5D%20%5BTC%231524%20Am%20Schutzengel%20teilnehmen%20und%20austreten%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1524.html%29.%20Erwartet%3A%20Nach%20der%20Anmeldung%20nimmt%20die%20Fahrerin%20teil%3B%20nach%20dem%20Austritt%20ist%20sie%20nicht%20mehr%20unter%20den%20Kandidaten%20der%20Fuhrparkleitung.)"
+msgstr ""
+"[Create ticket](https://github.com/example-bleifuss/fuhrpark-"
+"app/issues/new?title=Am%20Schutzengel%20teilnehmen&body=Specification%3A%20SL%231583%0A%0ASlice%20im%20Buch%3A%20%5BSL%231583%20Am%20Schutzengel%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde"
+"%2Fproject-"
+"management%2Fslices%2F1583.html%29%0A%0AGr%C3%B6%C3%9Fe%3A%201%2C5%20Personentage%20%28Entwickler%20mit"
+"%20KI-"
+"Unterst%C3%BCtzung%29%0A%0A%23%23%20Flows%0A%0A-%20%5BFL%231371%20Am%20Schutzengel%20des%20Monats%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1371.html%29%20%28Use%20Case%20UC%231328%20Eigene%20Verst%C3%B6%C3%9Fe%20einsehen%29%0A%0A%23%23%20Akzeptanzkriterien%0A%0A-%20%5B%20%5D%20%5BTC%231524%20Am%20Schutzengel%20teilnehmen%20und%20austreten%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1524.html%29.%20Erwartet%3A%20Nach%20der%20Anmeldung%20nimmt%20die%20Fahrerin%20teil%3B%20nach%20dem%20Austritt%20ist%20sie%20nicht%20mehr%20unter%20den%20Kandidaten%20der%20Fuhrparkleitung.)"
+
+#: ../../source/project-management/slices/1583.md:97
+msgid ""
+"Der Link öffnet ein neues Ticket, in dem Titel, Feld „Specification“, "
+"Flows, Akzeptanzkriterien und Größe schon ausgefüllt sind. Eine Person "
+"prüft es und legt es an. ProReq legt nie selbst ein Ticket an."
+msgstr ""
+"The link opens a new ticket in which the title, the field "
+"“Specification”, flows, acceptance criteria and size are already filled "
+"in. A person checks it and creates it. ProReq never creates a ticket "
+"itself."
+
+#: ../../source/project-management/slices/1583.md:99
+msgid ""
+"Zum Teilen, Zusammenlegen, neu Schätzen oder neu Einreihen dieses Slices "
+"den Auftrag in ein Ticket schreiben, z. B. „Teile SL#1583 in zwei "
+"Slices“."
+msgstr ""
+"To split, merge, re-estimate or re-order this slice, write the request in"
+" a ticket, e.g. “Split SL#1583 into two slices”."
+

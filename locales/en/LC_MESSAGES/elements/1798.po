@@ -1,0 +1,209 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1798.md:3
+msgid "CS#1798 Schreibweise des Namens"
+msgstr ""
+
+#: ../../source/elements/1798.md:8
+msgid ""
+"Der Name steht im Fließtext als „Kurierdienst Bleifuß“, kurz „Bleifuß“, "
+"und in technischen Namen als „bleifuss“."
+msgstr ""
+"In running text, the name appears as \"Kurierdienst Bleifuß\", short "
+"\"Bleifuß\", and in technical names as \"bleifuss\"."
+
+#: ../../../../../elements/1000-1999/1798.md:10
+msgid ""
+"Das ß gehört zum Namen der Gründerfamilie und bleibt in jedem Text. Nur "
+"wo Technik kein ß kennt, z. B. in Mailadressen, Dateinamen oder einer "
+"Paket-ID der App, steht „bleifuss“ in Kleinbuchstaben. Die Rechtsform "
+"„GmbH“ steht nur in Impressum, Verträgen und Briefköpfen."
+msgstr ""
+"The ß belongs to the founding family's name and stays in every text. Only"
+" where technology does not know ß, e.g. in email addresses, file names or"
+" a package ID of the app, “bleifuss” is written in lower case. The legal "
+"form “GmbH” appears only in the legal notice, contracts and letterheads."
+
+#: ../../../../../elements/1000-1999/1798.md:12
+msgid ""
+"Eine Änderung des Namens trifft Logo, Fahrzeuge, App, Briefvorlagen und "
+"die Mailadressen; das Kapitel „Anwendungen“ nennt sie."
+msgstr ""
+"A change of the name affects the logo, vehicles, app, letter templates "
+"and email addresses; the chapter \"Applications\" lists them."
+
+#: ../../source/elements/1798.md:11
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1798.md:21
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/1798.md:29
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" data-"
+"ui=\"{&quot;asc&quot;:&quot;Aufsteigend "
+"sortieren&quot;,&quot;desc&quot;:&quot;Absteigend "
+"sortieren&quot;,&quot;search&quot;:&quot;Suchen&quot;,&quot;reset&quot;:&quot;Alle"
+" Filter und Sortierungen zurücksetzen&quot;,&quot;page&quot;:&quot;Seite "
+"{page}&quot;,&quot;pages&quot;:&quot;Seiten der "
+"Tabelle&quot;,&quot;all&quot;:&quot;alle "
+"anzeigen&quot;,&quot;shown&quot;:&quot;{shown} von {total} "
+"Zeilen&quot;,&quot;more&quot;:&quot;Beschreibung ganz "
+"anzeigen&quot;,&quot;less&quot;:&quot;Weniger "
+"anzeigen&quot;,&quot;filter&quot;:&quot;Filtern und sortieren: "
+"{column}&quot;,&quot;sorted_asc&quot;:&quot;aufsteigend "
+"sortiert&quot;,&quot;sorted_desc&quot;:&quot;absteigend "
+"sortiert&quot;,&quot;filtered&quot;:&quot;gefiltert&quot;,&quot;close&quot;:&quot;Schließen&quot;,&quot;values&quot;:&quot;Anzeigen&quot;}\""
+" data-n=\"30\"></span>Nr."
+msgstr ""
+
+#: ../../source/elements/1798.md:30
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
+msgstr ""
+
+#: ../../source/elements/1798.md:31
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;kd&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;Open"
+" Point&quot;,1]],&quot;t&quot;:&quot;Danach nach Art "
+"sortieren&quot;}\"></span>Art"
+msgstr ""
+
+#: ../../source/elements/1798.md:32
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1]]}\"></span>Status"
+msgstr ""
+
+#: ../../source/elements/1798.md:33
+#, python-brace-format
+msgid ""
+"<span class=\"tt-c\" hidden "
+"data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;3&quot;,1]]}\"></span>Priorität"
+msgstr ""
+
+#: ../../source/elements/1798.md:34
+msgid ""
+"<span class=\"tt-r\" hidden data-n=\"1880\" data-t=\"0\" data-kd=\"0|0\" "
+"data-st=\"0|0\" data-pr=\"3|0\"></span><span "
+"class=\"c-id\">CO#1880</span>"
+msgstr ""
+
+#: ../../source/elements/1798.md:35
+msgid "[Name der Fuhrpark-App in den App-Stores](1880.md)"
+msgstr ""
+
+#: ../../source/elements/1798.md:37
+msgid "<span class=\"tt-dm\"></span>"
+msgstr ""
+
+#: ../../source/elements/1798.md:39
+msgid ""
+"Die Stores verlangen für jede App einen Namen, den es dort noch nicht "
+"gibt. „Fuhrpark-App“ allein ist vergeben und sagt in der Suche nichts "
+"über den Absender. Für das Release v2 möchte die Fuhrparkleitung die App "
+"auch auf privaten Telefonen anbieten. Dann braucht sie einen Namen, unter"
+" dem Beschäftigte sie finden."
+msgstr ""
+"The stores require for every app a name that does not exist there yet. "
+"“Fuhrpark-App” alone is taken and says nothing about the sender in a "
+"search. For release v2, fleet management wants to offer the app on "
+"private phones too. Then it needs a name under which employees can find "
+"it."
+
+#: ../../source/elements/1798.md:41
+msgid ""
+"Im Rückblick nach sechs Wochen Betrieb (EV#1034) kam ein zweiter Punkt "
+"auf: Wer im Store nach „Bleifuß“ sucht, erwartet eher ein Rennspiel als "
+"eine Fuhrpark-App."
+msgstr ""
+
+#: ../../source/elements/1798.md:43
+msgid "**Optionen**"
+msgstr ""
+
+#: ../../source/elements/1798.md:45
+msgid ""
+"\\- **A (empfohlen):** „Bleifuß Fuhrpark“. Der Name nennt Absender und "
+"Zweck, und in der App heißt sie weiter „Fuhrpark-App“ (CS#1799). Die "
+"Beschreibung im Store sagt im ersten Satz, dass die App nur für "
+"Beschäftigte ist."
+msgstr ""
+"\\- **A (recommended):** “Bleifuß Fuhrpark”. The name says who sends it "
+"and what it is for, and inside the app it is still called “Fleet App” "
+"(CS#1799). The first sentence of the store description says that the app "
+"is only for employees."
+
+#: ../../source/elements/1798.md:46
+msgid ""
+"**B:** „Fuhrpark-App Bleifuß“. Der Name in der App und im Store wäre fast"
+" gleich, ist aber lang und wird auf dem Startbildschirm abgeschnitten."
+msgstr ""
+"**B:** “Fuhrpark-App Bleifuß”. The name in the app and in the store would"
+" be almost the same, but it is long and gets cut off on the home screen."
+
+#: ../../source/elements/1798.md:47
+msgid ""
+"**C:** Ein eigener Produktname, z. B. „Flügelfuß“. Er wäre witzig, "
+"bräuchte aber eine eigene Markenregel und ein eigenes Icon."
+msgstr ""
+"**C:** A product name of its own, e.g. “Flügelfuß”. It would be funny, "
+"but it would need its own brand rule and its own icon."
+
+#: ../../source/elements/1798.md:49
+msgid ""
+"**Vorläufige Annahme:** A. Bis zur Antwort bleibt die App eine interne "
+"App, die nur über die Geräteverwaltung des Kurierdienstes kommt; der Name"
+" im Store ist dafür nicht öffentlich."
+msgstr ""
+"**Provisional assumption:** A. Until the answer comes, the app stays an "
+"internal app that comes only through the courier service's device "
+"management; for that, the name in the store is not public."
+
+#: ../../source/elements/1798.md:50
+msgid "Open Point"
+msgstr ""
+
+#: ../../source/elements/1798.md:51
+msgid ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+msgstr ""
+"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
+"class=\"proreq-visually-hidden\">open</span></span></span><span "
+"class=\"c-sw\">open</span>"
+
+#: ../../source/elements/1798.md:52
+msgid "3"
+msgstr ""
+

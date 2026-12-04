@@ -1,0 +1,105 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1421.md:3
+msgid "RQ#1421 Buchende Person und Ende zeigen"
+msgstr ""
+
+#: ../../source/elements/1421.md:8
+msgid ""
+"Die Disponentin oder der Disponent muss zu jedem gebuchten Fahrzeug die "
+"buchende Person und das Ende der Buchung sehen können."
+msgstr ""
+"The dispatcher shall be able to see, for each booked vehicle, the person "
+"who booked it and the end of the booking."
+
+#: ../../source/elements/1421.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1421.md:19
+msgid "Kano-Kategorie"
+msgstr ""
+
+#: ../../source/elements/1421.md:20
+msgid "Basismerkmal"
+msgstr ""
+
+#: ../../source/elements/1421.md:21
+msgid "Nachweis"
+msgstr ""
+
+#: ../../source/elements/1421.md:22
+msgid ""
+"<https://github.com/example-bleifuss/fuhrpark-app/pull/27>, "
+"<https://github.com/example-bleifuss/fuhrpark-"
+"app/blob/3f9c2a1/app/src/fleet/VehicleDetail.kt#L33>"
+msgstr ""
+
+#: ../../source/elements/1421.md:23
+msgid "Kundennutzen"
+msgstr ""
+
+#: ../../source/elements/1421.md:24
+msgid ""
+"[CS#1141 Will den Überblick, ohne herumzutelefonieren](1141.md): Gökhan "
+"weiß, wen er fragen muss und wann das Fahrzeug zurück ist."
+msgstr ""
+
+#: ../../source/elements/1421.md:27
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1421.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1421.md:42
+msgid "begründet durch"
+msgstr ""
+
+#: ../../source/elements/1421.md:43
+msgid ""
+"[Will den Überblick, ohne herumzutelefonieren<sup class=\"proreq-"
+"id\">CS#1141</sup>](1141.md)"
+msgstr ""
+"[Wants the overview without phoning around<sup class=\"proreq-"
+"id\">CS#1141</sup>](1141.md)"
+
+#: ../../source/elements/1421.md:44
+msgid "geprüft durch"
+msgstr ""
+
+#: ../../source/elements/1421.md:45
+msgid ""
+"[Fuhrpark-Übersicht mit Namen nur für berechtigte Rollen<sup class"
+"=\"proreq-id\">TC#1507</sup>](1507.md)"
+msgstr ""
+
+#: ../../source/elements/1421.md:46
+msgid "realisiert durch"
+msgstr ""
+
+#: ../../source/elements/1421.md:47
+msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgstr ""
+

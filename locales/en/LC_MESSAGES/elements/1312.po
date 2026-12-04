@@ -1,0 +1,207 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1312.md:3
+msgid "UJ#1312 Der Monatsabschluss im Fuhrpark"
+msgstr ""
+
+#: ../../source/elements/1312.md:15
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/elements/1312.md:18
+msgid ""
+"Petra kennt die Tempoverstöße des Vormonats und spricht mit den "
+"Fahrerinnen und Fahrern, die auffallen."
+msgstr ""
+"Petra knows the speeding violations of the previous month and talks to "
+"the drivers who stand out."
+
+#: ../../source/elements/1312.md:27
+msgid "Ablauf"
+msgstr ""
+
+#: ../../source/elements/1312.md:12
+msgid "Am ersten Arbeitstag des Monats schließt Petra den Vormonat ab."
+msgstr "On the first working day of the month, Petra closes the previous month."
+
+#: ../../../../../elements/1000-1999/1312.md:19
+msgid ""
+"**Auswerten.** Petra sieht die Tempoverstöße des Monats je Fahrerin und "
+"Fahrer. Nur sie sieht dabei Namen; alle anderen sehen den Teamwert."
+msgstr ""
+"**Evaluate.** Petra sees the speeding violations of the month for each "
+"driver. Only she sees names; everyone else sees the team value."
+
+#: ../../../../../elements/1000-1999/1312.md:21
+msgid ""
+"**Besprechen.** Petra spricht unter vier Augen mit der Person, die "
+"auffällt. Sie kennt ihre Zahlen schon aus der App."
+msgstr ""
+"**Talk it over.** Petra talks in private with the person who stands out. "
+"She already knows their numbers from the app."
+
+#: ../../../../../elements/1000-1999/1312.md:23
+msgid ""
+"**Würdigen.** Wer am Schutzengel des Monats teilnimmt und keinen Verstoß "
+"hatte, wird in der App geehrt. Ein Pokal ist nicht geplant, ein Lob "
+"schon."
+msgstr ""
+"**Give credit.** Whoever takes part in the Guardian Angel of the Month "
+"and had no violation is honoured in the app. A trophy is not planned, but"
+" praise is."
+
+#: ../../source/elements/1312.md:24
+msgid ""
+"Jedes nötige Gespräch ist geführt. Der Schutzengel des Monats ist geehrt,"
+" wenn jemand teilnimmt."
+msgstr ""
+"Every necessary talk has taken place. The Guardian Angel of the Month has"
+" been honoured, if someone takes part."
+
+#: ../../source/elements/1312.md:31
+msgid "Etappen"
+msgstr ""
+
+#: ../../source/elements/1312.md:34
+msgid "Auswerten"
+msgstr "Evaluate"
+
+#: ../../source/elements/1312.md:40
+msgid ""
+"Petra kennt die Tempoverstöße des Vormonats je Fahrerin und Fahrer und "
+"weiß, mit wem sie sprechen will."
+msgstr ""
+"Petra knows the speeding violations of the previous month per driver and "
+"knows whom she wants to talk to."
+
+#: ../../source/elements/1312.md:47
+msgid "Besprechen"
+msgstr "Discuss"
+
+#: ../../source/elements/1312.md:53
+msgid ""
+"Dennis kennt seine eigenen Tempoverstöße und den anonymen Teamwert, bevor"
+" er mit Petra spricht."
+msgstr ""
+"Dennis knows his own speeding violations and the anonymous team value "
+"before he talks to Petra."
+
+#: ../../source/elements/1312.md:60
+msgid "Würdigen"
+msgstr "Recognise"
+
+#: ../../source/elements/1312.md:66
+msgid ""
+"Petra hat die Fahrerinnen und Fahrer ohne Tempoverstoß, die teilnehmen, "
+"vor dem ganzen Team geehrt."
+msgstr ""
+"Petra has honoured the participating drivers without a speeding violation"
+" in front of the whole team."
+
+#: ../../source/elements/1312.md:72
+msgid "Use-Case-Diagramm"
+msgstr ""
+
+#: ../../source/elements/1312.md:104
+msgid "[CX#1303 Fuhrparkleitung](1303.md)"
+msgstr ""
+
+#: ../../source/elements/1312.md:105 ../../source/elements/1312.md:109
+msgid "Primary Actor von"
+msgstr ""
+
+#: ../../source/elements/1312.md:106 ../../source/elements/1312.md:111
+msgid "[UC#1327 Tempoverstöße des Monats auswerten](1327.md)"
+msgstr ""
+
+#: ../../source/elements/1312.md:107 ../../source/elements/1312.md:117
+#: ../../source/elements/1312.md:120
+msgid "[UC#1319 Schutzengel des Monats ehren](1319.md)"
+msgstr ""
+
+#: ../../source/elements/1312.md:108 ../../source/elements/1312.md:119
+msgid "[CX#1301 Fahrerin oder Fahrer](1301.md)"
+msgstr ""
+
+#: ../../source/elements/1312.md:110 ../../source/elements/1312.md:114
+msgid "[UC#1328 Eigene Verstöße einsehen](1328.md)"
+msgstr ""
+
+#: ../../source/elements/1312.md:112 ../../source/elements/1312.md:115
+#: ../../source/elements/1312.md:121
+msgid "bindet ein"
+msgstr ""
+
+#: ../../source/elements/1312.md:113 ../../source/elements/1312.md:116
+#: ../../source/elements/1312.md:122 ../../source/elements/1312.md:123
+msgid "[UC#1329 Mit dem Firmenkonto anmelden](1329.md)"
+msgstr ""
+
+#: ../../source/elements/1312.md:118 ../../source/elements/1312.md:124
+msgid "Supporting Actor"
+msgstr ""
+
+#: ../../source/elements/1312.md:125
+msgid "[CX#1601 Firmenkonto](1601.md)"
+msgstr ""
+
+#: ../../source/elements/1312.md:129
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1312.md
+msgid "Ableitend"
+msgstr ""
+
+#: ../../source/elements/1312.md:144
+msgid "bedient durch"
+msgstr ""
+
+#: ../../source/elements/1312.md:145
+msgid ""
+"[Schutzengel des Monats ehren<sup class=\"proreq-"
+"id\">UC#1319</sup>](1319.md)"
+msgstr ""
+
+#: ../../source/elements/1312.md:146
+msgid ""
+"[Tempoverstöße des Monats auswerten<sup class=\"proreq-"
+"id\">UC#1327</sup>](1327.md)"
+msgstr ""
+
+#: ../../source/elements/1312.md:147
+msgid "[Eigene Verstöße einsehen<sup class=\"proreq-id\">UC#1328</sup>](1328.md)"
+msgstr ""
+
+#: ../../source/elements/1312.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1312.md:154
+msgid "Actor"
+msgstr ""
+
+#: ../../source/elements/1312.md:155
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgstr ""
+
