@@ -1,34 +1,34 @@
-# Demo: Fuhrpark-App für den Kurierdienst Bleifuß
+# Demo: Fleet App for the Kurierdienst Bleifuß
 
-Ein vollständiges, **fiktives** Beispielprojekt für [ProReq](https://github.com/DOEBELING/ProReq): das Konzept einer
-Handy-App, die zeigt, welches Fahrzeug gerade von wem gebucht oder reserviert ist, die Strafzettel per Foto dem Fahrer
-zur Tatzeit zuordnet und die Tempoverstöße des Monats fair auswertet.
+A complete, **fictitious** sample project of [ProReq](https://github.com/DOEBELING/ProReq): the concept of a mobile
+app that shows which vehicle is booked or reserved by whom right now, assigns every ticket by photo to the driver at the
+time of the offence, and evaluates the speeding violations of the month in a fair way.
 
-**Das Buch:** <https://demo.proreq.de/> (Deutsch und Englisch)
+**The book:** <https://demo.proreq.de/> (German and English)
 
-> Alle Personen, Firmen außer dem DÖBELING Projektbüro, Produkte, Tickets und Links in diesem Repository sind
-> erfunden. Ähnlichkeiten mit echten Kurierdiensten und deren Bleifüßen sind zufällig.
+> All people, companies other than DÖBELING Projektbüro, products, tickets and links in this repository are invented.
+> Any likeness to real courier services and their lead feet ("Bleifuß") is pure chance.
 
-## Was die Demo zeigt
+## What the demo shows
 
-| Bereich | Inhalt |
+| Area | Content |
 |---|---|
-| 1 Projektsteckbrief | Projekt in Kürze, Mission und Vision, Product Goal, Projektziele, Umfang, Meilensteine, Versionen |
-| 2 Projektmanagement | Scrum, Working Agreements, Slices, Concerns (Risiken mit Bewertung, Open Points, Change Requests, Chancen), Risikomatrix, Kalender |
-| 3 Kommunikationsstrategie | nach Hartleben: Bedarfsträger, Bedarfe, Motive, Zielgruppen, Positionierung, Ziele, Kernbotschaften, Maßnahmen |
-| 4 Corporate Identity | Marke, Logo, Farben, Tonalität, Markenregeln |
-| 5 Geschäftsprozesse | nach BABOK: Ist- und Soll-Prozesse, Geschäftsregeln, Geschäftsobjekte, Geschäftsziele |
-| 6 User Journeys | nach Use-Case 3.0: Journeys, Use Cases, Flows, Anforderungen, Testfälle |
-| 7 Architektur | nach arc42: Bausteine, Entscheidungen, technische Regeln, Datenschutz- und Sicherheitskonzept, CI/CD |
-| 8 Lasten- und Pflichtenheft | nach VDI 2519: Systemanforderungen, Schnittstellen, Qualität, Betrieb und Abnahme |
-| 9–11 | Testbericht, Umsetzung, Glossar, KI-Regeln, Marktrecherche und rechtlicher Rahmen |
+| 1 Project profile | project in brief, mission and vision, Product Goal, project goals, scope, milestones, versions |
+| 2 Project management | Scrum, working agreements, slices, concerns (assessed risks, open points, change requests, opportunities), risk matrix, calendar |
+| 3 Communication strategy | after Hartleben: need owners, needs, motives, target groups, positioning, goals, key messages, actions |
+| 4 Corporate identity | brand, logo, colours, tone, brand rules |
+| 5 Business processes | after BABOK: as-is and to-be processes, business rules, business objects, business goals |
+| 6 User journeys | after Use-Case 3.0: journeys, use cases, flows, requirements, test cases |
+| 7 Architecture | after arc42: building blocks, decisions, technical rules, privacy and security concept, CI/CD |
+| 8 Tender and performance specification | after VDI 2519: system requirements, interfaces, quality, operation and acceptance |
+| 9–11 | test report, implementation, glossary, AI rules, market research and legal framework |
 
-Die Git-Historie erzählt, wie das Konzept von Februar bis Mai 2026 entstand: Workshops, KI-Auswertungen mit
-`AI-Model`-Trailer, Freigaben im Vier-Augen-Prinzip (auch „selbst freigegeben“, D83) und der Umsetzungsstand aus dem
-Code ab September 2026.
+The Git history tells how the concept grew from February to May 2026: workshops, AI evaluations with the trailer
+`AI-Model`, four-eyes approvals (also "self-approved", D83), and the implementation status from the code from
+September 2026. The content is written in German; the English book comes from the gettext translation in `locales/en/`.
 
-## Aufbau
+## Layout
 
-Ein ProReq-Projekt aus `templates/new-project`: `project-settings.md`, `people-and-roles.md`, `schemas.json`,
-`elements/` (ein Element je Datei), `context/` (Kontextseiten), `explorations/`, `locales/en/` (Übersetzung) und die
-eine Workflow-Datei `.github/workflows/proreq.yml`, die den stabilen Einstieg `entry.yml@entry` von ProReq aufruft.
+A ProReq project made from `templates/new-project`: `project-settings.md`, `people-and-roles.md`, `schemas.json`,
+`elements/` (one element per file), `context/` (context pages), `explorations/`, `locales/en/` (translation) and the one
+workflow file `.github/workflows/proreq.yml`, which calls the stable entry `entry.yml@entry` of ProReq.
