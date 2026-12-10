@@ -30,9 +30,10 @@ September 2026. The content is written in German; the English book comes from th
 ## Layout
 
 A ProReq project made from `templates/new-project`: `project-settings.md`, `people-and-roles.md`, `schemas.json`,
-`elements/` (one element per file), `context/` (context pages), `explorations/`, `locales/en/` (translation) and the one
-workflow file `.github/workflows/book.yml`.
+`elements/` (one element per file), `context/` (context pages), `explorations/`, `locales/en/` (translation) and the
+workflow file `.github/workflows/proreq.yml` of the template.
 
 The template of a new project calls the stable entry `entry.yml@entry` of ProReq. This public demo cannot do that
-while ProReq is a private repository, so its own workflow installs ProReq from the major line `v0`, builds the book in
-German and English on a GitHub-hosted runner and delivers it with GitHub Pages.
+while ProReq is a private repository, so its own workflow `book.yml` installs ProReq, builds the book in
+German and English on a GitHub-hosted runner and delivers it with GitHub Pages. `proreq.yml` stays in the
+repository but is disabled until ProReq is public.

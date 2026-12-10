@@ -2,7 +2,7 @@
 #
 # The demo is a public repository. It cannot call the reusable workflow entry.yml of the private ProReq
 # repository, so it builds the book itself: on a GitHub-hosted runner (no own runner for a public repository),
-# with ProReq installed from the major line v0 through a read-only token of the App "ProReq Read".
+# with ProReq installed from main (later the major line v0) through a read-only token of the App "ProReq Read".
 name: Book
 
 on:
@@ -44,10 +44,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: Install ProReq (major line v0)
+      - name: Install ProReq (main until the line v0 has the settings of D253 to D255)
         env:
           TOKEN: ${{ steps.read-token.outputs.token }}
-        run: python -m pip install --quiet "proreq @ git+https://x-access-token:${TOKEN}@github.com/DOEBELING/ProReq@v0"
+        run: python -m pip install --quiet "proreq @ git+https://x-access-token:${TOKEN}@github.com/DOEBELING/ProReq@main"
       - name: Carry out the open migrations (D232)
         run: proreq migrate
       - name: Check the project
