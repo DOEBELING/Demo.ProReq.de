@@ -2,7 +2,13 @@
 #
 # The demo is a public repository. It cannot call the reusable workflow entry.yml of the private ProReq
 # repository, so it builds the book itself: on a GitHub-hosted runner (no own runner for a public repository),
-# with ProReq installed from main (later the major line v0) through a read-only token of the App "ProReq Read".
+# with ProReq installed through a read-only token of the App "ProReq Read".
+#
+# Which ProReq: on a release of ProReq (repository_dispatch `proreq-release` from ProReq's release.yml, D231,
+# D256; the demo has the topic `proreq`) exactly the released tag of `client_payload.tag`. Otherwise PROREQ_REF.
+# PROREQ_REF is `main` for now, because the line v0 (3e7f6f2) does not know book_delivery.method and noindex
+# (D253 to D255) yet; set it back to `v0` as soon as the line v0 knows these settings. A daily run is the safety
+# net, so that the demo is at most one day behind ProReq even without a dispatch.
 name: Book
 
 on:
@@ -11,6 +17,11 @@ on:
   workflow_dispatch:
   repository_dispatch:
     types: [proreq-release, proreq-book]
+  schedule:
+    - cron: "17 3 * * *"
+
+env:
+  PROREQ_REF: main
 
 permissions:
   contents: read
@@ -44,10 +55,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: Install ProReq (main until the line v0 has the settings of D253 to D255)
+      - name: Install ProReq (the released tag of a dispatch, else PROREQ_REF)
         env:
           TOKEN: ${{ steps.read-token.outputs.token }}
-        run: python -m pip install --quiet "proreq @ git+https://x-access-token:${TOKEN}@github.com/DOEBELING/ProReq@main"
+          RELEASE_TAG: ${{ github.event.client_payload.tag }}
+        run: |
+          ref="${RELEASE_TAG:-$PROREQ_REF}"
+          case "$ref" in *[!A-Za-z0-9._/-]*) echo "::error::unexpected ProReq ref: $ref"; exit 1;; esac
+          echo "::notice::ProReq $ref"
+          python -m pip install --quiet "proreq @ git+https://x-access-token:${TOKEN}@github.com/DOEBELING/ProReq@${ref}"
       - name: Carry out the open migrations (D232)
         run: proreq migrate
       - name: Check the project
