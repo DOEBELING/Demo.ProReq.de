@@ -68,6 +68,10 @@ msgid ""
 "von Fahrerdaten belegen können](1147.md): Der Datenschutz kann zeigen, "
 "dass nur eine Rolle die Namen sieht."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](1144.md): Dennis is not "
+"shown up in front of the whole team., [CS#1147 Wants to be able to prove "
+"every processing of driver data](1147.md): Data protection can show that "
+"only one role sees the names."
 
 #: ../../source/elements/1463.md:30
 msgid "Verknüpfungen"

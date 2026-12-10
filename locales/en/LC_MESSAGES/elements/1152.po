@@ -53,6 +53,8 @@ msgid ""
 "Ihr Kernmotiv: Sie wollen keinen Ärger mit der Bußgeldstelle (CS#1142). "
 "Kosten und Haftung zu senken (CS#1143) kommt an zweiter Stelle."
 msgstr ""
+"Their key motive: they want no trouble with the fine office (CS#1142). "
+"Lowering costs and liability (CS#1143) comes second."
 
 #: ../../source/elements/1152.md:14
 msgid "Angaben"

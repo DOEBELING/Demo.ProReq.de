@@ -39,6 +39,10 @@ msgid ""
 "Abnahmeumgebung. Die Pipeline selbst ist eine Vorgabe des Kunden "
 "(RQ#1615); welche Schritte sie hat, hat das Team festgelegt."
 msgstr ""
+"Reason: only this way is every state in main checked and deliverable. A "
+"red step stops the pipeline; then no version goes to the acceptance "
+"environment. The pipeline itself is a requirement of the customer "
+"(RQ#1615); the team decided which steps it has."
 
 #: ../../source/elements/1664.md:11
 msgid "Angaben"

@@ -81,6 +81,8 @@ msgid ""
 "Die Regeln dazu: Die Kontrolle findet spätestens alle 6 Monate statt "
 "(RQ#1232). Ohne gültige Kontrolle bucht niemand ein Fahrzeug (RQ#1231)."
 msgstr ""
+"The rules for this: the check takes place at least every 6 months "
+"(RQ#1232). Without a valid check, nobody can book a vehicle (RQ#1231)."
 
 #: ../../../../../elements/1000-1999/1205.md:23
 msgid "**Schwachstellen**"

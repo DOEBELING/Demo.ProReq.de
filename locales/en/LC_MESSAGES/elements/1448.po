@@ -64,6 +64,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Dennis kann"
 " sich äußern, bevor sein Name an die Behörde geht."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](1144.md): Dennis can "
+"comment before his name goes to the authority."
 
 #: ../../source/elements/1448.md:27
 msgid "Verknüpfungen"

@@ -47,6 +47,13 @@ msgid ""
 " für die Architektur: Der Auswertungsdienst arbeitet mit Pseudonymen "
 "(ARC9#1683)."
 msgstr ""
+"The technical evaluation of behaviour needs the co-determination of the "
+"works council (§ 87(1) no. 6 BetrVG). The management and the works "
+"council agreed on 9 April 2026 (EV#1028); the works agreement has been "
+"signed since July 2026 (MS#1012). The agreement allows only fleet "
+"management to evaluate data by name; each driver sees only their own "
+"values and the anonymous team value. Consequence for the architecture: "
+"the evaluation service works with pseudonyms (ARC9#1683)."
 
 #: ../../source/elements/1612.md:16
 msgid "Angaben"

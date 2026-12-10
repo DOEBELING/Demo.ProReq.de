@@ -65,6 +65,9 @@ msgid ""
 "[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu suchen](1140.md): Die"
 " nächste Fahrerin bekommt das Fahrzeug, sobald Lena es abgestellt hat."
 msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](1140.md): The next driver gets the vehicle as soon as Lena has "
+"parked it."
 
 #: ../../source/elements/1429.md:27
 msgid "Verknüpfungen"

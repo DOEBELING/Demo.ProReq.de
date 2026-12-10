@@ -38,6 +38,9 @@ msgid ""
 " der Betrieb des Kurierdienstes. Beides darf keinen Verstoß einer Person "
 "zeigen (RQ#1611)."
 msgstr ""
+"Reason: push notices appear on the lock screen; the courier service's "
+"operations staff see the logs. Neither may show a person's violation "
+"(RQ#1611)."
 
 #: ../../source/elements/1663.md:11
 msgid "Angaben"

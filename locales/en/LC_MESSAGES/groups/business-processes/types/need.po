@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/business-processes/types/need.md:6
 msgid "Needs: Geschäftsprozesse (4)"
-msgstr ""
+msgstr "Needs: Business Processes (4)"
 
 #: ../../source/groups/business-processes/types/need.md:8
 msgid ""

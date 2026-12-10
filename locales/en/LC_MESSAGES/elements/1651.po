@@ -52,6 +52,12 @@ msgid ""
 "Auswertung liest zudem nur Pseudonyme und braucht deshalb eine eigene "
 "Grenze (ARC9#1683)."
 msgstr ""
+"**Whitebox:** The backend is cut along business areas: booking, receipts,"
+" evaluation and login. Reason: the rules for tickets and for the "
+"evaluation change with the works agreement (RQ#1612). It should be "
+"possible to change them without touching the booking. Also, the "
+"evaluation reads only pseudonyms and therefore needs a boundary of its "
+"own (ARC9#1683)."
 
 #: ../../source/elements/1651.md:10
 msgid "Verknüpfungen"

@@ -387,7 +387,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1576.md:126
 msgid "Umsetzung der Flows: 1 verified, 1 implemented."
-msgstr ""
+msgstr "Implementation of the flows: 1 verified, 1 implemented."
 
 #: ../../source/project-management/slices/1576.md:128
 msgid "Akzeptanzkriterien"
@@ -400,6 +400,9 @@ msgid ""
 "Angaben des Testfotos und die Frist 24.03.2026. Der Fall hat das Foto als"
 " Beleg, Byte für Byte gleich dem Testfoto."
 msgstr ""
+"{need}`TC#1512 [[title]] <1512>`. Expected: the app shows the four "
+"details of the test photo and the deadline 24.03.2026. The case has the "
+"photo as a receipt, byte for byte the same as the test photo."
 
 #: ../../source/project-management/slices/1576.md:131
 #, python-brace-format
@@ -407,6 +410,8 @@ msgid ""
 "{need}`TC#1515 [[title]] <1515>`. Erwartet: Im Eingang der "
 "Fuhrparkleitung liegt ein Foto mit „fahrerin-01“ als Absenderin."
 msgstr ""
+"{need}`TC#1515 [[title]] <1515>`. Expected: fleet management's inbox has "
+"a photo with “fahrerin-01” as the sender."
 
 #: ../../source/project-management/slices/1576.md:133
 msgid ""

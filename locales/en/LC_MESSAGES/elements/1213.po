@@ -31,6 +31,10 @@ msgid ""
 "auf dem Hof. Die Buchungen der Fuhrpark-App zeigen, wann wie viele "
 "Fahrzeuge wirklich fahren."
 msgstr ""
+"The courier service leases 38 vehicles. Nobody knows today whether that "
+"is too many or too few: in the morning vehicles are missing, in the "
+"afternoon many stand in the yard. The bookings in the Fleet App show when"
+" how many vehicles really drive."
 
 #: ../../../../../elements/1000-1999/1213.md:13
 msgid ""

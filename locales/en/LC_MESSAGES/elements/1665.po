@@ -37,6 +37,8 @@ msgid ""
 "Grund: Ein Signaturschlüssel auf einem Laptop wäre das größte Risiko der "
 "Lieferkette (CO#1707)."
 msgstr ""
+"Reason: a signing key on a laptop would be the biggest risk in the supply"
+" chain (CO#1707)."
 
 #: ../../source/elements/1665.md:11
 msgid "Angaben"

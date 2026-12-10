@@ -62,6 +62,9 @@ msgid ""
 "[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu suchen](1140.md): "
 "Lena hat ihr Fahrzeug sicher, bevor jemand anderes den Schlüssel nimmt."
 msgstr ""
+"[CS#1140 Wants to start the route on time without looking for "
+"keys](1140.md): Lena has her vehicle secured before anyone else takes the"
+" key."
 
 #: ../../source/elements/1402.md:27
 msgid "Verknüpfungen"

@@ -44,6 +44,11 @@ msgid ""
 "ist der Texterkennungsdienst in der EU, der Fotos nur kurz verarbeitet "
 "(ARC9#1681)."
 msgstr ""
+"A requirement of the management and the courier service's IT. Consequence"
+" for the architecture: no cloud service for the database and file "
+"storage; the backend runs on the customer's platform (ARC9#1682). The "
+"only exception is the text recognition service in the EU, which processes"
+" photos only briefly (ARC9#1681)."
 
 #: ../../source/elements/1610.md:16
 msgid "Angaben"

@@ -42,6 +42,9 @@ msgid ""
 " aus der App. Heute bekommt sie in v1 nur eine Nachricht mit dem Beleg "
 "und bucht in der Lohnbuchhaltung."
 msgstr ""
+"Idea from Sandra Okafor: accounting books closed cases directly from the "
+"app. Today, in v1, she only gets a message with the receipt and books it "
+"in payroll accounting."
 
 #: ../../source/elements/1318.md:14
 msgid "Angaben"

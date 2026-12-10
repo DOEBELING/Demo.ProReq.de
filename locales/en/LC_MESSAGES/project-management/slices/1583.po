@@ -242,7 +242,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1583.md:85
 msgid "Umsetzung der Flows: 1 not implemented."
-msgstr ""
+msgstr "Implementation of the flows: 1 not implemented."
 
 #: ../../source/project-management/slices/1583.md:87
 msgid "Akzeptanzkriterien"
@@ -255,6 +255,9 @@ msgid ""
 "Fahrerin teil; nach dem Austritt ist sie nicht mehr unter den Kandidaten "
 "der Fuhrparkleitung."
 msgstr ""
+"{need}`TC#1524 [[title]] <1524>`. Expected: after signing up, the driver "
+"takes part; after opting out, she is no longer among fleet management's "
+"candidates."
 
 #: ../../source/project-management/slices/1583.md:91
 msgid "Ticket anlegen"

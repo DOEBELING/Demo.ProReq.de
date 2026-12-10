@@ -54,6 +54,9 @@ msgid ""
 "„anhoerung-01.jpg“: „N-TE 107“, 03.03.2026, 14:37 Uhr, Fürth, 23 km/h zu "
 "schnell."
 msgstr ""
+"Test account “fuhrpark-01” with the role fleet management; test photo "
+"“anhoerung-01.jpg”: “N-TE 107”, 03.03.2026, 14:37, Fürth, 23 km/h too "
+"fast."
 
 #: ../../source/elements/1512.md:23
 msgid "Erwartetes Ergebnis"

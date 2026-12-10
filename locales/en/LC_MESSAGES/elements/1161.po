@@ -30,6 +30,9 @@ msgid ""
 "falsch und muss korrigiert werden. Die zweite Umfrage des Betriebsrats "
 "folgt im Dezember 2026."
 msgstr ""
+"Task: correct the picture. The feeling “the app watches me” is wrong and "
+"must be corrected. The works council's second survey follows in December "
+"2026."
 
 #: ../../source/elements/1161.md:10
 msgid "Angaben"
@@ -68,6 +71,8 @@ msgid ""
 "Anteil der Fahrerinnen und Fahrer, die in der anonymen Umfrage des "
 "Betriebsrats der Aussage zustimmen: Die App dient der Überwachung"
 msgstr ""
+"Share of drivers who agree with this statement in the works council's "
+"anonymous survey: The app is used for surveillance"
 
 #: ../../source/elements/1161.md:26
 msgid "Ausgangswert"
@@ -299,6 +304,10 @@ msgid ""
 "Geschäftsführung. Die zweite Umfrage des Betriebsrats im Dezember 2026 "
 "zeigt, ob das reicht."
 msgstr ""
+"Countermeasure: the Q&A session (CS#1182) and the info sheet (CS#1183) "
+"come before the go-live, and the works council speaks, not the "
+"management. The works council's second survey in December 2026 shows "
+"whether that is enough."
 
 #: ../../source/elements/1161.md:102
 msgid "Risk"

@@ -37,6 +37,8 @@ msgid ""
 "Grund: Die Barrierefreiheit (RQ#1635) lässt sich nur zum Teil automatisch"
 " prüfen. Die Prüfung steht als Haken in der Vorlage für Pull Requests."
 msgstr ""
+"Reason: accessibility (RQ#1635) can only partly be checked automatically."
+" The check is a tick box in the template for pull requests."
 
 #: ../../source/elements/1671.md:11
 msgid "Angaben"

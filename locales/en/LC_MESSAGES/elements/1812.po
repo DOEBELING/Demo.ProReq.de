@@ -83,12 +83,17 @@ msgid ""
 "Eine neutrale Form geht vor, wenn es sie natürlich gibt: "
 "„Fuhrparkleitung“, „Disposition“, „Beschäftigte“, „alle, die fahren“."
 msgstr ""
+"A neutral form comes first if a natural one exists: “Fuhrparkleitung” "
+"(fleet management), “Disposition” (dispatch), “Beschäftigte” (employees),"
+" “alle, die fahren” (everyone who drives)."
 
 #: ../../../../../elements/1000-1999/1812.md:24
 msgid ""
 "Die Paarform nennt die weibliche Form zuerst: „Fahrerinnen und Fahrer“, "
 "„die Disponentin oder der Disponent“."
 msgstr ""
+"The pair form names the female form first: “Fahrerinnen und Fahrer”, “die"
+" Disponentin oder der Disponent”."
 
 #: ../../../../../elements/1000-1999/1812.md:25
 msgid ""
@@ -96,6 +101,10 @@ msgid ""
 "der Fahrer muss …“. Bei einem Pronomen danach steht „sie oder er“ nur, "
 "wenn der Satz sonst unklar wird; besser ist es, den Satz umzustellen."
 msgstr ""
+"In a requirement, the pair form is the subject: “Die Fahrerin oder der "
+"Fahrer muss …” (the driver shall …). For a pronoun after it, write “sie "
+"oder er” only if the sentence would otherwise be unclear; it is better to"
+" rearrange the sentence."
 
 #: ../../../../../elements/1000-1999/1812.md:26
 msgid ""
@@ -109,6 +118,9 @@ msgid ""
 "„Fahrer zur Tatzeit“, „Fahrzeugführer“. Sie bezeichnen eine "
 "Rechtsstellung, keine Person des Projekts."
 msgstr ""
+"Fixed legal terms stay unchanged: “keeper” (CX#1752), “driver at the time"
+" of the offence”, “person in charge of the vehicle”. They name a legal "
+"position, not a person in the project."
 
 #: ../../source/elements/1812.md:11
 msgid "Angaben"

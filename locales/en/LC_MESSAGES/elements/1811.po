@@ -48,6 +48,9 @@ msgid ""
 "Fahrer (CX#1301), Disponentin oder Disponent (CX#1302), Fuhrparkleitung "
 "(CX#1303) und Buchhaltung (CX#1304)."
 msgstr ""
+"Allowed roles are the actors of the use case model: driver (CX#1301), "
+"dispatcher (CX#1302), fleet management (CX#1303) and accounting "
+"(CX#1304)."
 
 #: ../../../../../elements/1000-1999/1811.md:15
 msgid ""
@@ -56,6 +59,9 @@ msgid ""
 "(DPR#104). Wer im Projekt wer ist, steht auf der Seite „Menschen und "
 "Rollen“."
 msgstr ""
+"Names stay where they belong: a flow tells a story with a named person, "
+"e.g. Lena Hofmann, and concrete data (DPR#104). Who is who in the project"
+" is on the page “People and roles”."
 
 #: ../../../../../elements/1000-1999/1811.md:17
 msgid ""
@@ -64,6 +70,10 @@ msgid ""
 "bestimmte Person habe viele Verstöße. Testdaten nutzen deshalb erfundene "
 "Personen, nie die Beteiligten des Projekts."
 msgstr ""
+"In a project about speeding violations, the rule has a second reason: no "
+"requirement and no test case may give the impression that a certain "
+"person has many violations. Test data therefore uses invented people, "
+"never the people in the project."
 
 #: ../../source/elements/1811.md:11
 msgid "Verknüpfungen"

@@ -40,6 +40,9 @@ msgid ""
 " über die Leasingverträge fällt bis 30.09.2027, nach sechs Monaten "
 "Buchungsdaten."
 msgstr ""
+"**Target:** use of the vehicles between 6:00 and 18:00; starting value "
+"unknown, target: at least 75 % on average. The decision on the leasing "
+"contracts is made by 30.09.2027, after six months of booking data."
 
 #: ../../source/elements/1224.md:10
 msgid "Verknüpfungen"

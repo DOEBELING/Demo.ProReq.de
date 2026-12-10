@@ -62,6 +62,8 @@ msgid ""
 "[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu suchen](1140.md): "
 "Lena fährt los, ohne Daten noch einmal einzugeben."
 msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](1140.md): Lena drives off without entering data again."
 
 #: ../../source/elements/1409.md:27
 msgid "Verknüpfungen"

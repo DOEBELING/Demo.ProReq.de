@@ -329,7 +329,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1577.md:112
 msgid "Umsetzung der Flows: 1 failed, 1 implemented."
-msgstr ""
+msgstr "Implementation of the flows: 1 failed, 1 implemented."
 
 #: ../../source/project-management/slices/1577.md:114
 msgid "Akzeptanzkriterien"
@@ -342,6 +342,9 @@ msgid ""
 "dem Hochladen zeigt die App den Hinweis und die Felder für die Eingabe "
 "von Hand. Der Fall wird mit den eingetippten Angaben gespeichert."
 msgstr ""
+"{need}`TC#1513 [[title]] <1513>`. Expected: at most 10 seconds after the "
+"upload, the app shows the notice and the fields for manual entry. The "
+"case is saved with the typed-in details."
 
 #: ../../source/project-management/slices/1577.md:117
 #, python-brace-format
@@ -349,6 +352,8 @@ msgid ""
 "{need}`TC#1514 [[title]] <1514>`. Erwartet: Die App legt keinen neuen "
 "Fall an. Der bestehende Fall hat zwei Belege."
 msgstr ""
+"{need}`TC#1514 [[title]] <1514>`. Expected: the app does not create a new"
+" case. The existing case has two receipts."
 
 #: ../../source/project-management/slices/1577.md:119
 msgid ""

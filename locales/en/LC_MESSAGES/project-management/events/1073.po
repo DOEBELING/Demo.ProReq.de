@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/project-management/events/1073.md:3
 msgid "EV#1073 Sprint Review 9: Erste Schritte zu v2"
-msgstr ""
+msgstr "EV#1073 Sprint Review 9: first steps towards v2"
 
 #: ../../../../../elements/1000-1999/1073.md:11
 msgid "**Agenda**"
@@ -30,7 +30,7 @@ msgstr "**Agenda**"
 
 #: ../../../../../elements/1000-1999/1073.md:13
 msgid "Vorführung: eigene Verstöße einsehen (UC#1328) hinter einem Feature-Flag"
-msgstr ""
+msgstr "Demo: view one's own violations (UC#1328) behind a feature flag"
 
 #: ../../../../../elements/1000-1999/1073.md:14
 msgid "Planung des Beta-Tests von v2 im Februar"

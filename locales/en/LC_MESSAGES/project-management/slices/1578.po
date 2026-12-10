@@ -391,7 +391,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1578.md:129
 msgid "Umsetzung der Flows: 1 verified, 2 implemented."
-msgstr ""
+msgstr "Implementation of the flows: 1 verified, 2 implemented."
 
 #: ../../source/project-management/slices/1578.md:131
 msgid "Akzeptanzkriterien"
@@ -405,6 +405,10 @@ msgid ""
 "Nachricht für „fahrer-02“ an. Nach seiner Antwort steht der Fall auf "
 "„Fahrer ermittelt“."
 msgstr ""
+"{need}`TC#1516 [[title]] <1516>`. Expected: the app names the booking of "
+"“fahrer-02”. After the assignment, a message for “fahrer-02” arrives "
+"within 5 minutes. After his answer, the case has the status “Driver "
+"found”."
 
 #: ../../source/project-management/slices/1578.md:134
 #, python-brace-format
@@ -413,6 +417,9 @@ msgid ""
 "zur Tatzeit“ und die Buchungen bis 6:00 Uhr und ab 9:30 Uhr. Die "
 "Rückfrage erscheint bei „dispo-01“."
 msgstr ""
+"{need}`TC#1517 [[title]] <1517>`. Expected: the app shows “no booking at "
+"the time of the offence” and the bookings until 6:00 and from 9:30. The "
+"query appears for “dispo-01”."
 
 #: ../../source/project-management/slices/1578.md:135
 #, python-brace-format
@@ -421,6 +428,9 @@ msgid ""
 "nimmt „Übergabe 14 Uhr“ an. Die Fuhrparkleitung sieht die Begründung "
 "neben der Buchung."
 msgstr ""
+"{need}`TC#1518 [[title]] <1518>`. Expected: the app rejects “no” and "
+"accepts “Handover 14:00”. Fleet management sees the reason next to the "
+"booking."
 
 #: ../../source/project-management/slices/1578.md:137
 msgid ""

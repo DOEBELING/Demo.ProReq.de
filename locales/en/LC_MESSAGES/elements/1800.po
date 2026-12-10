@@ -44,11 +44,11 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1800.md:12
 msgid "Passt: „Alle, die heute fahren“, „Dein Fahrzeug“, „Fuhrparkleitung“."
-msgstr ""
+msgstr "Fits: “Everyone driving today”, “Your vehicle”, “Fleet management”."
 
 #: ../../../../../elements/1000-1999/1800.md:13
 msgid "Passt nicht: „Fahrer*innen“, „Fahrer:innen“, „FahrerInnen“."
-msgstr ""
+msgstr "Does not fit: “Fahrer*innen”, “Fahrer:innen”, “FahrerInnen”."
 
 #: ../../source/elements/1800.md:11
 msgid "Verknüpfungen"

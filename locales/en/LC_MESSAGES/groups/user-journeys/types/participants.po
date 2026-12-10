@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/user-journeys/types/participants.md:6
 msgid "Actors \\& Systems: User Journeys (8)"
-msgstr ""
+msgstr "Actors \\& Systems: User Journeys (8)"
 
 #: ../../source/groups/user-journeys/types/participants.md:8
 msgid ""

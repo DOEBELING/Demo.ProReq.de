@@ -46,6 +46,8 @@ msgid ""
 "Das gilt auch für den Heckaufkleber auf schrägen Flächen der Transporter:"
 " Er klebt so, dass das Logo für den Blick von hinten waagerecht steht."
 msgstr ""
+"This also applies to the rear sticker on sloped surfaces of the vans: it "
+"is placed so that the logo looks horizontal when seen from behind."
 
 #: ../../source/elements/1791.md:11
 msgid "Verknüpfungen"

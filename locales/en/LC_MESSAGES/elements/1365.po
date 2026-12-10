@@ -51,6 +51,8 @@ msgid ""
 "**Teamwert sehen.** Die Fuhrpark-App zeigt den anonymen Teamwert: 0,6 "
 "Tempoverstöße je Fahrerin und Fahrer (RQ#1465)."
 msgstr ""
+"**See the team value.** The Fleet App shows the anonymous team value: 0.6"
+" speeding violations per driver (RQ#1465)."
 
 #: ../../../../../elements/1000-1999/1365.md:22
 msgid ""
@@ -315,6 +317,9 @@ msgid ""
 "unverhältnismäßig. An ihre Stelle tritt der Schutzengel des Monats "
 "(CX#1767)."
 msgstr ""
+"Wish of the management. Rejected on 09.04.2026 (CO#1060): the works "
+"council does not agree, and the DPIA considers the list disproportionate."
+" The Guardian Angel of the Month takes its place (CX#1767)."
 
 #: ../../source/elements/1365.md:77
 msgid ""

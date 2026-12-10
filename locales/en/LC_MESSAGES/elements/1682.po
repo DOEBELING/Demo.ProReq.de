@@ -108,10 +108,12 @@ msgid ""
 "Gut: Sicherung, Überwachung und Updates laufen wie für die anderen "
 "Systeme des Kurierdienstes."
 msgstr ""
+"Good: backup, monitoring and updates work as for the other systems of the"
+" courier service."
 
 #: ../../../../../elements/1000-1999/1682.md:35
 msgid "Gut: Kein weiterer Vertrag zur Auftragsverarbeitung für den Betrieb."
-msgstr ""
+msgstr "Good: no further data processing agreement for operations."
 
 #: ../../../../../elements/1000-1999/1682.md:36
 msgid ""
@@ -119,6 +121,9 @@ msgid ""
 "keinen zweiten Standort. Die eigene Buchung ohne Netz (RQ#1633) und das "
 "Schlüsselbrett überbrücken einen Ausfall am Morgen."
 msgstr ""
+"Bad: availability depends on the only data centre; there is no second "
+"site. Your own booking without a network (RQ#1633) and the key board "
+"bridge a failure in the morning."
 
 #: ../../source/elements/1682.md:10
 msgid "Verknüpfungen"

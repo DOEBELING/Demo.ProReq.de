@@ -31,6 +31,10 @@ msgid ""
 "Konzeptfreigabe erreicht (GO#1002). Die Umsetzung beginnt am 18. Mai 2026"
 " mit dem ersten Sprint."
 msgstr ""
+"Heiko Bleifuß approves the concept by email: “Approved. And please finish"
+" before Christmas, not after.” This reaches the project goal of concept "
+"approval (GO#1002). Implementation starts on 18 May 2026 with the first "
+"sprint."
 
 #: ../../source/project-management/events/1032.md:12
 msgid "Ergebnisse"

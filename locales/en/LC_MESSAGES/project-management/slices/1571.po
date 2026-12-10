@@ -241,7 +241,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1571.md:85
 msgid "Umsetzung der Flows: 1 implemented."
-msgstr ""
+msgstr "Implementation of the flows: 1 implemented."
 
 #: ../../source/project-management/slices/1571.md:87
 msgid "Akzeptanzkriterien"
@@ -254,6 +254,9 @@ msgid ""
 "7:15 Uhr. Um 7:12 Uhr kommt beim Mock des Push-Dienstes genau eine "
 "Nachricht für „fahrerin-01“ an."
 msgstr ""
+"{need}`TC#1503 [[title]] <1503>`. Expected: the app names “N-TE 103” at "
+"7:15. At 7:12, exactly one message for “fahrerin-01” arrives at the mock "
+"of the push service."
 
 #: ../../source/project-management/slices/1571.md:91
 msgid ""

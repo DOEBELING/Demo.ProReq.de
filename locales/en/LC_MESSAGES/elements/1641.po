@@ -43,6 +43,9 @@ msgid ""
 "Ermittlung des Fahrers zur Tatzeit unmöglich machen. Nachweis: Test der "
 "Wiederherstellung durch die IT des Kurierdienstes einmal im Jahr."
 msgstr ""
+"Failure scenario. A lost morning full of bookings would make it "
+"impossible to find the driver at the time of the offence. Evidence: "
+"restore test by the courier service's IT once a year."
 
 #: ../../source/elements/1641.md:16
 msgid "Angaben"

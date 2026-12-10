@@ -43,6 +43,10 @@ msgid ""
 "Stunden beginnen oder gerade laufen. Nachweis: Test im Flugmodus auf "
 "beiden Plattformen."
 msgstr ""
+"Failure scenario. There is no mobile network in the underground car park "
+"of the depot. So the app shows only bookings that start in the next "
+"twelve hours or are running now. Evidence: a test in flight mode on both "
+"platforms."
 
 #: ../../source/elements/1633.md:16
 msgid "Angaben"

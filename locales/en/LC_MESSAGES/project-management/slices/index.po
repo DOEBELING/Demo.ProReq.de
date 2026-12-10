@@ -37,6 +37,10 @@ msgid ""
 "KI-Unterstützung arbeiten: etwa 3 Personentage je Slice; ein großer Slice"
 " hat mehr als 5 Personentage, kein Slice mehr als 6 Personentage."
 msgstr ""
+"A slice is a work package with a scope and a size (Use-Case 3.0). It is "
+"not a requirement. Sizes are person-days of developers who work with AI "
+"support: about 3 person-days per slice; a large slice has more than 5 "
+"person-days, and no slice has more than 6 person-days."
 
 #: ../../source/project-management/slices/index.md:9
 msgid "Slices ohne Ticket, nach Rang"

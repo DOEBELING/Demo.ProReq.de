@@ -109,6 +109,11 @@ msgid ""
 "Dienst speichert nichts, und die App entfernt die EXIF-Daten vorher "
 "(ARC8#1662)."
 msgstr ""
+"A loses on the quality of the recognition. C loses on cost: training our "
+"own models for forms does not pay off at about 40 notices a month. The "
+"data protection officer Dr. Miriam Sauer (PE#1112) checked B in the "
+"workshop on the DPIA (EV#1027). Conditions: the service stores nothing, "
+"and the app removes the EXIF data first (ARC8#1662)."
 
 #: ../../../../../elements/1000-1999/1681.md:33
 msgid "Konsequenzen"
@@ -117,7 +122,7 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1681.md:35
 #, python-format
 msgid "Gut: Die Fuhrparkleitung trägt bei 96 % der Felder nichts von Hand ein."
-msgstr ""
+msgstr "Good: fleet management enters nothing by hand for 96 % of the fields."
 
 #: ../../../../../elements/1000-1999/1681.md:36
 msgid ""
@@ -125,12 +130,15 @@ msgid ""
 "Kurierdienstes. Das ist eine Ausnahme von der Vorgabe zum Speicherort "
 "(RQ#1610), die die Geschäftsführung freigegeben hat (CO#1701)."
 msgstr ""
+"Bad: for a few seconds the photo leaves the courier service's data "
+"centre. This is an exception to the rule on the storage location "
+"(RQ#1610), which the management has approved (CO#1701)."
 
 #: ../../../../../elements/1000-1999/1681.md:37
 msgid ""
 "Schlecht: Ohne den Dienst muss die Fuhrparkleitung alle Felder von Hand "
 "eintragen."
-msgstr ""
+msgstr "Bad: without the service, fleet management must enter all fields by hand."
 
 #: ../../source/elements/1681.md:10
 msgid "Verknüpfungen"

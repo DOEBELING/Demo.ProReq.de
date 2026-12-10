@@ -54,6 +54,8 @@ msgid ""
 "**Fahrer nennen.** Gökhan antwortet mit seinem Tourplan: Dennis hatte die"
 " Frühtour, hat aber nicht gebucht."
 msgstr ""
+"**Name the driver.** Gökhan answers with his route plan: Dennis had the "
+"early route but did not book."
 
 #: ../../../../../elements/1000-1999/1356.md:23
 msgid "Weiter mit Schritt 3 des Basic Flows."

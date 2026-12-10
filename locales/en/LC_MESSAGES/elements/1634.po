@@ -43,6 +43,9 @@ msgid ""
 "Fahrzeug für die Disposition noch als gebucht in der Übersicht. Nachweis:"
 " Test im Flugmodus auf beiden Plattformen."
 msgstr ""
+"Failure scenario. Without this rule, a returned vehicle would still show "
+"as booked in the overview for dispatch. Evidence: a test in flight mode "
+"on both platforms."
 
 #: ../../source/elements/1634.md:16
 msgid "Angaben"

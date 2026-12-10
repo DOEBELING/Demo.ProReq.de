@@ -39,6 +39,10 @@ msgid ""
 "Monatsauswertung vor der Einführung sichtbar wird. Ein Flag wird zwei "
 "Wochen nach dem Go-live von v2 mit seinem alten Code entfernt."
 msgstr ""
+"Reason: the team builds v2 on the same branch main as the maintenance of "
+"v1. This way every version of v1 can be delivered without the monthly "
+"evaluation becoming visible before the launch. A flag is removed together"
+" with its old code two weeks after the go-live of v2."
 
 #: ../../source/elements/1666.md:11
 msgid "Angaben"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/project-profile/types/goal.md:6
 msgid "Goals: Projektsteckbrief (4)"
-msgstr ""
+msgstr "Goals: Project Profile (4)"
 
 #: ../../source/groups/project-profile/types/goal.md:8
 msgid ""

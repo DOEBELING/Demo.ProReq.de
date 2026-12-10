@@ -104,16 +104,18 @@ msgid ""
 "Gut: Verlässt eine Person den Kurierdienst, sperrt die IT ein Konto, und "
 "die App ist mit gesperrt."
 msgstr ""
+"Good: if a person leaves the courier service, IT blocks one account, and "
+"the app is blocked with it."
 
 #: ../../../../../elements/1000-1999/1684.md:35
 msgid "Gut: Die App speichert keine Passwörter."
-msgstr ""
+msgstr "Good: the app stores no passwords."
 
 #: ../../../../../elements/1000-1999/1684.md:36
 msgid ""
 "Schlecht: Fällt der Verzeichnisdienst aus, kann sich niemand neu anmelden"
 " (CO#1705)."
-msgstr ""
+msgstr "Bad: if the directory service fails, nobody can log in again (CO#1705)."
 
 #: ../../source/elements/1684.md:10
 msgid "Verknüpfungen"

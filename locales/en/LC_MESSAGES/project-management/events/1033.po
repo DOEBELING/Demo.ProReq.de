@@ -30,7 +30,7 @@ msgstr "**Agenda**"
 
 #: ../../../../../elements/1000-1999/1033.md:13
 msgid "Die App in fünf Minuten: buchen, zurückgeben, Strafzettel"
-msgstr ""
+msgstr "The app in five minutes: booking, returning, tickets"
 
 #: ../../../../../elements/1000-1999/1033.md:14
 msgid "Was bleibt vom Schlüsselbrett?"

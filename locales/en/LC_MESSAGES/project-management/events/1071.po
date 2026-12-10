@@ -51,6 +51,8 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1071.md:19
 msgid "Offen: Wie lange bleiben Monatswerte sichtbar? Klärung im Folgetermin."
 msgstr ""
+"Open: how long do monthly values stay visible? To be clarified in the "
+"follow-up meeting."
 
 #: ../../source/project-management/events/1071.md:12
 msgid "Ergebnisse"

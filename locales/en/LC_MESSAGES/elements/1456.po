@@ -64,6 +64,8 @@ msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](1142.md): Petra kann "
 "jederzeit belegen, dass sie fristgerecht geantwortet hat."
 msgstr ""
+"[CS#1142 Wants no trouble with the fine office](1142.md): Petra can prove"
+" at any time that she replied within the deadline."
 
 #: ../../source/elements/1456.md:27
 msgid "Verknüpfungen"

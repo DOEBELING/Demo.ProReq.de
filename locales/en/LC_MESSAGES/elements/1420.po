@@ -64,6 +64,8 @@ msgid ""
 "[CS#1141 Will den Überblick, ohne herumzutelefonieren](1141.md): Gökhan "
 "sieht den ganzen Fuhrpark auf einen Blick, ohne herumzutelefonieren."
 msgstr ""
+"[CS#1141 Wants the overview without phoning around](1141.md): Gökhan sees"
+" the whole fleet at a glance, without phoning around."
 
 #: ../../source/elements/1420.md:27
 msgid "Verknüpfungen"

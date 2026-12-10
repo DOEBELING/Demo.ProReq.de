@@ -40,6 +40,9 @@ msgid ""
 "Geschwindigkeit in zwölf Monaten; Ausgangswert 2025: 146, Ziel: 30 % "
 "weniger, also höchstens 102 in den zwölf Monaten nach dem Start von v2."
 msgstr ""
+"**Target:** letters from the fine office for speeding in twelve months; "
+"baseline 2025: 146, target: 30% fewer, so at most 102 in the twelve "
+"months after the start of v2."
 
 #: ../../source/elements/1222.md:10
 msgid "Verknüpfungen"

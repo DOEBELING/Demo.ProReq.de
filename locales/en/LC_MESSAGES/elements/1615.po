@@ -43,6 +43,10 @@ msgid ""
 "DÖBELING, keine eigene Pipeline für Produktion. Der Ablauf steht in der "
 "Verteilungssicht."
 msgstr ""
+"A requirement of the courier service's IT (EV#1026). It applies to the "
+"app and to the backend. Consequence for the architecture: no build on "
+"DÖBELING computers, no separate pipeline for production. The process is "
+"in the deployment view."
 
 #: ../../source/elements/1615.md:16
 msgid "Angaben"

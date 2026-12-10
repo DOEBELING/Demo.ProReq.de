@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/specification/types/architecture-decision.md:6
 msgid "Architecture Decisions: Lasten- und Pflichtenheft (6)"
-msgstr ""
+msgstr "Architecture Decisions: Tender and Performance Specification (6)"
 
 #: ../../source/groups/specification/types/architecture-decision.md:8
 msgid ""

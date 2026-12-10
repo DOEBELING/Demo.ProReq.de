@@ -38,6 +38,9 @@ msgid ""
 " Kennzeichen und Zustand: frei, gebucht, reserviert oder gesperrt "
 "(RQ#1420, RQ#1631)."
 msgstr ""
+"**Open the overview.** The Fleet App shows Gökhan all 38 vehicles with "
+"licence plate and status: free, booked, reserved or blocked (RQ#1420, "
+"RQ#1631)."
 
 #: ../../../../../elements/1000-1999/1340.md:22
 msgid ""

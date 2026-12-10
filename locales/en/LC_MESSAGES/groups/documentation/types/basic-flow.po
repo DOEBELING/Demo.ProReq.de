@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/documentation/types/basic-flow.md:6
 msgid "Basic Flows: Dokumentation (11)"
-msgstr ""
+msgstr "Basic Flows: Documentation (11)"
 
 #: ../../source/groups/documentation/types/basic-flow.md:8
 msgid ""

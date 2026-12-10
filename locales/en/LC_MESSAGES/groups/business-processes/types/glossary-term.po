@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/business-processes/types/glossary-term.md:6
 msgid "Glossary Terms: Geschäftsprozesse (7)"
-msgstr ""
+msgstr "Glossary Terms: Business Processes (7)"
 
 #: ../../source/groups/business-processes/types/glossary-term.md:8
 msgid ""

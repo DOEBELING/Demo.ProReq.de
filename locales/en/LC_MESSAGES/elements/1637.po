@@ -40,6 +40,9 @@ msgid ""
 "bis 19 Uhr ab; so melden sich Fahrerinnen und Fahrer nur einmal am Tag "
 "an. Nachweis: Test mit verstellter Uhr auf der Testumgebung."
 msgstr ""
+"Protection goal confidentiality. 14 hours cover a long shift from 5:00 to"
+" 19:00; this way, drivers log in only once a day. Evidence: a test with a"
+" changed clock on the test environment."
 
 #: ../../source/elements/1637.md:16
 msgid "Angaben"

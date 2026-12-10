@@ -42,6 +42,9 @@ msgid ""
 "Tatzeit liegt: Dennis hatte den Sprinter 7 von 7:10 bis 15:45 Uhr "
 "(RQ#1445, RQ#1233)."
 msgstr ""
+"**Find the booking.** The Fleet App finds the booking that contains the "
+"time of the offence: Dennis had Sprinter 7 from 7:10 to 15:45 (RQ#1445, "
+"RQ#1233)."
 
 #: ../../../../../elements/1000-1999/1355.md:22
 msgid "**Fahrer zuordnen.** Petra ordnet den Fall Dennis zu (RQ#1446)."

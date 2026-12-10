@@ -34,6 +34,12 @@ msgid ""
 "dem Fahrer zur Tatzeit zu und wertet die Tempoverstöße des Monats fair "
 "aus."
 msgstr ""
+"Kurierdienst Bleifuß drives through Nuremberg and Fürth with 38 vehicles."
+" Until 2026, only the key board knew who had which car, and tickets often"
+" found their driver only after weeks. The Fleet App by DÖBELING "
+"Projektbüro changes that: it shows who has booked or reserved which "
+"vehicle, uses a photo to match each ticket to the driver at the time of "
+"the offence, and evaluates the month's speeding violations fairly."
 
 #: ../../source/index.md:47
 msgid ""

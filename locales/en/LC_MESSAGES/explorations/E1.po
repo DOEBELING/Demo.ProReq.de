@@ -57,6 +57,10 @@ msgid ""
 "Verstöße mit (RQ#1480) und weist die Fahrerin oder den Fahrer nach der "
 "Fahrt darauf hin (RQ#1481)."
 msgstr ""
+"We try out telematics without changing the concept of v2. Two "
+"requirements carry `E1` in their effectiveness: the app counts detected "
+"violations (RQ#1480) and tells the driver about them after the trip "
+"(RQ#1481)."
 
 #: ../../../../../explorations/E1.md:13
 msgid ""

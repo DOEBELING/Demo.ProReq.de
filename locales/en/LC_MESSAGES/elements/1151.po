@@ -56,6 +56,9 @@ msgid ""
 " Über Fairness spricht bei Fuhrpark-Software bisher niemand; diese Lücke "
 "besetzt die Einführung."
 msgstr ""
+"Their key motive: they do not want to be put in the pillory (CS#1144). So"
+" far nobody talks about fairness in fleet software; the launch takes this"
+" gap."
 
 #: ../../source/elements/1151.md:14
 msgid "Angaben"
@@ -213,6 +216,10 @@ msgid ""
 "Geschäftsführung. Die zweite Umfrage des Betriebsrats im Dezember 2026 "
 "zeigt, ob das reicht."
 msgstr ""
+"Countermeasure: the Q&A session (CS#1182) and the info sheet (CS#1183) "
+"come before the go-live, and the works council speaks, not the "
+"management. The works council's second survey in December 2026 shows "
+"whether that is enough."
 
 #: ../../source/elements/1151.md:82
 msgid "Risk"

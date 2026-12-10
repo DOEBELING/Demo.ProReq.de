@@ -65,6 +65,9 @@ msgid ""
 "Lena greift direkt zum richtigen Schlüssel und sucht nicht am ganzen "
 "Brett."
 msgstr ""
+"[CS#1140 Wants to start the route on time without looking for "
+"keys](1140.md): Lena goes straight to the right key and does not search "
+"the whole board."
 
 #: ../../source/elements/1403.md:27
 msgid "Verknüpfungen"

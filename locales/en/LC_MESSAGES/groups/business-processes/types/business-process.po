@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/business-processes/types/business-process.md:6
 msgid "Business processes: Geschäftsprozesse (5)"
-msgstr ""
+msgstr "Business processes: Business Processes (5)"
 
 #: ../../source/groups/business-processes/types/business-process.md:8
 msgid ""

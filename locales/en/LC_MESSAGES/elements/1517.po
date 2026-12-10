@@ -33,6 +33,8 @@ msgid ""
 "Fall „N-TE 103, 09.03.2026, 6:52 Uhr“. Buchungen von „N-TE 103“: bis 6:00"
 " Uhr und ab 9:30 Uhr."
 msgstr ""
+"Case “N-TE 103, 09.03.2026, 6:52”. Bookings of “N-TE 103”: until 6:00 and"
+" from 9:30."
 
 #: ../../source/elements/1517.md:13
 msgid "Umgebung"

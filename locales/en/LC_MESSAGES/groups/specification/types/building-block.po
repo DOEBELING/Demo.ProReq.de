@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/specification/types/building-block.md:6
 msgid "Building Blocks: Lasten- und Pflichtenheft (6)"
-msgstr ""
+msgstr "Building Blocks: Tender and Performance Specification (6)"
 
 #: ../../source/groups/specification/types/building-block.md:8
 msgid ""

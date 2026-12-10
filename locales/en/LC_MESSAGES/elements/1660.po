@@ -34,6 +34,9 @@ msgid ""
 "passen, auch in der Nacht der Zeitumstellung. Zwischen 2 und 3 Uhr gibt "
 "es im Oktober jede Ortszeit zweimal."
 msgstr ""
+"Reason: the time of the offence on a notice must match exactly one "
+"booking, even in the night when the clocks change. Between 2:00 and 3:00 "
+"in October, every local time occurs twice."
 
 #: ../../source/elements/1660.md:11
 msgid "Angaben"

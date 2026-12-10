@@ -31,6 +31,10 @@ msgid ""
 " die Texte der Fuhrpark-App und der eigenen Medien. Für die Sätze des "
 "Konzepts selbst gelten die KI-Regeln des Projekts."
 msgstr ""
+"This page describes how the Bleifuß brand speaks and writes: forms of "
+"address, tone, gender-fair language and spellings. It applies to the "
+"texts of the Fleet App and of the company's own media. The sentences of "
+"the concept itself follow the project's AI rules."
 
 #: ../../source/context/ci-language-and-tone.md:10
 #: ../../source/context/ci-language-and-tone.md:12
@@ -148,6 +152,9 @@ msgid ""
 "kürzeste Weg: „Dein Fahrzeug“ statt „Fahrzeug der Fahrerin oder des "
 "Fahrers“."
 msgstr ""
+"The brand writes pair forms or neutral forms, never a gender star "
+"(CS#1800). In the app, addressing the reader directly is often the "
+"shortest way: “Your vehicle” instead of “the driver's vehicle”."
 
 #: ../../source/context/ci-language-and-tone.md:33
 msgid "Schreibweisen"

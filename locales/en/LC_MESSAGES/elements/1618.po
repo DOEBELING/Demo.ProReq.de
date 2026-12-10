@@ -41,6 +41,11 @@ msgid ""
 "Architektur: Der Buchungsdienst braucht einen nächtlichen Lauf zum "
 "Löschen."
 msgstr ""
+"Proposal for the courier service's deletion concept, not yet confirmed. "
+"Reason for two years: under § 33(3) OWiG, a road traffic violation "
+"becomes time-barred after two years at the latest. Until then, fleet "
+"management needs the booking for finding the driver. Consequence for the "
+"architecture: the booking service needs a nightly deletion run."
 
 #: ../../source/elements/1618.md:16
 msgid "Angaben"

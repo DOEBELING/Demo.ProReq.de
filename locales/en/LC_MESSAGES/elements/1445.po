@@ -65,6 +65,9 @@ msgid ""
 "den Fahrer zur Tatzeit in Sekunden statt nach Tagen mit Excel und "
 "Telefon."
 msgstr ""
+"[CS#1142 Wants no trouble with the fine office](1142.md): Petra finds the"
+" driver at the time of the offence in seconds instead of after days with "
+"Excel and the phone."
 
 #: ../../source/elements/1445.md:27
 msgid "Verknüpfungen"

@@ -64,6 +64,8 @@ msgid ""
 "[CS#1145 Will Belege vollständig haben](1145.md): Sandra bekommt Betrag "
 "und Beleg zusammen und muss nicht nachfragen."
 msgstr ""
+"[CS#1145 Wants complete receipts](1145.md): Sandra gets the amount and "
+"the receipt together and does not have to ask."
 
 #: ../../source/elements/1457.md:27
 msgid "Verknüpfungen"

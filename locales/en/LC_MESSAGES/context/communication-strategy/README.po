@@ -33,6 +33,12 @@ msgid ""
 "Gestaltung fest. Zielgruppen, Ziele, Kernbotschaften und Maßnahmen stehen"
 " als Elemente auf der Seite der Kommunikationsstrategie."
 msgstr ""
+"The Fleet App is only as good as the bookings in it. That is why the "
+"concept plans how the app will be received at the courier service: by the"
+" drivers, by the works council and by the people who paid for it. The "
+"pages of this chapter record the starting point and the brief for the "
+"design. Target groups, goals, key messages and measures are elements on "
+"the page of the communication strategy."
 
 #: ../../source/context/communication-strategy/README.md:15
 msgid "In diesem Kapitel"

@@ -296,7 +296,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1582.md:95
 msgid "Umsetzung der Flows: 1 not implemented."
-msgstr ""
+msgstr "Implementation of the flows: 1 not implemented."
 
 #: ../../source/project-management/slices/1582.md:97
 msgid "Akzeptanzkriterien"
@@ -309,6 +309,9 @@ msgid ""
 "Verstöße mit Tatzeit, Tatort und Betrag und den Teamwert 0,6, aber keinen"
 " fremden Verstoß."
 msgstr ""
+"{need}`TC#1523 [[title]] <1523>`. Expected: the driver sees his 4 "
+"violations with time of the offence, place and amount, and the team value"
+" 0.6, but no one else's violation."
 
 #: ../../source/project-management/slices/1582.md:101
 msgid "Ticket anlegen"

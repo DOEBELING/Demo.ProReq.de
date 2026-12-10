@@ -41,6 +41,10 @@ msgid ""
 "Architektur: Eine Funktion, die erst ab iOS 18 verfügbar ist, braucht in "
 "der App einen Ersatz für iOS 17."
 msgstr ""
+"The courier service's IT also manages personal iPhones with a work "
+"profile and allows no older version. Consequence for the architecture: a "
+"function that is only available from iOS 18 needs a replacement in the "
+"app for iOS 17."
 
 #: ../../source/elements/1613.md:16
 msgid "Angaben"

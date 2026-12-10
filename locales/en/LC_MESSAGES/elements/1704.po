@@ -50,6 +50,9 @@ msgid ""
 "Jahren. Grund: Jede Ablage folgt ihrem eigenen Zweck, und die App hält "
 "nur, was sie braucht."
 msgstr ""
+"**A (recommended):** Accounting files the paid notice in its own receipt "
+"archive; the Fleet App deletes its photo after three years. Reason: each "
+"archive follows its own purpose, and the app keeps only what it needs."
 
 #: ../../../../../elements/1000-1999/1704.md:19
 msgid ""

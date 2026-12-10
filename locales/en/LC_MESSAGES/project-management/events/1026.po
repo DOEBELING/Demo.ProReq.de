@@ -49,6 +49,8 @@ msgid ""
 "Felix Rademacher (PE#1111) besteht auf dem GitLab des Kurierdienstes: "
 "Bauen, Testen, Signieren und das Hochladen in die Stores laufen dort."
 msgstr ""
+"Felix Rademacher (PE#1111) insists on the courier service's GitLab: "
+"building, testing, signing and uploading to the stores run there."
 
 #: ../../../../../elements/1000-1999/1026.md:20
 msgid ""

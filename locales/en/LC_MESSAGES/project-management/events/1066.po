@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/project-management/events/1066.md:3
 msgid "EV#1066 Sprint Review 2: Reservieren und Übersicht"
-msgstr ""
+msgstr "EV#1066 Sprint Review 2: Reserving and overview"
 
 #: ../../../../../elements/1000-1999/1066.md:12
 msgid "**Agenda**"
@@ -32,7 +32,7 @@ msgstr "**Agenda**"
 msgid ""
 "Vorführung: Reservierung am selben Tag (UC#1321) und Fuhrpark-Übersicht "
 "(UC#1322)"
-msgstr ""
+msgstr "Demo: same-day reservation (UC#1321) and fleet overview (UC#1322)"
 
 #: ../../../../../elements/1000-1999/1066.md:15
 msgid "Offene Punkte aus Sprint Review 1"
@@ -77,4 +77,6 @@ msgid ""
 "[Sprint Review 1: Buchen und Zurückgeben<sup class=\"proreq-"
 "id\">EV#1065</sup>](1065.md)"
 msgstr ""
+"[Sprint Review 1: Booking and returning<sup class=\"proreq-"
+"id\">EV#1065</sup>](1065.md)"
 

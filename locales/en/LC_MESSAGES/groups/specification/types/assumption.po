@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/specification/types/assumption.md:6
 msgid "Assumptions: Lasten- und Pflichtenheft (3)"
-msgstr ""
+msgstr "Assumptions: Tender and Performance Specification (3)"
 
 #: ../../source/groups/specification/types/assumption.md:8
 msgid ""

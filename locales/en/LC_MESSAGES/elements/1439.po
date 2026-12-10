@@ -64,6 +64,8 @@ msgid ""
 "[CS#1145 Will Belege vollständig haben](1145.md): Sandra findet zu jedem "
 "Betrag das Schreiben der Behörde."
 msgstr ""
+"[CS#1145 Wants complete receipts](1145.md): Sandra finds the authority's "
+"letter for every amount."
 
 #: ../../source/elements/1439.md:27
 msgid "Verknüpfungen"

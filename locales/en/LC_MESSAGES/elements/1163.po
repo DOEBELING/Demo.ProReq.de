@@ -30,6 +30,9 @@ msgid ""
 "Entscheidung richtig war, soll bestätigt und verankert werden. Gemessen "
 "wird im Rückblick nach sechs Wochen Betrieb (EV#1034)."
 msgstr ""
+"Task: avoid doubts after the decision. The knowledge that the decision "
+"was right should be confirmed and anchored. It is measured in the "
+"retrospective after six weeks of operation (EV#1034)."
 
 #: ../../source/elements/1163.md:10
 msgid "Angaben"
@@ -68,6 +71,8 @@ msgid ""
 "Zustimmung von Fuhrparkleitung und Geschäftsführung zur Aussage: Mit der "
 "App halten wir jede Frist der Bußgeldstelle (Skala 1 bis 5)"
 msgstr ""
+"Agreement of fleet management and the management with the statement: With"
+" the app we meet every deadline of the fine office (scale 1 to 5)"
 
 #: ../../source/elements/1163.md:26
 msgid "Ausgangswert"

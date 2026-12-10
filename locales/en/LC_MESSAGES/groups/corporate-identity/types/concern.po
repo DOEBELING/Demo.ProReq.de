@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/corporate-identity/types/concern.md:6
 msgid "Concerns: Corporate Identity (3)"
-msgstr ""
+msgstr "Concerns: Corporate Identity (3)"
 
 #: ../../source/groups/corporate-identity/types/concern.md:8
 msgid ""

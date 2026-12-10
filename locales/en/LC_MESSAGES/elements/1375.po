@@ -37,6 +37,8 @@ msgid ""
 "**Kandidaten sehen.** Die Fuhrpark-App zeigt Petra, wer teilnimmt und im "
 "März keinen Tempoverstoß hatte: Lena (RQ#1471)."
 msgstr ""
+"**See the candidates.** The Fleet App shows Petra who takes part and had "
+"no speeding violation in March: Lena (RQ#1471)."
 
 #: ../../../../../elements/1000-1999/1375.md:20
 msgid "**Schutzengel wählen.** Petra wählt Lena als Schutzengel des Monats."

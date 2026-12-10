@@ -32,6 +32,11 @@ msgid ""
 "Folgenabschätzung (DSFA) nach Art. 35 DSGVO zusammen. Verantwortlicher "
 "ist der Kurierdienst; DÖBELING Projektbüro verarbeitet im Auftrag."
 msgstr ""
+"The Fleet App processes data about employees: who drove which vehicle "
+"when, and who committed which violation. The page explains how the "
+"building blocks protect this data and summarises the data protection "
+"impact assessment (DPIA) under Art. 35 DSGVO (GDPR). The controller is "
+"the courier service; DÖBELING Projektbüro processes on its behalf."
 
 #: ../../source/context/architecture/08-datenschutzkonzept.md:10
 msgid "Welche Daten wofür"
@@ -73,7 +78,7 @@ msgstr "Finding the driver and naming the driver"
 msgid ""
 "Art. 6 Abs. 1 lit. f DSGVO, berechtigtes Interesse: keine "
 "Fahrtenbuchauflage"
-msgstr ""
+msgstr "Art. 6(1)(f) GDPR, legitimate interest: no logbook order"
 
 #: ../../source/context/architecture/08-datenschutzkonzept.md:12
 msgid "Tempoverstöße je Monat (v2)"

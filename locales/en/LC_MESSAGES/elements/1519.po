@@ -33,6 +33,8 @@ msgid ""
 "Bestätigter Fall von „fahrer-02“ mit Frist 24.03.2026. Stammdaten: "
 "Musterweg 1, 90402 Nürnberg."
 msgstr ""
+"Confirmed case of “fahrer-02” with deadline 24.03.2026. Master data: "
+"Musterweg 1, 90402 Nuremberg."
 
 #: ../../source/elements/1519.md:13
 msgid "Umgebung"

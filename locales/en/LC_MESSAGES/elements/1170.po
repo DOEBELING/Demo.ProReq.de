@@ -38,6 +38,8 @@ msgid ""
 "Argumentationslinie: sachlich. Die Pünktlichstarter glauben, was sie "
 "selbst ausprobieren."
 msgstr ""
+"Line of argument: factual. The On-Time Starters believe what they try out"
+" themselves."
 
 #: ../../source/elements/1170.md:11
 msgid "Angaben"

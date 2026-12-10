@@ -41,16 +41,18 @@ msgid ""
 "Gut: die kurzen Wege zu Petra Wendel und die Pipeline von Felix "
 "Rademacher."
 msgstr ""
+"Good: the short paths to Petra Wendel and the pipeline from Felix "
+"Rademacher."
 
 #: ../../../../../elements/1000-1999/1069.md:18
 msgid "Schlecht: Testdaten mussten zweimal neu erfunden werden."
-msgstr ""
+msgstr "Bad: test data had to be invented again twice."
 
 #: ../../../../../elements/1000-1999/1069.md:19
 msgid ""
 "Maßnahme: ein fester Satz erfundener Testdaten für alle Sprints "
 "(ARC8#1667)."
-msgstr ""
+msgstr "Measure: a fixed set of invented test data for all sprints (ARC8#1667)."
 
 #: ../../source/project-management/events/1069.md:12
 msgid "Ergebnisse"

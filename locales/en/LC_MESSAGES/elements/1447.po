@@ -64,6 +64,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Dennis "
 "erfährt vom Verstoß zuerst selbst, nicht über den Flurfunk."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](1144.md): Dennis learns "
+"about the violation first himself, not through office gossip."
 
 #: ../../source/elements/1447.md:27
 msgid "Verknüpfungen"

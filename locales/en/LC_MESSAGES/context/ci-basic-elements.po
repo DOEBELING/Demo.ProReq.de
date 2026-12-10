@@ -31,6 +31,10 @@ msgid ""
 "ihren Gebrauch sind Markenregeln, die diese Seite nennt; die Werte der "
 "Farben stehen nur hier."
 msgstr ""
+"This page describes the basic elements of the Bleifuß brand: logo, "
+"colours, type and icons. Every application builds on them. The rules for "
+"their use are brand rules, which this page names; the colour values are "
+"only here."
 
 #: ../../source/context/ci-basic-elements.md:10
 msgid "Logo"
@@ -41,6 +45,8 @@ msgid ""
 "Das Logo besteht aus zwei Teilen: dem Bildzeichen, einem Fuß mit zwei "
 "kleinen Flügeln an der Ferse, und der Wortmarke „Bleifuß“ rechts daneben."
 msgstr ""
+"The logo has two parts: the figurative mark, a foot with two small wings "
+"at the heel, and the word mark “Bleifuß” to the right of it."
 
 #: ../../source/context/ci-basic-elements.md:14
 msgid "Variante"
@@ -52,7 +58,7 @@ msgstr "Deployment"
 
 #: ../../source/context/ci-basic-elements.md:14
 msgid "Breit: Bildzeichen und Wortmarke nebeneinander"
-msgstr ""
+msgstr "Wide: figurative mark and word mark side by side"
 
 #: ../../source/context/ci-basic-elements.md:14
 msgid "Briefkopf, Website, Kopf der App"
@@ -60,7 +66,7 @@ msgstr "Letterhead, website, header of the app"
 
 #: ../../source/context/ci-basic-elements.md:14
 msgid "Gestapelt: Bildzeichen über der Wortmarke"
-msgstr ""
+msgstr "Stacked: figurative mark above the word mark"
 
 #: ../../source/context/ci-basic-elements.md:14
 msgid "Heckaufkleber, Plakate"
@@ -79,6 +85,8 @@ msgid ""
 "Farbvarianten: vollfarbig (Bildzeichen orange, Wortmarke Asphalt), "
 "einfarbig Asphalt und negativ in Weiß auf Asphalt oder Orange."
 msgstr ""
+"Colour variants: full colour (symbol orange, word mark Asphalt), single "
+"colour Asphalt, and negative in white on Asphalt or orange."
 
 #: ../../source/context/ci-basic-elements.md:22
 msgid ""
@@ -333,6 +341,9 @@ msgid ""
 "und Grafik 3 : 1. Die Anforderung selbst steht im Lasten- und "
 "Pflichtenheft, Kapitel 7."
 msgstr ""
+"Measured according to WCAG 2.1. Normal text needs 4.5 : 1, large text and"
+" graphics 3 : 1. The requirement itself is in the tender and performance "
+"specification, chapter 7."
 
 #: ../../source/context/ci-basic-elements.md:51
 msgid "Schrift auf Grund"
@@ -446,6 +457,8 @@ msgid ""
 "Die beiden letzten Paare führten zu einer Klärung (CO#1881): Orange trägt"
 " keinen Fließtext."
 msgstr ""
+"The last two pairs led to a clarification (CO#1881): orange does not "
+"carry body text."
 
 #: ../../source/context/ci-basic-elements.md:67
 msgid "Schrift"

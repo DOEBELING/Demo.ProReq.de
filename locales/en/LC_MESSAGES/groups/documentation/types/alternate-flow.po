@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/documentation/types/alternate-flow.md:6
 msgid "Alternate Flows: Dokumentation (18)"
-msgstr ""
+msgstr "Alternate Flows: Documentation (18)"
 
 #: ../../source/groups/documentation/types/alternate-flow.md:8
 msgid ""

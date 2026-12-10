@@ -38,6 +38,9 @@ msgid ""
 "Kleinwagen. Jedes Fahrzeug hat ein Kennzeichen, einen festen Stellplatz "
 "auf dem Hof und einen nummerierten Haken für seinen Schlüssel."
 msgstr ""
+"The courier service has 38 vehicles: 30 vans and 8 small electric cars. "
+"Each vehicle has a licence plate, a fixed parking space in the yard and a"
+" numbered hook for its key."
 
 #: ../../../../../elements/1000-1999/1250.md:14
 msgid ""

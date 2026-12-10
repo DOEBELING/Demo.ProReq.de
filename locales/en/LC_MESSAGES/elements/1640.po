@@ -42,6 +42,9 @@ msgid ""
 "eigenen Buchungen ohne Netz (RQ#1633). Nachweis: Test der "
 "Wiederherstellung durch die IT des Kurierdienstes einmal im Jahr."
 msgstr ""
+"Failure scenario. Until then, drivers see their own bookings without a "
+"network (RQ#1633). Evidence: a restore test by the courier service's IT "
+"once a year."
 
 #: ../../source/elements/1640.md:16
 msgid "Angaben"

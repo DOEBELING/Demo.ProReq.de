@@ -43,6 +43,8 @@ msgid ""
 "Die Pipeline im GitLab des Kurierdienstes ist grün: Bauen, Tests und "
 "Signieren."
 msgstr ""
+"The pipeline in the courier service's GitLab is green: build, tests and "
+"signing."
 
 #: ../../../../../elements/1000-1999/1040.md:14
 msgid "Der Stand läuft auf der Testumgebung im Rechenzentrum des Kurierdienstes."
@@ -64,6 +66,9 @@ msgid ""
 "zurück ins Product Backlog. Die Definition of Done ist keine Abnahme: "
 "deren Kriterien stehen im Lastenheft, Kapitel 6."
 msgstr ""
+"Whatever does not meet these conditions is not part of the increment and "
+"goes back into the product backlog. The Definition of Done is not an "
+"acceptance: its criteria are in the tender specification, chapter 6."
 
 #: ../../../../../elements/1000-1999/1040.md:20
 msgid ""

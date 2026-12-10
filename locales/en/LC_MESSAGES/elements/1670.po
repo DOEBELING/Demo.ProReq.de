@@ -38,6 +38,9 @@ msgid ""
 "Token, das nur die Signatur besteht, könnte von einer anderen Anwendung "
 "des Kurierdienstes stammen."
 msgstr ""
+"Reason: this follows from the login via OpenID Connect (ARC9#1684). A "
+"token that only passes the signature check could come from another "
+"application of the courier service."
 
 #: ../../source/elements/1670.md:11
 msgid "Angaben"

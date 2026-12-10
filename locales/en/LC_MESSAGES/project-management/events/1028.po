@@ -30,7 +30,7 @@ msgstr "**Agenda**"
 
 #: ../../../../../elements/1000-1999/1028.md:14
 msgid "Die Rangliste „Bleifuß des Monats“: Vorschlag des Projekts"
-msgstr ""
+msgstr "The “Lead Foot of the Month” ranking: the project's proposal"
 
 #: ../../../../../elements/1000-1999/1028.md:15
 msgid "Ergebnis der DSFA aus dem Datenschutz-Workshop (EV#1027)"
@@ -59,6 +59,8 @@ msgid ""
 "Öffentlich ist nur der „Schutzengel des Monats“: wer am wenigsten "
 "Verstöße hat und zugestimmt hat."
 msgstr ""
+"Only the “Guardian Angel of the Month” is public: the person with the "
+"fewest violations who has agreed."
 
 #: ../../../../../elements/1000-1999/1028.md:23
 msgid ""
@@ -89,6 +91,8 @@ msgid ""
 "Heiko Bleifuß: „Dann eben Schutzengel. Klingt auf dem Plakat zur "
 "Weihnachtsfeier eh besser.“"
 msgstr ""
+"Heiko Bleifuß: “Guardian Angel, then. Sounds better on the Christmas "
+"party poster anyway.”"
 
 #: ../../source/project-management/events/1028.md:12
 msgid "Ergebnisse"

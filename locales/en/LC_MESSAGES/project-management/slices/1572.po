@@ -268,7 +268,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1572.md:90
 msgid "Umsetzung der Flows: 1 partly implemented."
-msgstr ""
+msgstr "Implementation of the flows: 1 partly implemented."
 
 #: ../../source/project-management/slices/1572.md:92
 msgid "Akzeptanzkriterien"
@@ -281,6 +281,9 @@ msgid ""
 "„N-TE 107“ ist gesperrt. Beim Mock des Push-Dienstes kommt innerhalb "
 "einer Minute eine Nachricht für „dispo-01“ an."
 msgstr ""
+"{need}`TC#1504 [[title]] <1504>`. Expected: the booking has ended, “N-TE "
+"107” is blocked. The mock of the push service receives a message for "
+"“dispo-01” within one minute."
 
 #: ../../source/project-management/slices/1572.md:96
 msgid ""

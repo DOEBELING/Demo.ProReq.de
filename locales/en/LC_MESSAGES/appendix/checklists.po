@@ -179,6 +179,8 @@ msgid ""
 "[ ] DPR#643 The coffee-break test holds: one sitting, and the actor "
 "leaves happy (D74)."
 msgstr ""
+"[ ] DPR#643 The coffee-break test holds: one sitting, and the actor "
+"leaves happy (D74)."
 
 #: ../../source/appendix/checklists.md:31
 msgid ""
@@ -353,6 +355,8 @@ msgid ""
 "[ ] DPR#453 It names no technical how: no screens, buttons, tables or "
 "services, unless the customer imposed them (D56)."
 msgstr ""
+"[ ] DPR#453 It names no technical how: no screens, buttons, tables or "
+"services, unless the customer imposed them (D56)."
 
 #: ../../source/appendix/checklists.md:66
 msgid ""
@@ -495,10 +499,12 @@ msgid ""
 "[ ] DPR#577 The obligation is in the grammar: shall, should or may "
 "(ISO/IEC/IEEE 29148), or the modal verbs of the project language (D47)."
 msgstr ""
+"[ ] DPR#577 The obligation is in the grammar: shall, should or may "
+"(ISO/IEC/IEEE 29148), or the modal verbs of the project language (D47)."
 
 #: ../../source/appendix/checklists.md:96
 msgid "[ ] DPR#578 It is testable: a test case can show whether it is met."
-msgstr ""
+msgstr "[ ] DPR#578 It is testable: a test case can show whether it is met."
 
 #: ../../source/appendix/checklists.md:97
 msgid ""
@@ -510,7 +516,7 @@ msgstr ""
 
 #: ../../source/appendix/checklists.md:98
 msgid "[ ] DPR#580 `level` is set: system or software (D86)."
-msgstr ""
+msgstr "[ ] DPR#580 `level` is set: system or software (D86)."
 
 #: ../../source/appendix/checklists.md:99
 msgid ""
@@ -591,6 +597,8 @@ msgid ""
 "[ ] DPR#611 `kind` is set: `constraint` for what the customer or the law "
 "imposes, `quality` for a quality requirement (D53, D75)."
 msgstr ""
+"[ ] DPR#611 `kind` is set: `constraint` for what the customer or the law "
+"imposes, `quality` for a quality requirement (D53, D75)."
 
 #: ../../source/appendix/checklists.md:115
 msgid ""
@@ -602,7 +610,7 @@ msgstr ""
 
 #: ../../source/appendix/checklists.md:116
 msgid "[ ] DPR#613 The obligation is in the grammar: shall, should or may (D47)."
-msgstr ""
+msgstr "[ ] DPR#613 The obligation is in the grammar: shall, should or may (D47)."
 
 #: ../../source/appendix/checklists.md:117
 msgid "[ ] DPR#614 It is testable, and `level` is set (D86)."
@@ -659,10 +667,12 @@ msgid ""
 "[ ] DPR#472 It is no architecture decision: a business decision is a "
 "business rule or a requirement (D52)."
 msgstr ""
+"[ ] DPR#472 It is no architecture decision: a business decision is a "
+"business rule or a requirement (D52)."
 
 #: ../../source/appendix/checklists.md:130
 msgid "[ ] DPR#473 The obligation is in the grammar: shall, should or may (D47)."
-msgstr ""
+msgstr "[ ] DPR#473 The obligation is in the grammar: shall, should or may (D47)."
 
 #: ../../source/appendix/checklists.md:131
 msgid "[ ] DPR#474 It is testable, and `level` is set (D86)."
@@ -825,6 +835,10 @@ msgid ""
 "in the order of its life where the business knows them; a plain term has "
 "no `states` (D208)."
 msgstr ""
+"[ ] DPR#1269 A thing or document that the organisation works with, e.g. a"
+" loan or an invoice, has `kind: business_object` and lists its `states` "
+"in the order of its life where the business knows them; a plain term has "
+"no `states` (D208)."
 
 #: ../../source/appendix/checklists.md:162
 msgid ""
@@ -865,6 +879,8 @@ msgid ""
 "[ ] DPR#445 It is a premise, not a fact: a fact goes to a context page or"
 " the people page (D48)."
 msgstr ""
+"[ ] DPR#445 It is a premise, not a fact: a fact goes to a context page or"
+" the people page (D48)."
 
 #: ../../source/appendix/checklists.md:172
 msgid ""
@@ -1358,6 +1374,9 @@ msgid ""
 "`open_point` as soon as someone must decide, `change_request` for a "
 "proposal by someone without responsibility (D103, D57)."
 msgstr ""
+"[ ] DPR#491 `kind` fits: `risk` while it is unclear whether it happens, "
+"`open_point` as soon as someone must decide, `change_request` for a "
+"proposal by someone without responsibility (D103, D57)."
 
 #: ../../source/appendix/checklists.md:277
 msgid "[ ] DPR#492 The body states the question or the risk in a few sentences."
@@ -1718,6 +1737,8 @@ msgid ""
 "[ ] DPR#562 The title names the group by the offer: by use, customer "
 "relation, kind of need or branch, never by a motive (DPR#238)."
 msgstr ""
+"[ ] DPR#562 The title names the group by the offer: by use, customer "
+"relation, kind of need or branch, never by a motive (DPR#238)."
 
 #: ../../source/appendix/checklists.md:360
 msgid ""
@@ -1814,6 +1835,8 @@ msgid ""
 "[ ] DPR#550 The body names the want behind it: the problem the need "
 "owners feel."
 msgstr ""
+"[ ] DPR#550 The body names the want behind it: the problem the need "
+"owners feel."
 
 #: ../../source/appendix/checklists.md:376
 msgid ""
@@ -1887,6 +1910,8 @@ msgid ""
 "[ ] DPR#546 It is concrete: no bundle word such as \"safety\" or "
 "\"convenience\" (DPR#267)."
 msgstr ""
+"[ ] DPR#546 It is concrete: no bundle word such as \"safety\" or "
+"\"convenience\" (DPR#267)."
 
 #: ../../source/appendix/checklists.md:390
 msgid ""
@@ -1894,6 +1919,9 @@ msgid ""
 "has it (`links.has_motive` of the group), or the body names the source of"
 " the assumption."
 msgstr ""
+"[ ] DPR#547 It comes from the motive analysis: at least one person group "
+"has it (`links.has_motive` of the group), or the body names the source of"
+" the assumption."
 
 #: ../../source/appendix/checklists.md:391
 msgid ""
@@ -2080,6 +2108,8 @@ msgid ""
 "[ ] DPR#485 It names the effect, not only the task: `task`, `component` "
 "and `change` are set (DPR#301)."
 msgstr ""
+"[ ] DPR#485 It names the effect, not only the task: `task`, `component` "
+"and `change` are set (DPR#301)."
 
 #: ../../source/appendix/checklists.md:428
 msgid ""
@@ -2087,6 +2117,9 @@ msgid ""
 "what is measured, the value when the goal is set, the value to reach and "
 "the date (DPR#302)."
 msgstr ""
+"[ ] DPR#486 `measure`, `start_value`, `target_value` and `due` are set: "
+"what is measured, the value when the goal is set, the value to reach and "
+"the date (DPR#302)."
 
 #: ../../source/appendix/checklists.md:429
 msgid "[ ] DPR#487 It is no marketing goal such as \"500 new members\" (DPR#310)."
@@ -2411,6 +2444,9 @@ msgid ""
 "`product_goal` for the product, `business_goal` for the organisation that"
 " the project serves (D206)."
 msgstr ""
+"[ ] DPR#1244 `kind` fits the objective: `project_goal` for the project, "
+"`product_goal` for the product, `business_goal` for the organisation that"
+" the project serves (D206)."
 
 #: ../../source/appendix/checklists.md:493
 msgid ""
@@ -2589,6 +2625,8 @@ msgid ""
 "[ ] DPR#537 `date` is as exact as it is known: a year, a month or a day; "
 "no day is invented."
 msgstr ""
+"[ ] DPR#537 `date` is as exact as it is known: a year, a month or a day; "
+"no day is invented."
 
 #: ../../source/appendix/checklists.md:524
 msgid "[ ] DPR#538 A period has `end`, not before `date`."
@@ -2615,6 +2653,8 @@ msgid ""
 "[ ] DPR#541 A dropped milestone keeps its file with `status: rejected`; "
 "nothing is deleted."
 msgstr ""
+"[ ] DPR#541 A dropped milestone keeps its file with `status: rejected`; "
+"nothing is deleted."
 
 #: ../../source/appendix/checklists.md:528
 msgid ""
@@ -2702,6 +2742,8 @@ msgid ""
 "[ ] DPR#512 A cancelled event keeps its file with `status: rejected`; its"
 " other states are computed, not written (D153)."
 msgstr ""
+"[ ] DPR#512 A cancelled event keeps its file with `status: rejected`; its"
+" other states are computed, not written (D153)."
 
 #: ../../source/appendix/checklists.md:544
 msgid ""

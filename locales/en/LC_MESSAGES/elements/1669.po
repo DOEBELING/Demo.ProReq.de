@@ -34,7 +34,7 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1669.md:12
 msgid "Grund: Das folgt aus der pseudonymen Auswertung (ARC9#1683)."
-msgstr ""
+msgstr "Reason: this follows from the pseudonymous evaluation (ARC9#1683)."
 
 #: ../../source/elements/1669.md:11
 msgid "Angaben"

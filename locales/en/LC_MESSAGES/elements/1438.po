@@ -64,6 +64,8 @@ msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](1142.md): Petra sieht "
 "jeden Tag, welcher Brief zuerst dran ist."
 msgstr ""
+"[CS#1142 Wants no trouble with the fine office](1142.md): Petra sees "
+"every day which letter is due first."
 
 #: ../../source/elements/1438.md:27
 msgid "Verknüpfungen"

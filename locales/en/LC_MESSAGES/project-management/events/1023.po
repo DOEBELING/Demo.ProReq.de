@@ -30,7 +30,7 @@ msgstr "**Agenda**"
 
 #: ../../../../../elements/1000-1999/1023.md:13
 msgid "Ein Morgen im Depot: vom Schlüsselbrett bis zur Tour"
-msgstr ""
+msgstr "A morning in the depot: from the key board to the route"
 
 #: ../../../../../elements/1000-1999/1023.md:14
 msgid "Der Weg eines Briefs von der Bußgeldstelle"
@@ -75,6 +75,8 @@ msgid ""
 "Dennis Brandt (PE#1109): „Den Brief krieg ich meistens, wenn ich mich an "
 "die Fahrt nicht mehr erinnere.“"
 msgstr ""
+"Dennis Brandt (PE#1109): “I usually get the letter when I can't remember "
+"the trip any more.”"
 
 #: ../../../../../elements/1000-1999/1023.md:23
 msgid "Lena Hofmann (PE#1108) will die App nutzen, aber „nicht an den Pranger“."
@@ -86,6 +88,9 @@ msgid ""
 "reservieren (UC#1321) und zurückgeben (UC#1323), die Übersicht des "
 "Fuhrparks (UC#1322) und das Hochladen von Strafzetteln (UC#1324)."
 msgstr ""
+"The first use cases follow from this: book a vehicle (UC#1320), reserve "
+"(UC#1321) and return it (UC#1323), the fleet overview (UC#1322) and "
+"uploading tickets (UC#1324)."
 
 #: ../../source/project-management/events/1023.md:12
 msgid "Ergebnisse"

@@ -35,6 +35,10 @@ msgid ""
 " Der Belegdienst prüft beim Empfang noch einmal und verwirft Fotos mit "
 "Ortsdaten."
 msgstr ""
+"Reason: EXIF data can contain the place where the photo was taken, e.g. "
+"the home of the fleet manager if she photographs a letter at home. The "
+"receipt service checks again on receipt and discards photos with location"
+" data."
 
 #: ../../source/elements/1662.md:11
 msgid "Angaben"

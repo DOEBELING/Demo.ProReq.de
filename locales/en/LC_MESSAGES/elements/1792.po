@@ -47,6 +47,9 @@ msgid ""
 "Das App-Icon ist die eine Ausnahme: Es zeigt nur das Bildzeichen, ohne "
 "Schutzzone, auf orangem Grund nach den Vorgaben der Stores."
 msgstr ""
+"The app icon is the one exception: it shows only the figurative mark, "
+"without a clear zone, on an orange background according to the rules of "
+"the stores."
 
 #: ../../source/elements/1792.md:11
 msgid "Verknüpfungen"

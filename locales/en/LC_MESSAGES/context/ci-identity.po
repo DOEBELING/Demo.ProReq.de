@@ -74,6 +74,9 @@ msgid ""
 "Namen glauben manche, die Firma belohne Rasen. Zwei knapp verpasste "
 "Fahrtenbuchauflagen im Jahr 2025 haben das nicht leichter gemacht."
 msgstr ""
+"The management named the weakness right away: with a name like that, some"
+" people think the company rewards speeding. Two logbook orders that were "
+"only just avoided in 2025 did not make this easier."
 
 #: ../../source/context/ci-identity.md:20
 msgid "Markenkern"
@@ -100,6 +103,9 @@ msgid ""
 " flink, aber er tritt nicht aufs Gas. Und er steht immer gerade "
 "(CS#1791)."
 msgstr ""
+"The logo tells the same story: a foot with small wings. It is light and "
+"quick, but it does not step on the gas. And it always stands straight "
+"(CS#1791)."
 
 #: ../../source/context/ci-identity.md:28
 msgid "Werte"
@@ -173,6 +179,8 @@ msgid ""
 "Niemand wird öffentlich mit seinen Verstößen gezeigt. Gewürdigt wird, wer"
 " gut fährt: der Schutzengel des Monats (CX#1767)."
 msgstr ""
+"Nobody is shown in public with their violations. The app honours those "
+"who drive well: the Guardian Angel of the Month (CX#1767)."
 
 #: ../../source/context/ci-identity.md:43
 msgid "Ein Witz trifft nie eine Person (CS#1796)."

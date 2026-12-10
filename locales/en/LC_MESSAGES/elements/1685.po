@@ -93,6 +93,10 @@ msgid ""
 " in beide Richtungen bringt viele Konflikte, und jedes Smartphone hielte "
 "alle Buchungen aller Personen."
 msgstr ""
+"A loses because the courier service may not lay cables in the underground"
+" car park; it belongs to the landlord. C loses on effort and risk: a two-"
+"way sync causes many conflicts, and every smartphone would hold all "
+"bookings of all people."
 
 #: ../../../../../elements/1000-1999/1685.md:31
 msgid "Konsequenzen"
@@ -100,17 +104,19 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1685.md:33
 msgid "Gut: Fahrerinnen und Fahrer finden auch ohne Netz Fahrzeug und Haken."
-msgstr ""
+msgstr "Good: drivers find the vehicle and the hook even without a network."
 
 #: ../../../../../elements/1000-1999/1685.md:34
 msgid ""
 "Schlecht: Eine neue Buchung ohne Netz ist nicht möglich; die App sagt das"
 " klar."
 msgstr ""
+"Bad: a new booking without a network is not possible; the app says so "
+"clearly."
 
 #: ../../../../../elements/1000-1999/1685.md:35
 msgid "Schlecht: Für Konflikte gibt es in v1 nur eine einfache Regel (CO#1700)."
-msgstr ""
+msgstr "Bad: in v1 there is only one simple rule for conflicts (CO#1700)."
 
 #: ../../source/elements/1685.md:10
 msgid "Verknüpfungen"

@@ -42,6 +42,9 @@ msgid ""
 "Protokoll sieht nur die Datenschutzbeauftragte auf Anfrage; es wird nach "
 "einem Jahr gelöscht. Nachweis: Test auf der Abnahmeumgebung."
 msgstr ""
+"Protection goal confidentiality and evidence for the works council. Only "
+"the data protection officer sees the log, on request; it is deleted after"
+" one year. Evidence: test on the acceptance environment."
 
 #: ../../source/elements/1639.md:16
 msgid "Angaben"

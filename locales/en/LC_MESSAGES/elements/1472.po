@@ -53,6 +53,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Gelobt wird"
 " öffentlich, getadelt wird unter vier Augen."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](1144.md): Praise is "
+"given in public, criticism in private."
 
 #: ../../source/elements/1472.md:25
 msgid "Verknüpfungen"

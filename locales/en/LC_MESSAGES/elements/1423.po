@@ -64,6 +64,8 @@ msgid ""
 "[CS#1141 Will den Überblick, ohne herumzutelefonieren](1141.md): Gökhan "
 "plant nie mit einem Fahrzeug, das gerade weg ist."
 msgstr ""
+"[CS#1141 Wants the overview without phoning around](1141.md): Gökhan "
+"never plans with a vehicle that is currently away."
 
 #: ../../source/elements/1423.md:27
 msgid "Verknüpfungen"

@@ -71,6 +71,8 @@ msgid ""
 "Anteil der Fahrerinnen und Fahrer, die in der Umfrage des Betriebsrats "
 "zustimmen: Der Schutzengel des Monats ist eine faire Anerkennung"
 msgstr ""
+"Share of drivers who agree in the works council's survey: the Guardian "
+"Angel of the Month is a fair recognition"
 
 #: ../../source/elements/1162.md:26
 msgid "Ausgangswert"

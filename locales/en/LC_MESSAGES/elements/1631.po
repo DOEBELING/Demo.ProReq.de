@@ -42,6 +42,9 @@ msgid ""
 "vollständigen Liste, mit einer mittleren Verbindung im Mobilnetz. "
 "Nachweis: Messung auf je einem Gerät mit iOS und Android vor der Abnahme."
 msgstr ""
+"Usage scenario. Time is measured from opening the app to the complete "
+"list, with an average mobile network connection. Evidence: measurement on"
+" one iOS device and one Android device before acceptance."
 
 #: ../../source/elements/1631.md:16
 msgid "Angaben"

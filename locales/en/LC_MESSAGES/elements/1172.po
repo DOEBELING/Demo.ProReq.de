@@ -38,6 +38,8 @@ msgid ""
 "Argumentationslinie: sachlich. Die Fristenwahrer haben entschieden und "
 "wollen bestätigt sehen, dass die Entscheidung richtig war."
 msgstr ""
+"Line of argument: factual. The Deadline Keepers have decided and want to "
+"see confirmed that the decision was right."
 
 #: ../../source/elements/1172.md:11
 msgid "Angaben"

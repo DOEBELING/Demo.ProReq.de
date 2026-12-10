@@ -34,6 +34,11 @@ msgid ""
 "verliert die App das Vertrauen der Fahrerinnen und Fahrer, und der "
 "Betriebsrat fühlt sich bestätigt."
 msgstr ""
+"The brand plays with the name: a foot with wings, “Fast. But not too "
+"fast.” The same app shows speeding violations. A joke in the wrong place,"
+" for example next to someone's own violations, can feel like mockery. "
+"Then the app loses the trust of the drivers, and the works council feels "
+"proven right."
 
 #: ../../../../../elements/1000-1999/1882.md:16
 msgid ""

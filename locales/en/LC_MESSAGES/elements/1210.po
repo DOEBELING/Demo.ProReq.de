@@ -46,6 +46,11 @@ msgid ""
 "Fuhrparkleitung, die den Ärger mit der Bußgeldstelle hat, und die Fahrer,"
 " die erst Wochen später von ihrem Verstoß erfahren."
 msgstr ""
+"The symptom is the long search in the Excel list. The root cause lies "
+"earlier: the way vehicles are handed out does not reliably record who had"
+" which vehicle when (BP#1201, step 9). Those affected are fleet "
+"management, who has the trouble with the fine office, and the drivers, "
+"who learn about their violation only weeks later."
 
 #: ../../source/elements/1210.md:10
 msgid "Angaben"
