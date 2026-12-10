@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/elements/1530.md:3
 msgid "TC#1530 Lasttest: 30 Buchungen im Morgenpeak"
-msgstr ""
+msgstr "TC#1530 Load test: 30 bookings in the morning peak"
 
 #: ../../source/elements/1530.md:8
 msgid "Vorbedingungen"
@@ -174,6 +174,10 @@ msgid ""
 "WLAN des Depots. Nachweis: Lasttest auf der Abnahmeumgebung vor jeder "
 "Abnahme."
 msgstr ""
+"Usage scenario. Most routes start between 6:30 and 7:00. The time is "
+"measured from the tap on “Book” to the confirmation, in the depot's Wi-"
+"Fi. Evidence: a load test on the acceptance environment before every "
+"acceptance."
 
 #: ../../source/elements/1530.md:54
 msgid ""

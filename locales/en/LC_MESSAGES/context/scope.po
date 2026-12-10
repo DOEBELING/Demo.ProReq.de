@@ -59,6 +59,8 @@ msgid ""
 "Ab Version v2: die Tempoverstöße des Monats auswerten, die eigenen "
 "Verstöße einsehen und den „Schutzengel des Monats“ küren (UJ#1312)."
 msgstr ""
+"From version v2: evaluate the month's speeding violations, view one's own"
+" violations and choose the “Guardian Angel of the Month” (UJ#1312)."
 
 #: ../../source/context/scope.md:17
 msgid ""

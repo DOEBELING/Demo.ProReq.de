@@ -52,7 +52,7 @@ msgstr ""
 
 #: ../../source/elements/1182.md:21
 msgid "Fragestunde: Was speichert die App, und wer sieht es?"
-msgstr ""
+msgstr "Q&A session: what does the app store, and who sees it?"
 
 #: ../../source/elements/1182.md:22
 msgid "Kommunikationsträger"

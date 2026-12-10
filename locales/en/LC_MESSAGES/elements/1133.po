@@ -30,6 +30,9 @@ msgid ""
 "kosten. Erst eine Auswertung macht den Bedarf sichtbar. Darum ist er "
 "latent: Die Kommunikation muss das Problem erst bewusst machen."
 msgstr ""
+"Today nobody at the courier service adds up what speeding violations cost"
+" per month. Only an evaluation makes the need visible. That is why it is "
+"latent: the communication shall first make people aware of the problem."
 
 #: ../../source/elements/1133.md:10
 msgid "Angaben"

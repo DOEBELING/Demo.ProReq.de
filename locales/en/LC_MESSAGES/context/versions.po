@@ -38,7 +38,7 @@ msgstr ""
 
 #: ../../source/context/versions.md:12
 msgid "Version v1: Buchen und Strafzettel"
-msgstr ""
+msgstr "Version v1: Booking and tickets"
 
 #: ../../source/context/versions.md:14
 msgid ""
@@ -66,7 +66,7 @@ msgstr ""
 
 #: ../../source/context/versions.md:18
 msgid "Version v2: Monatsauswertung"
-msgstr ""
+msgstr "Version v2: Monthly evaluation"
 
 #: ../../source/context/versions.md:20
 msgid ""
@@ -98,7 +98,7 @@ msgstr ""
 
 #: ../../source/context/versions.md:24
 msgid "Erkundung E1: Telematik-Boxen"
-msgstr ""
+msgstr "Exploration E1: Telematics boxes"
 
 #: ../../source/context/versions.md:26
 msgid ""

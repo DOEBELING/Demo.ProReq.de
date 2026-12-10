@@ -161,6 +161,13 @@ msgid ""
 " Screenreader und großer Schrift auf beiden Plattformen vor jeder "
 "Abnahme."
 msgstr ""
+"Legally, the German Accessibility Strengthening Act (BFSG) does not "
+"apply: it covers products and services for consumers, and the Fleet App "
+"is an internal tool for employees. The courier service wants "
+"accessibility anyway, because employees with weak sight or colour "
+"blindness should also be able to use the app safely. The wish came up in "
+"the workshop with drivers and dispatch (EV#1023). Evidence: a check with "
+"a screen reader and large text on both platforms before every acceptance."
 
 #: ../../source/elements/1533.md:54
 msgid ""

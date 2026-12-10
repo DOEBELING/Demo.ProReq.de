@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/architecture/types/participants.md:6
 msgid "Actors \\& Systems: Architektur (8)"
-msgstr ""
+msgstr "Actors \\& Systems: Architecture (8)"
 
 #: ../../source/groups/architecture/types/participants.md:8
 msgid ""

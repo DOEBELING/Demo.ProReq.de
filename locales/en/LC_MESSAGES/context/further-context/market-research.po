@@ -33,6 +33,12 @@ msgid ""
 "2026 gemacht und am 5. März 2026 mit Fuhrparkleitung und Geschäftsführung"
 " besprochen (EV#1024)."
 msgstr ""
+"“Isn't there an app like this already?” That was the first question from "
+"the management at the kick-off. This page shows the answer: which kinds "
+"of solutions exist, how five products compare and why the courier service"
+" builds its own anyway. The project team did the research in February "
+"2026 and discussed it with fleet management and the management on 5 March"
+" 2026 (EV#1024)."
 
 #: ../../source/context/further-context/market-research.md:10
 msgid ""
@@ -72,6 +78,9 @@ msgid ""
 "eigenen Rechenzentrum in Nürnberg, und die App wird über das eigene "
 "GitLab gebaut und ausgeliefert."
 msgstr ""
+"On top of this come two constraints of the courier service: the data is "
+"in its own data centre in Nuremberg, and the app is built and delivered "
+"through its own GitLab."
 
 #: ../../source/context/further-context/market-research.md:22
 msgid "Arten von Lösungen"
@@ -104,7 +113,7 @@ msgstr "Companies with about 200 vehicles or more"
 
 #: ../../source/context/further-context/market-research.md:24
 msgid "alles in einem: Leasing, Wartung, Tankkarten, Schäden"
-msgstr ""
+msgstr "all in one: leasing, maintenance, fuel cards, damage"
 
 #: ../../source/context/further-context/market-research.md:24
 msgid "teuer, viele Funktionen ohne Nutzen, Daten in der Cloud des Anbieters"
@@ -368,7 +377,7 @@ msgstr ""
 
 #: ../../source/context/further-context/market-research.md:51
 msgid "Ergebnis: bauen statt kaufen"
-msgstr ""
+msgstr "Result: build instead of buy"
 
 #: ../../source/context/further-context/market-research.md:53
 msgid ""
@@ -384,6 +393,9 @@ msgid ""
 " die Rangliste nur für die Fuhrparkleitung, der Teamwert für alle, der "
 "Schutzengel mit Opt-in."
 msgstr ""
+"Only an app of our own can put the agreement with the works council into "
+"practice exactly: the ranking only for fleet management, the team value "
+"for everyone, the guardian angel with opt-in."
 
 #: ../../source/context/further-context/market-research.md:56
 msgid ""
@@ -418,4 +430,8 @@ msgid ""
 "genommen. Die Datei `Fuhrpark_FINAL_v7.xlsx` bekommt nach Jahren treuer "
 "Dienste eine ehrenvolle Entlassung."
 msgstr ""
+"The price of the decision: the courier service carries maintenance and "
+"further development itself. The management accepted this on purpose. "
+"After years of loyal service, the file `Fuhrpark_FINAL_v7.xlsx` gets an "
+"honourable discharge."
 

@@ -139,6 +139,8 @@ msgid ""
 "[Fahrzeug buchen: Realisierung<sup class=\"proreq-"
 "id\">ARC6#1590</sup>](1590.md)"
 msgstr ""
+"[Book a vehicle: realisation<sup class=\"proreq-"
+"id\">ARC6#1590</sup>](1590.md)"
 
 #: ../../source/elements/1320.md
 msgid "Verweise"
@@ -276,6 +278,8 @@ msgid ""
 "Stand nach sechs Wochen: 87 Prozent (EV#1034). Vier Fahrer in Teilzeit "
 "buchen noch selten."
 msgstr ""
+"Status after six weeks: 87 per cent (EV#1034). Four part-time drivers "
+"still rarely book."
 
 #: ../../source/elements/1320.md:133
 msgid "Risk"

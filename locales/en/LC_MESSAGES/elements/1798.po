@@ -146,6 +146,9 @@ msgid ""
 "auf: Wer im Store nach „Bleifuß“ sucht, erwartet eher ein Rennspiel als "
 "eine Fuhrpark-App."
 msgstr ""
+"In the retrospective after six weeks of operation (EV#1034), a second "
+"point came up: anyone who searches the store for “Bleifuß” expects a "
+"racing game rather than a fleet app."
 
 #: ../../source/elements/1798.md:43
 msgid "**Optionen**"

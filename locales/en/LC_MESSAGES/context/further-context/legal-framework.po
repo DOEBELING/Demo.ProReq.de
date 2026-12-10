@@ -93,6 +93,11 @@ msgid ""
 "Fahrzeuge. Deshalb zählt für den Kurierdienst jede Frist eines "
 "Schreibens: Wer zu spät antwortet, riskiert die Auflage."
 msgstr ""
+"If the authority cannot find the driver of a violation, it may order the "
+"keeper to keep a logbook (CX#1755). Then every trip must be recorded with"
+" who drove, often for many months and sometimes for all vehicles. That is"
+" why every deadline in a letter counts for the courier service: whoever "
+"answers too late risks the order."
 
 #: ../../source/context/further-context/legal-framework.md:22
 msgid "Mitbestimmung des Betriebsrats (§ 87 Abs. 1 Nr. 6 BetrVG)"

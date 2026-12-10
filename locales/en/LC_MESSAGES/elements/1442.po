@@ -64,6 +64,8 @@ msgid ""
 "[CS#1145 Will Belege vollständig haben](1145.md): Sandra findet "
 "Anhörungsbogen und Bußgeldbescheid eines Verstoßes an einer Stelle."
 msgstr ""
+"[CS#1145 Wants complete receipts](1145.md): Sandra finds the hearing form"
+" and the penalty notice of a violation in one place."
 
 #: ../../source/elements/1442.md:27
 msgid "Verknüpfungen"

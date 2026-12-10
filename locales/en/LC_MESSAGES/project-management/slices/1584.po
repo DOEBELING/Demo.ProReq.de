@@ -300,7 +300,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1584.md:106
 msgid "Umsetzung der Flows: 2 not implemented."
-msgstr ""
+msgstr "Implementation of the flows: 2 not implemented."
 
 #: ../../source/project-management/slices/1584.md:108
 msgid "Akzeptanzkriterien"
@@ -313,6 +313,9 @@ msgid ""
 " „fahrerin-01“. Nach der Wahl sehen alle Testkonten sie als Schutzengel "
 "des Monats."
 msgstr ""
+"{need}`TC#1525 [[title]] <1525>`. Expected: the list of candidates names "
+"only “fahrerin-01”. After the choice, all test accounts see her as "
+"Guardian Angel of the Month."
 
 #: ../../source/project-management/slices/1584.md:112
 msgid "Ticket anlegen"

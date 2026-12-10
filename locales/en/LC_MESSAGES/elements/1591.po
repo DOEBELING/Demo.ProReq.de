@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/elements/1591.md:3
 msgid "ARC6#1591 Strafzettel hochladen: Realisierung"
-msgstr ""
+msgstr "ARC6#1591 Upload tickets: realisation"
 
 #: ../../../../../elements/1000-1999/1591.md:10
 msgid ""

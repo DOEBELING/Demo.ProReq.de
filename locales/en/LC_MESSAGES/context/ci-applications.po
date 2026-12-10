@@ -31,6 +31,10 @@ msgid ""
 "Papier. Farben, Schrift und Logo selbst beschreibt die Seite „Logo, "
 "Farben und Schrift“; hier steht nur, was zum Medium gehört."
 msgstr ""
+"This page shows how the basic elements look on the courier service's "
+"media: in the Fleet App, on the vehicles and on paper. The colours, "
+"typeface and logo themselves are described on the page “Logo, colours and"
+" typeface”; this page covers only what belongs to the medium."
 
 #: ../../source/context/ci-applications.md:10
 msgid "Oberfläche der Fuhrpark-App"

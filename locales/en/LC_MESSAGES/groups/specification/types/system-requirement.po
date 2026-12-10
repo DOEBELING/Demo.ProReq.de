@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/specification/types/system-requirement.md:6
 msgid "System Requirements: Lasten- und Pflichtenheft (24)"
-msgstr ""
+msgstr "System Requirements: Tender and Performance Specification (24)"
 
 #: ../../source/groups/specification/types/system-requirement.md:8
 msgid ""

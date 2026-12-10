@@ -47,12 +47,16 @@ msgid ""
 "Ja: „Am 14.03.2026 um 9:42 Uhr war ein Fahrzeug 18 km/h zu schnell; das "
 "Verwarnungsgeld beträgt 50 Euro.“"
 msgstr ""
+"Yes: “On 14.03.2026 at 9:42, a vehicle was 18 km/h too fast; the warning "
+"fine is 50 euros.”"
 
 #: ../../../../../elements/1000-1999/1813.md:16
 msgid ""
 "Nein: „Ein Raser hat wieder zugeschlagen.“ Auch nicht: „Temposünder“, "
 "„Wiederholungstäter“, „Bleifuß“ für eine Person."
 msgstr ""
+"No: “A speeder has struck again.” Not this either: “speed sinner”, "
+"“repeat offender”, “Bleifuß” for a person."
 
 #: ../../../../../elements/1000-1999/1813.md:18
 msgid ""

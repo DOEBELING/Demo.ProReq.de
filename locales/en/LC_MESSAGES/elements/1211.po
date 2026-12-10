@@ -43,6 +43,10 @@ msgid ""
 "sind das verspätete Zustellungen. Die Grundursache: Niemand sieht den "
 "aktuellen Stand der Fahrzeuge an einer Stelle."
 msgstr ""
+"In the workshop, drivers and dispatch estimated the loss at 20 to 40 "
+"minutes per morning and per route that starts late. For a courier "
+"service, that means late deliveries. The root cause: nobody sees the "
+"current state of the vehicles in one place."
 
 #: ../../source/elements/1211.md:10
 msgid "Angaben"

@@ -39,6 +39,9 @@ msgid ""
 "festgelegt: Das Bußgeld einer Privatfahrt zahlt die Fahrerin oder der "
 "Fahrer selbst (RQ#1234). Für Dienstfahrten gilt die Betriebsvereinbarung."
 msgstr ""
+"**Decision:** On 9 April 2026, Heiko Bleifuß and Uwe Kessler decided: the"
+" driver pays the fine for a private trip themselves (RQ#1234). For "
+"business trips, the works agreement applies."
 
 #: ../../source/elements/1292.md:10
 msgid "Angaben"

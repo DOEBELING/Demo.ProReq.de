@@ -44,6 +44,10 @@ msgid ""
 "WLAN des Depots. Nachweis: Lasttest auf der Abnahmeumgebung vor jeder "
 "Abnahme."
 msgstr ""
+"Usage scenario. Most routes start between 6:30 and 7:00. The time is "
+"measured from the tap on “Book” to the confirmation, in the depot's Wi-"
+"Fi. Evidence: a load test on the acceptance environment before every "
+"acceptance."
 
 #: ../../source/elements/1630.md:16
 msgid "Angaben"
@@ -82,6 +86,8 @@ msgid ""
 "[Lasttest: 30 Buchungen im Morgenpeak<sup class=\"proreq-"
 "id\">TC#1530</sup>](1530.md)"
 msgstr ""
+"[Load test: 30 bookings in the morning peak<sup class=\"proreq-"
+"id\">TC#1530</sup>](1530.md)"
 
 #: ../../source/elements/1630.md:47
 msgid "realisiert durch"

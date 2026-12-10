@@ -63,6 +63,8 @@ msgid ""
 "Heiko Bleifuß und Petra Wendel entscheiden: Der Kurierdienst lässt eine "
 "eigene App bauen."
 msgstr ""
+"Heiko Bleifuß and Petra Wendel decide: the courier service has its own "
+"app built."
 
 #: ../../../../../elements/1000-1999/1024.md:21
 msgid ""

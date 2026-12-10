@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/business-processes/types/goal.md:6
 msgid "Goals: Geschäftsprozesse (6)"
-msgstr ""
+msgstr "Goals: Business Processes (6)"
 
 #: ../../source/groups/business-processes/types/goal.md:8
 msgid ""

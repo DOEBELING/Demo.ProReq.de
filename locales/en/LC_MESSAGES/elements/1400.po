@@ -65,6 +65,9 @@ msgid ""
 "Lena sieht in Sekunden, welcher Transporter frei ist, statt am "
 "Schlüsselbrett zu suchen."
 msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](1140.md): Lena sees in seconds which van is free, instead of "
+"searching at the key board."
 
 #: ../../source/elements/1400.md:27
 msgid "Verknüpfungen"

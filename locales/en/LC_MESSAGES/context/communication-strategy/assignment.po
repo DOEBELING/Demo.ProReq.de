@@ -31,6 +31,9 @@ msgid ""
 "Auftrag, die Leitplanken für die Gestaltung, die Tests und die "
 "Absprachen."
 msgstr ""
+"The book generates the briefing for the launch from the elements of the "
+"strategy. This page adds what the elements do not hold: the brief, the "
+"guard rails for the design, the tests and the agreements."
 
 #: ../../source/context/communication-strategy/assignment.md:10
 msgid "Auftrag"

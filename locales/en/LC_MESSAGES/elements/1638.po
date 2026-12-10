@@ -42,6 +42,9 @@ msgid ""
 "Verstoß. Nachweis: Prüfung der Ablage im Review des Datenschutzes vor der"
 " Abnahme."
 msgstr ""
+"Protection goal confidentiality: a notice names the name, address and "
+"violation. Evidence: a check of the storage in the data protection review"
+" before acceptance."
 
 #: ../../source/elements/1638.md:16
 msgid "Angaben"

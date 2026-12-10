@@ -38,6 +38,8 @@ msgid ""
 "**Einwand begründen.** Dennis bestreitet die Fahrt und schreibt: "
 "„Übergabe an einen Kollegen um 14 Uhr in Fürth.“ (RQ#1451)"
 msgstr ""
+"**Give reasons for the objection.** Dennis disputes the trip and writes: "
+"“Handed over to a colleague at 14:00 in Fürth.” (RQ#1451)"
 
 #: ../../../../../elements/1000-1999/1357.md:21
 msgid ""

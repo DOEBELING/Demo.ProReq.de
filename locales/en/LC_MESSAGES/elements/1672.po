@@ -38,6 +38,8 @@ msgid ""
 "(ARC9#1685). Eine Rückgabe darf nicht vor ihrer Buchung im Backend "
 "ankommen."
 msgstr ""
+"Reason: this follows from the decision for a local queue (ARC9#1685). A "
+"return shall not reach the backend before its booking."
 
 #: ../../source/elements/1672.md:11
 msgid "Angaben"

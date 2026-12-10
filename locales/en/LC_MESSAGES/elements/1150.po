@@ -54,6 +54,9 @@ msgid ""
 "(CS#1140). Gegen das Schlüsselbrett gewinnt die App nur, wenn sie "
 "schneller ist."
 msgstr ""
+"Their key motive: they want to start their route on time without looking "
+"for keys (CS#1140). The app only wins against the key board if it is "
+"faster."
 
 #: ../../source/elements/1150.md:14
 msgid "Angaben"

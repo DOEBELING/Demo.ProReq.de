@@ -44,6 +44,11 @@ msgid ""
 "informiert. Nachweis: Monatsbericht des Servicedesks der IT des "
 "Kurierdienstes."
 msgstr ""
+"Service level agreement for the level “critical”; the levels are in "
+"chapter 6 of the tender specification. Service hours are from 5:00 to "
+"22:00. Accepted means: a person is working on the incident and has "
+"informed dispatch. Evidence: monthly report of the service desk of the "
+"courier service's IT."
 
 #: ../../source/elements/1643.md:16
 msgid "Angaben"

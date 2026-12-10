@@ -30,7 +30,7 @@ msgstr "**Agenda**"
 
 #: ../../../../../elements/1000-1999/1020.md:13
 msgid "Anlass: Warum braucht der Kurierdienst eine Fuhrpark-App?"
-msgstr ""
+msgstr "Occasion: why does the courier service need a Fleet App?"
 
 #: ../../../../../elements/1000-1999/1020.md:14
 msgid "Erwartungen der Geschäftsführung"
@@ -75,6 +75,8 @@ msgid ""
 "Heiko Bleifuß (PE#1105) wünscht sich eine öffentliche Rangliste „Bleifuß "
 "des Monats“. Zitat: „Bei dem Namen darf ich das.“"
 msgstr ""
+"Heiko Bleifuß (PE#1105) wants a public ranking “Lead Foot of the Month”. "
+"Quote: “With my name, I'm allowed to.”"
 
 #: ../../../../../elements/1000-1999/1020.md:23
 msgid ""

@@ -344,7 +344,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1573.md:116
 msgid "Umsetzung der Flows: 1 verified, 1 implemented."
-msgstr ""
+msgstr "Implementation of the flows: 1 verified, 1 implemented."
 
 #: ../../source/project-management/slices/1573.md:118
 msgid "Akzeptanzkriterien"
@@ -358,6 +358,10 @@ msgid ""
 "einer Minute eine Nachricht für „fahrerin-01“ an. Den Beginn am 11.11. "
 "bietet die App nicht an."
 msgstr ""
+"{need}`TC#1505 [[title]] <1505>`. Expected: the reservation for 10.11. is"
+" saved, and the mock of the push service receives a message for "
+"“fahrerin-01” within one minute. The app does not offer the start on "
+"11.11."
 
 #: ../../source/project-management/slices/1573.md:121
 #, python-brace-format
@@ -365,6 +369,8 @@ msgid ""
 "{need}`TC#1506 [[title]] <1506>`. Erwartet: Die App schlägt „N-TE 109“ "
 "vor und nicht „N-TE 103“."
 msgstr ""
+"{need}`TC#1506 [[title]] <1506>`. Expected: the app suggests “N-TE 109” "
+"and not “N-TE 103”."
 
 #: ../../source/project-management/slices/1573.md:123
 msgid ""

@@ -42,6 +42,9 @@ msgid ""
 "der Betriebssysteme nach 30 Tagen. Nachweis: Freigabe der App für die "
 "neue Version im Wartungsbericht."
 msgstr ""
+"Change scenario. The courier service's IT rolls out new versions of the "
+"operating systems after 30 days. Evidence: approval of the app for the "
+"new version in the maintenance report."
 
 #: ../../source/elements/1642.md:16
 msgid "Angaben"

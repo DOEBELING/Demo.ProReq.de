@@ -38,6 +38,8 @@ msgid ""
 "**Engpass sehen.** Die Fuhrpark-App zeigt Lena, dass kein Fahrzeug frei "
 "ist, und nennt das nächste freie: den Caddy 3 um 7:15 Uhr (RQ#1410)."
 msgstr ""
+"**See the bottleneck.** The Fleet App shows Lena that no vehicle is free "
+"and names the next free one: Caddy 3 at 7:15 (RQ#1410)."
 
 #: ../../../../../elements/1000-1999/1332.md:20
 msgid ""

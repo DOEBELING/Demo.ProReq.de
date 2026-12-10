@@ -39,6 +39,9 @@ msgid ""
 "Menschen. Eine Ausnahme ist der Schutzengel: Er ist ein kleiner Flügel, "
 "kein Gesicht."
 msgstr ""
+"An active icon is not filled but gets the accent colour. Icons show "
+"things (key, vehicle, letter, calendar), not people. One exception is the"
+" guardian angel: it is a small wing, not a face."
 
 #: ../../source/elements/1795.md:11
 msgid "Verknüpfungen"

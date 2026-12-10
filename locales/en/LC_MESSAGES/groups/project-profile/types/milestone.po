@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/project-profile/types/milestone.md:6
 msgid "Milestones: Projektsteckbrief (10)"
-msgstr ""
+msgstr "Milestones: Project Profile (10)"
 
 #: ../../source/groups/project-profile/types/milestone.md:8
 msgid ""

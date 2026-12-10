@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/elements/1590.md:3
 msgid "ARC6#1590 Fahrzeug buchen: Realisierung"
-msgstr ""
+msgstr "ARC6#1590 Book a vehicle: realisation"
 
 #: ../../../../../elements/1000-1999/1590.md:10
 msgid ""

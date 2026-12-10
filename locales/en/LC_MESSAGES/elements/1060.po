@@ -31,6 +31,10 @@ msgid ""
 "zu ruhigerem Fahren anspornen. Betroffen wären die Monatsauswertung "
 "(UC#1327) und die Betriebsvereinbarung."
 msgstr ""
+"Heiko Bleifuß (PE#1105) wants a ranking with names that everyone in the "
+"app can see: who had the most speeding violations in the month. It is "
+"meant to encourage calmer driving. It would affect the monthly evaluation"
+" (UC#1327) and the works agreement."
 
 #: ../../../../../elements/1000-1999/1060.md:15
 msgid ""

@@ -64,6 +64,9 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Dennis' "
 "Einwand steht schwarz auf weiß neben der Buchung und geht nicht verloren."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](1144.md): Dennis's "
+"objection is in black and white next to the booking and does not get "
+"lost."
 
 #: ../../source/elements/1451.md:27
 msgid "Verknüpfungen"

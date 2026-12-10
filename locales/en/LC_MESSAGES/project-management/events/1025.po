@@ -50,12 +50,16 @@ msgid ""
 "technische Einrichtung, die Verhalten überwacht, braucht die Zustimmung "
 "des Betriebsrats."
 msgstr ""
+"Uwe Kessler (PE#1110) refers to § 87 Abs. 1 Nr. 6 BetrVG: a technical "
+"system that monitors behaviour needs the consent of the works council."
 
 #: ../../../../../elements/1000-1999/1025.md:20
 msgid ""
 "Eine öffentliche Rangliste mit Namen lehnt der Betriebsrat ab. Zitat: "
 "„Ein Pranger mit App-Icon bleibt ein Pranger.“"
 msgstr ""
+"The works council rejects a public ranking with names. Quote: “A pillory "
+"with an app icon is still a pillory.”"
 
 #: ../../../../../elements/1000-1999/1025.md:21
 msgid ""

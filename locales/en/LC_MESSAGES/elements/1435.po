@@ -62,6 +62,8 @@ msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](1142.md): Petra erfasst"
 " den Brief am Tag des Eingangs, bevor er im Stapel verschwindet."
 msgstr ""
+"[CS#1142 Wants no trouble with the fine office](1142.md): Petra records "
+"the letter on the day it arrives, before it disappears in the pile."
 
 #: ../../source/elements/1435.md:27
 msgid "Verknüpfungen"

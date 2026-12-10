@@ -64,6 +64,8 @@ msgid ""
 "[CS#1143 Will Kosten und Haftung senken](1143.md): Der Kurierdienst zahlt"
 " kein Bußgeld, das auf einer Privatfahrt entstand."
 msgstr ""
+"[CS#1143 Wants to lower costs and liability](1143.md): The courier "
+"service pays no fine that came from a private trip."
 
 #: ../../source/elements/1459.md:27
 msgid "Verknüpfungen"

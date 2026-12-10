@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/project-management/events/1070.md:3
 msgid "EV#1070 Sprint Review 6: Fahrerbenennung und Beta-Freigabe"
-msgstr ""
+msgstr "EV#1070 Sprint Review 6: naming the driver and beta release"
 
 #: ../../../../../elements/1000-1999/1070.md:12
 msgid "**Agenda**"
@@ -30,7 +30,7 @@ msgstr "**Agenda**"
 
 #: ../../../../../elements/1000-1999/1070.md:14
 msgid "Vorführung: Fahrer der Bußgeldstelle benennen (UC#1326)"
-msgstr ""
+msgstr "Demo: name the driver to the fine office (UC#1326)"
 
 #: ../../../../../elements/1000-1999/1070.md:15
 msgid "Entscheidung über den Beta-Test"
@@ -73,4 +73,6 @@ msgid ""
 "[Sprint Review 4: Strafzettel und Fahrer zur Tatzeit<sup class=\"proreq-"
 "id\">EV#1068</sup>](1068.md)"
 msgstr ""
+"[Sprint Review 4: Tickets and driver at the time of the offence<sup class"
+"=\"proreq-id\">EV#1068</sup>](1068.md)"
 

@@ -53,6 +53,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Dennis "
 "kennt seine Zahlen vor dem Gespräch und wird nicht überrascht."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](1144.md): Dennis knows "
+"his figures before the talk and is not taken by surprise."
 
 #: ../../source/elements/1467.md:25
 msgid "Verknüpfungen"

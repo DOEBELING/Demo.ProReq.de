@@ -381,6 +381,9 @@ msgid ""
 "niemand. Petra Wendel im Review am 14.09.2026: „Stört nicht, darf "
 "bleiben.“"
 msgstr ""
+"Mira Haas added the picture while building the booking; nobody ordered "
+"it. Petra Wendel in the review on 14.09.2026: “It does no harm, it can "
+"stay.”"
 
 #: ../../source/elements/1330.md:100
 msgid ""

@@ -38,6 +38,9 @@ msgid ""
 "Reiter in der App, der Streifen am Fahrzeug. Viel davon wirkt laut und "
 "verliert seine Wirkung."
 msgstr ""
+"Orange is the colour that makes Bleifuß recognisable: the logo, the "
+"active tab in the app, the stripe on the vehicle. Too much of it looks "
+"loud and loses its effect."
 
 #: ../../../../../elements/1000-1999/1790.md:12
 msgid ""
@@ -176,6 +179,10 @@ msgid ""
 "normalen Text verlangt die Barrierefreiheit mindestens 4,5 : 1. Die "
 "Fahrzeugfarben sollten trotzdem gleich bleiben."
 msgstr ""
+"The check of the colour palette showed a conflict: white text on Bleifuß "
+"Orange and orange text on white reach only about 3 : 1. For normal text, "
+"accessibility requires at least 4.5 : 1. The vehicle colours should stay "
+"the same anyway."
 
 #: ../../source/elements/1790.md:60
 msgid "**Optionen**"

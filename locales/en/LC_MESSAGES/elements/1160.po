@@ -32,6 +32,9 @@ msgid ""
 "öffnen, ist noch nicht da und muss aufgebaut werden. Gemessen wird die "
 "Haltung, nicht die Zahl der Buchungen."
 msgstr ""
+"Task: encourage action. The willingness to open the app first is not "
+"there yet and must be built up. What is measured is the attitude, not the"
+" number of bookings."
 
 #: ../../source/elements/1160.md:10
 msgid "Angaben"
@@ -70,6 +73,8 @@ msgid ""
 "Anteil der Pünktlichstarter, die in der anonymen Kurzumfrage auf Papier "
 "in der Frühbesprechung sagen: Ich buche mein Fahrzeug zuerst in der App"
 msgstr ""
+"Share of On-Time Starters who say in the anonymous short paper survey at "
+"the morning meeting: I book my vehicle in the app first"
 
 #: ../../source/elements/1160.md:26
 msgid "Ausgangswert"
@@ -77,7 +82,7 @@ msgstr ""
 
 #: ../../source/elements/1160.md:27
 msgid "0 % (Nullmessung im September 2026: Die App gibt es noch nicht)"
-msgstr ""
+msgstr "0% (zero measurement in September 2026: the app does not exist yet)"
 
 #: ../../source/elements/1160.md:28
 msgid "Zielwert"

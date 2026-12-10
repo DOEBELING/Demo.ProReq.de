@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/business-processes/types/concern.md:6
 msgid "Concerns: Geschäftsprozesse (2)"
-msgstr ""
+msgstr "Concerns: Business Processes (2)"
 
 #: ../../source/groups/business-processes/types/concern.md:8
 msgid ""

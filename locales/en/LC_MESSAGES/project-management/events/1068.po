@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/project-management/events/1068.md:3
 msgid "EV#1068 Sprint Review 4: Strafzettel und Fahrer zur Tatzeit"
-msgstr ""
+msgstr "EV#1068 Sprint Review 4: Tickets and driver at the time of the offence"
 
 #: ../../../../../elements/1000-1999/1068.md:12
 msgid "**Agenda**"
@@ -33,6 +33,8 @@ msgid ""
 "Vorführung: Strafzettel hochladen (UC#1324) und Fahrer zur Tatzeit "
 "ermitteln (UC#1325)"
 msgstr ""
+"Demo: upload tickets (UC#1324) and find the driver at the time of the "
+"offence (UC#1325)"
 
 #: ../../../../../elements/1000-1999/1068.md:16
 msgid "**Ergebnis**"
@@ -85,4 +87,6 @@ msgid ""
 "[Sprint Review 6: Fahrerbenennung und Beta-Freigabe<sup class=\"proreq-"
 "id\">EV#1070</sup>](1070.md)"
 msgstr ""
+"[Sprint Review 6: naming the driver and beta release<sup class=\"proreq-"
+"id\">EV#1070</sup>](1070.md)"
 

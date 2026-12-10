@@ -37,6 +37,8 @@ msgid ""
 "**Zielvorgabe:** verpasste Fristen pro Jahr; Ausgangswert 2025: zwei, "
 "Ziel ab Oktober 2026: null, jedes Jahr."
 msgstr ""
+"**Target:** missed deadlines per year; starting value in 2025: two, "
+"target from October 2026: zero, every year."
 
 #: ../../source/elements/1221.md:10
 msgid "Verknüpfungen"

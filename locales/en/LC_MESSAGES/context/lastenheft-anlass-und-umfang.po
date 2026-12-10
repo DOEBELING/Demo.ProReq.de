@@ -111,6 +111,10 @@ msgid ""
 " System des Kurierdienstes; Reservierung für spätere Tage: nicht in v1 "
 "(CO#1062); Schlüsselbox mit Code: hat der Kurierdienst nicht (CX#1764)"
 msgstr ""
+"Telematics boxes for detecting speeding violations automatically: a trial"
+" first, decision in 2027 (MS#1019); route planning: stays in the courier "
+"service's own system; reservation for later days: not in v1 (CO#1062); "
+"key box with a code: the courier service does not have one (CX#1764)"
 
 #: ../../source/context/lastenheft-anlass-und-umfang.md:25
 msgid "Standorte"
@@ -122,7 +126,7 @@ msgstr "the depot in Nuremberg"
 
 #: ../../source/context/lastenheft-anlass-und-umfang.md:25
 msgid "weitere Standorte: es gibt keine"
-msgstr ""
+msgstr "other locations: there are none"
 
 #: ../../source/context/lastenheft-anlass-und-umfang.md:25
 msgid "Nutzergruppen"
@@ -136,7 +140,7 @@ msgstr ""
 
 #: ../../source/context/lastenheft-anlass-und-umfang.md:25
 msgid "Kunden des Kurierdienstes: Sie sehen die App nie"
-msgstr ""
+msgstr "Customers of the courier service: they never see the app"
 
 #: ../../source/context/lastenheft-anlass-und-umfang.md:25
 msgid "Bestehende Systeme"
@@ -152,7 +156,7 @@ msgstr ""
 
 #: ../../source/context/lastenheft-anlass-und-umfang.md:25
 msgid "Tankkarten und Werkstattrechnungen: bleiben in der Buchhaltung"
-msgstr ""
+msgstr "Fuel cards and workshop invoices: stay with accounting"
 
 #: ../../source/context/lastenheft-anlass-und-umfang.md:32
 msgid "Wofür dieses Lastenheft gilt"

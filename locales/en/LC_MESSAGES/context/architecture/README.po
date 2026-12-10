@@ -33,6 +33,11 @@ msgid ""
 "Bausteine, Regeln und Entscheidungen sind Elemente mit eigener Seite; die"
 " Texte hier verlinken sie."
 msgstr ""
+"The pages of this folder add text to the arc42 chapters that no element "
+"carries: quality goals, technical context, solution strategy, deployment,"
+" and data protection and security. Each page is in the arc42 chapter "
+"whose number its file name carries. Building blocks, rules and decisions "
+"are elements with their own page; the texts here link to them."
 
 #: ../../source/context/architecture/README.md:21
 msgid "In diesem Kapitel"

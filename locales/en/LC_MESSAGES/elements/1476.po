@@ -64,6 +64,8 @@ msgid ""
 "[CS#1146 Will die App betreiben, ohne nachts geweckt zu werden](1146.md):"
 " Felix pflegt Rollen nur an einer Stelle, im Verzeichnisdienst."
 msgstr ""
+"[CS#1146 Wants to run the app without being woken up at night](1146.md): "
+"Felix maintains roles in one place only, in the directory service."
 
 #: ../../source/elements/1476.md:27
 msgid "Verknüpfungen"

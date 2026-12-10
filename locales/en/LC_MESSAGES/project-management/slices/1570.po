@@ -315,6 +315,9 @@ msgid ""
 "niemand. Petra Wendel im Review am 14.09.2026: „Stört nicht, darf "
 "bleiben.“"
 msgstr ""
+"Mira Haas added the picture while building the booking; nobody ordered "
+"it. Petra Wendel in the review on 14.09.2026: “It does no harm, it can "
+"stay.”"
 
 #: ../../source/project-management/slices/1570.md:103
 msgid ""
@@ -446,7 +449,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1570.md:149
 msgid "Umsetzung der Flows: 2 verified."
-msgstr ""
+msgstr "Implementation of the flows: 2 verified."
 
 #: ../../source/project-management/slices/1570.md:151
 msgid "Akzeptanzkriterien"
@@ -460,6 +463,10 @@ msgid ""
 "Disposition zeigt „N-TE 107“ als gebucht bis 17:00 Uhr, Zweck "
 "Dienstfahrt, und nach der Übernahme als laufend."
 msgstr ""
+"{need}`TC#1500 [[title]] <1500>`. Expected: the list shows exactly 5 free"
+" vehicles. After saving, the app shows hook 12. The dispatch overview "
+"shows “N-TE 107” as booked until 17:00, purpose business trip, and as in "
+"progress after the handover."
 
 #: ../../source/project-management/slices/1570.md:154
 #, python-brace-format
@@ -468,6 +475,9 @@ msgid ""
 "und 12:00–14:00 Uhr werden gespeichert. Die Buchung 6:40–8:01 Uhr lehnt "
 "die App mit dem Hinweis auf die Reservierung ab."
 msgstr ""
+"{need}`TC#1501 [[title]] <1501>`. Expected: the bookings 6:40–8:00 and "
+"12:00–14:00 are saved. The app rejects the booking 6:40–8:01 with a note "
+"about the reservation."
 
 #: ../../source/project-management/slices/1570.md:155
 #, python-brace-format
@@ -476,6 +486,9 @@ msgid ""
 "den freien Fahrzeugen. Nach der Übernahme ist sie eine laufende Buchung, "
 "und die App zeigt Haken 12."
 msgstr ""
+"{need}`TC#1502 [[title]] <1502>`. Expected: the reservation is shown "
+"above the free vehicles. After the takeover, it is a running booking, and"
+" the app shows hook 12."
 
 #: ../../source/project-management/slices/1570.md:157
 msgid ""

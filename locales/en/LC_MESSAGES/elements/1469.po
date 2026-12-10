@@ -53,6 +53,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Lena "
 "entscheidet selbst, ob ihr Name in der App erscheint."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](1144.md): Lena decides "
+"herself whether her name appears in the app."
 
 #: ../../source/elements/1469.md:25
 msgid "Verknüpfungen"

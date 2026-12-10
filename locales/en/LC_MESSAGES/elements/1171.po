@@ -39,6 +39,8 @@ msgid ""
 " haben ein Vorurteil; jedes Argument nennt darum eine Stelle, der sie "
 "schon vertrauen."
 msgstr ""
+"Line of argument: persuasive, step by step. The Pillory Opponents have a "
+"prejudice; so every argument names a party they already trust."
 
 #: ../../source/elements/1171.md:11
 msgid "Angaben"

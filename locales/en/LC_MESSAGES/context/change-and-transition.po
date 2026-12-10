@@ -78,7 +78,7 @@ msgstr "clean cut"
 
 #: ../../source/context/change-and-transition.md:17
 msgid "höchstes Risiko: fällt die App aus, steht der Fuhrpark"
-msgstr ""
+msgstr "highest risk: if the app fails, the fleet stands still"
 
 #: ../../source/context/change-and-transition.md:17
 msgid "**Wechsel an einem Tag mit Rückfallebene (gewählt)**"

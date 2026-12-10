@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/documentation/types/flows.md:6
 msgid "Flows: Dokumentation (29)"
-msgstr ""
+msgstr "Flows: Documentation (29)"
 
 #: ../../source/groups/documentation/types/flows.md:8
 msgid ""

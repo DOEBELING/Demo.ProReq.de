@@ -66,6 +66,10 @@ msgid ""
 "Will jede Verarbeitung von Fahrerdaten belegen können](1147.md): Der "
 "Datenschutz kann belegen, dass nur zwei Rollen Namen sehen."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](1144.md): Lena's "
+"colleagues do not see who drives where and when., [CS#1147 Wants to be "
+"able to prove every processing of driver data](1147.md): Data protection "
+"can prove that only two roles see names."
 
 #: ../../source/elements/1422.md:27
 msgid "Verknüpfungen"

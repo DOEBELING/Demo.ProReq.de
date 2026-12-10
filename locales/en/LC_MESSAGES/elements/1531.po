@@ -157,6 +157,10 @@ msgid ""
 " nicht selbst ab. Nachweis: Test der Anmeldung ohne zweiten Faktor auf "
 "der Abnahmeumgebung."
 msgstr ""
+"Protection goal confidentiality: bookings and tickets are personal data. "
+"The second factor comes from the company account (CX#1601); the app does "
+"not ask for it itself. Evidence: test of the login without a second "
+"factor on the acceptance environment."
 
 #: ../../source/elements/1531.md:54
 msgid ""

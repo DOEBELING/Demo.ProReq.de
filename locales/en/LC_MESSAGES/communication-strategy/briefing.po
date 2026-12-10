@@ -52,6 +52,9 @@ msgid ""
 "Bleifuß-Orange füllt höchstens ein Zehntel einer Fläche und färbt nie "
 "Fließtext auf hellem Grund."
 msgstr ""
+"[CS#1790 Bleifuß Orange only as an accent](../elements/1790.md): Bleifuß "
+"Orange fills at most one tenth of an area and never colours body text on "
+"a light background."
 
 #: ../../source/communication-strategy/briefing.md:14
 msgid ""
@@ -59,6 +62,9 @@ msgid ""
 "in jeder Anwendung waagerecht; es wird weder gedreht noch geneigt noch "
 "verzerrt."
 msgstr ""
+"[CS#1791 The logo is never tilted](../elements/1791.md): The logo is "
+"horizontal in every application; it is never rotated, slanted or "
+"distorted."
 
 #: ../../source/communication-strategy/briefing.md:15
 msgid ""
@@ -66,12 +72,17 @@ msgid ""
 " Logo hält auf jeder Seite eine freie Zone von der halben Höhe des "
 "Flügelfußes und ist mindestens 24 px oder 12 mm hoch."
 msgstr ""
+"[CS#1792 Clear zone and minimum size of the logo](../elements/1792.md): "
+"On every side the logo keeps a clear zone of half the height of the "
+"winged foot and is at least 24 px or 12 mm high."
 
 #: ../../source/communication-strategy/briefing.md:16
 msgid ""
 "[CS#1793 Du in der App](../elements/1793.md): Die Texte der Fuhrpark-App "
 "sprechen alle Beschäftigten mit „du“ an."
 msgstr ""
+"[CS#1793 “Du” in the app](../elements/1793.md): The texts of the Fleet "
+"App address all employees with the informal “du”."
 
 #: ../../source/communication-strategy/briefing.md:17
 msgid ""
@@ -79,6 +90,9 @@ msgid ""
 "nennen eine Ordnungswidrigkeit im Straßenverkehr „Verstoß“, nie "
 "„Vergehen“, „Delikt“ oder „Sünde“."
 msgstr ""
+"[CS#1794 Violation, not offence](../elements/1794.md): Brand texts call a"
+" traffic infringement a “violation”, never an “offence”, a “crime” or a "
+"“sin”."
 
 #: ../../source/communication-strategy/briefing.md:18
 msgid ""
@@ -86,6 +100,9 @@ msgid ""
 "Fuhrpark-App sind Linien-Icons in 24 px mit 2 px Strich, runden Enden und"
 " ohne Füllung."
 msgstr ""
+"[CS#1795 Line icons with round ends](../elements/1795.md): Icons of the "
+"Fleet App are line icons at 24 px with a 2 px stroke, round ends and no "
+"fill."
 
 #: ../../source/communication-strategy/briefing.md:19
 msgid ""
@@ -93,6 +110,9 @@ msgid ""
 "Wortspiel mit „Bleifuß“ meint immer die Marke oder den Kurierdienst, nie "
 "eine einzelne Fahrerin oder einen einzelnen Fahrer."
 msgstr ""
+"[CS#1796 Never joke at a person's expense](../elements/1796.md): A pun on"
+" “Bleifuß” always means the brand or the courier service, never a single "
+"driver."
 
 #: ../../source/communication-strategy/briefing.md:20
 msgid ""
@@ -100,6 +120,9 @@ msgid ""
 "Anwendungen setzen Text in der Hausschrift „Bleifuß Grotesk“; wo sie "
 "nicht verfügbar ist, steht die Systemschrift des Geräts."
 msgstr ""
+"[CS#1797 House font Bleifuß Grotesk](../elements/1797.md): All "
+"applications set text in the house font “Bleifuß Grotesk”; where it is "
+"not available, the device's system font is used."
 
 #: ../../source/communication-strategy/briefing.md:21
 msgid ""
@@ -107,12 +130,17 @@ msgid ""
 " Fließtext als „Kurierdienst Bleifuß“, kurz „Bleifuß“, und in technischen"
 " Namen als „bleifuss“."
 msgstr ""
+"[CS#1798 Spelling of the name](../elements/1798.md): In running text, the"
+" name is “Kurierdienst Bleifuß”, short “Bleifuß”, and in technical names "
+"“bleifuss”."
 
 #: ../../source/communication-strategy/briefing.md:22
 msgid ""
 "[CS#1799 Name der Fuhrpark-App](../elements/1799.md): Die App heißt in "
 "allen Texten „Fuhrpark-App“, mit Bindestrich und großem F."
 msgstr ""
+"[CS#1799 Name of the Fleet App](../elements/1799.md): In all texts, the "
+"app is called “Fuhrpark-App”, with a hyphen and a capital F."
 
 #: ../../source/communication-strategy/briefing.md:23
 msgid ""
@@ -120,6 +148,9 @@ msgid ""
 "Texte der Marke nennen Gruppen in der Paarform oder einer neutralen Form "
 "und verwenden kein Gendersternchen und keinen Doppelpunkt im Wort."
 msgstr ""
+"[CS#1800 Gender-fair texts in the app](../elements/1800.md): Brand texts "
+"name groups with the pair form or a neutral form and use no gender star "
+"and no colon inside the word."
 
 #: ../../source/communication-strategy/briefing.md:24
 msgid ""
@@ -127,6 +158,9 @@ msgid ""
 "Fahrzeug trägt am Heck das Logo mit dem Claim „Schnell. Aber nicht zu "
 "schnell.“ und seine interne Nummer."
 msgstr ""
+"[CS#1801 Rear stickers of the vehicles](../elements/1801.md): Every "
+"vehicle carries the logo with the claim “Fast. But not too fast.” and its"
+" internal number on the rear."
 
 #: ../../source/communication-strategy/briefing.md:25
 msgid ""
@@ -134,6 +168,9 @@ msgid ""
 "Texte der Marke schreiben das Datum als „14.03.2026“, die Uhrzeit als "
 "„9:42 Uhr“ und Beträge als „50 €“."
 msgstr ""
+"[CS#1802 Writing date, time and amounts](../elements/1802.md): Brand "
+"texts write the date as “14.03.2026”, the time as “9:42 Uhr” and amounts "
+"as “50 €”."
 
 #: ../../source/communication-strategy/briefing.md:27
 msgid "3. Fakten zum Angebot und zur Situationsanalyse"
@@ -229,6 +266,9 @@ msgid ""
 "App sehe ich morgens sofort, welcher Wagen frei ist. Ich buche ihn auf "
 "dem Weg ins Depot und bin als Erste vom Hof.“"
 msgstr ""
+"[PE#1150 The On-Time Starters](../elements/1150.md): “With the Fleet App "
+"I see straight away in the morning which car is free. I book it on my way"
+" to the depot and I'm the first out of the yard.”"
 
 #: ../../source/communication-strategy/briefing.md:54
 msgid ""
@@ -237,6 +277,9 @@ msgid ""
 "Brett, und was die App speichert, hat unser Betriebsrat mit "
 "unterschrieben.“"
 msgstr ""
+"[PE#1151 The Pillory Opponents](../elements/1151.md): “Only I and fleet "
+"management see my speeding violations. Nobody pins me to the notice "
+"board, and our works council co-signed what the app stores.”"
 
 #: ../../source/communication-strategy/briefing.md:55
 msgid ""
@@ -244,6 +287,9 @@ msgid ""
 "App haben, weiß ich am Tag des Briefs, wer gefahren ist. Keine Frist der "
 "Bußgeldstelle läuft mir mehr ab.“"
 msgstr ""
+"[PE#1152 The Deadline Keepers](../elements/1152.md): “Since we have had "
+"the Fleet App, I know who drove on the day the letter arrives. I no "
+"longer miss a single deadline of the fine office.”"
 
 #: ../../source/communication-strategy/briefing.md:57
 msgid "6. Kommunikationsziel je Zielgruppe, mit Kernbotschaft und Termin"
@@ -261,6 +307,11 @@ msgid ""
 "Wagen frei ist, und buchst ihn mit zwei Tipps. Kein Suchen am "
 "Schlüsselbrett, kein Anruf in der Disposition. · Termin 2026-11-30"
 msgstr ""
+"[CS#1160 The On-Time Starters reach for the app first instead of the key "
+"board](../elements/1160.md) · [CS#1170 Free car at a "
+"glance](../elements/1170.md): In the morning you see at a glance which "
+"car is free, and you book it with two taps. No searching at the key "
+"board, no call to dispatch. · Date 2026-11-30"
 
 #: ../../source/communication-strategy/briefing.md:62
 msgid "[PE#1151 Die Pranger-Gegner](../elements/1151.md)"
@@ -274,6 +325,11 @@ msgid ""
 "Fuhrparkleitung. Niemand hängt eine Rangliste mit Namen aus. Was die App "
 "speichert, regelt die Betriebsvereinbarung. · Termin 2026-12-31"
 msgstr ""
+"[CS#1161 The Pillory Opponents no longer see the app as "
+"surveillance](../elements/1161.md) · [CS#1171 Only you see your "
+"values](../elements/1171.md): Only you and fleet management see your "
+"speeding violations. Nobody puts up a ranking with names. The works "
+"agreement rules what the app stores. · Date 2026-12-31"
 
 #: ../../source/communication-strategy/briefing.md:65
 msgid ""
@@ -295,6 +351,11 @@ msgid ""
 "nennt den Fahrer zur Tatzeit. So halten Sie jede Frist der Bußgeldstelle,"
 " ohne in Excel zu suchen. · Termin 2026-11-18"
 msgstr ""
+"[CS#1163 The Deadline Keepers are sure that the app meets every "
+"deadline](../elements/1163.md) · [CS#1172 Every letter finds its "
+"driver](../elements/1172.md): A photo of the letter is enough, and the "
+"app names the driver at the time of the offence. This way you meet every "
+"deadline of the fine office without searching in Excel. · Date 2026-11-18"
 
 #: ../../source/communication-strategy/briefing.md:70
 msgid "7. Argumente je Kernbotschaft"
@@ -396,30 +457,40 @@ msgid ""
 "[PE#1101 Clara Neumeier](../elements/1101.md): Projektleiterin und "
 "Requirements Engineer, DÖBELING Projektbüro, Projektleitung"
 msgstr ""
+"[PE#1101 Clara Neumeier](../elements/1101.md): Project lead and "
+"requirements engineer, DÖBELING Projektbüro, project management"
 
 #: ../../source/communication-strategy/briefing.md:103
 msgid ""
 "[PE#1102 Jonas Ebert](../elements/1102.md): Software-Architekt, DÖBELING "
 "Projektbüro, Architektur"
 msgstr ""
+"[PE#1102 Jonas Ebert](../elements/1102.md): Software architect, DÖBELING "
+"Projektbüro, architecture"
 
 #: ../../source/communication-strategy/briefing.md:104
 msgid ""
 "[PE#1103 Mira Haas](../elements/1103.md): App-Entwicklerin, DÖBELING "
 "Projektbüro, Entwicklung"
 msgstr ""
+"[PE#1103 Mira Haas](../elements/1103.md): App developer, DÖBELING "
+"Projektbüro, development"
 
 #: ../../source/communication-strategy/briefing.md:105
 msgid ""
 "[PE#1104 Timo Brandl](../elements/1104.md): Tester, DÖBELING Projektbüro,"
 " Entwicklung"
 msgstr ""
+"[PE#1104 Timo Brandl](../elements/1104.md): Tester, DÖBELING Projektbüro,"
+" development"
 
 #: ../../source/communication-strategy/briefing.md:106
 msgid ""
 "[PE#1106 Petra Wendel](../elements/1106.md): Fuhrparkleiterin, "
 "Kurierdienst Bleifuß GmbH, customer product owner, Stakeholder"
 msgstr ""
+"[PE#1106 Petra Wendel](../elements/1106.md): Fleet manager, Kurierdienst "
+"Bleifuß GmbH, customer product owner, stakeholder"
 
 #: ../../source/communication-strategy/briefing.md:108
 msgid "13. Koordination und Ansprechpartner"

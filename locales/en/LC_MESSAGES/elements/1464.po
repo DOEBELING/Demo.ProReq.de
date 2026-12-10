@@ -43,6 +43,9 @@ msgid ""
 "unverhältnismäßig. An ihre Stelle tritt der Schutzengel des Monats "
 "(CX#1767)."
 msgstr ""
+"Wish of the management. Rejected on 09.04.2026 (CO#1060): the works "
+"council does not agree, and the DPIA considers the list disproportionate."
+" The Guardian Angel of the Month takes its place (CX#1767)."
 
 #: ../../source/elements/1464.md:16
 msgid "Angaben"

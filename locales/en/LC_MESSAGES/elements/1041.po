@@ -54,6 +54,8 @@ msgid ""
 "Für Auswertungen von Tempoverstößen gilt zusätzlich: Die "
 "Betriebsvereinbarung deckt sie ab."
 msgstr ""
+"For evaluations of speeding violations, this also applies: the works "
+"agreement covers them."
 
 #: ../../../../../elements/1000-1999/1041.md:17
 msgid ""

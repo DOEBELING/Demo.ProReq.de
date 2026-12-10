@@ -31,6 +31,10 @@ msgid ""
 "normalen Text verlangt die Barrierefreiheit mindestens 4,5 : 1. Die "
 "Fahrzeugfarben sollten trotzdem gleich bleiben."
 msgstr ""
+"The check of the colour palette showed a conflict: white text on Bleifuß "
+"Orange and orange text on white reach only about 3 : 1. For normal text, "
+"accessibility requires at least 4.5 : 1. The vehicle colours should stay "
+"the same anyway."
 
 #: ../../../../../elements/1000-1999/1881.md:15
 msgid "**Optionen**"

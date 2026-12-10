@@ -304,6 +304,9 @@ msgid ""
 "unverhältnismäßig. An ihre Stelle tritt der Schutzengel des Monats "
 "(CX#1767)."
 msgstr ""
+"Wish of the management. Rejected on 09.04.2026 (CO#1060): the works "
+"council does not agree, and the DPIA considers the list disproportionate."
+" The Guardian Angel of the Month takes its place (CX#1767)."
 
 #: ../../source/project-management/slices/1581.md:93
 msgid ""
@@ -410,7 +413,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1581.md:129
 msgid "Umsetzung der Flows: 2 not implemented."
-msgstr ""
+msgstr "Implementation of the flows: 2 not implemented."
 
 #: ../../source/project-management/slices/1581.md:131
 msgid "Akzeptanzkriterien"
@@ -423,6 +426,9 @@ msgid ""
 "„fahrer-02“ mit 4 Verstößen oben und den Teamwert 0,6. Die Fahrerin sieht"
 " keine Rangliste."
 msgstr ""
+"{need}`TC#1522 [[title]] <1522>`. Expected: fleet management sees "
+"“fahrer-02” with 4 violations at the top and the team value 0.6. The "
+"driver sees no ranking."
 
 #: ../../source/project-management/slices/1581.md:135
 msgid "Ticket anlegen"

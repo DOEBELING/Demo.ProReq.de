@@ -54,6 +54,8 @@ msgid ""
 "Rückblick mit Fuhrparkleitung und Geschäftsführung: Briefe, Fristen und "
 "benannte Fahrer seit dem Go-live"
 msgstr ""
+"Review with fleet management and the management: letters, deadlines and "
+"named drivers since the go-live"
 
 #: ../../source/elements/1185.md:22
 msgid "Kommunikationsträger"

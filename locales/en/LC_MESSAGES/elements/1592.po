@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/elements/1592.md:3
 msgid "ARC6#1592 Fahrer zur Tatzeit ermitteln: Realisierung"
-msgstr ""
+msgstr "ARC6#1592 Find the driver at the time of the offence: realisation"
 
 #: ../../../../../elements/1000-1999/1592.md:10
 msgid ""

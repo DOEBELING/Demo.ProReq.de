@@ -65,6 +65,9 @@ msgid ""
 "Verwarnungsgeld vom Scheibenwischer erreicht Petra am selben Tag statt "
 "beim nächsten Putzen."
 msgstr ""
+"[CS#1142 Wants no trouble with the fine office](1142.md): A warning fine "
+"from the windscreen wiper reaches Petra on the same day instead of at the"
+" next car wash."
 
 #: ../../source/elements/1443.md:27
 msgid "Verknüpfungen"

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/specification/types/concern.md:6
 msgid "Concerns: Lasten- und Pflichtenheft (6)"
-msgstr ""
+msgstr "Concerns: Tender and Performance Specification (6)"
 
 #: ../../source/groups/specification/types/concern.md:8
 msgid ""

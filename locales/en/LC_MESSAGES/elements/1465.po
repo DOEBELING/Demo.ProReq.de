@@ -53,6 +53,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Lena sieht,"
 " wo das Team steht, ohne dass jemand bloßgestellt wird."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](1144.md): Lena sees "
+"where the team stands without anyone being exposed."
 
 #: ../../source/elements/1465.md:25
 msgid "Verknüpfungen"

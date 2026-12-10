@@ -375,7 +375,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1579.md:124
 msgid "Umsetzung der Flows: 2 verified, 1 implemented."
-msgstr ""
+msgstr "Implementation of the flows: 2 verified, 1 implemented."
 
 #: ../../source/project-management/slices/1579.md:126
 msgid "Akzeptanzkriterien"
@@ -388,6 +388,9 @@ msgid ""
 "Anschrift aus den Stammdaten. Der Fall zeigt das Versanddatum 19.03.2026."
 " „buchhaltung-01“ hat eine Nachricht mit Beleg."
 msgstr ""
+"{need}`TC#1519 [[title]] <1519>`. Expected: the response contains the "
+"name and address from the master data. The case shows the sending date "
+"19.03.2026. “buchhaltung-01” has a message with the receipt."
 
 #: ../../source/project-management/slices/1579.md:129
 #, python-brace-format
@@ -396,6 +399,9 @@ msgid ""
 " Der Mock der Lohnbuchhaltung erhält genau einen Abzug über 70 € für "
 "„fahrer-02“."
 msgstr ""
+"{need}`TC#1520 [[title]] <1520>`. Expected: the case shows “private "
+"trip”. The mock of payroll accounting receives exactly one deduction of "
+"€70 for “fahrer-02”."
 
 #: ../../source/project-management/slices/1579.md:130
 #, python-brace-format
@@ -404,6 +410,9 @@ msgid ""
 "Warnung. Am 19.03. kommt genau eine Nachricht für „fuhrpark-01“ beim Mock"
 " des Push-Dienstes an."
 msgstr ""
+"{need}`TC#1521 [[title]] <1521>`. Expected: on 18.03. no warning arrives."
+" On 19.03. exactly one message for “fuhrpark-01” arrives at the mock of "
+"the push service."
 
 #: ../../source/project-management/slices/1579.md:132
 msgid ""

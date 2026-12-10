@@ -378,6 +378,9 @@ msgid ""
 "suchen](../elements/1140.md): Lena sieht in Sekunden, welcher Transporter"
 " frei ist, statt am Schlüsselbrett zu suchen."
 msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](../elements/1140.md): Lena sees in seconds which van is free, "
+"instead of searching at the key board."
 
 #: ../../source/communication-strategy/index.md:94
 msgid "[Ende der Fahrt beim Buchen angeben](../elements/1401.md)"
@@ -401,6 +404,9 @@ msgid ""
 "suchen](../elements/1140.md): Lena hat ihr Fahrzeug sicher, bevor jemand "
 "anderes den Schlüssel nimmt."
 msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](../elements/1140.md): Lena has her vehicle secured before someone "
+"else takes the key."
 
 #: ../../source/communication-strategy/index.md:110
 msgid "[Haken des Schlüssels zeigen](../elements/1403.md)"
@@ -438,6 +444,9 @@ msgid ""
 "suchen](../elements/1140.md): Lena greift direkt zum richtigen Schlüssel "
 "und sucht nicht am ganzen Brett."
 msgstr ""
+"[CS#1140 Wants to start the route on time without looking for "
+"keys](../elements/1140.md): Lena goes straight to the right key and does "
+"not search the whole board."
 
 #: ../../source/communication-strategy/index.md:118
 msgid "[Privatfahrt kennzeichnen](../elements/1404.md)"
@@ -531,6 +540,9 @@ msgid ""
 "suchen](../elements/1140.md): Lena fährt los, ohne Daten noch einmal "
 "einzugeben."
 msgstr ""
+"[CS#1140 Wants to start the route on time without looking for "
+"keys](../elements/1140.md): Lena drives off without entering data a "
+"second time."
 
 #: ../../source/communication-strategy/index.md:166
 msgid "[Nächstes freies Fahrzeug nennen](../elements/1410.md)"
@@ -546,6 +558,9 @@ msgid ""
 "suchen](../elements/1140.md): Lena weiß, wie lange sie wartet, und kann "
 "der Disposition eine Uhrzeit nennen."
 msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](../elements/1140.md): Lena knows how long she has to wait and can "
+"give dispatch a time."
 
 #: ../../source/communication-strategy/index.md:174
 msgid "[Nachricht, wenn ein Fahrzeug frei wird](../elements/1411.md)"
@@ -602,6 +617,8 @@ msgid ""
 "herumzutelefonieren](../elements/1141.md): Gökhan erfährt vom fehlenden "
 "Schlüssel, ohne dass Lena ihn anrufen muss."
 msgstr ""
+"[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
+" Gökhan learns about the missing key without Lena having to call him."
 
 #: ../../source/communication-strategy/index.md:206
 msgid "[Reservierung für denselben Tag](../elements/1415.md)"
@@ -633,6 +650,8 @@ msgid ""
 "herumzutelefonieren](../elements/1141.md): Gökhan sieht sofort, für wen "
 "ein Fahrzeug bereitsteht."
 msgstr ""
+"[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
+" Gökhan sees at once for whom a vehicle is ready."
 
 #: ../../source/communication-strategy/index.md:230
 msgid "[Reservierung melden](../elements/1418.md)"
@@ -648,6 +667,9 @@ msgid ""
 "suchen](../elements/1140.md): Lena weiß schon auf dem Weg ins Depot, "
 "welches Fahrzeug auf sie wartet."
 msgstr ""
+"[CS#1140 Wants to start the route on time without looking for "
+"keys](../elements/1140.md): On her way to the depot, Lena already knows "
+"which vehicle is waiting for her."
 
 #: ../../source/communication-strategy/index.md:238
 msgid "[Fahrzeug derselben Klasse vorschlagen](../elements/1419.md)"
@@ -671,6 +693,8 @@ msgid ""
 "herumzutelefonieren](../elements/1141.md): Gökhan sieht den ganzen "
 "Fuhrpark auf einen Blick, ohne herumzutelefonieren."
 msgstr ""
+"[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
+" Gökhan sees the whole fleet at a glance, without phoning around."
 
 #: ../../source/communication-strategy/index.md:254
 msgid "[Buchende Person und Ende zeigen](../elements/1421.md)"
@@ -686,6 +710,8 @@ msgid ""
 "herumzutelefonieren](../elements/1141.md): Gökhan weiß, wen er fragen "
 "muss und wann das Fahrzeug zurück ist."
 msgstr ""
+"[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
+" Gökhan knows whom to ask and when the vehicle will be back."
 
 #: ../../source/communication-strategy/index.md:262
 msgid "[Namen nur für Disposition und Fuhrparkleitung](../elements/1422.md)"
@@ -700,6 +726,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Lenas Kolleginnen und Kollegen sehen nicht, wer wann wohin fährt."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Lena's colleagues do not see who drives where and when."
 
 #: ../../source/communication-strategy/index.md:271
 msgid ""
@@ -707,6 +735,9 @@ msgid ""
 "können](../elements/1147.md): Der Datenschutz kann belegen, dass nur zwei"
 " Rollen Namen sehen."
 msgstr ""
+"[CS#1147 Wants to be able to prove every processing of driver "
+"data](../elements/1147.md): Data protection can prove that only two roles"
+" see names."
 
 #: ../../source/communication-strategy/index.md:272
 msgid "[Übersicht ohne Neuladen aktuell](../elements/1423.md)"
@@ -722,6 +753,8 @@ msgid ""
 "herumzutelefonieren](../elements/1141.md): Gökhan plant nie mit einem "
 "Fahrzeug, das gerade weg ist."
 msgstr ""
+"[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
+" Gökhan never plans with a vehicle that is currently away."
 
 #: ../../source/communication-strategy/index.md:280
 msgid "[Auslastung je Fahrzeugklasse](../elements/1424.md)"
@@ -826,6 +859,9 @@ msgid ""
 "suchen](../elements/1140.md): Die nächste Fahrerin bekommt das Fahrzeug, "
 "sobald Lena es abgestellt hat."
 msgstr ""
+"[CS#1140 Wants to start the route on time without looking for "
+"keys](../elements/1140.md): The next driver gets the vehicle as soon as "
+"Lena has parked it."
 
 #: ../../source/communication-strategy/index.md:328
 msgid "[Schaden mit Fotos melden](../elements/1430.md)"
@@ -865,6 +901,9 @@ msgid ""
 "Petra erfasst den Brief am Tag des Eingangs, bevor er im Stapel "
 "verschwindet."
 msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
+"Petra records the letter on the day it arrives, before it disappears in "
+"the pile."
 
 #: ../../source/communication-strategy/index.md:360
 msgid "[Angaben aus dem Foto erkennen](../elements/1436.md)"
@@ -895,6 +934,8 @@ msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
 "Petra sieht jeden Tag, welcher Brief zuerst dran ist."
 msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
+"Every day, Petra sees which letter comes first."
 
 #: ../../source/communication-strategy/index.md:384
 msgid "[Foto als Beleg speichern](../elements/1439.md)"
@@ -909,6 +950,8 @@ msgid ""
 "[CS#1145 Will Belege vollständig haben](../elements/1145.md): Sandra "
 "findet zu jedem Betrag das Schreiben der Behörde."
 msgstr ""
+"[CS#1145 Wants complete receipts](../elements/1145.md): Sandra finds the "
+"authority's letter for every amount."
 
 #: ../../source/communication-strategy/index.md:392
 msgid "[Unlesbares Foto melden](../elements/1440.md)"
@@ -956,6 +999,8 @@ msgid ""
 "findet Anhörungsbogen und Bußgeldbescheid eines Verstoßes an einer "
 "Stelle."
 msgstr ""
+"[CS#1145 Wants complete receipts](../elements/1145.md): Sandra finds the "
+"hearing form and the penalty notice of a violation in one place."
 
 #: ../../source/communication-strategy/index.md:416
 msgid "[Strafzettel von der Fahrerin oder vom Fahrer](../elements/1443.md)"
@@ -984,6 +1029,9 @@ msgid ""
 "Ein Verwarnungsgeld vom Scheibenwischer erreicht Petra am selben Tag "
 "statt beim nächsten Putzen."
 msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): A "
+"warning fine from the windscreen wiper reaches Petra on the same day "
+"instead of at the next car wash."
 
 #: ../../source/communication-strategy/index.md:424
 msgid "[Absender im Eingang zeigen](../elements/1444.md)"
@@ -1007,6 +1055,9 @@ msgid ""
 "Petra findet den Fahrer zur Tatzeit in Sekunden statt nach Tagen mit "
 "Excel und Telefon."
 msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
+"Petra finds the driver at the time of the offence in seconds instead of "
+"after days with Excel and the phone."
 
 #: ../../source/communication-strategy/index.md:440
 msgid "[Fall einer Person zuordnen](../elements/1446.md)"
@@ -1029,6 +1080,9 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Dennis erfährt vom Verstoß zuerst selbst, nicht über den Flurfunk."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Dennis learns about the violation himself first, not through the "
+"grapevine."
 
 #: ../../source/communication-strategy/index.md:456
 msgid "[Fahrt bestätigen oder bestreiten](../elements/1448.md)"
@@ -1043,6 +1097,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Dennis kann sich äußern, bevor sein Name an die Behörde geht."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Dennis can comment before his name goes to the authority."
 
 #: ../../source/communication-strategy/index.md:464
 msgid "[Buchungen um die Tatzeit zeigen](../elements/1449.md)"
@@ -1074,6 +1130,9 @@ msgid ""
 " Dennis' Einwand steht schwarz auf weiß neben der Buchung und geht nicht "
 "verloren."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Dennis's objection is in black and white next to the booking and does not"
+" get lost."
 
 #: ../../source/communication-strategy/index.md:488
 msgid "[Angaben zur Person vorausfüllen](../elements/1455.md)"
@@ -1096,6 +1155,8 @@ msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
 "Petra kann jederzeit belegen, dass sie fristgerecht geantwortet hat."
 msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
+"Petra can prove at any time that she answered within the deadline."
 
 #: ../../source/communication-strategy/index.md:504
 msgid "[Fall an die Buchhaltung geben](../elements/1457.md)"
@@ -1110,6 +1171,8 @@ msgid ""
 "[CS#1145 Will Belege vollständig haben](../elements/1145.md): Sandra "
 "bekommt Betrag und Beleg zusammen und muss nicht nachfragen."
 msgstr ""
+"[CS#1145 Wants complete receipts](../elements/1145.md): Sandra gets the "
+"amount and the receipt together and does not have to ask."
 
 #: ../../source/communication-strategy/index.md:512
 msgid "[Privatfahrt beim Fall zeigen](../elements/1458.md)"
@@ -1132,6 +1195,8 @@ msgid ""
 "[CS#1143 Will Kosten und Haftung senken](../elements/1143.md): Der "
 "Kurierdienst zahlt kein Bußgeld, das auf einer Privatfahrt entstand."
 msgstr ""
+"[CS#1143 Wants to lower costs and liability](../elements/1143.md): The "
+"courier service pays no fine that came from a private trip."
 
 #: ../../source/communication-strategy/index.md:528
 msgid "[Vor dem Fristende warnen](../elements/1460.md)"
@@ -1146,12 +1211,17 @@ msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
 "Petra verpasst keine Frist mehr, auch nicht im Urlaub der Vertretung."
 msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
+"Petra no longer misses a deadline, not even while her deputy is on "
+"holiday."
 
 #: ../../source/communication-strategy/index.md:537
 msgid ""
 "[CS#1143 Will Kosten und Haftung senken](../elements/1143.md): Der "
 "Kurierdienst entgeht einer Fahrtenbuchauflage und ihren Kosten."
 msgstr ""
+"[CS#1143 Wants to lower costs and liability](../elements/1143.md): The "
+"courier service avoids a logbook order and its costs."
 
 #: ../../source/communication-strategy/index.md:538
 msgid "[Tempoverstöße eines Monats auswerten](../elements/1462.md)"
@@ -1166,6 +1236,8 @@ msgid ""
 "[CS#1143 Will Kosten und Haftung senken](../elements/1143.md): Heiko "
 "sieht, ob die Zahl der Tempoverstöße sinkt."
 msgstr ""
+"[CS#1143 Wants to lower costs and liability](../elements/1143.md): Heiko "
+"sees whether the number of speeding violations goes down."
 
 #: ../../source/communication-strategy/index.md:546
 msgid "[Rangliste nur für die Fuhrparkleitung](../elements/1463.md)"
@@ -1190,6 +1262,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Dennis wird nicht vor dem ganzen Team vorgeführt."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Dennis is not shown up in front of the whole team."
 
 #: ../../source/communication-strategy/index.md:555
 msgid ""
@@ -1197,6 +1271,9 @@ msgid ""
 "können](../elements/1147.md): Der Datenschutz kann zeigen, dass nur eine "
 "Rolle die Namen sieht."
 msgstr ""
+"[CS#1147 Wants to be able to prove every processing of driver "
+"data](../elements/1147.md): Data protection can show that only one role "
+"sees the names."
 
 #: ../../source/communication-strategy/index.md:556
 msgid "[Öffentliche Rangliste „Bleifuß des Monats“](../elements/1464.md)"
@@ -1225,6 +1302,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Lena sieht, wo das Team steht, ohne dass jemand bloßgestellt wird."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Lena sees where the team stands, without anyone being shown up."
 
 #: ../../source/communication-strategy/index.md:572
 msgid "[Nachträglich geänderten Monat kennzeichnen](../elements/1466.md)"
@@ -1253,6 +1332,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Dennis kennt seine Zahlen vor dem Gespräch und wird nicht überrascht."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Dennis knows his figures before the talk and is not taken by surprise."
 
 #: ../../source/communication-strategy/index.md:588
 msgid "[Verlauf der eigenen Verstöße](../elements/1468.md)"
@@ -1275,6 +1356,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Lena entscheidet selbst, ob ihr Name in der App erscheint."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Lena decides herself whether her name appears in the app."
 
 #: ../../source/communication-strategy/index.md:604
 msgid "[Teilnahme jederzeit beenden](../elements/1470.md)"
@@ -1305,6 +1388,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Gelobt wird öffentlich, getadelt wird unter vier Augen."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Praise is given in public, criticism in private."
 
 #: ../../source/communication-strategy/index.md:628
 msgid "[Mehrere Schutzengel im selben Monat](../elements/1473.md)"
@@ -1334,6 +1419,9 @@ msgid ""
 "werden](../elements/1146.md): Felix pflegt Rollen nur an einer Stelle, im"
 " Verzeichnisdienst."
 msgstr ""
+"[CS#1146 Wants to run the app without being woken up at "
+"night](../elements/1146.md): Felix maintains roles in one place only, in "
+"the directory service."
 
 #: ../../source/communication-strategy/index.md:644
 msgid "[Gesperrtes Konto abweisen](../elements/1478.md)"
@@ -1616,10 +1704,12 @@ msgid ""
 "Anteil der Pünktlichstarter, die in der anonymen Kurzumfrage auf Papier "
 "in der Frühbesprechung sagen: Ich buche mein Fahrzeug zuerst in der App"
 msgstr ""
+"Share of On-Time Starters who say in the anonymous short paper survey at "
+"the morning meeting: I book my vehicle in the app first"
 
 #: ../../source/communication-strategy/index.md:844
 msgid "0 % (Nullmessung im September 2026: Die App gibt es noch nicht)"
-msgstr ""
+msgstr "0% (zero measurement in September 2026: the app does not exist yet)"
 
 #: ../../source/communication-strategy/index.md:845
 msgid "mindestens 80 %"
@@ -1634,6 +1724,8 @@ msgid ""
 "Anteil der Fahrerinnen und Fahrer, die in der anonymen Umfrage des "
 "Betriebsrats der Aussage zustimmen: Die App dient der Überwachung"
 msgstr ""
+"Share of drivers who agree with this statement in the works council's "
+"anonymous survey: The app is used for surveillance"
 
 #: ../../source/communication-strategy/index.md:852
 msgid "58 % (Umfrage des Betriebsrats, April 2026)"
@@ -1662,6 +1754,8 @@ msgid ""
 "Anteil der Fahrerinnen und Fahrer, die in der Umfrage des Betriebsrats "
 "zustimmen: Der Schutzengel des Monats ist eine faire Anerkennung"
 msgstr ""
+"Share of drivers who agree in the works council's survey: the Guardian "
+"Angel of the Month is a fair recognition"
 
 #: ../../source/communication-strategy/index.md:860
 msgid "0 % (der Schutzengel startet erst mit v2)"
@@ -1680,6 +1774,8 @@ msgid ""
 "Zustimmung von Fuhrparkleitung und Geschäftsführung zur Aussage: Mit der "
 "App halten wir jede Frist der Bußgeldstelle (Skala 1 bis 5)"
 msgstr ""
+"Agreement of fleet management and the management with the statement: With"
+" the app we meet every deadline of the fine office (scale 1 to 5)"
 
 #: ../../source/communication-strategy/index.md:868
 msgid "3 von 5 (Konzeptabnahme, Mai 2026)"
@@ -1714,6 +1810,12 @@ msgid ""
 "Gestaltung fest. Zielgruppen, Ziele, Kernbotschaften und Maßnahmen stehen"
 " als Elemente auf der Seite der Kommunikationsstrategie."
 msgstr ""
+"The Fleet App is only as good as the bookings in it. That is why the "
+"concept plans how the app will be received at the courier service: by the"
+" drivers, by the works council and by the people who paid for it. The "
+"pages of this chapter record the starting point and the brief for the "
+"design. Target groups, goals, key messages and measures are elements on "
+"the page of the communication strategy."
 
 #: ../../source/communication-strategy/index.md:891
 msgid "Offene Concerns"
@@ -1818,6 +1920,8 @@ msgid ""
 "Stand nach sechs Wochen: 87 Prozent (EV#1034). Vier Fahrer in Teilzeit "
 "buchen noch selten."
 msgstr ""
+"Status after six weeks: 87 per cent (EV#1034). Four part-time drivers "
+"still rarely book."
 
 #: ../../source/communication-strategy/index.md:916
 #: ../../source/communication-strategy/index.md:927
@@ -1871,6 +1975,10 @@ msgid ""
 "Geschäftsführung. Die zweite Umfrage des Betriebsrats im Dezember 2026 "
 "zeigt, ob das reicht."
 msgstr ""
+"Countermeasure: the Q&A session (CS#1182) and the info sheet (CS#1183) "
+"come before the go-live, and the works council speaks, not the "
+"management. The works council's second survey in December 2026 shows "
+"whether that is enough."
 
 #: ../../source/communication-strategy/index.md:929
 msgid "3"

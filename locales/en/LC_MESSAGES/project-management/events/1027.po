@@ -73,6 +73,8 @@ msgid ""
 "Eine Rangliste mit Namen ist nur für einen engen Zweck vertretbar: "
 "Bußgelder bearbeiten und mit dem Fahrer sprechen."
 msgstr ""
+"A ranking with names is acceptable only for a narrow purpose: handling "
+"fines and talking to the driver."
 
 #: ../../source/project-management/events/1027.md:12
 msgid "Ergebnisse"

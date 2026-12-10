@@ -167,6 +167,10 @@ msgid ""
 "Fuhrparkleitung (RQ#1612). Nachweis: Sicherheitstest der Schnittstelle "
 "vor der Abnahme jeder Version."
 msgstr ""
+"Protection goal confidentiality; the most important quality goal of the "
+"architecture. The works agreement allows only fleet management to see "
+"data by name (RQ#1612). Evidence: security test of the interface before "
+"the acceptance of each version."
 
 #: ../../source/elements/1532.md:54
 msgid ""

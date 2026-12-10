@@ -138,6 +138,8 @@ msgid ""
 "Hier entstehen zwei Geschäftsbedarfe: Strafzettel erreichen den Fahrer zu"
 " spät (CS#1210), und Tempoverstöße sind ein Kostentreiber (CS#1212)."
 msgstr ""
+"Two business needs arise here: tickets reach the driver too late "
+"(CS#1210), and speeding violations drive costs up (CS#1212)."
 
 #: ../../source/elements/1203.md:14
 msgid "Angaben"

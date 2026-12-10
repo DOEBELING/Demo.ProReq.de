@@ -172,7 +172,7 @@ msgstr ""
 
 #: ../../source/communication-strategy/plan.md:44
 msgid "Fragestunde: Was speichert die App, und wer sieht es?"
-msgstr ""
+msgstr "Q&A session: what does the app store, and who sees it?"
 
 #: ../../source/communication-strategy/plan.md:45
 msgid "Betriebsversammlung"
@@ -274,6 +274,8 @@ msgid ""
 "Rückblick mit Fuhrparkleitung und Geschäftsführung: Briefe, Fristen und "
 "benannte Fahrer seit dem Go-live"
 msgstr ""
+"Review with fleet management and the management: letters, deadlines and "
+"named drivers since the go-live"
 
 #: ../../source/communication-strategy/plan.md:72
 msgid "Telefonkonferenz"

@@ -402,7 +402,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1574.md:126
 msgid "Umsetzung der Flows: 1 verified, 1 implemented."
-msgstr ""
+msgstr "Implementation of the flows: 1 verified, 1 implemented."
 
 #: ../../source/project-management/slices/1574.md:128
 msgid "Akzeptanzkriterien"
@@ -416,6 +416,10 @@ msgid ""
 "Die neue Buchung erscheint in höchstens 10 Sekunden. Die Fahrerin sieht "
 "die Zustände, aber keine Namen."
 msgstr ""
+"{need}`TC#1507 [[title]] <1507>`. Expected: the dispatcher sees 38 "
+"vehicles with their state, and for “N-TE 107” the person who booked it "
+"and 17:00. The new booking appears within at most 10 seconds. The driver "
+"sees the states, but no names."
 
 #: ../../source/project-management/slices/1574.md:131
 #, python-brace-format
@@ -424,6 +428,9 @@ msgid ""
 "nicht markiert, ab 17:30 Uhr als überfällig. Nach der Verlängerung endet "
 "die Buchung um 18:30 Uhr, und die Markierung ist weg."
 msgstr ""
+"{need}`TC#1508 [[title]] <1508>`. Expected: at 17:29, “N-TE 107” is not "
+"marked; from 17:30 it is marked as overdue. After the extension, the "
+"booking ends at 18:30, and the mark is gone."
 
 #: ../../source/project-management/slices/1574.md:133
 msgid ""

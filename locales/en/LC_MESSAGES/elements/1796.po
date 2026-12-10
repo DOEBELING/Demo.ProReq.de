@@ -42,11 +42,11 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1796.md:12
 msgid "Passt: „Bleifuß bringt’s. Pünktlich und mit Abstand.“"
-msgstr ""
+msgstr "Fits: “Bleifuß delivers. On time and keeping its distance.”"
 
 #: ../../../../../elements/1000-1999/1796.md:13
 msgid "Passt nicht: „Wer ist diesen Monat unser Bleifuß?“"
-msgstr ""
+msgstr "Does not fit: “Who is our lead foot this month?”"
 
 #: ../../source/elements/1796.md:11
 msgid "Verknüpfungen"
@@ -131,6 +131,11 @@ msgid ""
 "verliert die App das Vertrauen der Fahrerinnen und Fahrer, und der "
 "Betriebsrat fühlt sich bestätigt."
 msgstr ""
+"The brand plays with the name: a foot with wings, “Fast. But not too "
+"fast.” The same app shows speeding violations. A joke in the wrong place,"
+" for example next to someone's own violations, can feel like mockery. "
+"Then the app loses the trust of the drivers, and the works council feels "
+"proven right."
 
 #: ../../source/elements/1796.md:41
 msgid ""

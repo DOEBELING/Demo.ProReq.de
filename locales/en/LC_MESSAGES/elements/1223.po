@@ -39,6 +39,10 @@ msgid ""
 "1.1.2027: höchstens 3 pro Morgen. Schlüsselsuchen pro Woche; "
 "Ausgangswert: etwa zwei, Ziel: null."
 msgstr ""
+"**Target:** calls to dispatch about a vehicle in the early shift; "
+"baseline February 2026: about 25 per morning, target from 1.1.2027: at "
+"most 3 per morning. Key searches per week; baseline: about two, target: "
+"zero."
 
 #: ../../source/elements/1223.md:10
 msgid "Verknüpfungen"

@@ -34,6 +34,9 @@ msgid ""
 "Belegdienst rechnet die Tatzeit eines Bescheids beim Speichern in UTC um;"
 " bei einer doppelten Ortszeit fragt er die Fuhrparkleitung."
 msgstr ""
+"Reason: notices give the time of the offence in German local time. When "
+"it saves a notice, the receipt service converts the time of the offence "
+"to UTC; if the local time occurs twice, it asks fleet management."
 
 #: ../../source/elements/1661.md:11
 msgid "Angaben"

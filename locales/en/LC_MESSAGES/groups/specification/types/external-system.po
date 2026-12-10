@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/specification/types/external-system.md:6
 msgid "External Systems: Lasten- und Pflichtenheft (4)"
-msgstr ""
+msgstr "External Systems: Tender and Performance Specification (4)"
 
 #: ../../source/groups/specification/types/external-system.md:8
 msgid ""

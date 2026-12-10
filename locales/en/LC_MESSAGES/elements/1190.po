@@ -45,6 +45,10 @@ msgid ""
 "Geschäftsführung. Die zweite Umfrage des Betriebsrats im Dezember 2026 "
 "zeigt, ob das reicht."
 msgstr ""
+"Countermeasure: the Q&A session (CS#1182) and the info sheet (CS#1183) "
+"come before the go-live, and the works council speaks, not the "
+"management. The works council's second survey in December 2026 shows "
+"whether that is enough."
 
 #: ../../source/elements/1190.md:12
 msgid "Angaben"

@@ -32,6 +32,11 @@ msgid ""
 " die Fahrzeuge standen in der Excel-Datei `Fuhrpark_FINAL_v7.xlsx`, und "
 "der Rest lief über das Telefon der Disposition."
 msgstr ""
+"Kurierdienst Bleifuß GmbH in Nuremberg runs 52 courier drivers, three "
+"dispatchers and 38 vehicles: 30 vans and 8 small electric cars. Until "
+"2026, the keys hung on the board in the depot, the vehicles were listed "
+"in the Excel file `Fuhrpark_FINAL_v7.xlsx`, and everything else went "
+"through the dispatch phone."
 
 #: ../../source/context/in-brief.md:12
 msgid ""
@@ -55,6 +60,10 @@ msgid ""
 "bei den Geschäftszielen, etwa „Der Kurierdienst bekommt keine "
 "Fahrtenbuchauflage“ (GO#1221)."
 msgstr ""
+"The reason is real: in 2025 the courier service missed the deadline of a "
+"hearing form twice and came close to a logbook order under § 31a StVZO. "
+"The goals of the organisation are with the business goals, for example "
+"“The courier service gets no logbook order” (GO#1221)."
 
 #: ../../source/context/in-brief.md:16
 msgid ""

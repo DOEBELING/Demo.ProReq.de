@@ -61,6 +61,8 @@ msgid ""
 "[CS#1141 Will den Überblick, ohne herumzutelefonieren](1141.md): Gökhan "
 "erfährt vom fehlenden Schlüssel, ohne dass Lena ihn anrufen muss."
 msgstr ""
+"[CS#1141 Wants the overview without phoning around](1141.md): Gökhan "
+"learns about the missing key without Lena having to call him."
 
 #: ../../source/elements/1414.md:27
 msgid "Verknüpfungen"

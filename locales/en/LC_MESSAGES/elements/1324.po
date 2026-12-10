@@ -143,6 +143,8 @@ msgid ""
 "[Strafzettel hochladen: Realisierung<sup class=\"proreq-"
 "id\">ARC6#1591</sup>](1591.md)"
 msgstr ""
+"[Upload tickets: realisation<sup class=\"proreq-"
+"id\">ARC6#1591</sup>](1591.md)"
 
 #: ../../source/elements/1324.md
 msgid "Verweise"

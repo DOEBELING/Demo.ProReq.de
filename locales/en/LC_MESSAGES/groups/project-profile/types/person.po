@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/project-profile/types/person.md:6
 msgid "Persons: Projektsteckbrief (13)"
-msgstr ""
+msgstr "Persons: Project Profile (13)"
 
 #: ../../source/groups/project-profile/types/person.md:8
 msgid ""

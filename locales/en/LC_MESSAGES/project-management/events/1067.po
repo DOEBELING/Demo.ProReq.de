@@ -75,4 +75,6 @@ msgid ""
 "[Sprint Review 4: Strafzettel und Fahrer zur Tatzeit<sup class=\"proreq-"
 "id\">EV#1068</sup>](1068.md)"
 msgstr ""
+"[Sprint Review 4: Tickets and driver at the time of the offence<sup class"
+"=\"proreq-id\">EV#1068</sup>](1068.md)"
 

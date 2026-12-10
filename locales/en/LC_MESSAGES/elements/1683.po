@@ -120,16 +120,20 @@ msgid ""
 "Gut: Der Betriebsrat kann prüfen, dass nur ein Baustein Namen auflöst "
 "(ARC5#1652)."
 msgstr ""
+"Good: the works council can check that only one building block resolves "
+"names (ARC5#1652)."
 
 #: ../../../../../elements/1000-1999/1683.md:35
 msgid ""
 "Gut: Die Datenschutz-Folgenabschätzung bewertet das Risiko der Auswertung"
 " als gering."
 msgstr ""
+"Good: the data protection impact assessment rates the risk of the "
+"evaluation as low."
 
 #: ../../../../../elements/1000-1999/1683.md:36
 msgid "Schlecht: In kleinen Gruppen lassen sich Pseudonyme erraten (CO#1703)."
-msgstr ""
+msgstr "Bad: in small groups, pseudonyms can be guessed (CO#1703)."
 
 #: ../../source/elements/1683.md:10
 msgid "Verknüpfungen"

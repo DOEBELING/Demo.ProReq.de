@@ -53,6 +53,8 @@ msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Lena "
 "erfährt es zuerst selbst und nicht Wochen später aus einem Brief."
 msgstr ""
+"[CS#1144 Does not want to be put in the pillory](1144.md): Lena hears "
+"about it herself first and not weeks later from a letter."
 
 #: ../../source/elements/1481.md:25
 msgid "Verknüpfungen"

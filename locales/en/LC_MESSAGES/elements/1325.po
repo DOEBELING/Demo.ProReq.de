@@ -137,6 +137,8 @@ msgid ""
 "[Fahrer zur Tatzeit ermitteln: Realisierung<sup class=\"proreq-"
 "id\">ARC6#1592</sup>](1592.md)"
 msgstr ""
+"[Find the driver at the time of the offence: realisation<sup class"
+"=\"proreq-id\">ARC6#1592</sup>](1592.md)"
 
 #: ../../source/elements/1325.md
 msgid "Verweise"

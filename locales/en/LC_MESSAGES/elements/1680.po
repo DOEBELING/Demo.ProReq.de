@@ -79,6 +79,8 @@ msgid ""
 "**B:** eine App mit Kotlin Multiplatform: gemeinsamer Code in Kotlin, die"
 " Oberfläche je Plattform mit deren eigenen Mitteln."
 msgstr ""
+"**B:** an app with Kotlin Multiplatform: shared code in Kotlin, the user "
+"interface for each platform with its own means."
 
 #: ../../../../../elements/1000-1999/1680.md:26
 msgid "**C:** eine Web-App im Browser des Smartphones."
@@ -108,6 +110,10 @@ msgid ""
 " die eigenen Buchungen nicht zuverlässig, wenn der Browser sie im "
 "Hintergrund beendet."
 msgstr ""
+"A loses on costs: every function would have to be built and tested twice."
+" C loses on booking without a network (RQ#1633): a web app does not "
+"reliably keep your own bookings when the browser ends it in the "
+"background."
 
 #: ../../../../../elements/1000-1999/1680.md:34
 msgid "Konsequenzen"
@@ -117,25 +123,29 @@ msgstr ""
 msgid ""
 "Gut: Eine Funktion wird einmal gebaut und auf beiden Plattformen gleich "
 "getestet."
-msgstr ""
+msgstr "Good: a function is built once and tested the same way on both platforms."
 
 #: ../../../../../elements/1000-1999/1680.md:37
 msgid ""
 "Gut: Mira Haas (PE#1103) und Timo Brandl (PE#1104) arbeiten im selben "
 "Code."
-msgstr ""
+msgstr "Good: Mira Haas (PE#1103) and Timo Brandl (PE#1104) work in the same code."
 
 #: ../../../../../elements/1000-1999/1680.md:38
 msgid ""
 "Schlecht: Die Oberfläche ist je Plattform zu bauen; das kostet mehr als "
 "eine gemeinsame Oberfläche."
 msgstr ""
+"Bad: the user interface must be built for each platform; that costs more "
+"than a shared user interface."
 
 #: ../../../../../elements/1000-1999/1680.md:39
 msgid ""
 "Schlecht: Die Barrierefreiheit ist je Plattform zu prüfen; unter Android "
 "fehlt noch ein Teil (RQ#1635)."
 msgstr ""
+"Bad: accessibility has to be checked for each platform; on Android a part"
+" is still missing (RQ#1635)."
 
 #: ../../source/elements/1680.md:10
 msgid "Verknüpfungen"

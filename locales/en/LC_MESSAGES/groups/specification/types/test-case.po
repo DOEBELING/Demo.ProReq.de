@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/groups/specification/types/test-case.md:6
 msgid "Test Cases: Lasten- und Pflichtenheft (4)"
-msgstr ""
+msgstr "Test Cases: Tender and Performance Specification (4)"
 
 #: ../../source/groups/specification/types/test-case.md:8
 msgid ""

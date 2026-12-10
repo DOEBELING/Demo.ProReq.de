@@ -46,6 +46,11 @@ msgid ""
 "und angekündigte Wartung am Sonntag. Nachweis: Monatsbericht der "
 "Überwachung der IT des Kurierdienstes."
 msgstr ""
+"Service level agreement between IT and the fleet of the courier service. "
+"99.5% allows about 2.5 hours of downtime a month within service hours. "
+"Exceptions: planned maintenance from 22:00 to 5:00 and announced "
+"maintenance on Sunday. Evidence: the monthly monitoring report of the "
+"courier service's IT."
 
 #: ../../source/elements/1632.md:16
 msgid "Angaben"

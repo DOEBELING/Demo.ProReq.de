@@ -32,6 +32,11 @@ msgid ""
 " zeigt, welcher Baustein wo läuft, welche Umgebungen es gibt und wie eine"
 " Version dorthin kommt."
 msgstr ""
+"The Fleet App runs in two places: on the company smartphones and in the "
+"courier service's data centre in Nuremberg. It is built and delivered "
+"only through the courier service's GitLab pipeline (RQ#1615). This page "
+"shows which building block runs where, which environments exist and how a"
+" version gets there."
 
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:10
 msgid "Wo die Bausteine laufen"
@@ -225,6 +230,11 @@ msgid ""
 "eingetreten (CO#1706); seitdem laufen Muster neuer Formulare auf der "
 "Abnahmeumgebung."
 msgstr ""
+"Test and acceptance are on the same platform as production, but in "
+"separate areas. The most important difference: the test environment does "
+"not have the real text recognition. This risk occurred in November 2026 "
+"(CO#1706); since then, samples of new forms run on the acceptance "
+"environment."
 
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:34
 msgid "Der Weg einer Version"

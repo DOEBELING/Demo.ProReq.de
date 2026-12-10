@@ -92,6 +92,9 @@ msgid ""
 " ist ein Werkzeug unter dieser Dachmarke. Sie hat kein eigenes Logo und "
 "keine eigenen Farben; ihr Name beschreibt, was sie tut (CS#1799)."
 msgstr ""
+"There is one brand for everything: the umbrella brand **Bleifuß**. The "
+"Fleet App is a tool under this umbrella brand. It has no logo and no "
+"colours of its own; its name describes what it does (CS#1799)."
 
 #: ../../source/context/ci-brand.md:25
 msgid ""

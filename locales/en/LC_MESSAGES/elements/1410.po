@@ -65,6 +65,9 @@ msgid ""
 "Lena weiß, wie lange sie wartet, und kann der Disposition eine Uhrzeit "
 "nennen."
 msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](1140.md): Lena knows how long she has to wait and can give dispatch"
+" a time."
 
 #: ../../source/elements/1410.md:27
 msgid "Verknüpfungen"

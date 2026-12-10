@@ -133,6 +133,9 @@ msgid ""
 "während andere suchen (CS#1211), und die Buchungsdaten zeigen den wahren "
 "Bedarf an Fahrzeugen (CS#1213)."
 msgstr ""
+"This process leads to two business needs: vehicles stand idle while "
+"others search (CS#1211), and the booking data shows the real need for "
+"vehicles (CS#1213)."
 
 #: ../../source/elements/1201.md:14
 msgid "Angaben"

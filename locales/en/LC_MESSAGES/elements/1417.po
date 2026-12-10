@@ -62,6 +62,8 @@ msgid ""
 "[CS#1141 Will den Überblick, ohne herumzutelefonieren](1141.md): Gökhan "
 "sieht sofort, für wen ein Fahrzeug bereitsteht."
 msgstr ""
+"[CS#1141 Wants the overview without phoning around](1141.md): Gökhan sees"
+" at once for whom a vehicle is ready."
 
 #: ../../source/elements/1417.md:27
 msgid "Verknüpfungen"

@@ -38,6 +38,9 @@ msgid ""
 "Ausgangswert 2025 etwa 70 %, Ziel ab dem Monatsabschluss November 2026: "
 "100 %."
 msgstr ""
+"**Target:** share of fines with a receipt at the monthly closing; "
+"starting value in 2025 about 70 %, target from the monthly closing of "
+"November 2026: 100 %."
 
 #: ../../source/elements/1225.md:10
 msgid "Verknüpfungen"

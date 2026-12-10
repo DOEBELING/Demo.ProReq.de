@@ -47,6 +47,8 @@ msgid ""
 "Die Satzschablone lautet: `[Wenn <Bedingung>,] <Subjekt> muss|sollte|kann"
 " [<Objekt>] <Verb> [<Maß>].`"
 msgstr ""
+"The sentence template is: `[If <condition>,] <subject> shall|should|may "
+"[<object>] <verb> [<measure>].`"
 
 #: ../../../../../elements/1000-1999/1810.md:21
 msgid "Beispiele:"
@@ -82,6 +84,11 @@ msgid ""
 "Fuhrparkleitung zeigen.“ Besser ist meist der positive Satz mit „muss“ "
 "(DPR#112)."
 msgstr ""
+"Do not use “soll”, “wird”, “darf” and “hat zu”, because they waver "
+"between obligation and intention. A prohibition is “darf nicht” (shall "
+"not) and is an obligation: “The Fleet App shall not show the ranking to "
+"anyone but fleet management.” A positive sentence with “muss” (shall) is "
+"usually better (DPR#112)."
 
 #: ../../source/elements/1810.md:11
 msgid "Verknüpfungen"

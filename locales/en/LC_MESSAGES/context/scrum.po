@@ -118,4 +118,7 @@ msgid ""
 "gilt im Team: Die beste Retrospektive ist die, nach der das "
 "Schlüsselbrett leerer ist."
 msgstr ""
+"Important dates with the customer are in the calendar. After eight "
+"months, the team agrees: the best retrospective is the one after which "
+"the key board is emptier."
 

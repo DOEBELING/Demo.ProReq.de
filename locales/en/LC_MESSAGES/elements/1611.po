@@ -45,6 +45,11 @@ msgid ""
 " Dennis am Dienstag?“. Jede Abfrage im Backend gehört zu einem der drei "
 "Zwecke."
 msgstr ""
+"Purpose limitation under Art. 5(1)(b) GDPR; the purposes are listed in "
+"the courier service's record of processing activities. Consequence for "
+"the architecture: there is no free query over bookings, such as “Where "
+"was Dennis on Tuesday?”. Every query in the backend belongs to one of the"
+" three purposes."
 
 #: ../../source/elements/1611.md:16
 msgid "Angaben"

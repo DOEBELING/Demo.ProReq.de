@@ -39,6 +39,10 @@ msgid ""
 "Zeit höchstens eine Buchung. Aus der Buchung folgt der Fahrer zur Tatzeit"
 " eines Verstoßes (RQ#1233)."
 msgstr ""
+"A booking names the vehicle (CX#1250), the person, start and end, and the"
+" purpose: business trip or private trip. A person has at most one booking"
+" at the same time. The booking gives the driver at the time of the "
+"offence of a violation (RQ#1233)."
 
 #: ../../../../../elements/1000-1999/1251.md:14
 msgid ""

@@ -374,7 +374,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1575.md:124
 msgid "Umsetzung der Flows: 1 verified, 2 implemented."
-msgstr ""
+msgstr "Implementation of the flows: 1 verified, 2 implemented."
 
 #: ../../source/project-management/slices/1575.md:126
 msgid "Akzeptanzkriterien"
@@ -387,6 +387,9 @@ msgid ""
 "nimmt 48.213 an. „N-TE 107“ ist nach höchstens 10 Sekunden in der "
 "Übersicht frei."
 msgstr ""
+"{need}`TC#1509 [[title]] <1509>`. Expected: the app rejects 47,999 and "
+"accepts 48,213. After at most 10 seconds, “N-TE 107” is free in the "
+"overview."
 
 #: ../../source/project-management/slices/1575.md:129
 #, python-brace-format
@@ -395,6 +398,9 @@ msgid ""
 "und lehnt das sechste ab. Die Fuhrparkleitung hat am selben Tag eine "
 "Nachricht mit fünf Fotos."
 msgstr ""
+"{need}`TC#1510 [[title]] <1510>`. Expected: the app accepts five photos "
+"and rejects the sixth. Fleet management gets a message with five photos "
+"on the same day."
 
 #: ../../source/project-management/slices/1575.md:130
 #, python-brace-format
@@ -403,6 +409,9 @@ msgid ""
 "Nachricht, um 17:15 Uhr genau eine Nachricht für „fahrerin-01“ beim Mock "
 "des Push-Dienstes an."
 msgstr ""
+"{need}`TC#1511 [[title]] <1511>`. Expected: at 17:14 no message arrives; "
+"at 17:15 exactly one message for “fahrerin-01” arrives at the mock of the"
+" push service."
 
 #: ../../source/project-management/slices/1575.md:132
 msgid ""

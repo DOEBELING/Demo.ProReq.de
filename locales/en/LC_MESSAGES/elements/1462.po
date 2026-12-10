@@ -53,6 +53,8 @@ msgid ""
 "[CS#1143 Will Kosten und Haftung senken](1143.md): Heiko sieht, ob die "
 "Zahl der Tempoverstöße sinkt."
 msgstr ""
+"[CS#1143 Wants to lower costs and liability](1143.md): Heiko sees whether"
+" the number of speeding violations goes down."
 
 #: ../../source/elements/1462.md:25
 msgid "Verknüpfungen"
