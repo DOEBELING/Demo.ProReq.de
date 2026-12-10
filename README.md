@@ -37,3 +37,6 @@ The template of a new project calls the stable entry `entry.yml@entry` of ProReq
 while ProReq is a private repository, so its own workflow `book.yml` installs ProReq, builds the book in
 German and English on a GitHub-hosted runner and delivers it with GitHub Pages. `proreq.yml` stays in the
 repository but is disabled until ProReq is public.
+
+`test-results.json` stands in for the results that the test pipeline of the customer would deliver (invented as well):
+25 test cases passed, 2 failed, 5 not run. The test report of the book reads it.

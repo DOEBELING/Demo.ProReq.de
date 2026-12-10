@@ -54,8 +54,8 @@ jobs:
         run: proreq check .
       - name: Build the book in German and English
         run: |
-          proreq book --offline --out _site --lang de
-          proreq book --offline --out _site --lang en
+          proreq book --offline --results test-results.json --out _site --lang de
+          proreq book --offline --results test-results.json --out _site --lang en
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
