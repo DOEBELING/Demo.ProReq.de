@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-10 23:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -66,8 +66,9 @@ msgstr ""
 #: ../../source/architecture/01-introduction-and-goals.md:53
 #: ../../source/architecture/01-introduction-and-goals.md:58
 msgid ""
-"<span class=\"c-st\" title=\"pre-approved\"><span class=\"status\"><span "
-"class=\"proreq-visually-hidden\">pre-approved</span></span></span>"
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"status\"><span class=\"proreq-"
+"visually-hidden\">pre-approved</span></span></span>"
 msgstr ""
 
 #: ../../source/architecture/01-introduction-and-goals.md:19
@@ -202,4 +203,14 @@ msgstr "Accountant, Kurierdienst Bleifuß GmbH"
 #: ../../source/architecture/01-introduction-and-goals.md:60
 msgid "[PE#1125 Buchhaltung](../elements/1125.md)"
 msgstr ""
+
+#: ../../source/architecture/01-introduction-and-goals.md:63
+msgid "Context Pages"
+msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"pre-approved\"><span"
+#~ " class=\"status\"><span class=\"proreq-visually-"
+#~ "hidden\">pre-approved</span></span></span>"
+#~ msgstr ""
 

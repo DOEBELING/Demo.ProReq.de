@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-10 23:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -24,7 +24,7 @@ msgstr ""
 msgid "Architektur der Fuhrpark-App"
 msgstr "Architecture of the Fleet App"
 
-#: ../../source/context/architecture/README.md:17
+#: ../../source/context/architecture/README.md:15
 msgid ""
 "Die Seiten dieses Ordners ergänzen die Kapitel von arc42 um Text, den "
 "kein Element trägt: Qualitätsziele, technischer Kontext, "
@@ -39,31 +39,24 @@ msgstr ""
 "whose number its file name carries. Building blocks, rules and decisions "
 "are elements with their own page; the texts here link to them."
 
-#: ../../source/context/architecture/README.md:21
-msgid "In diesem Kapitel"
-msgstr ""
+#~ msgid "In diesem Kapitel"
+#~ msgstr ""
 
-#: ../../source/context/architecture/README.md:26
-msgid "[](01-qualitaetsziele.md)"
-msgstr ""
+#~ msgid "[](01-qualitaetsziele.md)"
+#~ msgstr ""
 
-#: ../../source/context/architecture/README.md:27
-msgid "[](03-technischer-kontext.md)"
-msgstr ""
+#~ msgid "[](03-technischer-kontext.md)"
+#~ msgstr ""
 
-#: ../../source/context/architecture/README.md:28
-msgid "[](04-loesungsstrategie.md)"
-msgstr ""
+#~ msgid "[](04-loesungsstrategie.md)"
+#~ msgstr ""
 
-#: ../../source/context/architecture/README.md:29
-msgid "[](07-umgebungen-und-pipeline.md)"
-msgstr ""
+#~ msgid "[](07-umgebungen-und-pipeline.md)"
+#~ msgstr ""
 
-#: ../../source/context/architecture/README.md:30
-msgid "[](08-datenschutzkonzept.md)"
-msgstr ""
+#~ msgid "[](08-datenschutzkonzept.md)"
+#~ msgstr ""
 
-#: ../../source/context/architecture/README.md:31
-msgid "[](08-sicherheitskonzept.md)"
-msgstr ""
+#~ msgid "[](08-sicherheitskonzept.md)"
+#~ msgstr ""
 

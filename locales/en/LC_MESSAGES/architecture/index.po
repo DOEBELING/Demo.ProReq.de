@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-10 23:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -24,34 +24,44 @@ msgstr ""
 msgid "Architektur"
 msgstr ""
 
-#: ../../source/architecture/index.md:52
-msgid "In diesem Bereich"
+#: ../../source/architecture/index.md:47
+msgid "Context Pages"
 msgstr ""
 
-#: ../../source/architecture/index.md:57
-msgid "[](../context/architecture/README.md)"
-msgstr ""
-
-#: ../../source/architecture/index.md:59
-msgid ""
-"Die Seiten dieses Ordners ergänzen die Kapitel von arc42 um Text, den "
-"kein Element trägt: Qualitätsziele, technischer Kontext, "
-"Lösungsstrategie, Verteilung sowie Datenschutz und Sicherheit. Jede Seite"
-" steht in dem Kapitel von arc42, dessen Nummer ihr Dateiname trägt. "
-"Bausteine, Regeln und Entscheidungen sind Elemente mit eigener Seite; die"
-" Texte hier verlinken sie."
-msgstr ""
-"The pages of this folder add text to the arc42 chapters that no element "
-"carries: quality goals, technical context, solution strategy, deployment,"
-" and data protection and security. Each page is in the arc42 chapter "
-"whose number its file name carries. Building blocks, rules and decisions "
-"are elements with their own page; the texts here link to them."
-
-#: ../../source/architecture/index.md:62
+#: ../../source/architecture/index.md:55
 msgid "Offene Concerns"
 msgstr ""
 
-#: ../../source/architecture/index.md:66
+#: ../../source/architecture/index.md:59
 msgid "Kein offener Concern nennt ein Element dieses Bereichs."
 msgstr ""
+
+#~ msgid "In diesem Bereich"
+#~ msgstr ""
+
+#~ msgid "[](../context/architecture/README.md)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Die Seiten dieses Ordners ergänzen die"
+#~ " Kapitel von arc42 um Text, den "
+#~ "kein Element trägt: Qualitätsziele, "
+#~ "technischer Kontext, Lösungsstrategie, Verteilung"
+#~ " sowie Datenschutz und Sicherheit. Jede "
+#~ "Seite steht in dem Kapitel von "
+#~ "arc42, dessen Nummer ihr Dateiname "
+#~ "trägt. Bausteine, Regeln und Entscheidungen"
+#~ " sind Elemente mit eigener Seite; die"
+#~ " Texte hier verlinken sie."
+#~ msgstr ""
+#~ "The pages of this folder add text"
+#~ " to the arc42 chapters that no "
+#~ "element carries: quality goals, technical "
+#~ "context, solution strategy, deployment, and"
+#~ " data protection and security. Each "
+#~ "page is in the arc42 chapter whose"
+#~ " number its file name carries. "
+#~ "Building blocks, rules and decisions are"
+#~ " elements with their own page; the"
+#~ " texts here link to them."
 

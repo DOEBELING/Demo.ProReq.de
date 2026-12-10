@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-10 23:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -47,8 +47,9 @@ msgstr ""
 #: ../../source/architecture/06-runtime-view.md:14
 #: ../../source/architecture/06-runtime-view.md:17
 msgid ""
-"<span class=\"c-st\" title=\"approved\"><span class=\"status ok\"><span "
-"class=\"proreq-visually-hidden\">approved</span></span></span>"
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"status ok\"><span class=\"proreq-visually-"
+"hidden\">approved</span></span></span>"
 msgstr ""
 
 #: ../../source/architecture/06-runtime-view.md:15
@@ -71,7 +72,20 @@ msgstr ""
 
 #: ../../source/architecture/06-runtime-view.md:20
 msgid ""
-"<span class=\"c-st\" title=\"pre-approved\"><span class=\"status\"><span "
-"class=\"proreq-visually-hidden\">pre-approved</span></span></span>"
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"status\"><span class=\"proreq-"
+"visually-hidden\">pre-approved</span></span></span>"
 msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"approved\"><span "
+#~ "class=\"status ok\"><span class=\"proreq-"
+#~ "visually-hidden\">approved</span></span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"pre-approved\"><span"
+#~ " class=\"status\"><span class=\"proreq-visually-"
+#~ "hidden\">pre-approved</span></span></span>"
+#~ msgstr ""
 

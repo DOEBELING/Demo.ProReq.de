@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-10 22:43+0000\n"
+"POT-Creation-Date: 2026-12-10 23:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -1012,10 +1012,6 @@ msgstr "Runs on Android from version 12"
 msgid "Läuft unter iOS ab Version 17"
 msgstr "Runs on iOS from version 17"
 
-#: context/README.md
-msgid "Marktrecherche und rechtlicher Rahmen der Fuhrpark-App."
-msgstr "Market research and legal framework of the Fleet App."
-
 #: elements/1000-1999/1376.md elements/1000-1999/1473.md
 msgid "Mehrere Schutzengel im selben Monat"
 msgstr "Several guardian angels in the same month"
@@ -1521,10 +1517,6 @@ msgstr "Demo in the morning meeting at go-live"
 msgid "Warnung drei Arbeitstage vor Fristende"
 msgstr "Warning three working days before the deadline ends"
 
-#: context/README.md
-msgid "Weiterer Kontext"
-msgstr "Further context"
-
 #: elements/1000-1999/1133.md
 msgid "Weniger Bußgelder zahlen"
 msgstr "Pay fewer fines"
@@ -1625,10 +1617,6 @@ msgstr "Show the state of every vehicle"
 msgid "Zweiter Faktor bei der Anmeldung"
 msgstr "Second factor at login"
 
-#: context/README.md
-msgid "für alle, die den Hintergrund suchen"
-msgstr "for everyone who wants the background"
-
 #: elements/1000-1999/1016.md
 msgid "Änderungsstopp im Weihnachtsgeschäft"
 msgstr "Change freeze for the Christmas business"
@@ -1660,4 +1648,13 @@ msgstr "An overlapping booking is rejected"
 #: elements/1000-1999/1423.md
 msgid "Übersicht ohne Neuladen aktuell"
 msgstr "Overview up to date without reloading"
+
+#~ msgid "Marktrecherche und rechtlicher Rahmen der Fuhrpark-App."
+#~ msgstr "Market research and legal framework of the Fleet App."
+
+#~ msgid "Weiterer Kontext"
+#~ msgstr "Further context"
+
+#~ msgid "für alle, die den Hintergrund suchen"
+#~ msgstr "for everyone who wants the background"
 

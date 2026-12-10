@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-10 23:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/context/ci-applications.md:6
-msgid "Vom Heckaufkleber bis zur App"
-msgstr "From the rear sticker to the app"
+#: ../../source/context/applications.md:7
+msgid "Anwendungen"
+msgstr "Applications"
 
-#: ../../source/context/ci-applications.md:8
+#: ../../source/context/applications.md:11
 msgid ""
 "Diese Seite zeigt, wie die Grundelemente auf den Medien des "
 "Kurierdienstes aussehen: in der Fuhrpark-App, auf den Fahrzeugen und auf "
@@ -36,15 +36,15 @@ msgstr ""
 "typeface and logo themselves are described on the page “Logo, colours and"
 " typeface”; this page covers only what belongs to the medium."
 
-#: ../../source/context/ci-applications.md:10
+#: ../../source/context/applications.md:13
 msgid "Oberfläche der Fuhrpark-App"
 msgstr "User interface of the Fleet App"
 
-#: ../../source/context/ci-applications.md:12
+#: ../../source/context/applications.md:15
 msgid "**App-Icon:** das Bildzeichen in Weiß auf Bleifuß-Orange (CS#1792)."
 msgstr "**App icon:** the symbol in white on Bleifuß Orange (CS#1792)."
 
-#: ../../source/context/ci-applications.md:13
+#: ../../source/context/applications.md:16
 msgid ""
 "**Startbildschirm:** das breite Logo auf Asphalt, darunter der "
 "Tempostreifen. Er ist der einzige Ort der App mit dem Claim."
@@ -52,11 +52,11 @@ msgstr ""
 "**Start screen:** the wide logo on asphalt, with the speed stripe below. "
 "It is the only place in the app with the claim."
 
-#: ../../source/context/ci-applications.md:14
+#: ../../source/context/applications.md:17
 msgid "**Kopf jeder Ansicht:** Titel in Asphalt auf Flügelweiß, ohne Logo."
 msgstr "**Header of every view:** title in Asphalt on Wing White, without a logo."
 
-#: ../../source/context/ci-applications.md:15
+#: ../../source/context/applications.md:18
 msgid ""
 "**Untere Leiste:** vier Reiter mit Linien-Icons (CS#1795); der aktive "
 "Reiter ist Bleifuß-Orange."
@@ -64,13 +64,13 @@ msgstr ""
 "**Bottom bar:** four tabs with line icons (CS#1795); the active tab is "
 "Bleifuß orange."
 
-#: ../../source/context/ci-applications.md:16
+#: ../../source/context/applications.md:19
 msgid ""
 "**Hauptschaltfläche:** Bleifuß-Orange mit Beschriftung in Asphalt "
 "(CS#1790)."
 msgstr "**Main button:** Bleifuß orange with a label in asphalt (CS#1790)."
 
-#: ../../source/context/ci-applications.md:17
+#: ../../source/context/applications.md:20
 msgid ""
 "**Fahrzeugkarte:** Nebelgrau, mit interner Nummer groß und Kennzeichen "
 "klein. Der Zustand „frei“ steht in Parkgrün mit Haken-Icon."
@@ -78,7 +78,7 @@ msgstr ""
 "**Vehicle card:** fog grey, with the internal number large and the "
 "licence plate small. The state “free” is in park green with a tick icon."
 
-#: ../../source/context/ci-applications.md:18
+#: ../../source/context/applications.md:21
 msgid ""
 "**Strafzettel:** keine Akzentfarbe, kein Wortspiel. Eine Frist, die in "
 "drei Tagen abläuft, steht in Signalrot mit Uhr-Icon."
@@ -86,11 +86,11 @@ msgstr ""
 "**Ticket:** no accent colour, no word play. A deadline that ends in three"
 " days is shown in signal red with a clock icon."
 
-#: ../../source/context/ci-applications.md:19
+#: ../../source/context/applications.md:22
 msgid "**Schutzengel des Monats:** Schutzengel-Blau mit dem Flügel-Icon."
 msgstr "**Guardian Angel of the Month:** guardian angel blue with the wing icon."
 
-#: ../../source/context/ci-applications.md:21
+#: ../../source/context/applications.md:24
 msgid ""
 "Kontrast und Schriftgröße sind Anforderungen des Lasten- und "
 "Pflichtenhefts, Kapitel 7. Wie die Farben im Code als Variablen stehen, "
@@ -102,15 +102,15 @@ msgstr ""
 "appear as variables in the code; the file is in the app's repository (see"
 " “Storage of the brand files”)."
 
-#: ../../source/context/ci-applications.md:23
+#: ../../source/context/applications.md:26
 msgid "Fahrzeuge"
 msgstr "Vehicles"
 
-#: ../../source/context/ci-applications.md:25
+#: ../../source/context/applications.md:28
 msgid "Alle 38 Fahrzeuge tragen dieselbe Beschriftung:"
 msgstr "All 38 vehicles carry the same lettering:"
 
-#: ../../source/context/ci-applications.md:27
+#: ../../source/context/applications.md:30
 msgid ""
 "**Seiten:** der Tempostreifen in Bleifuß-Orange über die ganze Länge, "
 "darüber das breite Logo."
@@ -118,7 +118,7 @@ msgstr ""
 "**Sides:** the speed stripe in Bleifuß orange along the whole length, "
 "with the wide logo above it."
 
-#: ../../source/context/ci-applications.md:28
+#: ../../source/context/applications.md:31
 msgid ""
 "**Heck:** das gestapelte Logo mit dem Claim „Schnell. Aber nicht zu "
 "schnell.“ und die interne Nummer des Fahrzeugs (CS#1801). Bei den "
@@ -130,7 +130,7 @@ msgstr ""
 "60 cm wide, on the small electric cars 40 cm. The number is at the bottom"
 " right, 8 cm high, in asphalt."
 
-#: ../../source/context/ci-applications.md:29
+#: ../../source/context/applications.md:32
 msgid ""
 "**Schlüsselanhänger:** orange, mit derselben internen Nummer. So passen "
 "Haken am Schlüsselbrett, Anhänger, Heck und App zusammen."
@@ -138,7 +138,7 @@ msgstr ""
 "**Key tag:** orange, with the same internal number. This way the hook on "
 "the key board, the tag, the rear of the vehicle and the app all match."
 
-#: ../../source/context/ci-applications.md:31
+#: ../../source/context/applications.md:34
 msgid ""
 "Der Claim am Heck hat sich in der Stadt herumgesprochen. Hupen auf der "
 "Autobahn ist seitdem seltener geworden, sagt die Disposition."
@@ -146,11 +146,11 @@ msgstr ""
 "The claim on the rear has spread around the city. Since then, there is "
 "less honking on the motorway, says dispatch."
 
-#: ../../source/context/ci-applications.md:33
+#: ../../source/context/applications.md:36
 msgid "Geschäftsausstattung"
 msgstr "Stationery"
 
-#: ../../source/context/ci-applications.md:35
+#: ../../source/context/applications.md:38
 msgid ""
 "**Brief:** breites Logo oben rechts, Fußzeile mit der Rechtsform und der "
 "Adresse in Kiesgrau. Die Vorlage für die Fahrerbenennung ist ein solcher "
@@ -160,7 +160,7 @@ msgstr ""
 "the address in gravel grey. The template for naming the driver is such a "
 "letter."
 
-#: ../../source/context/ci-applications.md:36
+#: ../../source/context/applications.md:39
 msgid ""
 "**Mailsignatur:** Name, Funktion, Telefon nach der Markenregel zu "
 "Schreibweisen (CS#1802), ohne Logo-Grafik."
@@ -168,7 +168,7 @@ msgstr ""
 "**Email signature:** name, role, phone, following the brand rule on "
 "spelling (CS#1802), without a logo image."
 
-#: ../../source/context/ci-applications.md:37
+#: ../../source/context/applications.md:40
 msgid ""
 "**Visitenkarte:** Vorderseite Asphalt mit negativem Logo, Rückseite "
 "Flügelweiß."
@@ -176,15 +176,18 @@ msgstr ""
 "**Business card:** front in Asphalt with a negative logo, back in Wing "
 "White."
 
-#: ../../source/context/ci-applications.md:39
+#: ../../source/context/applications.md:42
 msgid "Aushänge im Depot"
 msgstr "Notices in the depot"
 
-#: ../../source/context/ci-applications.md:41
+#: ../../source/context/applications.md:44
 msgid ""
 "Ein Aushang am Schlüsselbrett erklärt beim Go-live, wie man ein Fahrzeug "
 "in der App bucht. Er nutzt das gestapelte Logo, kurze Sätze mit „du“ und "
 "einen QR-Code zur App. Die Aktion selbst gehört zur "
 "Kommunikationsstrategie."
 msgstr ""
+
+#~ msgid "Vom Heckaufkleber bis zur App"
+#~ msgstr "From the rear sticker to the app"
 

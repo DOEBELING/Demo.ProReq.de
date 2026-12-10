@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-10 23:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -175,12 +175,14 @@ msgstr ""
 #: ../../source/concerns/index.md:148 ../../source/concerns/index.md:187
 #: ../../source/concerns/index.md:270
 msgid ""
-"<span class=\"c-st\" title=\"resolved\"><span class=\"status ok\"><span "
-"class=\"proreq-visually-hidden\">resolved</span></span></span><span "
+"<span class=\"c-st\" title=\"resolved\" data-k=\"st:resolved\"><span "
+"class=\"status ok\"><span class=\"proreq-visually-"
+"hidden\">resolved</span></span></span><span "
 "class=\"c-sw\">resolved</span>"
 msgstr ""
-"<span class=\"c-st\" title=\"resolved\"><span class=\"status ok\"><span "
-"class=\"proreq-visually-hidden\">resolved</span></span></span><span "
+"<span class=\"c-st\" title=\"resolved\" data-k=\"st:resolved\"><span "
+"class=\"status ok\"><span class=\"proreq-visually-"
+"hidden\">resolved</span></span></span><span "
 "class=\"c-sw\">resolved</span>"
 
 #: ../../source/concerns/index.md:37
@@ -375,13 +377,13 @@ msgstr ""
 #: ../../source/concerns/index.md:366 ../../source/concerns/index.md:379
 #: ../../source/concerns/index.md:392 ../../source/concerns/index.md:418
 msgid ""
-"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
-"class=\"proreq-visually-hidden\">open</span></span></span><span "
-"class=\"c-sw\">open</span>"
+"<span class=\"c-st\" title=\"open\" data-k=\"st:open\"><span "
+"class=\"status warn\"><span class=\"proreq-visually-"
+"hidden\">open</span></span></span><span class=\"c-sw\">open</span>"
 msgstr ""
-"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
-"class=\"proreq-visually-hidden\">open</span></span></span><span "
-"class=\"c-sw\">open</span>"
+"<span class=\"c-st\" title=\"open\" data-k=\"st:open\"><span "
+"class=\"status warn\"><span class=\"proreq-visually-"
+"hidden\">open</span></span></span><span class=\"c-sw\">open</span>"
 
 #: ../../source/concerns/index.md:88
 msgid ""
@@ -638,12 +640,14 @@ msgstr ""
 
 #: ../../source/concerns/index.md:161
 msgid ""
-"<span class=\"c-st\" title=\"overcome\"><span class=\"status ok\"><span "
-"class=\"proreq-visually-hidden\">overcome</span></span></span><span "
+"<span class=\"c-st\" title=\"overcome\" data-k=\"st:overcome\"><span "
+"class=\"status ok\"><span class=\"proreq-visually-"
+"hidden\">overcome</span></span></span><span "
 "class=\"c-sw\">overcome</span>"
 msgstr ""
-"<span class=\"c-st\" title=\"overcome\"><span class=\"status ok\"><span "
-"class=\"proreq-visually-hidden\">overcome</span></span></span><span "
+"<span class=\"c-st\" title=\"overcome\" data-k=\"st:overcome\"><span "
+"class=\"status ok\"><span class=\"proreq-visually-"
+"hidden\">overcome</span></span></span><span "
 "class=\"c-sw\">overcome</span>"
 
 #: ../../source/concerns/index.md:163
@@ -774,12 +778,14 @@ msgstr ""
 
 #: ../../source/concerns/index.md:198 ../../source/concerns/index.md:440
 msgid ""
-"<span class=\"c-st\" title=\"rejected\"><span class=\"status rej\"><span "
-"class=\"proreq-visually-hidden\">rejected</span></span></span><span "
+"<span class=\"c-st\" title=\"rejected\" data-k=\"st:rejected\"><span "
+"class=\"status rej\"><span class=\"proreq-visually-"
+"hidden\">rejected</span></span></span><span "
 "class=\"c-sw\">rejected</span>"
 msgstr ""
-"<span class=\"c-st\" title=\"rejected\"><span class=\"status rej\"><span "
-"class=\"proreq-visually-hidden\">rejected</span></span></span><span "
+"<span class=\"c-st\" title=\"rejected\" data-k=\"st:rejected\"><span "
+"class=\"status rej\"><span class=\"proreq-visually-"
+"hidden\">rejected</span></span></span><span "
 "class=\"c-sw\">rejected</span>"
 
 #: ../../source/concerns/index.md:200
@@ -1185,12 +1191,14 @@ msgstr ""
 #: ../../source/concerns/index.md:321 ../../source/concerns/index.md:347
 #: ../../source/concerns/index.md:429 ../../source/concerns/index.md:455
 msgid ""
-"<span class=\"c-st\" title=\"accepted\"><span class=\"status acc\"><span "
-"class=\"proreq-visually-hidden\">accepted</span></span></span><span "
+"<span class=\"c-st\" title=\"accepted\" data-k=\"st:accepted\"><span "
+"class=\"status acc\"><span class=\"proreq-visually-"
+"hidden\">accepted</span></span></span><span "
 "class=\"c-sw\">accepted</span>"
 msgstr ""
-"<span class=\"c-st\" title=\"accepted\"><span class=\"status acc\"><span "
-"class=\"proreq-visually-hidden\">accepted</span></span></span><span "
+"<span class=\"c-st\" title=\"accepted\" data-k=\"st:accepted\"><span "
+"class=\"status acc\"><span class=\"proreq-visually-"
+"hidden\">accepted</span></span></span><span "
 "class=\"c-sw\">accepted</span>"
 
 #: ../../source/concerns/index.md:323
@@ -1473,12 +1481,14 @@ msgstr ""
 
 #: ../../source/concerns/index.md:405
 msgid ""
-"<span class=\"c-st\" title=\"occurred\"><span class=\"status crit\"><span"
-" class=\"proreq-visually-hidden\">occurred</span></span></span><span "
+"<span class=\"c-st\" title=\"occurred\" data-k=\"st:occurred\"><span "
+"class=\"status crit\"><span class=\"proreq-visually-"
+"hidden\">occurred</span></span></span><span "
 "class=\"c-sw\">occurred</span>"
 msgstr ""
-"<span class=\"c-st\" title=\"occurred\"><span class=\"status crit\"><span"
-" class=\"proreq-visually-hidden\">occurred</span></span></span><span "
+"<span class=\"c-st\" title=\"occurred\" data-k=\"st:occurred\"><span "
+"class=\"status crit\"><span class=\"proreq-visually-"
+"hidden\">occurred</span></span></span><span "
 "class=\"c-sw\">occurred</span>"
 
 #: ../../source/concerns/index.md:407

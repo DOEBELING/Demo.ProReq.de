@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-10 23:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -53,8 +53,9 @@ msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:16
 msgid ""
-"<span class=\"c-st\" title=\"overcome\"><span class=\"status ok\"><span "
-"class=\"proreq-visually-hidden\">overcome</span></span></span>"
+"<span class=\"c-st\" title=\"overcome\" data-k=\"st:overcome\"><span "
+"class=\"status ok\"><span class=\"proreq-visually-"
+"hidden\">overcome</span></span></span>"
 msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:17
@@ -72,8 +73,9 @@ msgstr ""
 #: ../../source/architecture/11-risks-and-technical-debt.md:55
 #: ../../source/architecture/11-risks-and-technical-debt.md:73
 msgid ""
-"<span class=\"c-st\" title=\"accepted\"><span class=\"status acc\"><span "
-"class=\"proreq-visually-hidden\">accepted</span></span></span>"
+"<span class=\"c-st\" title=\"accepted\" data-k=\"st:accepted\"><span "
+"class=\"status acc\"><span class=\"proreq-visually-"
+"hidden\">accepted</span></span></span>"
 msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:20
@@ -92,8 +94,9 @@ msgstr ""
 #: ../../source/architecture/11-risks-and-technical-debt.md:46
 #: ../../source/architecture/11-risks-and-technical-debt.md:52
 msgid ""
-"<span class=\"c-st\" title=\"open\"><span class=\"status warn\"><span "
-"class=\"proreq-visually-hidden\">open</span></span></span>"
+"<span class=\"c-st\" title=\"open\" data-k=\"st:open\"><span "
+"class=\"status warn\"><span class=\"proreq-visually-"
+"hidden\">open</span></span></span>"
 msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:23
@@ -116,8 +119,9 @@ msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:28
 msgid ""
-"<span class=\"c-st\" title=\"resolved\"><span class=\"status ok\"><span "
-"class=\"proreq-visually-hidden\">resolved</span></span></span>"
+"<span class=\"c-st\" title=\"resolved\" data-k=\"st:resolved\"><span "
+"class=\"status ok\"><span class=\"proreq-visually-"
+"hidden\">resolved</span></span></span>"
 msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:29
@@ -130,8 +134,9 @@ msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:31
 msgid ""
-"<span class=\"c-st\" title=\"rejected\"><span class=\"status rej\"><span "
-"class=\"proreq-visually-hidden\">rejected</span></span></span>"
+"<span class=\"c-st\" title=\"rejected\" data-k=\"st:rejected\"><span "
+"class=\"status rej\"><span class=\"proreq-visually-"
+"hidden\">rejected</span></span></span>"
 msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:32
@@ -194,8 +199,9 @@ msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:49
 msgid ""
-"<span class=\"c-st\" title=\"occurred\"><span class=\"status crit\"><span"
-" class=\"proreq-visually-hidden\">occurred</span></span></span>"
+"<span class=\"c-st\" title=\"occurred\" data-k=\"st:occurred\"><span "
+"class=\"status crit\"><span class=\"proreq-visually-"
+"hidden\">occurred</span></span></span>"
 msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:50
@@ -237,4 +243,40 @@ msgstr ""
 #: ../../source/architecture/11-risks-and-technical-debt.md:72
 msgid "<span class=\"c-id\">CO#1700</span>"
 msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"overcome\"><span "
+#~ "class=\"status ok\"><span class=\"proreq-"
+#~ "visually-hidden\">overcome</span></span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"accepted\"><span "
+#~ "class=\"status acc\"><span class=\"proreq-"
+#~ "visually-hidden\">accepted</span></span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"open\"><span "
+#~ "class=\"status warn\"><span class=\"proreq-"
+#~ "visually-hidden\">open</span></span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"resolved\"><span "
+#~ "class=\"status ok\"><span class=\"proreq-"
+#~ "visually-hidden\">resolved</span></span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"rejected\"><span "
+#~ "class=\"status rej\"><span class=\"proreq-"
+#~ "visually-hidden\">rejected</span></span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"occurred\"><span "
+#~ "class=\"status crit\"><span class=\"proreq-"
+#~ "visually-hidden\">occurred</span></span></span>"
+#~ msgstr ""
 
