@@ -3,7 +3,7 @@ type: context_page
 title: Wer im Fuhrpark was entscheidet
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/8
 ---
-Der Kurierdienst Bleifuß GmbH in Nürnberg hat 52 Kurierfahrerinnen und Kurierfahrer, drei Disponenten und 38 Fahrzeuge. Diese Seite zeigt, welche Einheit was verantwortet und wer welche Regel ändern darf. Die Personen und Gruppen selbst stehen auf der Seite der Beteiligten.
+Der Kurierdienst Bleifuß GmbH in Nürnberg hat 52 Kurierfahrerinnen und Kurierfahrer, drei Personen in der Disposition und 38 Fahrzeuge. Diese Seite zeigt, welche Einheit was verantwortet und wer welche Regel ändern darf. Die Personen und Gruppen selbst stehen auf der Seite der Beteiligten.
 
 ## Einheiten und ihre Aufgaben
 
