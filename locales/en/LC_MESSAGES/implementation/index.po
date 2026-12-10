@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-10 23:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -92,10 +92,15 @@ msgstr ""
 #: ../../source/implementation/index.md:168
 #: ../../source/implementation/index.md:217
 #: ../../source/implementation/index.md:224
+#, fuzzy
 msgid ""
-"<span class=\"c-st\" title=\"approved\"><span class=\"status ok\"><span "
-"class=\"proreq-visually-hidden\">approved</span></span></span>"
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"status ok\"><span class=\"proreq-visually-"
+"hidden\">approved</span></span></span>"
 msgstr ""
+"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
+"at the latest</span></span>"
 
 #: ../../source/implementation/index.md:29
 #: ../../source/implementation/index.md:36
@@ -108,12 +113,12 @@ msgstr ""
 #: ../../source/implementation/index.md:169
 #: ../../source/implementation/index.md:218
 msgid ""
-"<span class=\"c-im\" title=\"verified\"><span class=\"impl\" "
-"data-v=\"verified\"><i></i><svg class=\"mk ok\" viewBox=\"0 0 12 12\" "
-"width=\"12\" height=\"12\" aria-hidden=\"true\"><path d=\"M2 6.4 4.8 9.2 "
-"10.2 3\" fill=\"none\" stroke=\"currentColor\" stroke-"
-"width=\"2\"/></svg></span><span class=\"proreq-visually-"
-"hidden\">verified</span></span>"
+"<span class=\"c-im\" title=\"verified\" data-k=\"im:verified\"><span "
+"class=\"impl\" data-v=\"verified\"><i></i><svg class=\"mk ok\" "
+"viewBox=\"0 0 12 12\" width=\"12\" height=\"12\" aria-"
+"hidden=\"true\"><path d=\"M2 6.4 4.8 9.2 10.2 3\" fill=\"none\" "
+"stroke=\"currentColor\" stroke-width=\"2\"/></svg></span><span class"
+"=\"proreq-visually-hidden\">verified</span></span>"
 msgstr ""
 
 #: ../../source/implementation/index.md:30
@@ -140,13 +145,13 @@ msgstr ""
 #: ../../source/implementation/index.md:219
 #: ../../source/implementation/index.md:226
 msgid ""
-"<span class=\"c-pl\" title=\"spätestens in v1\"><span aria-"
-"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-"
-"hidden\">spätestens in v1</span></span>"
+"<span class=\"c-pl\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1|\"><span aria-hidden=\"true\">≤ v1</span><span class"
+"=\"proreq-visually-hidden\">spätestens in v1</span></span>"
 msgstr ""
-"<span class=\"c-pl\" title=\"in v1 at the latest\"><span aria-"
-"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-hidden\">in v1 "
-"at the latest</span></span>"
+"<span class=\"c-pl\" title=\"in v1 at the latest\" "
+"data-k=\"pl:&lt;=v1|\"><span aria-hidden=\"true\">≤ v1</span><span class"
+"=\"proreq-visually-hidden\">in v1 at the latest</span></span>"
 
 #: ../../source/implementation/index.md:32
 msgid ""
@@ -189,11 +194,16 @@ msgstr ""
 #: ../../source/implementation/index.md:148
 #: ../../source/implementation/index.md:162
 #: ../../source/implementation/index.md:225
+#, fuzzy
 msgid ""
-"<span class=\"c-im\" title=\"implemented\"><span class=\"impl\" "
+"<span class=\"c-im\" title=\"implemented\" "
+"data-k=\"im:implemented\"><span class=\"impl\" "
 "data-v=\"implemented\"><i></i></span><span class=\"proreq-visually-"
 "hidden\">implemented</span></span>"
 msgstr ""
+"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
+"at the latest</span></span>"
 
 #: ../../source/implementation/index.md:46
 msgid ""
@@ -211,11 +221,16 @@ msgid "<span class=\"c-id\">FL#1333</span>"
 msgstr ""
 
 #: ../../source/implementation/index.md:50
+#, fuzzy
 msgid ""
-"<span class=\"c-im\" title=\"partly implemented\"><span class=\"impl\" "
+"<span class=\"c-im\" title=\"partly implemented\" "
+"data-k=\"im:partly_implemented\"><span class=\"impl\" "
 "data-v=\"partly_implemented\"><i></i></span><span class=\"proreq-"
 "visually-hidden\">partly implemented</span></span>"
 msgstr ""
+"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
+"at the latest</span></span>"
 
 #: ../../source/implementation/index.md:52
 msgid ""
@@ -359,10 +374,10 @@ msgstr ""
 
 #: ../../source/implementation/index.md:113
 msgid ""
-"<span class=\"c-im\" title=\"failed\"><span class=\"impl\" "
-"data-v=\"failed\"><i></i><svg class=\"mk no\" viewBox=\"0 0 12 12\" "
-"width=\"12\" height=\"12\" aria-hidden=\"true\"><path d=\"M2.5 2.5l7 "
-"7m0-7-7 7\" fill=\"none\" stroke=\"currentColor\" stroke-"
+"<span class=\"c-im\" title=\"failed\" data-k=\"im:failed\"><span "
+"class=\"impl\" data-v=\"failed\"><i></i><svg class=\"mk no\" viewBox=\"0 "
+"0 12 12\" width=\"12\" height=\"12\" aria-hidden=\"true\"><path d=\"M2.5 "
+"2.5l7 7m0-7-7 7\" fill=\"none\" stroke=\"currentColor\" stroke-"
 "width=\"2\"/></svg></span><span class=\"proreq-visually-"
 "hidden\">failed</span></span>"
 msgstr ""
@@ -401,10 +416,15 @@ msgstr ""
 #: ../../source/implementation/index.md:175
 #: ../../source/implementation/index.md:189
 #: ../../source/implementation/index.md:196
+#, fuzzy
 msgid ""
-"<span class=\"c-st\" title=\"pre-approved\"><span class=\"status\"><span "
-"class=\"proreq-visually-hidden\">pre-approved</span></span></span>"
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"status\"><span class=\"proreq-"
+"visually-hidden\">pre-approved</span></span></span>"
 msgstr ""
+"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
+"at the latest</span></span>"
 
 #: ../../source/implementation/index.md:130
 msgid ""
@@ -517,21 +537,26 @@ msgstr ""
 #: ../../source/implementation/index.md:197
 #: ../../source/implementation/index.md:204
 #: ../../source/implementation/index.md:211
+#, fuzzy
 msgid ""
-"<span class=\"c-im\" title=\"not implemented\"><span class=\"impl\" "
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
 "data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
 "hidden\">not implemented</span></span>"
-msgstr ""
-
-#: ../../source/implementation/index.md:177
-msgid ""
-"<span class=\"c-pl\" title=\"nicht vor v2\"><span aria-hidden=\"true\">≥ "
-"v2</span><span class=\"proreq-visually-hidden\">nicht vor "
-"v2</span></span>"
 msgstr ""
 "<span class=\"c-pl\" title=\"not before v2\"><span aria-hidden=\"true\">≥"
 " v2</span><span class=\"proreq-visually-hidden\">not before "
 "v2</span></span>"
+
+#: ../../source/implementation/index.md:177
+msgid ""
+"<span class=\"c-pl\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2|\"><span "
+"aria-hidden=\"true\">≥ v2</span><span class=\"proreq-visually-"
+"hidden\">nicht vor v2</span></span>"
+msgstr ""
+"<span class=\"c-pl\" title=\"not before v2\" data-k=\"pl:&gt;=v2|\"><span"
+" aria-hidden=\"true\">≥ v2</span><span class=\"proreq-visually-"
+"hidden\">not before v2</span></span>"
 
 #: ../../source/implementation/index.md:180
 msgid "[Verstoß wird nachträglich zugeordnet](../elements/1366.md)"
@@ -543,10 +568,15 @@ msgstr ""
 
 #: ../../source/implementation/index.md:182
 #: ../../source/implementation/index.md:210
+#, fuzzy
 msgid ""
-"<span class=\"c-st\" title=\"draft\"><span class=\"status open\"><span "
-"class=\"proreq-visually-hidden\">draft</span></span></span>"
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"status open\"><span class=\"proreq-visually-"
+"hidden\">draft</span></span></span>"
 msgstr ""
+"<span class=\"c-pl\" title=\"not before v2\"><span aria-hidden=\"true\">≥"
+" v2</span><span class=\"proreq-visually-hidden\">not before "
+"v2</span></span>"
 
 #: ../../source/implementation/index.md:184
 #: ../../source/implementation/index.md:191
@@ -554,13 +584,13 @@ msgstr ""
 #: ../../source/implementation/index.md:205
 #: ../../source/implementation/index.md:212
 msgid ""
-"<span class=\"c-pl\" title=\"spätestens in v2\"><span aria-"
-"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-"
-"hidden\">spätestens in v2</span></span>"
+"<span class=\"c-pl\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2|\"><span aria-hidden=\"true\">≤ v2</span><span class"
+"=\"proreq-visually-hidden\">spätestens in v2</span></span>"
 msgstr ""
-"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
-"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
-"at the latest</span></span>"
+"<span class=\"c-pl\" title=\"in v2 at the latest\" "
+"data-k=\"pl:&lt;=v2|\"><span aria-hidden=\"true\">≤ v2</span><span class"
+"=\"proreq-visually-hidden\">in v2 at the latest</span></span>"
 
 #: ../../source/implementation/index.md:187
 msgid "[Eigene Tempoverstöße ansehen](../elements/1370.md)"
@@ -587,10 +617,15 @@ msgid "<span class=\"c-id\">FL#1375</span>"
 msgstr ""
 
 #: ../../source/implementation/index.md:203
+#, fuzzy
 msgid ""
-"<span class=\"c-st\" title=\"specified\"><span class=\"status\"><span "
-"class=\"proreq-visually-hidden\">specified</span></span></span>"
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"status\"><span class=\"proreq-visually-"
+"hidden\">specified</span></span></span>"
 msgstr ""
+"<span class=\"c-pl\" title=\"in v2 at the latest\"><span aria-"
+"hidden=\"true\">≤ v2</span><span class=\"proreq-visually-hidden\">in v2 "
+"at the latest</span></span>"
 
 #: ../../source/implementation/index.md:208
 msgid "[Mehrere Schutzengel im selben Monat](../elements/1376.md)"
@@ -637,4 +672,72 @@ msgstr ""
 #: ../../source/implementation/index.md:235
 msgid "Kein offener Concern nennt ein Element dieses Bereichs."
 msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"approved\"><span "
+#~ "class=\"status ok\"><span class=\"proreq-"
+#~ "visually-hidden\">approved</span></span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-im\" title=\"verified\"><span "
+#~ "class=\"impl\" data-v=\"verified\"><i></i><svg class=\"mk"
+#~ " ok\" viewBox=\"0 0 12 12\" "
+#~ "width=\"12\" height=\"12\" aria-"
+#~ "hidden=\"true\"><path d=\"M2 6.4 4.8 9.2 "
+#~ "10.2 3\" fill=\"none\" stroke=\"currentColor\" "
+#~ "stroke-width=\"2\"/></svg></span><span class=\"proreq-"
+#~ "visually-hidden\">verified</span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-im\" title=\"implemented\"><span "
+#~ "class=\"impl\" data-v=\"implemented\"><i></i></span><span "
+#~ "class=\"proreq-visually-hidden\">implemented</span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-im\" title=\"partly "
+#~ "implemented\"><span class=\"impl\" "
+#~ "data-v=\"partly_implemented\"><i></i></span><span class"
+#~ "=\"proreq-visually-hidden\">partly "
+#~ "implemented</span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-im\" title=\"failed\"><span "
+#~ "class=\"impl\" data-v=\"failed\"><i></i><svg class=\"mk"
+#~ " no\" viewBox=\"0 0 12 12\" "
+#~ "width=\"12\" height=\"12\" aria-"
+#~ "hidden=\"true\"><path d=\"M2.5 2.5l7 7m0-7-7 "
+#~ "7\" fill=\"none\" stroke=\"currentColor\" stroke-"
+#~ "width=\"2\"/></svg></span><span class=\"proreq-"
+#~ "visually-hidden\">failed</span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"pre-approved\"><span"
+#~ " class=\"status\"><span class=\"proreq-visually-"
+#~ "hidden\">pre-approved</span></span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-im\" title=\"not implemented\"><span"
+#~ " class=\"impl\" "
+#~ "data-v=\"not_implemented\"><i></i></span><span class"
+#~ "=\"proreq-visually-hidden\">not "
+#~ "implemented</span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"draft\"><span "
+#~ "class=\"status open\"><span class=\"proreq-"
+#~ "visually-hidden\">draft</span></span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"c-st\" title=\"specified\"><span "
+#~ "class=\"status\"><span class=\"proreq-visually-"
+#~ "hidden\">specified</span></span></span>"
+#~ msgstr ""
 

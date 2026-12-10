@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-10 23:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/context/ci-language-and-tone.md:6
-msgid "Wie Bleifuß spricht"
-msgstr "How Bleifuß speaks"
+#: ../../source/context/language-and-tone.md:7
+msgid "Sprache und Tonalität"
+msgstr "Language and tone"
 
-#: ../../source/context/ci-language-and-tone.md:8
+#: ../../source/context/language-and-tone.md:11
 msgid ""
 "Diese Seite beschreibt, wie die Marke Bleifuß spricht und schreibt: "
 "Anrede, Ton, geschlechtergerechte Sprache und Schreibweisen. Sie gilt für"
@@ -36,104 +36,104 @@ msgstr ""
 "texts of the Fleet App and of the company's own media. The sentences of "
 "the concept itself follow the project's AI rules."
 
-#: ../../source/context/ci-language-and-tone.md:10
-#: ../../source/context/ci-language-and-tone.md:12
+#: ../../source/context/language-and-tone.md:13
+#: ../../source/context/language-and-tone.md:15
 msgid "Anrede"
 msgstr "Form of address"
 
-#: ../../source/context/ci-language-and-tone.md:12
+#: ../../source/context/language-and-tone.md:15
 msgid "Kanal"
 msgstr "Channel"
 
-#: ../../source/context/ci-language-and-tone.md:12
+#: ../../source/context/language-and-tone.md:15
 msgid "Fuhrpark-App, Push-Nachrichten, Aushänge im Depot"
 msgstr "Fleet App, push messages, notices in the depot"
 
-#: ../../source/context/ci-language-and-tone.md:12
+#: ../../source/context/language-and-tone.md:15
 msgid "„du“ (CS#1793)"
 msgstr "informal “you” (“du”, CS#1793)"
 
-#: ../../source/context/ci-language-and-tone.md:12
+#: ../../source/context/language-and-tone.md:15
 msgid "Briefe und Mails an Kundinnen und Kunden"
 msgstr "Letters and emails to customers"
 
-#: ../../source/context/ci-language-and-tone.md:12
+#: ../../source/context/language-and-tone.md:15
 msgid "„Sie“"
 msgstr "“Sie” (formal you)"
 
-#: ../../source/context/ci-language-and-tone.md:12
+#: ../../source/context/language-and-tone.md:15
 msgid "Schreiben an Behörden, z. B. die Fahrerbenennung"
 msgstr "Letters to authorities, e.g. naming the driver"
 
-#: ../../source/context/ci-language-and-tone.md:12
+#: ../../source/context/language-and-tone.md:15
 msgid "„Sie“, sachlich, ohne Witz"
 msgstr "formal “Sie”, factual, without jokes"
 
-#: ../../source/context/ci-language-and-tone.md:18
+#: ../../source/context/language-and-tone.md:21
 msgid "Ton"
 msgstr "Tone"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "Merkmal"
 msgstr "Feature"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "Passt"
 msgstr "Fits"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "Passt nicht"
 msgstr "Does not fit"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "Kurz"
 msgstr "Short"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "„Fahrzeug gebucht. Gute Tour!“"
 msgstr "\"Vehicle booked. Have a good route!\""
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "„Ihre Buchungsanfrage wurde erfolgreich verarbeitet.“"
 msgstr "“Your booking request has been processed successfully.”"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "Freundlich"
 msgstr "Friendly"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "„Der Schlüssel hängt am Haken 7.“"
 msgstr "\"The key hangs on hook 7.\""
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "„Schlüssel entnehmen!“"
 msgstr "“Take the key!”"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "Sachlich bei Verstößen"
 msgstr "Factual about violations"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "„Neuer Strafzettel zu deiner Fahrt am 14.03.2026.“"
 msgstr "“New ticket for your trip on 14.03.2026.”"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "„Erwischt! Da war wohl jemand zu schnell.“"
 msgstr "“Caught! Looks like someone was a bit too fast.”"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "Mit Augenzwinkern, wo nichts auf dem Spiel steht"
 msgstr "With a wink, where nothing is at stake"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "„Schnell. Aber nicht zu schnell.“"
 msgstr "“Fast. But not too fast.”"
 
-#: ../../source/context/ci-language-and-tone.md:20
+#: ../../source/context/language-and-tone.md:23
 msgid "Ein Wortspiel neben den eigenen Verstößen"
 msgstr "A play on words next to your own violations"
 
-#: ../../source/context/ci-language-and-tone.md:27
+#: ../../source/context/language-and-tone.md:30
 msgid ""
 "Der Humor gilt der Marke, nie einer Person (CS#1796). Ein Verstoß heißt "
 "„Verstoß“ (CS#1794)."
@@ -141,11 +141,11 @@ msgstr ""
 "The humour is aimed at the brand, never at a person (CS#1796). A "
 "violation is called a “violation” (CS#1794)."
 
-#: ../../source/context/ci-language-and-tone.md:29
+#: ../../source/context/language-and-tone.md:32
 msgid "Geschlechtergerechte Sprache"
 msgstr "Gender-fair language"
 
-#: ../../source/context/ci-language-and-tone.md:31
+#: ../../source/context/language-and-tone.md:34
 msgid ""
 "Die Marke schreibt Paarformen oder neutrale Formen, nie ein "
 "Gendersternchen (CS#1800). In der App ist die direkte Anrede oft der "
@@ -156,11 +156,11 @@ msgstr ""
 "(CS#1800). In the app, addressing the reader directly is often the "
 "shortest way: “Your vehicle” instead of “the driver's vehicle”."
 
-#: ../../source/context/ci-language-and-tone.md:33
+#: ../../source/context/language-and-tone.md:36
 msgid "Schreibweisen"
 msgstr "Spellings"
 
-#: ../../source/context/ci-language-and-tone.md:35
+#: ../../source/context/language-and-tone.md:38
 msgid ""
 "Datum, Uhrzeit, Beträge und Telefonnummern schreibt die Marke einheitlich"
 " (CS#1802). Den Namen schreibt sie nach der Markenregel zum Namen "
@@ -170,11 +170,11 @@ msgstr ""
 "way (CS#1802). It writes the name according to the brand rule for the "
 "name (CS#1798)."
 
-#: ../../source/context/ci-language-and-tone.md:37
+#: ../../source/context/language-and-tone.md:40
 msgid "Sprachen"
 msgstr "Languages"
 
-#: ../../source/context/ci-language-and-tone.md:39
+#: ../../source/context/language-and-tone.md:42
 msgid ""
 "Die Fuhrpark-App spricht Deutsch. Etwa ein Viertel des Fahrpersonals "
 "spricht Deutsch als zweite Sprache; deshalb kommen einfache Wörter vor "
@@ -186,43 +186,46 @@ msgstr ""
 " An English version of the app is under discussion for release v2. Fixed "
 "translations of the brand terms:"
 
-#: ../../source/context/ci-language-and-tone.md:41
+#: ../../source/context/language-and-tone.md:44
 msgid "Deutsch"
 msgstr "German"
 
-#: ../../source/context/ci-language-and-tone.md:41
+#: ../../source/context/language-and-tone.md:44
 msgid "Englisch"
 msgstr "English"
 
-#: ../../source/context/ci-language-and-tone.md:41
+#: ../../source/context/language-and-tone.md:44
 msgid "Fuhrpark-App"
 msgstr "Fleet App"
 
-#: ../../source/context/ci-language-and-tone.md:41
+#: ../../source/context/language-and-tone.md:44
 msgid "Fleet app"
 msgstr "Fleet app"
 
-#: ../../source/context/ci-language-and-tone.md:41
+#: ../../source/context/language-and-tone.md:44
 msgid "Schutzengel des Monats"
 msgstr ""
 
-#: ../../source/context/ci-language-and-tone.md:41
+#: ../../source/context/language-and-tone.md:44
 msgid "Guardian angel of the month"
 msgstr "Guardian angel of the month"
 
-#: ../../source/context/ci-language-and-tone.md:41
+#: ../../source/context/language-and-tone.md:44
 msgid "Schnell. Aber nicht zu schnell."
 msgstr "Fast. But not too fast."
 
-#: ../../source/context/ci-language-and-tone.md:41
+#: ../../source/context/language-and-tone.md:44
 msgid "Fast. But not too fast."
 msgstr "Fast. But not too fast."
 
-#: ../../source/context/ci-language-and-tone.md:47
+#: ../../source/context/language-and-tone.md:50
 msgid ""
 "Der Name „Bleifuß“ wird nie übersetzt. Die Übersetzung des Buchs ins "
 "Englische übernimmt ProReq."
 msgstr ""
 "The name \"Bleifuß\" is never translated. ProReq takes care of "
 "translating the book into English."
+
+#~ msgid "Wie Bleifuß spricht"
+#~ msgstr "How Bleifuß speaks"
 

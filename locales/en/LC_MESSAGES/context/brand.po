@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-10 23:16+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/context/ci-brand.md:6
-msgid "Name und Markenfamilie"
-msgstr "Name and brand family"
+#: ../../source/context/brand.md:7
+msgid "Marke"
+msgstr "Brand"
 
-#: ../../source/context/ci-brand.md:8
+#: ../../source/context/brand.md:11
 msgid ""
 "Diese Seite legt fest, wie der Name geschrieben wird und wie die "
 "Fuhrpark-App zur Marke Bleifuß steht. Die Regeln dazu sind Markenregeln; "
@@ -34,59 +34,59 @@ msgstr ""
 "the Bleifuß brand. The rules for this are brand rules; this page puts "
 "them in context."
 
-#: ../../source/context/ci-brand.md:10
+#: ../../source/context/brand.md:13
 msgid "Der Name"
 msgstr "The name"
 
-#: ../../source/context/ci-brand.md:12
+#: ../../source/context/brand.md:15
 msgid "Die Formen des Namens legt eine Markenregel fest (CS#1798):"
 msgstr "A brand rule sets the forms of the name (CS#1798):"
 
-#: ../../source/context/ci-brand.md:14
+#: ../../source/context/brand.md:17
 msgid "Form"
 msgstr "Form"
 
-#: ../../source/context/ci-brand.md:14
+#: ../../source/context/brand.md:17
 msgid "Verwendung"
 msgstr "Use"
 
-#: ../../source/context/ci-brand.md:14
+#: ../../source/context/brand.md:17
 msgid "Kurierdienst Bleifuß"
 msgstr "Kurierdienst Bleifuß"
 
-#: ../../source/context/ci-brand.md:14
+#: ../../source/context/brand.md:17
 msgid "im Fließtext, beim ersten Nennen"
 msgstr "in running text, at first mention"
 
-#: ../../source/context/ci-brand.md:14
+#: ../../source/context/brand.md:17
 msgid "Bleifuß"
 msgstr "Bleifuß"
 
-#: ../../source/context/ci-brand.md:14
+#: ../../source/context/brand.md:17
 msgid "im Fließtext danach, in der App"
 msgstr "in running text afterwards, in the app"
 
-#: ../../source/context/ci-brand.md:14
+#: ../../source/context/brand.md:17
 msgid "Kurierdienst Bleifuß GmbH"
 msgstr "Kurierdienst Bleifuß GmbH"
 
-#: ../../source/context/ci-brand.md:14
+#: ../../source/context/brand.md:17
 msgid "Impressum, Verträge, Briefköpfe"
 msgstr "Legal notice, contracts, letterheads"
 
-#: ../../source/context/ci-brand.md:14
+#: ../../source/context/brand.md:17
 msgid "bleifuss"
 msgstr "bleifuss"
 
-#: ../../source/context/ci-brand.md:14
+#: ../../source/context/brand.md:17
 msgid "Mailadressen, Dateinamen, technische Namen"
 msgstr "Email addresses, file names, technical names"
 
-#: ../../source/context/ci-brand.md:21
+#: ../../source/context/brand.md:24
 msgid "Markenarchitektur"
 msgstr "Brand architecture"
 
-#: ../../source/context/ci-brand.md:23
+#: ../../source/context/brand.md:26
 msgid ""
 "Es gibt eine Marke für alles: die Dachmarke **Bleifuß**. Die Fuhrpark-App"
 " ist ein Werkzeug unter dieser Dachmarke. Sie hat kein eigenes Logo und "
@@ -96,7 +96,7 @@ msgstr ""
 "Fleet App is a tool under this umbrella brand. It has no logo and no "
 "colours of its own; its name describes what it does (CS#1799)."
 
-#: ../../source/context/ci-brand.md:25
+#: ../../source/context/brand.md:28
 msgid ""
 "Unter welchem Namen die App in den App-Stores steht, ist noch offen "
 "(CO#1880)."
@@ -104,11 +104,11 @@ msgstr ""
 "Under which name the app appears in the app stores is still open "
 "(CO#1880)."
 
-#: ../../source/context/ci-brand.md:27
+#: ../../source/context/brand.md:30
 msgid "Partnermarken"
 msgstr "Partner brands"
 
-#: ../../source/context/ci-brand.md:29
+#: ../../source/context/brand.md:32
 msgid ""
 "Das DÖBELING Projektbüro baut die App, erscheint aber in der App nicht "
 "als Marke. Sein Name steht nur im Impressum der App. Ein gemeinsamer "
@@ -118,11 +118,11 @@ msgstr ""
 "brand. Its name is only in the app's legal notice. A joint appearance of "
 "both brands is not planned."
 
-#: ../../source/context/ci-brand.md:31
+#: ../../source/context/brand.md:34
 msgid "Wer Ausnahmen freigibt"
 msgstr "Who approves exceptions"
 
-#: ../../source/context/ci-brand.md:33
+#: ../../source/context/brand.md:36
 msgid ""
 "Ein neues Logo, eine neue Farbe oder eine Ausnahme von einer Markenregel "
 "gibt die Geschäftsführung frei (PE#1123). Die Fuhrparkleitung schlägt für"
@@ -132,4 +132,7 @@ msgstr ""
 "Management approves a new logo, a new colour or an exception to a brand "
 "rule (PE#1123). Fleet management makes proposals for the Fleet App; only "
 "what management has confirmed is decided."
+
+#~ msgid "Name und Markenfamilie"
+#~ msgstr "Name and brand family"
 
