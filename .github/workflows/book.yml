@@ -1,0 +1,73 @@
+# Builds the book of the demo and delivers it with GitHub Pages (demo.proreq.de).
+#
+# The demo is a public repository. It cannot call the reusable workflow entry.yml of the private ProReq
+# repository, so it builds the book itself: on a GitHub-hosted runner (no own runner for a public repository),
+# with ProReq installed from the major line v0 through a read-only token of the App "ProReq Read".
+name: Book
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  repository_dispatch:
+    types: [proreq-release, proreq-book]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build the book
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the project with its history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Token of the App ProReq Read
+        id: read-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.PROREQ_READONLY_APP_ID }}
+          private-key: ${{ secrets.PROREQ_READONLY_PRIVATE_KEY }}
+          owner: DOEBELING
+          repositories: ProReq
+          permission-contents: read
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install ProReq (major line v0)
+        env:
+          TOKEN: ${{ steps.read-token.outputs.token }}
+        run: python -m pip install --quiet "proreq @ git+https://x-access-token:${TOKEN}@github.com/DOEBELING/ProReq@v0"
+      - name: Carry out the open migrations (D232)
+        run: proreq migrate
+      - name: Check the project
+        run: proreq check .
+      - name: Build the book in German and English
+        run: |
+          proreq book --offline --out _site --lang de
+          proreq book --offline --out _site --lang en
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Deliver the book with GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
