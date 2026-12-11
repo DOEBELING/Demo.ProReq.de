@@ -64,6 +64,8 @@ jobs:
           case "$ref" in *[!A-Za-z0-9._/-]*) echo "::error::unexpected ProReq ref: $ref"; exit 1;; esac
           echo "::notice::ProReq $ref"
           python -m pip install --quiet "proreq @ git+https://x-access-token:${TOKEN}@github.com/DOEBELING/ProReq@${ref}"
+      - name: Only the default of ProReq (safety rule of the demo)
+        run: python .github/scripts/default_only.py
       - name: Carry out the open migrations (D232)
         run: proreq migrate
       - name: Check the project
