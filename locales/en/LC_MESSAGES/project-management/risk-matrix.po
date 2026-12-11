@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 23:16+0000\n"
+"POT-Creation-Date: 2026-12-11 06:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -28,219 +28,219 @@ msgstr ""
 msgid ""
 "Die Risiken im Status open und accepted nach Wahrscheinlichkeit und "
 "Impact (D171). Risiken im Status rejected und resolved stehen nicht im "
-"Raster, Risiken im Status occurred unter ihm (D212). Jede Zahl führt zu "
+"Raster, Risiken im Status occurred über ihm (D212). Jede Zahl führt zu "
 "ihren Risiken."
 msgstr ""
 
 #: ../../source/project-management/risk-matrix.md:11
-msgid "Jedes Risiko im Status open oder accepted ist bewertet."
+msgid "1 Risiko eingetreten"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:17
-msgid "Wahrscheinlichkeit 3, Impact 5: hoch (15)"
-msgstr ""
-
-#: ../../source/project-management/risk-matrix.md:25
-#: ../../source/project-management/risk-matrix.md:43
-#: ../../source/project-management/risk-matrix.md:61
-#: ../../source/project-management/risk-matrix.md:82
-#: ../../source/project-management/risk-matrix.md:103
-#: ../../source/project-management/risk-matrix.md:127
-#: ../../source/project-management/risk-matrix.md:145
-#: ../../source/project-management/risk-matrix.md:163
+#: ../../source/project-management/risk-matrix.md:19
+#: ../../source/project-management/risk-matrix.md:41
+#: ../../source/project-management/risk-matrix.md:59
+#: ../../source/project-management/risk-matrix.md:77
+#: ../../source/project-management/risk-matrix.md:98
+#: ../../source/project-management/risk-matrix.md:119
+#: ../../source/project-management/risk-matrix.md:143
+#: ../../source/project-management/risk-matrix.md:161
 msgid "Titel"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:26
-#: ../../source/project-management/risk-matrix.md:44
-#: ../../source/project-management/risk-matrix.md:62
-#: ../../source/project-management/risk-matrix.md:83
-#: ../../source/project-management/risk-matrix.md:104
-#: ../../source/project-management/risk-matrix.md:128
-#: ../../source/project-management/risk-matrix.md:146
-#: ../../source/project-management/risk-matrix.md:164
+#: ../../source/project-management/risk-matrix.md:20
+#: ../../source/project-management/risk-matrix.md:42
+#: ../../source/project-management/risk-matrix.md:60
+#: ../../source/project-management/risk-matrix.md:78
+#: ../../source/project-management/risk-matrix.md:99
+#: ../../source/project-management/risk-matrix.md:120
+#: ../../source/project-management/risk-matrix.md:144
+#: ../../source/project-management/risk-matrix.md:162
 msgid "ID"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:27
-#: ../../source/project-management/risk-matrix.md:45
-#: ../../source/project-management/risk-matrix.md:63
-#: ../../source/project-management/risk-matrix.md:84
-#: ../../source/project-management/risk-matrix.md:105
-#: ../../source/project-management/risk-matrix.md:129
-#: ../../source/project-management/risk-matrix.md:147
-#: ../../source/project-management/risk-matrix.md:165
+#: ../../source/project-management/risk-matrix.md:21
+#: ../../source/project-management/risk-matrix.md:43
+#: ../../source/project-management/risk-matrix.md:61
+#: ../../source/project-management/risk-matrix.md:79
+#: ../../source/project-management/risk-matrix.md:100
+#: ../../source/project-management/risk-matrix.md:121
+#: ../../source/project-management/risk-matrix.md:145
+#: ../../source/project-management/risk-matrix.md:163
 msgid "Status"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:28
-msgid "[Fahrerinnen und Fahrer nutzen die App nicht](../elements/1052.md)"
+#: ../../source/project-management/risk-matrix.md:22
+msgid ""
+"[Der Mock der Texterkennung verhält sich anders als der echte "
+"Dienst](../elements/1706.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:23
+msgid "<span class=\"c-id\">CO#1706</span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:24
+msgid ""
+"<span class=\"c-st\" title=\"occurred\" data-k=\"st:occurred\"><span "
+"class=\"status crit\"><span class=\"proreq-visually-"
+"hidden\">occurred</span></span></span>"
 msgstr ""
 
 #: ../../source/project-management/risk-matrix.md:29
+msgid "Jedes Risiko im Status open oder accepted ist bewertet."
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:33
+msgid "Wahrscheinlichkeit 3, Impact 5: hoch (15)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:44
+msgid "[Fahrerinnen und Fahrer nutzen die App nicht](../elements/1052.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:45
 msgid "<span class=\"c-id\">CO#1052</span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:30
-#: ../../source/project-management/risk-matrix.md:48
-#: ../../source/project-management/risk-matrix.md:69
-#: ../../source/project-management/risk-matrix.md:87
-#: ../../source/project-management/risk-matrix.md:108
-#: ../../source/project-management/risk-matrix.md:111
-#: ../../source/project-management/risk-matrix.md:150
+#: ../../source/project-management/risk-matrix.md:46
+#: ../../source/project-management/risk-matrix.md:64
+#: ../../source/project-management/risk-matrix.md:85
+#: ../../source/project-management/risk-matrix.md:103
+#: ../../source/project-management/risk-matrix.md:124
+#: ../../source/project-management/risk-matrix.md:127
+#: ../../source/project-management/risk-matrix.md:166
 msgid ""
 "<span class=\"c-st\" title=\"open\" data-k=\"st:open\"><span "
 "class=\"status warn\"><span class=\"proreq-visually-"
 "hidden\">open</span></span></span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:35
+#: ../../source/project-management/risk-matrix.md:51
 msgid "Wahrscheinlichkeit 3, Impact 4: mittel (12)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:46
+#: ../../source/project-management/risk-matrix.md:62
 msgid ""
 "[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
 "Schlüsselbrett](../elements/1190.md)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:47
+#: ../../source/project-management/risk-matrix.md:63
 msgid "<span class=\"c-id\">CO#1190</span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:53
+#: ../../source/project-management/risk-matrix.md:69
 msgid "Wahrscheinlichkeit 3, Impact 3: mittel (9)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:64
+#: ../../source/project-management/risk-matrix.md:80
 msgid ""
 "[Die Prüfung in den App-Stores kann den Go-live "
 "verzögern](../elements/1051.md)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:65
+#: ../../source/project-management/risk-matrix.md:81
 msgid "<span class=\"c-id\">CO#1051</span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:66
-#: ../../source/project-management/risk-matrix.md:90
-#: ../../source/project-management/risk-matrix.md:114
-#: ../../source/project-management/risk-matrix.md:132
+#: ../../source/project-management/risk-matrix.md:82
+#: ../../source/project-management/risk-matrix.md:106
+#: ../../source/project-management/risk-matrix.md:130
+#: ../../source/project-management/risk-matrix.md:148
 msgid ""
 "<span class=\"c-st\" title=\"accepted\" data-k=\"st:accepted\"><span "
 "class=\"status acc\"><span class=\"proreq-visually-"
 "hidden\">accepted</span></span></span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:67
+#: ../../source/project-management/risk-matrix.md:83
 msgid "[Pseudonyme lassen sich in kleinen Gruppen erraten](../elements/1703.md)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:68
+#: ../../source/project-management/risk-matrix.md:84
 msgid "<span class=\"c-id\">CO#1703</span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:74
+#: ../../source/project-management/risk-matrix.md:90
 msgid "Wahrscheinlichkeit 2, Impact 4: mittel (8)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:85
+#: ../../source/project-management/risk-matrix.md:101
 msgid "[Das Budget reicht womöglich nicht für Version v2](../elements/1053.md)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:86
+#: ../../source/project-management/risk-matrix.md:102
 msgid "<span class=\"c-id\">CO#1053</span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:88
+#: ../../source/project-management/risk-matrix.md:104
 msgid ""
 "[Fotos von Bescheiden verlassen kurz das "
 "Rechenzentrum](../elements/1701.md)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:89
+#: ../../source/project-management/risk-matrix.md:105
 msgid "<span class=\"c-id\">CO#1701</span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:95
+#: ../../source/project-management/risk-matrix.md:111
 msgid "Wahrscheinlichkeit 2, Impact 3: mittel (6)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:106
+#: ../../source/project-management/risk-matrix.md:122
 msgid ""
 "[Ein verlorenes Smartphone zeigt Buchungen und "
 "Strafzettel](../elements/1702.md)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:107
+#: ../../source/project-management/risk-matrix.md:123
 msgid "<span class=\"c-id\">CO#1702</span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:109
+#: ../../source/project-management/risk-matrix.md:125
 msgid ""
 "[Ohne Verzeichnisdienst meldet sich am Morgen niemand "
 "an](../elements/1705.md)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:110
+#: ../../source/project-management/risk-matrix.md:126
 msgid "<span class=\"c-id\">CO#1705</span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:112
+#: ../../source/project-management/risk-matrix.md:128
 msgid ""
 "[Witze über den Namen könnten als Spott über die Fahrer verstanden "
 "werden](../elements/1882.md)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:113
+#: ../../source/project-management/risk-matrix.md:129
 msgid "<span class=\"c-id\">CO#1882</span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:119
+#: ../../source/project-management/risk-matrix.md:135
 msgid "Wahrscheinlichkeit 2, Impact 2: gering (4)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:130
+#: ../../source/project-management/risk-matrix.md:146
 msgid ""
 "[Konflikte nach Rückgaben ohne Netz löst nur eine einfache "
 "Regel](../elements/1700.md)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:131
+#: ../../source/project-management/risk-matrix.md:147
 msgid "<span class=\"c-id\">CO#1700</span>"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:137
+#: ../../source/project-management/risk-matrix.md:153
 msgid "Wahrscheinlichkeit 1, Impact 5: mittel (5)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:148
+#: ../../source/project-management/risk-matrix.md:164
 msgid "[Rechte in der Pipeline erlauben signierte Versionen](../elements/1707.md)"
 msgstr ""
 
-#: ../../source/project-management/risk-matrix.md:149
+#: ../../source/project-management/risk-matrix.md:165
 msgid "<span class=\"c-id\">CO#1707</span>"
-msgstr ""
-
-#: ../../source/project-management/risk-matrix.md:155
-msgid "1 Risiko eingetreten"
-msgstr ""
-
-#: ../../source/project-management/risk-matrix.md:166
-msgid ""
-"[Der Mock der Texterkennung verhält sich anders als der echte "
-"Dienst](../elements/1706.md)"
-msgstr ""
-
-#: ../../source/project-management/risk-matrix.md:167
-msgid "<span class=\"c-id\">CO#1706</span>"
-msgstr ""
-
-#: ../../source/project-management/risk-matrix.md:168
-msgid ""
-"<span class=\"c-st\" title=\"occurred\" data-k=\"st:occurred\"><span "
-"class=\"status crit\"><span class=\"proreq-visually-"
-"hidden\">occurred</span></span></span>"
 msgstr ""
 
 #~ msgid ""
@@ -259,5 +259,15 @@ msgstr ""
 #~ "<span class=\"c-st\" title=\"occurred\"><span "
 #~ "class=\"status crit\"><span class=\"proreq-"
 #~ "visually-hidden\">occurred</span></span></span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Die Risiken im Status open und "
+#~ "accepted nach Wahrscheinlichkeit und Impact"
+#~ " (D171). Risiken im Status rejected "
+#~ "und resolved stehen nicht im Raster, "
+#~ "Risiken im Status occurred unter ihm "
+#~ "(D212). Jede Zahl führt zu ihren "
+#~ "Risiken."
 #~ msgstr ""
 

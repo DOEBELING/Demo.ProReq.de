@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-11 06:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -24,16 +24,6 @@ msgstr ""
 msgid "BP#1205 Führerscheinkontrolle"
 msgstr ""
 
-#: ../../source/elements/1205.md:8
-msgid "Auslöser"
-msgstr ""
-
-#: ../../source/elements/1205.md:11
-msgid ""
-"Das Halbjahr beginnt im Januar oder Juli, oder eine neue Fahrerin fängt "
-"an."
-msgstr "The half-year starts in January or July, or a new driver starts work."
-
 #: ../../../../../elements/1000-1999/1205.md:12
 msgid ""
 "Der Halter muss prüfen, ob die Fahrer seiner Fahrzeuge eine gültige "
@@ -41,6 +31,12 @@ msgid ""
 msgstr ""
 "The keeper must check whether the drivers of their vehicles hold a valid "
 "driving licence. At Kurierdienst Bleifuß it works like this:"
+
+#: ../../source/elements/1205.md:12
+msgid ""
+"Das Halbjahr beginnt im Januar oder Juli, oder eine neue Fahrerin fängt "
+"an."
+msgstr "The half-year starts in January or July, or a new driver starts work."
 
 #: ../../../../../elements/1000-1999/1205.md:14
 msgid ""
@@ -75,6 +71,12 @@ msgid ""
 "Die Fuhrparkleiterin gibt die Liste der kontrollierten Fahrer an die "
 "Disposition."
 msgstr "The fleet manager gives the list of checked drivers to dispatch."
+
+#: ../../source/elements/1205.md:19
+msgid ""
+"Für jede Fahrerin und jeden Fahrer liegt eine Kontrolle vor, die "
+"höchstens 6 Monate alt ist."
+msgstr "For each driver there is a check that is at most 6 months old."
 
 #: ../../../../../elements/1000-1999/1205.md:21
 msgid ""
@@ -112,21 +114,16 @@ msgstr ""
 "takes over the date of the last check and blocks booking after it. "
 "Whether the check itself moves into the app is open (CO#1291)."
 
-#: ../../source/elements/1205.md:14
-msgid "Angaben"
-msgstr ""
-
-#: ../../source/elements/1205.md:22
-msgid "Ergebnis"
-msgstr ""
-
 #: ../../source/elements/1205.md:23
-msgid ""
-"Für jede Fahrerin und jeden Fahrer liegt eine Kontrolle vor, die "
-"höchstens 6 Monate alt ist."
-msgstr "For each driver there is a check that is at most 6 months old."
-
-#: ../../source/elements/1205.md:26
 msgid "Verknüpfungen"
 msgstr ""
+
+#~ msgid "Auslöser"
+#~ msgstr ""
+
+#~ msgid "Angaben"
+#~ msgstr ""
+
+#~ msgid "Ergebnis"
+#~ msgstr ""
 

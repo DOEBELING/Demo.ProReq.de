@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 23:16+0000\n"
+"POT-Creation-Date: 2026-12-11 06:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -28,8 +28,16 @@ msgstr ""
 msgid "Situationsanalyse"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:41
+#: ../../source/communication-strategy/index.md:40
 msgid "Person Groups"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:46
+#: ../../source/communication-strategy/index.md:79
+#: ../../source/communication-strategy/index.md:681
+#: ../../source/communication-strategy/index.md:739
+#: ../../source/communication-strategy/index.md:832
+msgid "Titel"
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:47
@@ -37,7 +45,7 @@ msgstr ""
 #: ../../source/communication-strategy/index.md:682
 #: ../../source/communication-strategy/index.md:740
 #: ../../source/communication-strategy/index.md:833
-msgid "Titel"
+msgid "ID"
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:48
@@ -45,98 +53,90 @@ msgstr ""
 #: ../../source/communication-strategy/index.md:683
 #: ../../source/communication-strategy/index.md:741
 #: ../../source/communication-strategy/index.md:834
-msgid "ID"
-msgstr ""
-
-#: ../../source/communication-strategy/index.md:49
-#: ../../source/communication-strategy/index.md:82
-#: ../../source/communication-strategy/index.md:684
-#: ../../source/communication-strategy/index.md:742
-#: ../../source/communication-strategy/index.md:835
 msgid "Status"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:50
-#: ../../source/communication-strategy/index.md:84
+#: ../../source/communication-strategy/index.md:49
+#: ../../source/communication-strategy/index.md:83
 msgid "Planung"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:51
+#: ../../source/communication-strategy/index.md:50
 msgid "[Betriebsrat](../elements/1124.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:52
+#: ../../source/communication-strategy/index.md:51
 msgid "<span class=\"c-id\">PE#1124</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:53
-#: ../../source/communication-strategy/index.md:57
-#: ../../source/communication-strategy/index.md:61
-#: ../../source/communication-strategy/index.md:90
-#: ../../source/communication-strategy/index.md:98
-#: ../../source/communication-strategy/index.md:106
-#: ../../source/communication-strategy/index.md:114
-#: ../../source/communication-strategy/index.md:122
-#: ../../source/communication-strategy/index.md:130
-#: ../../source/communication-strategy/index.md:146
-#: ../../source/communication-strategy/index.md:154
-#: ../../source/communication-strategy/index.md:162
-#: ../../source/communication-strategy/index.md:170
-#: ../../source/communication-strategy/index.md:178
-#: ../../source/communication-strategy/index.md:186
-#: ../../source/communication-strategy/index.md:194
-#: ../../source/communication-strategy/index.md:202
-#: ../../source/communication-strategy/index.md:210
-#: ../../source/communication-strategy/index.md:218
-#: ../../source/communication-strategy/index.md:226
-#: ../../source/communication-strategy/index.md:234
-#: ../../source/communication-strategy/index.md:242
-#: ../../source/communication-strategy/index.md:250
-#: ../../source/communication-strategy/index.md:258
-#: ../../source/communication-strategy/index.md:266
-#: ../../source/communication-strategy/index.md:276
-#: ../../source/communication-strategy/index.md:292
-#: ../../source/communication-strategy/index.md:300
-#: ../../source/communication-strategy/index.md:308
-#: ../../source/communication-strategy/index.md:316
-#: ../../source/communication-strategy/index.md:324
-#: ../../source/communication-strategy/index.md:332
-#: ../../source/communication-strategy/index.md:340
-#: ../../source/communication-strategy/index.md:348
-#: ../../source/communication-strategy/index.md:356
-#: ../../source/communication-strategy/index.md:364
-#: ../../source/communication-strategy/index.md:372
-#: ../../source/communication-strategy/index.md:380
-#: ../../source/communication-strategy/index.md:388
-#: ../../source/communication-strategy/index.md:396
-#: ../../source/communication-strategy/index.md:404
-#: ../../source/communication-strategy/index.md:412
-#: ../../source/communication-strategy/index.md:436
-#: ../../source/communication-strategy/index.md:444
-#: ../../source/communication-strategy/index.md:452
-#: ../../source/communication-strategy/index.md:460
-#: ../../source/communication-strategy/index.md:468
-#: ../../source/communication-strategy/index.md:476
-#: ../../source/communication-strategy/index.md:484
-#: ../../source/communication-strategy/index.md:492
-#: ../../source/communication-strategy/index.md:500
-#: ../../source/communication-strategy/index.md:508
-#: ../../source/communication-strategy/index.md:516
-#: ../../source/communication-strategy/index.md:524
-#: ../../source/communication-strategy/index.md:532
-#: ../../source/communication-strategy/index.md:640
-#: ../../source/communication-strategy/index.md:648
-#: ../../source/communication-strategy/index.md:688
-#: ../../source/communication-strategy/index.md:692
-#: ../../source/communication-strategy/index.md:696
-#: ../../source/communication-strategy/index.md:745
-#: ../../source/communication-strategy/index.md:748
-#: ../../source/communication-strategy/index.md:751
-#: ../../source/communication-strategy/index.md:754
-#: ../../source/communication-strategy/index.md:760
-#: ../../source/communication-strategy/index.md:843
-#: ../../source/communication-strategy/index.md:851
-#: ../../source/communication-strategy/index.md:867
+#: ../../source/communication-strategy/index.md:52
+#: ../../source/communication-strategy/index.md:56
+#: ../../source/communication-strategy/index.md:60
+#: ../../source/communication-strategy/index.md:89
+#: ../../source/communication-strategy/index.md:97
+#: ../../source/communication-strategy/index.md:105
+#: ../../source/communication-strategy/index.md:113
+#: ../../source/communication-strategy/index.md:121
+#: ../../source/communication-strategy/index.md:129
+#: ../../source/communication-strategy/index.md:145
+#: ../../source/communication-strategy/index.md:153
+#: ../../source/communication-strategy/index.md:161
+#: ../../source/communication-strategy/index.md:169
+#: ../../source/communication-strategy/index.md:177
+#: ../../source/communication-strategy/index.md:185
+#: ../../source/communication-strategy/index.md:193
+#: ../../source/communication-strategy/index.md:201
+#: ../../source/communication-strategy/index.md:209
+#: ../../source/communication-strategy/index.md:217
+#: ../../source/communication-strategy/index.md:225
+#: ../../source/communication-strategy/index.md:233
+#: ../../source/communication-strategy/index.md:241
+#: ../../source/communication-strategy/index.md:249
+#: ../../source/communication-strategy/index.md:257
+#: ../../source/communication-strategy/index.md:265
+#: ../../source/communication-strategy/index.md:275
+#: ../../source/communication-strategy/index.md:291
+#: ../../source/communication-strategy/index.md:299
+#: ../../source/communication-strategy/index.md:307
+#: ../../source/communication-strategy/index.md:315
+#: ../../source/communication-strategy/index.md:323
+#: ../../source/communication-strategy/index.md:331
+#: ../../source/communication-strategy/index.md:339
+#: ../../source/communication-strategy/index.md:347
+#: ../../source/communication-strategy/index.md:355
+#: ../../source/communication-strategy/index.md:363
+#: ../../source/communication-strategy/index.md:371
+#: ../../source/communication-strategy/index.md:379
+#: ../../source/communication-strategy/index.md:387
+#: ../../source/communication-strategy/index.md:395
+#: ../../source/communication-strategy/index.md:403
+#: ../../source/communication-strategy/index.md:411
+#: ../../source/communication-strategy/index.md:435
+#: ../../source/communication-strategy/index.md:443
+#: ../../source/communication-strategy/index.md:451
+#: ../../source/communication-strategy/index.md:459
+#: ../../source/communication-strategy/index.md:467
+#: ../../source/communication-strategy/index.md:475
+#: ../../source/communication-strategy/index.md:483
+#: ../../source/communication-strategy/index.md:491
+#: ../../source/communication-strategy/index.md:499
+#: ../../source/communication-strategy/index.md:507
+#: ../../source/communication-strategy/index.md:515
+#: ../../source/communication-strategy/index.md:523
+#: ../../source/communication-strategy/index.md:531
+#: ../../source/communication-strategy/index.md:639
+#: ../../source/communication-strategy/index.md:647
+#: ../../source/communication-strategy/index.md:687
+#: ../../source/communication-strategy/index.md:691
+#: ../../source/communication-strategy/index.md:695
+#: ../../source/communication-strategy/index.md:744
+#: ../../source/communication-strategy/index.md:747
+#: ../../source/communication-strategy/index.md:750
+#: ../../source/communication-strategy/index.md:753
+#: ../../source/communication-strategy/index.md:759
+#: ../../source/communication-strategy/index.md:842
+#: ../../source/communication-strategy/index.md:850
+#: ../../source/communication-strategy/index.md:866
 #, fuzzy
 msgid ""
 "<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
@@ -147,7 +147,7 @@ msgstr ""
 "class=\"proreq-visually-hidden\">open</span></span></span><span "
 "class=\"c-sw\">open</span>"
 
-#: ../../source/communication-strategy/index.md:54
+#: ../../source/communication-strategy/index.md:53
 msgid ""
 "<span class=\"c-pl\" title=\"muss\" data-k=\"pl:|must\"><span aria-"
 "hidden=\"true\">muss</span><span class=\"proreq-visually-"
@@ -157,15 +157,15 @@ msgstr ""
 "hidden=\"true\">muss</span><span class=\"proreq-visually-"
 "hidden\">muss</span></span>"
 
-#: ../../source/communication-strategy/index.md:55
+#: ../../source/communication-strategy/index.md:54
 msgid "[IT des Kurierdienstes](../elements/1126.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:56
+#: ../../source/communication-strategy/index.md:55
 msgid "<span class=\"c-id\">PE#1126</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:58
+#: ../../source/communication-strategy/index.md:57
 msgid ""
 "<span class=\"c-pl\" title=\"kann\" data-k=\"pl:|could\"><span aria-"
 "hidden=\"true\">kann</span><span class=\"proreq-visually-"
@@ -175,15 +175,15 @@ msgstr ""
 "hidden=\"true\">kann</span><span class=\"proreq-visually-"
 "hidden\">kann</span></span>"
 
-#: ../../source/communication-strategy/index.md:59
+#: ../../source/communication-strategy/index.md:58
 msgid "[Datenschutz](../elements/1127.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:60
+#: ../../source/communication-strategy/index.md:59
 msgid "<span class=\"c-id\">PE#1127</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:62
+#: ../../source/communication-strategy/index.md:61
 msgid ""
 "<span class=\"c-pl\" title=\"soll\" data-k=\"pl:|should\"><span aria-"
 "hidden=\"true\">soll</span><span class=\"proreq-visually-"
@@ -193,70 +193,70 @@ msgstr ""
 "hidden=\"true\">soll</span><span class=\"proreq-visually-"
 "hidden\">soll</span></span>"
 
-#: ../../source/communication-strategy/index.md:74
+#: ../../source/communication-strategy/index.md:73
 msgid "Merkmal, Kundennutzen und Motiv"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:83
+#: ../../source/communication-strategy/index.md:82
 msgid "Umsetzung"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:85
-#: ../../source/communication-strategy/index.md:685
-#: ../../source/communication-strategy/index.md:836
+#: ../../source/communication-strategy/index.md:84
+#: ../../source/communication-strategy/index.md:684
+#: ../../source/communication-strategy/index.md:835
 msgid "Concerns"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:86
+#: ../../source/communication-strategy/index.md:85
 msgid "Kano-Kategorie"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:87
+#: ../../source/communication-strategy/index.md:86
 msgid "Kundennutzen"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:88
+#: ../../source/communication-strategy/index.md:87
 msgid "[Freie Fahrzeuge sofort sehen](../elements/1400.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:89
+#: ../../source/communication-strategy/index.md:88
 msgid "<span class=\"c-id\">RQ#1400</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:91
-#: ../../source/communication-strategy/index.md:99
-#: ../../source/communication-strategy/index.md:107
-#: ../../source/communication-strategy/index.md:115
-#: ../../source/communication-strategy/index.md:123
-#: ../../source/communication-strategy/index.md:131
-#: ../../source/communication-strategy/index.md:147
-#: ../../source/communication-strategy/index.md:155
-#: ../../source/communication-strategy/index.md:163
-#: ../../source/communication-strategy/index.md:211
-#: ../../source/communication-strategy/index.md:219
-#: ../../source/communication-strategy/index.md:227
-#: ../../source/communication-strategy/index.md:235
-#: ../../source/communication-strategy/index.md:251
-#: ../../source/communication-strategy/index.md:259
-#: ../../source/communication-strategy/index.md:267
-#: ../../source/communication-strategy/index.md:277
-#: ../../source/communication-strategy/index.md:309
-#: ../../source/communication-strategy/index.md:317
-#: ../../source/communication-strategy/index.md:325
-#: ../../source/communication-strategy/index.md:357
-#: ../../source/communication-strategy/index.md:365
-#: ../../source/communication-strategy/index.md:373
-#: ../../source/communication-strategy/index.md:381
-#: ../../source/communication-strategy/index.md:389
-#: ../../source/communication-strategy/index.md:437
-#: ../../source/communication-strategy/index.md:445
-#: ../../source/communication-strategy/index.md:453
-#: ../../source/communication-strategy/index.md:461
-#: ../../source/communication-strategy/index.md:493
-#: ../../source/communication-strategy/index.md:501
-#: ../../source/communication-strategy/index.md:509
-#: ../../source/communication-strategy/index.md:533
-#: ../../source/communication-strategy/index.md:641
+#: ../../source/communication-strategy/index.md:90
+#: ../../source/communication-strategy/index.md:98
+#: ../../source/communication-strategy/index.md:106
+#: ../../source/communication-strategy/index.md:114
+#: ../../source/communication-strategy/index.md:122
+#: ../../source/communication-strategy/index.md:130
+#: ../../source/communication-strategy/index.md:146
+#: ../../source/communication-strategy/index.md:154
+#: ../../source/communication-strategy/index.md:162
+#: ../../source/communication-strategy/index.md:210
+#: ../../source/communication-strategy/index.md:218
+#: ../../source/communication-strategy/index.md:226
+#: ../../source/communication-strategy/index.md:234
+#: ../../source/communication-strategy/index.md:250
+#: ../../source/communication-strategy/index.md:258
+#: ../../source/communication-strategy/index.md:266
+#: ../../source/communication-strategy/index.md:276
+#: ../../source/communication-strategy/index.md:308
+#: ../../source/communication-strategy/index.md:316
+#: ../../source/communication-strategy/index.md:324
+#: ../../source/communication-strategy/index.md:356
+#: ../../source/communication-strategy/index.md:364
+#: ../../source/communication-strategy/index.md:372
+#: ../../source/communication-strategy/index.md:380
+#: ../../source/communication-strategy/index.md:388
+#: ../../source/communication-strategy/index.md:436
+#: ../../source/communication-strategy/index.md:444
+#: ../../source/communication-strategy/index.md:452
+#: ../../source/communication-strategy/index.md:460
+#: ../../source/communication-strategy/index.md:492
+#: ../../source/communication-strategy/index.md:500
+#: ../../source/communication-strategy/index.md:508
+#: ../../source/communication-strategy/index.md:532
+#: ../../source/communication-strategy/index.md:640
 msgid ""
 "<span class=\"c-im\" title=\"verified\" data-k=\"im:verified\"><span "
 "class=\"impl\" data-v=\"verified\"><i></i><svg class=\"mk ok\" "
@@ -266,63 +266,63 @@ msgid ""
 "=\"proreq-visually-hidden\">verified</span></span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:92
-#: ../../source/communication-strategy/index.md:100
-#: ../../source/communication-strategy/index.md:108
-#: ../../source/communication-strategy/index.md:116
-#: ../../source/communication-strategy/index.md:124
-#: ../../source/communication-strategy/index.md:132
-#: ../../source/communication-strategy/index.md:140
-#: ../../source/communication-strategy/index.md:148
-#: ../../source/communication-strategy/index.md:156
-#: ../../source/communication-strategy/index.md:164
-#: ../../source/communication-strategy/index.md:172
-#: ../../source/communication-strategy/index.md:180
-#: ../../source/communication-strategy/index.md:188
-#: ../../source/communication-strategy/index.md:196
-#: ../../source/communication-strategy/index.md:204
-#: ../../source/communication-strategy/index.md:212
-#: ../../source/communication-strategy/index.md:220
-#: ../../source/communication-strategy/index.md:228
-#: ../../source/communication-strategy/index.md:236
-#: ../../source/communication-strategy/index.md:244
-#: ../../source/communication-strategy/index.md:252
-#: ../../source/communication-strategy/index.md:260
-#: ../../source/communication-strategy/index.md:268
-#: ../../source/communication-strategy/index.md:278
-#: ../../source/communication-strategy/index.md:294
-#: ../../source/communication-strategy/index.md:302
-#: ../../source/communication-strategy/index.md:310
-#: ../../source/communication-strategy/index.md:318
-#: ../../source/communication-strategy/index.md:326
-#: ../../source/communication-strategy/index.md:334
-#: ../../source/communication-strategy/index.md:342
-#: ../../source/communication-strategy/index.md:350
-#: ../../source/communication-strategy/index.md:358
-#: ../../source/communication-strategy/index.md:366
-#: ../../source/communication-strategy/index.md:374
-#: ../../source/communication-strategy/index.md:382
-#: ../../source/communication-strategy/index.md:390
-#: ../../source/communication-strategy/index.md:398
-#: ../../source/communication-strategy/index.md:406
-#: ../../source/communication-strategy/index.md:414
-#: ../../source/communication-strategy/index.md:422
-#: ../../source/communication-strategy/index.md:430
-#: ../../source/communication-strategy/index.md:438
-#: ../../source/communication-strategy/index.md:446
-#: ../../source/communication-strategy/index.md:454
-#: ../../source/communication-strategy/index.md:462
-#: ../../source/communication-strategy/index.md:470
-#: ../../source/communication-strategy/index.md:478
-#: ../../source/communication-strategy/index.md:486
-#: ../../source/communication-strategy/index.md:494
-#: ../../source/communication-strategy/index.md:502
-#: ../../source/communication-strategy/index.md:510
-#: ../../source/communication-strategy/index.md:518
-#: ../../source/communication-strategy/index.md:526
-#: ../../source/communication-strategy/index.md:534
-#: ../../source/communication-strategy/index.md:642
-#: ../../source/communication-strategy/index.md:650
+#: ../../source/communication-strategy/index.md:91
+#: ../../source/communication-strategy/index.md:99
+#: ../../source/communication-strategy/index.md:107
+#: ../../source/communication-strategy/index.md:115
+#: ../../source/communication-strategy/index.md:123
+#: ../../source/communication-strategy/index.md:131
+#: ../../source/communication-strategy/index.md:139
+#: ../../source/communication-strategy/index.md:147
+#: ../../source/communication-strategy/index.md:155
+#: ../../source/communication-strategy/index.md:163
+#: ../../source/communication-strategy/index.md:171
+#: ../../source/communication-strategy/index.md:179
+#: ../../source/communication-strategy/index.md:187
+#: ../../source/communication-strategy/index.md:195
+#: ../../source/communication-strategy/index.md:203
+#: ../../source/communication-strategy/index.md:211
+#: ../../source/communication-strategy/index.md:219
+#: ../../source/communication-strategy/index.md:227
+#: ../../source/communication-strategy/index.md:235
+#: ../../source/communication-strategy/index.md:243
+#: ../../source/communication-strategy/index.md:251
+#: ../../source/communication-strategy/index.md:259
+#: ../../source/communication-strategy/index.md:267
+#: ../../source/communication-strategy/index.md:277
+#: ../../source/communication-strategy/index.md:293
+#: ../../source/communication-strategy/index.md:301
+#: ../../source/communication-strategy/index.md:309
+#: ../../source/communication-strategy/index.md:317
+#: ../../source/communication-strategy/index.md:325
+#: ../../source/communication-strategy/index.md:333
+#: ../../source/communication-strategy/index.md:341
+#: ../../source/communication-strategy/index.md:349
+#: ../../source/communication-strategy/index.md:357
+#: ../../source/communication-strategy/index.md:365
+#: ../../source/communication-strategy/index.md:373
+#: ../../source/communication-strategy/index.md:381
+#: ../../source/communication-strategy/index.md:389
+#: ../../source/communication-strategy/index.md:397
+#: ../../source/communication-strategy/index.md:405
+#: ../../source/communication-strategy/index.md:413
+#: ../../source/communication-strategy/index.md:421
+#: ../../source/communication-strategy/index.md:429
+#: ../../source/communication-strategy/index.md:437
+#: ../../source/communication-strategy/index.md:445
+#: ../../source/communication-strategy/index.md:453
+#: ../../source/communication-strategy/index.md:461
+#: ../../source/communication-strategy/index.md:469
+#: ../../source/communication-strategy/index.md:477
+#: ../../source/communication-strategy/index.md:485
+#: ../../source/communication-strategy/index.md:493
+#: ../../source/communication-strategy/index.md:501
+#: ../../source/communication-strategy/index.md:509
+#: ../../source/communication-strategy/index.md:517
+#: ../../source/communication-strategy/index.md:525
+#: ../../source/communication-strategy/index.md:533
+#: ../../source/communication-strategy/index.md:641
+#: ../../source/communication-strategy/index.md:649
 msgid ""
 "<span class=\"c-pl\" title=\"spätestens in v1\" "
 "data-k=\"pl:&lt;=v1|\"><span aria-hidden=\"true\">≤ v1</span><span class"
@@ -332,52 +332,52 @@ msgstr ""
 "data-k=\"pl:&lt;=v1|\"><span aria-hidden=\"true\">≤ v1</span><span class"
 "=\"proreq-visually-hidden\">in v1 at the latest</span></span>"
 
-#: ../../source/communication-strategy/index.md:94
-#: ../../source/communication-strategy/index.md:102
-#: ../../source/communication-strategy/index.md:110
-#: ../../source/communication-strategy/index.md:126
-#: ../../source/communication-strategy/index.md:134
-#: ../../source/communication-strategy/index.md:150
-#: ../../source/communication-strategy/index.md:166
-#: ../../source/communication-strategy/index.md:190
-#: ../../source/communication-strategy/index.md:198
-#: ../../source/communication-strategy/index.md:214
-#: ../../source/communication-strategy/index.md:222
-#: ../../source/communication-strategy/index.md:230
-#: ../../source/communication-strategy/index.md:254
-#: ../../source/communication-strategy/index.md:262
-#: ../../source/communication-strategy/index.md:270
-#: ../../source/communication-strategy/index.md:304
-#: ../../source/communication-strategy/index.md:312
-#: ../../source/communication-strategy/index.md:320
-#: ../../source/communication-strategy/index.md:328
-#: ../../source/communication-strategy/index.md:344
-#: ../../source/communication-strategy/index.md:360
-#: ../../source/communication-strategy/index.md:376
-#: ../../source/communication-strategy/index.md:384
-#: ../../source/communication-strategy/index.md:392
-#: ../../source/communication-strategy/index.md:408
-#: ../../source/communication-strategy/index.md:432
-#: ../../source/communication-strategy/index.md:448
-#: ../../source/communication-strategy/index.md:464
-#: ../../source/communication-strategy/index.md:488
-#: ../../source/communication-strategy/index.md:504
-#: ../../source/communication-strategy/index.md:512
-#: ../../source/communication-strategy/index.md:520
-#: ../../source/communication-strategy/index.md:528
-#: ../../source/communication-strategy/index.md:536
-#: ../../source/communication-strategy/index.md:554
-#: ../../source/communication-strategy/index.md:580
-#: ../../source/communication-strategy/index.md:588
-#: ../../source/communication-strategy/index.md:604
-#: ../../source/communication-strategy/index.md:612
-#: ../../source/communication-strategy/index.md:620
-#: ../../source/communication-strategy/index.md:644
-#: ../../source/communication-strategy/index.md:652
+#: ../../source/communication-strategy/index.md:93
+#: ../../source/communication-strategy/index.md:101
+#: ../../source/communication-strategy/index.md:109
+#: ../../source/communication-strategy/index.md:125
+#: ../../source/communication-strategy/index.md:133
+#: ../../source/communication-strategy/index.md:149
+#: ../../source/communication-strategy/index.md:165
+#: ../../source/communication-strategy/index.md:189
+#: ../../source/communication-strategy/index.md:197
+#: ../../source/communication-strategy/index.md:213
+#: ../../source/communication-strategy/index.md:221
+#: ../../source/communication-strategy/index.md:229
+#: ../../source/communication-strategy/index.md:253
+#: ../../source/communication-strategy/index.md:261
+#: ../../source/communication-strategy/index.md:269
+#: ../../source/communication-strategy/index.md:303
+#: ../../source/communication-strategy/index.md:311
+#: ../../source/communication-strategy/index.md:319
+#: ../../source/communication-strategy/index.md:327
+#: ../../source/communication-strategy/index.md:343
+#: ../../source/communication-strategy/index.md:359
+#: ../../source/communication-strategy/index.md:375
+#: ../../source/communication-strategy/index.md:383
+#: ../../source/communication-strategy/index.md:391
+#: ../../source/communication-strategy/index.md:407
+#: ../../source/communication-strategy/index.md:431
+#: ../../source/communication-strategy/index.md:447
+#: ../../source/communication-strategy/index.md:463
+#: ../../source/communication-strategy/index.md:487
+#: ../../source/communication-strategy/index.md:503
+#: ../../source/communication-strategy/index.md:511
+#: ../../source/communication-strategy/index.md:519
+#: ../../source/communication-strategy/index.md:527
+#: ../../source/communication-strategy/index.md:535
+#: ../../source/communication-strategy/index.md:553
+#: ../../source/communication-strategy/index.md:579
+#: ../../source/communication-strategy/index.md:587
+#: ../../source/communication-strategy/index.md:603
+#: ../../source/communication-strategy/index.md:611
+#: ../../source/communication-strategy/index.md:619
+#: ../../source/communication-strategy/index.md:643
+#: ../../source/communication-strategy/index.md:651
 msgid "Basismerkmal"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:95
+#: ../../source/communication-strategy/index.md:94
 msgid ""
 "[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
 "suchen](../elements/1140.md): Lena sieht in Sekunden, welcher Transporter"
@@ -387,23 +387,23 @@ msgstr ""
 "keys](../elements/1140.md): Lena sees in seconds which van is free, "
 "instead of searching at the key board."
 
-#: ../../source/communication-strategy/index.md:96
+#: ../../source/communication-strategy/index.md:95
 msgid "[Ende der Fahrt beim Buchen angeben](../elements/1401.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:97
+#: ../../source/communication-strategy/index.md:96
 msgid "<span class=\"c-id\">RQ#1401</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:104
+#: ../../source/communication-strategy/index.md:103
 msgid "[Freies Fahrzeug für einen Zeitraum buchen](../elements/1402.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:105
+#: ../../source/communication-strategy/index.md:104
 msgid "<span class=\"c-id\">RQ#1402</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:111
+#: ../../source/communication-strategy/index.md:110
 msgid ""
 "[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
 "suchen](../elements/1140.md): Lena hat ihr Fahrzeug sicher, bevor jemand "
@@ -413,37 +413,37 @@ msgstr ""
 "keys](../elements/1140.md): Lena has her vehicle secured before someone "
 "else takes the key."
 
-#: ../../source/communication-strategy/index.md:112
+#: ../../source/communication-strategy/index.md:111
 msgid "[Haken des Schlüssels zeigen](../elements/1403.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:113
+#: ../../source/communication-strategy/index.md:112
 msgid "<span class=\"c-id\">RQ#1403</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:118
-#: ../../source/communication-strategy/index.md:158
-#: ../../source/communication-strategy/index.md:174
-#: ../../source/communication-strategy/index.md:206
-#: ../../source/communication-strategy/index.md:238
-#: ../../source/communication-strategy/index.md:280
-#: ../../source/communication-strategy/index.md:288
-#: ../../source/communication-strategy/index.md:296
-#: ../../source/communication-strategy/index.md:336
-#: ../../source/communication-strategy/index.md:352
-#: ../../source/communication-strategy/index.md:400
-#: ../../source/communication-strategy/index.md:416
-#: ../../source/communication-strategy/index.md:424
-#: ../../source/communication-strategy/index.md:456
-#: ../../source/communication-strategy/index.md:472
-#: ../../source/communication-strategy/index.md:480
-#: ../../source/communication-strategy/index.md:496
-#: ../../source/communication-strategy/index.md:546
-#: ../../source/communication-strategy/index.md:572
+#: ../../source/communication-strategy/index.md:117
+#: ../../source/communication-strategy/index.md:157
+#: ../../source/communication-strategy/index.md:173
+#: ../../source/communication-strategy/index.md:205
+#: ../../source/communication-strategy/index.md:237
+#: ../../source/communication-strategy/index.md:279
+#: ../../source/communication-strategy/index.md:287
+#: ../../source/communication-strategy/index.md:295
+#: ../../source/communication-strategy/index.md:335
+#: ../../source/communication-strategy/index.md:351
+#: ../../source/communication-strategy/index.md:399
+#: ../../source/communication-strategy/index.md:415
+#: ../../source/communication-strategy/index.md:423
+#: ../../source/communication-strategy/index.md:455
+#: ../../source/communication-strategy/index.md:471
+#: ../../source/communication-strategy/index.md:479
+#: ../../source/communication-strategy/index.md:495
+#: ../../source/communication-strategy/index.md:545
+#: ../../source/communication-strategy/index.md:571
 msgid "Leistungsmerkmal"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:119
+#: ../../source/communication-strategy/index.md:118
 msgid ""
 "[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
 "suchen](../elements/1140.md): Lena greift direkt zum richtigen Schlüssel "
@@ -453,31 +453,31 @@ msgstr ""
 "keys](../elements/1140.md): Lena goes straight to the right key and does "
 "not search the whole board."
 
-#: ../../source/communication-strategy/index.md:120
+#: ../../source/communication-strategy/index.md:119
 msgid "[Privatfahrt kennzeichnen](../elements/1404.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:121
+#: ../../source/communication-strategy/index.md:120
 msgid "<span class=\"c-id\">RQ#1404</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:128
+#: ../../source/communication-strategy/index.md:127
 msgid "[Überschneidende Buchung ablehnen](../elements/1405.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:129
+#: ../../source/communication-strategy/index.md:128
 msgid "<span class=\"c-id\">RQ#1405</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:136
+#: ../../source/communication-strategy/index.md:135
 msgid "[Fahrzeug in seiner Lackfarbe zeigen](../elements/1406.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:137
+#: ../../source/communication-strategy/index.md:136
 msgid "<span class=\"c-id\">RQ#1406</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:138
+#: ../../source/communication-strategy/index.md:137
 #, fuzzy
 msgid ""
 "<span class=\"c-st\" title=\"tolerated\" data-k=\"st:tolerated\"><span "
@@ -488,27 +488,27 @@ msgstr ""
 "class=\"proreq-visually-hidden\">open</span></span></span><span "
 "class=\"c-sw\">open</span>"
 
-#: ../../source/communication-strategy/index.md:139
-#: ../../source/communication-strategy/index.md:171
-#: ../../source/communication-strategy/index.md:179
-#: ../../source/communication-strategy/index.md:187
-#: ../../source/communication-strategy/index.md:195
-#: ../../source/communication-strategy/index.md:243
-#: ../../source/communication-strategy/index.md:293
-#: ../../source/communication-strategy/index.md:301
-#: ../../source/communication-strategy/index.md:333
-#: ../../source/communication-strategy/index.md:341
-#: ../../source/communication-strategy/index.md:349
-#: ../../source/communication-strategy/index.md:405
-#: ../../source/communication-strategy/index.md:413
-#: ../../source/communication-strategy/index.md:421
-#: ../../source/communication-strategy/index.md:429
-#: ../../source/communication-strategy/index.md:469
-#: ../../source/communication-strategy/index.md:477
-#: ../../source/communication-strategy/index.md:485
-#: ../../source/communication-strategy/index.md:517
-#: ../../source/communication-strategy/index.md:525
-#: ../../source/communication-strategy/index.md:649
+#: ../../source/communication-strategy/index.md:138
+#: ../../source/communication-strategy/index.md:170
+#: ../../source/communication-strategy/index.md:178
+#: ../../source/communication-strategy/index.md:186
+#: ../../source/communication-strategy/index.md:194
+#: ../../source/communication-strategy/index.md:242
+#: ../../source/communication-strategy/index.md:292
+#: ../../source/communication-strategy/index.md:300
+#: ../../source/communication-strategy/index.md:332
+#: ../../source/communication-strategy/index.md:340
+#: ../../source/communication-strategy/index.md:348
+#: ../../source/communication-strategy/index.md:404
+#: ../../source/communication-strategy/index.md:412
+#: ../../source/communication-strategy/index.md:420
+#: ../../source/communication-strategy/index.md:428
+#: ../../source/communication-strategy/index.md:468
+#: ../../source/communication-strategy/index.md:476
+#: ../../source/communication-strategy/index.md:484
+#: ../../source/communication-strategy/index.md:516
+#: ../../source/communication-strategy/index.md:524
+#: ../../source/communication-strategy/index.md:648
 #, fuzzy
 msgid ""
 "<span class=\"c-im\" title=\"implemented\" "
@@ -520,36 +520,36 @@ msgstr ""
 "hidden=\"true\">should</span><span class=\"proreq-visually-"
 "hidden\">should</span></span>"
 
-#: ../../source/communication-strategy/index.md:142
-#: ../../source/communication-strategy/index.md:564
+#: ../../source/communication-strategy/index.md:141
+#: ../../source/communication-strategy/index.md:563
 msgid "indifferentes Merkmal"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:144
+#: ../../source/communication-strategy/index.md:143
 msgid "[Fahrzeug in der App übernehmen](../elements/1407.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:145
+#: ../../source/communication-strategy/index.md:144
 msgid "<span class=\"c-id\">RQ#1407</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:152
+#: ../../source/communication-strategy/index.md:151
 msgid "[Eigene Reservierung zuerst zeigen](../elements/1408.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:153
+#: ../../source/communication-strategy/index.md:152
 msgid "<span class=\"c-id\">RQ#1408</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:160
+#: ../../source/communication-strategy/index.md:159
 msgid "[Reservierung übernehmen](../elements/1409.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:161
+#: ../../source/communication-strategy/index.md:160
 msgid "<span class=\"c-id\">RQ#1409</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:167
+#: ../../source/communication-strategy/index.md:166
 msgid ""
 "[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
 "suchen](../elements/1140.md): Lena fährt los, ohne Daten noch einmal "
@@ -559,15 +559,15 @@ msgstr ""
 "keys](../elements/1140.md): Lena drives off without entering data a "
 "second time."
 
-#: ../../source/communication-strategy/index.md:168
+#: ../../source/communication-strategy/index.md:167
 msgid "[Nächstes freies Fahrzeug nennen](../elements/1410.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:169
+#: ../../source/communication-strategy/index.md:168
 msgid "<span class=\"c-id\">RQ#1410</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:175
+#: ../../source/communication-strategy/index.md:174
 msgid ""
 "[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
 "suchen](../elements/1140.md): Lena weiß, wie lange sie wartet, und kann "
@@ -577,49 +577,49 @@ msgstr ""
 "keys](../elements/1140.md): Lena knows how long she has to wait and can "
 "give dispatch a time."
 
-#: ../../source/communication-strategy/index.md:176
+#: ../../source/communication-strategy/index.md:175
 msgid "[Nachricht, wenn ein Fahrzeug frei wird](../elements/1411.md)"
 msgstr "[Message when a vehicle becomes free](../elements/1411.md)"
 
-#: ../../source/communication-strategy/index.md:177
+#: ../../source/communication-strategy/index.md:176
 msgid "<span class=\"c-id\">RQ#1411</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:182
-#: ../../source/communication-strategy/index.md:246
-#: ../../source/communication-strategy/index.md:368
-#: ../../source/communication-strategy/index.md:440
-#: ../../source/communication-strategy/index.md:596
-#: ../../source/communication-strategy/index.md:628
-#: ../../source/communication-strategy/index.md:636
+#: ../../source/communication-strategy/index.md:181
+#: ../../source/communication-strategy/index.md:245
+#: ../../source/communication-strategy/index.md:367
+#: ../../source/communication-strategy/index.md:439
+#: ../../source/communication-strategy/index.md:595
+#: ../../source/communication-strategy/index.md:627
+#: ../../source/communication-strategy/index.md:635
 msgid "Begeisterungsmerkmal"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:184
+#: ../../source/communication-strategy/index.md:183
 msgid "[Fehlenden Schlüssel melden](../elements/1412.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:185
+#: ../../source/communication-strategy/index.md:184
 msgid "<span class=\"c-id\">RQ#1412</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:192
+#: ../../source/communication-strategy/index.md:191
 msgid "[Fahrzeug ohne Schlüssel sperren](../elements/1413.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:193
+#: ../../source/communication-strategy/index.md:192
 msgid "<span class=\"c-id\">RQ#1413</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:200
+#: ../../source/communication-strategy/index.md:199
 msgid "[Disposition über fehlenden Schlüssel informieren](../elements/1414.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:201
+#: ../../source/communication-strategy/index.md:200
 msgid "<span class=\"c-id\">RQ#1414</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:203
+#: ../../source/communication-strategy/index.md:202
 #, fuzzy
 msgid ""
 "<span class=\"c-im\" title=\"partly implemented\" "
@@ -631,7 +631,7 @@ msgstr ""
 "hidden=\"true\">may</span><span class=\"proreq-visually-"
 "hidden\">may</span></span>"
 
-#: ../../source/communication-strategy/index.md:207
+#: ../../source/communication-strategy/index.md:206
 msgid ""
 "[CS#1141 Will den Überblick, ohne "
 "herumzutelefonieren](../elements/1141.md): Gökhan erfährt vom fehlenden "
@@ -640,31 +640,31 @@ msgstr ""
 "[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
 " Gökhan learns about the missing key without Lena having to call him."
 
-#: ../../source/communication-strategy/index.md:208
+#: ../../source/communication-strategy/index.md:207
 msgid "[Reservierung für denselben Tag](../elements/1415.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:209
+#: ../../source/communication-strategy/index.md:208
 msgid "<span class=\"c-id\">RQ#1415</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:216
+#: ../../source/communication-strategy/index.md:215
 msgid "[Freie Fahrzeuge ab dem Beginn zeigen](../elements/1416.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:217
+#: ../../source/communication-strategy/index.md:216
 msgid "<span class=\"c-id\">RQ#1416</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:224
+#: ../../source/communication-strategy/index.md:223
 msgid "[Für eine Fahrerin oder einen Fahrer reservieren](../elements/1417.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:225
+#: ../../source/communication-strategy/index.md:224
 msgid "<span class=\"c-id\">RQ#1417</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:231
+#: ../../source/communication-strategy/index.md:230
 msgid ""
 "[CS#1141 Will den Überblick, ohne "
 "herumzutelefonieren](../elements/1141.md): Gökhan sieht sofort, für wen "
@@ -673,15 +673,15 @@ msgstr ""
 "[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
 " Gökhan sees at once for whom a vehicle is ready."
 
-#: ../../source/communication-strategy/index.md:232
+#: ../../source/communication-strategy/index.md:231
 msgid "[Reservierung melden](../elements/1418.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:233
+#: ../../source/communication-strategy/index.md:232
 msgid "<span class=\"c-id\">RQ#1418</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:239
+#: ../../source/communication-strategy/index.md:238
 msgid ""
 "[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
 "suchen](../elements/1140.md): Lena weiß schon auf dem Weg ins Depot, "
@@ -691,23 +691,23 @@ msgstr ""
 "keys](../elements/1140.md): On her way to the depot, Lena already knows "
 "which vehicle is waiting for her."
 
-#: ../../source/communication-strategy/index.md:240
+#: ../../source/communication-strategy/index.md:239
 msgid "[Fahrzeug derselben Klasse vorschlagen](../elements/1419.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:241
+#: ../../source/communication-strategy/index.md:240
 msgid "<span class=\"c-id\">RQ#1419</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:248
+#: ../../source/communication-strategy/index.md:247
 msgid "[Zustand jedes Fahrzeugs zeigen](../elements/1420.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:249
+#: ../../source/communication-strategy/index.md:248
 msgid "<span class=\"c-id\">RQ#1420</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:255
+#: ../../source/communication-strategy/index.md:254
 msgid ""
 "[CS#1141 Will den Überblick, ohne "
 "herumzutelefonieren](../elements/1141.md): Gökhan sieht den ganzen "
@@ -716,15 +716,15 @@ msgstr ""
 "[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
 " Gökhan sees the whole fleet at a glance, without phoning around."
 
-#: ../../source/communication-strategy/index.md:256
+#: ../../source/communication-strategy/index.md:255
 msgid "[Buchende Person und Ende zeigen](../elements/1421.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:257
+#: ../../source/communication-strategy/index.md:256
 msgid "<span class=\"c-id\">RQ#1421</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:263
+#: ../../source/communication-strategy/index.md:262
 msgid ""
 "[CS#1141 Will den Überblick, ohne "
 "herumzutelefonieren](../elements/1141.md): Gökhan weiß, wen er fragen "
@@ -733,15 +733,15 @@ msgstr ""
 "[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
 " Gökhan knows whom to ask and when the vehicle will be back."
 
-#: ../../source/communication-strategy/index.md:264
+#: ../../source/communication-strategy/index.md:263
 msgid "[Namen nur für Disposition und Fuhrparkleitung](../elements/1422.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:265
+#: ../../source/communication-strategy/index.md:264
 msgid "<span class=\"c-id\">RQ#1422</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:271
+#: ../../source/communication-strategy/index.md:270
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Lenas Kolleginnen und Kollegen sehen nicht, wer wann wohin fährt."
@@ -749,7 +749,7 @@ msgstr ""
 "[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
 "Lena's colleagues do not see who drives where and when."
 
-#: ../../source/communication-strategy/index.md:273
+#: ../../source/communication-strategy/index.md:272
 msgid ""
 "[CS#1147 Will jede Verarbeitung von Fahrerdaten belegen "
 "können](../elements/1147.md): Der Datenschutz kann belegen, dass nur zwei"
@@ -759,15 +759,15 @@ msgstr ""
 "data](../elements/1147.md): Data protection can prove that only two roles"
 " see names."
 
-#: ../../source/communication-strategy/index.md:274
+#: ../../source/communication-strategy/index.md:273
 msgid "[Übersicht ohne Neuladen aktuell](../elements/1423.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:275
+#: ../../source/communication-strategy/index.md:274
 msgid "<span class=\"c-id\">RQ#1423</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:281
+#: ../../source/communication-strategy/index.md:280
 msgid ""
 "[CS#1141 Will den Überblick, ohne "
 "herumzutelefonieren](../elements/1141.md): Gökhan plant nie mit einem "
@@ -776,20 +776,20 @@ msgstr ""
 "[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
 " Gökhan never plans with a vehicle that is currently away."
 
-#: ../../source/communication-strategy/index.md:282
+#: ../../source/communication-strategy/index.md:281
 msgid "[Auslastung je Fahrzeugklasse](../elements/1424.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:283
+#: ../../source/communication-strategy/index.md:282
 msgid "<span class=\"c-id\">RQ#1424</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:284
-#: ../../source/communication-strategy/index.md:592
-#: ../../source/communication-strategy/index.md:616
-#: ../../source/communication-strategy/index.md:624
-#: ../../source/communication-strategy/index.md:757
-#: ../../source/communication-strategy/index.md:859
+#: ../../source/communication-strategy/index.md:283
+#: ../../source/communication-strategy/index.md:591
+#: ../../source/communication-strategy/index.md:615
+#: ../../source/communication-strategy/index.md:623
+#: ../../source/communication-strategy/index.md:756
+#: ../../source/communication-strategy/index.md:858
 #, fuzzy
 msgid ""
 "<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
@@ -800,19 +800,19 @@ msgstr ""
 "class=\"proreq-visually-hidden\">open</span></span></span><span "
 "class=\"c-sw\">open</span>"
 
-#: ../../source/communication-strategy/index.md:285
-#: ../../source/communication-strategy/index.md:543
-#: ../../source/communication-strategy/index.md:551
-#: ../../source/communication-strategy/index.md:561
-#: ../../source/communication-strategy/index.md:569
-#: ../../source/communication-strategy/index.md:577
-#: ../../source/communication-strategy/index.md:585
-#: ../../source/communication-strategy/index.md:593
-#: ../../source/communication-strategy/index.md:601
-#: ../../source/communication-strategy/index.md:609
-#: ../../source/communication-strategy/index.md:617
-#: ../../source/communication-strategy/index.md:625
-#: ../../source/communication-strategy/index.md:633
+#: ../../source/communication-strategy/index.md:284
+#: ../../source/communication-strategy/index.md:542
+#: ../../source/communication-strategy/index.md:550
+#: ../../source/communication-strategy/index.md:560
+#: ../../source/communication-strategy/index.md:568
+#: ../../source/communication-strategy/index.md:576
+#: ../../source/communication-strategy/index.md:584
+#: ../../source/communication-strategy/index.md:592
+#: ../../source/communication-strategy/index.md:600
+#: ../../source/communication-strategy/index.md:608
+#: ../../source/communication-strategy/index.md:616
+#: ../../source/communication-strategy/index.md:624
+#: ../../source/communication-strategy/index.md:632
 #, fuzzy
 msgid ""
 "<span class=\"c-im\" title=\"not implemented\" "
@@ -824,16 +824,16 @@ msgstr ""
 "hidden=\"true\">should</span><span class=\"proreq-visually-"
 "hidden\">should</span></span>"
 
-#: ../../source/communication-strategy/index.md:286
-#: ../../source/communication-strategy/index.md:544
-#: ../../source/communication-strategy/index.md:570
-#: ../../source/communication-strategy/index.md:578
-#: ../../source/communication-strategy/index.md:586
-#: ../../source/communication-strategy/index.md:594
-#: ../../source/communication-strategy/index.md:602
-#: ../../source/communication-strategy/index.md:610
-#: ../../source/communication-strategy/index.md:618
-#: ../../source/communication-strategy/index.md:626
+#: ../../source/communication-strategy/index.md:285
+#: ../../source/communication-strategy/index.md:543
+#: ../../source/communication-strategy/index.md:569
+#: ../../source/communication-strategy/index.md:577
+#: ../../source/communication-strategy/index.md:585
+#: ../../source/communication-strategy/index.md:593
+#: ../../source/communication-strategy/index.md:601
+#: ../../source/communication-strategy/index.md:609
+#: ../../source/communication-strategy/index.md:617
+#: ../../source/communication-strategy/index.md:625
 msgid ""
 "<span class=\"c-pl\" title=\"spätestens in v2\" "
 "data-k=\"pl:&lt;=v2|\"><span aria-hidden=\"true\">≤ v2</span><span class"
@@ -843,47 +843,47 @@ msgstr ""
 "data-k=\"pl:&lt;=v2|\"><span aria-hidden=\"true\">≤ v2</span><span class"
 "=\"proreq-visually-hidden\">in v2 at the latest</span></span>"
 
-#: ../../source/communication-strategy/index.md:290
+#: ../../source/communication-strategy/index.md:289
 msgid "[Überfälliges Fahrzeug markieren](../elements/1425.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:291
+#: ../../source/communication-strategy/index.md:290
 msgid "<span class=\"c-id\">RQ#1425</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:298
+#: ../../source/communication-strategy/index.md:297
 msgid "[Buchung durch die Disposition verlängern](../elements/1426.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:299
+#: ../../source/communication-strategy/index.md:298
 msgid "<span class=\"c-id\">RQ#1426</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:306
+#: ../../source/communication-strategy/index.md:305
 msgid "[Buchung beenden](../elements/1427.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:307
+#: ../../source/communication-strategy/index.md:306
 msgid "<span class=\"c-id\">RQ#1427</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:314
+#: ../../source/communication-strategy/index.md:313
 msgid "[Kilometerstand bei der Rückgabe](../elements/1428.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:315
+#: ../../source/communication-strategy/index.md:314
 msgid "<span class=\"c-id\">RQ#1428</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:322
+#: ../../source/communication-strategy/index.md:321
 msgid "[Fahrzeug nach der Rückgabe freigeben](../elements/1429.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:323
+#: ../../source/communication-strategy/index.md:322
 msgid "<span class=\"c-id\">RQ#1429</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:329
+#: ../../source/communication-strategy/index.md:328
 msgid ""
 "[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
 "suchen](../elements/1140.md): Die nächste Fahrerin bekommt das Fahrzeug, "
@@ -893,39 +893,39 @@ msgstr ""
 "keys](../elements/1140.md): The next driver gets the vehicle as soon as "
 "Lena has parked it."
 
-#: ../../source/communication-strategy/index.md:330
+#: ../../source/communication-strategy/index.md:329
 msgid "[Schaden mit Fotos melden](../elements/1430.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:331
+#: ../../source/communication-strategy/index.md:330
 msgid "<span class=\"c-id\">RQ#1430</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:338
+#: ../../source/communication-strategy/index.md:337
 msgid "[Schadensmeldung an die Fuhrparkleitung](../elements/1431.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:339
+#: ../../source/communication-strategy/index.md:338
 msgid "<span class=\"c-id\">RQ#1431</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:346
+#: ../../source/communication-strategy/index.md:345
 msgid "[An die Rückgabe erinnern](../elements/1432.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:347
+#: ../../source/communication-strategy/index.md:346
 msgid "<span class=\"c-id\">RQ#1432</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:354
+#: ../../source/communication-strategy/index.md:353
 msgid "[Strafzettel als Foto hochladen](../elements/1435.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:355
+#: ../../source/communication-strategy/index.md:354
 msgid "<span class=\"c-id\">RQ#1435</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:361
+#: ../../source/communication-strategy/index.md:360
 msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
 "Petra erfasst den Brief am Tag des Eingangs, bevor er im Stapel "
@@ -935,31 +935,31 @@ msgstr ""
 "Petra records the letter on the day it arrives, before it disappears in "
 "the pile."
 
-#: ../../source/communication-strategy/index.md:362
+#: ../../source/communication-strategy/index.md:361
 msgid "[Angaben aus dem Foto erkennen](../elements/1436.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:363
+#: ../../source/communication-strategy/index.md:362
 msgid "<span class=\"c-id\">RQ#1436</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:370
+#: ../../source/communication-strategy/index.md:369
 msgid "[Erkannte Angaben prüfen](../elements/1437.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:371
+#: ../../source/communication-strategy/index.md:370
 msgid "<span class=\"c-id\">RQ#1437</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:378
+#: ../../source/communication-strategy/index.md:377
 msgid "[Antwortfrist zeigen](../elements/1438.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:379
+#: ../../source/communication-strategy/index.md:378
 msgid "<span class=\"c-id\">RQ#1438</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:385
+#: ../../source/communication-strategy/index.md:384
 msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
 "Petra sieht jeden Tag, welcher Brief zuerst dran ist."
@@ -967,15 +967,15 @@ msgstr ""
 "[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
 "Every day, Petra sees which letter comes first."
 
-#: ../../source/communication-strategy/index.md:386
+#: ../../source/communication-strategy/index.md:385
 msgid "[Foto als Beleg speichern](../elements/1439.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:387
+#: ../../source/communication-strategy/index.md:386
 msgid "<span class=\"c-id\">RQ#1439</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:393
+#: ../../source/communication-strategy/index.md:392
 msgid ""
 "[CS#1145 Will Belege vollständig haben](../elements/1145.md): Sandra "
 "findet zu jedem Betrag das Schreiben der Behörde."
@@ -983,15 +983,15 @@ msgstr ""
 "[CS#1145 Wants complete receipts](../elements/1145.md): Sandra finds the "
 "authority's letter for every amount."
 
-#: ../../source/communication-strategy/index.md:394
+#: ../../source/communication-strategy/index.md:393
 msgid "[Unlesbares Foto melden](../elements/1440.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:395
+#: ../../source/communication-strategy/index.md:394
 msgid "<span class=\"c-id\">RQ#1440</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:397
+#: ../../source/communication-strategy/index.md:396
 msgid ""
 "<span class=\"c-im\" title=\"failed\" data-k=\"im:failed\"><span "
 "class=\"impl\" data-v=\"failed\"><i></i><svg class=\"mk no\" viewBox=\"0 "
@@ -1001,29 +1001,29 @@ msgid ""
 "hidden\">failed</span></span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:399
+#: ../../source/communication-strategy/index.md:398
 msgid ""
 "<a class=\"c-co\" href=\"../elements/1313.html\"><span class=\"c-n\">1 "
 "offen</span></a>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:402
+#: ../../source/communication-strategy/index.md:401
 msgid "[Angaben von Hand eingeben](../elements/1441.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:403
+#: ../../source/communication-strategy/index.md:402
 msgid "<span class=\"c-id\">RQ#1441</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:410
+#: ../../source/communication-strategy/index.md:409
 msgid "[Folgebrief dem Fall zuordnen](../elements/1442.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:411
+#: ../../source/communication-strategy/index.md:410
 msgid "<span class=\"c-id\">RQ#1442</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:417
+#: ../../source/communication-strategy/index.md:416
 msgid ""
 "[CS#1145 Will Belege vollständig haben](../elements/1145.md): Sandra "
 "findet Anhörungsbogen und Bußgeldbescheid eines Verstoßes an einer "
@@ -1032,22 +1032,22 @@ msgstr ""
 "[CS#1145 Wants complete receipts](../elements/1145.md): Sandra finds the "
 "hearing form and the penalty notice of a violation in one place."
 
-#: ../../source/communication-strategy/index.md:418
+#: ../../source/communication-strategy/index.md:417
 msgid "[Strafzettel von der Fahrerin oder vom Fahrer](../elements/1443.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:419
+#: ../../source/communication-strategy/index.md:418
 msgid "<span class=\"c-id\">RQ#1443</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:420
-#: ../../source/communication-strategy/index.md:428
-#: ../../source/communication-strategy/index.md:542
-#: ../../source/communication-strategy/index.md:550
-#: ../../source/communication-strategy/index.md:568
-#: ../../source/communication-strategy/index.md:584
-#: ../../source/communication-strategy/index.md:600
-#: ../../source/communication-strategy/index.md:608
+#: ../../source/communication-strategy/index.md:419
+#: ../../source/communication-strategy/index.md:427
+#: ../../source/communication-strategy/index.md:541
+#: ../../source/communication-strategy/index.md:549
+#: ../../source/communication-strategy/index.md:567
+#: ../../source/communication-strategy/index.md:583
+#: ../../source/communication-strategy/index.md:599
+#: ../../source/communication-strategy/index.md:607
 #, fuzzy
 msgid ""
 "<span class=\"c-st\" title=\"pre-approved\" "
@@ -1058,7 +1058,7 @@ msgstr ""
 "class=\"proreq-visually-hidden\">open</span></span></span><span "
 "class=\"c-sw\">open</span>"
 
-#: ../../source/communication-strategy/index.md:425
+#: ../../source/communication-strategy/index.md:424
 msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
 "Ein Verwarnungsgeld vom Scheibenwischer erreicht Petra am selben Tag "
@@ -1068,23 +1068,23 @@ msgstr ""
 "warning fine from the windscreen wiper reaches Petra on the same day "
 "instead of at the next car wash."
 
-#: ../../source/communication-strategy/index.md:426
+#: ../../source/communication-strategy/index.md:425
 msgid "[Absender im Eingang zeigen](../elements/1444.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:427
+#: ../../source/communication-strategy/index.md:426
 msgid "<span class=\"c-id\">RQ#1444</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:434
+#: ../../source/communication-strategy/index.md:433
 msgid "[Buchung zur Tatzeit finden](../elements/1445.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:435
+#: ../../source/communication-strategy/index.md:434
 msgid "<span class=\"c-id\">RQ#1445</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:441
+#: ../../source/communication-strategy/index.md:440
 msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
 "Petra findet den Fahrer zur Tatzeit in Sekunden statt nach Tagen mit "
@@ -1094,23 +1094,23 @@ msgstr ""
 "Petra finds the driver at the time of the offence in seconds instead of "
 "after days with Excel and the phone."
 
-#: ../../source/communication-strategy/index.md:442
+#: ../../source/communication-strategy/index.md:441
 msgid "[Fall einer Person zuordnen](../elements/1446.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:443
+#: ../../source/communication-strategy/index.md:442
 msgid "<span class=\"c-id\">RQ#1446</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:450
+#: ../../source/communication-strategy/index.md:449
 msgid "[Über einen zugeordneten Fall informieren](../elements/1447.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:451
+#: ../../source/communication-strategy/index.md:450
 msgid "<span class=\"c-id\">RQ#1447</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:457
+#: ../../source/communication-strategy/index.md:456
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Dennis erfährt vom Verstoß zuerst selbst, nicht über den Flurfunk."
@@ -1119,15 +1119,15 @@ msgstr ""
 "Dennis learns about the violation himself first, not through the "
 "grapevine."
 
-#: ../../source/communication-strategy/index.md:458
+#: ../../source/communication-strategy/index.md:457
 msgid "[Fahrt bestätigen oder bestreiten](../elements/1448.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:459
+#: ../../source/communication-strategy/index.md:458
 msgid "<span class=\"c-id\">RQ#1448</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:465
+#: ../../source/communication-strategy/index.md:464
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Dennis kann sich äußern, bevor sein Name an die Behörde geht."
@@ -1135,31 +1135,31 @@ msgstr ""
 "[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
 "Dennis can comment before his name goes to the authority."
 
-#: ../../source/communication-strategy/index.md:466
+#: ../../source/communication-strategy/index.md:465
 msgid "[Buchungen um die Tatzeit zeigen](../elements/1449.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:467
+#: ../../source/communication-strategy/index.md:466
 msgid "<span class=\"c-id\">RQ#1449</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:474
+#: ../../source/communication-strategy/index.md:473
 msgid "[Rückfrage an die Disposition](../elements/1450.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:475
+#: ../../source/communication-strategy/index.md:474
 msgid "<span class=\"c-id\">RQ#1450</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:482
+#: ../../source/communication-strategy/index.md:481
 msgid "[Begründung beim Bestreiten](../elements/1451.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:483
+#: ../../source/communication-strategy/index.md:482
 msgid "<span class=\"c-id\">RQ#1451</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:489
+#: ../../source/communication-strategy/index.md:488
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Dennis' Einwand steht schwarz auf weiß neben der Buchung und geht nicht "
@@ -1169,23 +1169,23 @@ msgstr ""
 "Dennis's objection is in black and white next to the booking and does not"
 " get lost."
 
-#: ../../source/communication-strategy/index.md:490
+#: ../../source/communication-strategy/index.md:489
 msgid "[Angaben zur Person vorausfüllen](../elements/1455.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:491
+#: ../../source/communication-strategy/index.md:490
 msgid "<span class=\"c-id\">RQ#1455</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:498
+#: ../../source/communication-strategy/index.md:497
 msgid "[Versanddatum der Antwort festhalten](../elements/1456.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:499
+#: ../../source/communication-strategy/index.md:498
 msgid "<span class=\"c-id\">RQ#1456</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:505
+#: ../../source/communication-strategy/index.md:504
 msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
 "Petra kann jederzeit belegen, dass sie fristgerecht geantwortet hat."
@@ -1193,15 +1193,15 @@ msgstr ""
 "[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
 "Petra can prove at any time that she answered within the deadline."
 
-#: ../../source/communication-strategy/index.md:506
+#: ../../source/communication-strategy/index.md:505
 msgid "[Fall an die Buchhaltung geben](../elements/1457.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:507
+#: ../../source/communication-strategy/index.md:506
 msgid "<span class=\"c-id\">RQ#1457</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:513
+#: ../../source/communication-strategy/index.md:512
 msgid ""
 "[CS#1145 Will Belege vollständig haben](../elements/1145.md): Sandra "
 "bekommt Betrag und Beleg zusammen und muss nicht nachfragen."
@@ -1209,23 +1209,23 @@ msgstr ""
 "[CS#1145 Wants complete receipts](../elements/1145.md): Sandra gets the "
 "amount and the receipt together and does not have to ask."
 
-#: ../../source/communication-strategy/index.md:514
+#: ../../source/communication-strategy/index.md:513
 msgid "[Privatfahrt beim Fall zeigen](../elements/1458.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:515
+#: ../../source/communication-strategy/index.md:514
 msgid "<span class=\"c-id\">RQ#1458</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:522
+#: ../../source/communication-strategy/index.md:521
 msgid "[Bußgeld einer Privatfahrt für die Lohnbuchhaltung](../elements/1459.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:523
+#: ../../source/communication-strategy/index.md:522
 msgid "<span class=\"c-id\">RQ#1459</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:529
+#: ../../source/communication-strategy/index.md:528
 msgid ""
 "[CS#1143 Will Kosten und Haftung senken](../elements/1143.md): Der "
 "Kurierdienst zahlt kein Bußgeld, das auf einer Privatfahrt entstand."
@@ -1233,15 +1233,15 @@ msgstr ""
 "[CS#1143 Wants to lower costs and liability](../elements/1143.md): The "
 "courier service pays no fine that came from a private trip."
 
-#: ../../source/communication-strategy/index.md:530
+#: ../../source/communication-strategy/index.md:529
 msgid "[Vor dem Fristende warnen](../elements/1460.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:531
+#: ../../source/communication-strategy/index.md:530
 msgid "<span class=\"c-id\">RQ#1460</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:537
+#: ../../source/communication-strategy/index.md:536
 msgid ""
 "[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
 "Petra verpasst keine Frist mehr, auch nicht im Urlaub der Vertretung."
@@ -1250,7 +1250,7 @@ msgstr ""
 "Petra no longer misses a deadline, not even while her deputy is on "
 "holiday."
 
-#: ../../source/communication-strategy/index.md:539
+#: ../../source/communication-strategy/index.md:538
 msgid ""
 "[CS#1143 Will Kosten und Haftung senken](../elements/1143.md): Der "
 "Kurierdienst entgeht einer Fahrtenbuchauflage und ihren Kosten."
@@ -1258,15 +1258,15 @@ msgstr ""
 "[CS#1143 Wants to lower costs and liability](../elements/1143.md): The "
 "courier service avoids a logbook order and its costs."
 
-#: ../../source/communication-strategy/index.md:540
+#: ../../source/communication-strategy/index.md:539
 msgid "[Tempoverstöße eines Monats auswerten](../elements/1462.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:541
+#: ../../source/communication-strategy/index.md:540
 msgid "<span class=\"c-id\">RQ#1462</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:547
+#: ../../source/communication-strategy/index.md:546
 msgid ""
 "[CS#1143 Will Kosten und Haftung senken](../elements/1143.md): Heiko "
 "sieht, ob die Zahl der Tempoverstöße sinkt."
@@ -1274,15 +1274,15 @@ msgstr ""
 "[CS#1143 Wants to lower costs and liability](../elements/1143.md): Heiko "
 "sees whether the number of speeding violations goes down."
 
-#: ../../source/communication-strategy/index.md:548
+#: ../../source/communication-strategy/index.md:547
 msgid "[Rangliste nur für die Fuhrparkleitung](../elements/1463.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:549
+#: ../../source/communication-strategy/index.md:548
 msgid "<span class=\"c-id\">RQ#1463</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:552
+#: ../../source/communication-strategy/index.md:551
 msgid ""
 "<span class=\"c-pl\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2|\"><span "
 "aria-hidden=\"true\">≥ v2</span><span class=\"proreq-visually-"
@@ -1292,7 +1292,7 @@ msgstr ""
 " aria-hidden=\"true\">≥ v2</span><span class=\"proreq-visually-"
 "hidden\">not before v2</span></span>"
 
-#: ../../source/communication-strategy/index.md:555
+#: ../../source/communication-strategy/index.md:554
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Dennis wird nicht vor dem ganzen Team vorgeführt."
@@ -1300,7 +1300,7 @@ msgstr ""
 "[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
 "Dennis is not shown up in front of the whole team."
 
-#: ../../source/communication-strategy/index.md:557
+#: ../../source/communication-strategy/index.md:556
 msgid ""
 "[CS#1147 Will jede Verarbeitung von Fahrerdaten belegen "
 "können](../elements/1147.md): Der Datenschutz kann zeigen, dass nur eine "
@@ -1310,15 +1310,15 @@ msgstr ""
 "data](../elements/1147.md): Data protection can show that only one role "
 "sees the names."
 
-#: ../../source/communication-strategy/index.md:558
+#: ../../source/communication-strategy/index.md:557
 msgid "[Öffentliche Rangliste „Bleifuß des Monats“](../elements/1464.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:559
+#: ../../source/communication-strategy/index.md:558
 msgid "<span class=\"c-id\">RQ#1464</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:560
+#: ../../source/communication-strategy/index.md:559
 #, fuzzy
 msgid ""
 "<span class=\"c-st\" title=\"rejected\" data-k=\"st:rejected\"><span "
@@ -1329,15 +1329,15 @@ msgstr ""
 "class=\"proreq-visually-hidden\">open</span></span></span><span "
 "class=\"c-sw\">open</span>"
 
-#: ../../source/communication-strategy/index.md:566
+#: ../../source/communication-strategy/index.md:565
 msgid "[Anonymer Teamwert](../elements/1465.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:567
+#: ../../source/communication-strategy/index.md:566
 msgid "<span class=\"c-id\">RQ#1465</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:573
+#: ../../source/communication-strategy/index.md:572
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Lena sieht, wo das Team steht, ohne dass jemand bloßgestellt wird."
@@ -1345,15 +1345,15 @@ msgstr ""
 "[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
 "Lena sees where the team stands, without anyone being shown up."
 
-#: ../../source/communication-strategy/index.md:574
+#: ../../source/communication-strategy/index.md:573
 msgid "[Nachträglich geänderten Monat kennzeichnen](../elements/1466.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:575
+#: ../../source/communication-strategy/index.md:574
 msgid "<span class=\"c-id\">RQ#1466</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:576
+#: ../../source/communication-strategy/index.md:575
 #, fuzzy
 msgid ""
 "<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
@@ -1364,15 +1364,15 @@ msgstr ""
 "class=\"proreq-visually-hidden\">open</span></span></span><span "
 "class=\"c-sw\">open</span>"
 
-#: ../../source/communication-strategy/index.md:582
+#: ../../source/communication-strategy/index.md:581
 msgid "[Nur die eigenen Verstöße sehen](../elements/1467.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:583
+#: ../../source/communication-strategy/index.md:582
 msgid "<span class=\"c-id\">RQ#1467</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:589
+#: ../../source/communication-strategy/index.md:588
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Dennis kennt seine Zahlen vor dem Gespräch und wird nicht überrascht."
@@ -1380,23 +1380,23 @@ msgstr ""
 "[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
 "Dennis knows his figures before the talk and is not taken by surprise."
 
-#: ../../source/communication-strategy/index.md:590
+#: ../../source/communication-strategy/index.md:589
 msgid "[Verlauf der eigenen Verstöße](../elements/1468.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:591
+#: ../../source/communication-strategy/index.md:590
 msgid "<span class=\"c-id\">RQ#1468</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:598
+#: ../../source/communication-strategy/index.md:597
 msgid "[Teilnahme am Schutzengel nur nach Zustimmung](../elements/1469.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:599
+#: ../../source/communication-strategy/index.md:598
 msgid "<span class=\"c-id\">RQ#1469</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:605
+#: ../../source/communication-strategy/index.md:604
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Lena entscheidet selbst, ob ihr Name in der App erscheint."
@@ -1404,31 +1404,31 @@ msgstr ""
 "[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
 "Lena decides herself whether her name appears in the app."
 
-#: ../../source/communication-strategy/index.md:606
+#: ../../source/communication-strategy/index.md:605
 msgid "[Teilnahme jederzeit beenden](../elements/1470.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:607
+#: ../../source/communication-strategy/index.md:606
 msgid "<span class=\"c-id\">RQ#1470</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:614
+#: ../../source/communication-strategy/index.md:613
 msgid "[Kandidaten für den Schutzengel](../elements/1471.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:615
+#: ../../source/communication-strategy/index.md:614
 msgid "<span class=\"c-id\">RQ#1471</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:622
+#: ../../source/communication-strategy/index.md:621
 msgid "[Schutzengel allen zeigen](../elements/1472.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:623
+#: ../../source/communication-strategy/index.md:622
 msgid "<span class=\"c-id\">RQ#1472</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:629
+#: ../../source/communication-strategy/index.md:628
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
 " Gelobt wird öffentlich, getadelt wird unter vier Augen."
@@ -1436,15 +1436,15 @@ msgstr ""
 "[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
 "Praise is given in public, criticism in private."
 
-#: ../../source/communication-strategy/index.md:630
+#: ../../source/communication-strategy/index.md:629
 msgid "[Mehrere Schutzengel im selben Monat](../elements/1473.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:631
+#: ../../source/communication-strategy/index.md:630
 msgid "<span class=\"c-id\">RQ#1473</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:632
+#: ../../source/communication-strategy/index.md:631
 #, fuzzy
 msgid ""
 "<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span "
@@ -1455,15 +1455,15 @@ msgstr ""
 "class=\"proreq-visually-hidden\">open</span></span></span><span "
 "class=\"c-sw\">open</span>"
 
-#: ../../source/communication-strategy/index.md:638
+#: ../../source/communication-strategy/index.md:637
 msgid "[Rolle aus dem Firmenkonto übernehmen](../elements/1476.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:639
+#: ../../source/communication-strategy/index.md:638
 msgid "<span class=\"c-id\">RQ#1476</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:645
+#: ../../source/communication-strategy/index.md:644
 msgid ""
 "[CS#1146 Will die App betreiben, ohne nachts geweckt zu "
 "werden](../elements/1146.md): Felix pflegt Rollen nur an einer Stelle, im"
@@ -1473,55 +1473,55 @@ msgstr ""
 "night](../elements/1146.md): Felix maintains roles in one place only, in "
 "the directory service."
 
-#: ../../source/communication-strategy/index.md:646
+#: ../../source/communication-strategy/index.md:645
 msgid "[Gesperrtes Konto abweisen](../elements/1478.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:647
+#: ../../source/communication-strategy/index.md:646
 msgid "<span class=\"c-id\">RQ#1478</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:656
+#: ../../source/communication-strategy/index.md:655
 msgid "Strategie"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:676
-msgid "Communication Goals"
+#: ../../source/communication-strategy/index.md:675
+msgid "Kommunikationsziele"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:686
-#: ../../source/communication-strategy/index.md:841
+#: ../../source/communication-strategy/index.md:685
+#: ../../source/communication-strategy/index.md:840
 msgid ""
 "[Die Pünktlichstarter greifen zuerst zur App statt zum "
 "Schlüsselbrett](../elements/1160.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:687
-#: ../../source/communication-strategy/index.md:842
+#: ../../source/communication-strategy/index.md:686
+#: ../../source/communication-strategy/index.md:841
 msgid "<span class=\"c-id\">CS#1160</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:690
-#: ../../source/communication-strategy/index.md:849
+#: ../../source/communication-strategy/index.md:689
+#: ../../source/communication-strategy/index.md:848
 msgid ""
 "[Die Pranger-Gegner sehen die App nicht mehr als "
 "Überwachung](../elements/1161.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:691
-#: ../../source/communication-strategy/index.md:850
+#: ../../source/communication-strategy/index.md:690
+#: ../../source/communication-strategy/index.md:849
 msgid "<span class=\"c-id\">CS#1161</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:693
-#: ../../source/communication-strategy/index.md:852
+#: ../../source/communication-strategy/index.md:692
+#: ../../source/communication-strategy/index.md:851
 msgid ""
 "<a class=\"c-co\" href=\"../elements/1190.html\"><span class=\"c-n\">1 "
 "offen</span></a>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:694
-#: ../../source/communication-strategy/index.md:865
+#: ../../source/communication-strategy/index.md:693
+#: ../../source/communication-strategy/index.md:864
 msgid ""
 "[Die Fristenwahrer sind sicher, dass die App jede Frist "
 "hält](../elements/1163.md)"
@@ -1529,20 +1529,20 @@ msgstr ""
 "[The Deadline Keepers are sure that the app meets every "
 "deadline](../elements/1163.md)"
 
-#: ../../source/communication-strategy/index.md:695
-#: ../../source/communication-strategy/index.md:866
+#: ../../source/communication-strategy/index.md:694
+#: ../../source/communication-strategy/index.md:865
 msgid "<span class=\"c-id\">CS#1163</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:709
+#: ../../source/communication-strategy/index.md:708
 msgid "Strategische Umsetzung"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:711
-msgid "Key Messages"
+#: ../../source/communication-strategy/index.md:710
+msgid "Kernbotschaften"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:714
+#: ../../source/communication-strategy/index.md:713
 msgid ""
 "Du siehst morgens auf einen Blick, welcher Wagen frei ist, und buchst ihn"
 " mit zwei Tipps. Kein Suchen am Schlüsselbrett, kein Anruf in der "
@@ -1551,7 +1551,7 @@ msgstr ""
 "In the morning you see at a glance which van is free, and you book it "
 "with two taps. No searching at the key board, no call to dispatch."
 
-#: ../../source/communication-strategy/index.md:717
+#: ../../source/communication-strategy/index.md:716
 msgid ""
 "Deine Tempoverstöße siehst nur du und die Fuhrparkleitung. Niemand hängt "
 "eine Rangliste mit Namen aus. Was die App speichert, regelt die "
@@ -1560,7 +1560,7 @@ msgstr ""
 "Only you and fleet management see your speeding violations. Nobody puts "
 "up a ranking with names. The works agreement rules what the app stores."
 
-#: ../../source/communication-strategy/index.md:720
+#: ../../source/communication-strategy/index.md:719
 msgid ""
 "Ein Foto des Briefs genügt, und die App nennt den Fahrer zur Tatzeit. So "
 "halten Sie jede Frist der Bußgeldstelle, ohne in Excel zu suchen."
@@ -1569,67 +1569,67 @@ msgstr ""
 " of the offence. This way, you meet every deadline of the fine office "
 "without searching in Excel."
 
-#: ../../source/communication-strategy/index.md:734
-msgid "Communication Actions"
+#: ../../source/communication-strategy/index.md:733
+msgid "Kommunikationsmaßnahmen"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:743
+#: ../../source/communication-strategy/index.md:742
 msgid "[Vorführung in der Frühbesprechung zum Go-live](../elements/1180.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:744
+#: ../../source/communication-strategy/index.md:743
 msgid "<span class=\"c-id\">CS#1180</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:746
+#: ../../source/communication-strategy/index.md:745
 msgid "[Plakat „Das Schlüsselbrett zieht in die App“](../elements/1181.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:747
+#: ../../source/communication-strategy/index.md:746
 msgid "<span class=\"c-id\">CS#1181</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:749
+#: ../../source/communication-strategy/index.md:748
 msgid "[Fragestunde mit Betriebsrat und Datenschutz](../elements/1182.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:750
+#: ../../source/communication-strategy/index.md:749
 msgid "<span class=\"c-id\">CS#1182</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:752
+#: ../../source/communication-strategy/index.md:751
 msgid "[Merkblatt „Wer sieht was?“](../elements/1183.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:753
+#: ../../source/communication-strategy/index.md:752
 msgid "<span class=\"c-id\">CS#1183</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:755
+#: ../../source/communication-strategy/index.md:754
 msgid "[Schutzengel des Monats](../elements/1184.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:756
+#: ../../source/communication-strategy/index.md:755
 msgid "<span class=\"c-id\">CS#1184</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:758
+#: ../../source/communication-strategy/index.md:757
 msgid "[Rückblick nach sechs Wochen Betrieb](../elements/1185.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:759
+#: ../../source/communication-strategy/index.md:758
 msgid "<span class=\"c-id\">CS#1185</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:781
+#: ../../source/communication-strategy/index.md:780
 msgid "Vorgaben für die Gestaltung"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:783
+#: ../../source/communication-strategy/index.md:782
 msgid "Brand Rules"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:786
+#: ../../source/communication-strategy/index.md:785
 msgid ""
 "Bleifuß-Orange füllt höchstens ein Zehntel einer Fläche und färbt nie "
 "Fließtext auf hellem Grund."
@@ -1637,7 +1637,7 @@ msgstr ""
 "Bleifuß orange fills at most one tenth of an area and never colours body "
 "text on a light background."
 
-#: ../../source/communication-strategy/index.md:789
+#: ../../source/communication-strategy/index.md:788
 msgid ""
 "Das Logo steht in jeder Anwendung waagerecht; es wird weder gedreht noch "
 "geneigt noch verzerrt."
@@ -1645,7 +1645,7 @@ msgstr ""
 "The logo is always horizontal in every use; it is never rotated, tilted "
 "or distorted."
 
-#: ../../source/communication-strategy/index.md:792
+#: ../../source/communication-strategy/index.md:791
 msgid ""
 "Das Logo hält auf jeder Seite eine freie Zone von der halben Höhe des "
 "Flügelfußes und ist mindestens 24 px oder 12 mm hoch."
@@ -1653,11 +1653,11 @@ msgstr ""
 "On every side, the logo keeps a clear zone of half the height of the wing"
 " foot, and it is at least 24 px or 12 mm high."
 
-#: ../../source/communication-strategy/index.md:795
+#: ../../source/communication-strategy/index.md:794
 msgid "Die Texte der Fuhrpark-App sprechen alle Beschäftigten mit „du“ an."
 msgstr "The texts of the Fleet App address all employees with the informal “du”."
 
-#: ../../source/communication-strategy/index.md:798
+#: ../../source/communication-strategy/index.md:797
 msgid ""
 "Texte der Marke nennen eine Ordnungswidrigkeit im Straßenverkehr "
 "„Verstoß“, nie „Vergehen“, „Delikt“ oder „Sünde“."
@@ -1665,7 +1665,7 @@ msgstr ""
 "Brand texts call a traffic offence a “violation”, never an “offence”, a "
 "“crime” or a “sin”."
 
-#: ../../source/communication-strategy/index.md:801
+#: ../../source/communication-strategy/index.md:800
 msgid ""
 "Icons der Fuhrpark-App sind Linien-Icons in 24 px mit 2 px Strich, runden"
 " Enden und ohne Füllung."
@@ -1673,7 +1673,7 @@ msgstr ""
 "Icons of the Fleet App are line icons in 24 px with a 2 px stroke, round "
 "ends and no fill."
 
-#: ../../source/communication-strategy/index.md:804
+#: ../../source/communication-strategy/index.md:803
 msgid ""
 "Ein Wortspiel mit „Bleifuß“ meint immer die Marke oder den Kurierdienst, "
 "nie eine einzelne Fahrerin oder einen einzelnen Fahrer."
@@ -1681,7 +1681,7 @@ msgstr ""
 "A pun on “Bleifuß” always means the brand or the courier service, never a"
 " single driver."
 
-#: ../../source/communication-strategy/index.md:807
+#: ../../source/communication-strategy/index.md:806
 msgid ""
 "Alle Anwendungen setzen Text in der Hausschrift „Bleifuß Grotesk“; wo sie"
 " nicht verfügbar ist, steht die Systemschrift des Geräts."
@@ -1689,7 +1689,7 @@ msgstr ""
 "All applications set text in the house typeface “Bleifuß Grotesk”; where "
 "it is not available, the device's system font is used."
 
-#: ../../source/communication-strategy/index.md:810
+#: ../../source/communication-strategy/index.md:809
 msgid ""
 "Der Name steht im Fließtext als „Kurierdienst Bleifuß“, kurz „Bleifuß“, "
 "und in technischen Namen als „bleifuss“."
@@ -1697,7 +1697,7 @@ msgstr ""
 "In running text, the name appears as \"Kurierdienst Bleifuß\", short "
 "\"Bleifuß\", and in technical names as \"bleifuss\"."
 
-#: ../../source/communication-strategy/index.md:813
+#: ../../source/communication-strategy/index.md:812
 msgid ""
 "Die App heißt in allen Texten „Fuhrpark-App“, mit Bindestrich und großem "
 "F."
@@ -1705,7 +1705,7 @@ msgstr ""
 "In all texts the app is called “Fuhrpark-App”, with a hyphen and a "
 "capital F."
 
-#: ../../source/communication-strategy/index.md:816
+#: ../../source/communication-strategy/index.md:815
 msgid ""
 "Texte der Marke nennen Gruppen in der Paarform oder einer neutralen Form "
 "und verwenden kein Gendersternchen und keinen Doppelpunkt im Wort."
@@ -1713,7 +1713,7 @@ msgstr ""
 "Brand texts name groups in the pair form or a neutral form and use no "
 "gender star and no colon inside the word."
 
-#: ../../source/communication-strategy/index.md:819
+#: ../../source/communication-strategy/index.md:818
 msgid ""
 "Jedes Fahrzeug trägt am Heck das Logo mit dem Claim „Schnell. Aber nicht "
 "zu schnell.“ und seine interne Nummer."
@@ -1721,7 +1721,7 @@ msgstr ""
 "Every vehicle has the logo with the claim “Fast. But not too fast.” and "
 "its internal number on the rear."
 
-#: ../../source/communication-strategy/index.md:822
+#: ../../source/communication-strategy/index.md:821
 msgid ""
 "Texte der Marke schreiben das Datum als „14.03.2026“, die Uhrzeit als "
 "„9:42 Uhr“ und Beträge als „50 €“."
@@ -1729,27 +1729,27 @@ msgstr ""
 "Brand texts write the date as “14.03.2026”, the time as “9:42 Uhr” and "
 "amounts as “50 €”."
 
-#: ../../source/communication-strategy/index.md:827
+#: ../../source/communication-strategy/index.md:826
 msgid "Forschung und Controlling"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:837
+#: ../../source/communication-strategy/index.md:836
 msgid "Messgröße"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:838
+#: ../../source/communication-strategy/index.md:837
 msgid "Ausgangswert"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:839
+#: ../../source/communication-strategy/index.md:838
 msgid "Zielwert"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:840
+#: ../../source/communication-strategy/index.md:839
 msgid "Termin"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:845
+#: ../../source/communication-strategy/index.md:844
 msgid ""
 "Anteil der Pünktlichstarter, die in der anonymen Kurzumfrage auf Papier "
 "in der Frühbesprechung sagen: Ich buche mein Fahrzeug zuerst in der App"
@@ -1757,19 +1757,19 @@ msgstr ""
 "Share of On-Time Starters who say in the anonymous short paper survey at "
 "the morning meeting: I book my vehicle in the app first"
 
-#: ../../source/communication-strategy/index.md:846
+#: ../../source/communication-strategy/index.md:845
 msgid "0 % (Nullmessung im September 2026: Die App gibt es noch nicht)"
 msgstr "0% (zero measurement in September 2026: the app does not exist yet)"
 
-#: ../../source/communication-strategy/index.md:847
+#: ../../source/communication-strategy/index.md:846
 msgid "mindestens 80 %"
 msgstr "at least 80 %"
 
-#: ../../source/communication-strategy/index.md:848
+#: ../../source/communication-strategy/index.md:847
 msgid "2026-11-30"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:853
+#: ../../source/communication-strategy/index.md:852
 msgid ""
 "Anteil der Fahrerinnen und Fahrer, die in der anonymen Umfrage des "
 "Betriebsrats der Aussage zustimmen: Die App dient der Überwachung"
@@ -1777,29 +1777,29 @@ msgstr ""
 "Share of drivers who agree with this statement in the works council's "
 "anonymous survey: The app is used for surveillance"
 
-#: ../../source/communication-strategy/index.md:854
+#: ../../source/communication-strategy/index.md:853
 msgid "58 % (Umfrage des Betriebsrats, April 2026)"
 msgstr "58 % (survey of the works council, April 2026)"
 
-#: ../../source/communication-strategy/index.md:855
+#: ../../source/communication-strategy/index.md:854
 msgid "höchstens 20 %"
 msgstr "at most 20 %"
 
-#: ../../source/communication-strategy/index.md:856
+#: ../../source/communication-strategy/index.md:855
 msgid "2026-12-31"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:857
+#: ../../source/communication-strategy/index.md:856
 msgid ""
 "[Die Pranger-Gegner erleben den Schutzengel des Monats als "
 "Anerkennung](../elements/1162.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:858
+#: ../../source/communication-strategy/index.md:857
 msgid "<span class=\"c-id\">CS#1162</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:861
+#: ../../source/communication-strategy/index.md:860
 msgid ""
 "Anteil der Fahrerinnen und Fahrer, die in der Umfrage des Betriebsrats "
 "zustimmen: Der Schutzengel des Monats ist eine faire Anerkennung"
@@ -1807,19 +1807,19 @@ msgstr ""
 "Share of drivers who agree in the works council's survey: the Guardian "
 "Angel of the Month is a fair recognition"
 
-#: ../../source/communication-strategy/index.md:862
+#: ../../source/communication-strategy/index.md:861
 msgid "0 % (der Schutzengel startet erst mit v2)"
 msgstr "0 % (the guardian angel starts only with v2)"
 
-#: ../../source/communication-strategy/index.md:863
+#: ../../source/communication-strategy/index.md:862
 msgid "mindestens 60 %"
 msgstr "at least 60 %"
 
-#: ../../source/communication-strategy/index.md:864
+#: ../../source/communication-strategy/index.md:863
 msgid "2027-07-31"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:869
+#: ../../source/communication-strategy/index.md:868
 msgid ""
 "Zustimmung von Fuhrparkleitung und Geschäftsführung zur Aussage: Mit der "
 "App halten wir jede Frist der Bußgeldstelle (Skala 1 bis 5)"
@@ -1827,31 +1827,31 @@ msgstr ""
 "Agreement of fleet management and the management with the statement: With"
 " the app we meet every deadline of the fine office (scale 1 to 5)"
 
-#: ../../source/communication-strategy/index.md:870
+#: ../../source/communication-strategy/index.md:869
 msgid "3 von 5 (Konzeptabnahme, Mai 2026)"
 msgstr "3 of 5 (concept acceptance, May 2026)"
 
-#: ../../source/communication-strategy/index.md:871
+#: ../../source/communication-strategy/index.md:870
 msgid "mindestens 4 von 5"
 msgstr "at least 4 of 5"
 
-#: ../../source/communication-strategy/index.md:872
+#: ../../source/communication-strategy/index.md:871
 msgid "2026-11-18"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:875
+#: ../../source/communication-strategy/index.md:874
 msgid "Briefing"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:883
+#: ../../source/communication-strategy/index.md:882
 msgid "Offene Concerns"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:887
+#: ../../source/communication-strategy/index.md:886
 msgid "Offene Concerns zu Elementen dieses Bereichs: 2, davon 0 blockierend."
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:893
+#: ../../source/communication-strategy/index.md:892
 #, python-brace-format
 msgid ""
 "<span class=\"tt-c\" hidden "
@@ -1872,14 +1872,14 @@ msgid ""
 " data-n=\"30\"></span>Nr."
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:894
+#: ../../source/communication-strategy/index.md:893
 #, python-brace-format
 msgid ""
 "<span class=\"tt-c\" hidden "
 "data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:895
+#: ../../source/communication-strategy/index.md:894
 #, python-brace-format
 msgid ""
 "<span class=\"tt-c\" hidden "
@@ -1887,37 +1887,37 @@ msgid ""
 " nach Art sortieren&quot;}\"></span>Art"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:896
+#: ../../source/communication-strategy/index.md:895
 #, python-brace-format
 msgid ""
 "<span class=\"tt-c\" hidden "
 "data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;open&quot;,1]]}\"></span>Status"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:897
+#: ../../source/communication-strategy/index.md:896
 #, python-brace-format
 msgid ""
 "<span class=\"tt-c\" hidden "
 "data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;2&quot;,1],[&quot;3&quot;,1]]}\"></span>Priorität"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:898
+#: ../../source/communication-strategy/index.md:897
 msgid ""
-"<span class=\"tt-r\" hidden data-n=\"1052\" data-t=\"1\" data-kd=\"1|0\" "
+"<span class=\"tt-r\" hidden data-n=\"1052\" data-t=\"1\" data-kd=\"0|0\" "
 "data-st=\"0|0\" data-pr=\"2|0\"></span><span "
 "class=\"c-id\">CO#1052</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:899
+#: ../../source/communication-strategy/index.md:898
 msgid "[Fahrerinnen und Fahrer nutzen die App nicht](../elements/1052.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:901
-#: ../../source/communication-strategy/index.md:914
+#: ../../source/communication-strategy/index.md:900
+#: ../../source/communication-strategy/index.md:913
 msgid "<span class=\"tt-dm\"></span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:903
+#: ../../source/communication-strategy/index.md:902
 msgid ""
 "Wenn Fahrer weiter einfach den Schlüssel vom Brett nehmen, fehlt die "
 "Buchung (UC#1320). Dann findet die Fuhrparkleitung zu einem Strafzettel "
@@ -1929,7 +1929,7 @@ msgstr ""
 "and the Product Goal is missed (GO#1001). The causes would be time "
 "pressure in the morning and distrust of surveillance."
 
-#: ../../source/communication-strategy/index.md:905
+#: ../../source/communication-strategy/index.md:904
 msgid ""
 "**Behandlung:** mindern. Den Schlüssel gibt es ab November nur noch gegen"
 " eine Buchung in der App. Die Einführung läuft über die Frühbesprechung "
@@ -1941,7 +1941,7 @@ msgstr ""
 "through colleagues like Lena Hofmann (EV#1030). Petra Wendel measures the"
 " share of booked trips every month. The goal is more than 95 percent."
 
-#: ../../source/communication-strategy/index.md:907
+#: ../../source/communication-strategy/index.md:906
 msgid ""
 "Stand nach sechs Wochen: 87 Prozent (EV#1034). Vier Fahrer in Teilzeit "
 "buchen noch selten."
@@ -1949,13 +1949,13 @@ msgstr ""
 "Status after six weeks: 87 per cent (EV#1034). Four part-time drivers "
 "still rarely book."
 
-#: ../../source/communication-strategy/index.md:908
-#: ../../source/communication-strategy/index.md:919
+#: ../../source/communication-strategy/index.md:907
+#: ../../source/communication-strategy/index.md:918
 msgid "Risk"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:909
-#: ../../source/communication-strategy/index.md:920
+#: ../../source/communication-strategy/index.md:908
+#: ../../source/communication-strategy/index.md:919
 msgid ""
 "<span class=\"c-st\" title=\"open\" data-k=\"st:open\"><span "
 "class=\"status warn\"><span class=\"proreq-visually-"
@@ -1965,24 +1965,24 @@ msgstr ""
 "class=\"status warn\"><span class=\"proreq-visually-"
 "hidden\">open</span></span></span><span class=\"c-sw\">open</span>"
 
-#: ../../source/communication-strategy/index.md:910
+#: ../../source/communication-strategy/index.md:909
 msgid "2"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:911
+#: ../../source/communication-strategy/index.md:910
 msgid ""
-"<span class=\"tt-r\" hidden data-n=\"1190\" data-t=\"0\" data-kd=\"1|0\" "
+"<span class=\"tt-r\" hidden data-n=\"1190\" data-t=\"0\" data-kd=\"0|0\" "
 "data-st=\"0|0\" data-pr=\"3|1\"></span><span "
 "class=\"c-id\">CO#1190</span>"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:912
+#: ../../source/communication-strategy/index.md:911
 msgid ""
 "[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
 "Schlüsselbrett](../elements/1190.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:916
+#: ../../source/communication-strategy/index.md:915
 msgid ""
 "Viele Fahrerinnen und Fahrer haben vom Ranking „Bleifuß des Monats“ "
 "gehört, bevor die Einigung vom 9. April 2026 bekannt war. Wer der App "
@@ -1994,7 +1994,7 @@ msgstr ""
 "booking at the key board. Then the booking is missing, and the app cannot"
 " find the driver at the time of the offence."
 
-#: ../../source/communication-strategy/index.md:918
+#: ../../source/communication-strategy/index.md:917
 msgid ""
 "Gegenmaßnahme: Die Fragestunde (CS#1182) und das Merkblatt (CS#1183) "
 "kommen vor dem Go-live, und der Betriebsrat spricht, nicht die "
@@ -2006,11 +2006,11 @@ msgstr ""
 "management. The works council's second survey in December 2026 shows "
 "whether that is enough."
 
-#: ../../source/communication-strategy/index.md:921
+#: ../../source/communication-strategy/index.md:920
 msgid "3"
 msgstr ""
 
-#: ../../source/communication-strategy/index.md:925
+#: ../../source/communication-strategy/index.md:924
 msgid ""
 "[Alle offenen Concerns dieses Bereichs (2)](../groups/communication-"
 "strategy/open-concerns.md)"
@@ -2136,4 +2136,27 @@ msgstr ""
 #~ "Target groups, goals, key messages and"
 #~ " measures are elements on the page"
 #~ " of the communication strategy."
+
+#~ msgid "Communication Goals"
+#~ msgstr ""
+
+#~ msgid "Key Messages"
+#~ msgstr ""
+
+#~ msgid "Communication Actions"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"tt-r\" hidden data-n=\"1052\" "
+#~ "data-t=\"1\" data-kd=\"1|0\" data-st=\"0|0\""
+#~ " data-pr=\"2|0\"></span><span "
+#~ "class=\"c-id\">CO#1052</span>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"tt-r\" hidden data-n=\"1190\" "
+#~ "data-t=\"0\" data-kd=\"1|0\" data-st=\"0|0\""
+#~ " data-pr=\"3|1\"></span><span "
+#~ "class=\"c-id\">CO#1190</span>"
+#~ msgstr ""
 

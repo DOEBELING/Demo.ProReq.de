@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-11 06:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -24,18 +24,6 @@ msgstr ""
 msgid "BP#1204 Bußgeldbearbeitung mit der App"
 msgstr ""
 
-#: ../../source/elements/1204.md:8
-msgid "Auslöser"
-msgstr ""
-
-#: ../../source/elements/1204.md:11
-msgid ""
-"Ein Schreiben der Bußgeldstelle zu einem Fahrzeug des Kurierdienstes "
-"kommt an."
-msgstr ""
-"A letter from the fine office about one of the courier service's vehicles"
-" arrives."
-
 #: ../../../../../elements/1000-1999/1204.md:12
 msgid ""
 "So bearbeitet die Fuhrparkleitung einen Strafzettel mit der Fuhrpark-App."
@@ -43,6 +31,14 @@ msgid ""
 msgstr ""
 "This is how fleet management handles a ticket with the Fleet App. It "
 "replaces today's handling of fines (BP#1203)."
+
+#: ../../source/elements/1204.md:12
+msgid ""
+"Ein Schreiben der Bußgeldstelle zu einem Fahrzeug des Kurierdienstes "
+"kommt an."
+msgstr ""
+"A letter from the fine office about one of the courier service's vehicles"
+" arrives."
 
 #: ../../../../../elements/1000-1999/1204.md:14
 msgid "Die Buchhaltung gibt den Brief am Tag des Eingangs an die Fuhrparkleitung."
@@ -77,6 +73,14 @@ msgstr "The fleet manager names the driver to the fine office."
 #: ../../../../../elements/1000-1999/1204.md:20
 msgid "Die Buchhaltung bucht das Verwarnungsgeld oder Bußgeld mit dem Beleg."
 msgstr "Accounting books the warning fine or fine with the receipt."
+
+#: ../../source/elements/1204.md:19
+msgid ""
+"Die Bußgeldstelle kennt den Fahrer zur Tatzeit innerhalb der Frist, und "
+"der Beleg liegt vollständig vor."
+msgstr ""
+"The fine office knows the driver at the time of the offence within the "
+"deadline, and the receipt is complete."
 
 #: ../../../../../elements/1000-1999/1204.md:22
 msgid ""
@@ -124,23 +128,7 @@ msgstr ""
 "public ranking with names; the agreement between the works council and "
 "the management set this (EV#1028)."
 
-#: ../../source/elements/1204.md:14
-msgid "Angaben"
-msgstr ""
-
-#: ../../source/elements/1204.md:22
-msgid "Ergebnis"
-msgstr ""
-
 #: ../../source/elements/1204.md:23
-msgid ""
-"Die Bußgeldstelle kennt den Fahrer zur Tatzeit innerhalb der Frist, und "
-"der Beleg liegt vollständig vor."
-msgstr ""
-"The fine office knows the driver at the time of the offence within the "
-"deadline, and the receipt is complete."
-
-#: ../../source/elements/1204.md:26
 msgid "Verknüpfungen"
 msgstr ""
 
@@ -148,27 +136,36 @@ msgstr ""
 msgid "Verweise"
 msgstr ""
 
-#: ../../source/elements/1204.md:41
+#: ../../source/elements/1204.md:38
 msgid "unterstützt durch"
 msgstr ""
 
-#: ../../source/elements/1204.md:42
+#: ../../source/elements/1204.md:39
 msgid "[Bußgeld verbuchen<sup class=\"proreq-id\">UC#1318</sup>](1318.md)"
 msgstr ""
 
-#: ../../source/elements/1204.md:43
+#: ../../source/elements/1204.md:40
 msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
 msgstr ""
 
-#: ../../source/elements/1204.md:44
+#: ../../source/elements/1204.md:41
 msgid ""
 "[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
 "id\">UC#1325</sup>](1325.md)"
 msgstr ""
 
-#: ../../source/elements/1204.md:45
+#: ../../source/elements/1204.md:42
 msgid ""
 "[Fahrer der Bußgeldstelle benennen<sup class=\"proreq-"
 "id\">UC#1326</sup>](1326.md)"
 msgstr ""
+
+#~ msgid "Auslöser"
+#~ msgstr ""
+
+#~ msgid "Angaben"
+#~ msgstr ""
+
+#~ msgid "Ergebnis"
+#~ msgstr ""
 

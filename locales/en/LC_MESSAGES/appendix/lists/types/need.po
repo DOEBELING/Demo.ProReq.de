@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-11 06:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/appendix/lists/types/need.md:3
-msgid "Needs (10)"
+msgid "Bedarfe (10)"
 msgstr ""
 
 #: ../../source/appendix/lists/types/need.md:5
@@ -29,4 +29,7 @@ msgid ""
 "Alle Elemente dieses Typs in der Reihenfolge der Kapitel; ein Kapitel "
 "enthält die seiner Unterkapitel."
 msgstr ""
+
+#~ msgid "Needs (10)"
+#~ msgstr ""
 
