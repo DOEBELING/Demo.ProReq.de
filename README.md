@@ -29,7 +29,7 @@ September 2026. The content is written in German; the English book comes from th
 
 ## Layout
 
-A ProReq project made from `templates/new-project`: `project-settings.md`, `people-and-roles.md`, `schemas.json`,
+A ProReq project made from `templates/new-project`: `project-settings.md`, `people-and-roles.md`,
 `elements/` (one element per file), `context/` (context pages), `explorations/`, `locales/en/` (translation) and the
 workflow file `.github/workflows/proreq.yml` of the template.
 
@@ -40,3 +40,8 @@ repository but is disabled until ProReq is public.
 
 `test-results.json` stands in for the results that the test pipeline of the customer would deliver (invented as well):
 25 test cases passed, 2 failed, 5 not run. The test report of the book reads it.
+
+**Only the default.** The demo shows ProReq exactly as a new project gets it: no root chapter page, no own areas or
+chapters, no own schema. Every context page fills a place of the standard navigation and is named after it.
+`.github/scripts/default_only.py` checks this before every build and stops the build if anything deviates; the AI rule
+CX#1883 tells the AI workflow the same.
