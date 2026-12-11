@@ -9,6 +9,7 @@ dort NUR den Default erleben"). This script fails the build when the project has
   e.g. `scope.md` or `business-rules.md`; the keys come from the installed ProReq, so the rule follows it;
 - `context/architecture/` holds only arc42 pages `NN-name.md` (chapters 01 to 12), no chapter page;
 - `context/communication-strategy/` holds only pages of the situation analysis, no chapter page;
+- besides the pages only images (SVG, PNG, JPEG, GIF, WebP) that a page shows, e.g. the logo;
 - no other folder in `context/`, no `contents`, `part` or `group` in a front matter;
 - no own schema (`schemas.json`): the default schema of ProReq applies;
 - `book/` holds only `conf.py` with the project name and the default extensions.
@@ -28,6 +29,7 @@ import yaml
 from proreq.schema.standard_navigation import AREAS
 
 EXTENSIONS = ["myst_parser", "sphinx_needs", "proreq.sphinx"]
+IMAGES = (".svg", ".png", ".jpg", ".jpeg", ".gif", ".webp")
 ARC42 = re.compile(r"^(0[1-9]|1[0-2])-[a-z0-9-]+\.md$")
 
 
@@ -54,8 +56,10 @@ def problems(root: Path) -> list[str]:
                 found.append(f"{relative}/: no own folder; only architecture/ and communication-strategy/")
             continue
         parent = path.parent.relative_to(context).as_posix()
+        if path.suffix.lower() in IMAGES:
+            continue
         if path.suffix != ".md":
-            found.append(f"{relative}: only Markdown pages")
+            found.append(f"{relative}: only Markdown pages and the images they show")
         elif parent == "." and path.stem in ("README", "index"):
             found.append(f"{relative}: no root chapter page; the standard navigation is the top level")
         elif parent == "." and path.stem not in keys:
