@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-11 06:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -24,14 +24,6 @@ msgstr ""
 msgid "BP#1202 Fahrzeugvergabe mit der App"
 msgstr ""
 
-#: ../../source/elements/1202.md:8
-msgid "Auslöser"
-msgstr ""
-
-#: ../../source/elements/1202.md:11
-msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."
-msgstr "A driver needs a vehicle for the next route."
-
 #: ../../../../../elements/1000-1999/1202.md:12
 msgid ""
 "So läuft die Vergabe mit der Fuhrpark-App. Sie ersetzt die "
@@ -39,6 +31,10 @@ msgid ""
 msgstr ""
 "This is how vehicles are assigned with the Fleet App. It replaces today's"
 " vehicle assignment (BP#1201)."
+
+#: ../../source/elements/1202.md:12
+msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."
+msgstr "A driver needs a vehicle for the next route."
 
 #: ../../../../../elements/1000-1999/1202.md:14
 msgid "Die Fahrerin sucht in der Fuhrpark-App ein freies Fahrzeug."
@@ -67,6 +63,14 @@ msgstr "The driver returns the vehicle in the Fleet App."
 #: ../../../../../elements/1000-1999/1202.md:20
 msgid "Die Fahrerin hängt den Schlüssel an den Haken des Fahrzeugs."
 msgstr "The driver hangs the key on the vehicle's hook."
+
+#: ../../source/elements/1202.md:19
+msgid ""
+"Die Fahrerin fährt mit einem gebuchten Fahrzeug los, und die Buchung "
+"zeigt jederzeit, wer es hat."
+msgstr ""
+"The driver leaves with a booked vehicle, and the booking shows at any "
+"time who has it."
 
 #: ../../../../../elements/1000-1999/1202.md:22
 msgid ""
@@ -122,23 +126,7 @@ msgstr ""
 "The old key board with notes stays for three months after the start as a "
 "fallback (see Change and transition)."
 
-#: ../../source/elements/1202.md:14
-msgid "Angaben"
-msgstr ""
-
-#: ../../source/elements/1202.md:22
-msgid "Ergebnis"
-msgstr ""
-
 #: ../../source/elements/1202.md:23
-msgid ""
-"Die Fahrerin fährt mit einem gebuchten Fahrzeug los, und die Buchung "
-"zeigt jederzeit, wer es hat."
-msgstr ""
-"The driver leaves with a booked vehicle, and the booking shows at any "
-"time who has it."
-
-#: ../../source/elements/1202.md:26
 msgid "Verknüpfungen"
 msgstr ""
 
@@ -146,35 +134,44 @@ msgstr ""
 msgid "Verweise"
 msgstr ""
 
-#: ../../source/elements/1202.md:41
+#: ../../source/elements/1202.md:38
 msgid "Ursprung von"
 msgstr ""
 
-#: ../../source/elements/1202.md:42
+#: ../../source/elements/1202.md:39
 msgid ""
 "[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen<sup class"
 "=\"proreq-id\">CS#1213</sup>](1213.md)"
 msgstr ""
 
-#: ../../source/elements/1202.md:43
+#: ../../source/elements/1202.md:40
 msgid "unterstützt durch"
 msgstr ""
 
-#: ../../source/elements/1202.md:44
+#: ../../source/elements/1202.md:41
 msgid "[Fahrzeug buchen<sup class=\"proreq-id\">UC#1320</sup>](1320.md)"
 msgstr ""
 
-#: ../../source/elements/1202.md:45
+#: ../../source/elements/1202.md:42
 msgid "[Fahrzeug reservieren<sup class=\"proreq-id\">UC#1321</sup>](1321.md)"
 msgstr ""
 
-#: ../../source/elements/1202.md:46
+#: ../../source/elements/1202.md:43
 msgid ""
 "[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
 "id\">UC#1322</sup>](1322.md)"
 msgstr ""
 
-#: ../../source/elements/1202.md:47
+#: ../../source/elements/1202.md:44
 msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">UC#1323</sup>](1323.md)"
 msgstr ""
+
+#~ msgid "Auslöser"
+#~ msgstr ""
+
+#~ msgid "Angaben"
+#~ msgstr ""
+
+#~ msgid "Ergebnis"
+#~ msgstr ""
 

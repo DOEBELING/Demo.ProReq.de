@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 23:16+0000\n"
+"POT-Creation-Date: 2026-12-11 06:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -48,14 +48,46 @@ msgstr ""
 "agreement on the Fleet App applies. Management may change the rule."
 
 #: ../../source/elements/1234.md:16
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1234.md:24
+msgid "Regelart"
+msgstr ""
+
+#: ../../source/elements/1234.md:25
+msgid "Behavioral"
+msgstr "Behavioral"
+
+#: ../../source/elements/1234.md:26
+msgid "Prozessschritte"
+msgstr ""
+
+#: ../../source/elements/1234.md:27
+msgid "[BP#1204 Bußgeldbearbeitung mit der App](1204.md): 7"
+msgstr ""
+
+#: ../../source/elements/1234.md:30
 msgid "Verknüpfungen"
 msgstr ""
 
-#: ../../source/elements/1234.md:26
+#: ../../source/elements/1234.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1234.md:45
+msgid "regelt"
+msgstr ""
+
+#: ../../source/elements/1234.md:46
+msgid "[Verstoß<sup class=\"proreq-id\">CX#1253</sup>](1253.md)"
+msgstr ""
+
+#: ../../source/elements/1234.md:54
 msgid "Concerns"
 msgstr ""
 
-#: ../../source/elements/1234.md:34
+#: ../../source/elements/1234.md:62
 #, python-brace-format
 msgid ""
 "<span class=\"tt-c\" hidden "
@@ -76,14 +108,14 @@ msgid ""
 " data-n=\"30\"></span>Nr."
 msgstr ""
 
-#: ../../source/elements/1234.md:35
+#: ../../source/elements/1234.md:63
 #, python-brace-format
 msgid ""
 "<span class=\"tt-c\" hidden "
 "data-c=\"{&quot;k&quot;:&quot;t&quot;,&quot;s&quot;:1,&quot;q&quot;:1}\"></span>Titel"
 msgstr ""
 
-#: ../../source/elements/1234.md:36
+#: ../../source/elements/1234.md:64
 #, python-brace-format
 msgid ""
 "<span class=\"tt-c\" hidden "
@@ -92,36 +124,36 @@ msgid ""
 "sortieren&quot;}\"></span>Art"
 msgstr ""
 
-#: ../../source/elements/1234.md:37
+#: ../../source/elements/1234.md:65
 #, python-brace-format
 msgid ""
 "<span class=\"tt-c\" hidden "
 "data-c=\"{&quot;k&quot;:&quot;st&quot;,&quot;s&quot;:1,&quot;o&quot;:[[&quot;resolved&quot;,0]]}\"></span>Status"
 msgstr ""
 
-#: ../../source/elements/1234.md:38
+#: ../../source/elements/1234.md:66
 #, python-brace-format
 msgid ""
 "<span class=\"tt-c\" hidden "
 "data-c=\"{&quot;k&quot;:&quot;pr&quot;,&quot;s&quot;:1,&quot;d&quot;:1,&quot;o&quot;:[[&quot;2&quot;,1]]}\"></span>Priorität"
 msgstr ""
 
-#: ../../source/elements/1234.md:39
+#: ../../source/elements/1234.md:67
 msgid ""
-"<span class=\"tt-r\" hidden data-n=\"1292\" data-t=\"0\" data-kd=\"0|0\" "
+"<span class=\"tt-r\" hidden data-n=\"1292\" data-t=\"0\" data-kd=\"1|0\" "
 "data-st=\"3|0\" data-pr=\"2|0\" data-h=\"1\"></span><span "
 "class=\"c-id\">CO#1292</span>"
 msgstr ""
 
-#: ../../source/elements/1234.md:40
+#: ../../source/elements/1234.md:68
 msgid "[Wer zahlt das Bußgeld einer Privatfahrt?](1292.md)"
 msgstr ""
 
-#: ../../source/elements/1234.md:42
+#: ../../source/elements/1234.md:70
 msgid "<span class=\"tt-dm\"></span>"
 msgstr ""
 
-#: ../../source/elements/1234.md:44
+#: ../../source/elements/1234.md:72
 msgid ""
 "Im Workshop zur User Journey fragte Lena Hofmann, wer bei einer "
 "Privatfahrt das Bußgeld zahlt. Bisher gab es dazu keine schriftliche "
@@ -130,7 +162,7 @@ msgstr ""
 "In the user journey workshop, Lena Hofmann asked who pays the fine on a "
 "private trip. Until then there was no written rule for this."
 
-#: ../../source/elements/1234.md:46
+#: ../../source/elements/1234.md:74
 msgid ""
 "**Entscheidung:** Heiko Bleifuß und Uwe Kessler haben am 9. April 2026 "
 "festgelegt: Das Bußgeld einer Privatfahrt zahlt die Fahrerin oder der "
@@ -140,11 +172,11 @@ msgstr ""
 " driver pays the fine for a private trip themselves (RQ#1234). For "
 "business trips, the works agreement applies."
 
-#: ../../source/elements/1234.md:47
+#: ../../source/elements/1234.md:75
 msgid "Open Point"
 msgstr ""
 
-#: ../../source/elements/1234.md:48
+#: ../../source/elements/1234.md:76
 msgid ""
 "<span class=\"c-st\" title=\"resolved\" data-k=\"st:resolved\"><span "
 "class=\"status ok\"><span class=\"proreq-visually-"
@@ -156,7 +188,14 @@ msgstr ""
 "hidden\">resolved</span></span></span><span "
 "class=\"c-sw\">resolved</span>"
 
-#: ../../source/elements/1234.md:49
+#: ../../source/elements/1234.md:77
 msgid "2"
 msgstr ""
+
+#~ msgid ""
+#~ "<span class=\"tt-r\" hidden data-n=\"1292\" "
+#~ "data-t=\"0\" data-kd=\"0|0\" data-st=\"3|0\""
+#~ " data-pr=\"2|0\" data-h=\"1\"></span><span "
+#~ "class=\"c-id\">CO#1292</span>"
+#~ msgstr ""
 

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-11 06:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -24,14 +24,6 @@ msgstr ""
 msgid "BP#1201 Fahrzeugvergabe heute"
 msgstr ""
 
-#: ../../source/elements/1201.md:8
-msgid "Auslöser"
-msgstr ""
-
-#: ../../source/elements/1201.md:11
-msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."
-msgstr "A driver needs a vehicle for the next route."
-
 #: ../../../../../elements/1000-1999/1201.md:12
 msgid ""
 "So läuft die Vergabe vor der Fuhrpark-App. Die Fuhrpark-App ändert diesen"
@@ -39,6 +31,10 @@ msgid ""
 msgstr ""
 "This is how vehicles are assigned before the Fleet App. The Fleet App "
 "changes this flow in the vehicle assignment with the app (BP#1202)."
+
+#: ../../source/elements/1201.md:12
+msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."
+msgstr "A driver needs a vehicle for the next route."
 
 #: ../../../../../elements/1000-1999/1201.md:14
 msgid "Die Fahrerin ruft die Disposition an und fragt nach einem freien Fahrzeug."
@@ -79,6 +75,14 @@ msgstr "The driver hangs the key back on the key board."
 #: ../../../../../elements/1000-1999/1201.md:22
 msgid "Der Disponent trägt die Rückgabe in die Excel-Liste ein."
 msgstr "The dispatcher enters the return in the Excel list."
+
+#: ../../source/elements/1201.md:19
+msgid ""
+"Die Fahrerin fährt mit einem Fahrzeug los, und die Excel-Liste nennt sie "
+"meistens als Nutzerin."
+msgstr ""
+"The driver drives off with a vehicle, and the Excel list mostly names her"
+" as the user."
 
 #: ../../../../../elements/1000-1999/1201.md:24
 msgid "**Schwachstellen**"
@@ -137,23 +141,7 @@ msgstr ""
 "others search (CS#1211), and the booking data shows the real need for "
 "vehicles (CS#1213)."
 
-#: ../../source/elements/1201.md:14
-msgid "Angaben"
-msgstr ""
-
-#: ../../source/elements/1201.md:22
-msgid "Ergebnis"
-msgstr ""
-
 #: ../../source/elements/1201.md:23
-msgid ""
-"Die Fahrerin fährt mit einem Fahrzeug los, und die Excel-Liste nennt sie "
-"meistens als Nutzerin."
-msgstr ""
-"The driver drives off with a vehicle, and the Excel list mostly names her"
-" as the user."
-
-#: ../../source/elements/1201.md:26
 msgid "Verknüpfungen"
 msgstr ""
 
@@ -161,15 +149,24 @@ msgstr ""
 msgid "Verweise"
 msgstr ""
 
-#: ../../source/elements/1201.md:41
+#: ../../source/elements/1201.md:38
 msgid "Ursprung von"
 msgstr ""
 
-#: ../../source/elements/1201.md:42
+#: ../../source/elements/1201.md:39
 msgid ""
 "[Fahrzeuge stehen, während andere suchen<sup class=\"proreq-"
 "id\">CS#1211</sup>](1211.md)"
 msgstr ""
 "[Vehicles stand idle while others search<sup class=\"proreq-"
 "id\">CS#1211</sup>](1211.md)"
+
+#~ msgid "Auslöser"
+#~ msgstr ""
+
+#~ msgid "Angaben"
+#~ msgstr ""
+
+#~ msgid "Ergebnis"
+#~ msgstr ""
 

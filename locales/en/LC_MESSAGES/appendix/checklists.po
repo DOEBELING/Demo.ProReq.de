@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-11 06:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -1805,7 +1805,7 @@ msgstr ""
 "migration (D147)."
 
 #: ../../source/appendix/checklists.md:368
-msgid "Need"
+msgid "Bedarf"
 msgstr ""
 
 #: ../../source/appendix/checklists.md:370
@@ -1875,7 +1875,7 @@ msgstr ""
 "migration (D147)."
 
 #: ../../source/appendix/checklists.md:381
-msgid "Motive"
+msgid "Motiv"
 msgstr ""
 
 #: ../../source/appendix/checklists.md:383
@@ -1936,7 +1936,7 @@ msgstr ""
 "migration (D147)."
 
 #: ../../source/appendix/checklists.md:393
-msgid "Target Group"
+msgid "Zielgruppe"
 msgstr ""
 
 #: ../../source/appendix/checklists.md:395
@@ -2018,7 +2018,7 @@ msgstr ""
 "migration (D147)."
 
 #: ../../source/appendix/checklists.md:408
-msgid "Sales Positioning"
+msgid "Verkaufspositionierung"
 msgstr ""
 
 #: ../../source/appendix/checklists.md:410
@@ -2084,7 +2084,7 @@ msgstr ""
 "migration (D147)."
 
 #: ../../source/appendix/checklists.md:420
-msgid "Communication Goal"
+msgid "Kommunikationsziel"
 msgstr ""
 
 #: ../../source/appendix/checklists.md:422
@@ -2154,7 +2154,7 @@ msgstr ""
 "migration (D147)."
 
 #: ../../source/appendix/checklists.md:434
-msgid "Key Message"
+msgid "Kernbotschaft"
 msgstr ""
 
 #: ../../source/appendix/checklists.md:436
@@ -2223,7 +2223,7 @@ msgstr ""
 "migration (D147)."
 
 #: ../../source/appendix/checklists.md:447
-msgid "Communication Action"
+msgid "Kommunikationsmaßnahme"
 msgstr ""
 
 #: ../../source/appendix/checklists.md:449
@@ -2822,4 +2822,25 @@ msgstr ""
 "to where the content was known or decided (a ticket, comment, transcript "
 "or archive place; a file at a commit), never to a working document of a "
 "migration (D147)."
+
+#~ msgid "Need"
+#~ msgstr ""
+
+#~ msgid "Motive"
+#~ msgstr ""
+
+#~ msgid "Target Group"
+#~ msgstr ""
+
+#~ msgid "Sales Positioning"
+#~ msgstr ""
+
+#~ msgid "Communication Goal"
+#~ msgstr ""
+
+#~ msgid "Key Message"
+#~ msgstr ""
+
+#~ msgid "Communication Action"
+#~ msgstr ""
 

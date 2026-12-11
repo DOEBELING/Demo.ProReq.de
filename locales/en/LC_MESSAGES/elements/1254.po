@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-11 06:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -62,5 +62,19 @@ msgstr "received, answered, deadline missed"
 
 #: ../../source/elements/1254.md:23
 msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1254.md
+msgid "Verweise"
+msgstr ""
+
+#: ../../source/elements/1254.md:38
+msgid "geregelt durch"
+msgstr ""
+
+#: ../../source/elements/1254.md:39
+msgid ""
+"[Den Fahrer innerhalb von 5 Arbeitstagen benennen<sup class=\"proreq-"
+"id\">RQ#1236</sup>](1236.md)"
 msgstr ""
 
