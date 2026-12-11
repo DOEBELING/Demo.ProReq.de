@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 23:16+0000\n"
+"POT-Creation-Date: 2026-12-11 00:02+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -25,14 +25,10 @@ msgid "Architektur"
 msgstr ""
 
 #: ../../source/architecture/index.md:47
-msgid "Context Pages"
-msgstr ""
-
-#: ../../source/architecture/index.md:55
 msgid "Offene Concerns"
 msgstr ""
 
-#: ../../source/architecture/index.md:59
+#: ../../source/architecture/index.md:51
 msgid "Kein offener Concern nennt ein Element dieses Bereichs."
 msgstr ""
 
@@ -64,4 +60,7 @@ msgstr ""
 #~ "Building blocks, rules and decisions are"
 #~ " elements with their own page; the"
 #~ " texts here link to them."
+
+#~ msgid "Context Pages"
+#~ msgstr ""
 

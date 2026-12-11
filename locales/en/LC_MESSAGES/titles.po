@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-10 23:16+0000\n"
+"POT-Creation-Date: 2026-12-11 00:03+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -1084,6 +1084,10 @@ msgstr "Only Android or also iOS in version v1?"
 #: elements/1000-1999/1665.md
 msgid "Nur die Pipeline signiert"
 msgstr "Only the pipeline signs"
+
+#: elements/1000-1999/1883.md
+msgid "Nur die Standardstruktur von ProReq"
+msgstr "Only the standard structure of ProReq"
 
 #: elements/1000-1999/1467.md
 msgid "Nur die eigenen Verstöße sehen"
