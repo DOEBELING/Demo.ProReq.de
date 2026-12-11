@@ -24,6 +24,14 @@ msgstr ""
 msgid "Mission und Vision"
 msgstr "Mission and vision"
 
+#: ../../source/context/vision.md:8
+msgid ""
+"Diese Seite sagt in zwei Absätzen, wofür die Fuhrpark-App da ist und wie "
+"der Alltag im Fuhrpark aussieht, wenn sie wirkt."
+msgstr ""
+"This page says in two paragraphs what the Fleet App is for and what daily "
+"work in the fleet looks like when it works."
+
 #: ../../source/context/vision.md:10
 msgid "Mission"
 msgstr "Mission"
