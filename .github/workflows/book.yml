@@ -6,8 +6,7 @@
 #
 # Which ProReq: on a release of ProReq (repository_dispatch `proreq-release` from ProReq's release.yml, D231,
 # D256; the demo has the topic `proreq`) exactly the released tag of `client_payload.tag`. Otherwise PROREQ_REF.
-# PROREQ_REF is `main` for now, because the line v0 (3e7f6f2) does not know book_delivery.method and noindex
-# (D253 to D255) yet; set it back to `v0` as soon as the line v0 knows these settings. A daily run is the safety
+# PROREQ_REF is the line `v0`, like every project (D231). A daily run is the safety
 # net, so that the demo is at most one day behind ProReq even without a dispatch.
 name: Book
 
@@ -21,7 +20,7 @@ on:
     - cron: "17 3 * * *"
 
 env:
-  PROREQ_REF: main
+  PROREQ_REF: v0
 
 permissions:
   contents: read
