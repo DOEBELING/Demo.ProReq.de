@@ -283,11 +283,11 @@ msgstr ""
 #: ../../source/elements/1327.md:116
 msgid ""
 "**Entscheidung:** Geschäftsführung und Betriebsrat haben die "
-"Betriebsvereinbarung im Juli 2026 unterschrieben (MS#1012). Das Risiko "
+"Betriebsvereinbarung im Juli 2026 unterschrieben (EV#1012). Das Risiko "
 "besteht nicht mehr."
 msgstr ""
 "**Decision:** The management and the works council signed the works "
-"agreement in July 2026 (MS#1012). The risk no longer exists."
+"agreement in July 2026 (EV#1012). The risk no longer exists."
 
 #: ../../source/elements/1327.md:117 ../../source/elements/1327.md:150
 msgid "Risk"
@@ -461,10 +461,10 @@ msgstr ""
 #: ../../source/elements/1327.md:162
 msgid ""
 "\\- **A (empfohlen):** nein. v2 wertet die Strafzettel aus, E1 läuft "
-"daneben. Die Entscheidung über die Boxen fällt 2027 (MS#1019)."
+"daneben. Die Entscheidung über die Boxen fällt 2027 (EV#1019)."
 msgstr ""
 "\\- **A (recommended):** no. v2 evaluates the tickets, E1 runs alongside."
-" The decision on the boxes is made in 2027 (MS#1019)."
+" The decision on the boxes is made in 2027 (EV#1019)."
 
 #: ../../source/elements/1327.md:163
 msgid "**B:** ja. v2 kommt erst mit den Boxen, frühestens im Herbst 2027."
