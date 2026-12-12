@@ -113,10 +113,10 @@ msgstr ""
 #: ../../source/elements/1180.md:54
 msgid ""
 "[Bleifuß-Orange nur als Akzent<sup class=\"proreq-"
-"id\">CS#1790</sup>](1790.md)"
+"id\">RQ#1790</sup>](1790.md)"
 msgstr ""
 
 #: ../../source/elements/1180.md:55
-msgid "[Das Logo steht nie schräg<sup class=\"proreq-id\">CS#1791</sup>](1791.md)"
+msgid "[Das Logo steht nie schräg<sup class=\"proreq-id\">RQ#1791</sup>](1791.md)"
 msgstr ""
 

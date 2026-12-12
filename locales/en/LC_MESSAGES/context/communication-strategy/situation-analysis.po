@@ -243,10 +243,10 @@ msgstr ""
 #: ../../source/context/communication-strategy/situation-analysis.md:58
 msgid ""
 "Das Corporate Design des Kurierdienstes setzt Orange nur als Akzent ein "
-"(CS#1790). Das Logo steht nie schräg (CS#1791)."
+"(RQ#1790). Das Logo steht nie schräg (RQ#1791)."
 msgstr ""
 "The courier service's corporate design uses orange only as an accent "
-"(CS#1790). The logo is never tilted (CS#1791)."
+"(RQ#1790). The logo is never tilted (RQ#1791)."
 
 #: ../../source/context/communication-strategy/situation-analysis.md:59
 msgid ""

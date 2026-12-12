@@ -146,11 +146,11 @@ msgstr ""
 
 #: ../../source/context/basic-elements.md:30
 msgid ""
-"Schutzzone und Mindestgröße regelt eine Markenregel (CS#1792). Das Logo "
-"steht immer waagerecht (CS#1791)."
+"Schutzzone und Mindestgröße regelt eine Markenregel (RQ#1792). Das Logo "
+"steht immer waagerecht (RQ#1791)."
 msgstr ""
-"A brand rule sets the clear zone and the minimum size (CS#1792). The logo"
-" always stands horizontally (CS#1791)."
+"A brand rule sets the clear zone and the minimum size (RQ#1792). The logo"
+" always stands horizontally (RQ#1791)."
 
 #: ../../source/context/basic-elements.md:32
 msgid ""
@@ -395,11 +395,11 @@ msgstr "10 100 95 5"
 
 #: ../../source/context/basic-elements.md:55
 msgid ""
-"Bleifuß-Orange ist nur Akzent (CS#1790). Rot und Grün tragen nie allein "
+"Bleifuß-Orange ist nur Akzent (RQ#1790). Rot und Grün tragen nie allein "
 "eine Bedeutung; ein Icon oder ein Wort steht immer dabei, damit Menschen "
 "mit Rot-Grün-Schwäche sie unterscheiden."
 msgstr ""
-"Bleifuß orange is only an accent (CS#1790). Red and green never carry a "
+"Bleifuß orange is only an accent (RQ#1790). Red and green never carry a "
 "meaning alone; an icon or a word is always there too, so that people with"
 " red-green colour blindness can tell them apart."
 
@@ -551,11 +551,11 @@ msgstr "Typeface"
 
 #: ../../source/context/basic-elements.md:81
 msgid ""
-"Die Hausschrift ist „Bleifuß Grotesk“ (CS#1797). Die Grafiken in diesem "
+"Die Hausschrift ist „Bleifuß Grotesk“ (RQ#1797). Die Grafiken in diesem "
 "Buch nutzen an ihrer Stelle die frei lizenzierte Schrift Inter (SIL Open "
 "Font License) und als Ersatz die Systemschrift."
 msgstr ""
-"The house font is “Bleifuß Grotesk” (CS#1797). The graphics in this book "
+"The house font is “Bleifuß Grotesk” (RQ#1797). The graphics in this book "
 "use the freely licensed font Inter (SIL Open Font License) in its place, "
 "with the system font as fallback."
 
@@ -659,8 +659,8 @@ msgid "**Illustrationen:** flache Flächen in den Hausfarben, ohne Verlauf."
 msgstr "**Illustrations:** flat areas in the house colours, without gradients."
 
 #: ../../source/context/basic-elements.md:101
-msgid "**Icons:** Linien-Icons nach eigener Markenregel (CS#1795)."
-msgstr "**Icons:** line icons following a brand rule of our own (CS#1795)."
+msgid "**Icons:** Linien-Icons nach eigener Markenregel (RQ#1795)."
+msgstr "**Icons:** line icons following a brand rule of our own (RQ#1795)."
 
 #: ../../source/context/basic-elements.md:103
 msgid ""
@@ -670,6 +670,6 @@ msgstr ""
 "The rights to the photos belong to the courier service; they apply to all"
 " of its own media without a time limit."
 
-#~ msgid "Die Hausschrift ist „Bleifuß Grotesk“ (CS#1797)."
-#~ msgstr "The house font is “Bleifuß Grotesk” (CS#1797)."
+#~ msgid "Die Hausschrift ist „Bleifuß Grotesk“ (RQ#1797)."
+#~ msgstr "The house font is “Bleifuß Grotesk” (RQ#1797)."
 

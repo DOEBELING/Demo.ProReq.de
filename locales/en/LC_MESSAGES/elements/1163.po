@@ -21,8 +21,8 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1163.md:3
-msgid "CS#1163 Die Fristenwahrer sind sicher, dass die App jede Frist hält"
-msgstr "CS#1163 The deadline keepers are sure that the app meets every deadline"
+msgid "GO#1163 Die Fristenwahrer sind sicher, dass die App jede Frist hält"
+msgstr "GO#1163 The deadline keepers are sure that the app meets every deadline"
 
 #: ../../../../../elements/1000-1999/1163.md:17
 msgid ""

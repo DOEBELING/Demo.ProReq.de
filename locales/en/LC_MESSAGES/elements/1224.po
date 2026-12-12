@@ -48,3 +48,18 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+#: ../../source/elements/1224.md:1
+msgid "Auslastung der Fahrzeuge zwischen 6:00 und 18:00 Uhr im Mittel"
+msgstr "Average use of the vehicles between 6:00 and 18:00"
+
+#: ../../source/elements/1224.md:1
+msgid "unbekannt"
+msgstr "unknown"
+
+#: ../../source/elements/1224.md:1
+msgid "mindestens 75 %"
+msgstr "at least 75 %"
+
+#: ../../source/elements/1224.md:1
+msgid "Die Entscheidung über die Leasingverträge fällt bis 30.09.2027, nach sechs Monaten Buchungsdaten."
+msgstr "The decision on the leasing contracts is made by 30.09.2027, after six months of booking data."

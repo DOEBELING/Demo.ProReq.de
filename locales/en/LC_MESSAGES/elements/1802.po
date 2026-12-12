@@ -21,8 +21,8 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1802.md:3
-msgid "CS#1802 Datum, Uhrzeit und Beträge schreiben"
-msgstr "CS#1802 Writing date, time and amounts"
+msgid "RQ#1802 Datum, Uhrzeit und Beträge schreiben"
+msgstr "RQ#1802 Writing date, time and amounts"
 
 #: ../../source/elements/1802.md:8
 msgid ""

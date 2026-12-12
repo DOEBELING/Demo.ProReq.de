@@ -50,8 +50,8 @@ msgid "Fuhrpark-App, Push-Nachrichten, Aushänge im Depot"
 msgstr "Fleet App, push messages, notices in the depot"
 
 #: ../../source/context/language-and-tone.md:15
-msgid "„du“ (CS#1793)"
-msgstr "informal “you” (“du”, CS#1793)"
+msgid "„du“ (RQ#1793)"
+msgstr "informal “you” (“du”, RQ#1793)"
 
 #: ../../source/context/language-and-tone.md:15
 msgid "Briefe und Mails an Kundinnen und Kunden"
@@ -135,11 +135,11 @@ msgstr "A play on words next to your own violations"
 
 #: ../../source/context/language-and-tone.md:30
 msgid ""
-"Der Humor gilt der Marke, nie einer Person (CS#1796). Ein Verstoß heißt "
-"„Verstoß“ (CS#1794)."
+"Der Humor gilt der Marke, nie einer Person (RQ#1796). Ein Verstoß heißt "
+"„Verstoß“ (RQ#1794)."
 msgstr ""
-"The humour is aimed at the brand, never at a person (CS#1796). A "
-"violation is called a “violation” (CS#1794)."
+"The humour is aimed at the brand, never at a person (RQ#1796). A "
+"violation is called a “violation” (RQ#1794)."
 
 #: ../../source/context/language-and-tone.md:32
 msgid "Geschlechtergerechte Sprache"
@@ -148,12 +148,12 @@ msgstr "Gender-fair language"
 #: ../../source/context/language-and-tone.md:34
 msgid ""
 "Die Marke schreibt Paarformen oder neutrale Formen, nie ein "
-"Gendersternchen (CS#1800). In der App ist die direkte Anrede oft der "
+"Gendersternchen (RQ#1800). In der App ist die direkte Anrede oft der "
 "kürzeste Weg: „Dein Fahrzeug“ statt „Fahrzeug der Fahrerin oder des "
 "Fahrers“."
 msgstr ""
 "The brand writes pair forms or neutral forms, never a gender star "
-"(CS#1800). In the app, addressing the reader directly is often the "
+"(RQ#1800). In the app, addressing the reader directly is often the "
 "shortest way: “Your vehicle” instead of “the driver's vehicle”."
 
 #: ../../source/context/language-and-tone.md:36
@@ -163,12 +163,12 @@ msgstr "Spellings"
 #: ../../source/context/language-and-tone.md:38
 msgid ""
 "Datum, Uhrzeit, Beträge und Telefonnummern schreibt die Marke einheitlich"
-" (CS#1802). Den Namen schreibt sie nach der Markenregel zum Namen "
-"(CS#1798)."
+" (RQ#1802). Den Namen schreibt sie nach der Markenregel zum Namen "
+"(RQ#1798)."
 msgstr ""
 "The brand writes date, time, amounts and phone numbers in one consistent "
-"way (CS#1802). It writes the name according to the brand rule for the "
-"name (CS#1798)."
+"way (RQ#1802). It writes the name according to the brand rule for the "
+"name (RQ#1798)."
 
 #: ../../source/context/language-and-tone.md:40
 msgid "Sprachen"

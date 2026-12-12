@@ -47,3 +47,14 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+#: ../../source/elements/1220.md:1
+msgid "Anteil der Anhörungsbögen, die nach höchstens 5 Arbeitstagen beantwortet sind"
+msgstr "Share of hearing forms answered within 5 working days at most"
+
+#: ../../source/elements/1220.md:1
+msgid "etwa 40 % (2025)"
+msgstr "about 40 % (2025)"
+
+#: ../../source/elements/1220.md:1
+msgid "95 %"
+msgstr "95 %"

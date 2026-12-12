@@ -25,7 +25,7 @@ Die App kommt über die Verteilung der beiden App-Stores für Firmen auf die Ger
 | Umgebung | Zweck | Nachbarsysteme | Daten |
 |---|---|---|---|
 | Entwicklung | Arbeit am eigenen Rechner | Mocks (ARC8#1668) | erfundene Daten (ARC8#1667) |
-| Test | automatische Tests nach jedem Merge | Mocks | erfundene Daten; echte Bescheide nur nach der Arbeitsvereinbarung zu Fahrerdaten (WA#1047) |
+| Test | automatische Tests nach jedem Merge | Mocks | erfundene Daten; echte Bescheide nur nach der Arbeitsvereinbarung zu Fahrerdaten (RQ#1047) |
 | Abnahme | Abnahme durch die Fuhrparkleitung, Lasttests | echter Texterkennungsdienst, Testmandant des Firmenkontos | erfundene Daten |
 | Produktion | Betrieb | alle echten Dienste | echte Daten |
 

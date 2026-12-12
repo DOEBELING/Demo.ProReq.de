@@ -61,11 +61,11 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1881.md:20
 msgid ""
 "**Entscheidung:** Option A, bestätigt von der Fuhrparkleitung am 16. "
-"April 2026. Die Markenregel zum Orange hält es fest (CS#1790); die Seite "
+"April 2026. Die Markenregel zum Orange hält es fest (RQ#1790); die Seite "
 "„Logo, Farben und Schrift“ zeigt die geprüften Paare."
 msgstr ""
 "**Decision:** Option A, confirmed by fleet management on 16 April 2026. "
-"The brand rule for the orange records it (CS#1790); the page “Logo, "
+"The brand rule for the orange records it (RQ#1790); the page “Logo, "
 "colours and font” shows the checked pairs."
 
 #: ../../source/elements/1881.md:10
@@ -95,6 +95,6 @@ msgstr ""
 #: ../../source/elements/1881.md:38
 msgid ""
 "[Bleifuß-Orange nur als Akzent<sup class=\"proreq-"
-"id\">CS#1790</sup>](1790.md)"
+"id\">RQ#1790</sup>](1790.md)"
 msgstr ""
 

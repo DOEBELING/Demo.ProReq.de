@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1794.md:3
-msgid "CS#1794 Verstoß statt Vergehen"
+msgid "RQ#1794 Verstoß statt Vergehen"
 msgstr ""
 
 #: ../../source/elements/1794.md:8

@@ -87,10 +87,10 @@ msgstr ""
 #: ../../source/elements/1172.md:45
 msgid ""
 "[Die Fristenwahrer sind sicher, dass die App jede Frist hält<sup class"
-"=\"proreq-id\">CS#1163</sup>](1163.md)"
+"=\"proreq-id\">GO#1163</sup>](1163.md)"
 msgstr ""
 "[The Deadline Keepers are sure that the app meets every deadline<sup "
-"class=\"proreq-id\">CS#1163</sup>](1163.md)"
+"class=\"proreq-id\">GO#1163</sup>](1163.md)"
 
 #: ../../source/elements/1172.md:46
 msgid "transportiert durch"

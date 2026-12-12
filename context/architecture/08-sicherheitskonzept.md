@@ -5,7 +5,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/36
 ---
 # Sicherheitskonzept
 
-Die Seite zeigt, wie sich die Fuhrpark-App gegen Angriffe und Fehler schützt. Was der Kurierdienst an Sicherheit verlangt, steht in Kapitel 7 des Lastenhefts. Wie das Team mit den Daten des Kunden umgeht, regelt die Arbeitsvereinbarung zum Umgang mit Fahrer- und Bußgelddaten (WA#1047).
+Die Seite zeigt, wie sich die Fuhrpark-App gegen Angriffe und Fehler schützt. Was der Kurierdienst an Sicherheit verlangt, steht in Kapitel 7 des Lastenhefts. Wie das Team mit den Daten des Kunden umgeht, regelt die Arbeitsvereinbarung zum Umgang mit Fahrer- und Bußgelddaten (RQ#1047).
 
 ## Schutzziele und Ansätze
 

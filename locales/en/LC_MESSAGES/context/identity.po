@@ -101,11 +101,11 @@ msgstr ""
 msgid ""
 "Das Logo erzählt dasselbe: ein Fuß mit kleinen Flügeln. Er ist leicht und"
 " flink, aber er tritt nicht aufs Gas. Und er steht immer gerade "
-"(CS#1791)."
+"(RQ#1791)."
 msgstr ""
 "The logo tells the same story: a foot with small wings. It is light and "
 "quick, but it does not step on the gas. And it always stands straight "
-"(CS#1791)."
+"(RQ#1791)."
 
 #: ../../source/context/identity.md:31
 msgid "Werte"
@@ -183,8 +183,8 @@ msgstr ""
 "who drive well: the Guardian Angel of the Month (CX#1767)."
 
 #: ../../source/context/identity.md:46
-msgid "Ein Witz trifft nie eine Person (CS#1796)."
-msgstr "A joke never targets a person (CS#1796)."
+msgid "Ein Witz trifft nie eine Person (RQ#1796)."
+msgstr "A joke never targets a person (RQ#1796)."
 
 #: ../../source/context/identity.md:48
 msgid ""

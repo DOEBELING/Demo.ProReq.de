@@ -48,3 +48,18 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+#: ../../source/elements/1222.md:1
+msgid "Schreiben der Bußgeldstelle wegen zu hoher Geschwindigkeit in zwölf Monaten"
+msgstr "Letters of the fines office for speeding in twelve months"
+
+#: ../../source/elements/1222.md:1
+msgid "146 (2025)"
+msgstr "146 (2025)"
+
+#: ../../source/elements/1222.md:1
+msgid "höchstens 102, also 30 % weniger"
+msgstr "at most 102, that is 30 % fewer"
+
+#: ../../source/elements/1222.md:1
+msgid "Gemessen wird in den zwölf Monaten nach dem Start von v2."
+msgstr "It is measured in the twelve months after the start of v2."
