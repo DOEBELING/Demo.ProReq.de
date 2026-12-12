@@ -70,11 +70,11 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1021.md:24
 msgid ""
-"Das Team arbeitet nach Scrum in Sprints von zwei Wochen (WA#1042). Petra "
-"Wendel (PE#1106) gibt das Konzept im Vier-Augen-Prinzip frei (WA#1043)."
+"Das Team arbeitet nach Scrum in Sprints von zwei Wochen (RQ#1042). Petra "
+"Wendel (PE#1106) gibt das Konzept im Vier-Augen-Prinzip frei (RQ#1043)."
 msgstr ""
-"The team works with Scrum in sprints of two weeks (WA#1042). Petra Wendel"
-" (PE#1106) approves the concept under the four-eyes principle (WA#1043)."
+"The team works with Scrum in sprints of two weeks (RQ#1042). Petra Wendel"
+" (PE#1106) approves the concept under the four-eyes principle (RQ#1043)."
 
 #: ../../../../../elements/1000-1999/1021.md:25
 msgid ""

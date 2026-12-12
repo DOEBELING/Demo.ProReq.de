@@ -51,10 +51,10 @@ msgstr ""
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:16
 msgid ""
 "**Ein Review alle zwei Wochen.** Die Fuhrparkleitung sieht den Stand im "
-"Sprint Review (WA#1044)."
+"Sprint Review (RQ#1044)."
 msgstr ""
 "**A review every two weeks.** Fleet management sees the progress in the "
-"Sprint Review (WA#1044)."
+"Sprint Review (RQ#1044)."
 
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:17
 msgid ""
@@ -67,10 +67,10 @@ msgstr ""
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:18
 msgid ""
 "**Umgang mit den Daten des Kunden.** Er folgt der Arbeitsvereinbarung zu "
-"Fahrer- und Bußgelddaten (WA#1047)."
+"Fahrer- und Bußgelddaten (RQ#1047)."
 msgstr ""
 "**Handling the customer's data.** He follows the working agreement on "
-"driver and fine data (WA#1047)."
+"driver and fine data (RQ#1047)."
 
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:20
 msgid "Lieferungen"

@@ -61,12 +61,12 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1813.md:18
 msgid ""
 "Witze über den Namen „Bleifuß“ beziehen sich auf die Marke, nie auf eine "
-"Person (CS#1796). Für die Texte der Fuhrpark-App gilt dieselbe Wortwahl "
-"als Markenregel (CS#1794)."
+"Person (RQ#1796). Für die Texte der Fuhrpark-App gilt dieselbe Wortwahl "
+"als Markenregel (RQ#1794)."
 msgstr ""
 "Jokes about the name “Bleifuß” refer to the brand, never to a person "
-"(CS#1796). The same choice of words applies to the texts of the Fleet App"
-" as a brand rule (CS#1794)."
+"(RQ#1796). The same choice of words applies to the texts of the Fleet App"
+" as a brand rule (RQ#1794)."
 
 #: ../../source/elements/1813.md:11
 msgid "Angaben"

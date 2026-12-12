@@ -47,10 +47,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1031.md:19
 msgid ""
 "Petra Wendel und Clara Neumeier prüfen das Konzept im Vier-Augen-Prinzip "
-"(WA#1043). Gökhan Yılmaz prüft die Abläufe der Disposition mit."
+"(RQ#1043). Gökhan Yılmaz prüft die Abläufe der Disposition mit."
 msgstr ""
 "Petra Wendel and Clara Neumeier review the concept under the four-eyes "
-"principle (WA#1043). Gökhan Yılmaz also reviews the dispatch processes."
+"principle (RQ#1043). Gökhan Yılmaz also reviews the dispatch processes."
 
 #: ../../../../../elements/1000-1999/1031.md:20
 msgid ""

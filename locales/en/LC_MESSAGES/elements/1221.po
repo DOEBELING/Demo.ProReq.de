@@ -44,3 +44,14 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+#: ../../source/elements/1221.md:1
+msgid "Verpasste Fristen eines Anhörungsbogens pro Jahr"
+msgstr "Missed deadlines of a hearing form per year"
+
+#: ../../source/elements/1221.md:1
+msgid "2 (2025)"
+msgstr "2 (2025)"
+
+#: ../../source/elements/1221.md:1
+msgid "0, jedes Jahr"
+msgstr "0, every year"

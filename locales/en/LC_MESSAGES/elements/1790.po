@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1790.md:3
-msgid "CS#1790 Bleifuß-Orange nur als Akzent"
+msgid "RQ#1790 Bleifuß-Orange nur als Akzent"
 msgstr ""
 
 #: ../../source/elements/1790.md:8
@@ -209,11 +209,11 @@ msgstr ""
 #: ../../source/elements/1790.md:65
 msgid ""
 "**Entscheidung:** Option A, bestätigt von der Fuhrparkleitung am 16. "
-"April 2026. Die Markenregel zum Orange hält es fest (CS#1790); die Seite "
+"April 2026. Die Markenregel zum Orange hält es fest (RQ#1790); die Seite "
 "„Logo, Farben und Schrift“ zeigt die geprüften Paare."
 msgstr ""
 "**Decision:** Option A, confirmed by fleet management on 16 April 2026. "
-"The brand rule for the orange records it (CS#1790); the page “Logo, "
+"The brand rule for the orange records it (RQ#1790); the page “Logo, "
 "colours and font” shows the checked pairs."
 
 #: ../../source/elements/1790.md:66

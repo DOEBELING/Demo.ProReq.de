@@ -44,12 +44,12 @@ msgstr ""
 msgid ""
 "**Entscheidung:** Wir tragen das Risiko. Der Humor gehört zur Marke und "
 "macht die App sympathisch. Die Markenregel „Witze nie auf Kosten einer "
-"Person“ (CS#1796) begrenzt ihn, und in den Ansichten zu Verstößen steht "
+"Person“ (RQ#1796) begrenzt ihn, und in den Ansichten zu Verstößen steht "
 "kein Wortspiel. Wir sehen es neu an, wenn sich jemand beschwert."
 msgstr ""
 "**Decision:** We carry the risk. The humour belongs to the brand and "
 "makes the app likeable. The brand rule “Never joke at a person's expense”"
-" (CS#1796) limits it, and the views on violations contain no puns. We "
+" (RQ#1796) limits it, and the views on violations contain no puns. We "
 "look at it again if someone complains."
 
 #: ../../source/elements/1882.md:10
@@ -79,7 +79,7 @@ msgstr ""
 #: ../../source/elements/1882.md:38
 msgid ""
 "[Witze nie auf Kosten einer Person<sup class=\"proreq-"
-"id\">CS#1796</sup>](1796.md)"
+"id\">RQ#1796</sup>](1796.md)"
 msgstr ""
 
 #: ../../source/elements/1882.md:39

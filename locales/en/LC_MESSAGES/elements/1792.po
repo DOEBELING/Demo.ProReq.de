@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1792.md:3
-msgid "CS#1792 Schutzzone und Mindestgröße des Logos"
+msgid "RQ#1792 Schutzzone und Mindestgröße des Logos"
 msgstr ""
 
 #: ../../source/elements/1792.md:8

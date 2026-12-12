@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1791.md:3
-msgid "CS#1791 Das Logo steht nie schräg"
+msgid "RQ#1791 Das Logo steht nie schräg"
 msgstr ""
 
 #: ../../source/elements/1791.md:8

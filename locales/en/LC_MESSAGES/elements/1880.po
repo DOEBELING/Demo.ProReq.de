@@ -55,13 +55,13 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1880.md:19
 msgid ""
 "**A (empfohlen):** „Bleifuß Fuhrpark“. Der Name nennt Absender und Zweck,"
-" und in der App heißt sie weiter „Fuhrpark-App“ (CS#1799). Die "
+" und in der App heißt sie weiter „Fuhrpark-App“ (RQ#1799). Die "
 "Beschreibung im Store sagt im ersten Satz, dass die App nur für "
 "Beschäftigte ist."
 msgstr ""
 "**A (recommended):** “Bleifuß Fuhrpark”. The name says who sends the app "
 "and what it is for, and inside the app it is still called “Fleet App” "
-"(CS#1799). The first sentence of the store description says that the app "
+"(RQ#1799). The first sentence of the store description says that the app "
 "is only for employees."
 
 #: ../../../../../elements/1000-1999/1880.md:20
@@ -115,10 +115,10 @@ msgid "betrifft"
 msgstr ""
 
 #: ../../source/elements/1880.md:40
-msgid "[Name der Fuhrpark-App<sup class=\"proreq-id\">CS#1799</sup>](1799.md)"
+msgid "[Name der Fuhrpark-App<sup class=\"proreq-id\">RQ#1799</sup>](1799.md)"
 msgstr ""
 
 #: ../../source/elements/1880.md:41
-msgid "[Schreibweise des Namens<sup class=\"proreq-id\">CS#1798</sup>](1798.md)"
+msgid "[Schreibweise des Namens<sup class=\"proreq-id\">RQ#1798</sup>](1798.md)"
 msgstr ""
 

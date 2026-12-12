@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1040.md:3
-msgid "WA#1040 Definition of Done der Fuhrpark-App"
+msgid "RQ#1040 Definition of Done der Fuhrpark-App"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1040.md:9

@@ -48,3 +48,18 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+#: ../../source/elements/1223.md:1
+msgid "Anrufe bei der Disposition wegen eines Fahrzeugs in der Frühschicht"
+msgstr "Calls to dispatch about a vehicle in the early shift"
+
+#: ../../source/elements/1223.md:1
+msgid "etwa 25 pro Morgen (Februar 2026)"
+msgstr "about 25 per morning (February 2026)"
+
+#: ../../source/elements/1223.md:1
+msgid "höchstens 3 pro Morgen"
+msgstr "at most 3 per morning"
+
+#: ../../source/elements/1223.md:1
+msgid "Dazu sinken die Schlüsselsuchen von etwa zwei pro Woche auf null."
+msgstr "In addition, key searches go down from about two per week to none."

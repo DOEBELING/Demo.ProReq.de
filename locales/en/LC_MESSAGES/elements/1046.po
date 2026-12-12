@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1046.md:3
-msgid "WA#1046 Sprint Retrospective"
+msgid "RQ#1046 Sprint Retrospective"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1046.md:9

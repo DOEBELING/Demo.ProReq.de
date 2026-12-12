@@ -88,7 +88,7 @@ msgstr ""
 #: ../../source/elements/1170.md:45
 msgid ""
 "[Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett<sup"
-" class=\"proreq-id\">CS#1160</sup>](1160.md)"
+" class=\"proreq-id\">GO#1160</sup>](1160.md)"
 msgstr ""
 
 #: ../../source/elements/1170.md:46

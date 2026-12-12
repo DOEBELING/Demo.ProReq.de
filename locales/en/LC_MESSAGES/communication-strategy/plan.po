@@ -89,11 +89,11 @@ msgstr ""
 #: ../../source/communication-strategy/plan.md:32
 #: ../../source/communication-strategy/plan.md:77
 msgid ""
-"[CS#1160 Die Pünktlichstarter greifen zuerst zur App statt zum "
+"[GO#1160 Die Pünktlichstarter greifen zuerst zur App statt zum "
 "Schlüsselbrett](../elements/1160.md) › [PE#1150 Die "
 "Pünktlichstarter](../elements/1150.md)"
 msgstr ""
-"[CS#1160 The On-Time Starters reach for the app first instead of the key "
+"[GO#1160 The On-Time Starters reach for the app first instead of the key "
 "board](../elements/1160.md) › [PE#1150 The On-Time "
 "Starters](../elements/1150.md)"
 
@@ -158,11 +158,11 @@ msgstr ""
 #: ../../source/communication-strategy/plan.md:50
 #: ../../source/communication-strategy/plan.md:59
 msgid ""
-"[CS#1161 Die Pranger-Gegner sehen die App nicht mehr als "
+"[GO#1161 Die Pranger-Gegner sehen die App nicht mehr als "
 "Überwachung](../elements/1161.md) › [PE#1151 Die Pranger-"
 "Gegner](../elements/1151.md)"
 msgstr ""
-"[CS#1161 The pillory opponents no longer see the app as "
+"[GO#1161 The pillory opponents no longer see the app as "
 "surveillance](../elements/1161.md) › [PE#1151 The pillory "
 "opponents](../elements/1151.md)"
 
@@ -255,11 +255,11 @@ msgstr ""
 
 #: ../../source/communication-strategy/plan.md:68
 msgid ""
-"[CS#1163 Die Fristenwahrer sind sicher, dass die App jede Frist "
+"[GO#1163 Die Fristenwahrer sind sicher, dass die App jede Frist "
 "hält](../elements/1163.md) › [PE#1152 Die "
 "Fristenwahrer](../elements/1152.md)"
 msgstr ""
-"[CS#1163 The deadline keepers are sure that the app meets every "
+"[GO#1163 The deadline keepers are sure that the app meets every "
 "deadline](../elements/1163.md) › [PE#1152 The deadline "
 "keepers](../elements/1152.md)"
 
