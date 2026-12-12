@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1666.md:3
-msgid "ARC8#1666 Funktionen von v2 hinter einem Feature-Flag"
+msgid "RQ#1666 Funktionen von v2 hinter einem Feature-Flag"
 msgstr ""
 
 #: ../../source/elements/1666.md:8

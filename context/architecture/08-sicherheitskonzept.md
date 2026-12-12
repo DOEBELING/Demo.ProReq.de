@@ -11,8 +11,8 @@ Die Seite zeigt, wie sich die Fuhrpark-App gegen Angriffe und Fehler schützt. W
 
 | Schutzziel | Was geschützt wird | Ansatz |
 |---|---|---|
-| Vertraulichkeit | Verstöße, Bescheide, Buchungen | Anmeldung mit Firmenkonto und zweitem Faktor (ARC9#1684); jedes Token wird voll geprüft (ARC8#1670); Rollen im Backend, nicht in der App |
-| Integrität | Buchungen, Tatzeit, Fahrerbenennung | Zeitpunkte in UTC (ARC8#1660); signierte Versionen nur aus der Pipeline (ARC8#1665) |
+| Vertraulichkeit | Verstöße, Bescheide, Buchungen | Anmeldung mit Firmenkonto und zweitem Faktor (ARC9#1684); jedes Token wird voll geprüft (RQ#1670); Rollen im Backend, nicht in der App |
+| Integrität | Buchungen, Tatzeit, Fahrerbenennung | Zeitpunkte in UTC (RQ#1660); signierte Versionen nur aus der Pipeline (RQ#1665) |
 | Verfügbarkeit | Buchen am Morgen | zwei Server, stündliche Sicherung, eigene Buchung ohne Netz (ARC9#1685) |
 
 ## Die Rechte liegen im Backend
@@ -21,4 +21,4 @@ Die App zeigt nur, was das Backend ihr liefert. Fragt eine Fahrerin oder ein Fah
 
 ## Sichere Entwicklung
 
-Jeder Merge nach main läuft durch die statische Analyse und die Prüfung der Abhängigkeiten in der Pipeline (ARC8#1664). Die offenen Risiken der Sicherheit führt Kapitel 11, z. B. die Rechte in der Pipeline (CO#1707).
+Jeder Merge nach main läuft durch die statische Analyse und die Prüfung der Abhängigkeiten in der Pipeline (RQ#1664). Die offenen Risiken der Sicherheit führt Kapitel 11, z. B. die Rechte in der Pipeline (CO#1707).

@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1661.md:3
-msgid "ARC8#1661 Zeitpunkte in deutscher Ortszeit anzeigen"
+msgid "RQ#1661 Zeitpunkte in deutscher Ortszeit anzeigen"
 msgstr ""
 
 #: ../../source/elements/1661.md:8

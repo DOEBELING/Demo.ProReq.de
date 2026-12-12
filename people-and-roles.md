@@ -2,24 +2,24 @@
 type: people_and_roles
 roles:
   project_lead:
-    owns: [user_journey, use_case, supporting_use_case, basic_flow, alternate_flow, requirement, system_requirement, rule, actor, external_system, assumption, concern, ai_rule, context_page, exploration, slice, goal, business_process, milestone, event, person, person_group, need, motive, target_group, sales_positioning, key_message, communication_action]
+    owns: [user_journey, use_case, supporting_use_case, flow, requirement, rule, actor, external_system, assumption, concern, ai_rule, context_page, exploration, slice, goal, business_process, milestone, event, person, person_group, need, motive, target_group, sales_positioning, key_message, communication_action]
     approves: all
     may_add_ideas: true
   customer_product_owner:
-    supports: [user_journey, use_case, basic_flow, alternate_flow, requirement, system_requirement, rule, business_process]
-    approves: [person, user_journey, use_case, supporting_use_case, basic_flow, alternate_flow, requirement, system_requirement, rule, business_process, goal, need, motive, person_group, target_group, sales_positioning, key_message, communication_action, glossary_term, test_case, assumption, milestone, ai_rule]
+    supports: [user_journey, use_case, flow, requirement, rule, business_process]
+    approves: [person, user_journey, use_case, supporting_use_case, flow, requirement, rule, business_process, goal, need, motive, person_group, target_group, sales_positioning, key_message, communication_action, glossary_term, test_case, assumption, milestone, ai_rule]
     may_add_ideas: true
   stakeholder:
-    supports: [alternate_flow, requirement, system_requirement, rule]
+    supports: [flow:alternate, requirement, rule]
     approves: []
     may_add_ideas: false
   architect:
-    owns: [realization, building_block, technical_rule, architecture_decision]
-    approves: [use_case, supporting_use_case, realization, building_block, technical_rule, architecture_decision, external_system, system_requirement]
+    owns: [realization, building_block, requirement:constraint, architecture_decision]
+    approves: [use_case, supporting_use_case, realization, building_block, requirement:constraint, architecture_decision, external_system, requirement:quality]
     may_add_ideas: true
   developer:
     owns: [glossary_term, test_case, slice]
-    approves: [technical_rule, glossary_term, test_case, slice]
+    approves: [requirement:constraint, glossary_term, test_case, slice]
     may_add_ideas: true
 people:
 - name: Clara Neumeier

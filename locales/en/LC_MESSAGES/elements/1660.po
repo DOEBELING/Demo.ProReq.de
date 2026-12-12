@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1660.md:3
-msgid "ARC8#1660 Zeitpunkte in UTC speichern"
+msgid "RQ#1660 Zeitpunkte in UTC speichern"
 msgstr ""
 
 #: ../../source/elements/1660.md:8

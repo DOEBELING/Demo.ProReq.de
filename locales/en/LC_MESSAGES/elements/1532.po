@@ -41,8 +41,8 @@ msgid "Umgebung"
 msgstr ""
 
 #: ../../source/elements/1532.md:16
-msgid "Testumgebung mit erfundenen Testdaten (ARC8#1667)."
-msgstr "Test environment with invented test data (ARC8#1667)."
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
 
 #: ../../source/elements/1532.md:18
 msgid "Testdaten"

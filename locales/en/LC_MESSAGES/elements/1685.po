@@ -149,7 +149,7 @@ msgstr ""
 #: ../../source/elements/1685.md:29
 msgid ""
 "[Offline-Aktionen in Reihenfolge nachreichen<sup class=\"proreq-"
-"id\">ARC8#1672</sup>](1672.md)"
+"id\">RQ#1672</sup>](1672.md)"
 msgstr ""
 
 #: ../../source/elements/1685.md:37
