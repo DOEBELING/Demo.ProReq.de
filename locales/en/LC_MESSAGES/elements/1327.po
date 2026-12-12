@@ -95,13 +95,13 @@ msgstr ""
 #: ../../source/elements/1327.md:59
 msgid ""
 "[Tempoverstöße sind ein Kostentreiber<sup class=\"proreq-"
-"id\">CS#1212</sup>](1212.md)"
+"id\">CO#1212</sup>](1212.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:60
 msgid ""
 "[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen<sup class"
-"=\"proreq-id\">CS#1213</sup>](1213.md)"
+"=\"proreq-id\">CO#1213</sup>](1213.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md

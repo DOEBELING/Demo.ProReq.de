@@ -21,8 +21,8 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1211.md:3
-msgid "CS#1211 Fahrzeuge stehen, während andere suchen"
-msgstr "CS#1211 Vehicles stand idle while others search"
+msgid "CO#1211 Fahrzeuge stehen, während andere suchen"
+msgstr "CO#1211 Vehicles stand idle while others search"
 
 #: ../../../../../elements/1000-1999/1211.md:11
 msgid ""

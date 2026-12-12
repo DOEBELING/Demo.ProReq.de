@@ -5,7 +5,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/77
 ---
 # Anlass, Ziel und Umfang der Fuhrpark-App
 
-Der Kurierdienst Bleifuß vergibt seine 38 Fahrzeuge heute über eine Excel-Datei, ein Schlüsselbrett und viele Anrufe. Strafzettel erreichen den richtigen Fahrer zu spät (CS#1210), und Fahrzeuge stehen, während andere suchen (CS#1211). Zweimal im Jahr 2025 wurde die Frist eines Anhörungsbogens knapp, und eine Fahrtenbuchauflage drohte.
+Der Kurierdienst Bleifuß vergibt seine 38 Fahrzeuge heute über eine Excel-Datei, ein Schlüsselbrett und viele Anrufe. Strafzettel erreichen den richtigen Fahrer zu spät (CO#1210), und Fahrzeuge stehen, während andere suchen (CO#1211). Zweimal im Jahr 2025 wurde die Frist eines Anhörungsbogens knapp, und eine Fahrtenbuchauflage drohte.
 
 ## Ziel
 
