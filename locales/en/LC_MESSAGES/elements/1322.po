@@ -54,7 +54,7 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1322.md:23
-msgid "[BP#1202 Fahrzeugvergabe mit der App](1202.md): 1"
+msgid "[UC#1202 Fahrzeugvergabe mit der App](1202.md): 1"
 msgstr ""
 
 #: ../../source/elements/1322.md:28
@@ -140,7 +140,7 @@ msgstr ""
 #: ../../source/elements/1322.md:82
 msgid ""
 "[Fahrzeugvergabe mit der App<sup class=\"proreq-"
-"id\">BP#1202</sup>](1202.md)"
+"id\">UC#1202</sup>](1202.md)"
 msgstr ""
 
 #: ../../source/elements/1322.md:83

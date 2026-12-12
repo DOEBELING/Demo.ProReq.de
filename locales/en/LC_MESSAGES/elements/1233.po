@@ -76,7 +76,7 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1233.md:29
-msgid "[BP#1204 Bußgeldbearbeitung mit der App](1204.md): 4"
+msgid "[UC#1204 Bußgeldbearbeitung mit der App](1204.md): 4"
 msgstr ""
 
 #: ../../source/elements/1233.md:32

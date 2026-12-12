@@ -9,9 +9,9 @@ Diese Seite sagt, was das Projekt liefert, was ausdrücklich nicht, und wer wof�
 
 ## Was das Projekt umfasst
 
-- Fahrzeuge buchen, reservieren und zurückgeben, mit einer Übersicht des ganzen Fuhrparks (UJ#1310).
-- Strafzettel als Foto erfassen, den Fahrer zur Tatzeit ermitteln und ihn der Bußgeldstelle benennen (UJ#1311).
-- Ab Version v2: die Tempoverstöße des Monats auswerten, die eigenen Verstöße einsehen und den „Schutzengel des Monats“ küren (UJ#1312).
+- Fahrzeuge buchen, reservieren und zurückgeben, mit einer Übersicht des ganzen Fuhrparks (UC#1310).
+- Strafzettel als Foto erfassen, den Fahrer zur Tatzeit ermitteln und ihn der Bußgeldstelle benennen (UC#1311).
+- Ab Version v2: die Tempoverstöße des Monats auswerten, die eigenen Verstöße einsehen und den „Schutzengel des Monats“ küren (UC#1312).
 - Die App für iOS und Android und ihr Backend, mit Anmeldung über das Firmenkonto.
 - Die Betreuung der App bis Ende 2029 (MS#1018).
 

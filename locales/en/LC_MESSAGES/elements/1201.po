@@ -21,16 +21,16 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1201.md:3
-msgid "BP#1201 Fahrzeugvergabe heute"
+msgid "UC#1201 Fahrzeugvergabe heute"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1201.md:12
 msgid ""
 "So läuft die Vergabe vor der Fuhrpark-App. Die Fuhrpark-App ändert diesen"
-" Ablauf in der Fahrzeugvergabe mit der App (BP#1202)."
+" Ablauf in der Fahrzeugvergabe mit der App (UC#1202)."
 msgstr ""
 "This is how vehicles are assigned before the Fleet App. The Fleet App "
-"changes this flow in the vehicle assignment with the app (BP#1202)."
+"changes this flow in the vehicle assignment with the app (UC#1202)."
 
 #: ../../source/elements/1201.md:12
 msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."
@@ -125,11 +125,11 @@ msgstr ""
 msgid ""
 "**Schritt 9:** Die Rückgabe fehlt in etwa jedem fünften Fall in der "
 "Liste. Genau diese Lücken machen später die Suche nach dem Fahrer zur "
-"Tatzeit schwer (BP#1203)."
+"Tatzeit schwer (UC#1203)."
 msgstr ""
 "**Step 9:** The return is missing from the list in about one case in "
 "five. Exactly these gaps later make it hard to find the driver at the "
-"time of the offence (BP#1203)."
+"time of the offence (UC#1203)."
 
 #: ../../../../../elements/1000-1999/1201.md:32
 msgid ""

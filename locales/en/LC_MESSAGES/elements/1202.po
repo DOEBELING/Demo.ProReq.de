@@ -21,16 +21,16 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1202.md:3
-msgid "BP#1202 Fahrzeugvergabe mit der App"
+msgid "UC#1202 Fahrzeugvergabe mit der App"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1202.md:12
 msgid ""
 "So läuft die Vergabe mit der Fuhrpark-App. Sie ersetzt die "
-"Fahrzeugvergabe von heute (BP#1201)."
+"Fahrzeugvergabe von heute (UC#1201)."
 msgstr ""
 "This is how vehicles are assigned with the Fleet App. It replaces today's"
-" vehicle assignment (BP#1201)."
+" vehicle assignment (UC#1201)."
 
 #: ../../source/elements/1202.md:12
 msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."

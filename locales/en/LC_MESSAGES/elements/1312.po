@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1312.md:3
-msgid "UJ#1312 Der Monatsabschluss im Fuhrpark"
+msgid "UC#1312 Der Monatsabschluss im Fuhrpark"
 msgstr ""
 
 #: ../../source/elements/1312.md:15

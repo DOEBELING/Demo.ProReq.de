@@ -39,7 +39,7 @@ Der Rückgang der Tempoverstöße (GO#1222) lässt sich erst nach dem Start von 
 
 - **In der Lösung:** Die Texterkennung liest das Kennzeichen auf Fotos aus dem Handschuhfach oft nicht. Die Fuhrparkleiterin tippt es dann ab. Das kostet Minuten, gefährdet aber keine Frist.
 - **In der Lösung:** 11 % der Reservierungen verfallen, weil die Fahrerin das Fahrzeug nicht in der App übernimmt (CO#1290).
-- **In der Organisation:** Der eine Fall im Oktober kam zu spät, weil der Brief vier Tage in der Post der Buchhaltung lag. Die Weitergabe am Tag des Eingangs (BP#1204, Schritt 1) war noch nicht eingeübt.
+- **In der Organisation:** Der eine Fall im Oktober kam zu spät, weil der Brief vier Tage in der Post der Buchhaltung lag. Die Weitergabe am Tag des Eingangs (UC#1204, Schritt 1) war noch nicht eingeübt.
 
 ## Empfohlene Maßnahmen
 

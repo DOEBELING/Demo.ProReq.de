@@ -19,8 +19,8 @@ Die Fuhrparkleitung und die Geschäftsführung wählten den Wechsel an einem Tag
 
 ## Übergangszustände
 
-1. **Bis 4. Oktober 2026:** Die Excel-Liste und das Schlüsselbrett gelten wie bisher (BP#1201).
-2. **5. Oktober 2026 bis 4. Januar 2027:** v1 ist live (EV#1033). Jede Fahrt wird in der Fuhrpark-App gebucht (BP#1202). Fällt die App aus, schreibt die Fahrerin Name, Fahrzeug und Uhrzeit auf den Zettel am Schlüsselbrett. Die Disposition trägt den Zettel am selben Tag in der App nach. Die Excel-Liste ist ab dem 5. Oktober schreibgeschützt.
+1. **Bis 4. Oktober 2026:** Die Excel-Liste und das Schlüsselbrett gelten wie bisher (UC#1201).
+2. **5. Oktober 2026 bis 4. Januar 2027:** v1 ist live (EV#1033). Jede Fahrt wird in der Fuhrpark-App gebucht (UC#1202). Fällt die App aus, schreibt die Fahrerin Name, Fahrzeug und Uhrzeit auf den Zettel am Schlüsselbrett. Die Disposition trägt den Zettel am selben Tag in der App nach. Die Excel-Liste ist ab dem 5. Oktober schreibgeschützt.
 3. **Ab 5. Januar 2027:** Der Zettel am Schlüsselbrett fällt weg. Die Haken mit den Nummern der Fahrzeuge bleiben.
 4. **Ab v2, geplant April 2027:** Die Monatsauswertung der Tempoverstöße kommt dazu, nach der Betriebsvereinbarung.
 
@@ -31,7 +31,7 @@ Diese Aufgaben enden mit dem Wechsel:
 - **Schulung:** Die Disposition zeigt jeder Fahrerin in der Frühbesprechung in fünf Minuten, wie Buchen und Zurückgeben geht. Endet, wenn alle 52 Fahrer einmal gebucht haben.
 - **Schulung der Fuhrparkleitung:** eine Stunde für Strafzettel hochladen und Fahrer benennen. Endet mit dem ersten echten Fall.
 - **Bereinigen der Excel-Liste:** Die Fuhrparkleitung prüft bis zum 25. September 2026 Kennzeichen, Stellplatz und Haken jedes Fahrzeugs. Endet mit der Übernahme in die App.
-- **Offene Strafzettel:** Fälle mit Tatzeit vor dem 5. Oktober bearbeitet die Fuhrparkleitung weiter mit der Excel-Liste (BP#1203). Endet mit dem letzten alten Fall.
+- **Offene Strafzettel:** Fälle mit Tatzeit vor dem 5. Oktober bearbeitet die Fuhrparkleitung weiter mit der Excel-Liste (UC#1203). Endet mit dem letzten alten Fall.
 - **Rückfallebene:** Zettel am Schlüsselbrett, wie oben. Endet am 4. Januar 2027.
 
 ## Veränderungsbereitschaft

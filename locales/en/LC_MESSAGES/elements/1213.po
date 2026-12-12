@@ -98,6 +98,6 @@ msgstr ""
 #: ../../source/elements/1213.md:48
 msgid ""
 "[Fahrzeugvergabe mit der App<sup class=\"proreq-"
-"id\">BP#1202</sup>](1202.md)"
+"id\">UC#1202</sup>](1202.md)"
 msgstr ""
 
