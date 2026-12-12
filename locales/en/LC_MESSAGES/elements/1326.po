@@ -55,7 +55,7 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1326.md:23
-msgid "[BP#1204 Bußgeldbearbeitung mit der App](1204.md): 6"
+msgid "[UC#1204 Bußgeldbearbeitung mit der App](1204.md): 6"
 msgstr ""
 
 #: ../../source/elements/1326.md:28
@@ -137,7 +137,7 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1326.md:88
-msgid "[Buchhaltung<sup class=\"proreq-id\">CX#1304</sup>](1304.md)"
+msgid "[Buchhaltung<sup class=\"proreq-id\">PE#1304</sup>](1304.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:89
@@ -151,7 +151,7 @@ msgstr ""
 #: ../../source/elements/1326.md:91
 msgid ""
 "[Bußgeldbearbeitung mit der App<sup class=\"proreq-"
-"id\">BP#1204</sup>](1204.md)"
+"id\">UC#1204</sup>](1204.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:92
@@ -159,6 +159,6 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1326.md:93
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
 msgstr ""
 

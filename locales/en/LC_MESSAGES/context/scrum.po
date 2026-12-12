@@ -78,39 +78,39 @@ msgstr "**Sprint Backlog:** on the board; the Sprint Goal is written only there.
 
 #: ../../source/context/scrum.md:22
 msgid ""
-"**Increment:** mit der Definition of Done der Fuhrpark-App (WA#1040). Für"
-" Slices gilt zusätzlich die Definition of Ready (WA#1041)."
+"**Increment:** mit der Definition of Done der Fuhrpark-App (RQ#1040). Für"
+" Slices gilt zusätzlich die Definition of Ready (RQ#1041)."
 msgstr ""
-"**Increment:** with the Definition of Done of the Fleet App (WA#1040). "
-"Slices must also meet the Definition of Ready (WA#1041)."
+"**Increment:** with the Definition of Done of the Fleet App (RQ#1040). "
+"Slices must also meet the Definition of Ready (RQ#1041)."
 
 #: ../../source/context/scrum.md:24
 msgid "Events"
 msgstr ""
 
 #: ../../source/context/scrum.md:26
-msgid "Der Sprint dauert zwei Wochen (WA#1042)."
-msgstr "The sprint lasts two weeks (WA#1042)."
+msgid "Der Sprint dauert zwei Wochen (RQ#1042)."
+msgstr "The sprint lasts two weeks (RQ#1042)."
 
 #: ../../source/context/scrum.md:27
-msgid "Das Sprint Planning findet am ersten Montag statt (WA#1048)."
-msgstr "Sprint Planning takes place on the first Monday (WA#1048)."
+msgid "Das Sprint Planning findet am ersten Montag statt (RQ#1048)."
+msgstr "Sprint Planning takes place on the first Monday (RQ#1048)."
 
 #: ../../source/context/scrum.md:28
-msgid "Das Daily Scrum beginnt um 9:15 Uhr (WA#1045)."
-msgstr "The Daily Scrum starts at 9:15 (WA#1045)."
+msgid "Das Daily Scrum beginnt um 9:15 Uhr (RQ#1045)."
+msgstr "The Daily Scrum starts at 9:15 (RQ#1045)."
 
 #: ../../source/context/scrum.md:29
 msgid ""
 "Das Sprint Review läuft mit der Fuhrparkleitung, jedes zweite Mal im "
-"Depot (WA#1044)."
+"Depot (RQ#1044)."
 msgstr ""
 "The Sprint Review takes place with fleet management, every second time in"
-" the depot (WA#1044)."
+" the depot (RQ#1044)."
 
 #: ../../source/context/scrum.md:30
-msgid "Die Sprint Retrospective folgt direkt auf das Review (WA#1046)."
-msgstr "The Sprint Retrospective follows directly after the Review (WA#1046)."
+msgid "Die Sprint Retrospective folgt direkt auf das Review (RQ#1046)."
+msgstr "The Sprint Retrospective follows directly after the Review (RQ#1046)."
 
 #: ../../source/context/scrum.md:32
 msgid ""

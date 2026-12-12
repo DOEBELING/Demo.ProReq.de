@@ -9,7 +9,7 @@ Diese Seite beschreibt, wie die Marke Bleifuß spricht und schreibt: Anrede, Ton
 
 | Kanal | Anrede |
 |---|---|
-| Fuhrpark-App, Push-Nachrichten, Aushänge im Depot | „du“ (CS#1793) |
+| Fuhrpark-App, Push-Nachrichten, Aushänge im Depot | „du“ (RQ#1793) |
 | Briefe und Mails an Kundinnen und Kunden | „Sie“ |
 | Schreiben an Behörden, z. B. die Fahrerbenennung | „Sie“, sachlich, ohne Witz |
 
@@ -22,15 +22,15 @@ Diese Seite beschreibt, wie die Marke Bleifuß spricht und schreibt: Anrede, Ton
 | Sachlich bei Verstößen | „Neuer Strafzettel zu deiner Fahrt am 14.03.2026.“ | „Erwischt! Da war wohl jemand zu schnell.“ |
 | Mit Augenzwinkern, wo nichts auf dem Spiel steht | „Schnell. Aber nicht zu schnell.“ | Ein Wortspiel neben den eigenen Verstößen |
 
-Der Humor gilt der Marke, nie einer Person (CS#1796). Ein Verstoß heißt „Verstoß“ (CS#1794).
+Der Humor gilt der Marke, nie einer Person (RQ#1796). Ein Verstoß heißt „Verstoß“ (RQ#1794).
 
 ## Geschlechtergerechte Sprache
 
-Die Marke schreibt Paarformen oder neutrale Formen, nie ein Gendersternchen (CS#1800). In der App ist die direkte Anrede oft der kürzeste Weg: „Dein Fahrzeug“ statt „Fahrzeug der Fahrerin oder des Fahrers“.
+Die Marke schreibt Paarformen oder neutrale Formen, nie ein Gendersternchen (RQ#1800). In der App ist die direkte Anrede oft der kürzeste Weg: „Dein Fahrzeug“ statt „Fahrzeug der Fahrerin oder des Fahrers“.
 
 ## Schreibweisen
 
-Datum, Uhrzeit, Beträge und Telefonnummern schreibt die Marke einheitlich (CS#1802). Den Namen schreibt sie nach der Markenregel zum Namen (CS#1798).
+Datum, Uhrzeit, Beträge und Telefonnummern schreibt die Marke einheitlich (RQ#1802). Den Namen schreibt sie nach der Markenregel zum Namen (RQ#1798).
 
 ## Sprachen
 

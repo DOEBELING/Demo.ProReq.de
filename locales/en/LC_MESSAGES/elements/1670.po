@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1670.md:3
-msgid "ARC8#1670 Jedes Token wird vollständig geprüft"
+msgid "RQ#1670 Jedes Token wird vollständig geprüft"
 msgstr ""
 
 #: ../../source/elements/1670.md:8

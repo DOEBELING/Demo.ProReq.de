@@ -275,11 +275,11 @@ msgstr ""
 msgid ""
 "**In der Organisation:** Der eine Fall im Oktober kam zu spät, weil der "
 "Brief vier Tage in der Post der Buchhaltung lag. Die Weitergabe am Tag "
-"des Eingangs (BP#1204, Schritt 1) war noch nicht eingeübt."
+"des Eingangs (UC#1204, Schritt 1) war noch nicht eingeübt."
 msgstr ""
 "**In the organisation:** The one case in October came too late because "
 "the letter lay in accounting's post for four days. Passing it on on the "
-"day it arrives (BP#1204, step 1) was not yet practised."
+"day it arrives (UC#1204, step 1) was not yet practised."
 
 #: ../../source/context/solution-evaluation.md:49
 msgid "Empfohlene Maßnahmen"

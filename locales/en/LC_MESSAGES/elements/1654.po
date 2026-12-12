@@ -45,8 +45,8 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1654.md:15
 msgid ""
 "In v1 ist er gebaut, aber hinter einem Feature-Flag abgeschaltet "
-"(ARC8#1666)."
-msgstr "In v1 it is built, but switched off behind a feature flag (ARC8#1666)."
+"(RQ#1666)."
+msgstr "In v1 it is built, but switched off behind a feature flag (RQ#1666)."
 
 #: ../../source/elements/1654.md:10
 msgid "Verknüpfungen"

@@ -51,8 +51,8 @@ msgstr "Bad: test data had to be invented again twice."
 #: ../../../../../elements/1000-1999/1069.md:19
 msgid ""
 "Maßnahme: ein fester Satz erfundener Testdaten für alle Sprints "
-"(ARC8#1667)."
-msgstr "Measure: a fixed set of invented test data for all sprints (ARC8#1667)."
+"(RQ#1667)."
+msgstr "Measure: a fixed set of invented test data for all sprints (RQ#1667)."
 
 #: ../../source/project-management/events/1069.md:12
 msgid "Ergebnisse"

@@ -1498,7 +1498,7 @@ msgstr ""
 
 #: ../../source/communication-strategy/index.md:686
 #: ../../source/communication-strategy/index.md:841
-msgid "<span class=\"c-id\">CS#1160</span>"
+msgid "<span class=\"c-id\">GO#1160</span>"
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:689
@@ -1510,7 +1510,7 @@ msgstr ""
 
 #: ../../source/communication-strategy/index.md:690
 #: ../../source/communication-strategy/index.md:849
-msgid "<span class=\"c-id\">CS#1161</span>"
+msgid "<span class=\"c-id\">GO#1161</span>"
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:692
@@ -1531,7 +1531,7 @@ msgstr ""
 
 #: ../../source/communication-strategy/index.md:694
 #: ../../source/communication-strategy/index.md:865
-msgid "<span class=\"c-id\">CS#1163</span>"
+msgid "<span class=\"c-id\">GO#1163</span>"
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:708
@@ -1796,7 +1796,7 @@ msgid ""
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:857
-msgid "<span class=\"c-id\">CS#1162</span>"
+msgid "<span class=\"c-id\">GO#1162</span>"
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:860

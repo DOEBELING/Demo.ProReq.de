@@ -55,8 +55,8 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1650.md:16
 msgid ""
 "Sie nimmt Fotos auf und entfernt deren EXIF-Daten vor dem Hochladen "
-"(ARC8#1662)."
-msgstr "It takes photos and removes their EXIF data before uploading (ARC8#1662)."
+"(RQ#1662)."
+msgstr "It takes photos and removes their EXIF data before uploading (RQ#1662)."
 
 #: ../../../../../elements/1000-1999/1650.md:18
 msgid ""

@@ -42,13 +42,13 @@ msgstr ""
 msgid ""
 "Das Symptom ist die lange Suche in der Excel-Liste. Die Grundursache "
 "liegt früher: Die Vergabe der Fahrzeuge hält nicht verlässlich fest, wer "
-"wann welches Fahrzeug hatte (BP#1201, Schritt 9). Betroffen sind die "
+"wann welches Fahrzeug hatte (UC#1201, Schritt 9). Betroffen sind die "
 "Fuhrparkleitung, die den Ärger mit der Bußgeldstelle hat, und die Fahrer,"
 " die erst Wochen später von ihrem Verstoß erfahren."
 msgstr ""
 "The symptom is the long search in the Excel list. The root cause lies "
 "earlier: the way vehicles are handed out does not reliably record who had"
-" which vehicle when (BP#1201, step 9). Those affected are fleet "
+" which vehicle when (UC#1201, step 9). Those affected are fleet "
 "management, who has the trouble with the fine office, and the drivers, "
 "who learn about their violation only weeks later."
 
@@ -105,6 +105,6 @@ msgid "entsteht in"
 msgstr ""
 
 #: ../../source/elements/1210.md:49
-msgid "[Bußgeldbearbeitung heute<sup class=\"proreq-id\">BP#1203</sup>](1203.md)"
+msgid "[Bußgeldbearbeitung heute<sup class=\"proreq-id\">UC#1203</sup>](1203.md)"
 msgstr ""
 

@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1205.md:3
-msgid "BP#1205 Führerscheinkontrolle"
+msgid "UC#1205 Führerscheinkontrolle"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1205.md:12

@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1668.md:3
-msgid "ARC8#1668 Nachbarsysteme in der Testumgebung als Mock"
+msgid "RQ#1668 Nachbarsysteme in der Testumgebung als Mock"
 msgstr ""
 
 #: ../../source/elements/1668.md:8
@@ -129,10 +129,10 @@ msgstr ""
 #: ../../source/elements/1668.md:51
 msgid ""
 "Auf der Testumgebung ersetzt ein Mock den Texterkennungsdienst "
-"(ARC8#1668). Neue Formulare von Bußgeldstellen fallen dort nicht auf."
+"(RQ#1668). Neue Formulare von Bußgeldstellen fallen dort nicht auf."
 msgstr ""
 "In the test environment, a mock replaces the text recognition service "
-"(ARC8#1668). New forms from fine offices go unnoticed there."
+"(RQ#1668). New forms from fine offices go unnoticed there."
 
 #: ../../source/elements/1668.md:53
 msgid ""

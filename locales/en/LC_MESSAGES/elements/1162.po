@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/elements/1162.md:3
 msgid ""
-"CS#1162 Die Pranger-Gegner erleben den Schutzengel des Monats als "
+"GO#1162 Die Pranger-Gegner erleben den Schutzengel des Monats als "
 "Anerkennung"
 msgstr ""
 

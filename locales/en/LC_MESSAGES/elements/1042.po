@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1042.md:3
-msgid "WA#1042 Sprints von zwei Wochen"
+msgid "RQ#1042 Sprints von zwei Wochen"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1042.md:9

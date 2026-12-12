@@ -89,7 +89,7 @@ msgid "spielt"
 msgstr ""
 
 #: ../../source/elements/1125.md:52
-msgid "[Buchhaltung<sup class=\"proreq-id\">CX#1304</sup>](1304.md)"
+msgid "[Buchhaltung<sup class=\"proreq-id\">PE#1304</sup>](1304.md)"
 msgstr ""
 
 #: ../../source/elements/1125.md:53

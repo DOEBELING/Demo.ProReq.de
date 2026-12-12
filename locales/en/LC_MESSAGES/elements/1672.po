@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1672.md:3
-msgid "ARC8#1672 Offline-Aktionen in Reihenfolge nachreichen"
+msgid "RQ#1672 Offline-Aktionen in Reihenfolge nachreichen"
 msgstr ""
 
 #: ../../source/elements/1672.md:8

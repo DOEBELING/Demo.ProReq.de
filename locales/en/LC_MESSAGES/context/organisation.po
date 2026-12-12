@@ -163,11 +163,11 @@ msgstr "External partners"
 msgid ""
 "**Bußgeldstelle:** schickt Anhörungsbogen (CX#1254), Verwarnungsgeld und "
 "Bußgeldbescheid (CX#1255) an den Halter. Sie ist der wichtigste Empfänger"
-" der Bußgeldbearbeitung (BP#1204)."
+" der Bußgeldbearbeitung (UC#1204)."
 msgstr ""
 "**Fine office:** sends the hearing form (CX#1254), the warning fine and "
 "the penalty notice (CX#1255) to the keeper. It is the most important "
-"recipient in handling fines (BP#1204)."
+"recipient in handling fines (UC#1204)."
 
 #: ../../source/context/organisation.md:29
 msgid ""

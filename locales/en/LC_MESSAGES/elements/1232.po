@@ -62,7 +62,7 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1232.md:27
-msgid "[BP#1205 Führerscheinkontrolle](1205.md): 2, 3"
+msgid "[UC#1205 Führerscheinkontrolle](1205.md): 2, 3"
 msgstr ""
 
 #: ../../source/elements/1232.md:30

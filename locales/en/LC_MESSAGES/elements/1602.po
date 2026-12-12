@@ -56,10 +56,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1602.md:15
 msgid ""
 "Der Text eines Hinweises nennt nie ein Kennzeichen, einen Betrag oder "
-"einen Verstoß, weil er auf dem Sperrbildschirm steht (ARC8#1663)."
+"einen Verstoß, weil er auf dem Sperrbildschirm steht (RQ#1663)."
 msgstr ""
 "The text of a notification never names a licence plate, an amount or a "
-"violation, because it appears on the lock screen (ARC8#1663)."
+"violation, because it appears on the lock screen (RQ#1663)."
 
 #: ../../source/elements/1602.md:10
 msgid "Verknüpfungen"

@@ -21,8 +21,8 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1045.md:3
-msgid "WA#1045 Daily Scrum um 9:15 Uhr"
-msgstr "WA#1045 Daily Scrum at 9:15"
+msgid "RQ#1045 Daily Scrum um 9:15 Uhr"
+msgstr "RQ#1045 Daily Scrum at 9:15"
 
 #: ../../../../../elements/1000-1999/1045.md:9
 msgid ""
