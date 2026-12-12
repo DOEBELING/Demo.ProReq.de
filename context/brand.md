@@ -7,7 +7,7 @@ Diese Seite legt fest, wie der Name geschrieben wird und wie die Fuhrpark-App zu
 
 ## Der Name
 
-Die Formen des Namens legt eine Markenregel fest (CS#1798):
+Die Formen des Namens legt eine Markenregel fest (RQ#1798):
 
 | Form | Verwendung |
 |---|---|
@@ -18,7 +18,7 @@ Die Formen des Namens legt eine Markenregel fest (CS#1798):
 
 ## Markenarchitektur
 
-Es gibt eine Marke für alles: die Dachmarke **Bleifuß**. Die Fuhrpark-App ist ein Werkzeug unter dieser Dachmarke. Sie hat kein eigenes Logo und keine eigenen Farben; ihr Name beschreibt, was sie tut (CS#1799).
+Es gibt eine Marke für alles: die Dachmarke **Bleifuß**. Die Fuhrpark-App ist ein Werkzeug unter dieser Dachmarke. Sie hat kein eigenes Logo und keine eigenen Farben; ihr Name beschreibt, was sie tut (RQ#1799).
 
 Unter welchem Namen die App in den App-Stores steht, ist noch offen (CO#1880).
 

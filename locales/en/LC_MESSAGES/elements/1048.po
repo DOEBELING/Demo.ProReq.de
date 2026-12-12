@@ -21,18 +21,18 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1048.md:3
-msgid "WA#1048 Sprint Planning am Montag"
+msgid "RQ#1048 Sprint Planning am Montag"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1048.md:9
 msgid ""
 "Am ersten Montag jedes Sprints planen die Developers mit Clara Neumeier "
 "den Sprint, höchstens zwei Stunden lang. Sie wählen nur Slices, die die "
-"Definition of Ready erfüllen (WA#1041)."
+"Definition of Ready erfüllen (RQ#1041)."
 msgstr ""
 "On the first Monday of every sprint, the Developers plan the sprint with "
 "Clara Neumeier, for two hours at most. They choose only slices that meet "
-"the Definition of Ready (WA#1041)."
+"the Definition of Ready (RQ#1041)."
 
 #: ../../../../../elements/1000-1999/1048.md:11
 msgid ""

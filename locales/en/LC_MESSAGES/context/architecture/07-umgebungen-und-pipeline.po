@@ -185,10 +185,10 @@ msgstr "Mocks"
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
 msgid ""
 "erfundene Daten; echte Bescheide nur nach der Arbeitsvereinbarung zu "
-"Fahrerdaten (WA#1047)"
+"Fahrerdaten (RQ#1047)"
 msgstr ""
 "invented data; real notices only under the working agreement on driver "
-"data (WA#1047)"
+"data (RQ#1047)"
 
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
 msgid "Abnahme"

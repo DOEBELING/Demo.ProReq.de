@@ -21,7 +21,7 @@ Die Schwäche hat die Geschäftsführung gleich mitgenannt: Bei so einem Namen g
 
 Der Claim fasst den Markenkern in fünf Wörtern. Bleifuß verspricht Kundinnen und Kunden Tempo bei der Zustellung. Den eigenen Leuten verspricht Bleifuß, dass niemand für dieses Tempo seinen Führerschein riskieren muss.
 
-Das Logo erzählt dasselbe: ein Fuß mit kleinen Flügeln. Er ist leicht und flink, aber er tritt nicht aufs Gas. Und er steht immer gerade (CS#1791).
+Das Logo erzählt dasselbe: ein Fuß mit kleinen Flügeln. Er ist leicht und flink, aber er tritt nicht aufs Gas. Und er steht immer gerade (RQ#1791).
 
 ## Werte
 
@@ -38,6 +38,6 @@ Das Verhalten des Kurierdienstes zeigt die Marke stärker als jedes Logo. Für d
 
 - Ein Strafzettel ist kein Urteil über eine Person. Die Fuhrparkleitung spricht zuerst mit der Fahrerin oder dem Fahrer, bevor sie ihren Namen der Bußgeldstelle nennt.
 - Niemand wird öffentlich mit seinen Verstößen gezeigt. Gewürdigt wird, wer gut fährt: der Schutzengel des Monats (CX#1767).
-- Ein Witz trifft nie eine Person (CS#1796).
+- Ein Witz trifft nie eine Person (RQ#1796).
 
 Wie diese Haltung in Anforderungen wird, steht in den Use Cases der Bußgeldbearbeitung und der Monatsauswertung. Das Kapitel „Sprache und Tonalität“ sagt, wie die Marke dabei spricht.

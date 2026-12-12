@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1041.md:3
-msgid "WA#1041 Definition of Ready für Slices"
+msgid "RQ#1041 Definition of Ready für Slices"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1041.md:9

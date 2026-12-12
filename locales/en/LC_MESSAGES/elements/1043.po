@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1043.md:3
-msgid "WA#1043 Vier-Augen-Prüfung des Konzepts mit dem Kunden"
+msgid "RQ#1043 Vier-Augen-Prüfung des Konzepts mit dem Kunden"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1043.md:9

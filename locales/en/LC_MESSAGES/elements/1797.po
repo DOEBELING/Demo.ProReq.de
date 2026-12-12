@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1797.md:3
-msgid "CS#1797 Hausschrift Bleifuß Grotesk"
+msgid "RQ#1797 Hausschrift Bleifuß Grotesk"
 msgstr ""
 
 #: ../../source/elements/1797.md:8

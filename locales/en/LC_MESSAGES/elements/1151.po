@@ -123,7 +123,7 @@ msgstr ""
 #: ../../source/elements/1151.md:53
 msgid ""
 "[Die Pranger-Gegner sehen die App nicht mehr als Überwachung<sup class"
-"=\"proreq-id\">CS#1161</sup>](1161.md)"
+"=\"proreq-id\">GO#1161</sup>](1161.md)"
 msgstr ""
 
 #: ../../source/elements/1151.md:61

@@ -46,3 +46,14 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+#: ../../source/elements/1225.md:1
+msgid "Anteil der Bußgelder mit Beleg beim Monatsabschluss"
+msgstr "Share of fines with a receipt at the monthly closing"
+
+#: ../../source/elements/1225.md:1
+msgid "etwa 70 % (2025)"
+msgstr "about 70 % (2025)"
+
+#: ../../source/elements/1225.md:1
+msgid "100 %"
+msgstr "100 %"

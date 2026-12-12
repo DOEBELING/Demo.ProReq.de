@@ -269,10 +269,10 @@ msgstr "The logo and the symbol belong to the courier service."
 #: ../../source/context/files-and-templates.md:45
 msgid ""
 "Die Hausschrift ist für Druck, Fahrzeuge und Website lizenziert, nicht "
-"für Apps (CS#1797)."
+"für Apps (RQ#1797)."
 msgstr ""
 "The house font is licensed for print, vehicles and the website, not for "
-"apps (CS#1797)."
+"apps (RQ#1797)."
 
 #: ../../source/context/files-and-templates.md:46
 msgid ""

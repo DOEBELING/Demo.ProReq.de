@@ -41,8 +41,8 @@ msgid "Oberfläche der Fuhrpark-App"
 msgstr "User interface of the Fleet App"
 
 #: ../../source/context/applications.md:15
-msgid "**App-Icon:** das Bildzeichen in Weiß auf Bleifuß-Orange (CS#1792)."
-msgstr "**App icon:** the symbol in white on Bleifuß Orange (CS#1792)."
+msgid "**App-Icon:** das Bildzeichen in Weiß auf Bleifuß-Orange (RQ#1792)."
+msgstr "**App icon:** the symbol in white on Bleifuß Orange (RQ#1792)."
 
 #: ../../source/context/applications.md:16
 msgid ""
@@ -58,17 +58,17 @@ msgstr "**Header of every view:** title in Asphalt on Wing White, without a logo
 
 #: ../../source/context/applications.md:18
 msgid ""
-"**Untere Leiste:** vier Reiter mit Linien-Icons (CS#1795); der aktive "
+"**Untere Leiste:** vier Reiter mit Linien-Icons (RQ#1795); der aktive "
 "Reiter ist Bleifuß-Orange."
 msgstr ""
-"**Bottom bar:** four tabs with line icons (CS#1795); the active tab is "
+"**Bottom bar:** four tabs with line icons (RQ#1795); the active tab is "
 "Bleifuß orange."
 
 #: ../../source/context/applications.md:19
 msgid ""
 "**Hauptschaltfläche:** Bleifuß-Orange mit Beschriftung in Asphalt "
-"(CS#1790)."
-msgstr "**Main button:** Bleifuß orange with a label in asphalt (CS#1790)."
+"(RQ#1790)."
+msgstr "**Main button:** Bleifuß orange with a label in asphalt (RQ#1790)."
 
 #: ../../source/context/applications.md:20
 msgid ""
@@ -137,12 +137,12 @@ msgstr ""
 #: ../../source/context/applications.md:33
 msgid ""
 "**Heck:** das gestapelte Logo mit dem Claim „Schnell. Aber nicht zu "
-"schnell.“ und die interne Nummer des Fahrzeugs (CS#1801). Bei den "
+"schnell.“ und die interne Nummer des Fahrzeugs (RQ#1801). Bei den "
 "Transportern ist der Aufkleber 60 cm breit, bei den kleinen Elektroautos "
 "40 cm. Die Nummer steht rechts unten, 8 cm hoch, in Asphalt."
 msgstr ""
 "**Rear:** the stacked logo with the claim “Fast. But not too fast.” and "
-"the internal number of the vehicle (CS#1801). On the vans the sticker is "
+"the internal number of the vehicle (RQ#1801). On the vans the sticker is "
 "60 cm wide, on the small electric cars 40 cm. The number is at the bottom"
 " right, 8 cm high, in asphalt."
 
@@ -179,10 +179,10 @@ msgstr ""
 #: ../../source/context/applications.md:41
 msgid ""
 "**Mailsignatur:** Name, Funktion, Telefon nach der Markenregel zu "
-"Schreibweisen (CS#1802), ohne Logo-Grafik."
+"Schreibweisen (RQ#1802), ohne Logo-Grafik."
 msgstr ""
 "**Email signature:** name, role, phone, following the brand rule on "
-"spelling (CS#1802), without a logo image."
+"spelling (RQ#1802), without a logo image."
 
 #: ../../source/context/applications.md:42
 msgid ""

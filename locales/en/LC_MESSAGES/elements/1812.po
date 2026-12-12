@@ -60,10 +60,10 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1812.md:18
 msgid ""
-"Die Texte der Fuhrpark-App folgen derselben Wahl (CS#1800). So spricht "
+"Die Texte der Fuhrpark-App folgen derselben Wahl (RQ#1800). So spricht "
 "das Konzept wie das Produkt."
 msgstr ""
-"The texts of the Fleet App follow the same choice (CS#1800). So the "
+"The texts of the Fleet App follow the same choice (RQ#1800). So the "
 "concept speaks like the product."
 
 #: ../../../../../elements/1000-1999/1812.md:19

@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1799.md:3
-msgid "CS#1799 Name der Fuhrpark-App"
+msgid "RQ#1799 Name der Fuhrpark-App"
 msgstr ""
 
 #: ../../source/elements/1799.md:8
@@ -151,13 +151,13 @@ msgstr ""
 #: ../../source/elements/1799.md:45
 msgid ""
 "\\- **A (empfohlen):** „Bleifuß Fuhrpark“. Der Name nennt Absender und "
-"Zweck, und in der App heißt sie weiter „Fuhrpark-App“ (CS#1799). Die "
+"Zweck, und in der App heißt sie weiter „Fuhrpark-App“ (RQ#1799). Die "
 "Beschreibung im Store sagt im ersten Satz, dass die App nur für "
 "Beschäftigte ist."
 msgstr ""
 "\\- **A (recommended):** “Bleifuß Fuhrpark”. The name says who sends it "
 "and what it is for, and inside the app it is still called “Fleet App” "
-"(CS#1799). The first sentence of the store description says that the app "
+"(RQ#1799). The first sentence of the store description says that the app "
 "is only for employees."
 
 #: ../../source/elements/1799.md:46

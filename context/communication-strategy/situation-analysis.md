@@ -55,7 +55,7 @@ Neues erfährt man im Kurierdienst aus der Frühbesprechung im Depot, vom Aushan
 
 - Die Betriebsvereinbarung zur App regelt, wer welche Daten sieht. Grundlage ist § 87 Abs. 1 Nr. 6 BetrVG.
 - Die Datenschutz-Folgenabschätzung nach Art. 35 DSGVO begleitet Dr. Miriam Sauer (PE#1112).
-- Das Corporate Design des Kurierdienstes setzt Orange nur als Akzent ein (CS#1790). Das Logo steht nie schräg (CS#1791).
+- Das Corporate Design des Kurierdienstes setzt Orange nur als Akzent ein (RQ#1790). Das Logo steht nie schräg (RQ#1791).
 - Ein Budget steht nicht im Buch; die Einstellung des Projekts lässt keine Zahlen zu.
 
 **Folge:** Jede Maßnahme beachtet die Regeln der Marke. Keine Maßnahme zeigt Namen zusammen mit Verstößen.

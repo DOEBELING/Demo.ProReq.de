@@ -123,6 +123,6 @@ msgstr ""
 #: ../../source/elements/1150.md:53
 msgid ""
 "[Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett<sup"
-" class=\"proreq-id\">CS#1160</sup>](1160.md)"
+" class=\"proreq-id\">GO#1160</sup>](1160.md)"
 msgstr ""
 
