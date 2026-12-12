@@ -3,7 +3,7 @@
 type: project_settings
 framework: {repository: DOEBELING/ProReq, version: v0}
 languages: {primary: de, secondary: [en]}
-ai: {provider: anthropic, endpoint: default, access: claude_cli, oauth_token_secret: CLAUDE_CODE_OAUTH_TOKEN}
+ai: {provider: anthropic, endpoint: default, access: api, api_key_secret: PROREQ_AI_API_KEY}
 models:
   precheck: {id: claude-haiku-5-5}
   main: {id: claude-sonnet-5-5, effort: medium}
