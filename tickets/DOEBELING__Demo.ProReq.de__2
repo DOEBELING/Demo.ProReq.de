@@ -1,0 +1,27 @@
+{
+  "ticket": {
+    "system": "github",
+    "repository": "DOEBELING/Demo.ProReq.de",
+    "number": 2,
+    "key": null
+  },
+  "entries": [
+    {
+      "ticket": {
+        "system": "github",
+        "repository": "DOEBELING/Demo.ProReq.de",
+        "number": 2,
+        "key": null
+      },
+      "created": "2026-12-12T02:05:38Z",
+      "trigger": "new issue",
+      "actor": {
+        "system": "github",
+        "login": "ADoebeling-AI",
+        "display_name": null
+      }
+    }
+  ],
+  "attempts": [],
+  "notes": []
+}
