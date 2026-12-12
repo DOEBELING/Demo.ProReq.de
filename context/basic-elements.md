@@ -17,17 +17,17 @@ Das Logo besteht aus zwei Teilen: dem Bildzeichen, einem Fuß mit zwei kleinen F
 
 Farbvarianten: vollfarbig (Bildzeichen orange, Wortmarke Asphalt), einfarbig Asphalt und negativ in Weiß auf Asphalt oder Orange.
 
-![Logo Bleifuß in Farbe: oranger Fuß mit dunklen Flügeln an der Ferse, daneben die Wortmarke in Asphalt](bleifuss-logo.svg)
+![Logo Bleifuß in Farbe: oranger Fuß mit dunklen Flügeln an der Ferse, daneben die Wortmarke in Asphalt](corporate-identity/logo/bleifuss-logo.svg)
 
-![Logo Bleifuß in Weiß auf Asphalt, die Flügel in Orange](bleifuss-logo-weiss.svg)
+![Logo Bleifuß in Weiß auf Asphalt, die Flügel in Orange](corporate-identity/logo/bleifuss-logo-weiss.svg)
 
 Auf hellem Grund steht das Logo in Farbe, auf dunklem Grund in Weiß mit orangen Flügeln. Das Bildzeichen allein ist das App-Icon der Fuhrpark-App: weißer Flügelfuß mit Flügeln in Asphalt auf Bleifuß-Orange, darunter ein kurzer Strich in Asphalt.
 
-![App-Icon der Fuhrpark-App: weißer Flügelfuß auf Bleifuß-Orange mit Strich in Asphalt](bleifuss-app-icon.svg)
+![App-Icon der Fuhrpark-App: weißer Flügelfuß auf Bleifuß-Orange mit Strich in Asphalt](corporate-identity/logo/bleifuss-app-icon.svg)
 
 Schutzzone und Mindestgröße regelt eine Markenregel (RQ#1792). Das Logo steht immer waagerecht (RQ#1791).
 
-![Schutzzone: die halbe Höhe des Flügelfußes auf jeder Seite; Mindestgröße 24 px am Bildschirm und 12 mm im Druck](bleifuss-schutzzone.svg)
+![Schutzzone: die halbe Höhe des Flügelfußes auf jeder Seite; Mindestgröße 24 px am Bildschirm und 12 mm im Druck](corporate-identity/logo/bleifuss-schutzzone.svg)
 
 Falsch sind zum Beispiel:
 
@@ -52,7 +52,7 @@ Falsch sind zum Beispiel:
 
 Bleifuß-Orange ist nur Akzent (RQ#1790). Rot und Grün tragen nie allein eine Bedeutung; ein Icon oder ein Wort steht immer dabei, damit Menschen mit Rot-Grün-Schwäche sie unterscheiden.
 
-![Die neun Farben der Marke mit Hex-Wert, Zweck und Kontrast](bleifuss-farben.svg)
+![Die neun Farben der Marke mit Hex-Wert, Zweck und Kontrast](corporate-identity/colour/bleifuss-farben.svg)
 
 ### Kontrast
 
@@ -92,7 +92,7 @@ Ein schräger Streifen in Bleifuß-Orange, der „Tempostreifen“, läuft an Fa
 
 ## Bildsprache
 
-![Linien-Icons mit runden Enden: Fahrzeug, Schlüssel, Strafzettel, Schutzengel](bleifuss-icons.svg)
+![Linien-Icons mit runden Enden: Fahrzeug, Schlüssel, Strafzettel, Schutzengel](corporate-identity/icons/bleifuss-icons.svg)
 
 - **Fotos:** echte Fahrzeuge im Depot und auf der Tour, bei Tag, mit Menschen nur, wenn sie zugestimmt haben. Keine Fotos von Blitzern, Unfällen oder Strafzetteln mit lesbaren Daten.
 - **Illustrationen:** flache Flächen in den Hausfarben, ohne Verlauf.
