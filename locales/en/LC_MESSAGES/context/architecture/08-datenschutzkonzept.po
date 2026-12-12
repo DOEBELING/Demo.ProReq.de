@@ -121,10 +121,10 @@ msgstr "How the architecture protects"
 #: ../../source/context/architecture/08-datenschutzkonzept.md:23
 msgid ""
 "**Pseudonyme in der Auswertung.** Der Auswertungsdienst kennt keine Namen"
-" (ARC9#1683); nur der Buchungsdienst löst sie auf (ARC8#1669)."
+" (ARC9#1683); nur der Buchungsdienst löst sie auf (RQ#1669)."
 msgstr ""
 "**Pseudonyms in the evaluation.** The evaluation service knows no names "
-"(ARC9#1683); only the booking service resolves them (ARC8#1669)."
+"(ARC9#1683); only the booking service resolves them (RQ#1669)."
 
 #: ../../source/context/architecture/08-datenschutzkonzept.md:24
 msgid ""
@@ -138,11 +138,11 @@ msgstr ""
 msgid ""
 "**Verschlüsselte Fotos.** Fotos liegen verschlüsselt auf dem Gerät und im"
 " Backend (RQ#1638); vor dem Hochladen fallen die EXIF-Daten weg "
-"(ARC8#1662)."
+"(RQ#1662)."
 msgstr ""
 "**Encrypted photos.** Photos are stored encrypted on the device and in "
 "the backend (RQ#1638); the EXIF data is removed before upload "
-"(ARC8#1662)."
+"(RQ#1662)."
 
 #: ../../source/context/architecture/08-datenschutzkonzept.md:26
 msgid ""
@@ -153,10 +153,10 @@ msgstr "**A log of every access.** Every look at a ticket is logged (RQ#1639)."
 #: ../../source/context/architecture/08-datenschutzkonzept.md:27
 msgid ""
 "**Keine Namen in Hinweisen und Protokollen.** Push-Hinweise und "
-"technische Protokolle tragen nur Nummern (ARC8#1663)."
+"technische Protokolle tragen nur Nummern (RQ#1663)."
 msgstr ""
 "**No names in notices and logs.** Push notices and technical logs carry "
-"only numbers (ARC8#1663)."
+"only numbers (RQ#1663)."
 
 #: ../../source/context/architecture/08-datenschutzkonzept.md:28
 msgid ""

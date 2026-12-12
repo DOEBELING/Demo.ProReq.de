@@ -172,7 +172,7 @@ msgstr ""
 #: ../../source/elements/1683.md:30
 msgid ""
 "[Die Auswertung kennt nur Pseudonyme<sup class=\"proreq-"
-"id\">ARC8#1669</sup>](1669.md)"
+"id\">RQ#1669</sup>](1669.md)"
 msgstr ""
 
 #: ../../source/elements/1683.md:38

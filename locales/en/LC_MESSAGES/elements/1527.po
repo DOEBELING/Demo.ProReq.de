@@ -43,10 +43,10 @@ msgstr ""
 #: ../../source/elements/1527.md:16
 msgid ""
 "Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst "
-"(ARC8#1668), nur erfundene Testdaten (ARC8#1667)."
+"(RQ#1668), nur erfundene Testdaten (RQ#1667)."
 msgstr ""
 "Test environment with mocks for text recognition, company account and "
-"push service (ARC8#1668), only invented test data (ARC8#1667)."
+"push service (RQ#1668), only invented test data (RQ#1667)."
 
 #: ../../source/elements/1527.md:18
 msgid "Testdaten"

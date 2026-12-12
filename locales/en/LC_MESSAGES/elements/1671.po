@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1671.md:3
-msgid "ARC8#1671 Neue Bildschirme mit Screenreader prüfen"
+msgid "RQ#1671 Neue Bildschirme mit Screenreader prüfen"
 msgstr ""
 
 #: ../../source/elements/1671.md:8

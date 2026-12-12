@@ -194,11 +194,11 @@ msgstr ""
 #: ../../source/elements/1610.md:79
 msgid ""
 "**Maßnahmen:** Vertrag zur Auftragsverarbeitung mit Speicherung null; "
-"Übertragung nur verschlüsselt; die App entfernt EXIF-Daten (ARC8#1662); "
+"Übertragung nur verschlüsselt; die App entfernt EXIF-Daten (RQ#1662); "
 "der Dienst sieht weder Buchung noch Namen aus der App."
 msgstr ""
 "**Measures:** data processing agreement with zero storage; encrypted "
-"transfer only; the app removes EXIF data (ARC8#1662); the service sees "
+"transfer only; the app removes EXIF data (RQ#1662); the service sees "
 "neither the booking nor names from the app."
 
 #: ../../source/elements/1610.md:81

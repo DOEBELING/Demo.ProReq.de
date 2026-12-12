@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1664.md:3
-msgid "ARC8#1664 Jeder Merge nach main läuft durch die Pipeline des Kunden"
+msgid "RQ#1664 Jeder Merge nach main läuft durch die Pipeline des Kunden"
 msgstr ""
 
 #: ../../source/elements/1664.md:8

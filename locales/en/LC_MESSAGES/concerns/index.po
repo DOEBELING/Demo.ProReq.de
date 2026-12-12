@@ -1233,11 +1233,11 @@ msgstr ""
 #: ../../source/concerns/index.md:327
 msgid ""
 "**Maßnahmen:** Vertrag zur Auftragsverarbeitung mit Speicherung null; "
-"Übertragung nur verschlüsselt; die App entfernt EXIF-Daten (ARC8#1662); "
+"Übertragung nur verschlüsselt; die App entfernt EXIF-Daten (RQ#1662); "
 "der Dienst sieht weder Buchung noch Namen aus der App."
 msgstr ""
 "**Measures:** data processing agreement with zero storage; encrypted "
-"transfer only; the app removes EXIF data (ARC8#1662); the service sees "
+"transfer only; the app removes EXIF data (RQ#1662); the service sees "
 "neither the booking nor names from the app."
 
 #: ../../source/concerns/index.md:329
@@ -1415,10 +1415,10 @@ msgstr ""
 #: ../../source/concerns/index.md:383
 msgid ""
 "Auf der Testumgebung ersetzt ein Mock den Texterkennungsdienst "
-"(ARC8#1668). Neue Formulare von Bußgeldstellen fallen dort nicht auf."
+"(RQ#1668). Neue Formulare von Bußgeldstellen fallen dort nicht auf."
 msgstr ""
 "In the test environment, a mock replaces the text recognition service "
-"(ARC8#1668). New forms from fine offices go unnoticed there."
+"(RQ#1668). New forms from fine offices go unnoticed there."
 
 #: ../../source/concerns/index.md:385
 msgid ""
@@ -1467,11 +1467,11 @@ msgstr ""
 
 #: ../../source/concerns/index.md:396
 msgid ""
-"Die Pipeline des Kurierdienstes signiert App und Backend (ARC8#1665). Wer"
+"Die Pipeline des Kurierdienstes signiert App und Backend (RQ#1665). Wer"
 " dort Rechte zum Pflegen des Projekts hat, kann eine Version mit fremdem "
 "Code signieren lassen."
 msgstr ""
-"The courier service's pipeline signs the app and the backend (ARC8#1665)."
+"The courier service's pipeline signs the app and the backend (RQ#1665)."
 " Whoever has rights to maintain the project there can have a version with"
 " foreign code signed."
 
