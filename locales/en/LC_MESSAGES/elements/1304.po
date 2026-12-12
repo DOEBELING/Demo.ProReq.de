@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1304.md:3
-msgid "CX#1304 Buchhaltung"
+msgid "PE#1304 Buchhaltung"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1304.md:9

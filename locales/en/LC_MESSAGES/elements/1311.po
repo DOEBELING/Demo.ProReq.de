@@ -141,7 +141,7 @@ msgid "Use-Case-Diagramm"
 msgstr ""
 
 #: ../../source/elements/1311.md:132
-msgid "[CX#1303 Fuhrparkleitung](1303.md)"
+msgid "[PE#1303 Fuhrparkleitung](1303.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:133 ../../source/elements/1311.md:138
@@ -164,7 +164,7 @@ msgid "[UC#1326 Fahrer der Bußgeldstelle benennen](1326.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:137 ../../source/elements/1311.md:157
-msgid "[CX#1304 Buchhaltung](1304.md)"
+msgid "[PE#1304 Buchhaltung](1304.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:139 ../../source/elements/1311.md:162
@@ -179,7 +179,7 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1311.md:142 ../../source/elements/1311.md:149
-msgid "[CX#1301 Fahrerin oder Fahrer](1301.md)"
+msgid "[PE#1301 Fahrerin oder Fahrer](1301.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:143
@@ -198,7 +198,7 @@ msgid "[UC#1329 Mit dem Firmenkonto anmelden](1329.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:150
-msgid "[CX#1302 Disponentin oder Disponent](1302.md)"
+msgid "[PE#1302 Disponentin oder Disponent](1302.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:151
@@ -254,6 +254,6 @@ msgid "Actor"
 msgstr ""
 
 #: ../../source/elements/1311.md:201
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
 msgstr ""
 

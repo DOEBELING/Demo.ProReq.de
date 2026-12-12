@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1303.md:3
-msgid "CX#1303 Fuhrparkleitung"
+msgid "PE#1303 Fuhrparkleitung"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1303.md:9
@@ -191,10 +191,10 @@ msgstr ""
 
 #: ../../source/elements/1303.md:67
 msgid ""
-"\\- **A (empfohlen):** die Fuhrparkleitung direkt in der App (CX#1303). "
+"\\- **A (empfohlen):** die Fuhrparkleitung direkt in der App (PE#1303). "
 "Sie kennt jeden Zu- und Abgang zuerst."
 msgstr ""
-"\\- **A (recommended):** fleet management directly in the app (CX#1303). "
+"\\- **A (recommended):** fleet management directly in the app (PE#1303). "
 "It knows about every person who joins or leaves first."
 
 #: ../../source/elements/1303.md:68

@@ -123,7 +123,7 @@ msgid "Use-Case-Diagramm"
 msgstr ""
 
 #: ../../source/elements/1312.md:104
-msgid "[CX#1303 Fuhrparkleitung](1303.md)"
+msgid "[PE#1303 Fuhrparkleitung](1303.md)"
 msgstr ""
 
 #: ../../source/elements/1312.md:105 ../../source/elements/1312.md:109
@@ -140,7 +140,7 @@ msgid "[UC#1319 Schutzengel des Monats ehren](1319.md)"
 msgstr ""
 
 #: ../../source/elements/1312.md:108 ../../source/elements/1312.md:119
-msgid "[CX#1301 Fahrerin oder Fahrer](1301.md)"
+msgid "[PE#1301 Fahrerin oder Fahrer](1301.md)"
 msgstr ""
 
 #: ../../source/elements/1312.md:110 ../../source/elements/1312.md:114
@@ -202,6 +202,6 @@ msgid "Actor"
 msgstr ""
 
 #: ../../source/elements/1312.md:155
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
 msgstr ""
 

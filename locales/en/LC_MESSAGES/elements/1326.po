@@ -137,7 +137,7 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1326.md:88
-msgid "[Buchhaltung<sup class=\"proreq-id\">CX#1304</sup>](1304.md)"
+msgid "[Buchhaltung<sup class=\"proreq-id\">PE#1304</sup>](1304.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:89
@@ -159,6 +159,6 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1326.md:93
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
 msgstr ""
 
