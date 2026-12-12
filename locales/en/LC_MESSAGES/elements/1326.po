@@ -125,7 +125,7 @@ msgstr ""
 #: ../../source/elements/1326.md:80
 msgid ""
 "[Strafzettel erreichen den Fahrer zu spät<sup class=\"proreq-"
-"id\">CS#1210</sup>](1210.md)"
+"id\">CO#1210</sup>](1210.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md
