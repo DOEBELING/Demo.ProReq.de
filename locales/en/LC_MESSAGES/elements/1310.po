@@ -140,7 +140,7 @@ msgid "Use-Case-Diagramm"
 msgstr ""
 
 #: ../../source/elements/1310.md:128 ../../source/elements/1310.md:151
-msgid "[CX#1302 Disponentin oder Disponent](1302.md)"
+msgid "[PE#1302 Disponentin oder Disponent](1302.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:129 ../../source/elements/1310.md:133
@@ -159,7 +159,7 @@ msgstr ""
 
 #: ../../source/elements/1310.md:132 ../../source/elements/1310.md:138
 #: ../../source/elements/1310.md:144
-msgid "[CX#1301 Fahrerin oder Fahrer](1301.md)"
+msgid "[PE#1301 Fahrerin oder Fahrer](1301.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:134 ../../source/elements/1310.md:149
@@ -195,7 +195,7 @@ msgid "[CX#1602 Push-Dienst der Mobilplattformen](1602.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:158
-msgid "[CX#1303 Fuhrparkleitung](1303.md)"
+msgid "[PE#1303 Fuhrparkleitung](1303.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:165
@@ -241,6 +241,6 @@ msgid "Actor"
 msgstr ""
 
 #: ../../source/elements/1310.md:196
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
 msgstr ""
 

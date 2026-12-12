@@ -45,12 +45,12 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1811.md:13
 msgid ""
 "Erlaubte Rollen sind die Akteure des Use-Case-Modells: Fahrerin oder "
-"Fahrer (CX#1301), Disponentin oder Disponent (CX#1302), Fuhrparkleitung "
-"(CX#1303) und Buchhaltung (CX#1304)."
+"Fahrer (PE#1301), Disponentin oder Disponent (PE#1302), Fuhrparkleitung "
+"(PE#1303) und Buchhaltung (PE#1304)."
 msgstr ""
-"Allowed roles are the actors of the use case model: driver (CX#1301), "
-"dispatcher (CX#1302), fleet management (CX#1303) and accounting "
-"(CX#1304)."
+"Allowed roles are the actors of the use case model: driver (PE#1301), "
+"dispatcher (PE#1302), fleet management (PE#1303) and accounting "
+"(PE#1304)."
 
 #: ../../../../../elements/1000-1999/1811.md:15
 msgid ""

@@ -123,7 +123,7 @@ msgid "spielt"
 msgstr ""
 
 #: ../../source/elements/1122.md:58
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
 msgstr ""
 
 #: ../../source/elements/1122.md:59

@@ -119,7 +119,7 @@ msgid "spielt"
 msgstr ""
 
 #: ../../source/elements/1120.md:57
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:58

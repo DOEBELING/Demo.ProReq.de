@@ -43,19 +43,19 @@ msgid "Textfassung des Diagramms"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:38
-msgid "[CX#1301 Fahrerin oder Fahrer](../elements/1301.md)"
+msgid "[PE#1301 Fahrerin oder Fahrer](../elements/1301.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:39
-msgid "[CX#1302 Disponentin oder Disponent](../elements/1302.md)"
+msgid "[PE#1302 Disponentin oder Disponent](../elements/1302.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:40
-msgid "[CX#1303 Fuhrparkleitung](../elements/1303.md)"
+msgid "[PE#1303 Fuhrparkleitung](../elements/1303.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:41
-msgid "[CX#1304 Buchhaltung](../elements/1304.md)"
+msgid "[PE#1304 Buchhaltung](../elements/1304.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:42
@@ -103,7 +103,7 @@ msgid "[Fahrerin oder Fahrer](../elements/1301.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:58
-msgid "<span class=\"c-id\">CX#1301</span>"
+msgid "<span class=\"c-id\">PE#1301</span>"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:59
@@ -121,7 +121,7 @@ msgid "[Disponentin oder Disponent](../elements/1302.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:62
-msgid "<span class=\"c-id\">CX#1302</span>"
+msgid "<span class=\"c-id\">PE#1302</span>"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:65
@@ -129,7 +129,7 @@ msgid "[Fuhrparkleitung](../elements/1303.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:66
-msgid "<span class=\"c-id\">CX#1303</span>"
+msgid "<span class=\"c-id\">PE#1303</span>"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:68
@@ -143,7 +143,7 @@ msgid "[Buchhaltung](../elements/1304.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:70
-msgid "<span class=\"c-id\">CX#1304</span>"
+msgid "<span class=\"c-id\">PE#1304</span>"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:75

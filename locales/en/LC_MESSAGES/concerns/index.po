@@ -856,10 +856,10 @@ msgstr ""
 
 #: ../../source/concerns/index.md:220
 msgid ""
-"\\- **A (empfohlen):** die Fuhrparkleitung direkt in der App (CX#1303). "
+"\\- **A (empfohlen):** die Fuhrparkleitung direkt in der App (PE#1303). "
 "Sie kennt jeden Zu- und Abgang zuerst."
 msgstr ""
-"\\- **A (recommended):** fleet management directly in the app (CX#1303). "
+"\\- **A (recommended):** fleet management directly in the app (PE#1303). "
 "It knows about every person who joins or leaves first."
 
 #: ../../source/concerns/index.md:221

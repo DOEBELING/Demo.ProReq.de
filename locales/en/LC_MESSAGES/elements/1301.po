@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1301.md:3
-msgid "CX#1301 Fahrerin oder Fahrer"
+msgid "PE#1301 Fahrerin oder Fahrer"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1301.md:9
