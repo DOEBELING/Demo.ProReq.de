@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1793.md:3
-msgid "CS#1793 Du in der App"
+msgid "RQ#1793 Du in der App"
 msgstr ""
 
 #: ../../source/elements/1793.md:8

@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1161.md:3
-msgid "CS#1161 Die Pranger-Gegner sehen die App nicht mehr als Überwachung"
+msgid "GO#1161 Die Pranger-Gegner sehen die App nicht mehr als Überwachung"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1161.md:17
@@ -125,7 +125,7 @@ msgstr ""
 #: ../../source/elements/1161.md:56
 msgid ""
 "[Die Pranger-Gegner erleben den Schutzengel des Monats als "
-"Anerkennung<sup class=\"proreq-id\">CS#1162</sup>](1162.md)"
+"Anerkennung<sup class=\"proreq-id\">GO#1162</sup>](1162.md)"
 msgstr ""
 
 #: ../../source/elements/1161.md:57

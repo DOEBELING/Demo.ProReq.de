@@ -35,10 +35,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1604.md:11
 msgid ""
 "**Die Fuhrpark-App sendet:** das Foto eines Anhörungsbogens, "
-"Verwarnungsgelds oder Bußgeldbescheids, ohne EXIF-Daten (ARC8#1662)."
+"Verwarnungsgelds oder Bußgeldbescheids, ohne EXIF-Daten (RQ#1662)."
 msgstr ""
 "**The Fleet App sends:** the photo of a hearing form, warning fine or "
-"penalty notice, without EXIF data (ARC8#1662)."
+"penalty notice, without EXIF data (RQ#1662)."
 
 #: ../../../../../elements/1000-1999/1604.md:12
 msgid ""
@@ -171,11 +171,11 @@ msgstr ""
 #: ../../source/elements/1604.md:56
 msgid ""
 "**Maßnahmen:** Vertrag zur Auftragsverarbeitung mit Speicherung null; "
-"Übertragung nur verschlüsselt; die App entfernt EXIF-Daten (ARC8#1662); "
+"Übertragung nur verschlüsselt; die App entfernt EXIF-Daten (RQ#1662); "
 "der Dienst sieht weder Buchung noch Namen aus der App."
 msgstr ""
 "**Measures:** data processing agreement with zero storage; encrypted "
-"transfer only; the app removes EXIF data (ARC8#1662); the service sees "
+"transfer only; the app removes EXIF data (RQ#1662); the service sees "
 "neither the booking nor names from the app."
 
 #: ../../source/elements/1604.md:58
@@ -224,10 +224,10 @@ msgstr ""
 #: ../../source/elements/1604.md:67
 msgid ""
 "Auf der Testumgebung ersetzt ein Mock den Texterkennungsdienst "
-"(ARC8#1668). Neue Formulare von Bußgeldstellen fallen dort nicht auf."
+"(RQ#1668). Neue Formulare von Bußgeldstellen fallen dort nicht auf."
 msgstr ""
 "In the test environment, a mock replaces the text recognition service "
-"(ARC8#1668). New forms from fine offices go unnoticed there."
+"(RQ#1668). New forms from fine offices go unnoticed there."
 
 #: ../../source/elements/1604.md:69
 msgid ""

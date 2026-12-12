@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1047.md:3
-msgid "WA#1047 Umgang mit Fahrer- und Bußgelddaten des Kurierdienstes"
+msgid "RQ#1047 Umgang mit Fahrer- und Bußgelddaten des Kurierdienstes"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1047.md:9

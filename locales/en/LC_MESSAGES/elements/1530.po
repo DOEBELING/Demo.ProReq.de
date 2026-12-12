@@ -43,10 +43,10 @@ msgstr ""
 #: ../../source/elements/1530.md:16
 msgid ""
 "Abnahmeumgebung in Größe der Produktion, Mocks für Firmenkonto und Push-"
-"Dienst (ARC8#1668)."
+"Dienst (RQ#1668)."
 msgstr ""
 "Acceptance environment at production size, mocks for the company account "
-"and the push service (ARC8#1668)."
+"and the push service (RQ#1668)."
 
 #: ../../source/elements/1530.md:18
 msgid "Testdaten"

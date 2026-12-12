@@ -10,9 +10,9 @@ Die Seite sagt, was der Kurierdienst von der Projektabwicklung verlangt und was 
 ## Was der Kurierdienst verlangt
 
 - **Eine Ansprechperson je Seite.** Für DÖBELING ist das Clara Neumeier (PE#1101), für den Kurierdienst Petra Wendel (PE#1106).
-- **Ein Review alle zwei Wochen.** Die Fuhrparkleitung sieht den Stand im Sprint Review (WA#1044).
+- **Ein Review alle zwei Wochen.** Die Fuhrparkleitung sieht den Stand im Sprint Review (RQ#1044).
 - **Der Code beim Kunden.** Gebaut wird nur in der Pipeline des Kurierdienstes (RQ#1615); der Code wird dorthin gespiegelt.
-- **Umgang mit den Daten des Kunden.** Er folgt der Arbeitsvereinbarung zu Fahrer- und Bußgelddaten (WA#1047).
+- **Umgang mit den Daten des Kunden.** Er folgt der Arbeitsvereinbarung zu Fahrer- und Bußgelddaten (RQ#1047).
 
 ## Lieferungen
 

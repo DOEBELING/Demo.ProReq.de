@@ -97,12 +97,12 @@ msgstr ""
 #: ../../source/elements/1191.md:38
 msgid ""
 "[Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett<sup"
-" class=\"proreq-id\">CS#1160</sup>](1160.md)"
+" class=\"proreq-id\">GO#1160</sup>](1160.md)"
 msgstr ""
 
 #: ../../source/elements/1191.md:39
 msgid ""
 "[Die Pranger-Gegner sehen die App nicht mehr als Überwachung<sup class"
-"=\"proreq-id\">CS#1161</sup>](1161.md)"
+"=\"proreq-id\">GO#1161</sup>](1161.md)"
 msgstr ""
 

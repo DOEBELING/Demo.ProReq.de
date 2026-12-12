@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1663.md:3
-msgid "ARC8#1663 Hinweise und Protokolle ohne Klarnamen"
+msgid "RQ#1663 Hinweise und Protokolle ohne Klarnamen"
 msgstr ""
 
 #: ../../source/elements/1663.md:8

@@ -51,7 +51,7 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1323.md:23
-msgid "[BP#1202 Fahrzeugvergabe mit der App](1202.md): 6"
+msgid "[UC#1202 Fahrzeugvergabe mit der App](1202.md): 6"
 msgstr ""
 
 #: ../../source/elements/1323.md:28
@@ -125,7 +125,7 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1323.md:87
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
 msgstr ""
 
 #: ../../source/elements/1323.md:88
@@ -141,7 +141,7 @@ msgstr ""
 #: ../../source/elements/1323.md:90
 msgid ""
 "[Fahrzeugvergabe mit der App<sup class=\"proreq-"
-"id\">BP#1202</sup>](1202.md)"
+"id\">UC#1202</sup>](1202.md)"
 msgstr ""
 
 #: ../../source/elements/1323.md:91
@@ -149,6 +149,6 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1323.md:92
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
 msgstr ""
 

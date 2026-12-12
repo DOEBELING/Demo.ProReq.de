@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/elements/1160.md:3
 msgid ""
-"CS#1160 Die Pünktlichstarter greifen zuerst zur App statt zum "
+"GO#1160 Die Pünktlichstarter greifen zuerst zur App statt zum "
 "Schlüsselbrett"
 msgstr ""
 

@@ -17,14 +17,14 @@ Das Team von DÖBELING Projektbüro arbeitet nach dem Scrum Guide 2020, mit weni
 
 - **Product Backlog:** die Tickets im Repository der App (`APP`), mit dem Product Goal „Jede Fahrt hat einen Namen“ (GO#1001).
 - **Sprint Backlog:** auf dem Board; das Sprint-Ziel steht nur dort.
-- **Increment:** mit der Definition of Done der Fuhrpark-App (WA#1040). Für Slices gilt zusätzlich die Definition of Ready (WA#1041).
+- **Increment:** mit der Definition of Done der Fuhrpark-App (RQ#1040). Für Slices gilt zusätzlich die Definition of Ready (RQ#1041).
 
 ## Events
 
-- Der Sprint dauert zwei Wochen (WA#1042).
-- Das Sprint Planning findet am ersten Montag statt (WA#1048).
-- Das Daily Scrum beginnt um 9:15 Uhr (WA#1045).
-- Das Sprint Review läuft mit der Fuhrparkleitung, jedes zweite Mal im Depot (WA#1044).
-- Die Sprint Retrospective folgt direkt auf das Review (WA#1046).
+- Der Sprint dauert zwei Wochen (RQ#1042).
+- Das Sprint Planning findet am ersten Montag statt (RQ#1048).
+- Das Daily Scrum beginnt um 9:15 Uhr (RQ#1045).
+- Das Sprint Review läuft mit der Fuhrparkleitung, jedes zweite Mal im Depot (RQ#1044).
+- Die Sprint Retrospective folgt direkt auf das Review (RQ#1046).
 
 Wichtige Termine mit dem Kunden stehen im Kalender. Nach acht Monaten gilt im Team: Die beste Retrospektive ist die, nach der das Schlüsselbrett leerer ist.

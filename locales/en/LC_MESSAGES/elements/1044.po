@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1044.md:3
-msgid "WA#1044 Sprint Review mit der Fuhrparkleitung"
+msgid "RQ#1044 Sprint Review mit der Fuhrparkleitung"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1044.md:9

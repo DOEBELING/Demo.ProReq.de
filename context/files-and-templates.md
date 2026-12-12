@@ -37,6 +37,6 @@ Die geschützten Teile darf nur die Geschäftsführung ändern; den Rest füllen
 ## Rechte
 
 - Logo und Bildzeichen gehören dem Kurierdienst.
-- Die Hausschrift ist für Druck, Fahrzeuge und Website lizenziert, nicht für Apps (CS#1797).
+- Die Hausschrift ist für Druck, Fahrzeuge und Website lizenziert, nicht für Apps (RQ#1797).
 - Die Fotos gehören dem Kurierdienst; Personen auf Fotos haben schriftlich zugestimmt.
 - Die Icons der App hat das DÖBELING Projektbüro für den Kurierdienst gezeichnet; die Rechte gingen mit der Abnahme an den Kurierdienst über.

@@ -46,20 +46,20 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1023.md:19
 msgid ""
-"Das Team beschreibt die Reise „Vom Schlüsselbrett zur Tour“ (UJ#1310) mit"
+"Das Team beschreibt die Reise „Vom Schlüsselbrett zur Tour“ (UC#1310) mit"
 " den Etappen Fahrzeug finden, Buchen, Abholen und Zurückgeben."
 msgstr ""
 "The team describes the journey \"From the key board to the route\" "
-"(UJ#1310) with the stages Find a vehicle, Book, Pick up and Return."
+"(UC#1310) with the stages Find a vehicle, Book, Pick up and Return."
 
 #: ../../../../../elements/1000-1999/1023.md:20
 msgid ""
-"Das Team beschreibt die Reise „Der Brief von der Bußgeldstelle“ (UJ#1311)"
+"Das Team beschreibt die Reise „Der Brief von der Bußgeldstelle“ (UC#1311)"
 " mit den Etappen Brief erfassen, Fahrer ermitteln, Fahrer benennen und "
 "Abschließen."
 msgstr ""
 "The team describes the journey “The letter from the fine office” "
-"(UJ#1311) with the stages record the letter, find the driver, name the "
+"(UC#1311) with the stages record the letter, find the driver, name the "
 "driver and close."
 
 #: ../../../../../elements/1000-1999/1023.md:21

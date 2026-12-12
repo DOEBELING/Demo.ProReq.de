@@ -20,7 +20,7 @@ Der Kurierdienst Bleifuß GmbH in Nürnberg hat 52 Kurierfahrerinnen und Kurierf
 
 ## Partner außerhalb
 
-- **Bußgeldstelle:** schickt Anhörungsbogen (CX#1254), Verwarnungsgeld und Bußgeldbescheid (CX#1255) an den Halter. Sie ist der wichtigste Empfänger der Bußgeldbearbeitung (BP#1204).
+- **Bußgeldstelle:** schickt Anhörungsbogen (CX#1254), Verwarnungsgeld und Bußgeldbescheid (CX#1255) an den Halter. Sie ist der wichtigste Empfänger der Bußgeldbearbeitung (UC#1204).
 - **Leasinggeber:** besitzt die Fahrzeuge. Die Verträge laufen 2027 aus; dafür zählt der Geschäftsbedarf zum wahren Fahrzeugbedarf (CS#1213).
 - **Versicherung:** fragt nach Verstößen und verlangt die Führerscheinkontrolle (RQ#1232).
 - **Vertragswerkstatt:** bekommt Fahrzeuge zur Inspektion und nach Schäden.

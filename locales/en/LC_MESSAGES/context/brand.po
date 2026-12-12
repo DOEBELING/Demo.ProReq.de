@@ -39,8 +39,8 @@ msgid "Der Name"
 msgstr "The name"
 
 #: ../../source/context/brand.md:15
-msgid "Die Formen des Namens legt eine Markenregel fest (CS#1798):"
-msgstr "A brand rule sets the forms of the name (CS#1798):"
+msgid "Die Formen des Namens legt eine Markenregel fest (RQ#1798):"
+msgstr "A brand rule sets the forms of the name (RQ#1798):"
 
 #: ../../source/context/brand.md:17
 msgid "Form"
@@ -90,11 +90,11 @@ msgstr "Brand architecture"
 msgid ""
 "Es gibt eine Marke für alles: die Dachmarke **Bleifuß**. Die Fuhrpark-App"
 " ist ein Werkzeug unter dieser Dachmarke. Sie hat kein eigenes Logo und "
-"keine eigenen Farben; ihr Name beschreibt, was sie tut (CS#1799)."
+"keine eigenen Farben; ihr Name beschreibt, was sie tut (RQ#1799)."
 msgstr ""
 "There is one brand for everything: the umbrella brand **Bleifuß**. The "
 "Fleet App is a tool under this umbrella brand. It has no logo and no "
-"colours of its own; its name describes what it does (CS#1799)."
+"colours of its own; its name describes what it does (RQ#1799)."
 
 #: ../../source/context/brand.md:28
 msgid ""

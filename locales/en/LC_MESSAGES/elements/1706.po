@@ -29,10 +29,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1706.md:14
 msgid ""
 "Auf der Testumgebung ersetzt ein Mock den Texterkennungsdienst "
-"(ARC8#1668). Neue Formulare von Bußgeldstellen fallen dort nicht auf."
+"(RQ#1668). Neue Formulare von Bußgeldstellen fallen dort nicht auf."
 msgstr ""
 "In the test environment, a mock replaces the text recognition service "
-"(ARC8#1668). New forms from fine offices go unnoticed there."
+"(RQ#1668). New forms from fine offices go unnoticed there."
 
 #: ../../../../../elements/1000-1999/1706.md:16
 msgid ""
@@ -83,7 +83,7 @@ msgstr ""
 #: ../../source/elements/1706.md:38
 msgid ""
 "[Nachbarsysteme in der Testumgebung als Mock<sup class=\"proreq-"
-"id\">ARC8#1668</sup>](1668.md)"
+"id\">RQ#1668</sup>](1668.md)"
 msgstr ""
 
 #: ../../source/elements/1706.md:39

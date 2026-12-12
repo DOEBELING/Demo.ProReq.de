@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1795.md:3
-msgid "CS#1795 Linien-Icons mit runden Enden"
+msgid "RQ#1795 Linien-Icons mit runden Enden"
 msgstr ""
 
 #: ../../source/elements/1795.md:8

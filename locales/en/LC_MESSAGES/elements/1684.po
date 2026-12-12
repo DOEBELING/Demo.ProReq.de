@@ -154,7 +154,7 @@ msgstr ""
 #: ../../source/elements/1684.md:30
 msgid ""
 "[Jedes Token wird vollständig geprüft<sup class=\"proreq-"
-"id\">ARC8#1670</sup>](1670.md)"
+"id\">RQ#1670</sup>](1670.md)"
 msgstr ""
 
 #: ../../source/elements/1684.md:38

@@ -26,11 +26,11 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1707.md:14
 msgid ""
-"Die Pipeline des Kurierdienstes signiert App und Backend (ARC8#1665). Wer"
+"Die Pipeline des Kurierdienstes signiert App und Backend (RQ#1665). Wer"
 " dort Rechte zum Pflegen des Projekts hat, kann eine Version mit fremdem "
 "Code signieren lassen."
 msgstr ""
-"The courier service's pipeline signs the app and the backend (ARC8#1665)."
+"The courier service's pipeline signs the app and the backend (RQ#1665)."
 " Whoever has rights to maintain the project there can have a version with"
 " foreign code signed."
 
@@ -88,6 +88,6 @@ msgstr ""
 #: ../../source/elements/1707.md:41
 msgid ""
 "[Nur die Pipeline signiert<sup class=\"proreq-"
-"id\">ARC8#1665</sup>](1665.md)"
+"id\">RQ#1665</sup>](1665.md)"
 msgstr ""
 
