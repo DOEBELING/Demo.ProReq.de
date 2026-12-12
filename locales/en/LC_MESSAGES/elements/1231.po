@@ -40,12 +40,12 @@ msgstr ""
 msgid ""
 "Verhaltensregel. Der Halter haftet, wenn er ein Fahrzeug an jemanden ohne"
 " gültige Fahrerlaubnis gibt. Die Kontrolle selbst regelt die "
-"Führerscheinkontrolle (BP#1205). Ändern darf die Regel die "
+"Führerscheinkontrolle (UC#1205). Ändern darf die Regel die "
 "Geschäftsführung."
 msgstr ""
 "Rule of conduct. The keeper is liable if he gives a vehicle to someone "
 "without a valid driving licence. The check itself is ruled by the driving"
-" licence check (BP#1205). Management may change the rule."
+" licence check (UC#1205). Management may change the rule."
 
 #: ../../source/elements/1231.md:16
 msgid "Angaben"
@@ -75,7 +75,7 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1231.md:29
-msgid "[BP#1202 Fahrzeugvergabe mit der App](1202.md): 2"
+msgid "[UC#1202 Fahrzeugvergabe mit der App](1202.md): 2"
 msgstr ""
 
 #: ../../source/elements/1231.md:32

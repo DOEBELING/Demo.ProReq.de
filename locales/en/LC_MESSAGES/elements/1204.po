@@ -21,16 +21,16 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1204.md:3
-msgid "BP#1204 Bußgeldbearbeitung mit der App"
+msgid "UC#1204 Bußgeldbearbeitung mit der App"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1204.md:12
 msgid ""
 "So bearbeitet die Fuhrparkleitung einen Strafzettel mit der Fuhrpark-App."
-" Sie ersetzt die Bußgeldbearbeitung von heute (BP#1203)."
+" Sie ersetzt die Bußgeldbearbeitung von heute (UC#1203)."
 msgstr ""
 "This is how fleet management handles a ticket with the Fleet App. It "
-"replaces today's handling of fines (BP#1203)."
+"replaces today's handling of fines (UC#1203)."
 
 #: ../../source/elements/1204.md:12
 msgid ""

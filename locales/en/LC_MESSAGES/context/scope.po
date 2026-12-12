@@ -41,26 +41,26 @@ msgstr "What the project includes"
 #: ../../source/context/scope.md:14
 msgid ""
 "Fahrzeuge buchen, reservieren und zurückgeben, mit einer Übersicht des "
-"ganzen Fuhrparks (UJ#1310)."
+"ganzen Fuhrparks (UC#1310)."
 msgstr ""
 "Book, reserve and return vehicles, with an overview of the whole fleet "
-"(UJ#1310)."
+"(UC#1310)."
 
 #: ../../source/context/scope.md:15
 msgid ""
 "Strafzettel als Foto erfassen, den Fahrer zur Tatzeit ermitteln und ihn "
-"der Bußgeldstelle benennen (UJ#1311)."
+"der Bußgeldstelle benennen (UC#1311)."
 msgstr ""
 "Record tickets as a photo, find the driver at the time of the offence and"
-" name them to the fine office (UJ#1311)."
+" name them to the fine office (UC#1311)."
 
 #: ../../source/context/scope.md:16
 msgid ""
 "Ab Version v2: die Tempoverstöße des Monats auswerten, die eigenen "
-"Verstöße einsehen und den „Schutzengel des Monats“ küren (UJ#1312)."
+"Verstöße einsehen und den „Schutzengel des Monats“ küren (UC#1312)."
 msgstr ""
 "From version v2: evaluate the month's speeding violations, view one's own"
-" violations and choose the “Guardian Angel of the Month” (UJ#1312)."
+" violations and choose the “Guardian Angel of the Month” (UC#1312)."
 
 #: ../../source/context/scope.md:17
 msgid ""

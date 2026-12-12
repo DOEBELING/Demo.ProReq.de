@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1310.md:3
-msgid "UJ#1310 Vom Schlüsselbrett zur Tour"
+msgid "UC#1310 Vom Schlüsselbrett zur Tour"
 msgstr ""
 
 #: ../../source/elements/1310.md:15
