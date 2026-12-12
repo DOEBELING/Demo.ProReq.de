@@ -6,8 +6,8 @@ languages: {primary: de, secondary: [en]}
 ai: {provider: anthropic, endpoint: default, access: api, api_key_secret: PROREQ_AI_API_KEY}
 models:
   precheck: {id: claude-haiku-5-5}
-  main: {id: claude-opus-5-5, effort: high}
-  plausibility: {id: claude-sonnet-5-5, effort: medium}
+  main: {id: claude-sonnet-5-5, effort: medium}
+  plausibility: {id: claude-opus-5-5, effort: medium}
   translation: {id: claude-sonnet-5-5, effort: low}
 model_names:
   claude-haiku-5-5: "Claude Haiku 5.5 <noreply@anthropic.com>"
