@@ -39,10 +39,10 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1057.md:17
 msgid ""
-"**A (empfohlen):** die Fuhrparkleitung direkt in der App (CX#1303). Sie "
+"**A (empfohlen):** die Fuhrparkleitung direkt in der App (PE#1303). Sie "
 "kennt jeden Zu- und Abgang zuerst."
 msgstr ""
-"**A (recommended):** fleet management directly in the app (CX#1303). It "
+"**A (recommended):** fleet management directly in the app (PE#1303). It "
 "knows first about every vehicle that comes or goes."
 
 #: ../../../../../elements/1000-1999/1057.md:18
@@ -94,6 +94,6 @@ msgid "betrifft"
 msgstr ""
 
 #: ../../source/elements/1057.md:40
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
 msgstr ""
 

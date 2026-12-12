@@ -2,12 +2,12 @@
 type: people_and_roles
 roles:
   project_lead:
-    owns: [use_case, flow, requirement, rule, actor, external_system, assumption, concern, ai_rule, context_page, exploration, slice, goal, milestone, event, person, person_group, need, motive, target_group, sales_positioning, key_message, communication_action]
+    owns: [use_case, flow, requirement, rule, person_group, external_system, assumption, concern, ai_rule, context_page, exploration, slice, goal, milestone, event, person, need, target_group, sales_positioning, key_message, communication_action]
     approves: all
     may_add_ideas: true
   customer_product_owner:
     supports: [use_case, flow, requirement, rule]
-    approves: [person, use_case, flow, requirement, rule, goal, need, motive, person_group, target_group, sales_positioning, key_message, communication_action, glossary_term, test_case, assumption, milestone, ai_rule]
+    approves: [person, use_case, flow, requirement, rule, goal, need, person_group, target_group, sales_positioning, key_message, communication_action, glossary_term, test_case, assumption, milestone, ai_rule]
     may_add_ideas: true
   stakeholder:
     supports: [flow:alternate, requirement, rule]

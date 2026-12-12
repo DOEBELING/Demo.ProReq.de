@@ -107,7 +107,7 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1319.md:67
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">CX#1301</sup>](1301.md)"
+msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
 msgstr ""
 
 #: ../../source/elements/1319.md:68
@@ -115,6 +115,6 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1319.md:69
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
 msgstr ""
 

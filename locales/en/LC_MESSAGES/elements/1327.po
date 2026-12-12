@@ -113,7 +113,7 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1327.md:68
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">CX#1303</sup>](1303.md)"
+msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:76
