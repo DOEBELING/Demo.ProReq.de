@@ -89,7 +89,7 @@ msgstr ""
 #: ../../source/elements/1301.md:34
 msgid ""
 "[Vom Schlüsselbrett zur Tour<sup class=\"proreq-"
-"id\">UJ#1310</sup>](1310.md)"
+"id\">UC#1310</sup>](1310.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:35

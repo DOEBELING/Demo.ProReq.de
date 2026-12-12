@@ -92,6 +92,6 @@ msgid "entsteht in"
 msgstr ""
 
 #: ../../source/elements/1212.md:47
-msgid "[Bußgeldbearbeitung heute<sup class=\"proreq-id\">BP#1203</sup>](1203.md)"
+msgid "[Bußgeldbearbeitung heute<sup class=\"proreq-id\">UC#1203</sup>](1203.md)"
 msgstr ""
 

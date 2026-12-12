@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1311.md:3
-msgid "UJ#1311 Der Brief von der Bußgeldstelle"
+msgid "UC#1311 Der Brief von der Bußgeldstelle"
 msgstr ""
 
 #: ../../source/elements/1311.md:15

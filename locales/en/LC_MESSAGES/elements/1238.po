@@ -61,7 +61,7 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1238.md:27
-msgid "[BP#1202 Fahrzeugvergabe mit der App](1202.md): 2"
+msgid "[UC#1202 Fahrzeugvergabe mit der App](1202.md): 2"
 msgstr ""
 
 #: ../../source/elements/1238.md:30
