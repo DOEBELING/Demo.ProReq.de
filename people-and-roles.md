@@ -28,11 +28,6 @@ people:
   accounts: {github: example-cneumeier}
   roles: [project_lead]
   description: Projektleiterin und Requirements Engineer, DÖBELING Projektbüro
-- name: ProReq-Testkonto
-  profile: https://github.com/ADoebeling-AI
-  accounts: {github: ADoebeling-AI}
-  roles: [project_lead]
-  description: Testkonto für die Prüfung der Verarbeitung von Input (DOEBELING/ProReq#245); wird danach entfernt
 - name: Jonas Ebert
   profile: https://github.com/example-jebert
   email: jonas.ebert@doebeling-projektbuero.example
