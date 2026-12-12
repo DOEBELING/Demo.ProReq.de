@@ -74,12 +74,12 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1034.md:24
 msgid ""
-"Bis Jahresende gilt der Änderungsstopp im Weihnachtsgeschäft (MS#1016). "
-"Petra Wendel bestätigt die Abnahme von Version v1 (MS#1015)."
+"Bis Jahresende gilt der Änderungsstopp im Weihnachtsgeschäft (EV#1016). "
+"Petra Wendel bestätigt die Abnahme von Version v1 (EV#1015)."
 msgstr ""
 "Until the end of the year, the change freeze for the Christmas business "
-"applies (MS#1016). Petra Wendel confirms the acceptance of version v1 "
-"(MS#1015)."
+"applies (EV#1016). Petra Wendel confirms the acceptance of version v1 "
+"(EV#1015)."
 
 #: ../../source/project-management/events/1034.md:12
 msgid "Ergebnisse"

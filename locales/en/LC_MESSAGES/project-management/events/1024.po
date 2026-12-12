@@ -69,10 +69,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1024.md:21
 msgid ""
 "Telematik-Boxen prüft das Team später als Erkundung E1. Die Entscheidung "
-"darüber ist ein Meilenstein (MS#1019)."
+"darüber ist ein Meilenstein (EV#1019)."
 msgstr ""
 "The team examines telematics boxes later as exploration E1. The decision "
-"on them is a milestone (MS#1019)."
+"on them is a milestone (EV#1019)."
 
 #: ../../source/project-management/events/1024.md:12
 msgid "Ergebnisse"

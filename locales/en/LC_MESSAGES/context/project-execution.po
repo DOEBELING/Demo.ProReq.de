@@ -97,8 +97,8 @@ msgid "dieses Buch; zum Vertrag ein Export der Baseline als PDF"
 msgstr "this book; for the contract, an export of the baseline as PDF"
 
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:22
-msgid "zur Konzeptfreigabe (MS#1011)"
-msgstr "for the concept approval (MS#1011)"
+msgid "zur Konzeptfreigabe (EV#1011)"
+msgstr "for the concept approval (EV#1011)"
 
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:22
 msgid "App und Backend von v1"
@@ -109,8 +109,8 @@ msgid "signierte Versionen aus der Pipeline"
 msgstr "signed versions from the pipeline"
 
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:22
-msgid "zum Go-live von v1 (MS#1014)"
-msgstr "at the go-live of v1 (MS#1014)"
+msgid "zum Go-live von v1 (EV#1014)"
+msgstr "at the go-live of v1 (EV#1014)"
 
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:22
 msgid "Kurzanleitung und Betriebshandbuch"
@@ -129,8 +129,8 @@ msgid "App und Backend von v2"
 msgstr "App and backend of v2"
 
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:22
-msgid "zum Go-live von v2 (MS#1017)"
-msgstr "at the go-live of v2 (MS#1017)"
+msgid "zum Go-live von v2 (EV#1017)"
+msgstr "at the go-live of v2 (EV#1017)"
 
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:29
 msgid "Was der Kurierdienst beisteuert"
@@ -197,14 +197,14 @@ msgstr ""
 "here. What is checked at acceptance is in chapter 6."
 
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:45
-msgid "Konzeptfreigabe im Mai 2026 (MS#1011)"
-msgstr "Concept approval in May 2026 (MS#1011)"
+msgid "Konzeptfreigabe im Mai 2026 (EV#1011)"
+msgstr "Concept approval in May 2026 (EV#1011)"
 
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:46
-msgid "Abnahme von v1 im November 2026 nach sechs Wochen Betrieb (MS#1015)"
-msgstr "Acceptance of v1 in November 2026 after six weeks of operation (MS#1015)"
+msgid "Abnahme von v1 im November 2026 nach sechs Wochen Betrieb (EV#1015)"
+msgstr "Acceptance of v1 in November 2026 after six weeks of operation (EV#1015)"
 
 #: ../../source/context/zusammenarbeit-und-lieferungen.md:47
-msgid "Abnahme von v2 sechs Wochen nach dem Go-live im April 2027 (MS#1017)"
-msgstr "Acceptance of v2 six weeks after the go-live in April 2027 (MS#1017)"
+msgid "Abnahme von v2 sechs Wochen nach dem Go-live im April 2027 (EV#1017)"
+msgstr "Acceptance of v2 six weeks after the go-live in April 2027 (EV#1017)"
 
