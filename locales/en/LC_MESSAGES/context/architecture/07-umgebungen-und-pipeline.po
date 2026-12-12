@@ -163,12 +163,12 @@ msgid "Arbeit am eigenen Rechner"
 msgstr "Work on your own computer"
 
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
-msgid "Mocks (ARC8#1668)"
-msgstr "Mocks (ARC8#1668)"
+msgid "Mocks (RQ#1668)"
+msgstr "Mocks (RQ#1668)"
 
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
-msgid "erfundene Daten (ARC8#1667)"
-msgstr "invented data (ARC8#1667)"
+msgid "erfundene Daten (RQ#1667)"
+msgstr "invented data (RQ#1667)"
 
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:25
 msgid "Test"
@@ -244,11 +244,11 @@ msgstr "The path of a version"
 msgid ""
 "Der Code liegt im Repository der Fuhrpark-App und wird in das GitLab des "
 "Kurierdienstes gespiegelt. Dort startet jeder Merge nach main die "
-"Pipeline (ARC8#1664):"
+"Pipeline (RQ#1664):"
 msgstr ""
 "The code is in the Fleet App's repository and is mirrored to the courier "
 "service's GitLab. There, every merge to main starts the pipeline "
-"(ARC8#1664):"
+"(RQ#1664):"
 
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:38
 msgid "**Bauen.** Die Pipeline baut App und Backend aus dem gespiegelten Stand."
@@ -271,10 +271,10 @@ msgstr ""
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:41
 msgid ""
 "**Signieren.** Die Pipeline signiert App und Container; nur sie hat den "
-"Schlüssel (ARC8#1665)."
+"Schlüssel (RQ#1665)."
 msgstr ""
 "**Sign.** The pipeline signs the app and the containers; only the "
-"pipeline has the key (ARC8#1665)."
+"pipeline has the key (RQ#1665)."
 
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:42
 msgid ""
@@ -305,9 +305,9 @@ msgstr ""
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:46
 msgid ""
 "Funktionen von v2 liegen bis zur Abnahme hinter Feature-Flags "
-"(ARC8#1666). So kann jede Version von v1 jederzeit ausgeliefert werden."
+"(RQ#1666). So kann jede Version von v1 jederzeit ausgeliefert werden."
 msgstr ""
-"Functions of v2 stay behind feature flags until acceptance (ARC8#1666). "
+"Functions of v2 stay behind feature flags until acceptance (RQ#1666). "
 "This way, every version of v1 can be delivered at any time."
 
 #: ../../source/context/architecture/07-umgebungen-und-pipeline.md:48

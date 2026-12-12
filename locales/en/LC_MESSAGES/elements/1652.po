@@ -45,10 +45,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1652.md:15
 msgid ""
 "Er ist der einzige Baustein, der eine Buchung einem Namen zuordnet. Der "
-"Auswertungsdienst bekommt von ihm nur Pseudonyme (ARC8#1669)."
+"Auswertungsdienst bekommt von ihm nur Pseudonyme (RQ#1669)."
 msgstr ""
 "It is the only building block that links a booking to a name. The "
-"evaluation service gets only pseudonyms from it (ARC8#1669)."
+"evaluation service gets only pseudonyms from it (RQ#1669)."
 
 #: ../../source/elements/1652.md:10
 msgid "Verknüpfungen"

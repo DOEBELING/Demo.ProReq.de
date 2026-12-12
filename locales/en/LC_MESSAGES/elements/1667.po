@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1667.md:3
-msgid "ARC8#1667 Automatische Tests nur mit erfundenen Daten"
+msgid "RQ#1667 Automatische Tests nur mit erfundenen Daten"
 msgstr ""
 
 #: ../../source/elements/1667.md:8

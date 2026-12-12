@@ -64,10 +64,10 @@ msgstr "Violations, notices, bookings"
 #: ../../source/context/architecture/08-sicherheitskonzept.md:12
 msgid ""
 "Anmeldung mit Firmenkonto und zweitem Faktor (ARC9#1684); jedes Token "
-"wird voll geprüft (ARC8#1670); Rollen im Backend, nicht in der App"
+"wird voll geprüft (RQ#1670); Rollen im Backend, nicht in der App"
 msgstr ""
 "Sign-in with company account and second factor (ARC9#1684); every token "
-"is fully checked (ARC8#1670); roles in the back end, not in the app"
+"is fully checked (RQ#1670); roles in the back end, not in the app"
 
 #: ../../source/context/architecture/08-sicherheitskonzept.md:12
 msgid "Integrität"
@@ -79,11 +79,11 @@ msgstr "Bookings, time of the offence, naming the driver"
 
 #: ../../source/context/architecture/08-sicherheitskonzept.md:12
 msgid ""
-"Zeitpunkte in UTC (ARC8#1660); signierte Versionen nur aus der Pipeline "
-"(ARC8#1665)"
+"Zeitpunkte in UTC (RQ#1660); signierte Versionen nur aus der Pipeline "
+"(RQ#1665)"
 msgstr ""
-"Points in time in UTC (ARC8#1660); signed versions only from the pipeline"
-" (ARC8#1665)"
+"Points in time in UTC (RQ#1660); signed versions only from the pipeline"
+" (RQ#1665)"
 
 #: ../../source/context/architecture/08-sicherheitskonzept.md:12
 msgid "Verfügbarkeit"
@@ -120,10 +120,10 @@ msgstr "Secure development"
 #: ../../source/context/architecture/08-sicherheitskonzept.md:24
 msgid ""
 "Jeder Merge nach main läuft durch die statische Analyse und die Prüfung "
-"der Abhängigkeiten in der Pipeline (ARC8#1664). Die offenen Risiken der "
+"der Abhängigkeiten in der Pipeline (RQ#1664). Die offenen Risiken der "
 "Sicherheit führt Kapitel 11, z. B. die Rechte in der Pipeline (CO#1707)."
 msgstr ""
 "Every merge to main runs through static analysis and the dependency check"
-" in the pipeline (ARC8#1664). Chapter 11 lists the open security risks, "
+" in the pipeline (RQ#1664). Chapter 11 lists the open security risks, "
 "e.g. the rights in the pipeline (CO#1707)."
 

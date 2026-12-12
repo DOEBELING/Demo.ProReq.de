@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1669.md:3
-msgid "ARC8#1669 Die Auswertung kennt nur Pseudonyme"
+msgid "RQ#1669 Die Auswertung kennt nur Pseudonyme"
 msgstr ""
 
 #: ../../source/elements/1669.md:8

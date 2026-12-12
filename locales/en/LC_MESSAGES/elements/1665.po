@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1665.md:3
-msgid "ARC8#1665 Nur die Pipeline signiert"
+msgid "RQ#1665 Nur die Pipeline signiert"
 msgstr ""
 
 #: ../../source/elements/1665.md:8
@@ -127,11 +127,11 @@ msgstr ""
 
 #: ../../source/elements/1665.md:51
 msgid ""
-"Die Pipeline des Kurierdienstes signiert App und Backend (ARC8#1665). Wer"
+"Die Pipeline des Kurierdienstes signiert App und Backend (RQ#1665). Wer"
 " dort Rechte zum Pflegen des Projekts hat, kann eine Version mit fremdem "
 "Code signieren lassen."
 msgstr ""
-"The courier service's pipeline signs the app and the backend (ARC8#1665)."
+"The courier service's pipeline signs the app and the backend (RQ#1665)."
 " Whoever has rights to maintain the project there can have a version with"
 " foreign code signed."
 

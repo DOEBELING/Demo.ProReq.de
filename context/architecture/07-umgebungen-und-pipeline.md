@@ -24,7 +24,7 @@ Die App kommt über die Verteilung der beiden App-Stores für Firmen auf die Ger
 
 | Umgebung | Zweck | Nachbarsysteme | Daten |
 |---|---|---|---|
-| Entwicklung | Arbeit am eigenen Rechner | Mocks (ARC8#1668) | erfundene Daten (ARC8#1667) |
+| Entwicklung | Arbeit am eigenen Rechner | Mocks (RQ#1668) | erfundene Daten (RQ#1667) |
 | Test | automatische Tests nach jedem Merge | Mocks | erfundene Daten; echte Bescheide nur nach der Arbeitsvereinbarung zu Fahrerdaten (RQ#1047) |
 | Abnahme | Abnahme durch die Fuhrparkleitung, Lasttests | echter Texterkennungsdienst, Testmandant des Firmenkontos | erfundene Daten |
 | Produktion | Betrieb | alle echten Dienste | echte Daten |
@@ -33,17 +33,17 @@ Test und Abnahme liegen auf derselben Plattform wie die Produktion, aber in eige
 
 ## Der Weg einer Version
 
-Der Code liegt im Repository der Fuhrpark-App und wird in das GitLab des Kurierdienstes gespiegelt. Dort startet jeder Merge nach main die Pipeline (ARC8#1664):
+Der Code liegt im Repository der Fuhrpark-App und wird in das GitLab des Kurierdienstes gespiegelt. Dort startet jeder Merge nach main die Pipeline (RQ#1664):
 
 1. **Bauen.** Die Pipeline baut App und Backend aus dem gespiegelten Stand.
 2. **Testen.** Unit- und Integrationstests laufen gegen die Mocks.
 3. **Sicherheit prüfen.** Eine statische Analyse (SAST) und eine Prüfung der Abhängigkeiten laufen; ein Fund der Stufe „hoch“ stoppt die Pipeline.
-4. **Signieren.** Die Pipeline signiert App und Container; nur sie hat den Schlüssel (ARC8#1665).
+4. **Signieren.** Die Pipeline signiert App und Container; nur sie hat den Schlüssel (RQ#1665).
 5. **Test ausrollen.** Jeder grüne Stand geht automatisch auf die Testumgebung.
 6. **Abnahme ausrollen.** Ein Tag mit einer Versionsnummer bringt den Stand auf die Abnahmeumgebung.
 7. **Produktion freigeben.** Die IT des Kurierdienstes gibt eine abgenommene Version frei. Dann rollt die Pipeline das Backend aus und lädt die App in die App-Stores.
 
-Funktionen von v2 liegen bis zur Abnahme hinter Feature-Flags (ARC8#1666). So kann jede Version von v1 jederzeit ausgeliefert werden.
+Funktionen von v2 liegen bis zur Abnahme hinter Feature-Flags (RQ#1666). So kann jede Version von v1 jederzeit ausgeliefert werden.
 
 ## Für den Betrieb
 
