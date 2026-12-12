@@ -11,6 +11,6 @@ DÖBELING Projektbüro in Fürth entwickelt dafür die Fuhrpark-App für iOS und
 
 Der Anlass ist handfest: 2025 hat der Kurierdienst zweimal die Frist eines Anhörungsbogens verpasst und stand kurz vor einer Fahrtenbuchauflage nach § 31a StVZO. Die Ziele der Organisation stehen bei den Geschäftszielen, etwa „Der Kurierdienst bekommt keine Fahrtenbuchauflage“ (GO#1221).
 
-Das Projekt begann im Februar 2026 mit dem Kick-off (MS#1010). Das Konzept ist seit Mai 2026 freigegeben (GO#1002), Version v1 ist seit dem 5. Oktober 2026 im Einsatz (GO#1003). Version v2 folgt im April 2027 (GO#1004). Dass das Unternehmen ausgerechnet „Bleifuß“ heißt, ist der Familienname des Gründers und kein Programm.
+Das Projekt begann im Februar 2026 mit dem Kick-off (EV#1010). Das Konzept ist seit Mai 2026 freigegeben (GO#1002), Version v1 ist seit dem 5. Oktober 2026 im Einsatz (GO#1003). Version v2 folgt im April 2027 (GO#1004). Dass das Unternehmen ausgerechnet „Bleifuß“ heißt, ist der Familienname des Gründers und kein Programm.
 
 Dieses Projekt ist eine Demo von ProReq. **Alle Personen, Firmen außer dem DÖBELING Projektbüro, Produkte, Tickets und Links sind erfunden.**

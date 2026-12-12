@@ -15,10 +15,10 @@ Die Seite sagt, wie die Fuhrpark-App in den Einsatz kommt, wer sie danach betrei
 | Installation | Die Geräteverwaltung der IT installiert die App auf allen Firmen-Smartphones. |
 | Übernahme der Daten | Die 38 Fahrzeuge kommen einmal aus der Datei „Fuhrpark_FINAL_v7.xlsx“ in die App. Die Fuhrparkleitung prüft die Liste vor dem Go-live. Alte Buchungen werden nicht übernommen. |
 | Ablösung | Ab dem Go-live wird nur noch in der App gebucht; das Schlüsselbrett bleibt. Die Excel-Datei wird nur noch gelesen und nach vier Wochen archiviert. |
-| Probebetrieb | Zehn Fahrerinnen und Fahrer nutzen die App vier Wochen vor dem Go-live (MS#1013). Er soll zeigen, dass Buchen am Morgen ohne Anruf klappt. |
+| Probebetrieb | Zehn Fahrerinnen und Fahrer nutzen die App vier Wochen vor dem Go-live (EV#1013). Er soll zeigen, dass Buchen am Morgen ohne Anruf klappt. |
 | Schulung | Zwei Termine von 20 Minuten in der Frühbesprechung im Depot für alle Fahrerinnen und Fahrer, auf Deutsch; ein Termin von einer Stunde für Disposition, Fuhrparkleitung und Buchhaltung. |
 | Dokumentation | Eine Kurzanleitung als PDF und in der App; ein Betriebshandbuch für die IT. |
-| Wartung | DÖBELING Projektbüro pflegt die App bis Ende 2029 (MS#1018). |
+| Wartung | DÖBELING Projektbüro pflegt die App bis Ende 2029 (EV#1018). |
 
 ## Betrieb nach dem Go-live
 
@@ -26,7 +26,7 @@ Den Betrieb übernimmt die IT des Kurierdienstes mit Felix Rademacher (PE#1111) 
 
 - **Servicedesk:** die Hotline der IT des Kurierdienstes, Montag bis Samstag von 5 bis 22 Uhr, per Telefon unter +49 911 555 0150 und per Mail.
 - **Abhängigkeiten:** Den Vertrag mit dem Texterkennungsdienst hält der Kurierdienst, ebenso die Konten der App-Stores. Plattform und Rechenzentrum gehören der IT.
-- **Änderungen:** Jede neue Version kommt nur über die Pipeline. Im Weihnachtsgeschäft gilt ein Änderungsstopp (MS#1016).
+- **Änderungen:** Jede neue Version kommt nur über die Pipeline. Im Weihnachtsgeschäft gilt ein Änderungsstopp (EV#1016).
 
 Störungen bekommen eine Stufe. Einzelne Störungen sind Tickets im System der IT, nie Elemente dieses Buchs.
 

@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/project-management/milestones/1019.md:3
-msgid "MS#1019 Entscheidung über Telematik-Boxen"
+msgid "EV#1019 Entscheidung über Telematik-Boxen"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1019.md:10

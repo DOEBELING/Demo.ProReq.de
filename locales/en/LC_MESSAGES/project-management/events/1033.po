@@ -46,10 +46,10 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1033.md:19
 msgid ""
-"Version v1 ist live (MS#1014). Alle 52 Fahrerinnen und Fahrer melden sich"
+"Version v1 ist live (EV#1014). Alle 52 Fahrerinnen und Fahrer melden sich"
 " mit dem Firmenkonto an."
 msgstr ""
-"Version v1 is live (MS#1014). All 52 drivers log in with their company "
+"Version v1 is live (EV#1014). All 52 drivers log in with their company "
 "account."
 
 #: ../../../../../elements/1000-1999/1033.md:20
