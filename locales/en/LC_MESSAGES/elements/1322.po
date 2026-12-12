@@ -110,15 +110,15 @@ msgstr ""
 #: ../../source/elements/1322.md:71
 msgid ""
 "[Fahrzeuge stehen, während andere suchen<sup class=\"proreq-"
-"id\">CS#1211</sup>](1211.md)"
+"id\">CO#1211</sup>](1211.md)"
 msgstr ""
 "[Vehicles stand idle while others search<sup class=\"proreq-"
-"id\">CS#1211</sup>](1211.md)"
+"id\">CO#1211</sup>](1211.md)"
 
 #: ../../source/elements/1322.md:72
 msgid ""
 "[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen<sup class"
-"=\"proreq-id\">CS#1213</sup>](1213.md)"
+"=\"proreq-id\">CO#1213</sup>](1213.md)"
 msgstr ""
 
 #: ../../source/elements/1322.md

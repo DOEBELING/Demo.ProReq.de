@@ -141,7 +141,7 @@ msgstr ""
 #: ../../source/elements/1202.md:39
 msgid ""
 "[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen<sup class"
-"=\"proreq-id\">CS#1213</sup>](1213.md)"
+"=\"proreq-id\">CO#1213</sup>](1213.md)"
 msgstr ""
 
 #: ../../source/elements/1202.md:40
