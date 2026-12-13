@@ -13,7 +13,7 @@ Diese Seite sagt, was das Projekt liefert, was ausdrücklich nicht, und wer wof�
 - Strafzettel als Foto erfassen, den Fahrer zur Tatzeit ermitteln und ihn der Bußgeldstelle benennen (UC#1311).
 - Ab Version v2: die Tempoverstöße des Monats auswerten, die eigenen Verstöße einsehen und den „Schutzengel des Monats“ küren (UC#1312).
 - Die App für iOS und Android und ihr Backend, mit Anmeldung über das Firmenkonto.
-- Die Betreuung der App bis Ende 2029 (MS#1018).
+- Die Betreuung der App bis Ende 2029 (EV#1018).
 
 ## Was nicht dazugehört
 
@@ -29,7 +29,7 @@ Diese Seite sagt, was das Projekt liefert, was ausdrücklich nicht, und wer wof�
 - **DÖBELING Projektbüro:** Konzept, Entwicklung von App und Backend, Tests, Betreuung.
 - **Kurierdienst Bleifuß, Fuhrparkleitung:** fachliche Freigabe, Pflege der Fahrzeugdaten, Bearbeitung der Bußgelder.
 - **Kurierdienst Bleifuß, IT:** GitLab mit Bauen, Signieren und Hochladen in die Stores, Betrieb im Rechenzentrum in Nürnberg, die Konten in den App-Stores.
-- **Kurierdienst Bleifuß, Geschäftsführung und Betriebsrat:** die Betriebsvereinbarung (MS#1012).
+- **Kurierdienst Bleifuß, Geschäftsführung und Betriebsrat:** die Betriebsvereinbarung (EV#1012).
 - **Kurierdienst Bleifuß mit der Datenschutzbeauftragten:** die Datenschutz-Folgenabschätzung (CO#1063).
 
 ## Wovon der Umfang abhängt

@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/project-management/milestones/1018.md:3
-msgid "MS#1018 Betreuung und Wartung der Fuhrpark-App"
+msgid "EV#1018 Betreuung und Wartung der Fuhrpark-App"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1018.md:11

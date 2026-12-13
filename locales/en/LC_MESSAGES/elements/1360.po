@@ -61,10 +61,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1360.md:24
 msgid ""
 "**Versand festhalten.** Petra hält in der Fuhrpark-App fest, dass sie am "
-"19.03.2026 geantwortet hat (RQ#1456)."
+"19.03.2026 geantwortet hat (RQ#1456, RQ#1926)."
 msgstr ""
 "**Record the sending.** Petra records in the Fleet App that she answered "
-"on 19.03.2026 (RQ#1456)."
+"on 19.03.2026 (RQ#1456, RQ#1926)."
 
 #: ../../../../../elements/1000-1999/1360.md:25
 msgid ""

@@ -47,11 +47,11 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1350.md:22
 msgid ""
 "**Angaben erkennen.** Die Fuhrpark-App liest Kennzeichen, Tatzeit, Tatort"
-" und Art des Verstoßes aus dem Foto (RQ#1436)."
+" und Art des Verstoßes aus dem Foto (RQ#1436, RQ#1934)."
 msgstr ""
 "**Recognise the details.** The Fleet App reads the licence plate, time of"
 " the offence, place of the offence and type of violation from the photo "
-"(RQ#1436)."
+"(RQ#1436, RQ#1934)."
 
 #: ../../../../../elements/1000-1999/1350.md:23
 msgid ""
