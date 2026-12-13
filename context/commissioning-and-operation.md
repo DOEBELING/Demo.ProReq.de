@@ -2,13 +2,6 @@
 type: context_page
 title: Einführung, Betrieb und Abnahme
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/55
-contents:
-- 1935
-- 1936
-- 1937
-- 1938
-- 1939
-- 1940
 ---
 # Einführung, Betrieb und Abnahme
 
@@ -57,3 +50,10 @@ Der Kurierdienst nimmt jede Version nach sechs Wochen Betrieb ab. Abnahme ist ei
 4. Die Datenschutz-Folgenabschätzung deckt die Version ab.
 
 **Ablauf:** Petra Wendel (PE#1106) prüft die Kriterien mit Felix Rademacher und Clara Neumeier (PE#1101). Ein Fehler der Stufe „normal“ hält die Abnahme nicht auf; er kommt mit Termin in die nächste Version. Ein Fehler der Stufe „kritisch“ oder „hoch“ verschiebt die Abnahme, bis er behoben ist. Die Termine der Abnahme stehen in Kapitel 8.
+
+- Fahrzeugdaten einmalig übernehmen (RQ#1935)
+- Probebetrieb vor dem Go-live (RQ#1936)
+- Schulung aller Nutzergruppen (RQ#1937)
+- Kurzanleitung und Betriebshandbuch (RQ#1938)
+- Kriterien der Abnahme (RQ#1939)
+- Wartung bis Ende 2029 (RQ#1940)
