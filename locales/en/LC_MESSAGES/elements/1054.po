@@ -46,11 +46,11 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1054.md:18
 msgid ""
 "**Entscheidung:** Geschäftsführung und Betriebsrat haben die "
-"Betriebsvereinbarung im Juli 2026 unterschrieben (MS#1012). Das Risiko "
+"Betriebsvereinbarung im Juli 2026 unterschrieben (EV#1012). Das Risiko "
 "besteht nicht mehr."
 msgstr ""
 "**Decision:** The management and the works council signed the works "
-"agreement in July 2026 (MS#1012). The risk no longer exists."
+"agreement in July 2026 (EV#1012). The risk no longer exists."
 
 #: ../../source/elements/1054.md:10
 msgid "Angaben"

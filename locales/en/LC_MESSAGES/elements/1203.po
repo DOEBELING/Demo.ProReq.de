@@ -140,10 +140,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1203.md:30
 msgid ""
 "Hier entstehen zwei Geschäftsbedarfe: Strafzettel erreichen den Fahrer zu"
-" spät (CS#1210), und Tempoverstöße sind ein Kostentreiber (CS#1212)."
+" spät (CO#1210), und Tempoverstöße sind ein Kostentreiber (CO#1212)."
 msgstr ""
 "Two business needs arise here: tickets reach the driver too late "
-"(CS#1210), and speeding violations drive costs up (CS#1212)."
+"(CO#1210), and speeding violations drive costs up (CO#1212)."
 
 #: ../../source/elements/1203.md:23
 msgid "Verknüpfungen"
@@ -160,13 +160,13 @@ msgstr ""
 #: ../../source/elements/1203.md:39
 msgid ""
 "[Strafzettel erreichen den Fahrer zu spät<sup class=\"proreq-"
-"id\">CS#1210</sup>](1210.md)"
+"id\">CO#1210</sup>](1210.md)"
 msgstr ""
 
 #: ../../source/elements/1203.md:40
 msgid ""
 "[Tempoverstöße sind ein Kostentreiber<sup class=\"proreq-"
-"id\">CS#1212</sup>](1212.md)"
+"id\">CO#1212</sup>](1212.md)"
 msgstr ""
 
 #~ msgid "Auslöser"

@@ -71,8 +71,8 @@ msgstr ""
 "company account."
 
 #: ../../source/context/scope.md:18
-msgid "Die Betreuung der App bis Ende 2029 (MS#1018)."
-msgstr "Support of the app until the end of 2029 (MS#1018)."
+msgid "Die Betreuung der App bis Ende 2029 (EV#1018)."
+msgstr "Support of the app until the end of 2029 (EV#1018)."
 
 #: ../../source/context/scope.md:20
 msgid "Was nicht dazugehört"
@@ -143,10 +143,10 @@ msgstr ""
 #: ../../source/context/scope.md:34
 msgid ""
 "**Kurierdienst Bleifuß, Geschäftsführung und Betriebsrat:** die "
-"Betriebsvereinbarung (MS#1012)."
+"Betriebsvereinbarung (EV#1012)."
 msgstr ""
 "**Kurierdienst Bleifuß, management and works council:** the works "
-"agreement (MS#1012)."
+"agreement (EV#1012)."
 
 #: ../../source/context/scope.md:35
 msgid ""

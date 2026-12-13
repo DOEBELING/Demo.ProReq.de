@@ -104,9 +104,9 @@ msgstr "Trial operation"
 #: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
 msgid ""
 "Zehn Fahrerinnen und Fahrer nutzen die App vier Wochen vor dem Go-live "
-"(MS#1013). Er soll zeigen, dass Buchen am Morgen ohne Anruf klappt."
+"(EV#1013). Er soll zeigen, dass Buchen am Morgen ohne Anruf klappt."
 msgstr ""
-"Ten drivers use the app four weeks before go-live (MS#1013). It should "
+"Ten drivers use the app four weeks before go-live (EV#1013). It should "
 "show that booking in the morning works without a phone call."
 
 #: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
@@ -138,8 +138,8 @@ msgid "Wartung"
 msgstr "Maintenance"
 
 #: ../../source/context/einfuehrung-betrieb-und-abnahme.md:15
-msgid "DÖBELING Projektbüro pflegt die App bis Ende 2029 (MS#1018)."
-msgstr "DÖBELING Projektbüro maintains the app until the end of 2029 (MS#1018)."
+msgid "DÖBELING Projektbüro pflegt die App bis Ende 2029 (EV#1018)."
+msgstr "DÖBELING Projektbüro maintains the app until the end of 2029 (EV#1018)."
 
 #: ../../source/context/einfuehrung-betrieb-und-abnahme.md:26
 msgid "Betrieb nach dem Go-live"
@@ -177,10 +177,10 @@ msgstr ""
 #: ../../source/context/einfuehrung-betrieb-und-abnahme.md:32
 msgid ""
 "**Änderungen:** Jede neue Version kommt nur über die Pipeline. Im "
-"Weihnachtsgeschäft gilt ein Änderungsstopp (MS#1016)."
+"Weihnachtsgeschäft gilt ein Änderungsstopp (EV#1016)."
 msgstr ""
 "**Changes:** Every new version comes only through the pipeline. A change "
-"freeze applies during the Christmas season (MS#1016)."
+"freeze applies during the Christmas season (EV#1016)."
 
 #: ../../source/context/einfuehrung-betrieb-und-abnahme.md:34
 msgid ""

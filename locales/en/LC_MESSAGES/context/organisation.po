@@ -172,10 +172,10 @@ msgstr ""
 #: ../../source/context/organisation.md:29
 msgid ""
 "**Leasinggeber:** besitzt die Fahrzeuge. Die Verträge laufen 2027 aus; "
-"dafür zählt der Geschäftsbedarf zum wahren Fahrzeugbedarf (CS#1213)."
+"dafür zählt der Geschäftsbedarf zum wahren Fahrzeugbedarf (CO#1213)."
 msgstr ""
 "**Leasing company:** owns the vehicles. The contracts end in 2027; for "
-"this, the business need counts towards the true vehicle need (CS#1213)."
+"this, the business need counts towards the true vehicle need (CO#1213)."
 
 #: ../../source/context/organisation.md:30
 msgid ""
