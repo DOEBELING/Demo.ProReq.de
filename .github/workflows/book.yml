@@ -8,6 +8,14 @@
 # D256; the demo has the topic `proreq`) exactly the released tag of `client_payload.tag`. Otherwise PROREQ_REF.
 # PROREQ_REF is the line `v0`, like every project (D231). A daily run is the safety
 # net, so that the demo is at most one day behind ProReq even without a dispatch.
+#
+# Baselines (ProReq D79): every Git tag of the form of `baseline_names` (here the date, `2026-12-13`, a second one
+# on the same day `2026-12-13.2`) is a baseline. Its book is built once from the commit of the tag and delivered
+# frozen under `baselines/<name>/`; the Stand menu of the head leads to the page that lists them. Because a
+# baseline must stay as it was, a book is never rebuilt with a newer ProReq: it comes from the cache of the
+# workflow and is built again from its tag only when the cache has lost it (see `.github/scripts/baselines.py`).
+# A new tag shows in the next run (push, daily run or a manual start of this workflow on `main`); a tag push
+# itself starts no run, because GitHub Pages delivers only from `main`.
 name: Book
 
 on:
@@ -69,6 +77,17 @@ jobs:
         run: proreq migrate
       - name: Check the project
         run: proreq check .
+      - name: Find the baselines (the tags of the project)
+        id: baselines
+        run: echo "key=$(python .github/scripts/baselines.py key)" >> "$GITHUB_OUTPUT"
+      - name: Keep the frozen books of the baselines
+        uses: actions/cache@v4
+        with:
+          path: _site/baselines
+          key: baselines-${{ steps.baselines.outputs.key }}
+          restore-keys: baselines-
+      - name: Build the baselines that the cache does not have
+        run: python .github/scripts/baselines.py build _site
       - name: Build the book in German and English
         run: |
           proreq book --offline --results test-results.json --out _site --lang de
