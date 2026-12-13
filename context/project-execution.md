@@ -2,12 +2,6 @@
 type: context_page
 title: Zusammenarbeit, Lieferungen und Termine
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/12
-contents:
-- 1941
-- 1942
-- 1943
-- 1944
-- 1945
 ---
 # Zusammenarbeit, Lieferungen und Termine
 
@@ -48,3 +42,9 @@ Die Termine sind Meilensteine des Projektsteckbriefs; hier stehen nur die Verwei
 - Konzeptfreigabe im Mai 2026 (EV#1011)
 - Abnahme von v1 im November 2026 nach sechs Wochen Betrieb (EV#1015)
 - Abnahme von v2 sechs Wochen nach dem Go-live im April 2027 (EV#1017)
+
+- Eine Ansprechperson je Seite (RQ#1941)
+- Review alle zwei Wochen (RQ#1942)
+- Abnahme sechs Wochen nach dem Go-live (RQ#1943)
+- Lieferung des Konzepts (RQ#1944)
+- Beistellungen des Kurierdienstes (RQ#1945)

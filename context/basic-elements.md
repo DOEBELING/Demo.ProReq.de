@@ -78,6 +78,8 @@ Die beiden letzten Paare führten zu einer Klärung (CO#1881): Orange trägt kei
 
 Die Hausschrift ist „Bleifuß Grotesk“ (RQ#1797). Die Grafiken in diesem Buch nutzen an ihrer Stelle die frei lizenzierte Schrift Inter (SIL Open Font License) und als Ersatz die Systemschrift.
 
+![Schriftmuster der Marke Bleifuß: Überschrift, Fließtext und Kleingedrucktes](bleifuss-schrift.svg)
+
 | Ebene | Druck und Fahrzeug | Fuhrpark-App |
 |---|---|---|
 | Überschrift | Bleifuß Grotesk Bold | Systemschrift, fett, 20 bis 28 pt |
