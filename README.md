@@ -41,6 +41,13 @@ repository but is disabled until ProReq is public.
 `test-results.json` stands in for the results that the test pipeline of the customer would deliver (invented as well):
 25 test cases passed, 2 failed, 5 not run. The test report of the book reads it.
 
+**Baselines.** A baseline is a Git tag whose name is a date (`2026-12-13`, a second one on the same day
+`2026-12-13.2`), as the setting `baseline_names` says (ProReq D79). `book.yml` builds the book of each tag once
+(German only, without the part "Project management") and delivers it frozen under `https://demo.proreq.de/baselines/<tag>/`;
+the menu "Stand" in the head leads to the page "Baselines" that lists them. The frozen books are kept in the cache of
+the workflow and are built again from their tag only when the cache has lost them (`.github/scripts/baselines.py`).
+A new tag shows in the next run: push to `main`, the daily run, or a manual start of the workflow on `main`.
+
 **Only the default.** The demo shows ProReq exactly as a new project gets it: no root chapter page, no own areas or
 chapters, no own schema. Every context page fills a place of the standard navigation and is named after it.
 `.github/scripts/default_only.py` checks this before every build and stops the build if anything deviates; the AI rule
