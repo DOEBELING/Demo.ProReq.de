@@ -45,10 +45,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1361.md:21
 msgid ""
 "**Abzug bereitstellen.** Die Fuhrpark-App stellt das Bußgeld als Abzug "
-"für die Lohnbuchhaltung bereit (RQ#1459, RQ#1234)."
+"für die Lohnbuchhaltung bereit (RQ#1459, RQ#1234, RQ#1933)."
 msgstr ""
 "**Provide the deduction.** The Fleet App provides the fine as a deduction"
-" for payroll (RQ#1459, RQ#1234)."
+" for payroll (RQ#1459, RQ#1234, RQ#1933)."
 
 #: ../../../../../elements/1000-1999/1361.md:22
 msgid "**Abzug buchen.** Sandra übernimmt den Abzug in die Lohnbuchhaltung."
