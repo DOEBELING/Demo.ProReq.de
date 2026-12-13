@@ -2,11 +2,6 @@
 type: context_page
 title: Schnittstellen zu Systemen außerhalb der App
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/151
-contents:
-- 1931
-- 1932
-- 1933
-- 1934
 ---
 # Schnittstellen zu Systemen außerhalb der App
 
@@ -18,3 +13,8 @@ Die Fuhrpark-App tauscht mit vier Systemen außerhalb des Produkts Daten aus. Di
 | Push-Dienst der Mobilplattformen (CX#1602) | App sendet | Hinweise mit internen Nummern, nie mit Namen |
 | Lohnbuchhaltung (CX#1603) | App sendet | einmal im Monat die Liste der bezahlten Bußgelder |
 | Texterkennungsdienst (CX#1604) | App sendet und holt | Foto eines Strafzettels hin, Aktenzeichen, Tatzeit und Kennzeichen zurück |
+
+- Anmeldung am Firmenkonto (RQ#1931)
+- Nicht zugestellten Push-Hinweis wiederholen (RQ#1932)
+- Monatsliste an die Lohnbuchhaltung übergeben (RQ#1933)
+- Strafzettel-Foto an die Texterkennung übergeben (RQ#1934)
