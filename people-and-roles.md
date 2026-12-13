@@ -28,6 +28,11 @@ people:
   accounts: {github: example-cneumeier}
   roles: [project_lead]
   description: Projektleiterin und Requirements Engineer, DÖBELING Projektbüro
+- name: Andreas Döbeling
+  profile: https://github.com/ADoebeling
+  accounts: {github: ADoebeling}
+  roles: [project_lead]
+  description: Projektleiter, nimmt die Demo ab und darf den Wartungsmodus setzen
 - name: Jonas Ebert
   profile: https://github.com/example-jebert
   email: jonas.ebert@doebeling-projektbuero.example
