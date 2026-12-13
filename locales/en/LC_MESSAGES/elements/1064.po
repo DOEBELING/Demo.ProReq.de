@@ -28,11 +28,11 @@ msgstr ""
 msgid ""
 "In den Osterferien Ende März und Anfang April fehlen in Bayern viele "
 "Eltern im Depot. Workshops könnten ausfallen, und die Konzeptfreigabe im "
-"Mai (MS#1011) geriete in Gefahr."
+"Mai (EV#1011) geriete in Gefahr."
 msgstr ""
 "During the Easter holidays at the end of March and the start of April, "
 "many parents in Bavaria are away from the depot. Workshops could be "
-"cancelled, and the concept approval in May (MS#1011) would be at risk."
+"cancelled, and the concept approval in May (EV#1011) would be at risk."
 
 #: ../../../../../elements/1000-1999/1064.md:15
 msgid ""

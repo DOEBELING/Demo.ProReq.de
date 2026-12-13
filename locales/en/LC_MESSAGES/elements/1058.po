@@ -41,10 +41,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1058.md:17
 msgid ""
 "**A (empfohlen):** nein. v2 wertet die Strafzettel aus, E1 läuft daneben."
-" Die Entscheidung über die Boxen fällt 2027 (MS#1019)."
+" Die Entscheidung über die Boxen fällt 2027 (EV#1019)."
 msgstr ""
 "**A (recommended):** no. v2 evaluates the tickets, and E1 runs alongside."
-" The decision on the boxes is made in 2027 (MS#1019)."
+" The decision on the boxes is made in 2027 (EV#1019)."
 
 #: ../../../../../elements/1000-1999/1058.md:18
 msgid "**B:** ja. v2 kommt erst mit den Boxen, frühestens im Herbst 2027."

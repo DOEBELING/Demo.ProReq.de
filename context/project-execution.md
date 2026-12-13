@@ -18,10 +18,10 @@ Die Seite sagt, was der Kurierdienst von der Projektabwicklung verlangt und was 
 
 | Lieferung | Form | Termin |
 |---|---|---|
-| Konzept mit Lasten- und Pflichtenheft | dieses Buch; zum Vertrag ein Export der Baseline als PDF | zur Konzeptfreigabe (MS#1011) |
-| App und Backend von v1 | signierte Versionen aus der Pipeline | zum Go-live von v1 (MS#1014) |
+| Konzept mit Lasten- und Pflichtenheft | dieses Buch; zum Vertrag ein Export der Baseline als PDF | zur Konzeptfreigabe (EV#1011) |
+| App und Backend von v1 | signierte Versionen aus der Pipeline | zum Go-live von v1 (EV#1014) |
 | Kurzanleitung und Betriebshandbuch | PDF und in der App | zwei Wochen vor dem Go-live von v1 |
-| App und Backend von v2 | signierte Versionen aus der Pipeline | zum Go-live von v2 (MS#1017) |
+| App und Backend von v2 | signierte Versionen aus der Pipeline | zum Go-live von v2 (EV#1017) |
 
 ## Was der Kurierdienst beisteuert
 
@@ -39,6 +39,6 @@ Fehlt eine Beistellung, verschiebt sich der Termin, der von ihr abhängt.
 
 Die Termine sind Meilensteine des Projektsteckbriefs; hier stehen nur die Verweise. Was bei der Abnahme geprüft wird, steht in Kapitel 6.
 
-- Konzeptfreigabe im Mai 2026 (MS#1011)
-- Abnahme von v1 im November 2026 nach sechs Wochen Betrieb (MS#1015)
-- Abnahme von v2 sechs Wochen nach dem Go-live im April 2027 (MS#1017)
+- Konzeptfreigabe im Mai 2026 (EV#1011)
+- Abnahme von v1 im November 2026 nach sechs Wochen Betrieb (EV#1015)
+- Abnahme von v2 sechs Wochen nach dem Go-live im April 2027 (EV#1017)

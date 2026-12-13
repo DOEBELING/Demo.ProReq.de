@@ -99,7 +99,7 @@ msgstr ""
 #: ../../source/elements/1328.md:59
 msgid ""
 "[Tempoverstöße sind ein Kostentreiber<sup class=\"proreq-"
-"id\">CS#1212</sup>](1212.md)"
+"id\">CO#1212</sup>](1212.md)"
 msgstr ""
 
 #: ../../source/elements/1328.md

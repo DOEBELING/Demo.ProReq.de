@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/project-management/milestones/1013.md:3
-msgid "MS#1013 Beta-Test mit zehn Fahrerinnen und Fahrern"
+msgid "EV#1013 Beta-Test mit zehn Fahrerinnen und Fahrern"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1013.md:11
