@@ -2,6 +2,12 @@
 type: context_page
 title: Zusammenarbeit, Lieferungen und Termine
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/12
+contents:
+- 1941
+- 1942
+- 1943
+- 1944
+- 1945
 ---
 # Zusammenarbeit, Lieferungen und Termine
 

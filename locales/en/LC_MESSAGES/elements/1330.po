@@ -79,10 +79,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1330.md:26
 msgid ""
 "**Buchung speichern.** Die Fuhrpark-App bucht den Sprinter 7 für Lena bis"
-" 17:00 Uhr (RQ#1402, RQ#1405, RQ#1630)."
+" 17:00 Uhr (RQ#1402, RQ#1405, RQ#1630, RQ#1922)."
 msgstr ""
 "**Save the booking.** The Fleet App books Sprinter 7 for Lena until 17:00"
-" (RQ#1402, RQ#1405, RQ#1630)."
+" (RQ#1402, RQ#1405, RQ#1630, RQ#1922)."
 
 #: ../../../../../elements/1000-1999/1330.md:27
 msgid ""

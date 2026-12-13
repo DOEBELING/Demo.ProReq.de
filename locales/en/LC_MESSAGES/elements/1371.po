@@ -43,10 +43,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1371.md:18
 msgid ""
 "**Teilnahme bestätigen.** Die Fuhrpark-App bestätigt, dass Lenas Name ab "
-"dem nächsten Monat erscheinen kann (RQ#1470)."
+"dem nächsten Monat erscheinen kann (RQ#1470, RQ#1928)."
 msgstr ""
 "**Confirm participation.** The Fleet App confirms that Lena's name can "
-"appear from next month (RQ#1470)."
+"appear from next month (RQ#1470, RQ#1928)."
 
 #: ../../../../../elements/1000-1999/1371.md:20
 msgid "Der Use Case endet. Lena kann ihre Teilnahme jederzeit beenden."

@@ -37,10 +37,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1351.md:19
 msgid ""
 "**Fehler melden.** Die Fuhrpark-App sagt Petra, dass sie das Foto nicht "
-"lesen kann (RQ#1440)."
+"lesen kann (RQ#1440, RQ#1927)."
 msgstr ""
 "**Report the error.** The Fleet App tells Petra that it cannot read the "
-"photo (RQ#1440)."
+"photo (RQ#1440, RQ#1927)."
 
 #: ../../../../../elements/1000-1999/1351.md:20
 msgid ""

@@ -41,8 +41,10 @@ msgstr ""
 " App warns Petra with a push message (RQ#1460)."
 
 #: ../../../../../elements/1000-1999/1362.md:21
-msgid "**Fall vorziehen.** Petra öffnet den Fall aus der Warnung."
-msgstr "**Bring the case forward.** Petra opens the case from the warning."
+msgid "**Fall vorziehen.** Petra öffnet den Fall aus der Warnung (RQ#1925)."
+msgstr ""
+"**Bring the case forward.** Petra opens the case from the warning "
+"(RQ#1925)."
 
 #: ../../../../../elements/1000-1999/1362.md:23
 msgid ""
