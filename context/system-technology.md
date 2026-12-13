@@ -2,12 +2,6 @@
 type: context_page
 title: Produkte, Versionen und Plattformen
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/34
-contents:
-- 1946
-- 1947
-- 1948
-- 1949
-- 1950
 ---
 # Produkte, Versionen und Plattformen
 
@@ -30,3 +24,9 @@ Die Seite nennt die konkrete Technik der Lösung. Vorgaben des Kunden stehen in 
 - 38 Fahrzeuge, 52 Fahrerinnen und Fahrer, drei Personen in der Disposition, dazu Fuhrparkleitung und Buchhaltung.
 - Etwa 40 Strafzettel im Monat und bis zu 30 Buchungen in der halben Stunde vor 7 Uhr.
 - Zwei Server der Container-Plattform für das Backend; Test und Abnahme teilen sich einen dritten.
+
+- Relationale Datenbank ab Version 16 (RQ#1946)
+- Backend als Container mit Langzeitpflege (RQ#1947)
+- Zwei Server für den Betrieb, ein dritter für Test (RQ#1948)
+- Verteilung über die App-Stores für Firmen (RQ#1949)
+- Texterkennung Schnittstelle Version 3 (RQ#1950)
