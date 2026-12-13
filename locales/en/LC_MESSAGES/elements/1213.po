@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1213.md:3
-msgid "CS#1213 Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen"
+msgid "CO#1213 Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1213.md:11

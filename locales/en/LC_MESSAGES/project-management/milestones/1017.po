@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/project-management/milestones/1017.md:3
-msgid "MS#1017 Go-live von Version v2"
+msgid "EV#1017 Go-live von Version v2"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1017.md:10

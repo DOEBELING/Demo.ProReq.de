@@ -51,18 +51,18 @@ msgstr ""
 "offence and naming him to the fine office."
 
 #: ../../source/context/versions.md:15
-msgid "**Termin:** live seit dem 5. Oktober 2026 (MS#1014)."
-msgstr "**Date:** live since 5 October 2026 (MS#1014)."
+msgid "**Termin:** live seit dem 5. Oktober 2026 (EV#1014)."
+msgstr "**Date:** live since 5 October 2026 (EV#1014)."
 
 #: ../../source/context/versions.md:16
 msgid ""
 "**Kriterien für das Release:** Alle Flows der Version sind umgesetzt und "
-"getestet, der Beta-Test mit zehn Fahrern ist abgeschlossen (MS#1013), und"
-" die Betriebsvereinbarung ist unterschrieben (MS#1012)."
+"getestet, der Beta-Test mit zehn Fahrern ist abgeschlossen (EV#1013), und"
+" die Betriebsvereinbarung ist unterschrieben (EV#1012)."
 msgstr ""
 "**Criteria for the release:** All flows of the version are built and "
-"tested, the beta test with ten drivers is finished (MS#1013), and the "
-"works agreement is signed (MS#1012)."
+"tested, the beta test with ten drivers is finished (EV#1013), and the "
+"works agreement is signed (EV#1012)."
 
 #: ../../source/context/versions.md:18
 msgid "Version v2: Monatsauswertung"
@@ -80,11 +80,11 @@ msgstr ""
 
 #: ../../source/context/versions.md:21
 msgid ""
-"**Termin:** geplant für April 2027 (MS#1017). Vorher gilt bis Jahresende "
-"der Änderungsstopp (MS#1016)."
+"**Termin:** geplant für April 2027 (EV#1017). Vorher gilt bis Jahresende "
+"der Änderungsstopp (EV#1016)."
 msgstr ""
-"**Date:** planned for April 2027 (MS#1017). Before that, the change "
-"freeze applies until the end of the year (MS#1016)."
+"**Date:** planned for April 2027 (EV#1017). Before that, the change "
+"freeze applies until the end of the year (EV#1016)."
 
 #: ../../source/context/versions.md:22
 msgid ""
@@ -112,10 +112,10 @@ msgstr ""
 
 #: ../../source/context/versions.md:27
 msgid ""
-"**Termin:** offen. Die Entscheidung fällt 2027 (MS#1019); ob sie v2 "
+"**Termin:** offen. Die Entscheidung fällt 2027 (EV#1019); ob sie v2 "
 "betrifft, ist ein offener Punkt (CO#1058)."
 msgstr ""
-"**Date:** open. The decision is made in 2027 (MS#1019); whether it "
+"**Date:** open. The decision is made in 2027 (EV#1019); whether it "
 "affects v2 is an open point (CO#1058)."
 
 #: ../../source/context/versions.md:28

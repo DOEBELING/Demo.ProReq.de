@@ -1,0 +1,20 @@
+---
+type: context_page
+title: Schnittstellen zu Systemen außerhalb der App
+source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/151
+contents:
+- 1931
+- 1932
+- 1933
+- 1934
+---
+# Schnittstellen zu Systemen außerhalb der App
+
+Die Fuhrpark-App tauscht mit vier Systemen außerhalb des Produkts Daten aus. Die Systeme selbst stehen in der Architektur (Kapitel 3 und 5 von arc42); hier steht für jede Schnittstelle, was sie leisten muss.
+
+| System | Richtung | Was fließt |
+|---|---|---|
+| Firmenkonto (CX#1601) | App holt | Anmeldung, Kennung, Name und Rolle der Person |
+| Push-Dienst der Mobilplattformen (CX#1602) | App sendet | Hinweise mit internen Nummern, nie mit Namen |
+| Lohnbuchhaltung (CX#1603) | App sendet | einmal im Monat die Liste der bezahlten Bußgelder |
+| Texterkennungsdienst (CX#1604) | App sendet und holt | Foto eines Strafzettels hin, Aktenzeichen, Tatzeit und Kennzeichen zurück |

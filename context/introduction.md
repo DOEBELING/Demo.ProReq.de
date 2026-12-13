@@ -5,7 +5,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/77
 ---
 # Anlass, Ziel und Umfang der Fuhrpark-App
 
-Der Kurierdienst Bleifuß vergibt seine 38 Fahrzeuge heute über eine Excel-Datei, ein Schlüsselbrett und viele Anrufe. Strafzettel erreichen den richtigen Fahrer zu spät (CS#1210), und Fahrzeuge stehen, während andere suchen (CS#1211). Zweimal im Jahr 2025 wurde die Frist eines Anhörungsbogens knapp, und eine Fahrtenbuchauflage drohte.
+Der Kurierdienst Bleifuß vergibt seine 38 Fahrzeuge heute über eine Excel-Datei, ein Schlüsselbrett und viele Anrufe. Strafzettel erreichen den richtigen Fahrer zu spät (CO#1210), und Fahrzeuge stehen, während andere suchen (CO#1211). Zweimal im Jahr 2025 wurde die Frist eines Anhörungsbogens knapp, und eine Fahrtenbuchauflage drohte.
 
 ## Ziel
 
@@ -21,7 +21,7 @@ Wofür das gut ist, sagen das Produktziel „Jede Fahrt hat einen Namen“ (GO#1
 
 | Bereich | Enthalten | Nicht enthalten, mit Grund |
 |---|---|---|
-| Funktionen | Fahrzeugvergabe mit Buchung, Reservierung für denselben Tag, Rückgabe und Übersicht; Strafzettel mit Foto, Fahrerermittlung, Fahrerbenennung und Monatsliste für die Lohnbuchhaltung; ab v2 die Monatsauswertung | Telematik-Boxen zur automatischen Erkennung von Tempoverstößen: erst eine Erprobung, Entscheidung 2027 (MS#1019); Tourenplanung: bleibt im eigenen System des Kurierdienstes; Reservierung für spätere Tage: nicht in v1 (CO#1062); Schlüsselbox mit Code: hat der Kurierdienst nicht (CX#1764) |
+| Funktionen | Fahrzeugvergabe mit Buchung, Reservierung für denselben Tag, Rückgabe und Übersicht; Strafzettel mit Foto, Fahrerermittlung, Fahrerbenennung und Monatsliste für die Lohnbuchhaltung; ab v2 die Monatsauswertung | Telematik-Boxen zur automatischen Erkennung von Tempoverstößen: erst eine Erprobung, Entscheidung 2027 (EV#1019); Tourenplanung: bleibt im eigenen System des Kurierdienstes; Reservierung für spätere Tage: nicht in v1 (CO#1062); Schlüsselbox mit Code: hat der Kurierdienst nicht (CX#1764) |
 | Standorte | das Depot in Nürnberg | weitere Standorte: es gibt keine |
 | Nutzergruppen | Kurierfahrerinnen und Kurierfahrer, Disposition, Fuhrparkleitung, Buchhaltung | Kunden des Kurierdienstes: Sie sehen die App nie |
 | Bestehende Systeme | Firmenkonto und Lohnbuchhaltung werden angebunden; die Excel-Datei wird abgelöst; das Schlüsselbrett bleibt, die App nennt den Haken | Tankkarten und Werkstattrechnungen: bleiben in der Buchhaltung |

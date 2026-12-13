@@ -49,18 +49,18 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1370.md:20
 msgid ""
 "**Teamwert sehen.** Die Fuhrpark-App zeigt ihm daneben den anonymen "
-"Teamwert von 0,6 (RQ#1465)."
+"Teamwert von 0,6 (RQ#1465, RQ#1929)."
 msgstr ""
 "**See the team value.** Next to it, the Fleet App shows him the anonymous"
-" team value of 0.6 (RQ#1465)."
+" team value of 0.6 (RQ#1465, RQ#1929)."
 
 #: ../../../../../elements/1000-1999/1370.md:21
 msgid ""
 "**Verlauf sehen.** Die Fuhrpark-App zeigt den Verlauf seiner letzten "
-"zwölf Monate (RQ#1468). Dennis geht vorbereitet ins Gespräch."
+"zwölf Monate (RQ#1468, RQ#1930). Dennis geht vorbereitet ins Gespräch."
 msgstr ""
 "**See the history.** The Fleet App shows the history of his last twelve "
-"months (RQ#1468). Dennis goes into the talk well prepared."
+"months (RQ#1468, RQ#1930). Dennis goes into the talk well prepared."
 
 #: ../../source/elements/1370.md:8
 msgid ""

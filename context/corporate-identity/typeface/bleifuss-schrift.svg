@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" role="img" aria-labelledby="t"><title id="t">Schriftmuster der Marke Bleifuß: Überschrift, Fließtext und Kleingedrucktes</title><rect width="480" height="200" fill="#FFFFFF"/>
+<text x="24" y="40" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#5B6770">Überschrift · fett · 28 pt</text>
+<text x="24" y="76" font-family="Inter, Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#1E2A32">Schnell. Aber nicht zu schnell.</text>
+<text x="24" y="108" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#5B6770">Fließtext · normal · 16 pt</text>
+<text x="24" y="132" font-family="Inter, Arial, Helvetica, sans-serif" font-size="16" fill="#1E2A32">Heute ist der Transporter 12 für Sie reserviert.</text>
+<text x="24" y="160" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#5B6770">Kleingedrucktes · normal · 13 pt</text>
+<text x="24" y="182" font-family="Inter, Arial, Helvetica, sans-serif" font-size="13" fill="#1E2A32">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyzäöüß 0123456789</text>
+</svg>

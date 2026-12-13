@@ -43,10 +43,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1380.md:21
 msgid ""
 "**Rolle übernehmen.** Die Fuhrpark-App übernimmt Lenas Rolle „Fahrerin“ "
-"aus dem Firmenkonto (RQ#1476)."
+"aus dem Firmenkonto (RQ#1476, RQ#1931)."
 msgstr ""
 "**Take over the role.** The Fleet App takes Lena's role “driver” from the"
-" company account (RQ#1476)."
+" company account (RQ#1476, RQ#1931)."
 
 #: ../../../../../elements/1000-1999/1380.md:22
 msgid ""

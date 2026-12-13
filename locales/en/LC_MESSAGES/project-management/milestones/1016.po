@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/project-management/milestones/1016.md:3
-msgid "MS#1016 Änderungsstopp im Weihnachtsgeschäft"
+msgid "EV#1016 Änderungsstopp im Weihnachtsgeschäft"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1016.md:11
