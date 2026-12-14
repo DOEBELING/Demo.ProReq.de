@@ -1,7 +1,7 @@
 ---
 # Settings of the demo project "Fuhrpark-App" (D37). Fictitious content, see README.md.
 type: project_settings
-framework: {repository: DOEBELING/ProReq, version: v0}
+framework: {repository: DOEBELING/ProReq, version: v1}
 languages: {primary: de, secondary: [en]}
 ai: {provider: anthropic, endpoint: default, access: api, api_key_secret: PROREQ_AI_API_KEY}
 models:
@@ -42,7 +42,7 @@ system_names: [Die Fuhrpark-App]
 Die Einstellungen des Demo-Projekts „Fuhrpark-App“. ProReq liest den YAML-Kopf oben; jeder Schlüssel ist in der Vorlage `templates/project-settings.md` von ProReq erklärt.
 
 - Das Projekt schreibt auf Deutsch und übersetzt das Buch ins Englische.
-- `framework.version` nennt die Hauptlinie `v0` von ProReq. Neue Releases dieser Linie erreichen das Projekt ohne Pull Request (D250, D251).
+- `framework.version` nennt die Hauptlinie `v1` von ProReq, den neuesten grünen Stand. Neue Releases dieser Linie erreichen das Projekt ohne Pull Request (D250, D251, D447).
 - Das Release `v1` ging im Oktober 2026 live; `v2` bringt die Monatsauswertung der Tempoverstöße.
 - Mit `four_eyes: true` gibt eine Freigabe eigener Inhalte nur `pre_approved` (D83). Erst die Fachseite des Kunden gibt `approved`.
 - Die Flows nennen das eigene System „Die Fuhrpark-App“ am Anfang eines Schritts.
