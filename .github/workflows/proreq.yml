@@ -1,6 +1,7 @@
 # The one workflow file of a ProReq project (D250). It never needs an update: all logic lives in ProReq.
-# It calls the stable entry of ProReq at the branch `entry`; the entry reads the ProReq version of the
-# project from project-settings.md (`framework.version`, D251) and runs the steps of that version.
+# It calls the newest release of ProReq (`entry.yml@v1`, D447; there is no branch `entry`); the entry reads the
+# ProReq version of the project from project-settings.md (`framework.version`, D251) and runs the steps of that
+# version.
 # On the first push of a new repository there are no settings yet: the entry opens the setup issue (D253).
 #
 # Frozen with the template, so it holds everything ProReq may need: the union of the triggers of all jobs
@@ -55,7 +56,7 @@ permissions:
 
 jobs:
   proreq:
-    uses: DOEBELING/ProReq/.github/workflows/entry.yml@entry
+    uses: DOEBELING/ProReq/.github/workflows/entry.yml@v1
     with:
       proreq_repository: DOEBELING/ProReq
     secrets: inherit
