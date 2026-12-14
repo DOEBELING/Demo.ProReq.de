@@ -6,8 +6,8 @@
 #
 # Which ProReq: on a release of ProReq (repository_dispatch `proreq-release` from ProReq's release.yml, D231,
 # D256; the demo has the topic `proreq`) exactly the released tag of `client_payload.tag`. Otherwise PROREQ_REF.
-# PROREQ_REF is the line `v0`, like every project (D231). A daily run is the safety
-# net, so that the demo is at most one day behind ProReq even without a dispatch.
+# PROREQ_REF is the line `v1`, the newest green release, like every project (D231, D447). A daily run is the
+# safety net, so that the demo is at most one day behind ProReq even without a dispatch.
 #
 # Baselines (ProReq D79): every Git tag of the form of `baseline_names` (here the date, `2026-12-13`, a second one
 # on the same day `2026-12-13.2`) is a baseline. Its book is built once from the commit of the tag and delivered
@@ -28,7 +28,7 @@ on:
     - cron: "17 3 * * *"
 
 env:
-  PROREQ_REF: v0
+  PROREQ_REF: v1
 
 permissions:
   contents: read
