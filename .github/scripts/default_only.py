@@ -9,6 +9,8 @@ dort NUR den Default erleben"). This script fails the build when the project has
   e.g. `scope.md` or `business-rules.md`; the keys come from the installed ProReq, so the rule follows it;
 - `context/architecture/` holds only arc42 pages `NN-name.md` (chapters 01 to 12), no chapter page;
 - `context/communication-strategy/` holds only pages of the situation analysis, no chapter page;
+- `context/corporate-identity/<element>/` holds only the files of a primary element of the Corporate Identity
+  pages (logo, colour, typeface, icons); folder and elements come from the installed ProReq (D319);
 - besides the pages only images (SVG, PNG, JPEG, GIF, WebP) that a page shows, e.g. the logo;
 - no other folder in `context/`, no `contents`, `part` or `group` in a front matter;
 - no own schema (`schemas.json`): the default schema of ProReq applies;
@@ -27,6 +29,7 @@ from pathlib import Path
 import yaml
 
 from proreq.schema.standard_navigation import AREAS
+from proreq.sphinx.identity_pages import ELEMENTS, FILES_FOLDER
 
 EXTENSIONS = ["myst_parser", "sphinx_needs", "proreq.sphinx"]
 IMAGES = (".svg", ".png", ".jpg", ".jpeg", ".gif", ".webp")
@@ -51,11 +54,19 @@ def problems(root: Path) -> list[str]:
     keys = places()
     for path in sorted(context.rglob("*")):
         relative = path.relative_to(root).as_posix()
-        if path.is_dir():
-            if path.parent != context or path.name not in ("architecture", "communication-strategy"):
-                found.append(f"{relative}/: no own folder; only architecture/ and communication-strategy/")
-            continue
         parent = path.parent.relative_to(context).as_posix()
+        if path.is_dir():
+            brand = parent == FILES_FOLDER and path.name in ELEMENTS
+            if not brand and (path.parent != context or path.name not in ("architecture", "communication-strategy", FILES_FOLDER)):
+                found.append(
+                    f"{relative}/: no own folder; only architecture/, communication-strategy/ and"
+                    f" {FILES_FOLDER}/<{'|'.join(ELEMENTS)}>/"
+                )
+            continue
+        if parent.split("/")[0] == FILES_FOLDER:
+            if parent.count("/") != 1:
+                found.append(f"{relative}: {FILES_FOLDER}/ holds files only in the folder of an element")
+            continue
         if path.suffix.lower() in IMAGES:
             continue
         if path.suffix != ".md":
