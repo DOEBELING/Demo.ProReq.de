@@ -91,10 +91,10 @@ msgstr ""
 #: ../../source/context/basic-elements.md:22
 msgid ""
 "![Logo Bleifuß in Farbe: oranger Fuß mit dunklen Flügeln an der Ferse, "
-"daneben die Wortmarke in Asphalt](bleifuss-logo.svg)"
+"daneben die Wortmarke in Asphalt](corporate-identity/logo/bleifuss-logo.svg)"
 msgstr ""
 "![Bleifuß logo in colour: an orange foot with dark wings at the heel, "
-"beside it the word mark in Asphalt](bleifuss-logo.svg)"
+"beside it the word mark in Asphalt](corporate-identity/logo/bleifuss-logo.svg)"
 
 #: ../../source/context/basic-elements.md:22
 msgid ""
@@ -131,10 +131,10 @@ msgstr ""
 #: ../../source/context/basic-elements.md:28
 msgid ""
 "![App-Icon der Fuhrpark-App: weißer Flügelfuß auf Bleifuß-Orange mit "
-"Strich in Asphalt](bleifuss-app-icon.svg)"
+"Strich in Asphalt](corporate-identity/logo/bleifuss-app-icon.svg)"
 msgstr ""
 "![App icon of the Fleet App: a white winged foot on Bleifuß Orange with a"
-" bar in Asphalt](bleifuss-app-icon.svg)"
+" bar in Asphalt](corporate-identity/logo/bleifuss-app-icon.svg)"
 
 #: ../../source/context/basic-elements.md:28
 msgid ""
@@ -159,7 +159,7 @@ msgid ""
 "schutzzone.svg)"
 msgstr ""
 "![Protective zone: half the height of the winged foot on every side; "
-"minimum size 24 px on screen and 12 mm in print](bleifuss-schutzzone.svg)"
+"minimum size 24 px on screen and 12 mm in print](corporate-identity/logo/bleifuss-schutzzone.svg)"
 
 #: ../../source/context/basic-elements.md:32
 msgid ""
@@ -409,7 +409,7 @@ msgid ""
 "farben.svg)"
 msgstr ""
 "![The nine colours of the brand with hex value, purpose and contrast"
-"](bleifuss-farben.svg)"
+"](corporate-identity/colour/bleifuss-farben.svg)"
 
 #: ../../source/context/basic-elements.md:57
 msgid "Die neun Farben der Marke mit Hex-Wert, Zweck und Kontrast"
@@ -633,10 +633,10 @@ msgstr "Imagery"
 #: ../../source/context/basic-elements.md:97
 msgid ""
 "![Linien-Icons mit runden Enden: Fahrzeug, Schlüssel, Strafzettel, "
-"Schutzengel](bleifuss-icons.svg)"
+"Schutzengel](corporate-identity/icons/bleifuss-icons.svg)"
 msgstr ""
 "![Line icons with round ends: vehicle, key, ticket, guardian angel"
-"](bleifuss-icons.svg)"
+"](corporate-identity/icons/bleifuss-icons.svg)"
 
 #: ../../source/context/basic-elements.md:97
 msgid ""
