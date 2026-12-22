@@ -6,8 +6,13 @@ time of the offence, and evaluates the speeding violations of the month in a fai
 
 **The book:** <https://demo.proreq.de/> (German and English)
 
-> All people, companies other than DÖBELING Projektbüro, products, tickets and links in this repository are invented.
-> Any likeness to real courier services and their lead feet ("Bleifuß") is pure chance.
+> All people, companies, products, tickets and links in this repository are invented, also the courier service and the
+> agency Rautenfink Digital that builds the app. Any likeness to real courier services and their lead feet ("Bleifuß") is
+> pure chance. Only the operator of the demo is real: DÖBELING Projektbüro, which develops ProReq, with the accounts
+> `ADoebeling` and `ADoebeling-AI`.
+
+**Where to start:** the page "Überblick" of the book leads through one story, page by page: how the wish for a public
+ranking of the fastest drivers became a requirement that can be tested.
 
 ## What the demo shows
 
