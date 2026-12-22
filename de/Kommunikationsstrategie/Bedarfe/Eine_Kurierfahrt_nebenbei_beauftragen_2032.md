@@ -4,7 +4,7 @@ type: need
 title: Eine Kurierfahrt nebenbei beauftragen
 kind: requirement_need
 subkind: repeated
-status: idea
+status: draft
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/162
 ---
