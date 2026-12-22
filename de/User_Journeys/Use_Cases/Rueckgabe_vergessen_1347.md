@@ -3,6 +3,7 @@ id: 1347
 type: flow
 title: Rückgabe vergessen
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

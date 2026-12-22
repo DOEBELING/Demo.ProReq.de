@@ -25,14 +25,10 @@ msgid "FL#1352 Folgebrief zu einem bestehenden Fall"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1352.md:17
-msgid ""
-"Zweigt ab in Schritt 4 des Basic Flows „Anhörungsbogen fotografieren und "
-"erfassen“ (FL#1350), wenn am 28.04.2026 der Bußgeldbescheid zum Verstoß "
-"vom 03.03.2026 kommt."
+msgid "wenn am 28.04.2026 der Bußgeldbescheid zum Verstoß vom 03.03.2026 kommt."
 msgstr ""
-"Branches off in step 4 of the basic flow “Photograph and record a hearing"
-" form” (FL#1350) when the penalty notice for the violation of 03.03.2026 "
-"arrives on 28.04.2026."
+"When the penalty notice for the violation of 03.03.2026 arrives on "
+"28.04.2026."
 
 #: ../../../../../elements/1000-1999/1352.md:19
 msgid ""

@@ -3,6 +3,7 @@ id: 1333
 type: flow
 title: Schlüssel hängt nicht am Haken
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

@@ -3,6 +3,7 @@ id: 1352
 type: flow
 title: Folgebrief zu einem bestehenden Fall
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

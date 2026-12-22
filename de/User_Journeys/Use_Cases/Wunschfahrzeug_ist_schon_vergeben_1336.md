@@ -3,6 +3,7 @@ id: 1336
 type: flow
 title: Wunschfahrzeug ist schon vergeben
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

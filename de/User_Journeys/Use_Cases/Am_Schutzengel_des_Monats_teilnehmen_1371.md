@@ -3,6 +3,7 @@ id: 1371
 type: flow
 title: Am Schutzengel des Monats teilnehmen
 kind: alternate
+priority: 2
 effectivity: "<=v2"
 status: pre_approved
 implementation:

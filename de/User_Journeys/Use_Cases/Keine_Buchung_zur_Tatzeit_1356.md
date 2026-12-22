@@ -3,6 +3,7 @@ id: 1356
 type: flow
 title: Keine Buchung zur Tatzeit
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

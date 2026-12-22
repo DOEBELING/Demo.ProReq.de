@@ -25,14 +25,8 @@ msgid "FL#1353 Strafzettel kommt von der Fahrerin"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1353.md:17
-msgid ""
-"Zweigt ab in Schritt 2 des Basic Flows „Anhörungsbogen fotografieren und "
-"erfassen“ (FL#1350), wenn Lena ein Verwarnungsgeld hinter dem "
-"Scheibenwischer findet."
-msgstr ""
-"Branches off in step 2 of the basic flow “Photograph and record a hearing"
-" form” (FL#1350) when Lena finds a warning fine behind the windscreen "
-"wiper."
+msgid "wenn Lena ein Verwarnungsgeld hinter dem Scheibenwischer findet."
+msgstr "When Lena finds a warning fine behind the windscreen wiper."
 
 #: ../../../../../elements/1000-1999/1353.md:19
 msgid ""
@@ -55,12 +49,8 @@ msgid "**Foto übernehmen.** Petra öffnet das Foto aus ihrem Eingang."
 msgstr "**Take over the photo.** Petra opens the photo from her inbox."
 
 #: ../../../../../elements/1000-1999/1353.md:23
-msgid ""
-"Weiter mit Schritt 3 des Basic Flows. Das Handschuhfach bleibt frei für "
-"Handschuhe."
-msgstr ""
-"Continue with step 3 of the basic flow. The glove box stays free for "
-"gloves."
+msgid "Das Handschuhfach bleibt frei für Handschuhe."
+msgstr "The glove box stays free for gloves."
 
 #: ../../source/elements/1353.md:10
 msgid "Angaben"

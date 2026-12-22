@@ -25,13 +25,8 @@ msgid "FL#1331 Reserviertes Fahrzeug übernehmen"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1331.md:17
-msgid ""
-"Zweigt ab in Schritt 2 des Basic Flows „Ein freies Fahrzeug sofort "
-"buchen“ (FL#1330), wenn Gökhan für Lena schon ein Fahrzeug reserviert "
-"hat."
-msgstr ""
-"Branches off in step 2 of the basic flow “Book a free vehicle right away”"
-" (FL#1330) when Gökhan has already reserved a vehicle for Lena."
+msgid "wenn Gökhan für Lena schon ein Fahrzeug reserviert hat."
+msgstr "When Gökhan has already reserved a vehicle for Lena."
 
 #: ../../../../../elements/1000-1999/1331.md:19
 msgid ""

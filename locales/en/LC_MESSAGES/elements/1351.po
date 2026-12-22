@@ -25,14 +25,10 @@ msgid "FL#1351 Foto ist nicht lesbar"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1351.md:17
-msgid ""
-"Zweigt ab in Schritt 3 des Basic Flows „Anhörungsbogen fotografieren und "
-"erfassen“ (FL#1350), wenn das Foto verwackelt ist und die Texterkennung "
-"keine Tatzeit findet."
+msgid "wenn das Foto verwackelt ist und die Texterkennung keine Tatzeit findet."
 msgstr ""
-"Branches off in step 3 of the basic flow \"Photograph and record the "
-"hearing form\" (FL#1350) when the photo is blurred and text recognition "
-"finds no time of the offence."
+"When the photo is blurred and text recognition finds no time of the "
+"offence."
 
 #: ../../../../../elements/1000-1999/1351.md:19
 msgid ""

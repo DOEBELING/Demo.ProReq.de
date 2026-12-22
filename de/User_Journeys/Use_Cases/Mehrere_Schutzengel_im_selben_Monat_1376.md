@@ -3,6 +3,7 @@ id: 1376
 type: flow
 title: Mehrere Schutzengel im selben Monat
 kind: alternate
+priority: 4
 effectivity: "<=v2"
 status: draft
 implementation:

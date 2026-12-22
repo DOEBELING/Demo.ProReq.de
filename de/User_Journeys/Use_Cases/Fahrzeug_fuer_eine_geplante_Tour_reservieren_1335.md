@@ -3,6 +3,7 @@ id: 1335
 type: flow
 title: Fahrzeug für eine geplante Tour reservieren
 kind: basic
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

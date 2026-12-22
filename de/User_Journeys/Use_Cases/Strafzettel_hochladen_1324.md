@@ -5,7 +5,6 @@ title: Strafzettel hochladen
 primary_actor: 1303
 goal: Petra hat den Strafzettel mit seinen Angaben als Beleg erfasst, und die Frist läuft sichtbar mit.
 narrative_level: fully_described
-priority: 1
 effectivity: "<=v1"
 status: approved
 process_steps:

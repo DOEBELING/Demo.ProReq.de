@@ -3,6 +3,7 @@ id: 1370
 type: flow
 title: Eigene Tempoverstöße ansehen
 kind: basic
+priority: 2
 effectivity: "<=v2"
 status: pre_approved
 implementation:

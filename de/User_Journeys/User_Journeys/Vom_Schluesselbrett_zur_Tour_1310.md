@@ -1,13 +1,11 @@
 ---
 id: 1310
-type: use_case
+type: user_journey
 title: Vom Schlüsselbrett zur Tour
-kind: user_journey
 primary_actor: 1301
 trigger: Lena kommt um 6:40 Uhr ins Depot und braucht für ihre Tour einen Transporter.
 goal: Lena fährt pünktlich los und gibt das Fahrzeug abends ohne Rückfragen zurück.
 success: Das Fahrzeug ist gebucht, abgeholt und zurückgegeben. Jede Fahrt hat einen Namen.
-priority: 1
 effectivity: "<=v1"
 status: approved
 links:

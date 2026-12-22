@@ -3,6 +3,7 @@ id: 1362
 type: flow
 title: Frist läuft bald ab
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

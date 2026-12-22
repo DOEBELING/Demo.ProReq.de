@@ -69,13 +69,13 @@ msgstr ""
 #: ../../source/elements/1303.md:30
 msgid ""
 "[Der Brief von der Bußgeldstelle<sup "
-"class=\"proreq-id\">UC#1311</sup>](../User_Journeys/Der_Brief_von_der_Bussgeldstelle_1311.md)"
+"class=\"proreq-id\">UJ#1311</sup>](../User_Journeys/Der_Brief_von_der_Bussgeldstelle_1311.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:31
 msgid ""
 "[Der Monatsabschluss im Fuhrpark<sup "
-"class=\"proreq-id\">UC#1312</sup>](../User_Journeys/Der_Monatsabschluss_im_Fuhrpark_1312.md)"
+"class=\"proreq-id\">UJ#1312</sup>](../User_Journeys/Der_Monatsabschluss_im_Fuhrpark_1312.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:32

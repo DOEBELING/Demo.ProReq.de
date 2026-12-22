@@ -25,12 +25,8 @@ msgid "FL#1376 Mehrere Schutzengel im selben Monat"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1376.md:15
-msgid ""
-"Zweigt ab in Schritt 3 des Basic Flows „Schutzengel des Monats ehren“ "
-"(FL#1375), wenn drei Teilnehmende keinen Tempoverstoß hatten."
-msgstr ""
-"Branches off in step 3 of the basic flow “Honour the Guardian Angel of "
-"the Month” (FL#1375) when three participants had no speeding violation."
+msgid "wenn drei Teilnehmende keinen Tempoverstoß hatten."
+msgstr "When three participants had no speeding violation."
 
 #: ../../../../../elements/1000-1999/1376.md:17
 msgid ""

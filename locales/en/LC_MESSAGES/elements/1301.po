@@ -93,7 +93,7 @@ msgstr ""
 #: ../../source/elements/1301.md:34
 msgid ""
 "[Vom Schlüsselbrett zur Tour<sup "
-"class=\"proreq-id\">UC#1310</sup>](../User_Journeys/Vom_Schluesselbrett_zur_Tour_1310.md)"
+"class=\"proreq-id\">UJ#1310</sup>](../User_Journeys/Vom_Schluesselbrett_zur_Tour_1310.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:35

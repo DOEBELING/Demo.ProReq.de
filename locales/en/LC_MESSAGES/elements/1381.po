@@ -25,14 +25,10 @@ msgid "FL#1381 Firmenkonto ist gesperrt"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1381.md:17
-msgid ""
-"Zweigt ab in Schritt 2 des Basic Flows „Mit dem Firmenkonto anmelden“ "
-"(FL#1380), wenn das Konto einer Aushilfe nach dem Ende ihres Vertrags "
-"gesperrt ist."
+msgid "wenn das Konto einer Aushilfe nach dem Ende ihres Vertrags gesperrt ist."
 msgstr ""
-"Branches off in step 2 of the basic flow “Log in with the company "
-"account” (FL#1380) if the account of a temporary worker is blocked after "
-"the end of her contract."
+"If the account of a temporary worker is blocked after the end of her "
+"contract."
 
 #: ../../../../../elements/1000-1999/1381.md:19
 msgid ""

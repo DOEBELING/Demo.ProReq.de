@@ -5,7 +5,6 @@ title: Fahrzeug buchen
 primary_actor: 1301
 goal: Lena hat für ihre Tour ein freies Fahrzeug gebucht und hält den Schlüssel in der Hand.
 narrative_level: essential_outline
-priority: 1
 effectivity: "<=v1"
 status: approved
 process_steps:

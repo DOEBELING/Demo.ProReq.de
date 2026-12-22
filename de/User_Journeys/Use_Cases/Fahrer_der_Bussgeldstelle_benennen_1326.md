@@ -5,7 +5,6 @@ title: Fahrer der Bußgeldstelle benennen
 primary_actor: 1303
 goal: Petra hat der Bußgeldstelle den Fahrer zur Tatzeit fristgerecht benannt, und die Buchhaltung hat den Fall.
 narrative_level: fully_described
-priority: 1
 effectivity: "<=v1"
 status: approved
 process_steps:

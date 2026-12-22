@@ -3,6 +3,7 @@ id: 1340
 type: flow
 title: Den Fuhrpark auf einen Blick sehen
 kind: basic
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

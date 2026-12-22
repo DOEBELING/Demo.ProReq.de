@@ -5,7 +5,6 @@ title: Fahrer zur Tatzeit ermitteln
 primary_actor: 1303
 goal: Petra weiß, wer das Fahrzeug zur Tatzeit gefahren hat, und Dennis weiß es auch.
 narrative_level: fully_described
-priority: 1
 effectivity: "<=v1"
 status: approved
 process_steps:

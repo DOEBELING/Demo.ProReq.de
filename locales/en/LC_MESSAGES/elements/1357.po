@@ -25,13 +25,8 @@ msgid "FL#1357 Fahrer bestreitet den Verstoß"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1357.md:18
-msgid ""
-"Zweigt ab in Schritt 5 des Basic Flows „Fahrer aus der Buchung ermitteln“"
-" (FL#1355), wenn Dennis sagt, dass er zur Tatzeit nicht gefahren ist."
-msgstr ""
-"Branches off in step 5 of the basic flow “Find the driver from the "
-"booking” (FL#1355) when Dennis says that he did not drive at the time of "
-"the offence."
+msgid "wenn Dennis sagt, dass er zur Tatzeit nicht gefahren ist."
+msgstr "When Dennis says that he did not drive at the time of the offence."
 
 #: ../../../../../elements/1000-1999/1357.md:20
 msgid ""
@@ -58,8 +53,8 @@ msgstr ""
 "7 from 14:00"
 
 #: ../../../../../elements/1000-1999/1357.md:24
-msgid "Weiter mit Schritt 4 des Basic Flows, jetzt für den Kollegen."
-msgstr "Continue with step 4 of the basic flow, now for the colleague."
+msgid "jetzt für den Kollegen."
+msgstr "Now for the colleague."
 
 #: ../../source/elements/1357.md:10
 msgid "Angaben"

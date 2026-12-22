@@ -3,6 +3,7 @@ id: 1350
 type: flow
 title: Anhörungsbogen fotografieren und erfassen
 kind: basic
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

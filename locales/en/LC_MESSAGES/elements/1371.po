@@ -25,12 +25,8 @@ msgid "FL#1371 Am Schutzengel des Monats teilnehmen"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1371.md:15
-msgid ""
-"Zweigt ab in Schritt 3 des Basic Flows „Eigene Tempoverstöße ansehen“ "
-"(FL#1370), wenn Lena ihre null Verstöße sieht und teilnehmen will."
-msgstr ""
-"Branches off in step 3 of the basic flow “View own speeding violations” "
-"(FL#1370) when Lena sees her zero violations and wants to take part."
+msgid "wenn Lena ihre null Verstöße sieht und teilnehmen will."
+msgstr "When Lena sees her zero violations and wants to take part."
 
 #: ../../../../../elements/1000-1999/1371.md:17
 msgid ""

@@ -26,13 +26,11 @@ msgstr ""
 
 #: ../../../../../elements/2000-2999/2022.md:16
 msgid ""
-"Zweigt ab in Schritt 3 des Basic Flows „Den Fuhrpark auf einen Blick "
-"sehen“ (FL#1340), wenn Gökhan wissen will, ob der Sprinter 7 für die "
-"Abendtour um 17:30 Uhr rechtzeitig zurück ist."
+"wenn Gökhan wissen will, ob der Sprinter 7 für die Abendtour um 17:30 Uhr"
+" rechtzeitig zurück ist."
 msgstr ""
-"Branches off in step 3 of the basic flow “See the fleet at a glance” "
-"(FL#1340) when Gökhan wants to know whether Sprinter 7 will be back in "
-"time for the evening tour at 17:30."
+"When Gökhan wants to know whether Sprinter 7 will be back in time for the"
+" evening tour at 17:30."
 
 #: ../../../../../elements/2000-2999/2022.md:18
 msgid ""

@@ -3,6 +3,7 @@ id: 1345
 type: flow
 title: Fahrzeug nach der Tour zurückgeben
 kind: basic
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

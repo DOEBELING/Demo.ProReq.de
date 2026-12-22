@@ -3,6 +3,7 @@ id: 1357
 type: flow
 title: Fahrer bestreitet den Verstoß
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

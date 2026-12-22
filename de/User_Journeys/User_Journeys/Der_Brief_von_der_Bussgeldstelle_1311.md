@@ -1,13 +1,11 @@
 ---
 id: 1311
-type: use_case
+type: user_journey
 title: Der Brief von der Bußgeldstelle
-kind: user_journey
 primary_actor: 1303
 trigger: Am 17.03.2026 liegt ein Anhörungsbogen der Stadt Fürth in der Post.
 goal: Petra benennt den Fahrer zur Tatzeit, bevor die Frist abläuft.
 success: Die Antwort ist fristgerecht verschickt, der Beleg liegt vor, und die Buchhaltung kann den Betrag buchen.
-priority: 1
 effectivity: "<=v1"
 status: approved
 links:

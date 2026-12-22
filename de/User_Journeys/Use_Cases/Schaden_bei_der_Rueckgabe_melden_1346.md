@@ -3,6 +3,7 @@ id: 1346
 type: flow
 title: Schaden bei der Rückgabe melden
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

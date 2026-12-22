@@ -25,13 +25,8 @@ msgid "FL#1332 Kein Fahrzeug frei"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1332.md:17
-msgid ""
-"Zweigt ab in Schritt 2 des Basic Flows „Ein freies Fahrzeug sofort "
-"buchen“ (FL#1330), wenn um 6:40 Uhr alle 38 Fahrzeuge gebucht oder "
-"reserviert sind."
-msgstr ""
-"Branches off in step 2 of the basic flow “Book a free vehicle at once” "
-"(FL#1330) if all 38 vehicles are booked or reserved at 6:40."
+msgid "wenn um 6:40 Uhr alle 38 Fahrzeuge gebucht oder reserviert sind."
+msgstr "If all 38 vehicles are booked or reserved at 6:40."
 
 #: ../../../../../elements/1000-1999/1332.md:19
 msgid ""
@@ -58,8 +53,8 @@ msgstr ""
 "that Caddy 3 is free (RQ#1411)."
 
 #: ../../../../../elements/1000-1999/1332.md:23
-msgid "Weiter mit Schritt 3 des Basic Flows; Lena wählt den Caddy 3."
-msgstr "Continue with step 3 of the basic flow; Lena chooses Caddy 3."
+msgid "Lena wählt den Caddy 3."
+msgstr "Lena chooses Caddy 3."
 
 #: ../../source/elements/1332.md:10
 msgid "Angaben"
