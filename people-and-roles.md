@@ -28,16 +28,13 @@ people:
   accounts: {github: example-cneumeier}
   roles: [project_lead]
   description: Projektleiterin und Requirements Engineer, Rautenfink Digital
-- name: Andreas Döbeling
+- name: Admin
   profile: https://github.com/ADoebeling
-  accounts: {github: ADoebeling}
+  accounts:
+    github: [ADoebeling, {name: ADoebeling-AI, ai: true}]
+    git_email: [A@Doebeling.de, {name: A.AI@doebeling.de, ai: true}]
   roles: [project_lead]
-  description: Betreiber dieser Demo, nimmt sie ab und darf den Wartungsmodus setzen. Er gehört nicht zum erfundenen Projektteam.
-- name: Andreas Döbeling [AI]
-  profile: https://github.com/ADoebeling-AI
-  accounts: {github: ADoebeling-AI}
-  roles: [project_lead]
-  description: KI-Konto des Betreibers dieser Demo, pflegt sie in seinem Auftrag und darf den Wartungsmodus setzen. Es gehört nicht zum erfundenen Projektteam und gibt keine Inhalte frei; Freigaben entstehen nur in der Rolle der erfundenen Personen.
+  description: Betreiber dieser Demo mit seinem eigenen und seinem KI-Konto. Er nimmt sie ab und darf den Wartungsmodus setzen, gehört aber nicht zum erfundenen Projektteam. Das KI-Konto pflegt die Demo in seinem Auftrag und gibt keine Inhalte frei; Freigaben entstehen nur in der Rolle der erfundenen Personen.
 - name: Jonas Ebert
   profile: https://github.com/example-jebert
   email: jonas.ebert@doebeling-projektbuero.example
@@ -89,7 +86,7 @@ people:
 ---
 # Personen und Rollen
 
-Die Personen des Demo-Projekts und was ihre Rollen dürfen. Alle Namen, Adressen und Konten sind erfunden, bis auf die zwei Konten des Betreibers: Andreas Döbeling und sein KI-Konto pflegen diese Demo und haben dafür die Rechte der Projektleitung.
+Die Personen des Demo-Projekts und was ihre Rollen dürfen. Alle Namen, Adressen und Konten sind erfunden, bis auf die Person „Admin“: Das ist der Betreiber dieser Demo mit seinen zwei Konten, einem eigenen und einem KI-Konto. Beide pflegen die Demo und haben dafür die Rechte der Projektleitung.
 
 Clara Neumeier leitet das Projekt bei der Agentur Rautenfink Digital. Jonas Ebert verantwortet die Architektur, Mira Haas und Timo Brandl bauen und testen die App. Petra Wendel ist auf Seite des Kurierdienstes Bleifuß die Product Owner: Sie gibt die fachlichen Inhalte frei. Heiko Bleifuß, Felix Rademacher, Uwe Kessler und Miriam Sauer bringen als Stakeholder ihre Sicht ein.
 
