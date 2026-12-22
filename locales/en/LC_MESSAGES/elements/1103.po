@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -24,7 +24,7 @@ msgstr ""
 msgid "PE#1103 Mira Haas"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1103.md:13
+#: ../../../../../elements/1000-1999/1103.md:16
 msgid ""
 "Mira baut die App für iOS und Android. Bei der Vorführung zum Go-live "
 "bedient sie den Bildschirm im Depot."
@@ -41,8 +41,8 @@ msgid "Funktion"
 msgstr ""
 
 #: ../../source/elements/1103.md:19
-msgid "App-Entwicklerin, DÖBELING Projektbüro"
-msgstr "App developer, DÖBELING Projektbüro"
+msgid "App-Entwicklerin, Rautenfink Digital"
+msgstr "App developer, Rautenfink Digital"
 
 #: ../../source/elements/1103.md:20
 msgid "Rollen"
@@ -53,13 +53,12 @@ msgid "Entwicklung"
 msgstr ""
 
 #: ../../source/elements/1103.md:22
-msgid "E-Mail"
+msgid "Konten"
 msgstr ""
 
 #: ../../source/elements/1103.md:23
-msgid ""
-"[mira.haas@doebeling-projektbuero.example](<mailto:mira.haas@doebeling-"
-"projektbuero.example>)"
+#, fuzzy
+msgid "Git [mira.haas@rautenfink.example](<mailto:mira.haas@rautenfink.example>)"
 msgstr ""
 "[mira.haas@doebeling-projektbuero.example](<mailto:mira.haas@doebeling-"
 "projektbuero.example>)"
@@ -72,7 +71,330 @@ msgstr ""
 msgid "[+49 911 555 0103](<tel:+499115550103>)"
 msgstr ""
 
-#: ../../source/elements/1103.md:28
+#: ../../source/elements/1103.md:41
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"3\" data-"
+"doc=\"elements/1896\" data-id=\"1896\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:42 ../../source/elements/1103.md:109
+#: ../../source/elements/1103.md:256 ../../source/elements/1103.md:265
+#: ../../source/elements/1103.md:274 ../../source/elements/1103.md:283
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:43
+msgid "[Projektteam](1896.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:45
+msgid ""
+"<span class=\"tb-sl\">Indirekter Bedarfsträger <span class=\"tb-"
+"no\">PE#1896</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:46 ../../source/elements/1103.md:67
+#: ../../source/elements/1103.md:88 ../../source/elements/1103.md:113
+#: ../../source/elements/1103.md:134 ../../source/elements/1103.md:156
+#: ../../source/elements/1103.md:181 ../../source/elements/1103.md:206
+#: ../../source/elements/1103.md:227
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:47 ../../source/elements/1103.md:68
+#: ../../source/elements/1103.md:89 ../../source/elements/1103.md:114
+#: ../../source/elements/1103.md:135 ../../source/elements/1103.md:157
+#: ../../source/elements/1103.md:184 ../../source/elements/1103.md:209
+#: ../../source/elements/1103.md:230 ../../source/elements/1103.md:263
+#: ../../source/elements/1103.md:272 ../../source/elements/1103.md:281
+#: ../../source/elements/1103.md:290
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:62
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"none\" data-"
+"doc=\"elements/1897\" data-id=\"1897\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:63 ../../source/elements/1103.md:84
+#: ../../source/elements/1103.md:130 ../../source/elements/1103.md:152
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:64
+msgid "[Anforderungen, die man prüfen kann](1897.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:66
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">CS#1897</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:83
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"none\" data-"
+"doc=\"elements/1898\" data-id=\"1898\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:85
+msgid "[Will nach dem Go-live ruhig schlafen](1898.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:87
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">CS#1898</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:108
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"3\" data-"
+"doc=\"elements/1900\" data-id=\"1900\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:110
+msgid "[Das Team, das die Qualität trägt](1900.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:112
+msgid ""
+"<span class=\"tb-sl\">Zielgruppe <span class=\"tb-"
+"no\">PE#1900</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:129
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"none\" data-"
+"doc=\"elements/1902\" data-id=\"1902\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"key_message\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:131
+msgid "[Ein Testfall vor dem Review spart die Nacht danach](1902.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:133
+msgid ""
+"<span class=\"tb-sl\">Kernbotschaft <span class=\"tb-"
+"no\">CS#1902</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:151
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"none\" data-"
+"doc=\"elements/1903\" data-id=\"1903\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:153
+msgid "[Testlücken in der Retrospektive](1903.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:155
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">CS#1903</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:176
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"2\" data-doc=\"elements/1904\" data-"
+"id=\"1904\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"user_journey\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:177 ../../source/elements/1103.md:202
+#: ../../source/elements/1103.md:223
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:178
+msgid "[Eine neue Version in den Einsatz bringen](1904.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:180
+msgid ""
+"<span class=\"tb-sl\">User Journey <span class=\"tb-"
+"no\">UC#1904</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:182 ../../source/elements/1103.md:207
+#: ../../source/elements/1103.md:228
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:183 ../../source/elements/1103.md:208
+#: ../../source/elements/1103.md:229 ../../source/elements/1103.md:262
+#: ../../source/elements/1103.md:271 ../../source/elements/1103.md:280
+#: ../../source/elements/1103.md:289
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:201
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"specified\" data-im=\"\" "
+"data-va=\"now\" data-pr=\"2\" data-doc=\"elements/1905\" data-"
+"id=\"1905\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:203
+msgid "[Version bauen und ausliefern](1905.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:205
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">UC#1905</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:222
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"specified\" data-im=\"\" "
+"data-va=\"now\" data-pr=\"2\" data-doc=\"elements/1906\" data-"
+"id=\"1906\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:224
+msgid "[Störung der Stufe „kritisch“ beheben](1906.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:226
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">UC#1906</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:241
 msgid "Verknüpfungen"
 msgstr ""
+
+#: ../../source/elements/1103.md:255
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"implemented\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/1956\" data-"
+"id=\"1956\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:257
+msgid "[people and person groups of the project (PE#1101, PE#1102 +19)](1956.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:259
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">CO#1956</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:260 ../../source/elements/1103.md:269
+#: ../../source/elements/1103.md:278 ../../source/elements/1103.md:287
+msgid ""
+"<span class=\"c-st\" title=\"Implemented change request\" "
+"data-k=\"cs:change_request:implemented:0\"><span class=\"cs\" "
+"data-c=\"ok\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">Implemented "
+"change request</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:261 ../../source/elements/1103.md:270
+#: ../../source/elements/1103.md:279 ../../source/elements/1103.md:288
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:264
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"implemented\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/1981\" data-"
+"id=\"1981\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:266
+msgid "[approved (EV#1020, EV#1021 +88)](1981.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:268
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">CO#1981</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:273
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"implemented\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/2015\" data-"
+"id=\"2015\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:275
+msgid "[Follow the migrations of ProReq v0.1.261212.5-46-ge1235b2](2015.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:277
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">CO#2015</span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:282
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"implemented\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/2017\" data-"
+"id=\"2017\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/elements/1103.md:284
+msgid "[Fill the gaps of people, needs and communication](2017.md)"
+msgstr ""
+
+#: ../../source/elements/1103.md:286
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">CO#2017</span></span>"
+msgstr ""
+
+#~ msgid "E-Mail"
+#~ msgstr ""
 

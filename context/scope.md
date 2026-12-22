@@ -21,12 +21,12 @@ Diese Seite sagt, was das Projekt liefert, was ausdrücklich nicht, und wer wof�
 - Tankkarten und die Abrechnung von Kraftstoff oder Strom.
 - Wartung, Werkstatt und Hauptuntersuchung der Fahrzeuge.
 - Der Abzug von Bußgeldern vom Lohn. Die App übergibt nur die Belege an die Lohnbuchhaltung (CX#1603).
-- Die Erkennung von Tempoverstößen durch Telematik. Das prüft erst die Erkundung E1.
+- Eine geschätzte Rückkehrzeit der Fahrzeuge. Ob das geht, prüft erst eine Erkundung.
 - Eine öffentliche Rangliste mit Namen. Sie ist abgelehnt (CO#1060).
 
 ## Wer wofür verantwortlich ist
 
-- **DÖBELING Projektbüro:** Konzept, Entwicklung von App und Backend, Tests, Betreuung.
+- **Rautenfink Digital:** Konzept, Entwicklung von App und Backend, Tests, Betreuung.
 - **Kurierdienst Bleifuß, Fuhrparkleitung:** fachliche Freigabe, Pflege der Fahrzeugdaten, Bearbeitung der Bußgelder.
 - **Kurierdienst Bleifuß, IT:** GitLab mit Bauen, Signieren und Hochladen in die Stores, Betrieb im Rechenzentrum in Nürnberg, die Konten in den App-Stores.
 - **Kurierdienst Bleifuß, Geschäftsführung und Betriebsrat:** die Betriebsvereinbarung (EV#1012).

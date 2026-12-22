@@ -12,9 +12,9 @@ models:
 model_names:
   claude-haiku-5-5: "Claude Haiku 5.5 <noreply@anthropic.com>"
   claude-opus-5-5: "Claude Opus 5.5 <noreply@anthropic.com>"
+  claude-opus-5-6: "Claude Opus 5.6 <noreply@anthropic.com>"
   claude-sonnet-5-5: "Claude Sonnet 5.5 <noreply@anthropic.com>"
 monthly_budget_usd: 40
-cost_cap_per_run_usd: 4
 adapters: {tickets: github, git_host: github, mirrors: []}
 ticket_systems: [example-bleifuss/fuhrpark-konzept, example-bleifuss/fuhrpark-app]
 ticket_conditions: {ready: {status: Ready}, done: {status: Done}}
@@ -24,13 +24,13 @@ corporate_design: {source: book/theme, lead: develop}
 book_delivery: {method: pages, url: "https://demo.proreq.de/", protection: none, noindex: false, target: GitHub Pages mit eigener Domain}
 first_project_lead: Clara Neumeier
 bot_identity: {kind: github_app, app_id_variable: PROREQ_APP_ID, private_key_secret: PROREQ_APP_PRIVATE_KEY, identity: "Claude Opus 5.5 <noreply@anthropic.com>"}
-translation_identity: "ProReq Übersetzung <translation@doebeling-projektbuero.example>"
+translation_identity: "ProReq Übersetzung <translation@rautenfink.example>"
 concept_branch: main
 four_eyes: true
 ticket_short_forms: {APP: example-bleifuss/fuhrpark-app}
 versions: [v1, v2]
 current_release: v1
-views: [aspice, iso29148]
+views: [iso29148]
 baseline_names: date
 implementation_part: from_code_comments
 slices: {target_days: 3, warning_days: 5, max_days: 6, max_link_length: 6000, ticket_target: example-bleifuss/fuhrpark-app}

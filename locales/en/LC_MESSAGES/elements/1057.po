@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -24,7 +24,7 @@ msgstr ""
 msgid "CO#1057 Wer pflegt nach dem Projekt die Fahrzeuge in der App?"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1057.md:13
+#: ../../../../../elements/1000-1999/1057.md:12
 msgid ""
 "Neue Fahrzeuge kommen, alte gehen. Heute pflegt Petra Wendel die Excel-"
 "Datei. Wer legt nach dem Projekt Fahrzeuge in der App an und nimmt sie "
@@ -33,11 +33,11 @@ msgstr ""
 "New vehicles come, old ones go. Today Petra Wendel maintains the Excel "
 "file. After the project, who adds vehicles to the app and removes them?"
 
-#: ../../../../../elements/1000-1999/1057.md:15
+#: ../../../../../elements/1000-1999/1057.md:14
 msgid "**Optionen**"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1057.md:17
+#: ../../../../../elements/1000-1999/1057.md:16
 msgid ""
 "**A (empfohlen):** die Fuhrparkleitung direkt in der App (PE#1303). Sie "
 "kennt jeden Zu- und Abgang zuerst."
@@ -45,7 +45,7 @@ msgstr ""
 "**A (recommended):** fleet management directly in the app (PE#1303). It "
 "knows first about every vehicle that comes or goes."
 
-#: ../../../../../elements/1000-1999/1057.md:18
+#: ../../../../../elements/1000-1999/1057.md:17
 msgid ""
 "**B:** die IT des Kurierdienstes per Import. Das ist sicher, aber "
 "langsamer."
@@ -53,47 +53,41 @@ msgstr ""
 "**B:** the IT team of the courier service by import. This is safe, but "
 "slower."
 
-#: ../../../../../elements/1000-1999/1057.md:19
+#: ../../../../../elements/1000-1999/1057.md:18
 msgid ""
-"**C:** DÖBELING Projektbüro im Rahmen der Betreuung. Das kostet bei jeder"
-" Änderung."
+"**C:** Rautenfink Digital im Rahmen der Betreuung. Das kostet bei jeder "
+"Änderung."
 msgstr ""
-"**C:** DÖBELING Projektbüro as part of the support contract. Every change"
-" costs money."
+"**C:** Rautenfink Digital as part of the support contract. Every change "
+"costs money."
 
-#: ../../../../../elements/1000-1999/1057.md:21
+#: ../../../../../elements/1000-1999/1057.md:20
 msgid ""
-"**Vorläufige Annahme:** Bis zur Antwort pflegt DÖBELING Projektbüro die "
+"**Vorläufige Annahme:** Bis zur Antwort pflegt Rautenfink Digital die "
 "Fahrzeuge auf Zuruf der Fuhrparkleitung."
 msgstr ""
-"**Provisional assumption:** Until the answer comes, DÖBELING Projektbüro "
+"**Provisional assumption:** Until the answer comes, Rautenfink Digital "
 "maintains the vehicles when fleet management tells it to."
 
 #: ../../source/elements/1057.md:12
-msgid "Angaben"
-msgstr ""
-
-#: ../../source/elements/1057.md:20
-msgid "Kategorie"
-msgstr ""
-
-#: ../../source/elements/1057.md:21
-msgid "fachlich"
-msgstr ""
-
-#: ../../source/elements/1057.md:24
 msgid "Verknüpfungen"
 msgstr ""
 
-#: ../../source/elements/1057.md
-msgid "Betreffend"
-msgstr ""
+#~ msgid "Angaben"
+#~ msgstr ""
 
-#: ../../source/elements/1057.md:39
-msgid "betrifft"
-msgstr ""
+#~ msgid "Kategorie"
+#~ msgstr ""
 
-#: ../../source/elements/1057.md:40
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
-msgstr ""
+#~ msgid "fachlich"
+#~ msgstr ""
+
+#~ msgid "Betreffend"
+#~ msgstr ""
+
+#~ msgid "betrifft"
+#~ msgstr ""
+
+#~ msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
+#~ msgstr ""
 

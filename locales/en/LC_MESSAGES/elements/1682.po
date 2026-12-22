@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -70,8 +70,8 @@ msgid "**A:** die Container-Plattform im Rechenzentrum des Kurierdienstes."
 msgstr "**A:** the container platform in the courier service's data centre."
 
 #: ../../../../../elements/1000-1999/1682.md:23
-msgid "**B:** eine Cloud mit Rechenzentrum in der EU, betrieben von DÖBELING."
-msgstr "**B:** a cloud with a data centre in the EU, run by DÖBELING."
+msgid "**B:** eine Cloud mit Rechenzentrum in der EU, betrieben von der Agentur."
+msgstr "**B:** a cloud with a data centre in the EU, operated by the agency."
 
 #: ../../../../../elements/1000-1999/1682.md:24
 msgid "**C:** ein gemieteter Server bei einem Hoster in Deutschland."
@@ -129,29 +129,25 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
-#: ../../source/elements/1682.md
-msgid "Ableitend"
-msgstr ""
+#~ msgid "Ableitend"
+#~ msgstr ""
 
-#: ../../source/elements/1682.md:25
-msgid "adressiert"
-msgstr ""
+#~ msgid "adressiert"
+#~ msgstr ""
 
-#: ../../source/elements/1682.md:26
-msgid ""
-"[Daten im EU-Rechenzentrum in Nürnberg<sup class=\"proreq-"
-"id\">RQ#1610</sup>](1610.md)"
-msgstr ""
+#~ msgid ""
+#~ "[Daten im EU-Rechenzentrum in "
+#~ "Nürnberg<sup class=\"proreq-id\">RQ#1610</sup>](1610.md)"
+#~ msgstr ""
 
-#: ../../source/elements/1682.md:27
-msgid ""
-"[Bauen und Ausliefern nur über die Pipeline des Kunden<sup class"
-"=\"proreq-id\">RQ#1615</sup>](1615.md)"
-msgstr ""
+#~ msgid ""
+#~ "[Bauen und Ausliefern nur über die "
+#~ "Pipeline des Kunden<sup class=\"proreq-"
+#~ "id\">RQ#1615</sup>](1615.md)"
+#~ msgstr ""
 
-#: ../../source/elements/1682.md:28
-msgid ""
-"[Verfügbarkeit von 5 bis 22 Uhr<sup class=\"proreq-"
-"id\">RQ#1632</sup>](1632.md)"
-msgstr ""
+#~ msgid ""
+#~ "[Verfügbarkeit von 5 bis 22 Uhr<sup "
+#~ "class=\"proreq-id\">RQ#1632</sup>](1632.md)"
+#~ msgstr ""
 

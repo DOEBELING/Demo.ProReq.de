@@ -21,11 +21,11 @@ Wofür das gut ist, sagen das Produktziel „Jede Fahrt hat einen Namen“ (GO#1
 
 | Bereich | Enthalten | Nicht enthalten, mit Grund |
 |---|---|---|
-| Funktionen | Fahrzeugvergabe mit Buchung, Reservierung für denselben Tag, Rückgabe und Übersicht; Strafzettel mit Foto, Fahrerermittlung, Fahrerbenennung und Monatsliste für die Lohnbuchhaltung; ab v2 die Monatsauswertung | Telematik-Boxen zur automatischen Erkennung von Tempoverstößen: erst eine Erprobung, Entscheidung 2027 (EV#1019); Tourenplanung: bleibt im eigenen System des Kurierdienstes; Reservierung für spätere Tage: nicht in v1 (CO#1062); Schlüsselbox mit Code: hat der Kurierdienst nicht (CX#1764) |
+| Funktionen | Fahrzeugvergabe mit Buchung, Reservierung für denselben Tag, Rückgabe und Übersicht; Strafzettel mit Foto, Fahrerermittlung, Fahrerbenennung und Monatsliste für die Lohnbuchhaltung; ab v2 die Monatsauswertung | geschätzte Rückkehrzeit der Fahrzeuge: erst eine Erprobung, Entscheidung 2027 (EV#2024); Tourenplanung: bleibt im eigenen System des Kurierdienstes; Reservierung für spätere Tage: nicht in v1 (CO#1062); Schlüsselbox mit Code: hat der Kurierdienst nicht (CX#1764) |
 | Standorte | das Depot in Nürnberg | weitere Standorte: es gibt keine |
 | Nutzergruppen | Kurierfahrerinnen und Kurierfahrer, Disposition, Fuhrparkleitung, Buchhaltung | Kunden des Kurierdienstes: Sie sehen die App nie |
 | Bestehende Systeme | Firmenkonto und Lohnbuchhaltung werden angebunden; die Excel-Datei wird abgelöst; das Schlüsselbrett bleibt, die App nennt den Haken | Tankkarten und Werkstattrechnungen: bleiben in der Buchhaltung |
 
 ## Wofür dieses Lastenheft gilt
 
-Das Lastenheft ist die Grundlage des Auftrags an DÖBELING Projektbüro für v1 und v2. Die Fuhrparkleitung hat es am 7. Mai 2026 abgenommen (EV#1031), die Geschäftsführung am 12. Mai 2026 freigegeben (EV#1032). Seitdem gilt die Baseline vom Mai 2026 als Vertragsstand; Änderungen daran laufen als Änderungsantrag.
+Das Lastenheft ist die Grundlage des Auftrags an die Agentur Rautenfink Digital für v1 und v2. Die Fuhrparkleitung hat es am 7. Mai 2026 abgenommen (EV#1031), die Geschäftsführung am 12. Mai 2026 freigegeben (EV#1032). Dieser freigegebene Stand ist die Grundlage des Vertrags; Änderungen daran laufen als Änderungsantrag.

@@ -19,10 +19,10 @@ Das Projekt kennt zwei Versionen und eine Erkundung. Welche Anforderung zu welch
 - **Termin:** geplant für April 2027 (EV#1017). Vorher gilt bis Jahresende der Änderungsstopp (EV#1016).
 - **Kriterien für das Release:** Alle Flows der Version sind umgesetzt und getestet, die DSFA deckt die Auswertung ab, und der Betriebsrat hat die Ansichten vor dem Release gesehen.
 
-## Erkundung E1: Telematik-Boxen
+## Erkundung: Rückkehr der Fahrzeuge schätzen
 
-- **Inhalt:** Die Erkundung prüft die Hypothese, dass Telematik-Boxen Tempoverstöße zuverlässig selbst erkennen und die Strafzettel als Quelle ergänzen.
-- **Termin:** offen. Die Entscheidung fällt 2027 (EV#1019); ob sie v2 betrifft, ist ein offener Punkt (CO#1058).
+- **Inhalt:** Die Erkundung prüft die Hypothese, dass eine KI aus alten Buchungen schätzen kann, wann ein Fahrzeug wieder im Depot ist.
+- **Termin:** offen. Die Entscheidung fällt 2027 (EV#2024); ob sie v2 betrifft, ist ein offener Punkt (CO#2023).
 - **Stand:** Entwurf. Eine Erkundung ist keine Version; sie wird erst nach der Entscheidung Teil einer Version.
 
 Releases im Code-Repository erscheinen von selbst im Kalender, etwa `fuhrpark-app/v1.0.0`. Sprints und Increments sind keine Versionen; sie bleiben auf dem Board.

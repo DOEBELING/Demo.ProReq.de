@@ -1,0 +1,48 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1911.md:3
+msgid "CS#1911 Wissen, was die App über Personen speichert"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1911.md:11
+msgid ""
+"Der Betriebsrat muss der App zustimmen und kennt keine App, die Buchungen"
+" und Tempoverstöße je Person zeigt. Er will vorher wissen, welche Daten "
+"sie speichert und wer sie sieht. Das hat Uwe Kessler im Gespräch zum "
+"Ranking verlangt (EV#1025). Der Bedarf entsteht einmal mit der "
+"Betriebsvereinbarung und danach bei jeder neuen Auswertung."
+msgstr ""
+"The works council must agree to the app and knows no app that shows "
+"bookings and speeding violations per person. It wants to know in advance "
+"which data the app stores and who sees it. Uwe Kessler asked for this in "
+"the talk about the ranking (EV#1025). The need arises once with the works"
+" agreement and then with every new evaluation."
+
+#: ../../source/elements/1911.md:10
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1911.md:14
+msgid "Verknüpfungen"
+msgstr ""
+

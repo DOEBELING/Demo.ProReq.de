@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-11 00:03+0000\n"
+"POT-Creation-Date: 2026-12-22 11:09+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -17,6 +17,10 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
+
+#: elements/1000-1999/1943.md
+msgid "Abnahme sechs Wochen nach dem Go-live"
+msgstr ""
 
 #: elements/1000-1999/1015.md
 msgid "Abnahme von Version v1"
@@ -29,6 +33,10 @@ msgstr "Show the sender in the inbox"
 #: elements/1000-1999/1622.md
 msgid "Alle Beschäftigten haben ein Firmenkonto mit zweitem Faktor"
 msgstr "All employees have a company account with a second factor"
+
+#: elements/1000-1999/1920.md
+msgid "Alle Unterlagen liegen vor der Freigabe bereit"
+msgstr ""
 
 #: elements/1000-1999/1371.md
 msgid "Am Schutzengel des Monats teilnehmen"
@@ -45,6 +53,10 @@ msgstr "Join and leave the Guardian Angel"
 #: elements/1000-1999/1432.md
 msgid "An die Rückgabe erinnern"
 msgstr "Remind to return"
+
+#: elements/1000-1999/1897.md
+msgid "Anforderungen, die man prüfen kann"
+msgstr ""
 
 #: elements/1000-1999/1436.md
 msgid "Angaben aus dem Foto erkennen"
@@ -78,6 +90,11 @@ msgstr "Sign in with company account and role"
 msgid "Anmeldung"
 msgstr "Login"
 
+#: elements/1000-1999/1931.md
+#, fuzzy
+msgid "Anmeldung am Firmenkonto"
+msgstr "Sign-in only with the company account"
+
 #: elements/1000-1999/1636.md
 msgid "Anmeldung mit zweitem Faktor"
 msgstr "Login with a second factor"
@@ -89,6 +106,11 @@ msgstr "Sign-in only with the company account"
 #: elements/1000-1999/1684.md
 msgid "Anmeldung über OpenID Connect mit dem Firmenkonto"
 msgstr "Sign-in via OpenID Connect with the company account"
+
+#: elements/1000-1999/1929.md
+#, fuzzy
+msgid "Anonymen Teamwert anzeigen"
+msgstr "Anonymous team value"
 
 #: elements/1000-1999/1465.md
 msgid "Anonymer Teamwert"
@@ -106,9 +128,17 @@ msgstr "Architecture and CI/CD with Felix Rademacher"
 msgid "Aufkleber am Armaturenbrett"
 msgstr "Sticker on the dashboard"
 
+#: elements/1000-1999/1930.md
+msgid "Auskunft zu den eigenen Daten geben"
+msgstr ""
+
 #: elements/1000-1999/1424.md
 msgid "Auslastung je Fahrzeugklasse"
 msgstr "Utilisation per vehicle class"
+
+#: elements/1000-1999/1954.md
+msgid "Auswertung der Verstöße als eigener Dienst"
+msgstr ""
 
 #: elements/1000-1999/1612.md
 msgid "Auswertung nur nach der Betriebsvereinbarung"
@@ -126,6 +156,10 @@ msgstr "Automated tests only with invented data"
 msgid "Backend"
 msgstr "Backend"
 
+#: elements/1000-1999/1947.md
+msgid "Backend als Container mit Langzeitpflege"
+msgstr ""
+
 #: elements/1000-1999/1640.md
 msgid "Backend nach Ausfall in vier Stunden zurück"
 msgstr "Back end back within four hours after an outage"
@@ -141,6 +175,11 @@ msgstr "Build and deliver only through the customer's pipeline"
 #: elements/1000-1999/1451.md
 msgid "Begründung beim Bestreiten"
 msgstr "Reason when disputing"
+
+#: elements/1000-1999/1945.md
+#, fuzzy
+msgid "Beistellungen des Kurierdienstes"
+msgstr "IT of the courier service"
 
 #: elements/1000-1999/1256.md
 msgid "Beleg"
@@ -162,9 +201,13 @@ msgstr "Support and maintenance of the Fleet App"
 msgid "Betrieb im Rechenzentrum des Kurierdienstes statt in einer Cloud"
 msgstr "Operation in the courier service's data centre instead of in a cloud"
 
-#: elements/1000-1999/1124.md
+#: elements/1000-1999/1124.md elements/1000-1999/1893.md
 msgid "Betriebsrat"
 msgstr "Works council"
+
+#: elements/1000-1999/1908.md
+msgid "Betriebsrat (Rolle im Einsatz)"
+msgstr ""
 
 #: elements/1000-1999/1772.md
 msgid "Betriebsvereinbarung"
@@ -191,6 +234,7 @@ msgid "Buchende Person und Ende zeigen"
 msgstr "Show booking person and end"
 
 #: elements/1000-1999/1125.md elements/1000-1999/1304.md
+#: elements/1000-1999/1891.md
 msgid "Buchhaltung"
 msgstr "Accounting"
 
@@ -286,6 +330,14 @@ msgstr "The concept is approved in May 2026"
 msgid "Das Logo steht nie schräg"
 msgstr "The logo is never tilted"
 
+#: elements/1000-1999/1901.md
+msgid "Das Team prüft jede neue Anforderung vor dem Review"
+msgstr ""
+
+#: elements/1000-1999/1900.md
+msgid "Das Team, das die Qualität trägt"
+msgstr ""
+
 #: elements/1000-1999/1213.md
 msgid "Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen"
 msgstr "Booking data shows the true need for vehicles"
@@ -296,6 +348,16 @@ msgstr "Data in the EU data centre in Nuremberg"
 
 #: elements/1000-1999/1127.md
 msgid "Datenschutz"
+msgstr "Data protection"
+
+#: elements/1000-1999/1910.md
+#, fuzzy
+msgid "Datenschutz (Rolle im Einsatz)"
+msgstr "Data protection impact assessment"
+
+#: elements/1000-1999/1894.md
+#, fuzzy
+msgid "Datenschutz (extern)"
 msgstr "Data protection"
 
 #: elements/1000-1999/1771.md
@@ -342,6 +404,10 @@ msgstr "Depot"
 msgid "Der Brief von der Bußgeldstelle"
 msgstr "The letter from the fine office"
 
+#: elements/1000-1999/1885.md
+msgid "Der Claim bleibt unverändert"
+msgstr ""
+
 #: elements/1000-1999/1220.md
 msgid "Der Fahrer ist innerhalb von 5 Arbeitstagen benannt"
 msgstr "The driver is named within 5 working days"
@@ -370,6 +436,14 @@ msgstr "The quiet January can bring the beta test of v2 forward"
 msgid "Die Auswertung kennt nur Pseudonyme"
 msgstr "The evaluation knows only pseudonyms"
 
+#: elements/1000-1999/1914.md
+msgid "Die Belegsammler"
+msgstr ""
+
+#: elements/1000-1999/1915.md
+msgid "Die Belegsammler buchen jeden Monat ohne Rückfrage"
+msgstr ""
+
 #: elements/1000-1999/1152.md
 msgid "Die Fristenwahrer"
 msgstr "The deadline keepers"
@@ -377,6 +451,11 @@ msgstr "The deadline keepers"
 #: elements/1000-1999/1163.md
 msgid "Die Fristenwahrer sind sicher, dass die App jede Frist hält"
 msgstr "The Deadline Keepers are sure that the app meets every deadline"
+
+#: elements/1000-1999/1884.md
+#, fuzzy
+msgid "Die Fuhrpark-App trägt keine eigene Marke"
+msgstr "The fleet has the right size"
 
 #: elements/1000-1999/1155.md
 msgid ""
@@ -406,6 +485,14 @@ msgstr "The pillory opponents no longer see the app as surveillance"
 msgid "Die Product Owner des Kunden fehlt im Sommer"
 msgstr "The customer's Product Owner is away in the summer"
 
+#: elements/1000-1999/1918.md
+msgid "Die Prüfstellen"
+msgstr ""
+
+#: elements/1000-1999/1919.md
+msgid "Die Prüfstellen haben vor jeder Version alle Unterlagen"
+msgstr ""
+
 #: elements/1000-1999/1051.md
 msgid "Die Prüfung in den App-Stores kann den Go-live verzögern"
 msgstr "The review in the app stores may delay the go-live"
@@ -422,7 +509,7 @@ msgstr "The early starters reach for the app first instead of the key board"
 msgid "Disponentin oder Disponent"
 msgstr "Dispatcher"
 
-#: elements/1000-1999/1121.md
+#: elements/1000-1999/1121.md elements/1000-1999/1889.md
 msgid "Disposition"
 msgstr "Dispatch"
 
@@ -450,6 +537,11 @@ msgstr "Remove EXIF data before uploading"
 msgid "Eigene Buchung ohne Netz anzeigen"
 msgstr "Show own booking without a network"
 
+#: elements/1000-1999/1922.md
+#, fuzzy
+msgid "Eigene Buchung stornieren"
+msgstr "Show own booking without a network"
+
 #: elements/1000-1999/1408.md
 msgid "Eigene Reservierung zuerst zeigen"
 msgstr "Show your own reservation first"
@@ -470,6 +562,10 @@ msgstr "Own violations and team value"
 msgid "Ein Drittel weniger Tempoverstöße"
 msgstr "A third fewer speeding violations"
 
+#: elements/1000-1999/1902.md
+msgid "Ein Testfall vor dem Review spart die Nacht danach"
+msgstr ""
+
 #: elements/1000-1999/1330.md
 msgid "Ein freies Fahrzeug sofort buchen"
 msgstr "Book a free vehicle right away"
@@ -477,6 +573,14 @@ msgstr "Book a free vehicle right away"
 #: elements/1000-1999/1702.md
 msgid "Ein verlorenes Smartphone zeigt Buchungen und Strafzettel"
 msgstr "A lost smartphone shows bookings and tickets"
+
+#: elements/1000-1999/1941.md
+msgid "Eine Ansprechperson je Seite"
+msgstr ""
+
+#: elements/1000-1999/1912.md
+msgid "Eine App ohne Sonderbetrieb"
+msgstr ""
 
 #: elements/1000-1999/1230.md
 msgid "Eine Buchung dauert höchstens 12 Stunden"
@@ -490,17 +594,29 @@ msgstr "A customer route comes first"
 msgid "Eine Reservierung verfällt nach 30 Minuten"
 msgstr "A reservation expires after 30 minutes"
 
+#: elements/1000-1999/1904.md
+msgid "Eine neue Version in den Einsatz bringen"
+msgstr ""
+
+#: elements/1000-1999/1913.md
+msgid "Einen Rechtsgrund für jede Verarbeitung"
+msgstr ""
+
 #: elements/1000-1999/1028.md
 msgid "Einigung mit Betriebsrat und Geschäftsführung"
 msgstr "Agreement with the works council and the management"
+
+#: elements/1000-1999/1917.md
+msgid "Einweisung zur Monatsliste"
+msgstr ""
 
 #: elements/1000-1999/1401.md
 msgid "Ende der Fahrt beim Buchen angeben"
 msgstr "Enter the end of the trip when booking"
 
-#: elements/1000-1999/1019.md
-msgid "Entscheidung über Telematik-Boxen"
-msgstr "Decision on telematics boxes"
+#: elements/2000-2999/2024.md
+msgid "Entscheidung über die geschätzte Rückkehr"
+msgstr "Decision about the estimated return"
 
 #: elements/1000-1999/1511.md
 msgid "Erinnerung an die Rückgabe"
@@ -521,6 +637,10 @@ msgstr "First phone call with Heiko Bleifuß"
 #: elements/1000-1999/1049.md
 msgid "Eskalationsweg im Projekt"
 msgstr "Escalation path in the project"
+
+#: elements/1000-1999/1890.md
+msgid "Fahrdienst"
+msgstr ""
 
 #: elements/1000-1999/1355.md
 msgid "Fahrer aus der Buchung ermitteln"
@@ -642,10 +762,20 @@ msgstr "Block a vehicle without a key"
 msgid "Fahrzeug reservieren"
 msgstr "Reserve a vehicle"
 
+#: elements/1000-1999/1923.md
+#, fuzzy
+msgid "Fahrzeug sperren"
+msgstr "Reserve a vehicle"
+
 #: elements/1000-1999/1323.md elements/1000-1999/1509.md
 #: elements/1000-1999/1575.md
 msgid "Fahrzeug zurückgeben"
 msgstr "Return the vehicle"
+
+#: elements/1000-1999/1935.md
+#, fuzzy
+msgid "Fahrzeugdaten einmalig übernehmen"
+msgstr "Take over the vehicle in the app"
 
 #: elements/1000-1999/1211.md
 msgid "Fahrzeuge stehen, während andere suchen"
@@ -662,6 +792,10 @@ msgstr "Vehicle allocation with the app"
 #: elements/1000-1999/1134.md
 msgid "Fair und nachvollziehbar behandelt werden"
 msgstr "Be treated fairly and transparently"
+
+#: elements/1000-1999/1926.md
+msgid "Fall abschließen"
+msgstr ""
 
 #: elements/1000-1999/1457.md
 msgid "Fall an die Buchhaltung geben"
@@ -680,9 +814,25 @@ msgstr "Dispute a case with reasons"
 msgid "Fehlenden Schlüssel melden"
 msgstr "Report a missing key"
 
+#: elements/1000-1999/1951.md
+msgid "Fehler ohne personenbezogene Daten melden"
+msgstr ""
+
 #: elements/1000-1999/1111.md
 msgid "Felix Rademacher"
 msgstr "Felix Rademacher"
+
+#: elements/2000-2999/2018.md
+msgid "Fill the chapters of the tender and performance specification"
+msgstr ""
+
+#: elements/2000-2999/2017.md
+msgid "Fill the gaps of people, needs and communication"
+msgstr ""
+
+#: elements/2000-2999/2016.md
+msgid "Fill the gaps of the corporate identity area"
+msgstr ""
 
 #: elements/1000-1999/1601.md
 msgid "Firmenkonto"
@@ -703,6 +853,10 @@ msgstr "Follow-up letter to an existing case"
 #: elements/1000-1999/1072.md
 msgid "Folgetermin Monatsauswertung"
 msgstr "Follow-up meeting on the monthly evaluation"
+
+#: elements/2000-2999/2015.md
+msgid "Follow the migrations of ProReq v0.1.261212.5-46-ge1235b2"
+msgstr ""
 
 #: elements/1000-1999/1439.md
 msgid "Foto als Beleg speichern"
@@ -785,6 +939,7 @@ msgid "Fuhrpark-Übersicht mit Namen nur für berechtigte Rollen"
 msgstr "Fleet overview with names only for authorised roles"
 
 #: elements/1000-1999/1122.md elements/1000-1999/1303.md
+#: elements/1000-1999/1888.md
 msgid "Fuhrparkleitung"
 msgstr "Fleet management"
 
@@ -808,9 +963,9 @@ msgstr "Driving licence check every 6 months"
 msgid "Für eine Fahrerin oder einen Fahrer reservieren"
 msgstr "Reserve for a driver"
 
-#: elements/1000-1999/1058.md
-msgid "Gehören die Telematik-Boxen in Version v2?"
-msgstr "Do the telematics boxes belong in version v2?"
+#: elements/2000-2999/2023.md
+msgid "Gehört die geschätzte Rückkehr in Version v2?"
+msgstr "Does the estimated return belong in version v2?"
 
 #: elements/1000-1999/1239.md
 msgid "Genug Kraftstoff oder Ladung für die nächste Tour"
@@ -824,8 +979,13 @@ msgstr "Gender-fair language with pair forms"
 msgid "Geschlechtergerechte Texte in der App"
 msgstr "Gender-fair texts in the app"
 
-#: elements/1000-1999/1123.md
+#: elements/1000-1999/1123.md elements/1000-1999/1887.md
 msgid "Geschäftsführung"
+msgstr "Management"
+
+#: elements/1000-1999/1907.md
+#, fuzzy
+msgid "Geschäftsführung (Rolle im Einsatz)"
 msgstr "Management"
 
 #: elements/1000-1999/1478.md
@@ -839,6 +999,10 @@ msgstr "A blocked account is rejected"
 #: elements/1000-1999/1025.md
 msgid "Gespräch mit dem Betriebsrat zum Ranking"
 msgstr "Talk with the works council about the ranking"
+
+#: elements/2000-2999/2019.md
+msgid "Give the project lead of the demo her AI and GitHub accounts (D311)"
+msgstr ""
 
 #: elements/1000-1999/1033.md
 msgid "Go-live v1 (Frühbesprechung im Depot)"
@@ -860,6 +1024,11 @@ msgstr "Gökhan Yılmaz"
 msgid "Haken des Schlüssels zeigen"
 msgstr "Show the key's hook"
 
+#: elements/1000-1999/1924.md
+#, fuzzy
+msgid "Haken in der Übersicht zeigen"
+msgstr "Show the key's hook"
+
 #: elements/1000-1999/1752.md
 msgid "Halter"
 msgstr "Keeper"
@@ -876,9 +1045,9 @@ msgstr "Rear stickers of the vehicles"
 msgid "Heiko Bleifuß"
 msgstr "Heiko Bleifuß"
 
-#: elements/1000-1999/1481.md
-msgid "Hinweis auf erkannten Verstoß nach der Fahrt"
-msgstr "Notice of a detected violation after the trip"
+#: elements/2000-2999/2021.md
+msgid "Hinweis auf eine gefährdete Reservierung"
+msgstr "Notice about a reservation at risk"
 
 #: elements/1000-1999/1663.md
 msgid "Hinweise und Protokolle ohne Klarnamen"
@@ -892,6 +1061,14 @@ msgstr "At most one private trip per week"
 msgid "Höchstens eine Stunde Datenverlust"
 msgstr "At most one hour of data loss"
 
+#: elements/1000-1999/1892.md
+msgid "IT"
+msgstr ""
+
+#: elements/1000-1999/1909.md
+msgid "IT (Rolle im Einsatz)"
+msgstr ""
+
 #: elements/1000-1999/1126.md
 msgid "IT des Kurierdienstes"
 msgstr "IT of the courier service"
@@ -903,6 +1080,10 @@ msgstr "Is the notice about an unreadable photo possible within 10 seconds?"
 #: elements/1000-1999/1001.md
 msgid "Jede Fahrt hat einen Namen"
 msgstr "Every trip has a name"
+
+#: elements/1000-1999/1916.md
+msgid "Jeder Beleg kommt mit Namen und Aktenzeichen"
+msgstr ""
 
 #: elements/1000-1999/1172.md
 msgid "Jeder Brief findet seinen Fahrer"
@@ -980,6 +1161,11 @@ msgstr "Concept approval"
 msgid "Kotlin Multiplatform statt zwei nativer Apps"
 msgstr "Kotlin Multiplatform instead of two native apps"
 
+#: elements/1000-1999/1939.md
+#, fuzzy
+msgid "Kriterien der Abnahme"
+msgstr "Driver"
+
 #: elements/1000-1999/1643.md
 msgid "Kritische Störung in 30 Minuten angenommen"
 msgstr "Critical incident accepted within 30 minutes"
@@ -987,6 +1173,10 @@ msgstr "Critical incident accepted within 30 minutes"
 #: elements/1000-1999/1120.md
 msgid "Kurierfahrerinnen und Kurierfahrer"
 msgstr "Courier drivers"
+
+#: elements/1000-1999/1938.md
+msgid "Kurzanleitung und Betriebshandbuch"
+msgstr ""
 
 #: elements/1000-1999/1530.md
 msgid "Lasttest: 30 Buchungen im Morgenpeak"
@@ -996,9 +1186,17 @@ msgstr "Load test: 30 bookings in the morning peak"
 msgid "Lena Hofmann"
 msgstr "Lena Hofmann"
 
+#: elements/1000-1999/1944.md
+msgid "Lieferung des Konzepts"
+msgstr ""
+
 #: elements/1000-1999/1795.md
 msgid "Linien-Icons mit runden Enden"
 msgstr "Line icons with round ends"
+
+#: elements/2000-2999/2014.md
+msgid "Link the to-be processes to the as-is processes they replace"
+msgstr ""
 
 #: elements/1000-1999/1603.md
 msgid "Lohnbuchhaltung"
@@ -1019,6 +1217,22 @@ msgstr "Several guardian angels in the same month"
 #: elements/1000-1999/1183.md
 msgid "Merkblatt „Wer sieht was?“"
 msgstr "Leaflet \"Who sees what?\""
+
+#: elements/2000-2999/2008.md
+msgid "Migrate to one type goal and one type rule (ProReq D308)"
+msgstr ""
+
+#: elements/2000-2999/2011.md
+msgid "Migrate to one type person group and one type need (ProReq D308)"
+msgstr ""
+
+#: elements/2000-2999/2009.md
+msgid "Migrate to one type requirement and one type flow (ProReq D308)"
+msgstr ""
+
+#: elements/2000-2999/2010.md
+msgid "Migrate to one type use case with ordered children (ProReq D308, D310)"
+msgstr ""
 
 #: elements/1000-1999/1103.md
 msgid "Mira Haas"
@@ -1041,6 +1255,11 @@ msgstr "Monthly evaluation"
 msgid "Monatsauswertung mit Namen nur für die Fuhrparkleitung"
 msgstr "Monthly evaluation with names only for fleet management"
 
+#: elements/1000-1999/1933.md
+#, fuzzy
+msgid "Monatsliste an die Lohnbuchhaltung übergeben"
+msgstr "Pass the case to accounting"
+
 #: elements/1000-1999/1668.md
 msgid "Nachbarsysteme in der Testumgebung als Mock"
 msgstr "Neighbouring systems in the test environment as mocks"
@@ -1048,6 +1267,10 @@ msgstr "Neighbouring systems in the test environment as mocks"
 #: elements/1000-1999/1411.md
 msgid "Nachricht, wenn ein Fahrzeug frei wird"
 msgstr "Message when a vehicle becomes free"
+
+#: elements/2000-2999/2025.md
+msgid "Nachtest und endgültige Abnahme von Version v1"
+msgstr "Second test and final acceptance of version v1"
 
 #: elements/1000-1999/1466.md
 msgid "Nachträglich geänderten Monat kennzeichnen"
@@ -1065,6 +1288,15 @@ msgstr "Name of the Fleet App in the app stores"
 msgid "Namen nur für Disposition und Fuhrparkleitung"
 msgstr "Names only for dispatch and fleet management"
 
+#: elements/1000-1999/1927.md
+#, fuzzy
+msgid "Neue Aufnahme sofort anbieten"
+msgstr "See free vehicles at once"
+
+#: elements/1000-1999/1953.md
+msgid "Neue Bibliotheken nur mit passender Lizenz"
+msgstr ""
+
 #: elements/1000-1999/1671.md
 msgid "Neue Bildschirme mit Screenreader prüfen"
 msgstr "Check new screens with a screen reader"
@@ -1072,6 +1304,10 @@ msgstr "Check new screens with a screen reader"
 #: elements/1000-1999/1642.md
 msgid "Neue Hauptversion von iOS oder Android in 30 Tagen"
 msgstr "New major version of iOS or Android within 30 days"
+
+#: elements/1000-1999/1932.md
+msgid "Nicht zugestellten Push-Hinweis wiederholen"
+msgstr ""
 
 #: elements/1000-1999/1223.md
 msgid "Niemand sucht mehr nach Schlüssel oder Fahrzeug"
@@ -1101,6 +1337,10 @@ msgstr "Book only with a checked driving licence"
 msgid "Nächstes freies Fahrzeug nennen"
 msgstr "Name the next free vehicle"
 
+#: elements/1000-1999/1925.md
+msgid "Offenen Fall am Vortag des Fristendes eskalieren"
+msgstr ""
+
 #: elements/1000-1999/1672.md
 msgid "Offline-Aktionen in Reihenfolge nachreichen"
 msgstr "Send offline actions later in order"
@@ -1129,6 +1369,10 @@ msgstr "People in requirements only by their role"
 msgid "Petra Wendel"
 msgstr "Petra Wendel"
 
+#: elements/1000-1999/1997.md
+msgid "Petra back, plates in the overview (CO#1050, CO#1061)"
+msgstr ""
+
 #: elements/1000-1999/1181.md
 msgid "Plakat „Das Schlüsselbrett zieht in die App“"
 msgstr "Poster “The key board moves into the app”"
@@ -1140,6 +1384,18 @@ msgstr "Show a private trip in the case"
 #: elements/1000-1999/1404.md
 msgid "Privatfahrt kennzeichnen"
 msgstr "Mark a private trip"
+
+#: elements/1000-1999/1936.md
+msgid "Probebetrieb vor dem Go-live"
+msgstr ""
+
+#: elements/1000-1999/1896.md
+msgid "Projektteam"
+msgstr ""
+
+#: elements/1000-1999/1899.md
+msgid "Projektteam (Rolle im Einsatz)"
+msgstr ""
 
 #: elements/1000-1999/1683.md
 msgid "Pseudonyme Auswertung der Tempoverstöße"
@@ -1169,9 +1425,17 @@ msgstr "Ranking only for fleet management"
 msgid "Rangliste „Bleifuß des Monats“ öffentlich zeigen"
 msgstr "Show the ranking “Lead Foot of the Month” publicly"
 
+#: elements/1000-1999/1895.md
+msgid "Rautenfink Digital"
+msgstr "Rautenfink Digital"
+
 #: elements/1000-1999/1707.md
 msgid "Rechte in der Pipeline erlauben signierte Versionen"
 msgstr "Rights in the pipeline allow signed versions"
+
+#: elements/1000-1999/1946.md
+msgid "Relationale Datenbank ab Version 16"
+msgstr ""
 
 #: elements/1000-1999/1331.md
 msgid "Reserviertes Fahrzeug übernehmen"
@@ -1209,9 +1473,22 @@ msgstr "Reservations expire more often than expected"
 msgid "Retrospektive vor dem Beta-Test"
 msgstr "Retrospective before the beta test"
 
+#: elements/1000-1999/1942.md
+#, fuzzy
+msgid "Review alle zwei Wochen"
+msgstr "Sprints of two weeks"
+
 #: elements/1000-1999/1024.md
 msgid "Review der Marktrecherche"
 msgstr "Review of the market research"
+
+#: elements/2000-2999/2013.md
+msgid "Risk CO#1050 affects the person group Fuhrparkleitung instead of RQ#1043"
+msgstr ""
+
+#: elements/2000-2999/2012.md
+msgid "Risk CO#1050 also affects the four-eyes working agreement RQ#1043 (D314)"
+msgstr ""
 
 #: elements/1000-1999/1476.md
 msgid "Rolle aus dem Firmenkonto übernehmen"
@@ -1232,6 +1509,14 @@ msgstr "A return without a network is sent later"
 #: elements/1000-1999/1347.md
 msgid "Rückgabe vergessen"
 msgstr "Return forgotten"
+
+#: elements/2000-2999/2022.md
+msgid "Rückkehr eines Fahrzeugs abschätzen"
+msgstr "Estimate the return of a vehicle"
+
+#: elements/2000-2999/2006.md
+msgid "Safety rule: the demo shows only the default of ProReq (CX#1883)"
+msgstr ""
 
 #: elements/1000-1999/1113.md
 msgid "Sandra Okafor"
@@ -1265,9 +1550,18 @@ msgstr "Key box"
 msgid "Schlüsselbrett"
 msgstr "Key board"
 
+#: elements/1000-1999/1952.md
+msgid "Schnittstellen tragen eine Versionsnummer"
+msgstr ""
+
 #: elements/1000-1999/1798.md
 msgid "Schreibweise des Namens"
 msgstr "Spelling of the name"
+
+#: elements/1000-1999/1937.md
+#, fuzzy
+msgid "Schulung aller Nutzergruppen"
+msgstr "Show the Guardian Angel to everyone"
 
 #: elements/1000-1999/1472.md
 msgid "Schutzengel allen zeigen"
@@ -1292,6 +1586,10 @@ msgstr "Choose and show the guardian angel"
 #: elements/1000-1999/1792.md
 msgid "Schutzzone und Mindestgröße des Logos"
 msgstr "Clear space and minimum size of the logo"
+
+#: explorations/E2.md
+msgid "Schätzt eine KI die Ankunft im Depot genau genug?"
+msgstr "Does an AI estimate the arrival in the depot precisely enough?"
 
 #: elements/1000-1999/1637.md
 msgid "Sitzung endet nach 14 Stunden"
@@ -1381,6 +1679,14 @@ msgstr "Ticket from the driver"
 msgid "Strafzettel von der Fahrerin oder vom Fahrer"
 msgstr "Ticket from the driver"
 
+#: elements/1000-1999/1934.md
+msgid "Strafzettel-Foto an die Texterkennung übergeben"
+msgstr ""
+
+#: elements/1000-1999/1906.md
+msgid "Störung der Stufe „kritisch“ beheben"
+msgstr ""
+
 #: elements/1000-1999/1751.md
 msgid "Tatzeit"
 msgstr "Time of the offence"
@@ -1393,17 +1699,14 @@ msgstr "Team value"
 msgid "Teilnahme am Schutzengel nur nach Zustimmung"
 msgstr "Taking part in the guardian angel only after consent"
 
+#: elements/1000-1999/1928.md
+#, fuzzy
+msgid "Teilnahme am Schutzengel widerrufen"
+msgstr "Taking part in the guardian angel only after consent"
+
 #: elements/1000-1999/1470.md
 msgid "Teilnahme jederzeit beenden"
 msgstr "End participation at any time"
-
-#: explorations/E1.md
-msgid "Tempoverstöße aus der Telematikbox"
-msgstr "Speeding violations from the telematics box"
-
-#: elements/1000-1999/1480.md
-msgid "Tempoverstöße aus der Telematikbox zählen"
-msgstr "Count speeding violations from the telematics box"
 
 #: elements/1000-1999/1327.md
 msgid "Tempoverstöße des Monats auswerten"
@@ -1416,6 +1719,15 @@ msgstr "Evaluate the speeding violations of a month"
 #: elements/1000-1999/1212.md
 msgid "Tempoverstöße sind ein Kostentreiber"
 msgstr "Speeding violations drive costs"
+
+#: elements/1000-1999/1903.md
+#, fuzzy
+msgid "Testlücken in der Retrospektive"
+msgstr "Sprint Retrospective"
+
+#: elements/1000-1999/1950.md
+msgid "Texterkennung Schnittstelle Version 3"
+msgstr ""
 
 #: elements/1000-1999/1681.md
 msgid "Texterkennung über einen EU-Dienst statt auf dem Gerät"
@@ -1449,6 +1761,10 @@ msgstr "An unreadable photo leads to input by hand"
 msgid "Unlesbares Foto melden"
 msgstr "Report an unreadable photo"
 
+#: elements/1000-1999/1921.md
+msgid "Unterlagenpaket zur Abnahme"
+msgstr ""
+
 #: elements/1000-1999/1023.md
 msgid "User-Journey-Workshop mit Fahrern und Disposition"
 msgstr "User journey workshop with drivers and dispatch"
@@ -1468,6 +1784,10 @@ msgstr "History of own violations"
 #: elements/1000-1999/1456.md
 msgid "Versanddatum der Antwort festhalten"
 msgstr "Record the sending date of the reply"
+
+#: elements/1000-1999/1905.md
+msgid "Version bauen und ausliefern"
+msgstr ""
 
 #: elements/1000-1999/1003.md
 msgid "Version v1 ist vor dem Weihnachtsgeschäft 2026 im Einsatz"
@@ -1497,6 +1817,10 @@ msgstr "Violation is assigned later"
 msgid "Verstöße sachlich beschreiben"
 msgstr "Describe violations in a factual way"
 
+#: elements/1000-1999/1949.md
+msgid "Verteilung über die App-Stores für Firmen"
+msgstr ""
+
 #: elements/1000-1999/1757.md
 msgid "Verwarnungsgeld"
 msgstr "Warning fine"
@@ -1513,6 +1837,10 @@ msgstr "From the key board to the route"
 msgid "Vor dem Fristende warnen"
 msgstr "Warn before the deadline ends"
 
+#: elements/2000-2999/2020.md
+msgid "Voraussichtliche Rückkehr in der Übersicht"
+msgstr "Expected return in the overview"
+
 #: elements/1000-1999/1180.md
 msgid "Vorführung in der Frühbesprechung zum Go-live"
 msgstr "Demo in the morning meeting at go-live"
@@ -1520,6 +1848,10 @@ msgstr "Demo in the morning meeting at go-live"
 #: elements/1000-1999/1521.md
 msgid "Warnung drei Arbeitstage vor Fristende"
 msgstr "Warning three working days before the deadline ends"
+
+#: elements/1000-1999/1940.md
+msgid "Wartung bis Ende 2029"
+msgstr ""
 
 #: elements/1000-1999/1133.md
 msgid "Weniger Bußgelder zahlen"
@@ -1565,6 +1897,10 @@ msgstr "Wants to be able to prove every processing of driver data"
 msgid "Will keinen Ärger mit der Bußgeldstelle"
 msgstr "Wants no trouble with the fine office"
 
+#: elements/1000-1999/1898.md
+msgid "Will nach dem Go-live ruhig schlafen"
+msgstr ""
+
 #: elements/1000-1999/1144.md
 msgid "Will nicht an den Pranger gestellt werden"
 msgstr "Does not want to be put in the pillory"
@@ -1572,6 +1908,10 @@ msgstr "Does not want to be put in the pillory"
 #: elements/1000-1999/1140.md
 msgid "Will pünktlich zur Tour, ohne Schlüssel zu suchen"
 msgstr "Wants to start the route on time without searching for keys"
+
+#: elements/1000-1999/1911.md
+msgid "Wissen, was die App über Personen speichert"
+msgstr ""
 
 #: elements/1000-1999/1131.md
 msgid "Wissen, wer welches Fahrzeug hat"
@@ -1617,9 +1957,227 @@ msgstr "Log access to tickets"
 msgid "Zustand jedes Fahrzeugs zeigen"
 msgstr "Show the state of every vehicle"
 
+#: elements/1000-1999/1948.md
+msgid "Zwei Server für den Betrieb, ein dritter für Test"
+msgstr ""
+
 #: elements/1000-1999/1531.md
 msgid "Zweiter Faktor bei der Anmeldung"
 msgstr "Second factor at login"
+
+#: elements/1000-1999/1982.md
+msgid "approved (ARC6#1592, RQ#1666 +3)"
+msgstr ""
+
+#: elements/1000-1999/1981.md
+msgid "approved (EV#1020, EV#1021 +88)"
+msgstr ""
+
+#: elements/1000-1999/1984.md
+msgid "approved (GO#1001, GO#1004 +248)"
+msgstr ""
+
+#: elements/1000-1999/1988.md
+msgid "approved (GO#1002)"
+msgstr ""
+
+#: elements/2000-2999/2002.md
+msgid "approved (GO#1003)"
+msgstr ""
+
+#: elements/1000-1999/1963.md
+msgid "architecture and pipeline of the customer (EV#1026, CX#1601 +24)"
+msgstr ""
+
+#: elements/2000-2999/2007.md
+msgid "business rules name their business object and process step"
+msgstr ""
+
+#: elements/1000-1999/1976.md
+msgid "communication strategy for the roll-out (EV#1030, PE#1150 +18)"
+msgstr ""
+
+#: elements/1000-1999/1985.md
+msgid "concept approved (EV#1031, EV#1032)"
+msgstr ""
+
+#: elements/1000-1999/1986.md
+msgid "concept approved: goal reached (GO#1002)"
+msgstr ""
+
+#: elements/1000-1999/1962.md
+msgid "concerns of the works council on the ranking (EV#1025, CO#1054 +2)"
+msgstr ""
+
+#: elements/1000-1999/1965.md
+msgid "constraints of platforms, login and pipeline (RQ#1613, RQ#1614 +5)"
+msgstr ""
+
+#: elements/1000-1999/1978.md
+msgid "corporate identity and AI rules (RQ#1790, RQ#1791 +18)"
+msgstr ""
+
+#: elements/1000-1999/1974.md
+msgid "glossary and slices (CX#1751, CX#1752 +22)"
+msgstr ""
+
+#: elements/1000-1999/1999.md
+msgid "go-live of v1 (EV#1033)"
+msgstr ""
+
+#: elements/1000-1999/1964.md
+msgid "iOS and Android in v1 (CO#1056)"
+msgstr ""
+
+#: elements/1000-1999/1996.md
+msgid ""
+"implementation status from the code: booking, reserving and returning "
+"(RQ#1230, RQ#1231 +49)"
+msgstr ""
+
+#: elements/1000-1999/1998.md
+msgid ""
+"implementation status from the code: tickets and naming the driver "
+"(FL#1350, FL#1351 +51)"
+msgstr ""
+
+#: elements/1000-1999/1961.md
+msgid "market research: build instead of buy (EV#1024, CS#1155 +6)"
+msgstr ""
+
+#: elements/1000-1999/1977.md
+msgid "measuring attitude without surveillance (CO#1191)"
+msgstr ""
+
+#: elements/1000-1999/1971.md
+msgid ""
+"monthly evaluation in v2, Schutzengel instead of public ranking (EV#1028,"
+" FL#1365 +31)"
+msgstr ""
+
+#: elements/1000-1999/1959.md
+msgid "needs, actors and user journeys from the workshop (EV#1023, GO#1220 +32)"
+msgstr ""
+
+#: elements/1000-1999/1956.md
+msgid "people and person groups of the project (PE#1101, PE#1102 +19)"
+msgstr ""
+
+#: elements/1000-1999/1966.md
+msgid ""
+"privacy concept and data protection impact assessment (EV#1027, RQ#1610 "
+"+16)"
+msgstr ""
+
+#: elements/1000-1999/1958.md
+msgid ""
+"processes of today and business objects from the fleet list (EV#1022, "
+"UC#1201 +9)"
+msgstr ""
+
+#: elements/1000-1999/1955.md
+msgid "project profile from the kick-off (EV#1020, EV#1021 +9)"
+msgstr ""
+
+#: elements/1000-1999/1972.md
+msgid "public ranking rejected (CO#1054, CO#1060 +3)"
+msgstr ""
+
+#: elements/1000-1999/1979.md
+msgid "quality scenarios, operation and project risks (RQ#1630, RQ#1631 +26)"
+msgstr ""
+
+#: elements/1000-1999/1975.md
+msgid "realizations and offline queue (ARC6#1590, ARC6#1591 +6)"
+msgstr ""
+
+#: elements/1000-1999/1968.md
+msgid "requirements for booking, reserving and returning (RQ#1400, RQ#1401 +51)"
+msgstr ""
+
+#: elements/1000-1999/1969.md
+msgid "requirements for tickets and naming the driver (RQ#1435, RQ#1436 +28)"
+msgstr ""
+
+#: elements/1000-1999/1994.md
+msgid "retrospective and beta release (EV#1069, EV#1070)"
+msgstr ""
+
+#: elements/2000-2999/2003.md
+msgid "review after six weeks of operation (EV#1034)"
+msgstr ""
+
+#: elements/2000-2999/2004.md
+msgid "risk occurred: OCR mock differs (CO#1706)"
+msgstr ""
+
+#: elements/1000-1999/1991.md
+msgid "risk: Petra on leave occurred (CO#1050)"
+msgstr ""
+
+#: elements/1000-1999/1980.md
+msgid "risks accepted (CO#1700, CO#1701 +2)"
+msgstr ""
+
+#: elements/1000-1999/1987.md
+msgid "self-approved own content (EV#1031, EV#1032)"
+msgstr ""
+
+#: elements/2000-2999/2001.md
+msgid "self-approved own content (EV#1033)"
+msgstr ""
+
+#: elements/1000-1999/1990.md
+msgid "self-approved own content (EV#1065, EV#1066)"
+msgstr ""
+
+#: elements/1000-1999/1993.md
+msgid "self-approved own content (EV#1067, EV#1068)"
+msgstr ""
+
+#: elements/1000-1999/1995.md
+msgid "self-approved own content (EV#1069, EV#1070)"
+msgstr ""
+
+#: elements/1000-1999/1983.md
+msgid "self-approved own content (SL#1581, SL#1582 +2)"
+msgstr ""
+
+#: elements/1000-1999/1989.md
+msgid "sprint reviews 1 and 2 (EV#1065, EV#1066)"
+msgstr ""
+
+#: elements/1000-1999/1970.md
+msgid "test cases of v1 (TC#1500, TC#1501 +21)"
+msgstr ""
+
+#: elements/1000-1999/1992.md
+msgid "ticket workshop and sprint review 4 (EV#1067, EV#1068)"
+msgstr ""
+
+#: elements/1000-1999/1973.md
+msgid "tickets photographed by the driver (EV#1029, FL#1353 +3)"
+msgstr ""
+
+#: elements/1000-1999/1960.md
+msgid "use cases and basic flows (UC#1318, UC#1319 +18)"
+msgstr ""
+
+#: elements/2000-2999/2000.md
+msgid "v1 live: goal reached (GO#1003, CO#1051)"
+msgstr ""
+
+#: elements/1000-1999/1967.md
+msgid "who writes the DSFA (CO#1063)"
+msgstr ""
+
+#: elements/1000-1999/1957.md
+msgid "working agreements and the plan up to go-live (RQ#1040, RQ#1041 +12)"
+msgstr ""
+
+#: elements/2000-2999/2005.md
+msgid "workshop on the monthly evaluation and next dates (EV#1071, EV#1072 +1)"
+msgstr ""
 
 #: elements/1000-1999/1016.md
 msgid "Änderungsstopp im Weihnachtsgeschäft"
@@ -1661,4 +2219,7 @@ msgstr "Overview up to date without reloading"
 
 #~ msgid "für alle, die den Hintergrund suchen"
 #~ msgstr "for everyone who wants the background"
+
+#~ msgid "Hinweis auf erkannten Verstoß nach der Fahrt"
+#~ msgstr "Notice of a detected violation after the trip"
 

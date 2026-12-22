@@ -27,7 +27,7 @@ people:
   email: clara.neumeier@doebeling-projektbuero.example
   accounts: {github: example-cneumeier}
   roles: [project_lead]
-  description: Projektleiterin und Requirements Engineer, DÖBELING Projektbüro
+  description: Projektleiterin und Requirements Engineer, Rautenfink Digital
 - name: Andreas Döbeling
   profile: https://github.com/ADoebeling
   accounts: {github: ADoebeling}
@@ -37,25 +37,25 @@ people:
   profile: https://github.com/ADoebeling-AI
   accounts: {github: ADoebeling-AI}
   roles: [project_lead]
-  description: KI-Konto des Betreibers dieser Demo, pflegt sie in seinem Auftrag und darf den Wartungsmodus setzen. Es gehört nicht zum erfundenen Projektteam.
+  description: KI-Konto des Betreibers dieser Demo, pflegt sie in seinem Auftrag und darf den Wartungsmodus setzen. Es gehört nicht zum erfundenen Projektteam und gibt keine Inhalte frei; Freigaben entstehen nur in der Rolle der erfundenen Personen.
 - name: Jonas Ebert
   profile: https://github.com/example-jebert
   email: jonas.ebert@doebeling-projektbuero.example
   accounts: {github: example-jebert}
   roles: [architect]
-  description: Software-Architekt, DÖBELING Projektbüro
+  description: Software-Architekt, Rautenfink Digital
 - name: Mira Haas
   profile: https://github.com/example-mhaas
   email: mira.haas@doebeling-projektbuero.example
   accounts: {github: example-mhaas}
   roles: [developer]
-  description: App-Entwicklerin, DÖBELING Projektbüro
+  description: App-Entwicklerin, Rautenfink Digital
 - name: Timo Brandl
   profile: https://github.com/example-tbrandl
   email: timo.brandl@doebeling-projektbuero.example
   accounts: {github: example-tbrandl}
   roles: [developer]
-  description: Tester und Entwickler, DÖBELING Projektbüro
+  description: Tester und Entwickler, Rautenfink Digital
 - name: Petra Wendel
   profile: https://github.com/example-pwendel
   email: petra.wendel@kurierdienst-bleifuss.example
@@ -91,7 +91,7 @@ people:
 
 Die Personen des Demo-Projekts und was ihre Rollen dürfen. Alle Namen, Adressen und Konten sind erfunden, bis auf die zwei Konten des Betreibers: Andreas Döbeling und sein KI-Konto pflegen diese Demo und haben dafür die Rechte der Projektleitung.
 
-Clara Neumeier leitet das Projekt beim DÖBELING Projektbüro. Jonas Ebert verantwortet die Architektur, Mira Haas und Timo Brandl bauen und testen die App. Petra Wendel ist auf Seite des Kurierdienstes Bleifuß die Product Owner: Sie gibt die fachlichen Inhalte frei. Heiko Bleifuß, Felix Rademacher, Uwe Kessler und Miriam Sauer bringen als Stakeholder ihre Sicht ein.
+Clara Neumeier leitet das Projekt bei der Agentur Rautenfink Digital. Jonas Ebert verantwortet die Architektur, Mira Haas und Timo Brandl bauen und testen die App. Petra Wendel ist auf Seite des Kurierdienstes Bleifuß die Product Owner: Sie gibt die fachlichen Inhalte frei. Heiko Bleifuß, Felix Rademacher, Uwe Kessler und Miriam Sauer bringen als Stakeholder ihre Sicht ein.
 
 - Die Rolle `customer_product_owner` gibt es nur in diesem Projekt. Sie gibt fachliche Inhalte frei und unterstützt die Projektleitung bei Abläufen und Anforderungen.
 - Mit `four_eyes: true` braucht `approved` die Freigabe einer zweiten Person (D83).

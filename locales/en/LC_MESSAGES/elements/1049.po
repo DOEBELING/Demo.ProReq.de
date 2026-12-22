@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -24,23 +24,23 @@ msgstr ""
 msgid "RQ#1049 Eskalationsweg im Projekt"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1049.md:9
+#: ../../../../../elements/1000-1999/1049.md:10
 msgid "Ein Problem, das das Team nicht selbst löst, geht diesen Weg:"
 msgstr "A problem that the team does not solve itself takes this path:"
 
-#: ../../../../../elements/1000-1999/1049.md:11
+#: ../../../../../elements/1000-1999/1049.md:12
 msgid "Clara Neumeier und Petra Wendel klären es innerhalb von drei Arbeitstagen."
 msgstr "Clara Neumeier and Petra Wendel clear it up within three working days."
 
-#: ../../../../../elements/1000-1999/1049.md:12
+#: ../../../../../elements/1000-1999/1049.md:13
 msgid ""
 "Gelingt das nicht, oder droht ein Meilenstein zu kippen, entscheidet "
-"Heiko Bleifuß mit der Geschäftsleitung von DÖBELING Projektbüro."
+"Heiko Bleifuß mit der Geschäftsleitung von Rautenfink Digital."
 msgstr ""
-"If this does not work, or if a milestone is at risk, Heiko Bleifuß "
-"decides together with the management of DÖBELING Projektbüro."
+"If that fails, or if a milestone is at risk, Heiko Bleifuß decides "
+"together with the management of Rautenfink Digital."
 
-#: ../../../../../elements/1000-1999/1049.md:13
+#: ../../../../../elements/1000-1999/1049.md:14
 msgid ""
 "Berührt das Problem die Betriebsvereinbarung oder den Datenschutz, sind "
 "Uwe Kessler und Dr. Miriam Sauer von Anfang an dabei."
@@ -48,11 +48,85 @@ msgstr ""
 "If the problem touches the works agreement or data protection, Uwe "
 "Kessler and Dr. Miriam Sauer take part from the start."
 
-#: ../../../../../elements/1000-1999/1049.md:15
+#: ../../../../../elements/1000-1999/1049.md:16
 msgid "Wer eskaliert, schreibt die Frage als offenen Punkt in das Konzept."
 msgstr "Whoever escalates writes the question into the concept as an open point."
 
 #: ../../source/elements/1049.md:10
 msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1049.md:24
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"implemented\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/1957\" data-"
+"id=\"1957\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/elements/1049.md:25 ../../source/elements/1049.md:34
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/elements/1049.md:26
+msgid ""
+"[working agreements and the plan up to go-live (RQ#1040, RQ#1041 "
+"+12)](1957.md)"
+msgstr ""
+
+#: ../../source/elements/1049.md:28
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">CO#1957</span></span>"
+msgstr ""
+
+#: ../../source/elements/1049.md:29 ../../source/elements/1049.md:38
+msgid ""
+"<span class=\"c-st\" title=\"Implemented change request\" "
+"data-k=\"cs:change_request:implemented:0\"><span class=\"cs\" "
+"data-c=\"ok\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">Implemented "
+"change request</span></span>"
+msgstr ""
+
+#: ../../source/elements/1049.md:30 ../../source/elements/1049.md:39
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/elements/1049.md:31 ../../source/elements/1049.md:40
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/elements/1049.md:32 ../../source/elements/1049.md:41
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/1049.md:33
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"implemented\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/2008\" data-"
+"id=\"2008\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/elements/1049.md:35
+msgid "[Migrate to one type goal and one type rule (ProReq D308)](2008.md)"
+msgstr ""
+
+#: ../../source/elements/1049.md:37
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">CO#2008</span></span>"
 msgstr ""
 

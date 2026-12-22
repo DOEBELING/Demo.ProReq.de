@@ -5,7 +5,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/3
 ---
 # Vorgehen nach Scrum
 
-Das Team von DÖBELING Projektbüro arbeitet nach dem Scrum Guide 2020, mit wenigen Anpassungen. Diese Seite zeigt, wer welche Verantwortung trägt und wo Artefakte und Events des Projekts beschrieben sind. Die Regeln selbst stehen in den Teamvereinbarungen.
+Das Team von Rautenfink Digital arbeitet nach dem Scrum Guide 2020, mit wenigen Anpassungen. Diese Seite zeigt, wer welche Verantwortung trägt und wo Artefakte und Events des Projekts beschrieben sind. Die Regeln selbst stehen in den Teamvereinbarungen.
 
 ## Verantwortlichkeiten
 

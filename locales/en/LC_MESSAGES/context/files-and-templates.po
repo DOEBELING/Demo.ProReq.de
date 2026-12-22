@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 01:11+0000\n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -84,7 +84,7 @@ msgstr "Purpose"
 msgid "Ablage"
 msgstr "Filing"
 
-#: ../../source/context/files-and-templates.md:20
+#: ../../source/context/files-and-templates.md:22
 msgid "`bleifuss-logo-breit_v3`"
 msgstr "`bleifuss-logo-breit_v3`"
 
@@ -104,7 +104,7 @@ msgstr "Letters, website, header of the app"
 msgid "Firmenlaufwerk"
 msgstr "Company drive"
 
-#: ../../source/context/files-and-templates.md:22
+#: ../../source/context/files-and-templates.md:23
 msgid "`bleifuss-logo-gestapelt_v3`"
 msgstr "`bleifuss-logo-gestapelt_v3`"
 
@@ -112,7 +112,7 @@ msgstr "`bleifuss-logo-gestapelt_v3`"
 msgid "Heckaufkleber, Plakate"
 msgstr "Rear stickers, posters"
 
-#: ../../source/context/files-and-templates.md:23
+#: ../../source/context/files-and-templates.md:24
 msgid "`bleifuss-bildzeichen_v3`"
 msgstr "`bleifuss-bildzeichen_v3`"
 
@@ -128,7 +128,7 @@ msgstr "App icon, stamp"
 msgid "Firmenlaufwerk und App"
 msgstr "Company drive and app"
 
-#: ../../source/context/files-and-templates.md:24
+#: ../../source/context/files-and-templates.md:25
 msgid "`app-icon_v1`"
 msgstr "`app-icon_v1`"
 
@@ -146,7 +146,7 @@ msgstr "App icon"
 msgid "App"
 msgstr "App"
 
-#: ../../source/context/files-and-templates.md:25
+#: ../../source/context/files-and-templates.md:26
 msgid "`farben_v2`"
 msgstr "`farben_v2`"
 
@@ -158,7 +158,7 @@ msgstr "JSON, ASE"
 msgid "Farbwerte für Code und Grafikprogramme"
 msgstr "Colour values for code and graphics programs"
 
-#: ../../source/context/files-and-templates.md:26
+#: ../../source/context/files-and-templates.md:27
 msgid "`icons_v1`"
 msgstr "`icons_v1`"
 
@@ -170,7 +170,7 @@ msgstr "SVG"
 msgid "Linien-Icons der App"
 msgstr "Line icons of the app"
 
-#: ../../source/context/files-and-templates.md:27
+#: ../../source/context/files-and-templates.md:28
 msgid "`bleifuss-grotesk_v1`"
 msgstr "`bleifuss-grotesk_v1`"
 
@@ -182,7 +182,7 @@ msgstr "OTF"
 msgid "Hausschrift für Druck und Fahrzeuge"
 msgstr "House typeface for print and vehicles"
 
-#: ../../source/context/files-and-templates.md:28
+#: ../../source/context/files-and-templates.md:29
 msgid "`heckaufkleber_transporter_v2`, `heckaufkleber_kleinwagen_v2`"
 msgstr "`heckaufkleber_transporter_v2`, `heckaufkleber_kleinwagen_v2`"
 
@@ -210,43 +210,45 @@ msgstr "Program"
 msgid "Geschützte Teile"
 msgstr "Protected parts"
 
-#: ../../source/context/files-and-templates.md:33
+#: ../../source/context/files-and-templates.md:35
 msgid "Brief mit Logo"
 msgstr "Letter with logo"
 
-#: ../../source/context/files-and-templates.md:33
+#: ../../source/context/files-and-templates.md:35
+#: ../../source/context/files-and-templates.md:36
+#: ../../source/context/files-and-templates.md:37
 msgid "Textverarbeitung"
 msgstr "Word processing"
 
-#: ../../source/context/files-and-templates.md:33
+#: ../../source/context/files-and-templates.md:35
 msgid "Logo, Fußzeile"
 msgstr "Logo, footer"
 
-#: ../../source/context/files-and-templates.md:33
+#: ../../source/context/files-and-templates.md:36
 msgid "Fahrerbenennung an die Bußgeldstelle"
 msgstr "Naming the driver to the fine office"
 
-#: ../../source/context/files-and-templates.md:33
+#: ../../source/context/files-and-templates.md:36
 msgid "Logo, Fußzeile, Absender"
 msgstr "Logo, footer, sender"
 
-#: ../../source/context/files-and-templates.md:33
+#: ../../source/context/files-and-templates.md:37
 msgid "Aushang im Depot"
 msgstr "Notice in the depot"
 
-#: ../../source/context/files-and-templates.md:33
+#: ../../source/context/files-and-templates.md:37
 msgid "Logo, Tempostreifen"
 msgstr "Logo, speed stripes"
 
-#: ../../source/context/files-and-templates.md:33
+#: ../../source/context/files-and-templates.md:38
 msgid "Präsentation"
 msgstr "Presentation"
 
-#: ../../source/context/files-and-templates.md:33
+#: ../../source/context/files-and-templates.md:38
 msgid "Präsentationsprogramm"
 msgstr "Presentation program"
 
-#: ../../source/context/files-and-templates.md:33
+#: ../../source/context/files-and-templates.md:38
 msgid "Titelfolie, Logo auf jeder Folie"
 msgstr "Title slide, logo on every slide"
 
@@ -284,9 +286,9 @@ msgstr ""
 
 #: ../../source/context/files-and-templates.md:47
 msgid ""
-"Die Icons der App hat das DÖBELING Projektbüro für den Kurierdienst "
-"gezeichnet; die Rechte gingen mit der Abnahme an den Kurierdienst über."
+"Die Icons der App hat die Agentur Rautenfink Digital für den Kurierdienst"
+" gezeichnet; die Rechte gingen mit der Abnahme an den Kurierdienst über."
 msgstr ""
-"DÖBELING Projektbüro drew the app's icons for the courier service; the "
-"rights passed to the courier service with the acceptance."
+"The agency Rautenfink Digital drew the app's icons for the courier "
+"service; the rights passed to the courier service with the acceptance."
 

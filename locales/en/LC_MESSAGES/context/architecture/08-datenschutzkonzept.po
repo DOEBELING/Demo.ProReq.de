@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -30,13 +30,15 @@ msgid ""
 "Fahrzeug fuhr und wer welchen Verstoß beging. Die Seite erklärt, wie die "
 "Bausteine diese Daten schützen, und fasst die Datenschutz-"
 "Folgenabschätzung (DSFA) nach Art. 35 DSGVO zusammen. Verantwortlicher "
-"ist der Kurierdienst; DÖBELING Projektbüro verarbeitet im Auftrag."
+"ist der Kurierdienst; die Agentur Rautenfink Digital verarbeitet im "
+"Auftrag."
 msgstr ""
 "The Fleet App processes data about employees: who drove which vehicle "
 "when, and who committed which violation. The page explains how the "
 "building blocks protect this data and summarises the data protection "
 "impact assessment (DPIA) under Art. 35 DSGVO (GDPR). The controller is "
-"the courier service; DÖBELING Projektbüro processes on its behalf."
+"the courier service; the agency Rautenfink Digital processes on its "
+"behalf."
 
 #: ../../source/context/architecture/08-datenschutzkonzept.md:10
 msgid "Welche Daten wofür"
@@ -54,55 +56,55 @@ msgstr "Purpose"
 msgid "Rechtsgrundlage nach Prüfung der Datenschutzbeauftragten"
 msgstr "Legal basis after review by the data protection officer"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:14
 msgid "Buchungen und Rückgaben"
 msgstr "Bookings and returns"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:14
 msgid "Fahrzeugvergabe"
 msgstr "Vehicle allocation"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:14
 msgid "Art. 6 Abs. 1 lit. b DSGVO, Arbeitsvertrag"
 msgstr "Art. 6(1)(b) GDPR, employment contract"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:15
 msgid "Strafzettel mit Foto"
 msgstr "Ticket with photo"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:15
 msgid "Fahrerermittlung und Fahrerbenennung"
 msgstr "Finding the driver and naming the driver"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:15
 msgid ""
 "Art. 6 Abs. 1 lit. f DSGVO, berechtigtes Interesse: keine "
 "Fahrtenbuchauflage"
 msgstr "Art. 6(1)(f) GDPR, legitimate interest: no logbook order"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:16
 msgid "Tempoverstöße je Monat (v2)"
 msgstr "Speeding violations per month (v2)"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:16
 msgid "Monatsauswertung"
 msgstr ""
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:16
 msgid ""
 "Betriebsvereinbarung als Kollektivvereinbarung nach Art. 88 DSGVO "
 "(RQ#1612)"
 msgstr "Works agreement as a collective agreement under Art. 88 GDPR (RQ#1612)"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:17
 msgid "Teilnahme am „Schutzengel des Monats“ (v2)"
 msgstr "Taking part in the “Guardian Angel of the Month” (v2)"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:17
 msgid "öffentliche Würdigung"
 msgstr "public recognition"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:12
+#: ../../source/context/architecture/08-datenschutzkonzept.md:17
 msgid "Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO, als Opt-in"
 msgstr "Consent under Art. 6(1)(a) GDPR, as opt-in"
 
@@ -141,8 +143,7 @@ msgid ""
 "(RQ#1662)."
 msgstr ""
 "**Encrypted photos.** Photos are stored encrypted on the device and in "
-"the backend (RQ#1638); the EXIF data is removed before upload "
-"(RQ#1662)."
+"the backend (RQ#1638); the EXIF data is removed before upload (RQ#1662)."
 
 #: ../../source/context/architecture/08-datenschutzkonzept.md:26
 msgid ""
@@ -186,17 +187,17 @@ msgstr "Summary of the DPIA"
 msgid ""
 "Eine DSFA war nötig, weil die Monatsauswertung das Verhalten von "
 "Beschäftigten systematisch auswertet. Der Kurierdienst hat sie "
-"verantwortet; Dr. Miriam Sauer (PE#1112) hat beraten, und DÖBELING hat "
-"das System beschrieben (CO#1063). Erarbeitet wurde sie im Datenschutz-"
+"verantwortet; Dr. Miriam Sauer (PE#1112) hat beraten, und die Agentur hat"
+" das System beschrieben (CO#1063). Erarbeitet wurde sie im Datenschutz-"
 "Workshop am 26. März 2026 (EV#1027). Nach der Einigung mit dem "
 "Betriebsrat (EV#1028) lag sie im Juni 2026 vor."
 msgstr ""
-"A DPIA was needed because the monthly evaluation systematically evaluates"
-" the behaviour of employees. The courier service was responsible for it; "
-"Dr. Miriam Sauer (PE#1112) advised, and DÖBELING described the system "
-"(CO#1063). It was worked out in the data protection workshop on 26 March "
-"2026 (EV#1027). After the agreement with the works council (EV#1028), it "
-"was ready in June 2026."
+"A DPIA was necessary because the monthly evaluation systematically "
+"evaluates the behaviour of employees. The courier service was responsible"
+" for it; Dr. Miriam Sauer (PE#1112) gave advice, and the agency described"
+" the system (CO#1063). It was worked out in the data protection workshop "
+"on 26 March 2026 (EV#1027). After the agreement with the works council "
+"(EV#1028), it was available in June 2026."
 
 #: ../../source/context/architecture/08-datenschutzkonzept.md:35
 msgid "Risiko für die Beschäftigten"
@@ -210,63 +211,67 @@ msgstr "Measure"
 msgid "Restrisiko"
 msgstr "Residual risk"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:37
 msgid "Bloßstellung durch eine öffentliche Rangliste"
 msgstr "Exposure through a public ranking"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:37
 msgid ""
 "keine öffentliche Rangliste; namentlich sieht nur die Fuhrparkleitung "
 "(RQ#1612)"
 msgstr "no public ranking; only fleet management sees names (RQ#1612)"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:37
+#: ../../source/context/architecture/08-datenschutzkonzept.md:38
+#: ../../source/context/architecture/08-datenschutzkonzept.md:39
+#: ../../source/context/architecture/08-datenschutzkonzept.md:40
 msgid "gering"
 msgstr ""
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:38
 msgid "Überwachung über den Zweck hinaus, z. B. von Aufenthaltsorten"
 msgstr "Monitoring beyond the purpose, e.g. of whereabouts"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:38
 msgid "Zweckbindung ohne freie Abfrage (RQ#1611)"
 msgstr "Purpose limitation without free queries (RQ#1611)"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:39
 msgid "Unbefugter Zugriff auf Bescheide"
 msgstr "Unauthorised access to notices"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:39
 msgid "zweiter Faktor, Rollen, Protokoll, Verschlüsselung"
 msgstr "second factor, roles, log, encryption"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:40
 msgid "Weitergabe an den Texterkennungsdienst"
 msgstr "Passing data to the text recognition service"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:40
 msgid ""
 "Vertrag zur Auftragsverarbeitung, keine Speicherung, Rechenzentrum in der"
 " EU (CO#1701)"
 msgstr "Data processing agreement, no storage, data centre in the EU (CO#1701)"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:41
 msgid "Erraten von Pseudonymen in kleinen Gruppen"
 msgstr "Guessing pseudonyms in small groups"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:41
 msgid "Teamwert erst ab fünf Personen, noch zu bestätigen (CO#1703)"
 msgstr "Team value only from five people, still to be confirmed (CO#1703)"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:41
+#: ../../source/context/architecture/08-datenschutzkonzept.md:42
 msgid "mittel"
 msgstr ""
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:42
 msgid "Verlorenes Smartphone"
 msgstr "Lost smartphone"
 
-#: ../../source/context/architecture/08-datenschutzkonzept.md:35
+#: ../../source/context/architecture/08-datenschutzkonzept.md:42
 msgid "erneute Entsperrung, Sperre aus der Ferne, Ende der Sitzung (CO#1702)"
 msgstr "new unlock, remote lock, end of the session (CO#1702)"
 

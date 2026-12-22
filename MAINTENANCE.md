@@ -77,3 +77,72 @@ soon as the work is done.
 ## 5. When you are done
 
 Run `proreq check` once more, push the concept branch, and ask the project lead to unlock.
+
+## 6. Reading the AI communication of a run
+
+ProReq keeps every AI call of a queue run in full (D915): the system prompt, the context parts of the request with
+their source and size, the answer, the model with its effort, tokens (input, cache read, cache creation, output),
+cost and duration. It is the run artifact `ai-communication` of the GitHub Actions run, one JSON file
+`NNNN-<ticket>-<stage>.json` per call, and stays for `ai_communication.retention_days` days of `project-settings.md`
+(30 by default; `0` keeps nothing). The texts can hold personal data of this project: read them in the session, never
+copy them out of the project, never into a ticket or a commit.
+
+```bash
+# 1. the run of a ticket: the audit-log commit names it in its trailer `Run:`
+git fetch origin ProReq-Queue
+git log origin/ProReq-Queue --grep='<owner>/<repo>#<number>' --format='%h %s%n%(trailers:key=Run,valueonly)'
+# 2. its artifact (the run id is the number at the end of the URL)
+gh run download <run id> --name ai-communication --dir ai-communication
+# 3. what a call sent, by part (sizes in characters), and what it cost
+jq '.request.context[] | [.tag, .source, .chars]' ai-communication/0002-*.json
+jq '{stage, model, usage, duration_seconds}' ai-communication/*.json
+```
+
+`request.instructions` is the system prompt and `request.tools` the read tools and the structured answer. The user
+message is `messages[0].parts[0].content`; `request.context` points into it with `start` and `end`. A file whose
+`outcome` is `error` holds the error. Keys and tokens are masked (`********`) in every file.
+
+## 7. Settings: where a value comes from
+
+Every setting of `project-settings.md` can also be a variable of the repository, the organisation or a protected
+environment (D916), and a **variable always leads**: only an administrator can change it, whoever may write to the
+repository can change the file. The order is variable, then `project-settings.md`, then the default of ProReq; the file
+is optional. The name is `PROREQ_` and the key in capitals, the levels separated by `__`: `monthly_budget_usd` is
+`PROREQ_MONTHLY_BUDGET_USD`, `ai.access` is `PROREQ_AI__ACCESS`. A list or a mapping is JSON.
+
+Variables have no history in Git. What applied is in the log of every run (the group "The settings and where each one
+comes from") and on the book page „Settings in effect“ in the area ProReq.
+
+```bash
+# the variables of the repository and the organisation, as the run sees them
+gh variable list --json name,value --jq 'map({(.name): .value}) | add' > /tmp/vars.json
+# every setting with its value and its source: variable, project-settings.md or default
+proreq settings --variables-file /tmp/vars.json
+# the variable of every setting
+proreq settings --names
+```
+
+**A session never sets a variable or tries to get around one**: if a limit blocks the work (the budget, the AI access),
+say so in the ticket and ask the project lead, who asks an administrator. A change of the file does not help where a
+variable leads, and `proreq settings` shows which one does.
+
+## 8. Secrets: where they live
+
+The secrets that cost money or reach beyond the repository (the AI key, the key of the App "ProReq" that writes, the
+deployment to a server, tokens) live in the environment `proreq` of the repository, not as ordinary secrets (D918). The
+rule of that environment lets only the default branch, the concept branch (`ProReq`) and the queue branch
+(`ProReq-Queue`) read them. Whoever may write to the repository can push a workflow on a branch of their own that prints
+every ordinary secret; on such a branch the environment gives none, and a job that names it does not start ("Branch is
+not allowed to deploy to proreq"). The key of the App "ProReq Read" (Contents read on ProReq only) stays an ordinary
+secret of the organisation, because every run reads it.
+
+An administrator sets this up once per project (Settings → Environments): create `proreq`, allow "Selected branches
+and tags" with exactly those three branch names, move the secrets there and delete them from the repository and the
+organisation, and check it with a branch that is not allowed (its job must not start). A run on a ref outside the rule,
+for a pull request of a person or a release, uses the environment `proreq-open` (no rule): it sees the ordinary secrets
+only, queues the input, and a run on an allowed ref does the work with the AI. A pull request against the
+book, also from a fork, is checked through the API in a run with `proreq-open` and the key of the read App only;
+the work with the AI follows on the default branch (D965).
+
+**A session never prints, copies or asks for the value of a secret**, and never moves one: say in the ticket that a
+secret is missing or in the wrong place and ask the project lead, who asks an administrator.
