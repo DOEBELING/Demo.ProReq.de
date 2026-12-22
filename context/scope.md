@@ -21,7 +21,7 @@ Diese Seite sagt, was das Projekt liefert, was ausdrücklich nicht, und wer wof�
 - Tankkarten und die Abrechnung von Kraftstoff oder Strom.
 - Wartung, Werkstatt und Hauptuntersuchung der Fahrzeuge.
 - Der Abzug von Bußgeldern vom Lohn. Die App übergibt nur die Belege an die Lohnbuchhaltung (CX#1603).
-- Die Erkennung von Tempoverstößen durch Telematik. Das prüft erst die Erkundung E1.
+- Eine geschätzte Rückkehrzeit der Fahrzeuge. Ob das geht, prüft erst eine Erkundung.
 - Eine öffentliche Rangliste mit Namen. Sie ist abgelehnt (CO#1060).
 
 ## Wer wofür verantwortlich ist
