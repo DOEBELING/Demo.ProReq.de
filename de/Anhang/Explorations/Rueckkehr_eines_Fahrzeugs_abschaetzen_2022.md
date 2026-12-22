@@ -3,6 +3,7 @@ id: 2022
 type: flow
 title: Rückkehr eines Fahrzeugs abschätzen
 kind: alternate
+priority: 1
 effectivity: "E2"
 status: idea
 implementation:

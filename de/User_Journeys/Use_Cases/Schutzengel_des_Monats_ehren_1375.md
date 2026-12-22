@@ -3,6 +3,7 @@ id: 1375
 type: flow
 title: Schutzengel des Monats ehren
 kind: basic
+priority: 4
 effectivity: "<=v2"
 status: specified
 implementation:

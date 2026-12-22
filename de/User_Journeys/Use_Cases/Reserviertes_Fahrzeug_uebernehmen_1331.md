@@ -3,6 +3,7 @@ id: 1331
 type: flow
 title: Reserviertes Fahrzeug übernehmen
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

@@ -5,7 +5,6 @@ title: Fuhrpark-Übersicht ansehen
 primary_actor: 1302
 goal: Gökhan weiß, wer welches Fahrzeug hat und welches frei ist, ohne herumzutelefonieren.
 narrative_level: essential_outline
-priority: 1
 effectivity: "<=v1"
 status: approved
 process_steps:

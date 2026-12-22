@@ -3,6 +3,7 @@ id: 1361
 type: flow
 title: Verstoß auf einer Privatfahrt
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

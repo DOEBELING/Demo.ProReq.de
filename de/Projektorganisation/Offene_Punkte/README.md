@@ -18,3 +18,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [CO#1880](Name_der_Fuhrpark_App_in_den_App_Stores_1880.md) | Name der Fuhrpark-App in den App-Stores | open |
 | [CO#1881](Bleifuss_Orange_auf_Weiss_hat_zu_wenig_Kontrast_fuer_Text_1881.md) | Bleifuß-Orange auf Weiß hat zu wenig Kontrast für Text | resolved |
 | [CO#2023](Gehoert_die_geschaetzte_Rueckkehr_in_Version_v2_2023.md) | Gehört die geschätzte Rückkehr in Version v2? | open |
+| [CO#2026](Fuer_welchen_Use_Case_gilt_jedes_Ziel_der_bisherigen_User_2026.md) | Für welchen Use Case gilt jedes Ziel der bisherigen User Journeys? | open |

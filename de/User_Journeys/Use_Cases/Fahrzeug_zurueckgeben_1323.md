@@ -5,7 +5,6 @@ title: Fahrzeug zurückgeben
 primary_actor: 1301
 goal: Lena hat ihre Fahrt beendet, und das Fahrzeug ist für die nächste Tour frei.
 narrative_level: essential_outline
-priority: 1
 effectivity: "<=v1"
 status: approved
 process_steps:

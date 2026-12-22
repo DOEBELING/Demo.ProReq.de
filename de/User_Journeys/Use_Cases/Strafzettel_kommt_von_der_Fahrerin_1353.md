@@ -3,6 +3,7 @@ id: 1353
 type: flow
 title: Strafzettel kommt von der Fahrerin
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: pre_approved
 implementation:

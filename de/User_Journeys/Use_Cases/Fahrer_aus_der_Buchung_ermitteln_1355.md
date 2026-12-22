@@ -3,6 +3,7 @@ id: 1355
 type: flow
 title: Fahrer aus der Buchung ermitteln
 kind: basic
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

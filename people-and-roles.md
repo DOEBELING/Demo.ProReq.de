@@ -2,12 +2,12 @@
 type: people_and_roles
 roles:
   project_lead:
-    owns: [use_case, flow, requirement, rule, person_group, external_system, assumption, occurrence, open_point, change_request, ai_rule, context_page, exploration, slice, goal, event, person, need, target_group, sales_positioning, key_message, communication_action]
+    owns: [user_journey, use_case, flow, requirement, rule, person_group, external_system, assumption, occurrence, open_point, change_request, ai_rule, context_page, exploration, slice, goal, event, person, need, target_group, sales_positioning, key_message, communication_action]
     approves: all
     may_add_ideas: true
   customer_product_owner:
-    supports: [use_case, flow, requirement, rule]
-    approves: [person, use_case, flow, requirement, rule, goal, need, occurrence:business_problem, occurrence:business_opportunity, person_group, target_group, sales_positioning, key_message, communication_action, glossary_term, test_case, assumption, event:milestone, ai_rule]
+    supports: [user_journey, use_case, flow, requirement, rule]
+    approves: [person, user_journey, use_case, flow, requirement, rule, goal, need, occurrence:business_problem, occurrence:business_opportunity, person_group, target_group, sales_positioning, key_message, communication_action, glossary_term, test_case, assumption, event:milestone, ai_rule]
     may_add_ideas: true
   stakeholder:
     supports: [flow:alternate, requirement, rule]
@@ -15,7 +15,7 @@ roles:
     may_add_ideas: false
   architect:
     owns: [realization, building_block, requirement:constraint, architecture_decision]
-    approves: [use_case, realization, building_block, requirement:constraint, architecture_decision, external_system, requirement:quality]
+    approves: [user_journey, use_case, realization, building_block, requirement:constraint, architecture_decision, external_system, requirement:quality]
     may_add_ideas: true
   developer:
     owns: [glossary_term, test_case, slice]

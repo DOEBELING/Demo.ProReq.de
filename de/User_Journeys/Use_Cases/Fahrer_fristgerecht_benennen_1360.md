@@ -3,6 +3,7 @@ id: 1360
 type: flow
 title: Fahrer fristgerecht benennen
 kind: basic
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

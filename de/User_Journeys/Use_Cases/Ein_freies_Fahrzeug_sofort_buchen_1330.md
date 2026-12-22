@@ -3,6 +3,7 @@ id: 1330
 type: flow
 title: Ein freies Fahrzeug sofort buchen
 kind: basic
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

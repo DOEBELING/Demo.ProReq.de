@@ -3,6 +3,7 @@ id: 1380
 type: flow
 title: Mit dem Firmenkonto anmelden
 kind: basic
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

@@ -252,7 +252,7 @@ msgstr ""
 #: ../../source/elements/1104.md:180
 msgid ""
 "<span class=\"tb-sl\">User Journey <span class=\"tb-"
-"no\">UC#1904</span></span>"
+"no\">UJ#1904</span></span>"
 msgstr ""
 
 #: ../../source/elements/1104.md:182 ../../source/elements/1104.md:207

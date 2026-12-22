@@ -3,6 +3,7 @@ id: 1381
 type: flow
 title: Firmenkonto ist gesperrt
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

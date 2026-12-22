@@ -3,6 +3,7 @@ id: 1351
 type: flow
 title: Foto ist nicht lesbar
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

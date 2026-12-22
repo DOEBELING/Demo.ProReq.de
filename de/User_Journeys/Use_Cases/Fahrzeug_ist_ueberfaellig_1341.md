@@ -3,6 +3,7 @@ id: 1341
 type: flow
 title: Fahrzeug ist überfällig
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

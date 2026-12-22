@@ -3,6 +3,7 @@ id: 1366
 type: flow
 title: Verstoß wird nachträglich zugeordnet
 kind: alternate
+priority: 2
 effectivity: "<=v2"
 status: draft
 implementation:

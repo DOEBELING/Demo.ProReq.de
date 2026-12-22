@@ -3,6 +3,7 @@ id: 1332
 type: flow
 title: Kein Fahrzeug frei
 kind: alternate
+priority: 1
 effectivity: "<=v1"
 status: approved
 implementation:

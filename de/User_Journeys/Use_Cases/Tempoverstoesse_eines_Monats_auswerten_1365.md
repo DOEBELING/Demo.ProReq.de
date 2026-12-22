@@ -3,6 +3,7 @@ id: 1365
 type: flow
 title: Tempoverstöße eines Monats auswerten
 kind: basic
+priority: 2
 effectivity: ">=v2"
 status: pre_approved
 implementation:

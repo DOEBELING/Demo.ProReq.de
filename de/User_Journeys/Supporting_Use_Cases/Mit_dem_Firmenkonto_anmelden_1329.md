@@ -4,7 +4,6 @@ type: use_case
 title: Mit dem Firmenkonto anmelden
 kind: supporting
 narrative_level: essential_outline
-priority: 1
 effectivity: "<=v1"
 status: approved
 links:

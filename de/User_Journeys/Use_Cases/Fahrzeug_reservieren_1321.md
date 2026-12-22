@@ -5,7 +5,6 @@ title: Fahrzeug reservieren
 primary_actor: 1302
 goal: Gökhan hat für eine geplante Tour ein Fahrzeug gesichert, das bei Tourbeginn bereitsteht.
 narrative_level: essential_outline
-priority: 1
 effectivity: "<=v1"
 status: approved
 process_steps:
