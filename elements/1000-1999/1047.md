@@ -3,7 +3,7 @@ id: 1047
 type: rule
 title: Umgang mit Fahrer- und Bußgelddaten des Kurierdienstes
 kind: working_agreement
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/6
 ---
