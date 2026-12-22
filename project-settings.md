@@ -36,7 +36,7 @@ baseline_names: date
 implementation_part: from_code_comments
 slices: {target_days: 3, warning_days: 5, max_days: 6, max_link_length: 6000, ticket_target: example-bleifuss/fuhrpark-app}
 calendar: {region: DE-BY, local_holidays: [], time_zone: Europe/Berlin, releases: auto}
-system_names: [Die Fuhrpark-App]
+system_names: [Die Fuhrpark-App, Das Kundenportal]
 ---
 # Projekteinstellungen
 
@@ -46,4 +46,4 @@ Die Einstellungen des Demo-Projekts „Fuhrpark-App“. ProReq liest den YAML-Ko
 - `framework.version` nennt die Hauptlinie `v1` von ProReq, den neuesten grünen Stand. Neue Releases dieser Linie erreichen das Projekt ohne Pull Request (D250, D251, D447).
 - Das Release `v1` ging im Oktober 2026 live; `v2` bringt die Monatsauswertung der Tempoverstöße.
 - Mit `four_eyes: true` gibt eine Freigabe eigener Inhalte nur `pre_approved` (D83). Erst die Fachseite des Kunden gibt `approved`.
-- Die Flows nennen das eigene System „Die Fuhrpark-App“ am Anfang eines Schritts.
+- Die Flows nennen die eigenen Systeme „Die Fuhrpark-App“ und „Das Kundenportal“ am Anfang eines Schritts.
