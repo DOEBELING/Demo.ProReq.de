@@ -5,7 +5,7 @@ title: Kein Fahrzeug frei
 kind: alternate
 priority: 1
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: implemented
   missing: null
@@ -20,6 +20,6 @@ Zweigt ab in Schritt 2 des Basic Flows „Ein freies Fahrzeug sofort buchen“ (
 
 1. **Engpass sehen.** Die Fuhrpark-App zeigt Lena, dass kein Fahrzeug frei ist, und nennt das nächste freie: den Caddy 3 um 7:15 Uhr (RQ#1410).
 2. **Hinweis bestellen.** Lena bittet die App, ihr Bescheid zu geben, sobald der Caddy 3 zurück ist.
-3. **Hinweis erhalten.** Die Fuhrpark-App meldet Lena um 7:12 Uhr mit einer Push-Nachricht, dass der Caddy 3 frei ist (RQ#1411).
+3. **Hinweis erhalten.** Die Fuhrpark-App meldet Lena um 7:12 Uhr über den Push-Dienst der Mobilplattformen, dass der Caddy 3 frei ist (RQ#1411).
 
 Weiter mit Schritt 3 des Basic Flows; Lena wählt den Caddy 3.
