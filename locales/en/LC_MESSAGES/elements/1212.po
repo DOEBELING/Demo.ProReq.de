@@ -75,12 +75,14 @@ msgstr ""
 
 #: ../../source/elements/1212.md:38
 msgid ""
-"[Tempoverstöße des Monats auswerten<sup class=\"proreq-"
-"id\">UC#1327</sup>](1327.md)"
+"[Tempoverstöße des Monats auswerten<sup "
+"class=\"proreq-id\">UC#1327</sup>](../../User_Journeys/Use_Cases/Tempoverstoesse_des_Monats_auswerten_1327.md)"
 msgstr ""
 
 #: ../../source/elements/1212.md:39
-msgid "[Eigene Verstöße einsehen<sup class=\"proreq-id\">UC#1328</sup>](1328.md)"
+msgid ""
+"[Eigene Verstöße einsehen<sup "
+"class=\"proreq-id\">UC#1328</sup>](../../User_Journeys/Use_Cases/Eigene_Verstoesse_einsehen_1328.md)"
 msgstr ""
 
 #: ../../source/elements/1212.md
@@ -92,6 +94,8 @@ msgid "entsteht in"
 msgstr ""
 
 #: ../../source/elements/1212.md:47
-msgid "[Bußgeldbearbeitung heute<sup class=\"proreq-id\">UC#1203</sup>](1203.md)"
+msgid ""
+"[Bußgeldbearbeitung heute<sup "
+"class=\"proreq-id\">UC#1203</sup>](../Geschaeftsprozesse/Bussgeldbearbeitung_heute_1203.md)"
 msgstr ""
 

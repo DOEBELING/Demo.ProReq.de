@@ -62,29 +62,31 @@ msgstr ""
 
 #: ../../source/elements/1655.md:26
 msgid ""
-"[Rolle aus dem Firmenkonto übernehmen<sup class=\"proreq-"
-"id\">RQ#1476</sup>](1476.md)"
+"[Rolle aus dem Firmenkonto übernehmen<sup "
+"class=\"proreq-id\">RQ#1476</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rolle_aus_dem_Firmenkonto_uebernehmen_1476.md)"
 msgstr ""
 
 #: ../../source/elements/1655.md:27
-msgid "[Gesperrtes Konto abweisen<sup class=\"proreq-id\">RQ#1478</sup>](1478.md)"
+msgid ""
+"[Gesperrtes Konto abweisen<sup "
+"class=\"proreq-id\">RQ#1478</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Gesperrtes_Konto_abweisen_1478.md)"
 msgstr ""
 
 #: ../../source/elements/1655.md:28
 msgid ""
-"[Anmeldung nur mit dem Firmenkonto<sup class=\"proreq-"
-"id\">RQ#1617</sup>](1617.md)"
+"[Anmeldung nur mit dem Firmenkonto<sup "
+"class=\"proreq-id\">RQ#1617</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Anmeldung_nur_mit_dem_Firmenkonto_1617.md)"
 msgstr ""
 
 #: ../../source/elements/1655.md:29
 msgid ""
-"[Anmeldung mit zweitem Faktor<sup class=\"proreq-"
-"id\">RQ#1636</sup>](1636.md)"
+"[Anmeldung mit zweitem Faktor<sup "
+"class=\"proreq-id\">RQ#1636</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Anmeldung_mit_zweitem_Faktor_1636.md)"
 msgstr ""
 
 #: ../../source/elements/1655.md:30
 msgid ""
-"[Sitzung endet nach 14 Stunden<sup class=\"proreq-"
-"id\">RQ#1637</sup>](1637.md)"
+"[Sitzung endet nach 14 Stunden<sup "
+"class=\"proreq-id\">RQ#1637</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Sitzung_endet_nach_14_Stunden_1637.md)"
 msgstr ""
 

@@ -140,7 +140,9 @@ msgid "Use-Case-Diagramm"
 msgstr ""
 
 #: ../../source/elements/1310.md:128 ../../source/elements/1310.md:151
-msgid "[PE#1302 Disponentin oder Disponent](1302.md)"
+msgid ""
+"[PE#1302 Disponentin oder "
+"Disponent](../Actors/Disponentin_oder_Disponent_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:129 ../../source/elements/1310.md:133
@@ -149,27 +151,29 @@ msgstr ""
 
 #: ../../source/elements/1310.md:130 ../../source/elements/1310.md:136
 #: ../../source/elements/1310.md:139
-msgid "[UC#1322 Fuhrpark-Übersicht ansehen](1322.md)"
+msgid ""
+"[UC#1322 Fuhrpark-Übersicht "
+"ansehen](../Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:131 ../../source/elements/1310.md:142
 #: ../../source/elements/1310.md:146
-msgid "[UC#1321 Fahrzeug reservieren](1321.md)"
+msgid "[UC#1321 Fahrzeug reservieren](../Use_Cases/Fahrzeug_reservieren_1321.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:132 ../../source/elements/1310.md:138
 #: ../../source/elements/1310.md:144
-msgid "[PE#1301 Fahrerin oder Fahrer](1301.md)"
+msgid "[PE#1301 Fahrerin oder Fahrer](../Actors/Fahrerin_oder_Fahrer_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:134 ../../source/elements/1310.md:149
 #: ../../source/elements/1310.md:153
-msgid "[UC#1320 Fahrzeug buchen](1320.md)"
+msgid "[UC#1320 Fahrzeug buchen](../Use_Cases/Fahrzeug_buchen_1320.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:135 ../../source/elements/1310.md:156
 #: ../../source/elements/1310.md:160
-msgid "[UC#1323 Fahrzeug zurückgeben](1323.md)"
+msgid "[UC#1323 Fahrzeug zurückgeben](../Use_Cases/Fahrzeug_zurueckgeben_1323.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:137 ../../source/elements/1310.md:143
@@ -186,20 +190,26 @@ msgstr ""
 #: ../../source/elements/1310.md:141 ../../source/elements/1310.md:148
 #: ../../source/elements/1310.md:155 ../../source/elements/1310.md:162
 #: ../../source/elements/1310.md:163
-msgid "[UC#1329 Mit dem Firmenkonto anmelden](1329.md)"
+msgid ""
+"[UC#1329 Mit dem Firmenkonto "
+"anmelden](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:145 ../../source/elements/1310.md:152
 #: ../../source/elements/1310.md:159
-msgid "[CX#1602 Push-Dienst der Mobilplattformen](1602.md)"
+msgid ""
+"[CX#1602 Push-Dienst der "
+"Mobilplattformen](../../Architektur/External_Systems/Push_Dienst_der_Mobilplattformen_1602.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:158
-msgid "[PE#1303 Fuhrparkleitung](1303.md)"
+msgid "[PE#1303 Fuhrparkleitung](../Actors/Fuhrparkleitung_1303.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:165
-msgid "[CX#1601 Firmenkonto](1601.md)"
+msgid ""
+"[CX#1601 "
+"Firmenkonto](../../Architektur/External_Systems/Firmenkonto_1601.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:169
@@ -215,21 +225,27 @@ msgid "bedient durch"
 msgstr ""
 
 #: ../../source/elements/1310.md:185
-msgid "[Fahrzeug buchen<sup class=\"proreq-id\">UC#1320</sup>](1320.md)"
+msgid ""
+"[Fahrzeug buchen<sup "
+"class=\"proreq-id\">UC#1320</sup>](../Use_Cases/Fahrzeug_buchen_1320.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:186
-msgid "[Fahrzeug reservieren<sup class=\"proreq-id\">UC#1321</sup>](1321.md)"
+msgid ""
+"[Fahrzeug reservieren<sup "
+"class=\"proreq-id\">UC#1321</sup>](../Use_Cases/Fahrzeug_reservieren_1321.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:187
 msgid ""
-"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
-"id\">UC#1322</sup>](1322.md)"
+"[Fuhrpark-Übersicht ansehen<sup "
+"class=\"proreq-id\">UC#1322</sup>](../Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:188
-msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">UC#1323</sup>](1323.md)"
+msgid ""
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">UC#1323</sup>](../Use_Cases/Fahrzeug_zurueckgeben_1323.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md
@@ -241,6 +257,8 @@ msgid "Actor"
 msgstr ""
 
 #: ../../source/elements/1310.md:196
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
+msgid ""
+"[Fahrerin oder Fahrer<sup "
+"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrerin_oder_Fahrer_1301.md)"
 msgstr ""
 

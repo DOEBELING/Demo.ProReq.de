@@ -40,7 +40,7 @@ msgstr ""
 #: ../../source/elements/1329.md:18
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Mit dem Firmenkonto "
-"anmelden](1380.md)</span> `FL#1380`"
+"anmelden](Mit_dem_Firmenkonto_anmelden_1380.md)</span> `FL#1380`"
 msgstr ""
 
 #: ../../source/elements/1329.md:22
@@ -50,7 +50,7 @@ msgstr "Lena opens the Fleet App for the first time on her company smartphone."
 #: ../../source/elements/1329.md:30
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Firmenkonto ist "
-"gesperrt](1381.md)</span> `FL#1381`"
+"gesperrt](Firmenkonto_ist_gesperrt_1381.md)</span> `FL#1381`"
 msgstr ""
 
 #: ../../source/elements/1329.md:36
@@ -67,8 +67,8 @@ msgstr ""
 
 #: ../../source/elements/1329.md:52
 msgid ""
-"[Sofort ein freies Fahrzeug finden<sup class=\"proreq-"
-"id\">CS#1130</sup>](1130.md)"
+"[Sofort ein freies Fahrzeug finden<sup "
+"class=\"proreq-id\">CS#1130</sup>](../../Kommunikationsstrategie/Bedarfe/Sofort_ein_freies_Fahrzeug_finden_1130.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md:53
@@ -76,57 +76,69 @@ msgid "eingebunden von"
 msgstr ""
 
 #: ../../source/elements/1329.md:54
-msgid "[Bußgeld verbuchen<sup class=\"proreq-id\">UC#1318</sup>](1318.md)"
+msgid ""
+"[Bußgeld verbuchen<sup "
+"class=\"proreq-id\">UC#1318</sup>](../Use_Cases/Bussgeld_verbuchen_1318.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md:55
 msgid ""
-"[Schutzengel des Monats ehren<sup class=\"proreq-"
-"id\">UC#1319</sup>](1319.md)"
+"[Schutzengel des Monats ehren<sup "
+"class=\"proreq-id\">UC#1319</sup>](../Use_Cases/Schutzengel_des_Monats_ehren_1319.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md:56
-msgid "[Fahrzeug buchen<sup class=\"proreq-id\">UC#1320</sup>](1320.md)"
+msgid ""
+"[Fahrzeug buchen<sup "
+"class=\"proreq-id\">UC#1320</sup>](../Use_Cases/Fahrzeug_buchen_1320.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md:57
-msgid "[Fahrzeug reservieren<sup class=\"proreq-id\">UC#1321</sup>](1321.md)"
+msgid ""
+"[Fahrzeug reservieren<sup "
+"class=\"proreq-id\">UC#1321</sup>](../Use_Cases/Fahrzeug_reservieren_1321.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md:58
 msgid ""
-"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
-"id\">UC#1322</sup>](1322.md)"
+"[Fuhrpark-Übersicht ansehen<sup "
+"class=\"proreq-id\">UC#1322</sup>](../Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md:59
-msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">UC#1323</sup>](1323.md)"
+msgid ""
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">UC#1323</sup>](../Use_Cases/Fahrzeug_zurueckgeben_1323.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md:60
-msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
+msgid ""
+"[Strafzettel hochladen<sup "
+"class=\"proreq-id\">UC#1324</sup>](../Use_Cases/Strafzettel_hochladen_1324.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md:61
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
-"id\">UC#1325</sup>](1325.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">UC#1325</sup>](../Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md:62
 msgid ""
-"[Fahrer der Bußgeldstelle benennen<sup class=\"proreq-"
-"id\">UC#1326</sup>](1326.md)"
+"[Fahrer der Bußgeldstelle benennen<sup "
+"class=\"proreq-id\">UC#1326</sup>](../Use_Cases/Fahrer_der_Bussgeldstelle_benennen_1326.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md:63
 msgid ""
-"[Tempoverstöße des Monats auswerten<sup class=\"proreq-"
-"id\">UC#1327</sup>](1327.md)"
+"[Tempoverstöße des Monats auswerten<sup "
+"class=\"proreq-id\">UC#1327</sup>](../Use_Cases/Tempoverstoesse_des_Monats_auswerten_1327.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md:64
-msgid "[Eigene Verstöße einsehen<sup class=\"proreq-id\">UC#1328</sup>](1328.md)"
+msgid ""
+"[Eigene Verstöße einsehen<sup "
+"class=\"proreq-id\">UC#1328</sup>](../Use_Cases/Eigene_Verstoesse_einsehen_1328.md)"
 msgstr ""
 
 #: ../../source/elements/1329.md
@@ -138,6 +150,8 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1329.md:72
-msgid "[Firmenkonto<sup class=\"proreq-id\">CX#1601</sup>](1601.md)"
+msgid ""
+"[Firmenkonto<sup "
+"class=\"proreq-id\">CX#1601</sup>](../../Architektur/External_Systems/Firmenkonto_1601.md)"
 msgstr ""
 

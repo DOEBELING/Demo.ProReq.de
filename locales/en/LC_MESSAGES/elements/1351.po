@@ -83,8 +83,8 @@ msgstr ""
 
 #: ../../source/elements/1351.md:38
 msgid ""
-"[Unlesbares Foto führt zur Eingabe von Hand<sup class=\"proreq-"
-"id\">TC#1513</sup>](1513.md)"
+"[Unlesbares Foto führt zur Eingabe von Hand<sup "
+"class=\"proreq-id\">TC#1513</sup>](../../Qualitaetssicherung/Testfaelle/Unlesbares_Foto_fuehrt_zur_Eingabe_von_Hand_1513.md)"
 msgstr ""
 
 #: ../../source/elements/1351.md:39
@@ -93,8 +93,8 @@ msgstr ""
 
 #: ../../source/elements/1351.md:40
 msgid ""
-"[Unlesbare Fotos und Folgebriefe<sup class=\"proreq-id\">SL#1577</sup"
-">](../project-management/slices/1577.md)"
+"[Unlesbare Fotos und Folgebriefe<sup "
+"class=\"proreq-id\">SL#1577</sup>](../../../elements/project-management/slices/1577.md)"
 msgstr ""
 
 #: ../../source/elements/1351.md:52

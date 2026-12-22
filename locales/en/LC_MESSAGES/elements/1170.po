@@ -87,8 +87,8 @@ msgstr ""
 
 #: ../../source/elements/1170.md:45
 msgid ""
-"[Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett<sup"
-" class=\"proreq-id\">GO#1160</sup>](1160.md)"
+"[Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett<sup "
+"class=\"proreq-id\">GO#1160</sup>](../Kommunikationsziele/Die_Puenktlichstarter_greifen_zuerst_zur_App_statt_zum_1160.md)"
 msgstr ""
 
 #: ../../source/elements/1170.md:46
@@ -97,13 +97,13 @@ msgstr ""
 
 #: ../../source/elements/1170.md:47
 msgid ""
-"[Vorführung in der Frühbesprechung zum Go-live<sup class=\"proreq-"
-"id\">CS#1180</sup>](1180.md)"
+"[Vorführung in der Frühbesprechung zum Go-live<sup "
+"class=\"proreq-id\">CS#1180</sup>](../Kommunikationsmassnahmen/Vorfuehrung_in_der_Fruehbesprechung_zum_Go_live_1180.md)"
 msgstr ""
 
 #: ../../source/elements/1170.md:48
 msgid ""
-"[Plakat „Das Schlüsselbrett zieht in die App“<sup class=\"proreq-"
-"id\">CS#1181</sup>](1181.md)"
+"[Plakat „Das Schlüsselbrett zieht in die App“<sup "
+"class=\"proreq-id\">CS#1181</sup>](../Kommunikationsmassnahmen/Plakat_Das_Schluesselbrett_zieht_in_die_App_1181.md)"
 msgstr ""
 

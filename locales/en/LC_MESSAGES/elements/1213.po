@@ -71,20 +71,20 @@ msgstr ""
 
 #: ../../source/elements/1213.md:38
 msgid ""
-"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
-"id\">UC#1322</sup>](1322.md)"
+"[Fuhrpark-Übersicht ansehen<sup "
+"class=\"proreq-id\">UC#1322</sup>](../../User_Journeys/Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md)"
 msgstr ""
 
 #: ../../source/elements/1213.md:39
 msgid ""
-"[Tempoverstöße des Monats auswerten<sup class=\"proreq-"
-"id\">UC#1327</sup>](1327.md)"
+"[Tempoverstöße des Monats auswerten<sup "
+"class=\"proreq-id\">UC#1327</sup>](../../User_Journeys/Use_Cases/Tempoverstoesse_des_Monats_auswerten_1327.md)"
 msgstr ""
 
 #: ../../source/elements/1213.md:40
 msgid ""
-"[Auslastung je Fahrzeugklasse<sup class=\"proreq-"
-"id\">RQ#1424</sup>](1424.md)"
+"[Auslastung je Fahrzeugklasse<sup "
+"class=\"proreq-id\">RQ#1424</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Auslastung_je_Fahrzeugklasse_1424.md)"
 msgstr ""
 
 #: ../../source/elements/1213.md
@@ -97,7 +97,7 @@ msgstr ""
 
 #: ../../source/elements/1213.md:48
 msgid ""
-"[Fahrzeugvergabe mit der App<sup class=\"proreq-"
-"id\">UC#1202</sup>](1202.md)"
+"[Fahrzeugvergabe mit der App<sup "
+"class=\"proreq-id\">UC#1202</sup>](../Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md)"
 msgstr ""
 

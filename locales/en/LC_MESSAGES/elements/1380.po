@@ -89,8 +89,8 @@ msgstr ""
 
 #: ../../source/elements/1380.md:38
 msgid ""
-"[Anmelden mit Firmenkonto und Rolle<sup class=\"proreq-"
-"id\">TC#1526</sup>](1526.md)"
+"[Anmelden mit Firmenkonto und Rolle<sup "
+"class=\"proreq-id\">TC#1526</sup>](../../Qualitaetssicherung/Testfaelle/Anmelden_mit_Firmenkonto_und_Rolle_1526.md)"
 msgstr ""
 
 #: ../../source/elements/1380.md:39
@@ -99,8 +99,8 @@ msgstr ""
 
 #: ../../source/elements/1380.md:40
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-id\">SL#1580</sup"
-">](../project-management/slices/1580.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">SL#1580</sup>](../../../elements/project-management/slices/1580.md)"
 msgstr ""
 
 #: ../../source/elements/1380.md:52

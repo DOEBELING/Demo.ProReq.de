@@ -65,17 +65,17 @@ msgstr ""
 
 #: ../../source/elements/1121.md:42
 msgid ""
-"[Sofort ein freies Fahrzeug finden<sup class=\"proreq-"
-"id\">CS#1130</sup>](1130.md)"
+"[Sofort ein freies Fahrzeug finden<sup "
+"class=\"proreq-id\">CS#1130</sup>](../Bedarfe/Sofort_ein_freies_Fahrzeug_finden_1130.md)"
 msgstr ""
 
 #: ../../source/elements/1121.md:43
 msgid ""
-"[Wissen, wer welches Fahrzeug hat<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Wissen, wer welches Fahrzeug hat<sup "
+"class=\"proreq-id\">CS#1131</sup>](../Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 msgstr ""
-"[Know who has which vehicle<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Know who has which vehicle<sup "
+"class=\"proreq-id\">CS#1131</sup>](../Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 
 #: ../../source/elements/1121.md:44
 msgid "hat Motiv"
@@ -83,26 +83,28 @@ msgstr ""
 
 #: ../../source/elements/1121.md:45
 msgid ""
-"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup class=\"proreq-"
-"id\">CS#1140</sup>](1140.md)"
+"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup "
+"class=\"proreq-id\">CS#1140</sup>](../Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 msgstr ""
-"[Wants to be on time for the route without looking for keys<sup class"
-"=\"proreq-id\">CS#1140</sup>](1140.md)"
+"[Wants to be on time for the route without looking for keys<sup "
+"class=\"proreq-id\">CS#1140</sup>](../Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 
 #: ../../source/elements/1121.md:46
 msgid ""
-"[Will den Überblick, ohne herumzutelefonieren<sup class=\"proreq-"
-"id\">CS#1141</sup>](1141.md)"
+"[Will den Überblick, ohne herumzutelefonieren<sup "
+"class=\"proreq-id\">CS#1141</sup>](../Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
 msgstr ""
-"[Wants the overview without phoning around<sup class=\"proreq-"
-"id\">CS#1141</sup>](1141.md)"
+"[Wants the overview without phoning around<sup "
+"class=\"proreq-id\">CS#1141</sup>](../Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
 
 #: ../../source/elements/1121.md:47
 msgid "Herkunft von"
 msgstr ""
 
 #: ../../source/elements/1121.md:48
-msgid "[Die Pünktlichstarter<sup class=\"proreq-id\">PE#1150</sup>](1150.md)"
+msgid ""
+"[Die Pünktlichstarter<sup "
+"class=\"proreq-id\">PE#1150</sup>](../Zielgruppen/Die_Puenktlichstarter_1150.md)"
 msgstr ""
 
 #: ../../source/elements/1121.md
@@ -115,8 +117,8 @@ msgstr ""
 
 #: ../../source/elements/1121.md:56
 msgid ""
-"[Disponentin oder Disponent<sup class=\"proreq-"
-"id\">PE#1302</sup>](1302.md)"
+"[Disponentin oder Disponent<sup "
+"class=\"proreq-id\">PE#1302</sup>](../../User_Journeys/Actors/Disponentin_oder_Disponent_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1121.md:57
@@ -124,6 +126,8 @@ msgid "Mitglieder"
 msgstr ""
 
 #: ../../source/elements/1121.md:58
-msgid "[Gökhan Yılmaz<sup class=\"proreq-id\">PE#1107</sup>](1107.md)"
+msgid ""
+"[Gökhan Yılmaz<sup "
+"class=\"proreq-id\">PE#1107</sup>](../../Ueberblick/Personen/Goekhan_Yilmaz_1107.md)"
 msgstr ""
 

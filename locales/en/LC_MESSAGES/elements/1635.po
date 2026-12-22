@@ -87,8 +87,8 @@ msgstr ""
 
 #: ../../source/elements/1635.md:46
 msgid ""
-"[Bildschirmleser auf dem Buchungsbildschirm<sup class=\"proreq-"
-"id\">TC#1533</sup>](1533.md)"
+"[Bildschirmleser auf dem Buchungsbildschirm<sup "
+"class=\"proreq-id\">TC#1533</sup>](../../Qualitaetssicherung/Testfaelle/Bildschirmleser_auf_dem_Buchungsbildschirm_1533.md)"
 msgstr ""
 
 #: ../../source/elements/1635.md:47
@@ -96,8 +96,12 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1635.md:48
-msgid "[Fuhrpark-App (mobil)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
-msgstr "[Fleet App (mobile)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
+msgid ""
+"[Fuhrpark-App (mobil)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+msgstr ""
+"[Fleet App (mobile)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 
 #: ../../source/elements/1635.md:49
 msgid "adressiert durch"
@@ -105,7 +109,7 @@ msgstr ""
 
 #: ../../source/elements/1635.md:50
 msgid ""
-"[Kotlin Multiplatform statt zwei nativer Apps<sup class=\"proreq-"
-"id\">ARC9#1680</sup>](1680.md)"
+"[Kotlin Multiplatform statt zwei nativer Apps<sup "
+"class=\"proreq-id\">ARC9#1680</sup>](../../Architektur/Architecture_Decisions/Kotlin_Multiplatform_statt_zwei_nativer_Apps_1680.md)"
 msgstr ""
 

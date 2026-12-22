@@ -62,7 +62,10 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1232.md:27
-msgid "[UC#1205 Führerscheinkontrolle](1205.md): 2, 3"
+msgid ""
+"[UC#1205 "
+"Führerscheinkontrolle](../Geschaeftsprozesse/Fuehrerscheinkontrolle_1205.md): "
+"2, 3"
 msgstr ""
 
 #: ../../source/elements/1232.md:30
@@ -132,7 +135,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1232.md:54
-msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](1291.md)"
+msgid ""
+"[Soll-Prozess für die Führerscheinkontrolle "
+"fehlt](../../Projektorganisation/Offene_Punkte/Soll_Prozess_fuer_die_Fuehrerscheinkontrolle_fehlt_1291.md)"
 msgstr ""
 
 #: ../../source/elements/1232.md:56

@@ -73,7 +73,9 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1617.md:46
-msgid "[Anmeldung<sup class=\"proreq-id\">ARC5#1655</sup>](1655.md)"
+msgid ""
+"[Anmeldung<sup "
+"class=\"proreq-id\">ARC5#1655</sup>](../../Architektur/Building_Blocks/Anmeldung_1655.md)"
 msgstr ""
 
 #: ../../source/elements/1617.md:47
@@ -82,8 +84,8 @@ msgstr ""
 
 #: ../../source/elements/1617.md:48
 msgid ""
-"[Anmeldung über OpenID Connect mit dem Firmenkonto<sup class=\"proreq-"
-"id\">ARC9#1684</sup>](1684.md)"
+"[Anmeldung über OpenID Connect mit dem Firmenkonto<sup "
+"class=\"proreq-id\">ARC9#1684</sup>](../../Architektur/Architecture_Decisions/Anmeldung_ueber_OpenID_Connect_mit_dem_Firmenkonto_1684.md)"
 msgstr ""
 
 #: ../../source/elements/1617.md
@@ -96,7 +98,7 @@ msgstr ""
 
 #: ../../source/elements/1617.md:56
 msgid ""
-"[Alle Beschäftigten haben ein Firmenkonto mit zweitem Faktor<sup class"
-"=\"proreq-id\">RQ#1622</sup>](1622.md)"
+"[Alle Beschäftigten haben ein Firmenkonto mit zweitem Faktor<sup "
+"class=\"proreq-id\">RQ#1622</sup>](../Beschreibung_der_Ausgangssituation_Ist_Zustand/Alle_Beschaeftigten_haben_ein_Firmenkonto_mit_zweitem_Faktor_1622.md)"
 msgstr ""
 

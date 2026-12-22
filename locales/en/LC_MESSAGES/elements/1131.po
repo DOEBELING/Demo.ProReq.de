@@ -62,11 +62,15 @@ msgid "Bedarf von"
 msgstr ""
 
 #: ../../source/elements/1131.md:42
-msgid "[Disposition<sup class=\"proreq-id\">PE#1121</sup>](1121.md)"
+msgid ""
+"[Disposition<sup "
+"class=\"proreq-id\">PE#1121</sup>](../Direkte_Bedarfstraeger/Disposition_1121.md)"
 msgstr ""
 
 #: ../../source/elements/1131.md:43
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1122</sup>](../Direkte_Bedarfstraeger/Fuhrparkleitung_1122.md)"
 msgstr ""
 
 #: ../../source/elements/1131.md:44
@@ -75,23 +79,25 @@ msgstr ""
 
 #: ../../source/elements/1131.md:45
 msgid ""
-"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
-"id\">UC#1322</sup>](1322.md)"
+"[Fuhrpark-Übersicht ansehen<sup "
+"class=\"proreq-id\">UC#1322</sup>](../../User_Journeys/Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md)"
 msgstr ""
 
 #: ../../source/elements/1131.md:46
-msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">UC#1323</sup>](1323.md)"
+msgid ""
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">UC#1323</sup>](../../User_Journeys/Use_Cases/Fahrzeug_zurueckgeben_1323.md)"
 msgstr ""
 
 #: ../../source/elements/1131.md:47
 msgid ""
-"[Den Fuhrpark auf einen Blick sehen<sup class=\"proreq-"
-"id\">FL#1340</sup>](1340.md)"
+"[Den Fuhrpark auf einen Blick sehen<sup "
+"class=\"proreq-id\">FL#1340</sup>](../../User_Journeys/Use_Cases/Den_Fuhrpark_auf_einen_Blick_sehen_1340.md)"
 msgstr ""
 
 #: ../../source/elements/1131.md:48
 msgid ""
-"[Fahrzeug nach der Tour zurückgeben<sup class=\"proreq-"
-"id\">FL#1345</sup>](1345.md)"
+"[Fahrzeug nach der Tour zurückgeben<sup "
+"class=\"proreq-id\">FL#1345</sup>](../../User_Journeys/Use_Cases/Fahrzeug_nach_der_Tour_zurueckgeben_1345.md)"
 msgstr ""
 

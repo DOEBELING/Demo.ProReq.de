@@ -55,7 +55,10 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1321.md:23
-msgid "[UC#1202 Fahrzeugvergabe mit der App](1202.md): 2, 4"
+msgid ""
+"[UC#1202 Fahrzeugvergabe mit der "
+"App](../../Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md): "
+"2, 4"
 msgstr ""
 
 #: ../../source/elements/1321.md:28
@@ -65,7 +68,8 @@ msgstr ""
 #: ../../source/elements/1321.md:34
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Fahrzeug für eine geplante Tour "
-"reservieren](1335.md)</span> `FL#1335`"
+"reservieren](Fahrzeug_fuer_eine_geplante_Tour_reservieren_1335.md)</span> "
+"`FL#1335`"
 msgstr ""
 
 #: ../../source/elements/1321.md:38
@@ -79,7 +83,7 @@ msgstr ""
 #: ../../source/elements/1321.md:46
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Wunschfahrzeug ist schon "
-"vergeben](1336.md)</span> `FL#1336`"
+"vergeben](Wunschfahrzeug_ist_schon_vergeben_1336.md)</span> `FL#1336`"
 msgstr ""
 
 #: ../../source/elements/1321.md:52
@@ -96,8 +100,8 @@ msgstr ""
 
 #: ../../source/elements/1321.md:68
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
-"id\">UC#1329</sup>](1329.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:69
@@ -106,17 +110,17 @@ msgstr ""
 
 #: ../../source/elements/1321.md:70
 msgid ""
-"[Sofort ein freies Fahrzeug finden<sup class=\"proreq-"
-"id\">CS#1130</sup>](1130.md)"
+"[Sofort ein freies Fahrzeug finden<sup "
+"class=\"proreq-id\">CS#1130</sup>](../../Kommunikationsstrategie/Bedarfe/Sofort_ein_freies_Fahrzeug_finden_1130.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:71
 msgid ""
-"[Fahrzeuge stehen, während andere suchen<sup class=\"proreq-"
-"id\">CO#1211</sup>](1211.md)"
+"[Fahrzeuge stehen, während andere suchen<sup "
+"class=\"proreq-id\">CO#1211</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md)"
 msgstr ""
-"[Vehicles stand idle while others search<sup class=\"proreq-"
-"id\">CO#1211</sup>](1211.md)"
+"[Vehicles stand idle while others search<sup "
+"class=\"proreq-id\">CO#1211</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md)"
 
 #: ../../source/elements/1321.md
 msgid "Verweise"
@@ -127,13 +131,15 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1321.md:79
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
+msgid ""
+"[Fahrerin oder Fahrer<sup "
+"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrerin_oder_Fahrer_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:80
 msgid ""
-"[Push-Dienst der Mobilplattformen<sup class=\"proreq-"
-"id\">CX#1602</sup>](1602.md)"
+"[Push-Dienst der Mobilplattformen<sup "
+"class=\"proreq-id\">CX#1602</sup>](../../Architektur/External_Systems/Push_Dienst_der_Mobilplattformen_1602.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:81
@@ -142,8 +148,8 @@ msgstr ""
 
 #: ../../source/elements/1321.md:82
 msgid ""
-"[Fahrzeugvergabe mit der App<sup class=\"proreq-"
-"id\">UC#1202</sup>](1202.md)"
+"[Fahrzeugvergabe mit der App<sup "
+"class=\"proreq-id\">UC#1202</sup>](../../Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:83
@@ -152,8 +158,8 @@ msgstr ""
 
 #: ../../source/elements/1321.md:84
 msgid ""
-"[Disponentin oder Disponent<sup class=\"proreq-"
-"id\">PE#1302</sup>](1302.md)"
+"[Disponentin oder Disponent<sup "
+"class=\"proreq-id\">PE#1302</sup>](../Actors/Disponentin_oder_Disponent_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:92
@@ -219,7 +225,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1321.md:106
-msgid "[Reservierung über Nacht für Frühtouren](1062.md)"
+msgid ""
+"[Reservierung über Nacht für "
+"Frühtouren](../../Projektorganisation/Inhaltliche_Aenderungen/Reservierung_ueber_Nacht_fuer_Fruehtouren_1062.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:108

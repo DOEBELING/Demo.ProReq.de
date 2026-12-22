@@ -62,7 +62,9 @@ msgid "hat Bedarf"
 msgstr ""
 
 #: ../../source/elements/1123.md:42
-msgid "[Weniger Bußgelder zahlen<sup class=\"proreq-id\">CS#1133</sup>](1133.md)"
+msgid ""
+"[Weniger Bußgelder zahlen<sup "
+"class=\"proreq-id\">CS#1133</sup>](../Bedarfe/Weniger_Bussgelder_zahlen_1133.md)"
 msgstr ""
 
 #: ../../source/elements/1123.md:43
@@ -71,14 +73,14 @@ msgstr ""
 
 #: ../../source/elements/1123.md:44
 msgid ""
-"[Will keinen Ärger mit der Bußgeldstelle<sup class=\"proreq-"
-"id\">CS#1142</sup>](1142.md)"
+"[Will keinen Ärger mit der Bußgeldstelle<sup "
+"class=\"proreq-id\">CS#1142</sup>](../Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md)"
 msgstr ""
 
 #: ../../source/elements/1123.md:45
 msgid ""
-"[Will Kosten und Haftung senken<sup class=\"proreq-"
-"id\">CS#1143</sup>](1143.md)"
+"[Will Kosten und Haftung senken<sup "
+"class=\"proreq-id\">CS#1143</sup>](../Motive/Will_Kosten_und_Haftung_senken_1143.md)"
 msgstr ""
 
 #: ../../source/elements/1123.md:46
@@ -86,7 +88,9 @@ msgid "Herkunft von"
 msgstr ""
 
 #: ../../source/elements/1123.md:47
-msgid "[Die Fristenwahrer<sup class=\"proreq-id\">PE#1152</sup>](1152.md)"
+msgid ""
+"[Die Fristenwahrer<sup "
+"class=\"proreq-id\">PE#1152</sup>](../Zielgruppen/Die_Fristenwahrer_1152.md)"
 msgstr ""
 
 #: ../../source/elements/1123.md
@@ -98,6 +102,8 @@ msgid "Mitglieder"
 msgstr ""
 
 #: ../../source/elements/1123.md:55
-msgid "[Heiko Bleifuß<sup class=\"proreq-id\">PE#1105</sup>](1105.md)"
+msgid ""
+"[Heiko Bleifuß<sup "
+"class=\"proreq-id\">PE#1105</sup>](../../Ueberblick/Personen/Heiko_Bleifuss_1105.md)"
 msgstr ""
 

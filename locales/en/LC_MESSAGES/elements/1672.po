@@ -67,7 +67,7 @@ msgstr ""
 
 #: ../../source/elements/1672.md:39
 msgid ""
-"[Schlüssel und Rückgabe ohne Netz mit lokaler Warteschlange<sup class"
-"=\"proreq-id\">ARC9#1685</sup>](1685.md)"
+"[Schlüssel und Rückgabe ohne Netz mit lokaler Warteschlange<sup "
+"class=\"proreq-id\">ARC9#1685</sup>](../../Architecture_Decisions/Schluessel_und_Rueckgabe_ohne_Netz_mit_lokaler_Warteschlange_1685.md)"
 msgstr ""
 

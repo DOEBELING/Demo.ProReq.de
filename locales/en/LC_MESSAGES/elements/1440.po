@@ -81,8 +81,8 @@ msgstr ""
 
 #: ../../source/elements/1440.md:46
 msgid ""
-"[Unlesbares Foto führt zur Eingabe von Hand<sup class=\"proreq-"
-"id\">TC#1513</sup>](1513.md)"
+"[Unlesbares Foto führt zur Eingabe von Hand<sup "
+"class=\"proreq-id\">TC#1513</sup>](../../Qualitaetssicherung/Testfaelle/Unlesbares_Foto_fuehrt_zur_Eingabe_von_Hand_1513.md)"
 msgstr ""
 
 #: ../../source/elements/1440.md:47
@@ -90,7 +90,9 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1440.md:48
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid ""
+"[Belegdienst<sup "
+"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 
 #: ../../source/elements/1440.md:56
@@ -156,7 +158,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1440.md:70
-msgid "[Ist der Hinweis auf ein unlesbares Foto in 10 Sekunden machbar?](1313.md)"
+msgid ""
+"[Ist der Hinweis auf ein unlesbares Foto in 10 Sekunden "
+"machbar?](../../Projektorganisation/Offene_Punkte/Ist_der_Hinweis_auf_ein_unlesbares_Foto_in_10_Sekunden_1313.md)"
 msgstr ""
 
 #: ../../source/elements/1440.md:72

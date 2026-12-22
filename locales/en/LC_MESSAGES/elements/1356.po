@@ -89,7 +89,9 @@ msgid "enthält"
 msgstr ""
 
 #: ../../source/elements/1356.md:38
-msgid "[Keine Buchung zur Tatzeit<sup class=\"proreq-id\">TC#1517</sup>](1517.md)"
+msgid ""
+"[Keine Buchung zur Tatzeit<sup "
+"class=\"proreq-id\">TC#1517</sup>](../../Qualitaetssicherung/Testfaelle/Keine_Buchung_zur_Tatzeit_1517.md)"
 msgstr ""
 
 #: ../../source/elements/1356.md:39
@@ -98,8 +100,8 @@ msgstr ""
 
 #: ../../source/elements/1356.md:40
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-id\">SL#1578</sup"
-">](../project-management/slices/1578.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">SL#1578</sup>](../../../elements/project-management/slices/1578.md)"
 msgstr ""
 
 #: ../../source/elements/1356.md:52

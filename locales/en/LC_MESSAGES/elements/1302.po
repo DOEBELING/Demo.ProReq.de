@@ -47,13 +47,15 @@ msgid "Supporting Actor von"
 msgstr ""
 
 #: ../../source/elements/1302.md:26
-msgid "[Fahrzeug buchen<sup class=\"proreq-id\">UC#1320</sup>](1320.md)"
+msgid ""
+"[Fahrzeug buchen<sup "
+"class=\"proreq-id\">UC#1320</sup>](../Use_Cases/Fahrzeug_buchen_1320.md)"
 msgstr ""
 
 #: ../../source/elements/1302.md:27
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
-"id\">UC#1325</sup>](1325.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">UC#1325</sup>](../Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md)"
 msgstr ""
 
 #: ../../source/elements/1302.md:28
@@ -61,7 +63,9 @@ msgid "gespielt von"
 msgstr ""
 
 #: ../../source/elements/1302.md:29
-msgid "[Disposition<sup class=\"proreq-id\">PE#1121</sup>](1121.md)"
+msgid ""
+"[Disposition<sup "
+"class=\"proreq-id\">PE#1121</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Disposition_1121.md)"
 msgstr ""
 
 #: ../../source/elements/1302.md:30
@@ -69,12 +73,14 @@ msgid "Primary Actor von"
 msgstr ""
 
 #: ../../source/elements/1302.md:31
-msgid "[Fahrzeug reservieren<sup class=\"proreq-id\">UC#1321</sup>](1321.md)"
+msgid ""
+"[Fahrzeug reservieren<sup "
+"class=\"proreq-id\">UC#1321</sup>](../Use_Cases/Fahrzeug_reservieren_1321.md)"
 msgstr ""
 
 #: ../../source/elements/1302.md:32
 msgid ""
-"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
-"id\">UC#1322</sup>](1322.md)"
+"[Fuhrpark-Übersicht ansehen<sup "
+"class=\"proreq-id\">UC#1322</sup>](../Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md)"
 msgstr ""
 

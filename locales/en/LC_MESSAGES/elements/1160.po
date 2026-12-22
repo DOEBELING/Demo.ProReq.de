@@ -117,7 +117,9 @@ msgid "zielt auf"
 msgstr ""
 
 #: ../../source/elements/1160.md:54
-msgid "[Die Pünktlichstarter<sup class=\"proreq-id\">PE#1150</sup>](1150.md)"
+msgid ""
+"[Die Pünktlichstarter<sup "
+"class=\"proreq-id\">PE#1150</sup>](../Zielgruppen/Die_Puenktlichstarter_1150.md)"
 msgstr ""
 
 #: ../../source/elements/1160.md:55
@@ -126,8 +128,8 @@ msgstr ""
 
 #: ../../source/elements/1160.md:56
 msgid ""
-"[Freier Wagen auf einen Blick<sup class=\"proreq-"
-"id\">CS#1170</sup>](1170.md)"
+"[Freier Wagen auf einen Blick<sup "
+"class=\"proreq-id\">CS#1170</sup>](../Kernbotschaften/Freier_Wagen_auf_einen_Blick_1170.md)"
 msgstr ""
 
 #: ../../source/elements/1160.md:64
@@ -193,10 +195,12 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1160.md:78
-msgid "[Wie messen wir die Haltung der Fahrer, ohne sie zu überwachen?](1191.md)"
+msgid ""
+"[Wie messen wir die Haltung der Fahrer, ohne sie zu "
+"überwachen?](../../Projektorganisation/Offene_Punkte/Wie_messen_wir_die_Haltung_der_Fahrer_ohne_sie_zu_1191.md)"
 msgstr ""
 "[How do we measure the drivers' attitude without monitoring "
-"them?](1191.md)"
+"them?](../../Projektorganisation/Offene_Punkte/Wie_messen_wir_die_Haltung_der_Fahrer_ohne_sie_zu_1191.md)"
 
 #: ../../source/elements/1160.md:80
 msgid "<span class=\"tt-dm\"></span>"

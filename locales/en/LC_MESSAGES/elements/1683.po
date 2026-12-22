@@ -149,20 +149,20 @@ msgstr ""
 
 #: ../../source/elements/1683.md:26
 msgid ""
-"[Buchungsdaten nur für festgelegte Zwecke<sup class=\"proreq-"
-"id\">RQ#1611</sup>](1611.md)"
+"[Buchungsdaten nur für festgelegte Zwecke<sup "
+"class=\"proreq-id\">RQ#1611</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Buchungsdaten_nur_fuer_festgelegte_Zwecke_1611.md)"
 msgstr ""
 
 #: ../../source/elements/1683.md:27
 msgid ""
-"[Auswertung nur nach der Betriebsvereinbarung<sup class=\"proreq-"
-"id\">RQ#1612</sup>](1612.md)"
+"[Auswertung nur nach der Betriebsvereinbarung<sup "
+"class=\"proreq-id\">RQ#1612</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Auswertung_nur_nach_der_Betriebsvereinbarung_1612.md)"
 msgstr ""
 
 #: ../../source/elements/1683.md:28
 msgid ""
-"[Fremde Verstöße bleiben verborgen<sup class=\"proreq-"
-"id\">RQ#1644</sup>](1644.md)"
+"[Fremde Verstöße bleiben verborgen<sup "
+"class=\"proreq-id\">RQ#1644</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Fremde_Verstoesse_bleiben_verborgen_1644.md)"
 msgstr ""
 
 #: ../../source/elements/1683.md:29
@@ -171,8 +171,8 @@ msgstr ""
 
 #: ../../source/elements/1683.md:30
 msgid ""
-"[Die Auswertung kennt nur Pseudonyme<sup class=\"proreq-"
-"id\">RQ#1669</sup>](1669.md)"
+"[Die Auswertung kennt nur Pseudonyme<sup "
+"class=\"proreq-id\">RQ#1669</sup>](../Randbedingungen/Auswertung/Die_Auswertung_kennt_nur_Pseudonyme_1669.md)"
 msgstr ""
 
 #: ../../source/elements/1683.md:38
@@ -237,7 +237,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1683.md:52
-msgid "[Pseudonyme lassen sich in kleinen Gruppen erraten](1703.md)"
+msgid ""
+"[Pseudonyme lassen sich in kleinen Gruppen "
+"erraten](../../Projektorganisation/Risiken/Pseudonyme_lassen_sich_in_kleinen_Gruppen_erraten_1703.md)"
 msgstr ""
 
 #: ../../source/elements/1683.md:54

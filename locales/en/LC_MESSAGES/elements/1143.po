@@ -53,11 +53,15 @@ msgid "Motiv von"
 msgstr ""
 
 #: ../../source/elements/1143.md:30
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1122</sup>](../Direkte_Bedarfstraeger/Fuhrparkleitung_1122.md)"
 msgstr ""
 
 #: ../../source/elements/1143.md:31
-msgid "[Geschäftsführung<sup class=\"proreq-id\">PE#1123</sup>](1123.md)"
+msgid ""
+"[Geschäftsführung<sup "
+"class=\"proreq-id\">PE#1123</sup>](../Indirekte_Bedarfstraeger/Geschaeftsfuehrung_1123.md)"
 msgstr ""
 
 #: ../../source/elements/1143.md:32
@@ -65,7 +69,9 @@ msgid "Nebenmotiv von"
 msgstr ""
 
 #: ../../source/elements/1143.md:33
-msgid "[Die Fristenwahrer<sup class=\"proreq-id\">PE#1152</sup>](1152.md)"
+msgid ""
+"[Die Fristenwahrer<sup "
+"class=\"proreq-id\">PE#1152</sup>](../Zielgruppen/Die_Fristenwahrer_1152.md)"
 msgstr ""
 
 #: ../../source/elements/1143.md:34
@@ -74,17 +80,19 @@ msgstr ""
 
 #: ../../source/elements/1143.md:35
 msgid ""
-"[Bußgeld einer Privatfahrt für die Lohnbuchhaltung<sup class=\"proreq-"
-"id\">RQ#1459</sup>](1459.md)"
+"[Bußgeld einer Privatfahrt für die Lohnbuchhaltung<sup "
+"class=\"proreq-id\">RQ#1459</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Bussgeld_einer_Privatfahrt_fuer_die_Lohnbuchhaltung_1459.md)"
 msgstr ""
 
 #: ../../source/elements/1143.md:36
-msgid "[Vor dem Fristende warnen<sup class=\"proreq-id\">RQ#1460</sup>](1460.md)"
+msgid ""
+"[Vor dem Fristende warnen<sup "
+"class=\"proreq-id\">RQ#1460</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Vor_dem_Fristende_warnen_1460.md)"
 msgstr ""
 
 #: ../../source/elements/1143.md:37
 msgid ""
-"[Tempoverstöße eines Monats auswerten<sup class=\"proreq-"
-"id\">RQ#1462</sup>](1462.md)"
+"[Tempoverstöße eines Monats auswerten<sup "
+"class=\"proreq-id\">RQ#1462</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Tempoverstoesse_eines_Monats_auswerten_1462.md)"
 msgstr ""
 

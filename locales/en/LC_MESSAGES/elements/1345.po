@@ -101,18 +101,20 @@ msgstr ""
 
 #: ../../source/elements/1345.md:38
 msgid ""
-"[Wissen, wer welches Fahrzeug hat<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Wissen, wer welches Fahrzeug hat<sup "
+"class=\"proreq-id\">CS#1131</sup>](../../Kommunikationsstrategie/Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 msgstr ""
-"[Know who has which vehicle<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Know who has which vehicle<sup "
+"class=\"proreq-id\">CS#1131</sup>](../../Kommunikationsstrategie/Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 
 #: ../../source/elements/1345.md:39
 msgid "enthält"
 msgstr ""
 
 #: ../../source/elements/1345.md:40
-msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">TC#1509</sup>](1509.md)"
+msgid ""
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">TC#1509</sup>](../../Qualitaetssicherung/Testfaelle/Fahrzeug_zurueckgeben_1509.md)"
 msgstr ""
 
 #: ../../source/elements/1345.md:41
@@ -121,8 +123,8 @@ msgstr ""
 
 #: ../../source/elements/1345.md:42
 msgid ""
-"[Fahrzeug zurückgeben<sup class=\"proreq-id\">SL#1575</sup>](../project-"
-"management/slices/1575.md)"
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">SL#1575</sup>](../../../elements/project-management/slices/1575.md)"
 msgstr ""
 
 #: ../../source/elements/1345.md:54

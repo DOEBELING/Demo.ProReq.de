@@ -61,13 +61,13 @@ msgstr ""
 
 #: ../../source/elements/1403.md:24
 msgid ""
-"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu suchen](1140.md): "
-"Lena greift direkt zum richtigen Schlüssel und sucht nicht am ganzen "
-"Brett."
+"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
+"suchen](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md): "
+"Lena greift direkt zum richtigen Schlüssel und sucht nicht am ganzen Brett."
 msgstr ""
 "[CS#1140 Wants to start the route on time without looking for "
-"keys](1140.md): Lena goes straight to the right key and does not search "
-"the whole board."
+"keys](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md): "
+"Lena goes straight to the right key and does not search the whole board."
 
 #: ../../source/elements/1403.md:27
 msgid "Verknüpfungen"
@@ -83,11 +83,11 @@ msgstr ""
 
 #: ../../source/elements/1403.md:43
 msgid ""
-"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup class=\"proreq-"
-"id\">CS#1140</sup>](1140.md)"
+"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup "
+"class=\"proreq-id\">CS#1140</sup>](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 msgstr ""
-"[Wants to be on time for the route without looking for keys<sup class"
-"=\"proreq-id\">CS#1140</sup>](1140.md)"
+"[Wants to be on time for the route without looking for keys<sup "
+"class=\"proreq-id\">CS#1140</sup>](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 
 #: ../../source/elements/1403.md:44
 msgid "geprüft durch"
@@ -95,8 +95,8 @@ msgstr ""
 
 #: ../../source/elements/1403.md:45
 msgid ""
-"[Freies Fahrzeug sofort buchen<sup class=\"proreq-"
-"id\">TC#1500</sup>](1500.md)"
+"[Freies Fahrzeug sofort buchen<sup "
+"class=\"proreq-id\">TC#1500</sup>](../../Qualitaetssicherung/Testfaelle/Freies_Fahrzeug_sofort_buchen_1500.md)"
 msgstr ""
 
 #: ../../source/elements/1403.md:46
@@ -104,6 +104,10 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1403.md:47
-msgid "[Fuhrpark-App (mobil)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
-msgstr "[Fleet App (mobile)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
+msgid ""
+"[Fuhrpark-App (mobil)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+msgstr ""
+"[Fleet App (mobile)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 

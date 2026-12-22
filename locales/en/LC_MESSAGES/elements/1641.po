@@ -80,6 +80,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1641.md:46
-msgid "[Backend<sup class=\"proreq-id\">ARC5#1651</sup>](1651.md)"
+msgid ""
+"[Backend<sup "
+"class=\"proreq-id\">ARC5#1651</sup>](../../Architektur/Building_Blocks/Backend_1651.md)"
 msgstr ""
 

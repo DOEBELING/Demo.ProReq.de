@@ -51,7 +51,9 @@ msgid "Motiv von"
 msgstr ""
 
 #: ../../source/elements/1145.md:30
-msgid "[Buchhaltung<sup class=\"proreq-id\">PE#1125</sup>](1125.md)"
+msgid ""
+"[Buchhaltung<sup "
+"class=\"proreq-id\">PE#1125</sup>](../Direkte_Bedarfstraeger/Buchhaltung_1125.md)"
 msgstr ""
 
 #: ../../source/elements/1145.md:31
@@ -59,18 +61,20 @@ msgid "begründet"
 msgstr ""
 
 #: ../../source/elements/1145.md:32
-msgid "[Foto als Beleg speichern<sup class=\"proreq-id\">RQ#1439</sup>](1439.md)"
+msgid ""
+"[Foto als Beleg speichern<sup "
+"class=\"proreq-id\">RQ#1439</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Foto_als_Beleg_speichern_1439.md)"
 msgstr ""
 
 #: ../../source/elements/1145.md:33
 msgid ""
-"[Folgebrief dem Fall zuordnen<sup class=\"proreq-"
-"id\">RQ#1442</sup>](1442.md)"
+"[Folgebrief dem Fall zuordnen<sup "
+"class=\"proreq-id\">RQ#1442</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Folgebrief_dem_Fall_zuordnen_1442.md)"
 msgstr ""
 
 #: ../../source/elements/1145.md:34
 msgid ""
-"[Fall an die Buchhaltung geben<sup class=\"proreq-"
-"id\">RQ#1457</sup>](1457.md)"
+"[Fall an die Buchhaltung geben<sup "
+"class=\"proreq-id\">RQ#1457</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fall_an_die_Buchhaltung_geben_1457.md)"
 msgstr ""
 

@@ -74,20 +74,26 @@ msgid "Supporting Actor von"
 msgstr ""
 
 #: ../../source/elements/1602.md:26
-msgid "[Fahrzeug buchen<sup class=\"proreq-id\">UC#1320</sup>](1320.md)"
+msgid ""
+"[Fahrzeug buchen<sup "
+"class=\"proreq-id\">UC#1320</sup>](../../User_Journeys/Use_Cases/Fahrzeug_buchen_1320.md)"
 msgstr ""
 
 #: ../../source/elements/1602.md:27
-msgid "[Fahrzeug reservieren<sup class=\"proreq-id\">UC#1321</sup>](1321.md)"
+msgid ""
+"[Fahrzeug reservieren<sup "
+"class=\"proreq-id\">UC#1321</sup>](../../User_Journeys/Use_Cases/Fahrzeug_reservieren_1321.md)"
 msgstr ""
 
 #: ../../source/elements/1602.md:28
-msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">UC#1323</sup>](1323.md)"
+msgid ""
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">UC#1323</sup>](../../User_Journeys/Use_Cases/Fahrzeug_zurueckgeben_1323.md)"
 msgstr ""
 
 #: ../../source/elements/1602.md:29
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
-"id\">UC#1325</sup>](1325.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">UC#1325</sup>](../../User_Journeys/Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md)"
 msgstr ""
 

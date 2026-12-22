@@ -67,6 +67,8 @@ msgid "betrifft"
 msgstr ""
 
 #: ../../source/elements/1062.md:40
-msgid "[Fahrzeug reservieren<sup class=\"proreq-id\">UC#1321</sup>](1321.md)"
+msgid ""
+"[Fahrzeug reservieren<sup "
+"class=\"proreq-id\">UC#1321</sup>](../../User_Journeys/Use_Cases/Fahrzeug_reservieren_1321.md)"
 msgstr ""
 

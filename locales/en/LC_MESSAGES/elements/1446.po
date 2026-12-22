@@ -69,8 +69,8 @@ msgstr ""
 
 #: ../../source/elements/1446.md:41
 msgid ""
-"[Fahrer zur Tatzeit aus der Buchung<sup class=\"proreq-"
-"id\">TC#1516</sup>](1516.md)"
+"[Fahrer zur Tatzeit aus der Buchung<sup "
+"class=\"proreq-id\">TC#1516</sup>](../../Qualitaetssicherung/Testfaelle/Fahrer_zur_Tatzeit_aus_der_Buchung_1516.md)"
 msgstr ""
 
 #: ../../source/elements/1446.md:42
@@ -78,6 +78,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1446.md:43
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid ""
+"[Belegdienst<sup "
+"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 

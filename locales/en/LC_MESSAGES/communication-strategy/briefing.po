@@ -201,19 +201,19 @@ msgstr ""
 
 #: ../../source/communication-strategy/briefing.md:32
 msgid ""
-"[Markt- und Wettbewerbsrecherche](../context/communication-strategy"
-"/market-research.md)"
+"[Markt- und "
+"Wettbewerbsrecherche](../context/communication-strategy/market_research.md)"
 msgstr ""
-"[Market and competitor research](../context/communication-strategy"
-"/market-research.md)"
+"[Market and competitor "
+"research](../context/communication-strategy/market_research.md)"
 
 #: ../../source/communication-strategy/briefing.md:33
 msgid ""
-"[Situationsanalyse der Einführung](../context/communication-strategy"
-"/situation-analysis.md)"
+"[Situationsanalyse der "
+"Einführung](../context/communication-strategy/situation_analysis.md)"
 msgstr ""
-"[Situation analysis of the roll-out](../context/communication-strategy"
-"/situation-analysis.md)"
+"[Situation analysis of the "
+"roll-out](../context/communication-strategy/situation_analysis.md)"
 
 #: ../../source/communication-strategy/briefing.md:34
 msgid "[PE#1120 Kurierfahrerinnen und Kurierfahrer](../elements/1120.md)"

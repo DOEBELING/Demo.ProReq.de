@@ -66,8 +66,8 @@ msgstr ""
 
 #: ../../source/elements/1125.md:42
 msgid ""
-"[Bußgelder sauber verbuchen<sup class=\"proreq-"
-"id\">CS#1135</sup>](1135.md)"
+"[Bußgelder sauber verbuchen<sup "
+"class=\"proreq-id\">CS#1135</sup>](../Bedarfe/Bussgelder_sauber_verbuchen_1135.md)"
 msgstr ""
 
 #: ../../source/elements/1125.md:43
@@ -76,8 +76,8 @@ msgstr ""
 
 #: ../../source/elements/1125.md:44
 msgid ""
-"[Will Belege vollständig haben<sup class=\"proreq-"
-"id\">CS#1145</sup>](1145.md)"
+"[Will Belege vollständig haben<sup "
+"class=\"proreq-id\">CS#1145</sup>](../Motive/Will_Belege_vollstaendig_haben_1145.md)"
 msgstr ""
 
 #: ../../source/elements/1125.md
@@ -89,7 +89,9 @@ msgid "spielt"
 msgstr ""
 
 #: ../../source/elements/1125.md:52
-msgid "[Buchhaltung<sup class=\"proreq-id\">PE#1304</sup>](1304.md)"
+msgid ""
+"[Buchhaltung<sup "
+"class=\"proreq-id\">PE#1304</sup>](../../User_Journeys/Actors/Buchhaltung_1304.md)"
 msgstr ""
 
 #: ../../source/elements/1125.md:53
@@ -97,6 +99,8 @@ msgid "Mitglieder"
 msgstr ""
 
 #: ../../source/elements/1125.md:54
-msgid "[Sandra Okafor<sup class=\"proreq-id\">PE#1113</sup>](1113.md)"
+msgid ""
+"[Sandra Okafor<sup "
+"class=\"proreq-id\">PE#1113</sup>](../../Ueberblick/Personen/Sandra_Okafor_1113.md)"
 msgstr ""
 

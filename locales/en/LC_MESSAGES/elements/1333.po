@@ -88,8 +88,8 @@ msgstr ""
 
 #: ../../source/elements/1333.md:38
 msgid ""
-"[Fehlenden Schlüssel melden<sup class=\"proreq-"
-"id\">TC#1504</sup>](1504.md)"
+"[Fehlenden Schlüssel melden<sup "
+"class=\"proreq-id\">TC#1504</sup>](../../Qualitaetssicherung/Testfaelle/Fehlenden_Schluessel_melden_1504.md)"
 msgstr ""
 
 #: ../../source/elements/1333.md:39
@@ -98,8 +98,8 @@ msgstr ""
 
 #: ../../source/elements/1333.md:40
 msgid ""
-"[Fehlenden Schlüssel melden<sup class=\"proreq-id\">SL#1572</sup"
-">](../project-management/slices/1572.md)"
+"[Fehlenden Schlüssel melden<sup "
+"class=\"proreq-id\">SL#1572</sup>](../../../elements/project-management/slices/1572.md)"
 msgstr ""
 
 #: ../../source/elements/1333.md:52

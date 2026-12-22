@@ -53,12 +53,14 @@ msgstr ""
 
 #: ../../source/elements/1144.md:30
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup class=\"proreq-"
-"id\">PE#1120</sup>](1120.md)"
+"[Kurierfahrerinnen und Kurierfahrer<sup "
+"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:31
-msgid "[Betriebsrat<sup class=\"proreq-id\">PE#1124</sup>](1124.md)"
+msgid ""
+"[Betriebsrat<sup "
+"class=\"proreq-id\">PE#1124</sup>](../Indirekte_Bedarfstraeger/Betriebsrat_1124.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:32
@@ -66,7 +68,9 @@ msgid "Kernmotiv von"
 msgstr ""
 
 #: ../../source/elements/1144.md:33
-msgid "[Die Pranger-Gegner<sup class=\"proreq-id\">PE#1151</sup>](1151.md)"
+msgid ""
+"[Die Pranger-Gegner<sup "
+"class=\"proreq-id\">PE#1151</sup>](../Zielgruppen/Die_Pranger_Gegner_1151.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:34
@@ -75,57 +79,61 @@ msgstr ""
 
 #: ../../source/elements/1144.md:35
 msgid ""
-"[Namen nur für Disposition und Fuhrparkleitung<sup class=\"proreq-"
-"id\">RQ#1422</sup>](1422.md)"
+"[Namen nur für Disposition und Fuhrparkleitung<sup "
+"class=\"proreq-id\">RQ#1422</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Namen_nur_fuer_Disposition_und_Fuhrparkleitung_1422.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:36
 msgid ""
-"[Über einen zugeordneten Fall informieren<sup class=\"proreq-"
-"id\">RQ#1447</sup>](1447.md)"
+"[Über einen zugeordneten Fall informieren<sup "
+"class=\"proreq-id\">RQ#1447</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueber_einen_zugeordneten_Fall_informieren_1447.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:37
 msgid ""
-"[Fahrt bestätigen oder bestreiten<sup class=\"proreq-"
-"id\">RQ#1448</sup>](1448.md)"
+"[Fahrt bestätigen oder bestreiten<sup "
+"class=\"proreq-id\">RQ#1448</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrt_bestaetigen_oder_bestreiten_1448.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:38
 msgid ""
-"[Begründung beim Bestreiten<sup class=\"proreq-"
-"id\">RQ#1451</sup>](1451.md)"
+"[Begründung beim Bestreiten<sup "
+"class=\"proreq-id\">RQ#1451</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Begruendung_beim_Bestreiten_1451.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:39
 msgid ""
-"[Rangliste nur für die Fuhrparkleitung<sup class=\"proreq-"
-"id\">RQ#1463</sup>](1463.md)"
+"[Rangliste nur für die Fuhrparkleitung<sup "
+"class=\"proreq-id\">RQ#1463</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rangliste_nur_fuer_die_Fuhrparkleitung_1463.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:40
-msgid "[Anonymer Teamwert<sup class=\"proreq-id\">RQ#1465</sup>](1465.md)"
+msgid ""
+"[Anonymer Teamwert<sup "
+"class=\"proreq-id\">RQ#1465</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Anonymer_Teamwert_1465.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:41
 msgid ""
-"[Nur die eigenen Verstöße sehen<sup class=\"proreq-"
-"id\">RQ#1467</sup>](1467.md)"
+"[Nur die eigenen Verstöße sehen<sup "
+"class=\"proreq-id\">RQ#1467</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nur_die_eigenen_Verstoesse_sehen_1467.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:42
 msgid ""
-"[Teilnahme am Schutzengel nur nach Zustimmung<sup class=\"proreq-"
-"id\">RQ#1469</sup>](1469.md)"
+"[Teilnahme am Schutzengel nur nach Zustimmung<sup "
+"class=\"proreq-id\">RQ#1469</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Teilnahme_am_Schutzengel_nur_nach_Zustimmung_1469.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:43
-msgid "[Schutzengel allen zeigen<sup class=\"proreq-id\">RQ#1472</sup>](1472.md)"
+msgid ""
+"[Schutzengel allen zeigen<sup "
+"class=\"proreq-id\">RQ#1472</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Schutzengel_allen_zeigen_1472.md)"
 msgstr ""
 
 #: ../../source/elements/1144.md:44
 msgid ""
-"[Hinweis auf erkannten Verstoß nach der Fahrt<sup class=\"proreq-"
-"id\">RQ#1481</sup>](1481.md)"
+"[Hinweis auf erkannten Verstoß nach der Fahrt<sup "
+"class=\"proreq-id\">RQ#1481</sup>](../../../elements/1000-1999/1481.md)"
 msgstr ""
 

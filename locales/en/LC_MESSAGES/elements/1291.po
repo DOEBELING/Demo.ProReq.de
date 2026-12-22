@@ -82,13 +82,13 @@ msgstr ""
 
 #: ../../source/elements/1291.md:40
 msgid ""
-"[Nur mit kontrolliertem Führerschein buchen<sup class=\"proreq-"
-"id\">RQ#1231</sup>](1231.md)"
+"[Nur mit kontrolliertem Führerschein buchen<sup "
+"class=\"proreq-id\">RQ#1231</sup>](../../Geschaeftsprozesse/Geschaeftsregeln/Nur_mit_kontrolliertem_Fuehrerschein_buchen_1231.md)"
 msgstr ""
 
 #: ../../source/elements/1291.md:41
 msgid ""
-"[Führerscheinkontrolle alle 6 Monate<sup class=\"proreq-"
-"id\">RQ#1232</sup>](1232.md)"
+"[Führerscheinkontrolle alle 6 Monate<sup "
+"class=\"proreq-id\">RQ#1232</sup>](../../Geschaeftsprozesse/Geschaeftsregeln/Fuehrerscheinkontrolle_alle_6_Monate_1232.md)"
 msgstr ""
 

@@ -81,8 +81,8 @@ msgstr ""
 
 #: ../../source/elements/1336.md:38
 msgid ""
-"[Ersatz derselben Klasse vorschlagen<sup class=\"proreq-"
-"id\">TC#1506</sup>](1506.md)"
+"[Ersatz derselben Klasse vorschlagen<sup "
+"class=\"proreq-id\">TC#1506</sup>](../../Qualitaetssicherung/Testfaelle/Ersatz_derselben_Klasse_vorschlagen_1506.md)"
 msgstr ""
 
 #: ../../source/elements/1336.md:39
@@ -91,8 +91,8 @@ msgstr ""
 
 #: ../../source/elements/1336.md:40
 msgid ""
-"[Fahrzeug reservieren<sup class=\"proreq-id\">SL#1573</sup>](../project-"
-"management/slices/1573.md)"
+"[Fahrzeug reservieren<sup "
+"class=\"proreq-id\">SL#1573</sup>](../../../elements/project-management/slices/1573.md)"
 msgstr ""
 
 #: ../../source/elements/1336.md:52

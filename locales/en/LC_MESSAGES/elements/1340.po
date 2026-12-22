@@ -111,11 +111,11 @@ msgstr ""
 
 #: ../../source/elements/1340.md:38
 msgid ""
-"[Wissen, wer welches Fahrzeug hat<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Wissen, wer welches Fahrzeug hat<sup "
+"class=\"proreq-id\">CS#1131</sup>](../../Kommunikationsstrategie/Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 msgstr ""
-"[Know who has which vehicle<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Know who has which vehicle<sup "
+"class=\"proreq-id\">CS#1131</sup>](../../Kommunikationsstrategie/Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 
 #: ../../source/elements/1340.md:39
 msgid "enthält"
@@ -123,8 +123,8 @@ msgstr ""
 
 #: ../../source/elements/1340.md:40
 msgid ""
-"[Fuhrpark-Übersicht mit Namen nur für berechtigte Rollen<sup class"
-"=\"proreq-id\">TC#1507</sup>](1507.md)"
+"[Fuhrpark-Übersicht mit Namen nur für berechtigte Rollen<sup "
+"class=\"proreq-id\">TC#1507</sup>](../../Qualitaetssicherung/Testfaelle/Fuhrpark_Uebersicht_mit_Namen_nur_fuer_berechtigte_Rollen_1507.md)"
 msgstr ""
 
 #: ../../source/elements/1340.md:41
@@ -133,8 +133,8 @@ msgstr ""
 
 #: ../../source/elements/1340.md:42
 msgid ""
-"[Fuhrpark-Übersicht<sup class=\"proreq-id\">SL#1574</sup>](../project-"
-"management/slices/1574.md)"
+"[Fuhrpark-Übersicht<sup "
+"class=\"proreq-id\">SL#1574</sup>](../../../elements/project-management/slices/1574.md)"
 msgstr ""
 
 #: ../../source/elements/1340.md:54

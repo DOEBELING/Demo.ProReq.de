@@ -80,12 +80,14 @@ msgid "betrifft"
 msgstr ""
 
 #: ../../source/elements/1705.md:40
-msgid "[Firmenkonto<sup class=\"proreq-id\">CX#1601</sup>](1601.md)"
+msgid ""
+"[Firmenkonto<sup "
+"class=\"proreq-id\">CX#1601</sup>](../../Architektur/External_Systems/Firmenkonto_1601.md)"
 msgstr ""
 
 #: ../../source/elements/1705.md:41
 msgid ""
-"[Anmeldung über OpenID Connect mit dem Firmenkonto<sup class=\"proreq-"
-"id\">ARC9#1684</sup>](1684.md)"
+"[Anmeldung über OpenID Connect mit dem Firmenkonto<sup "
+"class=\"proreq-id\">ARC9#1684</sup>](../../Architektur/Architecture_Decisions/Anmeldung_ueber_OpenID_Connect_mit_dem_Firmenkonto_1684.md)"
 msgstr ""
 

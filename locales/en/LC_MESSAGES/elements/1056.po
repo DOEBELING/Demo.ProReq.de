@@ -92,6 +92,10 @@ msgid "betrifft"
 msgstr ""
 
 #: ../../source/elements/1056.md:38
-msgid "[Fuhrpark-App (mobil)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
-msgstr "[Fleet App (mobile)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
+msgid ""
+"[Fuhrpark-App (mobil)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+msgstr ""
+"[Fleet App (mobile)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 

@@ -108,7 +108,7 @@ msgstr ""
 
 #: ../../source/elements/1704.md:40
 msgid ""
-"[Fotos von Strafzetteln drei Jahre nach Verfahrensende löschen<sup class"
-"=\"proreq-id\">RQ#1616</sup>](1616.md)"
+"[Fotos von Strafzetteln drei Jahre nach Verfahrensende löschen<sup "
+"class=\"proreq-id\">RQ#1616</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Fotos_von_Strafzetteln_drei_Jahre_nach_Verfahrensende_1616.md)"
 msgstr ""
 

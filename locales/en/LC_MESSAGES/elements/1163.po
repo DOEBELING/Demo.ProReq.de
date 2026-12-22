@@ -115,7 +115,9 @@ msgid "zielt auf"
 msgstr ""
 
 #: ../../source/elements/1163.md:54
-msgid "[Die Fristenwahrer<sup class=\"proreq-id\">PE#1152</sup>](1152.md)"
+msgid ""
+"[Die Fristenwahrer<sup "
+"class=\"proreq-id\">PE#1152</sup>](../Zielgruppen/Die_Fristenwahrer_1152.md)"
 msgstr ""
 
 #: ../../source/elements/1163.md:55
@@ -124,7 +126,7 @@ msgstr ""
 
 #: ../../source/elements/1163.md:56
 msgid ""
-"[Jeder Brief findet seinen Fahrer<sup class=\"proreq-"
-"id\">CS#1172</sup>](1172.md)"
+"[Jeder Brief findet seinen Fahrer<sup "
+"class=\"proreq-id\">CS#1172</sup>](../Kernbotschaften/Jeder_Brief_findet_seinen_Fahrer_1172.md)"
 msgstr ""
 

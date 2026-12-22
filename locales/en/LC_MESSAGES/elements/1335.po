@@ -103,8 +103,8 @@ msgstr ""
 
 #: ../../source/elements/1335.md:38
 msgid ""
-"[Fahrzeug für eine Fahrerin reservieren<sup class=\"proreq-"
-"id\">TC#1505</sup>](1505.md)"
+"[Fahrzeug für eine Fahrerin reservieren<sup "
+"class=\"proreq-id\">TC#1505</sup>](../../Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_eine_Fahrerin_reservieren_1505.md)"
 msgstr ""
 
 #: ../../source/elements/1335.md:39
@@ -113,8 +113,8 @@ msgstr ""
 
 #: ../../source/elements/1335.md:40
 msgid ""
-"[Fahrzeug reservieren<sup class=\"proreq-id\">SL#1573</sup>](../project-"
-"management/slices/1573.md)"
+"[Fahrzeug reservieren<sup "
+"class=\"proreq-id\">SL#1573</sup>](../../../elements/project-management/slices/1573.md)"
 msgstr ""
 
 #: ../../source/elements/1335.md:52

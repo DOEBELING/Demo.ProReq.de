@@ -126,7 +126,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1155.md:42
-msgid "[market research: build instead of buy (EV#1024, CS#1155 +6)](1961.md)"
+msgid ""
+"[market research: build instead of buy (EV#1024, CS#1155 "
+"+6)](../../Projektorganisation/Inhaltliche_Aenderungen/market_research_build_instead_of_buy_EV_1024_CS_1155_6_1961.md)"
 msgstr ""
 
 #: ../../source/elements/1155.md:44
@@ -170,7 +172,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1155.md:51
-msgid "[approved (GO#1001, GO#1004 +248)](1984.md)"
+msgid ""
+"[approved (GO#1001, GO#1004 "
+"+248)](../../Projektorganisation/Inhaltliche_Aenderungen/approved_GO_1001_GO_1004_248_1984.md)"
 msgstr ""
 
 #: ../../source/elements/1155.md:53

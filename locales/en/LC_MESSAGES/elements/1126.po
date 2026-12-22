@@ -50,11 +50,11 @@ msgstr ""
 
 #: ../../source/elements/1126.md:30
 msgid ""
-"[Will die App betreiben, ohne nachts geweckt zu werden<sup class"
-"=\"proreq-id\">CS#1146</sup>](1146.md)"
+"[Will die App betreiben, ohne nachts geweckt zu werden<sup "
+"class=\"proreq-id\">CS#1146</sup>](../Motive/Will_die_App_betreiben_ohne_nachts_geweckt_zu_werden_1146.md)"
 msgstr ""
-"[Wants to run the app without being woken up at night<sup class=\"proreq-"
-"id\">CS#1146</sup>](1146.md)"
+"[Wants to run the app without being woken up at night<sup "
+"class=\"proreq-id\">CS#1146</sup>](../Motive/Will_die_App_betreiben_ohne_nachts_geweckt_zu_werden_1146.md)"
 
 #: ../../source/elements/1126.md
 msgid "Verweise"
@@ -65,6 +65,8 @@ msgid "Mitglieder"
 msgstr ""
 
 #: ../../source/elements/1126.md:38
-msgid "[Felix Rademacher<sup class=\"proreq-id\">PE#1111</sup>](1111.md)"
+msgid ""
+"[Felix Rademacher<sup "
+"class=\"proreq-id\">PE#1111</sup>](../../Ueberblick/Personen/Felix_Rademacher_1111.md)"
 msgstr ""
 

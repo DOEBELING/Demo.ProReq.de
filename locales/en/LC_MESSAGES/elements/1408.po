@@ -69,8 +69,8 @@ msgstr ""
 
 #: ../../source/elements/1408.md:41
 msgid ""
-"[Reservierung innerhalb von 30 Minuten übernehmen<sup class=\"proreq-"
-"id\">TC#1502</sup>](1502.md)"
+"[Reservierung innerhalb von 30 Minuten übernehmen<sup "
+"class=\"proreq-id\">TC#1502</sup>](../../Qualitaetssicherung/Testfaelle/Reservierung_innerhalb_von_30_Minuten_uebernehmen_1502.md)"
 msgstr ""
 
 #: ../../source/elements/1408.md:42
@@ -78,6 +78,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1408.md:43
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

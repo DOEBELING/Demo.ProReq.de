@@ -115,10 +115,14 @@ msgid "betrifft"
 msgstr ""
 
 #: ../../source/elements/1880.md:40
-msgid "[Name der Fuhrpark-App<sup class=\"proreq-id\">RQ#1799</sup>](1799.md)"
+msgid ""
+"[Name der Fuhrpark-App<sup "
+"class=\"proreq-id\">RQ#1799</sup>](../../Corporate_Identity/Grundelemente/Name_der_Fuhrpark_App_1799.md)"
 msgstr ""
 
 #: ../../source/elements/1880.md:41
-msgid "[Schreibweise des Namens<sup class=\"proreq-id\">RQ#1798</sup>](1798.md)"
+msgid ""
+"[Schreibweise des Namens<sup "
+"class=\"proreq-id\">RQ#1798</sup>](../../Corporate_Identity/Grundelemente/Schreibweise_des_Namens_1798.md)"
 msgstr ""
 

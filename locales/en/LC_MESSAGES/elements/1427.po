@@ -66,7 +66,9 @@ msgid "geprüft durch"
 msgstr ""
 
 #: ../../source/elements/1427.md:41
-msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">TC#1509</sup>](1509.md)"
+msgid ""
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">TC#1509</sup>](../../Qualitaetssicherung/Testfaelle/Fahrzeug_zurueckgeben_1509.md)"
 msgstr ""
 
 #: ../../source/elements/1427.md:42
@@ -74,6 +76,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1427.md:43
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

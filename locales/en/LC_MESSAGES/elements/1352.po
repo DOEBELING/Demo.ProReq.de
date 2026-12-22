@@ -83,8 +83,8 @@ msgstr ""
 
 #: ../../source/elements/1352.md:38
 msgid ""
-"[Folgebrief dem Fall zuordnen<sup class=\"proreq-"
-"id\">TC#1514</sup>](1514.md)"
+"[Folgebrief dem Fall zuordnen<sup "
+"class=\"proreq-id\">TC#1514</sup>](../../Qualitaetssicherung/Testfaelle/Folgebrief_dem_Fall_zuordnen_1514.md)"
 msgstr ""
 
 #: ../../source/elements/1352.md:39
@@ -93,8 +93,8 @@ msgstr ""
 
 #: ../../source/elements/1352.md:40
 msgid ""
-"[Unlesbare Fotos und Folgebriefe<sup class=\"proreq-id\">SL#1577</sup"
-">](../project-management/slices/1577.md)"
+"[Unlesbare Fotos und Folgebriefe<sup "
+"class=\"proreq-id\">SL#1577</sup>](../../../elements/project-management/slices/1577.md)"
 msgstr ""
 
 #: ../../source/elements/1352.md:52

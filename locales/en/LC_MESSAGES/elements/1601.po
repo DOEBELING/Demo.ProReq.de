@@ -74,8 +74,8 @@ msgstr ""
 
 #: ../../source/elements/1601.md:26
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
-"id\">UC#1329</sup>](1329.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">UC#1329</sup>](../../User_Journeys/Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1601.md:34
@@ -140,7 +140,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1601.md:48
-msgid "[Ohne Verzeichnisdienst meldet sich am Morgen niemand an](1705.md)"
+msgid ""
+"[Ohne Verzeichnisdienst meldet sich am Morgen niemand "
+"an](../../Projektorganisation/Risiken/Ohne_Verzeichnisdienst_meldet_sich_am_Morgen_niemand_an_1705.md)"
 msgstr ""
 
 #: ../../source/elements/1601.md:50

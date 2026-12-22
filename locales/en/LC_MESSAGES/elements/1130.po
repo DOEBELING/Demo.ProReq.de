@@ -64,12 +64,14 @@ msgstr ""
 
 #: ../../source/elements/1130.md:42
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup class=\"proreq-"
-"id\">PE#1120</sup>](1120.md)"
+"[Kurierfahrerinnen und Kurierfahrer<sup "
+"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1130.md:43
-msgid "[Disposition<sup class=\"proreq-id\">PE#1121</sup>](1121.md)"
+msgid ""
+"[Disposition<sup "
+"class=\"proreq-id\">PE#1121</sup>](../Direkte_Bedarfstraeger/Disposition_1121.md)"
 msgstr ""
 
 #: ../../source/elements/1130.md:44
@@ -77,26 +79,32 @@ msgid "erfüllt durch"
 msgstr ""
 
 #: ../../source/elements/1130.md:45
-msgid "[Fahrzeug buchen<sup class=\"proreq-id\">UC#1320</sup>](1320.md)"
+msgid ""
+"[Fahrzeug buchen<sup "
+"class=\"proreq-id\">UC#1320</sup>](../../User_Journeys/Use_Cases/Fahrzeug_buchen_1320.md)"
 msgstr ""
 
 #: ../../source/elements/1130.md:46
-msgid "[Fahrzeug reservieren<sup class=\"proreq-id\">UC#1321</sup>](1321.md)"
+msgid ""
+"[Fahrzeug reservieren<sup "
+"class=\"proreq-id\">UC#1321</sup>](../../User_Journeys/Use_Cases/Fahrzeug_reservieren_1321.md)"
 msgstr ""
 
 #: ../../source/elements/1130.md:47
-msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">UC#1323</sup>](1323.md)"
+msgid ""
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">UC#1323</sup>](../../User_Journeys/Use_Cases/Fahrzeug_zurueckgeben_1323.md)"
 msgstr ""
 
 #: ../../source/elements/1130.md:48
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
-"id\">UC#1329</sup>](1329.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">UC#1329</sup>](../../User_Journeys/Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1130.md:49
 msgid ""
-"[Ein freies Fahrzeug sofort buchen<sup class=\"proreq-"
-"id\">FL#1330</sup>](1330.md)"
+"[Ein freies Fahrzeug sofort buchen<sup "
+"class=\"proreq-id\">FL#1330</sup>](../../User_Journeys/Use_Cases/Ein_freies_Fahrzeug_sofort_buchen_1330.md)"
 msgstr ""
 

@@ -67,8 +67,8 @@ msgstr ""
 
 #: ../../source/elements/1444.md:41
 msgid ""
-"[Strafzettel von der Fahrerin<sup class=\"proreq-"
-"id\">TC#1515</sup>](1515.md)"
+"[Strafzettel von der Fahrerin<sup "
+"class=\"proreq-id\">TC#1515</sup>](../../Qualitaetssicherung/Testfaelle/Strafzettel_von_der_Fahrerin_1515.md)"
 msgstr ""
 
 #: ../../source/elements/1444.md:42
@@ -76,6 +76,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1444.md:43
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid ""
+"[Belegdienst<sup "
+"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 

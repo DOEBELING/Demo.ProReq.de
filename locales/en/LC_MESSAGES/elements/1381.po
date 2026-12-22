@@ -75,8 +75,8 @@ msgstr ""
 
 #: ../../source/elements/1381.md:38
 msgid ""
-"[Gesperrtes Konto wird abgewiesen<sup class=\"proreq-"
-"id\">TC#1527</sup>](1527.md)"
+"[Gesperrtes Konto wird abgewiesen<sup "
+"class=\"proreq-id\">TC#1527</sup>](../../Qualitaetssicherung/Testfaelle/Gesperrtes_Konto_wird_abgewiesen_1527.md)"
 msgstr ""
 
 #: ../../source/elements/1381.md:39
@@ -85,8 +85,8 @@ msgstr ""
 
 #: ../../source/elements/1381.md:40
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-id\">SL#1580</sup"
-">](../project-management/slices/1580.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">SL#1580</sup>](../../../elements/project-management/slices/1580.md)"
 msgstr ""
 
 #: ../../source/elements/1381.md:52

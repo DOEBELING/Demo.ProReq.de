@@ -89,8 +89,8 @@ msgstr ""
 
 #: ../../source/elements/1341.md:38
 msgid ""
-"[Überfälliges Fahrzeug verlängern<sup class=\"proreq-"
-"id\">TC#1508</sup>](1508.md)"
+"[Überfälliges Fahrzeug verlängern<sup "
+"class=\"proreq-id\">TC#1508</sup>](../../Qualitaetssicherung/Testfaelle/Ueberfaelliges_Fahrzeug_verlaengern_1508.md)"
 msgstr ""
 
 #: ../../source/elements/1341.md:39
@@ -99,8 +99,8 @@ msgstr ""
 
 #: ../../source/elements/1341.md:40
 msgid ""
-"[Fuhrpark-Übersicht<sup class=\"proreq-id\">SL#1574</sup>](../project-"
-"management/slices/1574.md)"
+"[Fuhrpark-Übersicht<sup "
+"class=\"proreq-id\">SL#1574</sup>](../../../elements/project-management/slices/1574.md)"
 msgstr ""
 
 #: ../../source/elements/1341.md:52

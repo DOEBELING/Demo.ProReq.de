@@ -119,7 +119,7 @@ msgstr ""
 #: ../../source/elements/1668.md:47
 msgid ""
 "[Der Mock der Texterkennung verhält sich anders als der echte "
-"Dienst](1706.md)"
+"Dienst](../../../Projektorganisation/Risiken/Der_Mock_der_Texterkennung_verhaelt_sich_anders_als_der_1706.md)"
 msgstr ""
 
 #: ../../source/elements/1668.md:49

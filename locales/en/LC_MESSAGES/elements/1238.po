@@ -61,7 +61,9 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1238.md:27
-msgid "[UC#1202 Fahrzeugvergabe mit der App](1202.md): 2"
+msgid ""
+"[UC#1202 Fahrzeugvergabe mit der "
+"App](../Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md): 2"
 msgstr ""
 
 #: ../../source/elements/1238.md:30
@@ -77,6 +79,8 @@ msgid "regelt"
 msgstr ""
 
 #: ../../source/elements/1238.md:46
-msgid "[Buchung<sup class=\"proreq-id\">CX#1251</sup>](1251.md)"
+msgid ""
+"[Buchung<sup "
+"class=\"proreq-id\">CX#1251</sup>](../Geschaeftsobjekte_und_Informationen/Buchung_1251.md)"
 msgstr ""
 

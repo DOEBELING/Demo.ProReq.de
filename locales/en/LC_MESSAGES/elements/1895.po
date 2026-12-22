@@ -49,7 +49,8 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1895.md:25
-msgid "[Projektteam](1896.md)"
+msgid ""
+"[Projektteam](../../Kommunikationsstrategie/Indirekte_Bedarfstraeger/Projektteam_1896.md)"
 msgstr ""
 
 #: ../../source/elements/1895.md:27
@@ -94,7 +95,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1895.md:46
-msgid "[Anforderungen, die man prüfen kann](1897.md)"
+msgid ""
+"[Anforderungen, die man prüfen "
+"kann](../../Kommunikationsstrategie/Bedarfe/Anforderungen_die_man_pruefen_kann_1897.md)"
 msgstr ""
 
 #: ../../source/elements/1895.md:48
@@ -110,7 +113,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1895.md:67
-msgid "[Will nach dem Go-live ruhig schlafen](1898.md)"
+msgid ""
+"[Will nach dem Go-live ruhig "
+"schlafen](../../Kommunikationsstrategie/Motive/Will_nach_dem_Go_live_ruhig_schlafen_1898.md)"
 msgstr ""
 
 #: ../../source/elements/1895.md:69
@@ -126,7 +131,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1895.md:92
-msgid "[Das Team, das die Qualität trägt](1900.md)"
+msgid ""
+"[Das Team, das die Qualität "
+"trägt](../../Kommunikationsstrategie/Zielgruppen/Das_Team_das_die_Qualitaet_traegt_1900.md)"
 msgstr ""
 
 #: ../../source/elements/1895.md:94
@@ -144,7 +151,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1895.md:113
-msgid "[Ein Testfall vor dem Review spart die Nacht danach](1902.md)"
+msgid ""
+"[Ein Testfall vor dem Review spart die Nacht "
+"danach](../../Kommunikationsstrategie/Kernbotschaften/Ein_Testfall_vor_dem_Review_spart_die_Nacht_danach_1902.md)"
 msgstr ""
 
 #: ../../source/elements/1895.md:115
@@ -162,7 +171,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1895.md:135
-msgid "[Testlücken in der Retrospektive](1903.md)"
+msgid ""
+"[Testlücken in der "
+"Retrospektive](../../Kommunikationsstrategie/Kommunikationsmassnahmen/Testluecken_in_der_Retrospektive_1903.md)"
 msgstr ""
 
 #: ../../source/elements/1895.md:137
@@ -189,7 +200,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1895.md:160
-msgid "[Eine neue Version in den Einsatz bringen](1904.md)"
+msgid ""
+"[Eine neue Version in den Einsatz "
+"bringen](../../User_Journeys/User_Journeys/Eine_neue_Version_in_den_Einsatz_bringen_1904.md)"
 msgstr ""
 
 #: ../../source/elements/1895.md:162
@@ -222,7 +235,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1895.md:185
-msgid "[Version bauen und ausliefern](1905.md)"
+msgid ""
+"[Version bauen und "
+"ausliefern](../../User_Journeys/Use_Cases/Version_bauen_und_ausliefern_1905.md)"
 msgstr ""
 
 #: ../../source/elements/1895.md:187
@@ -239,7 +254,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1895.md:206
-msgid "[Störung der Stufe „kritisch“ beheben](1906.md)"
+msgid ""
+"[Störung der Stufe „kritisch“ "
+"beheben](../../User_Journeys/Use_Cases/Stoerung_der_Stufe_kritisch_beheben_1906.md)"
 msgstr ""
 
 #: ../../source/elements/1895.md:208
@@ -262,7 +279,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1895.md:247
-msgid "[Fill the gaps of people, needs and communication](2017.md)"
+msgid ""
+"[Fill the gaps of people, needs and "
+"communication](../../../elements/1000-1999/2017.md)"
 msgstr ""
 
 #: ../../source/elements/1895.md:249

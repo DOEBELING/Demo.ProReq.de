@@ -4,15 +4,16 @@ The demo shall show ProReq exactly as a new project gets it from the template, n
 lead, 11 Dec 2026: "in der Demo darf es NUR Seiten geben, die dem Template von ProReq entsprechen. Ich will
 dort NUR den Default erleben"). This script fails the build when the project has anything else:
 
-- no root chapter page (`context/README.md`, `context/index.md`): it would add own areas and chapters;
-- a context page directly in `context/` fills a place of the standard navigation and is named after its key,
-  e.g. `scope.md` or `business-rules.md`; the keys come from the installed ProReq, so the rule follows it;
-- `context/architecture/` holds only arc42 pages `NN-name.md` (chapters 01 to 12), no chapter page;
-- `context/communication-strategy/` holds only pages of the situation analysis, no chapter page;
-- `context/corporate-identity/<element>/` holds only the files of a primary element of the Corporate Identity
-  pages (logo, colour, typeface, icons); folder and elements come from the installed ProReq (D319);
+- the pages lie in the folder of the primary language (`de/<area>/<chapter>/`, ProReq D988); ProReq itself says
+  which place a path means, so the rule follows its folder names;
+- no root chapter page (`de/index.md`) and no page of a whole area: it would add own areas and chapters;
+- a page fills a fixed chapter of the standard navigation (`<area>/<chapter>/index.md`); no own area or chapter;
+- the architecture holds only arc42 pages with `arc42_chapter: 1` to `12` in the header, no chapter page;
+- the communication strategy holds only pages of the situation analysis, no chapter page;
+- `context/` holds only `corporate-identity/<element>/` with the files of a primary element of the Corporate
+  Identity pages (logo, colour, typeface, icons); folder and elements come from the installed ProReq (D319);
 - besides the pages only images (SVG, PNG, JPEG, GIF, WebP) that a page shows, e.g. the logo;
-- no other folder in `context/`, no `contents`, `part` or `group` in a front matter;
+- no `contents`, `part` or `group` in a front matter; no folder `elements/`;
 - no own schema (`schemas.json`): the default schema of ProReq applies;
 - `book/` holds only `conf.py` with the project name and the default extensions.
 
@@ -22,18 +23,19 @@ Usage: python .github/scripts/default_only.py [project root]
 from __future__ import annotations
 
 import ast
-import re
 import sys
 from pathlib import Path
 
 import yaml
 
+from proreq.schema import load_project_settings
+from proreq.schema.folders import fold_all
+from proreq.schema.layout import element_number
 from proreq.schema.standard_navigation import AREAS
 from proreq.sphinx.identity_pages import ELEMENTS, FILES_FOLDER
 
 EXTENSIONS = ["myst_parser", "sphinx_needs", "proreq.sphinx"]
 IMAGES = (".svg", ".png", ".jpg", ".jpeg", ".gif", ".webp")
-ARC42 = re.compile(r"^(0[1-9]|1[0-2])-[a-z0-9-]+\.md$")
 
 
 def places() -> set[str]:
@@ -48,42 +50,56 @@ def front_matter(path: Path) -> dict:
     return yaml.safe_load(text.split("---\n", 2)[1]) or {}
 
 
+def page_problem(key: str, area: str | None, header: dict, keys: set[str]) -> str | None:
+    """What is wrong with the place `key` (e.g. `scope.md`, `architecture/x.md`) that ProReq reads from the path."""
+    part, _, page = key.rpartition("/")
+    stem = page.removesuffix(".md")
+    if (area or "").startswith("own:"):
+        return "no own area"
+    if not part:
+        return None if stem in keys else "a page fills a fixed chapter of the standard navigation, nothing else"
+    if stem in ("README", "index") or part not in ("architecture", "communication-strategy"):
+        return "no own chapter and no chapter page"
+    if part == "architecture" and header.get("arc42_chapter") not in range(1, 13):
+        return "the architecture holds only arc42 pages (`arc42_chapter: 1` to `12` in the header)"
+    return None
+
+
 def problems(root: Path) -> list[str]:
     found: list[str] = []
-    context = root / "context"
+    language = load_project_settings(root).languages.primary
+    base = root / language
     keys = places()
-    for path in sorted(context.rglob("*")):
-        relative = path.relative_to(root).as_posix()
-        parent = path.parent.relative_to(context).as_posix()
-        if path.is_dir():
-            brand = parent == FILES_FOLDER and path.name in ELEMENTS
-            if not brand and (path.parent != context or path.name not in ("architecture", "communication-strategy", FILES_FOLDER)):
-                found.append(
-                    f"{relative}/: no own folder; only architecture/, communication-strategy/ and"
-                    f" {FILES_FOLDER}/<{'|'.join(ELEMENTS)}>/"
-                )
+    if (root / "elements").exists():
+        found.append("elements/: the elements lie in the folder of their chapter")
+    if not base.is_dir():
+        found.append(f"{language}/: the folder of the primary language is missing")
+    pages: list[str] = []
+    for path in sorted(base.rglob("*")):
+        relative = path.relative_to(root)
+        if path.is_dir() or path.name in ("README.md", ".gitattributes"):  # both written by ProReq (D991)
             continue
-        if parent.split("/")[0] == FILES_FOLDER:
-            if parent.count("/") != 1:
-                found.append(f"{relative}: {FILES_FOLDER}/ holds files only in the folder of an element")
-            continue
-        if path.suffix.lower() in IMAGES:
-            continue
-        if path.suffix != ".md":
-            found.append(f"{relative}: only Markdown pages and the images they show")
-        elif parent == "." and path.stem in ("README", "index"):
-            found.append(f"{relative}: no root chapter page; the standard navigation is the top level")
-        elif parent == "." and path.stem not in keys:
-            found.append(f"{relative}: a page in context/ fills a place; name it after one of: {', '.join(sorted(keys))}")
-        elif parent == "architecture" and not ARC42.match(path.name):
-            found.append(f"{relative}: architecture/ holds only arc42 pages named NN-name.md (01 to 12)")
-        elif parent == "communication-strategy" and path.stem in ("README", "index"):
-            found.append(f"{relative}: no chapter page in communication-strategy/")
+        if element_number(relative) is not None or element_number(f"{relative.parent}.md") is not None:
+            continue  # an element, or a file in the folder of an element
         if path.suffix == ".md":
-            header = front_matter(path)
-            for key in ("contents", "part", "group"):
-                if key in header:
-                    found.append(f"{relative}: `{key}` makes an own chapter or area")
+            pages.append(path.relative_to(base).as_posix())
+        elif path.suffix.lower() not in IMAGES:
+            found.append(f"{relative.as_posix()}: only Markdown pages and the images they show")
+    for page, (key, area) in fold_all(pages).items():
+        header = front_matter(base / page)
+        if problem := page_problem(key, area, header, keys):
+            found.append(f"{language}/{page}: {problem}")
+        for name in ("contents", "part", "group"):
+            if name in header:
+                found.append(f"{language}/{page}: `{name}` makes an own chapter or area")
+    context = root / "context"
+    for path in sorted(context.rglob("*")):
+        parts = path.relative_to(context).parts
+        brand = parts[0] == FILES_FOLDER and (len(parts) == 1 or parts[1] in ELEMENTS)
+        if not brand or path.is_dir() != (len(parts) < 3):
+            found.append(
+                f"{path.relative_to(root).as_posix()}: context/ holds only {FILES_FOLDER}/<{'|'.join(ELEMENTS)}>/ with files"
+            )
     if (root / "schemas.json").exists():
         found.append("schemas.json: no own schema; the default schema of ProReq applies")
     book = root / "book"

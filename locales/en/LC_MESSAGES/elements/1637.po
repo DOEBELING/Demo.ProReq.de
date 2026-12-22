@@ -77,7 +77,9 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1637.md:46
-msgid "[Anmeldung<sup class=\"proreq-id\">ARC5#1655</sup>](1655.md)"
+msgid ""
+"[Anmeldung<sup "
+"class=\"proreq-id\">ARC5#1655</sup>](../../Architektur/Building_Blocks/Anmeldung_1655.md)"
 msgstr ""
 
 #: ../../source/elements/1637.md:47
@@ -86,7 +88,7 @@ msgstr ""
 
 #: ../../source/elements/1637.md:48
 msgid ""
-"[Anmeldung über OpenID Connect mit dem Firmenkonto<sup class=\"proreq-"
-"id\">ARC9#1684</sup>](1684.md)"
+"[Anmeldung über OpenID Connect mit dem Firmenkonto<sup "
+"class=\"proreq-id\">ARC9#1684</sup>](../../Architektur/Architecture_Decisions/Anmeldung_ueber_OpenID_Connect_mit_dem_Firmenkonto_1684.md)"
 msgstr ""
 

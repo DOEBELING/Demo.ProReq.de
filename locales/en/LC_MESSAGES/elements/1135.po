@@ -61,7 +61,9 @@ msgid "Bedarf von"
 msgstr ""
 
 #: ../../source/elements/1135.md:42
-msgid "[Buchhaltung<sup class=\"proreq-id\">PE#1125</sup>](1125.md)"
+msgid ""
+"[Buchhaltung<sup "
+"class=\"proreq-id\">PE#1125</sup>](../Direkte_Bedarfstraeger/Buchhaltung_1125.md)"
 msgstr ""
 
 #: ../../source/elements/1135.md:43
@@ -69,28 +71,32 @@ msgid "erfüllt durch"
 msgstr ""
 
 #: ../../source/elements/1135.md:44
-msgid "[Bußgeld verbuchen<sup class=\"proreq-id\">UC#1318</sup>](1318.md)"
+msgid ""
+"[Bußgeld verbuchen<sup "
+"class=\"proreq-id\">UC#1318</sup>](../../User_Journeys/Use_Cases/Bussgeld_verbuchen_1318.md)"
 msgstr ""
 
 #: ../../source/elements/1135.md:45
-msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
+msgid ""
+"[Strafzettel hochladen<sup "
+"class=\"proreq-id\">UC#1324</sup>](../../User_Journeys/Use_Cases/Strafzettel_hochladen_1324.md)"
 msgstr ""
 
 #: ../../source/elements/1135.md:46
 msgid ""
-"[Fahrer der Bußgeldstelle benennen<sup class=\"proreq-"
-"id\">UC#1326</sup>](1326.md)"
+"[Fahrer der Bußgeldstelle benennen<sup "
+"class=\"proreq-id\">UC#1326</sup>](../../User_Journeys/Use_Cases/Fahrer_der_Bussgeldstelle_benennen_1326.md)"
 msgstr ""
 
 #: ../../source/elements/1135.md:47
 msgid ""
-"[Fahrer fristgerecht benennen<sup class=\"proreq-"
-"id\">FL#1360</sup>](1360.md)"
+"[Fahrer fristgerecht benennen<sup "
+"class=\"proreq-id\">FL#1360</sup>](../../User_Journeys/Use_Cases/Fahrer_fristgerecht_benennen_1360.md)"
 msgstr ""
 
 #: ../../source/elements/1135.md:48
 msgid ""
-"[Verstoß auf einer Privatfahrt<sup class=\"proreq-"
-"id\">FL#1361</sup>](1361.md)"
+"[Verstoß auf einer Privatfahrt<sup "
+"class=\"proreq-id\">FL#1361</sup>](../../User_Journeys/Use_Cases/Verstoss_auf_einer_Privatfahrt_1361.md)"
 msgstr ""
 

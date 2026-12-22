@@ -51,7 +51,7 @@ msgstr ""
 #: ../../source/elements/1328.md:22
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Eigene Tempoverstöße "
-"ansehen](1370.md)</span> `FL#1370`"
+"ansehen](Eigene_Tempoverstoesse_ansehen_1370.md)</span> `FL#1370`"
 msgstr ""
 
 #: ../../source/elements/1328.md:26
@@ -65,7 +65,7 @@ msgstr ""
 #: ../../source/elements/1328.md:34
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Am Schutzengel des Monats "
-"teilnehmen](1371.md)</span> `FL#1371`"
+"teilnehmen](Am_Schutzengel_des_Monats_teilnehmen_1371.md)</span> `FL#1371`"
 msgstr ""
 
 #: ../../source/elements/1328.md:40
@@ -82,8 +82,8 @@ msgstr ""
 
 #: ../../source/elements/1328.md:56
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
-"id\">UC#1329</sup>](1329.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1328.md:57
@@ -92,14 +92,14 @@ msgstr ""
 
 #: ../../source/elements/1328.md:58
 msgid ""
-"[Fair und nachvollziehbar behandelt werden<sup class=\"proreq-"
-"id\">CS#1134</sup>](1134.md)"
+"[Fair und nachvollziehbar behandelt werden<sup "
+"class=\"proreq-id\">CS#1134</sup>](../../Kommunikationsstrategie/Bedarfe/Fair_und_nachvollziehbar_behandelt_werden_1134.md)"
 msgstr ""
 
 #: ../../source/elements/1328.md:59
 msgid ""
-"[Tempoverstöße sind ein Kostentreiber<sup class=\"proreq-"
-"id\">CO#1212</sup>](1212.md)"
+"[Tempoverstöße sind ein Kostentreiber<sup "
+"class=\"proreq-id\">CO#1212</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Tempoverstoesse_sind_ein_Kostentreiber_1212.md)"
 msgstr ""
 
 #: ../../source/elements/1328.md
@@ -111,6 +111,8 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1328.md:67
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
+msgid ""
+"[Fahrerin oder Fahrer<sup "
+"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrerin_oder_Fahrer_1301.md)"
 msgstr ""
 

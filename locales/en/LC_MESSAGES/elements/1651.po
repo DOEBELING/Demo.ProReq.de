@@ -73,26 +73,26 @@ msgstr ""
 
 #: ../../source/elements/1651.md:26
 msgid ""
-"[Daten im EU-Rechenzentrum in Nürnberg<sup class=\"proreq-"
-"id\">RQ#1610</sup>](1610.md)"
+"[Daten im EU-Rechenzentrum in Nürnberg<sup "
+"class=\"proreq-id\">RQ#1610</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Daten_im_EU_Rechenzentrum_in_Nuernberg_1610.md)"
 msgstr ""
 
 #: ../../source/elements/1651.md:27
 msgid ""
-"[Verfügbarkeit von 5 bis 22 Uhr<sup class=\"proreq-"
-"id\">RQ#1632</sup>](1632.md)"
+"[Verfügbarkeit von 5 bis 22 Uhr<sup "
+"class=\"proreq-id\">RQ#1632</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Verfuegbarkeit_von_5_bis_22_Uhr_1632.md)"
 msgstr ""
 
 #: ../../source/elements/1651.md:28
 msgid ""
-"[Backend nach Ausfall in vier Stunden zurück<sup class=\"proreq-"
-"id\">RQ#1640</sup>](1640.md)"
+"[Backend nach Ausfall in vier Stunden zurück<sup "
+"class=\"proreq-id\">RQ#1640</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Backend_nach_Ausfall_in_vier_Stunden_zurueck_1640.md)"
 msgstr ""
 
 #: ../../source/elements/1651.md:29
 msgid ""
-"[Höchstens eine Stunde Datenverlust<sup class=\"proreq-"
-"id\">RQ#1641</sup>](1641.md)"
+"[Höchstens eine Stunde Datenverlust<sup "
+"class=\"proreq-id\">RQ#1641</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Hoechstens_eine_Stunde_Datenverlust_1641.md)"
 msgstr ""
 
 #: ../../source/elements/1651.md:30
@@ -100,18 +100,22 @@ msgid "enthält"
 msgstr ""
 
 #: ../../source/elements/1651.md:31
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](Buchungsdienst_1652.md)"
 msgstr ""
 
 #: ../../source/elements/1651.md:32
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](Belegdienst_1653.md)"
 msgstr ""
 
 #: ../../source/elements/1651.md:33
-msgid "[Auswertungsdienst<sup class=\"proreq-id\">ARC5#1654</sup>](1654.md)"
+msgid ""
+"[Auswertungsdienst<sup "
+"class=\"proreq-id\">ARC5#1654</sup>](Auswertungsdienst_1654.md)"
 msgstr ""
 
 #: ../../source/elements/1651.md:34
-msgid "[Anmeldung<sup class=\"proreq-id\">ARC5#1655</sup>](1655.md)"
+msgid "[Anmeldung<sup class=\"proreq-id\">ARC5#1655</sup>](Anmeldung_1655.md)"
 msgstr ""
 

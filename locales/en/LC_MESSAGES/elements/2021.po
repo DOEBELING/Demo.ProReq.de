@@ -39,8 +39,8 @@ msgstr ""
 
 #: ../../source/elements/2021.md:18
 msgid ""
-"[CS#1141 Will den Überblick, ohne herumzutelefonieren](1141.md): Gökhan "
-"tauscht das Fahrzeug, bevor die nächste Fahrerin vor einem leeren "
-"Stellplatz steht."
+"[CS#1141 Will den Überblick, ohne "
+"herumzutelefonieren](../../../elements/2000-2999/1141.md): Gökhan tauscht "
+"das Fahrzeug, bevor die nächste Fahrerin vor einem leeren Stellplatz steht."
 msgstr ""
 

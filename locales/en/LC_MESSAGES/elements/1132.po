@@ -64,7 +64,9 @@ msgid "Bedarf von"
 msgstr ""
 
 #: ../../source/elements/1132.md:42
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1122</sup>](../Direkte_Bedarfstraeger/Fuhrparkleitung_1122.md)"
 msgstr ""
 
 #: ../../source/elements/1132.md:43
@@ -72,46 +74,50 @@ msgid "erfüllt durch"
 msgstr ""
 
 #: ../../source/elements/1132.md:44
-msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
+msgid ""
+"[Strafzettel hochladen<sup "
+"class=\"proreq-id\">UC#1324</sup>](../../User_Journeys/Use_Cases/Strafzettel_hochladen_1324.md)"
 msgstr ""
 
 #: ../../source/elements/1132.md:45
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
-"id\">UC#1325</sup>](1325.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">UC#1325</sup>](../../User_Journeys/Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md)"
 msgstr ""
 
 #: ../../source/elements/1132.md:46
 msgid ""
-"[Fahrer der Bußgeldstelle benennen<sup class=\"proreq-"
-"id\">UC#1326</sup>](1326.md)"
+"[Fahrer der Bußgeldstelle benennen<sup "
+"class=\"proreq-id\">UC#1326</sup>](../../User_Journeys/Use_Cases/Fahrer_der_Bussgeldstelle_benennen_1326.md)"
 msgstr ""
 
 #: ../../source/elements/1132.md:47
 msgid ""
-"[Anhörungsbogen fotografieren und erfassen<sup class=\"proreq-"
-"id\">FL#1350</sup>](1350.md)"
+"[Anhörungsbogen fotografieren und erfassen<sup "
+"class=\"proreq-id\">FL#1350</sup>](../../User_Journeys/Use_Cases/Anhoerungsbogen_fotografieren_und_erfassen_1350.md)"
 msgstr ""
 
 #: ../../source/elements/1132.md:48
 msgid ""
-"[Fahrer aus der Buchung ermitteln<sup class=\"proreq-"
-"id\">FL#1355</sup>](1355.md)"
+"[Fahrer aus der Buchung ermitteln<sup "
+"class=\"proreq-id\">FL#1355</sup>](../../User_Journeys/Use_Cases/Fahrer_aus_der_Buchung_ermitteln_1355.md)"
 msgstr ""
 
 #: ../../source/elements/1132.md:49
 msgid ""
-"[Fahrer fristgerecht benennen<sup class=\"proreq-"
-"id\">FL#1360</sup>](1360.md)"
+"[Fahrer fristgerecht benennen<sup "
+"class=\"proreq-id\">FL#1360</sup>](../../User_Journeys/Use_Cases/Fahrer_fristgerecht_benennen_1360.md)"
 msgstr ""
 
 #: ../../source/elements/1132.md:50
-msgid "[Frist läuft bald ab<sup class=\"proreq-id\">FL#1362</sup>](1362.md)"
+msgid ""
+"[Frist läuft bald ab<sup "
+"class=\"proreq-id\">FL#1362</sup>](../../User_Journeys/Use_Cases/Frist_laeuft_bald_ab_1362.md)"
 msgstr ""
 
 #: ../../source/elements/1132.md:51
 msgid ""
-"[Buchung zur Tatzeit finden<sup class=\"proreq-"
-"id\">RQ#1445</sup>](1445.md)"
+"[Buchung zur Tatzeit finden<sup "
+"class=\"proreq-id\">RQ#1445</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchung_zur_Tatzeit_finden_1445.md)"
 msgstr ""
 

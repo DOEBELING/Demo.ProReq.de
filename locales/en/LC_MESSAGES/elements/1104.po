@@ -91,7 +91,8 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:43
-msgid "[Projektteam](1896.md)"
+msgid ""
+"[Projektteam](../../Kommunikationsstrategie/Indirekte_Bedarfstraeger/Projektteam_1896.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:45
@@ -138,7 +139,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:64
-msgid "[Anforderungen, die man prüfen kann](1897.md)"
+msgid ""
+"[Anforderungen, die man prüfen "
+"kann](../../Kommunikationsstrategie/Bedarfe/Anforderungen_die_man_pruefen_kann_1897.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:66
@@ -154,7 +157,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:85
-msgid "[Will nach dem Go-live ruhig schlafen](1898.md)"
+msgid ""
+"[Will nach dem Go-live ruhig "
+"schlafen](../../Kommunikationsstrategie/Motive/Will_nach_dem_Go_live_ruhig_schlafen_1898.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:87
@@ -170,7 +175,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:110
-msgid "[Das Team, das die Qualität trägt](1900.md)"
+msgid ""
+"[Das Team, das die Qualität "
+"trägt](../../Kommunikationsstrategie/Zielgruppen/Das_Team_das_die_Qualitaet_traegt_1900.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:112
@@ -188,7 +195,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:131
-msgid "[Ein Testfall vor dem Review spart die Nacht danach](1902.md)"
+msgid ""
+"[Ein Testfall vor dem Review spart die Nacht "
+"danach](../../Kommunikationsstrategie/Kernbotschaften/Ein_Testfall_vor_dem_Review_spart_die_Nacht_danach_1902.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:133
@@ -206,7 +215,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:153
-msgid "[Testlücken in der Retrospektive](1903.md)"
+msgid ""
+"[Testlücken in der "
+"Retrospektive](../../Kommunikationsstrategie/Kommunikationsmassnahmen/Testluecken_in_der_Retrospektive_1903.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:155
@@ -233,7 +244,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:178
-msgid "[Eine neue Version in den Einsatz bringen](1904.md)"
+msgid ""
+"[Eine neue Version in den Einsatz "
+"bringen](../../User_Journeys/User_Journeys/Eine_neue_Version_in_den_Einsatz_bringen_1904.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:180
@@ -268,7 +281,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:203
-msgid "[Version bauen und ausliefern](1905.md)"
+msgid ""
+"[Version bauen und "
+"ausliefern](../../User_Journeys/Use_Cases/Version_bauen_und_ausliefern_1905.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:205
@@ -285,7 +300,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:224
-msgid "[Störung der Stufe „kritisch“ beheben](1906.md)"
+msgid ""
+"[Störung der Stufe „kritisch“ "
+"beheben](../../User_Journeys/Use_Cases/Stoerung_der_Stufe_kritisch_beheben_1906.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:226
@@ -308,7 +325,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:257
-msgid "[people and person groups of the project (PE#1101, PE#1102 +19)](1956.md)"
+msgid ""
+"[people and person groups of the project (PE#1101, PE#1102 "
+"+19)](../../Projektorganisation/Inhaltliche_Aenderungen/people_and_person_groups_of_the_project_PE_1101_PE_1102_19_1956.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:259
@@ -346,7 +365,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:266
-msgid "[approved (EV#1020, EV#1021 +88)](1981.md)"
+msgid ""
+"[approved (EV#1020, EV#1021 "
+"+88)](../../Projektorganisation/Inhaltliche_Aenderungen/approved_EV_1020_EV_1021_88_1981.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:268
@@ -367,7 +388,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:275
-msgid "[Follow the migrations of ProReq v0.1.261212.5-46-ge1235b2](2015.md)"
+msgid ""
+"[Follow the migrations of ProReq "
+"v0.1.261212.5-46-ge1235b2](../../../elements/1000-1999/2015.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:277
@@ -388,7 +411,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1104.md:284
-msgid "[Fill the gaps of people, needs and communication](2017.md)"
+msgid ""
+"[Fill the gaps of people, needs and "
+"communication](../../../elements/1000-1999/2017.md)"
 msgstr ""
 
 #: ../../source/elements/1104.md:286

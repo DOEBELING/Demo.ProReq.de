@@ -58,11 +58,13 @@ msgstr ""
 
 #: ../../source/elements/1414.md:24
 msgid ""
-"[CS#1141 Will den Überblick, ohne herumzutelefonieren](1141.md): Gökhan "
-"erfährt vom fehlenden Schlüssel, ohne dass Lena ihn anrufen muss."
+"[CS#1141 Will den Überblick, ohne "
+"herumzutelefonieren](../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md): "
+"Gökhan erfährt vom fehlenden Schlüssel, ohne dass Lena ihn anrufen muss."
 msgstr ""
-"[CS#1141 Wants the overview without phoning around](1141.md): Gökhan "
-"learns about the missing key without Lena having to call him."
+"[CS#1141 Wants the overview without phoning "
+"around](../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md): "
+"Gökhan learns about the missing key without Lena having to call him."
 
 #: ../../source/elements/1414.md:27
 msgid "Verknüpfungen"
@@ -78,11 +80,11 @@ msgstr ""
 
 #: ../../source/elements/1414.md:43
 msgid ""
-"[Will den Überblick, ohne herumzutelefonieren<sup class=\"proreq-"
-"id\">CS#1141</sup>](1141.md)"
+"[Will den Überblick, ohne herumzutelefonieren<sup "
+"class=\"proreq-id\">CS#1141</sup>](../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
 msgstr ""
-"[Wants the overview without phoning around<sup class=\"proreq-"
-"id\">CS#1141</sup>](1141.md)"
+"[Wants the overview without phoning around<sup "
+"class=\"proreq-id\">CS#1141</sup>](../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
 
 #: ../../source/elements/1414.md:44
 msgid "geprüft durch"
@@ -90,8 +92,8 @@ msgstr ""
 
 #: ../../source/elements/1414.md:45
 msgid ""
-"[Fehlenden Schlüssel melden<sup class=\"proreq-"
-"id\">TC#1504</sup>](1504.md)"
+"[Fehlenden Schlüssel melden<sup "
+"class=\"proreq-id\">TC#1504</sup>](../../Qualitaetssicherung/Testfaelle/Fehlenden_Schluessel_melden_1504.md)"
 msgstr ""
 
 #: ../../source/elements/1414.md:46
@@ -99,6 +101,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1414.md:47
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

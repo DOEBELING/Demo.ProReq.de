@@ -88,8 +88,8 @@ msgstr ""
 
 #: ../../source/elements/1171.md:45
 msgid ""
-"[Die Pranger-Gegner sehen die App nicht mehr als Überwachung<sup class"
-"=\"proreq-id\">GO#1161</sup>](1161.md)"
+"[Die Pranger-Gegner sehen die App nicht mehr als Überwachung<sup "
+"class=\"proreq-id\">GO#1161</sup>](../Kommunikationsziele/Die_Pranger_Gegner_sehen_die_App_nicht_mehr_als_Ueberwachung_1161.md)"
 msgstr ""
 
 #: ../../source/elements/1171.md:46
@@ -98,17 +98,19 @@ msgstr ""
 
 #: ../../source/elements/1171.md:47
 msgid ""
-"[Fragestunde mit Betriebsrat und Datenschutz<sup class=\"proreq-"
-"id\">CS#1182</sup>](1182.md)"
+"[Fragestunde mit Betriebsrat und Datenschutz<sup "
+"class=\"proreq-id\">CS#1182</sup>](../Kommunikationsmassnahmen/Fragestunde_mit_Betriebsrat_und_Datenschutz_1182.md)"
 msgstr ""
 
 #: ../../source/elements/1171.md:48
 msgid ""
-"[Merkblatt „Wer sieht was?“<sup class=\"proreq-"
-"id\">CS#1183</sup>](1183.md)"
+"[Merkblatt „Wer sieht was?“<sup "
+"class=\"proreq-id\">CS#1183</sup>](../Kommunikationsmassnahmen/Merkblatt_Wer_sieht_was_1183.md)"
 msgstr ""
 
 #: ../../source/elements/1171.md:49
-msgid "[Schutzengel des Monats<sup class=\"proreq-id\">CS#1184</sup>](1184.md)"
+msgid ""
+"[Schutzengel des Monats<sup "
+"class=\"proreq-id\">CS#1184</sup>](../Kommunikationsmassnahmen/Schutzengel_des_Monats_1184.md)"
 msgstr ""
 

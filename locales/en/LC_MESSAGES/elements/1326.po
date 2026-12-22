@@ -55,7 +55,10 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1326.md:23
-msgid "[UC#1204 Bußgeldbearbeitung mit der App](1204.md): 6"
+msgid ""
+"[UC#1204 Bußgeldbearbeitung mit der "
+"App](../../Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md): "
+"6"
 msgstr ""
 
 #: ../../source/elements/1326.md:28
@@ -65,7 +68,7 @@ msgstr ""
 #: ../../source/elements/1326.md:34
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Fahrer fristgerecht "
-"benennen](1360.md)</span> `FL#1360`"
+"benennen](Fahrer_fristgerecht_benennen_1360.md)</span> `FL#1360`"
 msgstr ""
 
 #: ../../source/elements/1326.md:38
@@ -79,13 +82,13 @@ msgstr ""
 #: ../../source/elements/1326.md:46
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Verstoß auf einer "
-"Privatfahrt](1361.md)</span> `FL#1361`"
+"Privatfahrt](Verstoss_auf_einer_Privatfahrt_1361.md)</span> `FL#1361`"
 msgstr ""
 
 #: ../../source/elements/1326.md:54
 msgid ""
-"<span class=\"proreq-flow-tile-t\">[Frist läuft bald ab](1362.md)</span> "
-"`FL#1362`"
+"<span class=\"proreq-flow-tile-t\">[Frist läuft bald "
+"ab](Frist_laeuft_bald_ab_1362.md)</span> `FL#1362`"
 msgstr ""
 
 #: ../../source/elements/1326.md:60
@@ -102,8 +105,8 @@ msgstr ""
 
 #: ../../source/elements/1326.md:76
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
-"id\">UC#1329</sup>](1329.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:77
@@ -112,20 +115,20 @@ msgstr ""
 
 #: ../../source/elements/1326.md:78
 msgid ""
-"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup class"
-"=\"proreq-id\">CS#1132</sup>](1132.md)"
+"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup "
+"class=\"proreq-id\">CS#1132</sup>](../../Kommunikationsstrategie/Bedarfe/Strafzettel_fristgerecht_dem_richtigen_Fahrer_zuordnen_1132.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:79
 msgid ""
-"[Bußgelder sauber verbuchen<sup class=\"proreq-"
-"id\">CS#1135</sup>](1135.md)"
+"[Bußgelder sauber verbuchen<sup "
+"class=\"proreq-id\">CS#1135</sup>](../../Kommunikationsstrategie/Bedarfe/Bussgelder_sauber_verbuchen_1135.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:80
 msgid ""
-"[Strafzettel erreichen den Fahrer zu spät<sup class=\"proreq-"
-"id\">CO#1210</sup>](1210.md)"
+"[Strafzettel erreichen den Fahrer zu spät<sup "
+"class=\"proreq-id\">CO#1210</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Strafzettel_erreichen_den_Fahrer_zu_spaet_1210.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md
@@ -137,11 +140,15 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1326.md:88
-msgid "[Buchhaltung<sup class=\"proreq-id\">PE#1304</sup>](1304.md)"
+msgid ""
+"[Buchhaltung<sup "
+"class=\"proreq-id\">PE#1304</sup>](../Actors/Buchhaltung_1304.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:89
-msgid "[Lohnbuchhaltung<sup class=\"proreq-id\">CX#1603</sup>](1603.md)"
+msgid ""
+"[Lohnbuchhaltung<sup "
+"class=\"proreq-id\">CX#1603</sup>](../../Architektur/External_Systems/Lohnbuchhaltung_1603.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:90
@@ -150,8 +157,8 @@ msgstr ""
 
 #: ../../source/elements/1326.md:91
 msgid ""
-"[Bußgeldbearbeitung mit der App<sup class=\"proreq-"
-"id\">UC#1204</sup>](1204.md)"
+"[Bußgeldbearbeitung mit der App<sup "
+"class=\"proreq-id\">UC#1204</sup>](../../Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:92
@@ -159,6 +166,8 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1326.md:93
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1303</sup>](../Actors/Fuhrparkleitung_1303.md)"
 msgstr ""
 

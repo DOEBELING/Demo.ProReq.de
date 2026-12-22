@@ -103,14 +103,14 @@ msgstr ""
 
 #: ../../source/elements/1355.md:38
 msgid ""
-"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup class"
-"=\"proreq-id\">CS#1132</sup>](1132.md)"
+"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup "
+"class=\"proreq-id\">CS#1132</sup>](../../Kommunikationsstrategie/Bedarfe/Strafzettel_fristgerecht_dem_richtigen_Fahrer_zuordnen_1132.md)"
 msgstr ""
 
 #: ../../source/elements/1355.md:39
 msgid ""
-"[Fair und nachvollziehbar behandelt werden<sup class=\"proreq-"
-"id\">CS#1134</sup>](1134.md)"
+"[Fair und nachvollziehbar behandelt werden<sup "
+"class=\"proreq-id\">CS#1134</sup>](../../Kommunikationsstrategie/Bedarfe/Fair_und_nachvollziehbar_behandelt_werden_1134.md)"
 msgstr ""
 
 #: ../../source/elements/1355.md:40
@@ -119,8 +119,8 @@ msgstr ""
 
 #: ../../source/elements/1355.md:41
 msgid ""
-"[Fahrer zur Tatzeit aus der Buchung<sup class=\"proreq-"
-"id\">TC#1516</sup>](1516.md)"
+"[Fahrer zur Tatzeit aus der Buchung<sup "
+"class=\"proreq-id\">TC#1516</sup>](../../Qualitaetssicherung/Testfaelle/Fahrer_zur_Tatzeit_aus_der_Buchung_1516.md)"
 msgstr ""
 
 #: ../../source/elements/1355.md:42
@@ -129,8 +129,8 @@ msgstr ""
 
 #: ../../source/elements/1355.md:43
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-id\">SL#1578</sup"
-">](../project-management/slices/1578.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">SL#1578</sup>](../../../elements/project-management/slices/1578.md)"
 msgstr ""
 
 #: ../../source/elements/1355.md:55

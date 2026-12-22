@@ -62,8 +62,8 @@ msgstr ""
 
 #: ../../source/elements/1124.md:42
 msgid ""
-"[Will nicht an den Pranger gestellt werden<sup class=\"proreq-"
-"id\">CS#1144</sup>](1144.md)"
+"[Will nicht an den Pranger gestellt werden<sup "
+"class=\"proreq-id\">CS#1144</sup>](../Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
 msgstr ""
 
 #: ../../source/elements/1124.md:43
@@ -71,7 +71,9 @@ msgid "Herkunft von"
 msgstr ""
 
 #: ../../source/elements/1124.md:44
-msgid "[Die Pranger-Gegner<sup class=\"proreq-id\">PE#1151</sup>](1151.md)"
+msgid ""
+"[Die Pranger-Gegner<sup "
+"class=\"proreq-id\">PE#1151</sup>](../Zielgruppen/Die_Pranger_Gegner_1151.md)"
 msgstr ""
 
 #: ../../source/elements/1124.md
@@ -83,6 +85,8 @@ msgid "Mitglieder"
 msgstr ""
 
 #: ../../source/elements/1124.md:52
-msgid "[Uwe Kessler<sup class=\"proreq-id\">PE#1110</sup>](1110.md)"
+msgid ""
+"[Uwe Kessler<sup "
+"class=\"proreq-id\">PE#1110</sup>](../../Ueberblick/Personen/Uwe_Kessler_1110.md)"
 msgstr ""
 

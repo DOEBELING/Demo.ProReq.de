@@ -77,7 +77,7 @@ msgstr ""
 #: ../../source/elements/1049.md:26
 msgid ""
 "[working agreements and the plan up to go-live (RQ#1040, RQ#1041 "
-"+12)](1957.md)"
+"+12)](../Inhaltliche_Aenderungen/working_agreements_and_the_plan_up_to_go_live_RQ_1040_RQ_1957.md)"
 msgstr ""
 
 #: ../../source/elements/1049.md:28
@@ -121,7 +121,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1049.md:35
-msgid "[Migrate to one type goal and one type rule (ProReq D308)](2008.md)"
+msgid ""
+"[Migrate to one type goal and one type rule (ProReq "
+"D308)](../../../elements/1000-1999/2008.md)"
 msgstr ""
 
 #: ../../source/elements/1049.md:37

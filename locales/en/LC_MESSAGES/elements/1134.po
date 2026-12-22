@@ -64,8 +64,8 @@ msgstr ""
 
 #: ../../source/elements/1134.md:42
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup class=\"proreq-"
-"id\">PE#1120</sup>](1120.md)"
+"[Kurierfahrerinnen und Kurierfahrer<sup "
+"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1134.md:43
@@ -74,41 +74,43 @@ msgstr ""
 
 #: ../../source/elements/1134.md:44
 msgid ""
-"[Schutzengel des Monats ehren<sup class=\"proreq-"
-"id\">UC#1319</sup>](1319.md)"
+"[Schutzengel des Monats ehren<sup "
+"class=\"proreq-id\">UC#1319</sup>](../../User_Journeys/Use_Cases/Schutzengel_des_Monats_ehren_1319.md)"
 msgstr ""
 
 #: ../../source/elements/1134.md:45
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
-"id\">UC#1325</sup>](1325.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">UC#1325</sup>](../../User_Journeys/Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md)"
 msgstr ""
 
 #: ../../source/elements/1134.md:46
-msgid "[Eigene Verstöße einsehen<sup class=\"proreq-id\">UC#1328</sup>](1328.md)"
+msgid ""
+"[Eigene Verstöße einsehen<sup "
+"class=\"proreq-id\">UC#1328</sup>](../../User_Journeys/Use_Cases/Eigene_Verstoesse_einsehen_1328.md)"
 msgstr ""
 
 #: ../../source/elements/1134.md:47
 msgid ""
-"[Fahrer aus der Buchung ermitteln<sup class=\"proreq-"
-"id\">FL#1355</sup>](1355.md)"
+"[Fahrer aus der Buchung ermitteln<sup "
+"class=\"proreq-id\">FL#1355</sup>](../../User_Journeys/Use_Cases/Fahrer_aus_der_Buchung_ermitteln_1355.md)"
 msgstr ""
 
 #: ../../source/elements/1134.md:48
 msgid ""
-"[Fahrer bestreitet den Verstoß<sup class=\"proreq-"
-"id\">FL#1357</sup>](1357.md)"
+"[Fahrer bestreitet den Verstoß<sup "
+"class=\"proreq-id\">FL#1357</sup>](../../User_Journeys/Use_Cases/Fahrer_bestreitet_den_Verstoss_1357.md)"
 msgstr ""
 
 #: ../../source/elements/1134.md:49
 msgid ""
-"[Eigene Tempoverstöße ansehen<sup class=\"proreq-"
-"id\">FL#1370</sup>](1370.md)"
+"[Eigene Tempoverstöße ansehen<sup "
+"class=\"proreq-id\">FL#1370</sup>](../../User_Journeys/Use_Cases/Eigene_Tempoverstoesse_ansehen_1370.md)"
 msgstr ""
 
 #: ../../source/elements/1134.md:50
 msgid ""
-"[Schutzengel des Monats ehren<sup class=\"proreq-"
-"id\">FL#1375</sup>](1375.md)"
+"[Schutzengel des Monats ehren<sup "
+"class=\"proreq-id\">FL#1375</sup>](../../User_Journeys/Use_Cases/Schutzengel_des_Monats_ehren_1375.md)"
 msgstr ""
 

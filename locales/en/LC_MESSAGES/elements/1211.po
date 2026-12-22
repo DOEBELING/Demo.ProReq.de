@@ -73,17 +73,21 @@ msgid "erfüllt durch"
 msgstr ""
 
 #: ../../source/elements/1211.md:38
-msgid "[Fahrzeug buchen<sup class=\"proreq-id\">UC#1320</sup>](1320.md)"
+msgid ""
+"[Fahrzeug buchen<sup "
+"class=\"proreq-id\">UC#1320</sup>](../../User_Journeys/Use_Cases/Fahrzeug_buchen_1320.md)"
 msgstr ""
 
 #: ../../source/elements/1211.md:39
-msgid "[Fahrzeug reservieren<sup class=\"proreq-id\">UC#1321</sup>](1321.md)"
+msgid ""
+"[Fahrzeug reservieren<sup "
+"class=\"proreq-id\">UC#1321</sup>](../../User_Journeys/Use_Cases/Fahrzeug_reservieren_1321.md)"
 msgstr ""
 
 #: ../../source/elements/1211.md:40
 msgid ""
-"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
-"id\">UC#1322</sup>](1322.md)"
+"[Fuhrpark-Übersicht ansehen<sup "
+"class=\"proreq-id\">UC#1322</sup>](../../User_Journeys/Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md)"
 msgstr ""
 
 #: ../../source/elements/1211.md
@@ -95,6 +99,8 @@ msgid "entsteht in"
 msgstr ""
 
 #: ../../source/elements/1211.md:48
-msgid "[Fahrzeugvergabe heute<sup class=\"proreq-id\">UC#1201</sup>](1201.md)"
+msgid ""
+"[Fahrzeugvergabe heute<sup "
+"class=\"proreq-id\">UC#1201</sup>](../Geschaeftsprozesse/Fahrzeugvergabe_heute_1201.md)"
 msgstr ""
 

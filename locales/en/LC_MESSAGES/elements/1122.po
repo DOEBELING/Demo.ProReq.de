@@ -66,20 +66,22 @@ msgstr ""
 
 #: ../../source/elements/1122.md:42
 msgid ""
-"[Wissen, wer welches Fahrzeug hat<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Wissen, wer welches Fahrzeug hat<sup "
+"class=\"proreq-id\">CS#1131</sup>](../Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 msgstr ""
-"[Know who has which vehicle<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Know who has which vehicle<sup "
+"class=\"proreq-id\">CS#1131</sup>](../Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 
 #: ../../source/elements/1122.md:43
 msgid ""
-"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup class"
-"=\"proreq-id\">CS#1132</sup>](1132.md)"
+"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup "
+"class=\"proreq-id\">CS#1132</sup>](../Bedarfe/Strafzettel_fristgerecht_dem_richtigen_Fahrer_zuordnen_1132.md)"
 msgstr ""
 
 #: ../../source/elements/1122.md:44
-msgid "[Weniger Bußgelder zahlen<sup class=\"proreq-id\">CS#1133</sup>](1133.md)"
+msgid ""
+"[Weniger Bußgelder zahlen<sup "
+"class=\"proreq-id\">CS#1133</sup>](../Bedarfe/Weniger_Bussgelder_zahlen_1133.md)"
 msgstr ""
 
 #: ../../source/elements/1122.md:45
@@ -88,22 +90,22 @@ msgstr ""
 
 #: ../../source/elements/1122.md:46
 msgid ""
-"[Will den Überblick, ohne herumzutelefonieren<sup class=\"proreq-"
-"id\">CS#1141</sup>](1141.md)"
+"[Will den Überblick, ohne herumzutelefonieren<sup "
+"class=\"proreq-id\">CS#1141</sup>](../Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
 msgstr ""
-"[Wants the overview without phoning around<sup class=\"proreq-"
-"id\">CS#1141</sup>](1141.md)"
+"[Wants the overview without phoning around<sup "
+"class=\"proreq-id\">CS#1141</sup>](../Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
 
 #: ../../source/elements/1122.md:47
 msgid ""
-"[Will keinen Ärger mit der Bußgeldstelle<sup class=\"proreq-"
-"id\">CS#1142</sup>](1142.md)"
+"[Will keinen Ärger mit der Bußgeldstelle<sup "
+"class=\"proreq-id\">CS#1142</sup>](../Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md)"
 msgstr ""
 
 #: ../../source/elements/1122.md:48
 msgid ""
-"[Will Kosten und Haftung senken<sup class=\"proreq-"
-"id\">CS#1143</sup>](1143.md)"
+"[Will Kosten und Haftung senken<sup "
+"class=\"proreq-id\">CS#1143</sup>](../Motive/Will_Kosten_und_Haftung_senken_1143.md)"
 msgstr ""
 
 #: ../../source/elements/1122.md:49
@@ -111,7 +113,9 @@ msgid "Herkunft von"
 msgstr ""
 
 #: ../../source/elements/1122.md:50
-msgid "[Die Fristenwahrer<sup class=\"proreq-id\">PE#1152</sup>](1152.md)"
+msgid ""
+"[Die Fristenwahrer<sup "
+"class=\"proreq-id\">PE#1152</sup>](../Zielgruppen/Die_Fristenwahrer_1152.md)"
 msgstr ""
 
 #: ../../source/elements/1122.md
@@ -123,7 +127,9 @@ msgid "spielt"
 msgstr ""
 
 #: ../../source/elements/1122.md:58
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1303</sup>](../../User_Journeys/Actors/Fuhrparkleitung_1303.md)"
 msgstr ""
 
 #: ../../source/elements/1122.md:59
@@ -131,6 +137,8 @@ msgid "Mitglieder"
 msgstr ""
 
 #: ../../source/elements/1122.md:60
-msgid "[Petra Wendel<sup class=\"proreq-id\">PE#1106</sup>](1106.md)"
+msgid ""
+"[Petra Wendel<sup "
+"class=\"proreq-id\">PE#1106</sup>](../../Ueberblick/Personen/Petra_Wendel_1106.md)"
 msgstr ""
 

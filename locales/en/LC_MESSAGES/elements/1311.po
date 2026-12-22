@@ -141,7 +141,7 @@ msgid "Use-Case-Diagramm"
 msgstr ""
 
 #: ../../source/elements/1311.md:132
-msgid "[PE#1303 Fuhrparkleitung](1303.md)"
+msgid "[PE#1303 Fuhrparkleitung](../Actors/Fuhrparkleitung_1303.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:133 ../../source/elements/1311.md:138
@@ -150,26 +150,30 @@ msgstr ""
 
 #: ../../source/elements/1311.md:134 ../../source/elements/1311.md:140
 #: ../../source/elements/1311.md:144
-msgid "[UC#1324 Strafzettel hochladen](1324.md)"
+msgid "[UC#1324 Strafzettel hochladen](../Use_Cases/Strafzettel_hochladen_1324.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:135 ../../source/elements/1311.md:147
 #: ../../source/elements/1311.md:152
-msgid "[UC#1325 Fahrer zur Tatzeit ermitteln](1325.md)"
+msgid ""
+"[UC#1325 Fahrer zur Tatzeit "
+"ermitteln](../Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:136 ../../source/elements/1311.md:155
 #: ../../source/elements/1311.md:159
-msgid "[UC#1326 Fahrer der Bußgeldstelle benennen](1326.md)"
+msgid ""
+"[UC#1326 Fahrer der Bußgeldstelle "
+"benennen](../Use_Cases/Fahrer_der_Bussgeldstelle_benennen_1326.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:137 ../../source/elements/1311.md:157
-msgid "[PE#1304 Buchhaltung](1304.md)"
+msgid "[PE#1304 Buchhaltung](../Actors/Buchhaltung_1304.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:139 ../../source/elements/1311.md:162
 #: ../../source/elements/1311.md:165
-msgid "[UC#1318 Bußgeld verbuchen](1318.md)"
+msgid "[UC#1318 Bußgeld verbuchen](../Use_Cases/Bussgeld_verbuchen_1318.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:141 ../../source/elements/1311.md:148
@@ -179,11 +183,13 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1311.md:142 ../../source/elements/1311.md:149
-msgid "[PE#1301 Fahrerin oder Fahrer](1301.md)"
+msgid "[PE#1301 Fahrerin oder Fahrer](../Actors/Fahrerin_oder_Fahrer_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:143
-msgid "[CX#1604 Texterkennungsdienst](1604.md)"
+msgid ""
+"[CX#1604 "
+"Texterkennungsdienst](../../Architektur/External_Systems/Texterkennungsdienst_1604.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:145 ../../source/elements/1311.md:153
@@ -194,23 +200,33 @@ msgstr ""
 #: ../../source/elements/1311.md:146 ../../source/elements/1311.md:154
 #: ../../source/elements/1311.md:161 ../../source/elements/1311.md:167
 #: ../../source/elements/1311.md:168
-msgid "[UC#1329 Mit dem Firmenkonto anmelden](1329.md)"
+msgid ""
+"[UC#1329 Mit dem Firmenkonto "
+"anmelden](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:150
-msgid "[PE#1302 Disponentin oder Disponent](1302.md)"
+msgid ""
+"[PE#1302 Disponentin oder "
+"Disponent](../Actors/Disponentin_oder_Disponent_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:151
-msgid "[CX#1602 Push-Dienst der Mobilplattformen](1602.md)"
+msgid ""
+"[CX#1602 Push-Dienst der "
+"Mobilplattformen](../../Architektur/External_Systems/Push_Dienst_der_Mobilplattformen_1602.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:158 ../../source/elements/1311.md:164
-msgid "[CX#1603 Lohnbuchhaltung](1603.md)"
+msgid ""
+"[CX#1603 "
+"Lohnbuchhaltung](../../Architektur/External_Systems/Lohnbuchhaltung_1603.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:170
-msgid "[CX#1601 Firmenkonto](1601.md)"
+msgid ""
+"[CX#1601 "
+"Firmenkonto](../../Architektur/External_Systems/Firmenkonto_1601.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:174
@@ -226,23 +242,27 @@ msgid "bedient durch"
 msgstr ""
 
 #: ../../source/elements/1311.md:190
-msgid "[Bußgeld verbuchen<sup class=\"proreq-id\">UC#1318</sup>](1318.md)"
+msgid ""
+"[Bußgeld verbuchen<sup "
+"class=\"proreq-id\">UC#1318</sup>](../Use_Cases/Bussgeld_verbuchen_1318.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:191
-msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
+msgid ""
+"[Strafzettel hochladen<sup "
+"class=\"proreq-id\">UC#1324</sup>](../Use_Cases/Strafzettel_hochladen_1324.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:192
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
-"id\">UC#1325</sup>](1325.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">UC#1325</sup>](../Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:193
 msgid ""
-"[Fahrer der Bußgeldstelle benennen<sup class=\"proreq-"
-"id\">UC#1326</sup>](1326.md)"
+"[Fahrer der Bußgeldstelle benennen<sup "
+"class=\"proreq-id\">UC#1326</sup>](../Use_Cases/Fahrer_der_Bussgeldstelle_benennen_1326.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md
@@ -254,6 +274,8 @@ msgid "Actor"
 msgstr ""
 
 #: ../../source/elements/1311.md:201
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1303</sup>](../Actors/Fuhrparkleitung_1303.md)"
 msgstr ""
 

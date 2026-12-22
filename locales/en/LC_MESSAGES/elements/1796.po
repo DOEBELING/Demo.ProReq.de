@@ -116,7 +116,7 @@ msgstr ""
 #: ../../source/elements/1796.md:35
 msgid ""
 "[Witze über den Namen könnten als Spott über die Fahrer verstanden "
-"werden](1882.md)"
+"werden](../../Projektorganisation/Risiken/Witze_ueber_den_Namen_koennten_als_Spott_ueber_die_Fahrer_1882.md)"
 msgstr ""
 
 #: ../../source/elements/1796.md:37

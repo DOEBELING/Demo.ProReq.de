@@ -55,7 +55,10 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1325.md:23
-msgid "[UC#1204 Bußgeldbearbeitung mit der App](1204.md): 4, 5"
+msgid ""
+"[UC#1204 Bußgeldbearbeitung mit der "
+"App](../../Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md): "
+"4, 5"
 msgstr ""
 
 #: ../../source/elements/1325.md:28
@@ -65,7 +68,7 @@ msgstr ""
 #: ../../source/elements/1325.md:34
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Fahrer aus der Buchung "
-"ermitteln](1355.md)</span> `FL#1355`"
+"ermitteln](Fahrer_aus_der_Buchung_ermitteln_1355.md)</span> `FL#1355`"
 msgstr ""
 
 #: ../../source/elements/1325.md:38
@@ -79,13 +82,13 @@ msgstr ""
 #: ../../source/elements/1325.md:46
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Keine Buchung zur "
-"Tatzeit](1356.md)</span> `FL#1356`"
+"Tatzeit](Keine_Buchung_zur_Tatzeit_1356.md)</span> `FL#1356`"
 msgstr ""
 
 #: ../../source/elements/1325.md:54
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Fahrer bestreitet den "
-"Verstoß](1357.md)</span> `FL#1357`"
+"Verstoß](Fahrer_bestreitet_den_Verstoss_1357.md)</span> `FL#1357`"
 msgstr ""
 
 #: ../../source/elements/1325.md:60
@@ -102,8 +105,8 @@ msgstr ""
 
 #: ../../source/elements/1325.md:76
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
-"id\">UC#1329</sup>](1329.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1325.md:77
@@ -112,20 +115,20 @@ msgstr ""
 
 #: ../../source/elements/1325.md:78
 msgid ""
-"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup class"
-"=\"proreq-id\">CS#1132</sup>](1132.md)"
+"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup "
+"class=\"proreq-id\">CS#1132</sup>](../../Kommunikationsstrategie/Bedarfe/Strafzettel_fristgerecht_dem_richtigen_Fahrer_zuordnen_1132.md)"
 msgstr ""
 
 #: ../../source/elements/1325.md:79
 msgid ""
-"[Fair und nachvollziehbar behandelt werden<sup class=\"proreq-"
-"id\">CS#1134</sup>](1134.md)"
+"[Fair und nachvollziehbar behandelt werden<sup "
+"class=\"proreq-id\">CS#1134</sup>](../../Kommunikationsstrategie/Bedarfe/Fair_und_nachvollziehbar_behandelt_werden_1134.md)"
 msgstr ""
 
 #: ../../source/elements/1325.md:80
 msgid ""
-"[Strafzettel erreichen den Fahrer zu spät<sup class=\"proreq-"
-"id\">CO#1210</sup>](1210.md)"
+"[Strafzettel erreichen den Fahrer zu spät<sup "
+"class=\"proreq-id\">CO#1210</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Strafzettel_erreichen_den_Fahrer_zu_spaet_1210.md)"
 msgstr ""
 
 #: ../../source/elements/1325.md:81
@@ -134,11 +137,11 @@ msgstr ""
 
 #: ../../source/elements/1325.md:82
 msgid ""
-"[Fahrer zur Tatzeit ermitteln: Realisierung<sup class=\"proreq-"
-"id\">ARC6#1592</sup>](1592.md)"
+"[Fahrer zur Tatzeit ermitteln: Realisierung<sup "
+"class=\"proreq-id\">ARC6#1592</sup>](Fahrer_zur_Tatzeit_ermitteln_Realisierung_1592.md)"
 msgstr ""
-"[Find the driver at the time of the offence: realisation<sup class"
-"=\"proreq-id\">ARC6#1592</sup>](1592.md)"
+"[Find the driver at the time of the offence: realisation<sup "
+"class=\"proreq-id\">ARC6#1592</sup>](Fahrer_zur_Tatzeit_ermitteln_Realisierung_1592.md)"
 
 #: ../../source/elements/1325.md
 msgid "Verweise"
@@ -149,19 +152,21 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1325.md:90
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
+msgid ""
+"[Fahrerin oder Fahrer<sup "
+"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrerin_oder_Fahrer_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1325.md:91
 msgid ""
-"[Disponentin oder Disponent<sup class=\"proreq-"
-"id\">PE#1302</sup>](1302.md)"
+"[Disponentin oder Disponent<sup "
+"class=\"proreq-id\">PE#1302</sup>](../Actors/Disponentin_oder_Disponent_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1325.md:92
 msgid ""
-"[Push-Dienst der Mobilplattformen<sup class=\"proreq-"
-"id\">CX#1602</sup>](1602.md)"
+"[Push-Dienst der Mobilplattformen<sup "
+"class=\"proreq-id\">CX#1602</sup>](../../Architektur/External_Systems/Push_Dienst_der_Mobilplattformen_1602.md)"
 msgstr ""
 
 #: ../../source/elements/1325.md:93
@@ -170,8 +175,8 @@ msgstr ""
 
 #: ../../source/elements/1325.md:94
 msgid ""
-"[Bußgeldbearbeitung mit der App<sup class=\"proreq-"
-"id\">UC#1204</sup>](1204.md)"
+"[Bußgeldbearbeitung mit der App<sup "
+"class=\"proreq-id\">UC#1204</sup>](../../Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md)"
 msgstr ""
 
 #: ../../source/elements/1325.md:95
@@ -179,6 +184,8 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1325.md:96
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1303</sup>](../Actors/Fuhrparkleitung_1303.md)"
 msgstr ""
 

@@ -76,7 +76,9 @@ msgid "geprüft durch"
 msgstr ""
 
 #: ../../source/elements/1436.md:46
-msgid "[Anhörungsbogen erfassen<sup class=\"proreq-id\">TC#1512</sup>](1512.md)"
+msgid ""
+"[Anhörungsbogen erfassen<sup "
+"class=\"proreq-id\">TC#1512</sup>](../../Qualitaetssicherung/Testfaelle/Anhoerungsbogen_erfassen_1512.md)"
 msgstr ""
 
 #: ../../source/elements/1436.md:47
@@ -84,6 +86,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1436.md:48
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid ""
+"[Belegdienst<sup "
+"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 

@@ -51,7 +51,9 @@ msgid "Motiv von"
 msgstr ""
 
 #: ../../source/elements/1146.md:30
-msgid "[IT des Kurierdienstes<sup class=\"proreq-id\">PE#1126</sup>](1126.md)"
+msgid ""
+"[IT des Kurierdienstes<sup "
+"class=\"proreq-id\">PE#1126</sup>](../Indirekte_Bedarfstraeger/IT_des_Kurierdienstes_1126.md)"
 msgstr ""
 
 #: ../../source/elements/1146.md:31
@@ -60,7 +62,7 @@ msgstr ""
 
 #: ../../source/elements/1146.md:32
 msgid ""
-"[Rolle aus dem Firmenkonto übernehmen<sup class=\"proreq-"
-"id\">RQ#1476</sup>](1476.md)"
+"[Rolle aus dem Firmenkonto übernehmen<sup "
+"class=\"proreq-id\">RQ#1476</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rolle_aus_dem_Firmenkonto_uebernehmen_1476.md)"
 msgstr ""
 

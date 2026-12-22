@@ -132,14 +132,14 @@ msgstr ""
 
 #: ../../source/elements/1685.md:26
 msgid ""
-"[Eigene Buchung ohne Netz anzeigen<sup class=\"proreq-"
-"id\">RQ#1633</sup>](1633.md)"
+"[Eigene Buchung ohne Netz anzeigen<sup "
+"class=\"proreq-id\">RQ#1633</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Eigene_Buchung_ohne_Netz_anzeigen_1633.md)"
 msgstr ""
 
 #: ../../source/elements/1685.md:27
 msgid ""
-"[Rückgabe ohne Netz wird nachgereicht<sup class=\"proreq-"
-"id\">RQ#1634</sup>](1634.md)"
+"[Rückgabe ohne Netz wird nachgereicht<sup "
+"class=\"proreq-id\">RQ#1634</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Rueckgabe_ohne_Netz_wird_nachgereicht_1634.md)"
 msgstr ""
 
 #: ../../source/elements/1685.md:28
@@ -148,8 +148,8 @@ msgstr ""
 
 #: ../../source/elements/1685.md:29
 msgid ""
-"[Offline-Aktionen in Reihenfolge nachreichen<sup class=\"proreq-"
-"id\">RQ#1672</sup>](1672.md)"
+"[Offline-Aktionen in Reihenfolge nachreichen<sup "
+"class=\"proreq-id\">RQ#1672</sup>](../Randbedingungen/Offline/Offline_Aktionen_in_Reihenfolge_nachreichen_1672.md)"
 msgstr ""
 
 #: ../../source/elements/1685.md:37
@@ -214,7 +214,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1685.md:51
-msgid "[Konflikte nach Rückgaben ohne Netz löst nur eine einfache Regel](1700.md)"
+msgid ""
+"[Konflikte nach Rückgaben ohne Netz löst nur eine einfache "
+"Regel](../../Projektorganisation/Risiken/Konflikte_nach_Rueckgaben_ohne_Netz_loest_nur_eine_einfache_1700.md)"
 msgstr ""
 
 #: ../../source/elements/1685.md:53

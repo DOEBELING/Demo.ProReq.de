@@ -52,12 +52,14 @@ msgstr ""
 
 #: ../../source/elements/1140.md:30
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup class=\"proreq-"
-"id\">PE#1120</sup>](1120.md)"
+"[Kurierfahrerinnen und Kurierfahrer<sup "
+"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:31
-msgid "[Disposition<sup class=\"proreq-id\">PE#1121</sup>](1121.md)"
+msgid ""
+"[Disposition<sup "
+"class=\"proreq-id\">PE#1121</sup>](../Direkte_Bedarfstraeger/Disposition_1121.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:32
@@ -65,7 +67,9 @@ msgid "Kernmotiv von"
 msgstr ""
 
 #: ../../source/elements/1140.md:33
-msgid "[Die Pünktlichstarter<sup class=\"proreq-id\">PE#1150</sup>](1150.md)"
+msgid ""
+"[Die Pünktlichstarter<sup "
+"class=\"proreq-id\">PE#1150</sup>](../Zielgruppen/Die_Puenktlichstarter_1150.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:34
@@ -74,39 +78,43 @@ msgstr ""
 
 #: ../../source/elements/1140.md:35
 msgid ""
-"[Freie Fahrzeuge sofort sehen<sup class=\"proreq-"
-"id\">RQ#1400</sup>](1400.md)"
+"[Freie Fahrzeuge sofort sehen<sup "
+"class=\"proreq-id\">RQ#1400</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Freie_Fahrzeuge_sofort_sehen_1400.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:36
 msgid ""
-"[Freies Fahrzeug für einen Zeitraum buchen<sup class=\"proreq-"
-"id\">RQ#1402</sup>](1402.md)"
+"[Freies Fahrzeug für einen Zeitraum buchen<sup "
+"class=\"proreq-id\">RQ#1402</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Freies_Fahrzeug_fuer_einen_Zeitraum_buchen_1402.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:37
 msgid ""
-"[Haken des Schlüssels zeigen<sup class=\"proreq-"
-"id\">RQ#1403</sup>](1403.md)"
+"[Haken des Schlüssels zeigen<sup "
+"class=\"proreq-id\">RQ#1403</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Haken_des_Schluessels_zeigen_1403.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:38
-msgid "[Reservierung übernehmen<sup class=\"proreq-id\">RQ#1409</sup>](1409.md)"
+msgid ""
+"[Reservierung übernehmen<sup "
+"class=\"proreq-id\">RQ#1409</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Reservierung_uebernehmen_1409.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:39
 msgid ""
-"[Nächstes freies Fahrzeug nennen<sup class=\"proreq-"
-"id\">RQ#1410</sup>](1410.md)"
+"[Nächstes freies Fahrzeug nennen<sup "
+"class=\"proreq-id\">RQ#1410</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Naechstes_freies_Fahrzeug_nennen_1410.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:40
-msgid "[Reservierung melden<sup class=\"proreq-id\">RQ#1418</sup>](1418.md)"
+msgid ""
+"[Reservierung melden<sup "
+"class=\"proreq-id\">RQ#1418</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Reservierung_melden_1418.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:41
 msgid ""
-"[Fahrzeug nach der Rückgabe freigeben<sup class=\"proreq-"
-"id\">RQ#1429</sup>](1429.md)"
+"[Fahrzeug nach der Rückgabe freigeben<sup "
+"class=\"proreq-id\">RQ#1429</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_nach_der_Rueckgabe_freigeben_1429.md)"
 msgstr ""
 

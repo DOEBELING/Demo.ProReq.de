@@ -87,7 +87,9 @@ msgid "gehört zu"
 msgstr ""
 
 #: ../../source/elements/1106.md:44
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1122</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Fuhrparkleitung_1122.md)"
 msgstr ""
 
 #: ../../source/elements/1106.md:52
@@ -152,7 +154,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1106.md:66
-msgid "[Die Product Owner des Kunden fehlt im Sommer](1050.md)"
+msgid ""
+"[Die Product Owner des Kunden fehlt im "
+"Sommer](../../Projektorganisation/Risiken/Die_Product_Owner_des_Kunden_fehlt_im_Sommer_1050.md)"
 msgstr ""
 
 #: ../../source/elements/1106.md:68

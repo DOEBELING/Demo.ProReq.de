@@ -96,13 +96,13 @@ msgstr ""
 
 #: ../../source/elements/1191.md:38
 msgid ""
-"[Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett<sup"
-" class=\"proreq-id\">GO#1160</sup>](1160.md)"
+"[Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett<sup "
+"class=\"proreq-id\">GO#1160</sup>](../../Kommunikationsstrategie/Kommunikationsziele/Die_Puenktlichstarter_greifen_zuerst_zur_App_statt_zum_1160.md)"
 msgstr ""
 
 #: ../../source/elements/1191.md:39
 msgid ""
-"[Die Pranger-Gegner sehen die App nicht mehr als Überwachung<sup class"
-"=\"proreq-id\">GO#1161</sup>](1161.md)"
+"[Die Pranger-Gegner sehen die App nicht mehr als Überwachung<sup "
+"class=\"proreq-id\">GO#1161</sup>](../../Kommunikationsstrategie/Kommunikationsziele/Die_Pranger_Gegner_sehen_die_App_nicht_mehr_als_Ueberwachung_1161.md)"
 msgstr ""
 

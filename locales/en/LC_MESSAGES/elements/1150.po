@@ -96,11 +96,11 @@ msgstr ""
 
 #: ../../source/elements/1150.md:48
 msgid ""
-"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup class=\"proreq-"
-"id\">CS#1140</sup>](1140.md)"
+"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup "
+"class=\"proreq-id\">CS#1140</sup>](../Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 msgstr ""
-"[Wants to be on time for the route without looking for keys<sup class"
-"=\"proreq-id\">CS#1140</sup>](1140.md)"
+"[Wants to be on time for the route without looking for keys<sup "
+"class=\"proreq-id\">CS#1140</sup>](../Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 
 #: ../../source/elements/1150.md:49
 msgid "stammt aus"
@@ -108,12 +108,14 @@ msgstr ""
 
 #: ../../source/elements/1150.md:50
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup class=\"proreq-"
-"id\">PE#1120</sup>](1120.md)"
+"[Kurierfahrerinnen und Kurierfahrer<sup "
+"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1150.md:51
-msgid "[Disposition<sup class=\"proreq-id\">PE#1121</sup>](1121.md)"
+msgid ""
+"[Disposition<sup "
+"class=\"proreq-id\">PE#1121</sup>](../Direkte_Bedarfstraeger/Disposition_1121.md)"
 msgstr ""
 
 #: ../../source/elements/1150.md:52
@@ -122,7 +124,7 @@ msgstr ""
 
 #: ../../source/elements/1150.md:53
 msgid ""
-"[Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett<sup"
-" class=\"proreq-id\">GO#1160</sup>](1160.md)"
+"[Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett<sup "
+"class=\"proreq-id\">GO#1160</sup>](../Kommunikationsziele/Die_Puenktlichstarter_greifen_zuerst_zur_App_statt_zum_1160.md)"
 msgstr ""
 

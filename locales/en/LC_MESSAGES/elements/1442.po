@@ -61,11 +61,15 @@ msgstr ""
 
 #: ../../source/elements/1442.md:24
 msgid ""
-"[CS#1145 Will Belege vollständig haben](1145.md): Sandra findet "
-"Anhörungsbogen und Bußgeldbescheid eines Verstoßes an einer Stelle."
+"[CS#1145 Will Belege vollständig "
+"haben](../../Kommunikationsstrategie/Motive/Will_Belege_vollstaendig_haben_1145.md): "
+"Sandra findet Anhörungsbogen und Bußgeldbescheid eines Verstoßes an einer "
+"Stelle."
 msgstr ""
-"[CS#1145 Wants complete receipts](1145.md): Sandra finds the hearing form"
-" and the penalty notice of a violation in one place."
+"[CS#1145 Wants complete "
+"receipts](../../Kommunikationsstrategie/Motive/Will_Belege_vollstaendig_haben_1145.md): "
+"Sandra finds the hearing form and the penalty notice of a violation in one "
+"place."
 
 #: ../../source/elements/1442.md:27
 msgid "Verknüpfungen"
@@ -81,8 +85,8 @@ msgstr ""
 
 #: ../../source/elements/1442.md:43
 msgid ""
-"[Will Belege vollständig haben<sup class=\"proreq-"
-"id\">CS#1145</sup>](1145.md)"
+"[Will Belege vollständig haben<sup "
+"class=\"proreq-id\">CS#1145</sup>](../../Kommunikationsstrategie/Motive/Will_Belege_vollstaendig_haben_1145.md)"
 msgstr ""
 
 #: ../../source/elements/1442.md:44
@@ -91,8 +95,8 @@ msgstr ""
 
 #: ../../source/elements/1442.md:45
 msgid ""
-"[Folgebrief dem Fall zuordnen<sup class=\"proreq-"
-"id\">TC#1514</sup>](1514.md)"
+"[Folgebrief dem Fall zuordnen<sup "
+"class=\"proreq-id\">TC#1514</sup>](../../Qualitaetssicherung/Testfaelle/Folgebrief_dem_Fall_zuordnen_1514.md)"
 msgstr ""
 
 #: ../../source/elements/1442.md:46
@@ -100,6 +104,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1442.md:47
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid ""
+"[Belegdienst<sup "
+"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 

@@ -70,14 +70,14 @@ msgstr ""
 
 #: ../../source/elements/1120.md:42
 msgid ""
-"[Sofort ein freies Fahrzeug finden<sup class=\"proreq-"
-"id\">CS#1130</sup>](1130.md)"
+"[Sofort ein freies Fahrzeug finden<sup "
+"class=\"proreq-id\">CS#1130</sup>](../Bedarfe/Sofort_ein_freies_Fahrzeug_finden_1130.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:43
 msgid ""
-"[Fair und nachvollziehbar behandelt werden<sup class=\"proreq-"
-"id\">CS#1134</sup>](1134.md)"
+"[Fair und nachvollziehbar behandelt werden<sup "
+"class=\"proreq-id\">CS#1134</sup>](../Bedarfe/Fair_und_nachvollziehbar_behandelt_werden_1134.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:44
@@ -86,16 +86,16 @@ msgstr ""
 
 #: ../../source/elements/1120.md:45
 msgid ""
-"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup class=\"proreq-"
-"id\">CS#1140</sup>](1140.md)"
+"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup "
+"class=\"proreq-id\">CS#1140</sup>](../Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 msgstr ""
-"[Wants to be on time for the route without looking for keys<sup class"
-"=\"proreq-id\">CS#1140</sup>](1140.md)"
+"[Wants to be on time for the route without looking for keys<sup "
+"class=\"proreq-id\">CS#1140</sup>](../Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 
 #: ../../source/elements/1120.md:46
 msgid ""
-"[Will nicht an den Pranger gestellt werden<sup class=\"proreq-"
-"id\">CS#1144</sup>](1144.md)"
+"[Will nicht an den Pranger gestellt werden<sup "
+"class=\"proreq-id\">CS#1144</sup>](../Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:47
@@ -103,11 +103,15 @@ msgid "Herkunft von"
 msgstr ""
 
 #: ../../source/elements/1120.md:48
-msgid "[Die Pünktlichstarter<sup class=\"proreq-id\">PE#1150</sup>](1150.md)"
+msgid ""
+"[Die Pünktlichstarter<sup "
+"class=\"proreq-id\">PE#1150</sup>](../Zielgruppen/Die_Puenktlichstarter_1150.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:49
-msgid "[Die Pranger-Gegner<sup class=\"proreq-id\">PE#1151</sup>](1151.md)"
+msgid ""
+"[Die Pranger-Gegner<sup "
+"class=\"proreq-id\">PE#1151</sup>](../Zielgruppen/Die_Pranger_Gegner_1151.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md
@@ -119,7 +123,9 @@ msgid "spielt"
 msgstr ""
 
 #: ../../source/elements/1120.md:57
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
+msgid ""
+"[Fahrerin oder Fahrer<sup "
+"class=\"proreq-id\">PE#1301</sup>](../../User_Journeys/Actors/Fahrerin_oder_Fahrer_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:58
@@ -127,11 +133,15 @@ msgid "Mitglieder"
 msgstr ""
 
 #: ../../source/elements/1120.md:59
-msgid "[Lena Hofmann<sup class=\"proreq-id\">PE#1108</sup>](1108.md)"
+msgid ""
+"[Lena Hofmann<sup "
+"class=\"proreq-id\">PE#1108</sup>](../../Ueberblick/Personen/Lena_Hofmann_1108.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:60
-msgid "[Dennis Brandt<sup class=\"proreq-id\">PE#1109</sup>](1109.md)"
+msgid ""
+"[Dennis Brandt<sup "
+"class=\"proreq-id\">PE#1109</sup>](../../Ueberblick/Personen/Dennis_Brandt_1109.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:68
@@ -196,7 +206,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1120.md:82
-msgid "[Fahrerinnen und Fahrer nutzen die App nicht](1052.md)"
+msgid ""
+"[Fahrerinnen und Fahrer nutzen die App "
+"nicht](../../Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_nutzen_die_App_nicht_1052.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:84

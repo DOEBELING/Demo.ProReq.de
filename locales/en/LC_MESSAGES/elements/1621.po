@@ -52,13 +52,13 @@ msgstr ""
 
 #: ../../source/elements/1621.md:27
 msgid ""
-"[Läuft unter iOS ab Version 17<sup class=\"proreq-"
-"id\">RQ#1613</sup>](1613.md)"
+"[Läuft unter iOS ab Version 17<sup "
+"class=\"proreq-id\">RQ#1613</sup>](../Anforderungen_an_die_Systemtechnik/Laeuft_unter_iOS_ab_Version_17_1613.md)"
 msgstr ""
 
 #: ../../source/elements/1621.md:28
 msgid ""
-"[Läuft unter Android ab Version 12<sup class=\"proreq-"
-"id\">RQ#1614</sup>](1614.md)"
+"[Läuft unter Android ab Version 12<sup "
+"class=\"proreq-id\">RQ#1614</sup>](../Anforderungen_an_die_Systemtechnik/Laeuft_unter_Android_ab_Version_12_1614.md)"
 msgstr ""
 

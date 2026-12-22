@@ -85,13 +85,13 @@ msgstr ""
 
 #: ../../source/elements/1611.md:46
 msgid ""
-"[Texterkennung über einen EU-Dienst statt auf dem Gerät<sup class"
-"=\"proreq-id\">ARC9#1681</sup>](1681.md)"
+"[Texterkennung über einen EU-Dienst statt auf dem Gerät<sup "
+"class=\"proreq-id\">ARC9#1681</sup>](../../Architektur/Architecture_Decisions/Texterkennung_ueber_einen_EU_Dienst_statt_auf_dem_Geraet_1681.md)"
 msgstr ""
 
 #: ../../source/elements/1611.md:47
 msgid ""
-"[Pseudonyme Auswertung der Tempoverstöße<sup class=\"proreq-"
-"id\">ARC9#1683</sup>](1683.md)"
+"[Pseudonyme Auswertung der Tempoverstöße<sup "
+"class=\"proreq-id\">ARC9#1683</sup>](../../Architektur/Architecture_Decisions/Pseudonyme_Auswertung_der_Tempoverstoesse_1683.md)"
 msgstr ""
 

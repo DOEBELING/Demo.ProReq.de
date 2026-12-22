@@ -64,8 +64,8 @@ msgstr ""
 
 #: ../../source/elements/1366.md:26
 msgid ""
-"[Monatsauswertung<sup class=\"proreq-id\">SL#1581</sup>](../project-"
-"management/slices/1581.md)"
+"[Monatsauswertung<sup "
+"class=\"proreq-id\">SL#1581</sup>](../../../elements/project-management/slices/1581.md)"
 msgstr ""
 
 #: ../../source/elements/1366.md:38

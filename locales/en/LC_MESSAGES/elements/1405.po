@@ -69,8 +69,8 @@ msgstr ""
 
 #: ../../source/elements/1405.md:41
 msgid ""
-"[Überschneidende Buchung wird abgelehnt<sup class=\"proreq-"
-"id\">TC#1501</sup>](1501.md)"
+"[Überschneidende Buchung wird abgelehnt<sup "
+"class=\"proreq-id\">TC#1501</sup>](../../Qualitaetssicherung/Testfaelle/Ueberschneidende_Buchung_wird_abgelehnt_1501.md)"
 msgstr ""
 
 #: ../../source/elements/1405.md:42
@@ -78,6 +78,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1405.md:43
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

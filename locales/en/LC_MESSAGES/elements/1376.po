@@ -58,8 +58,8 @@ msgstr ""
 
 #: ../../source/elements/1376.md:26
 msgid ""
-"[Schutzengel ehren<sup class=\"proreq-id\">SL#1584</sup>](../project-"
-"management/slices/1584.md)"
+"[Schutzengel ehren<sup "
+"class=\"proreq-id\">SL#1584</sup>](../../../elements/project-management/slices/1584.md)"
 msgstr ""
 
 #: ../../source/elements/1376.md:38

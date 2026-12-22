@@ -83,6 +83,8 @@ msgid "betrifft"
 msgstr ""
 
 #: ../../source/elements/1050.md:38
-msgid "[Petra Wendel<sup class=\"proreq-id\">PE#1106</sup>](1106.md)"
+msgid ""
+"[Petra Wendel<sup "
+"class=\"proreq-id\">PE#1106</sup>](../../Ueberblick/Personen/Petra_Wendel_1106.md)"
 msgstr ""
 

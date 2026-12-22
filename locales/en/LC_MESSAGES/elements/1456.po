@@ -61,11 +61,13 @@ msgstr ""
 
 #: ../../source/elements/1456.md:24
 msgid ""
-"[CS#1142 Will keinen Ärger mit der Bußgeldstelle](1142.md): Petra kann "
-"jederzeit belegen, dass sie fristgerecht geantwortet hat."
+"[CS#1142 Will keinen Ärger mit der "
+"Bußgeldstelle](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
+"Petra kann jederzeit belegen, dass sie fristgerecht geantwortet hat."
 msgstr ""
-"[CS#1142 Wants no trouble with the fine office](1142.md): Petra can prove"
-" at any time that she replied within the deadline."
+"[CS#1142 Wants no trouble with the fine "
+"office](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
+"Petra can prove at any time that she replied within the deadline."
 
 #: ../../source/elements/1456.md:27
 msgid "Verknüpfungen"
@@ -81,8 +83,8 @@ msgstr ""
 
 #: ../../source/elements/1456.md:43
 msgid ""
-"[Will keinen Ärger mit der Bußgeldstelle<sup class=\"proreq-"
-"id\">CS#1142</sup>](1142.md)"
+"[Will keinen Ärger mit der Bußgeldstelle<sup "
+"class=\"proreq-id\">CS#1142</sup>](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md)"
 msgstr ""
 
 #: ../../source/elements/1456.md:44
@@ -91,8 +93,8 @@ msgstr ""
 
 #: ../../source/elements/1456.md:45
 msgid ""
-"[Fahrer fristgerecht benennen<sup class=\"proreq-"
-"id\">TC#1519</sup>](1519.md)"
+"[Fahrer fristgerecht benennen<sup "
+"class=\"proreq-id\">TC#1519</sup>](../../Qualitaetssicherung/Testfaelle/Fahrer_fristgerecht_benennen_1519.md)"
 msgstr ""
 
 #: ../../source/elements/1456.md:46
@@ -100,6 +102,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1456.md:47
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid ""
+"[Belegdienst<sup "
+"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 
