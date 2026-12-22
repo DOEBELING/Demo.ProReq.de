@@ -12,3 +12,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [PE#1900](Das_Team_das_die_Qualitaet_traegt_1900.md) | Das Team, das die Qualität trägt | specified |
 | [PE#1914](Die_Belegsammler_1914.md) | Die Belegsammler | specified |
 | [PE#1918](Die_Pruefstellen_1918.md) | Die Prüfstellen | specified |
+| [PE#2046](Die_Schnellfreigeber_2046.md) | Die Schnellfreigeber | draft |

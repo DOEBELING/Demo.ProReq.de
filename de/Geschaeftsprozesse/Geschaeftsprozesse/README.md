@@ -13,3 +13,4 @@ Dieses Kapitel beschreibt die Prozesse des Geschäfts, wie sie heute sind und wi
 | [UC#1203](Bussgeldbearbeitung_heute_1203.md) | Bußgeldbearbeitung heute | approved |
 | [UC#1204](Bussgeldbearbeitung_mit_der_App_1204.md) | Bußgeldbearbeitung mit der App | approved |
 | [UC#1205](Fuehrerscheinkontrolle_1205.md) | Führerscheinkontrolle | pre-approved |
+| [UC#2038](Auftragsannahme_und_Sammelrechnung_heute_2038.md) | Auftragsannahme und Sammelrechnung heute | draft |

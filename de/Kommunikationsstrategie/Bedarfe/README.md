@@ -16,3 +16,6 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [CS#1911](Wissen_was_die_App_ueber_Personen_speichert_1911.md) | Wissen, was die App über Personen speichert | specified |
 | [CS#1912](Eine_App_ohne_Sonderbetrieb_1912.md) | Eine App ohne Sonderbetrieb | specified |
 | [CS#1913](Einen_Rechtsgrund_fuer_jede_Verarbeitung_1913.md) | Einen Rechtsgrund für jede Verarbeitung | specified |
+| [CS#2032](Eine_Kurierfahrt_nebenbei_beauftragen_2032.md) | Eine Kurierfahrt nebenbei beauftragen | idea |
+| [CS#2033](Die_Sammelrechnung_ohne_Rueckfrage_verstehen_2033.md) | Die Sammelrechnung ohne Rückfrage verstehen | idea |
+| [CS#2034](Geschaeftskunden_dauerhaft_binden_2034.md) | Geschäftskunden dauerhaft binden | idea |

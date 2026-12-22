@@ -19,3 +19,5 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [PE#1111](Felix_Rademacher_1111.md) | Felix Rademacher | pre-approved |
 | [PE#1112](Dr_Miriam_Sauer_1112.md) | Dr. Miriam Sauer | pre-approved |
 | [PE#1113](Sandra_Okafor_1113.md) | Sandra Okafor | pre-approved |
+| [PE#2027](Ines_Hartwig_2027.md) | Ines Hartwig | draft |
+| [PE#2028](Aylin_Kaya_2028.md) | Aylin Kaya | draft |

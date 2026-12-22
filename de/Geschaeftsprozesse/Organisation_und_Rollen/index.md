@@ -13,6 +13,7 @@ Der Kurierdienst Bleifuß GmbH in Nürnberg hat 52 Kurierfahrerinnen und Kurierf
 | Fuhrparkleitung (PE#1122) | bearbeitet Strafzettel, kontrolliert Führerscheine, betreut die Fahrzeuge | wer zur Tatzeit fuhr und wer der Bußgeldstelle genannt wird |
 | Disposition (PE#1121) | plant die Touren und reserviert Fahrzeuge für geplante Touren | welches Fahrzeug eine Tour bekommt, wenn zwei es brauchen |
 | Kurierfahrerinnen und Kurierfahrer (PE#1120) | buchen, fahren und geben Fahrzeuge zurück | über die eigene Privatfahrt, im Rahmen der Regeln |
+| Vertrieb und Marketing (PE#2030) | betreut die Geschäftskunden, verhandelt Rahmenverträge | über Preise und Zuschläge für Geschäftskunden |
 | Buchhaltung (PE#1125) | öffnet die Post, bucht Verwarnungs- und Bußgelder | ob ein Beleg für den Monatsabschluss reicht |
 | IT des Kurierdienstes (PE#1126) | betreibt Firmenkonto, GitLab und Rechenzentrum | über Zugänge und Betrieb |
 | Betriebsrat (PE#1124) | bestimmt bei der technischen Überwachung von Verhalten mit (§ 87 Abs. 1 Nr. 6 BetrVG) | mit über jede Auswertung je Person |
@@ -20,6 +21,7 @@ Der Kurierdienst Bleifuß GmbH in Nürnberg hat 52 Kurierfahrerinnen und Kurierf
 
 ## Partner außerhalb
 
+- **Geschäftskunden:** beauftragen die Kurierfahrten und bekommen jeden Monat eine Sammelrechnung (PE#2029). Heute läuft das über Telefon, E-Mail und Zettel (UC#2038).
 - **Bußgeldstelle:** schickt Anhörungsbogen (CX#1254), Verwarnungsgeld und Bußgeldbescheid (CX#1255) an den Halter. Sie ist der wichtigste Empfänger der Bußgeldbearbeitung (UC#1204).
 - **Leasinggeber:** besitzt die Fahrzeuge. Die Verträge laufen 2027 aus; dafür zählt der Geschäftsbedarf zum wahren Fahrzeugbedarf (CO#1213).
 - **Versicherung:** fragt nach Verstößen und verlangt die Führerscheinkontrolle (RQ#1232).

@@ -30,3 +30,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [EV#1071](Workshop_Monatsauswertung_mit_dem_Betriebsrat_1071.md) | Workshop Monatsauswertung mit dem Betriebsrat | specified |
 | [EV#1072](Folgetermin_Monatsauswertung_1072.md) | Folgetermin Monatsauswertung | specified |
 | [EV#1073](Sprint_Review_9_Erste_Schritte_zu_v2_1073.md) | Sprint Review 9: Erste Schritte zu v2 | specified |
+| [EV#2045](Auftragserweiterung_um_ein_Kundenportal_2045.md) | Auftragserweiterung um ein Kundenportal | draft |
