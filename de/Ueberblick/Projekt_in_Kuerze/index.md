@@ -9,6 +9,19 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/3
 
 ## Rundgänge
 
+### Bonuspunkte für jede Bestellung
+
+Die Vertriebsleiterin hat am Wochenende mit einer KI einen Prototyp gebaut: Wer bestellt, sammelt Punkte. Alle finden ihn toll. Acht Seiten zeigen, was der Prototyp nicht fragt und wie aus der Idee eine Lösung wird, die Kunden annehmen dürfen.
+
+1. **Die Idee:** {need}`Bonuspunkte für jede Bestellung <2135>`. Der Änderungsantrag hält den Wunsch in den Worten der Vertriebsleiterin fest, mit einer Skizze des Prototyps.
+2. **Die Vorführung:** {need}`Ines zeigt ihren Prototyp <2136>`. Eine Kundin und die Buchhaltung stellen zwei Fragen, und das Protokoll führt zu allem, was daraus entstanden ist.
+3. **Der Konflikt:** {need}`Wem gehört ein Bonus? <2137>` Drei Möglichkeiten mit ihren Folgen, eine Empfehlung und ein Termin für die Entscheidung.
+4. **Die Zielgruppe:** {need}`Die Schnellfreigeber <2046>`. Ihr Motiv ist eine Rechnung ohne Rückfrage, keine Prämie.
+5. **Die Marke:** {need}`Keine Spielerei im Arbeitsablauf <2139>`. Ein springender Punktezähler passt nicht zu „Schnell. Aber nicht zu schnell.“
+6. **Die Anforderung:** {need}`Treuebonus auf der Sammelrechnung <2142>`. Aus Punkten für die Person wird eine Gutschrift für die Firma.
+7. **Die Architektur:** {need}`Der Treuebonus entsteht in der Abrechnung <2144>`. Warum das Kundenportal kein Punktekonto braucht.
+8. **Der Testfall:** {need}`Die 20. Sendung im Monat <2145>`. Zwei Konten zeigen, ob die Gutschrift genau dann kommt, wenn sie soll.
+
 ### Rangliste der Raser
 
 Der Geschäftsführer will jeden Monat öffentlich zeigen, wer am häufigsten zu schnell gefahren ist. Der Betriebsrat sagt nein. Sieben Seiten zeigen, wie aus dem Streit eine Anforderung wird, die man prüfen kann. Die Anforderung in Schritt 3 ist der Knotenpunkt: Motiv, Testfall und Vorgabe sind dort verlinkt.

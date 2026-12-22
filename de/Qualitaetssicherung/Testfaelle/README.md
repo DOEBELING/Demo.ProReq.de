@@ -51,3 +51,4 @@ Dieses Kapitel enthält die Testfälle des Projekts, den Wohnort jedes Testfalls
 | [TC#2132](Sammelrechnungen_fuer_Mai_verschicken_2132.md) | Sammelrechnungen für Mai verschicken | draft |
 | [TC#2133](Sammelrechnung_mit_Zuschlag_freigeben_2133.md) | Sammelrechnung mit Zuschlag freigeben | draft |
 | [TC#2134](Falsche_Kostenstelle_berichtigen_2134.md) | Falsche Kostenstelle berichtigen | draft |
+| [TC#2145](Die_20_Sendung_im_Monat_loest_die_Gutschrift_aus_2145.md) | Die 20. Sendung im Monat löst die Gutschrift aus | draft |

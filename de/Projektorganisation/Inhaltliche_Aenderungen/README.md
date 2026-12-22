@@ -67,3 +67,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [CO#2017](Fill_the_gaps_of_people_needs_and_communication_2017.md) | Fill the gaps of people, needs and communication | implemented |
 | [CO#2018](Fill_the_chapters_of_the_tender_and_performance_2018.md) | Fill the chapters of the tender and performance specification | implemented |
 | [CO#2019](Give_the_project_lead_of_the_demo_her_AI_and_GitHub_accounts_2019.md) | Give the project lead of the demo her AI and GitHub accounts (D311) | implemented |
+| [CO#2135](Bonuspunkte_fuer_jede_Bestellung_2135.md) | Bonuspunkte für jede Bestellung | requested |

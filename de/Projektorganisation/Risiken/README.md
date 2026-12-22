@@ -21,3 +21,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [CO#1706](Der_Mock_der_Texterkennung_verhaelt_sich_anders_als_der_1706.md) | Der Mock der Texterkennung verhält sich anders als der echte Dienst | occurred |
 | [CO#1707](Rechte_in_der_Pipeline_erlauben_signierte_Versionen_1707.md) | Rechte in der Pipeline erlauben signierte Versionen | identified |
 | [CO#1882](Witze_ueber_den_Namen_koennten_als_Spott_ueber_die_Fahrer_1882.md) | Witze über den Namen könnten als Spott über die Fahrer verstanden werden | accepted |
+| [CO#2138](Persoenliche_Praemien_verstossen_gegen_Regeln_der_Kunden_2138.md) | Persönliche Prämien verstoßen gegen Regeln der Kunden | identified |

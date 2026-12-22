@@ -25,3 +25,4 @@ Dieses Kapitel enthält, woraus jede Anwendung gebaut wird: Logo, Farben, Typogr
 | [RQ#1802](Datum_Uhrzeit_und_Betraege_schreiben_1802.md) | Datum, Uhrzeit und Beträge schreiben | pre-approved |
 | [RQ#1884](Die_Fuhrpark_App_traegt_keine_eigene_Marke_1884.md) | Die Fuhrpark-App trägt keine eigene Marke | specified |
 | [RQ#1885](Der_Claim_bleibt_unveraendert_1885.md) | Der Claim bleibt unverändert | specified |
+| [RQ#2139](Keine_Spielerei_im_Arbeitsablauf_2139.md) | Keine Spielerei im Arbeitsablauf | draft |
