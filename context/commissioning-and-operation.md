@@ -18,11 +18,11 @@ Die Seite sagt, wie die Fuhrpark-App in den Einsatz kommt, wer sie danach betrei
 | Probebetrieb | Zehn Fahrerinnen und Fahrer nutzen die App vier Wochen vor dem Go-live (EV#1013). Er soll zeigen, dass Buchen am Morgen ohne Anruf klappt. |
 | Schulung | Zwei Termine von 20 Minuten in der Frühbesprechung im Depot für alle Fahrerinnen und Fahrer, auf Deutsch; ein Termin von einer Stunde für Disposition, Fuhrparkleitung und Buchhaltung. |
 | Dokumentation | Eine Kurzanleitung als PDF und in der App; ein Betriebshandbuch für die IT. |
-| Wartung | DÖBELING Projektbüro pflegt die App bis Ende 2029 (EV#1018). |
+| Wartung | Rautenfink Digital pflegt die App bis Ende 2029 (EV#1018). |
 
 ## Betrieb nach dem Go-live
 
-Den Betrieb übernimmt die IT des Kurierdienstes mit Felix Rademacher (PE#1111) seit dem Go-live am 5. Oktober 2026. DÖBELING ist die zweite Stufe für Fehler in App und Backend.
+Den Betrieb übernimmt die IT des Kurierdienstes mit Felix Rademacher (PE#1111) seit dem Go-live am 5. Oktober 2026. Die Agentur ist die zweite Stufe für Fehler in App und Backend.
 
 - **Servicedesk:** die Hotline der IT des Kurierdienstes, Montag bis Samstag von 5 bis 22 Uhr, per Telefon unter +49 911 555 0150 und per Mail.
 - **Abhängigkeiten:** Den Vertrag mit dem Texterkennungsdienst hält der Kurierdienst, ebenso die Konten der App-Stores. Plattform und Rechenzentrum gehören der IT.
@@ -36,7 +36,7 @@ Störungen bekommen eine Stufe. Einzelne Störungen sind Tickets im System der I
 | hoch | Strafzettel lassen sich nicht hochladen. | am selben Tag |
 | normal | Ein Text ist falsch, eine Liste sortiert falsch. | mit der nächsten Version |
 
-Eine kritische Störung bekommt nach der Behebung eine Ursachenanalyse durch DÖBELING, innerhalb von fünf Arbeitstagen.
+Eine kritische Störung bekommt nach der Behebung eine Ursachenanalyse durch die Agentur, innerhalb von fünf Arbeitstagen.
 
 ## Abnahme
 

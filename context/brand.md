@@ -24,7 +24,7 @@ Unter welchem Namen die App in den App-Stores steht, ist noch offen (CO#1880).
 
 ## Partnermarken
 
-Das DÖBELING Projektbüro baut die App, erscheint aber in der App nicht als Marke. Sein Name steht nur im Impressum der App. Ein gemeinsamer Auftritt beider Marken ist nicht geplant.
+Die Agentur Rautenfink Digital baut die App, erscheint aber in der App nicht als Marke. Ihr Name steht nur im Impressum der App. Ein gemeinsamer Auftritt beider Marken ist nicht geplant.
 
 ## Wer Ausnahmen freigibt
 

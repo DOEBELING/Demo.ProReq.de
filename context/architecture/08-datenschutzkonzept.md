@@ -5,7 +5,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/41
 ---
 # Datenschutzkonzept mit DSFA
 
-Die Fuhrpark-App verarbeitet Daten über Beschäftigte: wer wann welches Fahrzeug fuhr und wer welchen Verstoß beging. Die Seite erklärt, wie die Bausteine diese Daten schützen, und fasst die Datenschutz-Folgenabschätzung (DSFA) nach Art. 35 DSGVO zusammen. Verantwortlicher ist der Kurierdienst; DÖBELING Projektbüro verarbeitet im Auftrag.
+Die Fuhrpark-App verarbeitet Daten über Beschäftigte: wer wann welches Fahrzeug fuhr und wer welchen Verstoß beging. Die Seite erklärt, wie die Bausteine diese Daten schützen, und fasst die Datenschutz-Folgenabschätzung (DSFA) nach Art. 35 DSGVO zusammen. Verantwortlicher ist der Kurierdienst; die Agentur Rautenfink Digital verarbeitet im Auftrag.
 
 ## Welche Daten wofür
 
@@ -30,7 +30,7 @@ Andere Zwecke sind ausgeschlossen (RQ#1611). Die App kann deshalb nicht beantwor
 
 ## Zusammenfassung der DSFA
 
-Eine DSFA war nötig, weil die Monatsauswertung das Verhalten von Beschäftigten systematisch auswertet. Der Kurierdienst hat sie verantwortet; Dr. Miriam Sauer (PE#1112) hat beraten, und DÖBELING hat das System beschrieben (CO#1063). Erarbeitet wurde sie im Datenschutz-Workshop am 26. März 2026 (EV#1027). Nach der Einigung mit dem Betriebsrat (EV#1028) lag sie im Juni 2026 vor.
+Eine DSFA war nötig, weil die Monatsauswertung das Verhalten von Beschäftigten systematisch auswertet. Der Kurierdienst hat sie verantwortet; Dr. Miriam Sauer (PE#1112) hat beraten, und die Agentur hat das System beschrieben (CO#1063). Erarbeitet wurde sie im Datenschutz-Workshop am 26. März 2026 (EV#1027). Nach der Einigung mit dem Betriebsrat (EV#1028) lag sie im Juni 2026 vor.
 
 | Risiko für die Beschäftigten | Maßnahme | Restrisiko |
 |---|---|---|

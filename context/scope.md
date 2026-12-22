@@ -26,7 +26,7 @@ Diese Seite sagt, was das Projekt liefert, was ausdrücklich nicht, und wer wof�
 
 ## Wer wofür verantwortlich ist
 
-- **DÖBELING Projektbüro:** Konzept, Entwicklung von App und Backend, Tests, Betreuung.
+- **Rautenfink Digital:** Konzept, Entwicklung von App und Backend, Tests, Betreuung.
 - **Kurierdienst Bleifuß, Fuhrparkleitung:** fachliche Freigabe, Pflege der Fahrzeugdaten, Bearbeitung der Bußgelder.
 - **Kurierdienst Bleifuß, IT:** GitLab mit Bauen, Signieren und Hochladen in die Stores, Betrieb im Rechenzentrum in Nürnberg, die Konten in den App-Stores.
 - **Kurierdienst Bleifuß, Geschäftsführung und Betriebsrat:** die Betriebsvereinbarung (EV#1012).

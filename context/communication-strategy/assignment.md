@@ -10,7 +10,7 @@ Das Buch erzeugt das Briefing für die Einführung aus den Elementen der Strateg
 ## Auftrag
 
 - **Aufgabe des Auftraggebers:** Der Kurierdienst will, dass ab dem Go-live jede Fahrt in der App gebucht ist. Das verlangen Buchung und Strafzettel gleichermaßen.
-- **Auftrag an das DÖBELING Projektbüro:** Es gestaltet Plakat, Merkblatt, Aufkleber und die Vorführung zum Go-live. Den Inhalt der Fragestunde gestalten Betriebsrat und Datenschutz selbst.
+- **Auftrag an die Agentur Rautenfink Digital:** Sie gestaltet Plakat, Merkblatt, Aufkleber und die Vorführung zum Go-live. Den Inhalt der Fragestunde gestalten Betriebsrat und Datenschutz selbst.
 
 ## Leitplanken für die Gestaltung
 
@@ -31,6 +31,6 @@ Eine Fahrerin versteht das Plakat im Vorbeigehen und scannt den QR-Code, bevor s
 
 ## Absprachen
 
-- **Koordination:** Petra Wendel koordiniert die Einführung im Depot. Clara Neumeier (PE#1101) ist Ansprechpartnerin beim DÖBELING Projektbüro.
+- **Koordination:** Petra Wendel koordiniert die Einführung im Depot. Clara Neumeier (PE#1101) ist Ansprechpartnerin bei Rautenfink Digital.
 - **Zulieferungen:** Bilder der App liefert Mira Haas (PE#1103) bis Ende August 2026. Den Termin der Betriebsversammlung nennt der Betriebsrat bis Mitte August 2026.
 - **Freigabe:** Jedes Mittel gibt Petra Wendel frei, das Merkblatt zusätzlich der Betriebsrat.
