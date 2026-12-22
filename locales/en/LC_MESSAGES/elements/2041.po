@@ -24,7 +24,7 @@ msgstr ""
 msgid "GO#2041 Kunden verstehen ihre Sammelrechnung ohne Rückfrage"
 msgstr ""
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Kunden_verstehen_ihre_Sammelrechnung_ohne_Rueckfrage_2041.md:15
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Kunden_verstehen_ihre_Sammelrechnung_ohne_Rueckfrage_2041.md:15
 msgid ""
 "Ein Geschäftskunde erkennt auf seiner Sammelrechnung jeden Auftrag "
 "wieder. Er muss dafür nicht beim Kurierdienst anrufen."

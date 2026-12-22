@@ -15,3 +15,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [PE#1908](Betriebsrat_Rolle_im_Einsatz_1908.md) | Betriebsrat (Rolle im Einsatz) | specified |
 | [PE#1909](IT_Rolle_im_Einsatz_1909.md) | IT (Rolle im Einsatz) | specified |
 | [PE#1910](Datenschutz_Rolle_im_Einsatz_1910.md) | Datenschutz (Rolle im Einsatz) | specified |
+| [PE#2047](Geschaeftskunde_2047.md) | Geschäftskunde | draft |

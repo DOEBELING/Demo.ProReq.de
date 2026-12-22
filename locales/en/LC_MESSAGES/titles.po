@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-22 23:34+0000\n"
+"POT-Creation-Date: 2026-12-22 23:43+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -17,6 +17,22 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Abholort_und_Zielort_angeben_2068.md
+msgid "Abholort und Zielort angeben"
+msgstr "Enter pickup place and destination"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Abholung_melden_2081.md
+msgid "Abholung melden"
+msgstr "Report the pickup"
+
+#: de/User_Journeys/Use_Cases/Abholung_und_Zustellung_melden_2058.md
+msgid "Abholung und Zustellung melden"
+msgstr "Report pickup and delivery"
+
+#: de/Qualitaetssicherung/Testfaelle/Abholung_und_Zustellung_mit_Unterschrift_2097.md
+msgid "Abholung und Zustellung mit Unterschrift"
+msgstr "Pickup and delivery with a signature"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Abnahme_sechs_Wochen_nach_dem_Go_live_1943.md
 msgid "Abnahme sechs Wochen nach dem Go-live"
@@ -99,6 +115,10 @@ msgstr "Sign-in only with the company account"
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Anmeldung_mit_zweitem_Faktor_1636.md
 msgid "Anmeldung mit zweitem Faktor"
 msgstr "Login with a second factor"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Anmeldung_mit_zweitem_Faktor_im_Kundenportal_2091.md
+msgid "Anmeldung mit zweitem Faktor im Kundenportal"
+msgstr "Sign-in with a second factor in the customer portal"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Anmeldung_nur_mit_dem_Firmenkonto_1617.md
 msgid "Anmeldung nur mit dem Firmenkonto"
@@ -357,6 +377,10 @@ msgstr ""
 msgid "Das Team, das die Qualität trägt"
 msgstr ""
 
+#: de/User_Journeys/Use_Cases/Das_gewuenschte_Zeitfenster_ist_voll_2062.md
+msgid "Das gewünschte Zeitfenster ist voll"
+msgstr "The time slot is full"
+
 #: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Daten_der_Buchungen_zeigen_den_wahren_Bedarf_an_Fahrzeugen_1213.md
 msgid "Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen"
 msgstr "Booking data shows the true need for vehicles"
@@ -411,6 +435,10 @@ msgstr "Name the driver within 5 working days"
 msgid "Den Fuhrpark auf einen Blick sehen"
 msgstr "See the fleet at a glance"
 
+#: de/User_Journeys/Use_Cases/Den_Stand_einer_Sendung_sehen_2066.md
+msgid "Den Stand einer Sendung sehen"
+msgstr "See the state of a shipment"
+
 #: de/Ueberblick/Personen/Dennis_Brandt_1109.md
 msgid "Dennis Brandt"
 msgstr "Dennis Brandt"
@@ -430,6 +458,10 @@ msgstr ""
 #: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Der_Fahrer_ist_innerhalb_von_5_Arbeitstagen_benannt_1220.md
 msgid "Der Fahrer ist innerhalb von 5 Arbeitstagen benannt"
 msgstr "The driver is named within 5 working days"
+
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Der_Festpreis_folgt_aus_Zone_und_Groesse_2051.md
+msgid "Der Festpreis folgt aus Zone und Größe"
+msgstr "The fixed price follows from zone and size"
 
 #: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Der_Fuhrpark_hat_die_richtige_Groesse_1224.md
 msgid "Der Fuhrpark hat die richtige Größe"
@@ -499,6 +531,10 @@ msgstr "The pillory opponents see Guardian Angel of the Month as recognition"
 #: de/Kommunikationsstrategie/Kommunikationsziele/Die_Pranger_Gegner_sehen_die_App_nicht_mehr_als_Ueberwachung_1161.md
 msgid "Die Pranger-Gegner sehen die App nicht mehr als Überwachung"
 msgstr "The pillory opponents no longer see the app as surveillance"
+
+#: de/Lasten_und_Pflichtenheft/Beschreibung_der_Ausgangssituation_Ist_Zustand/Die_Preiszonen_gelten_auch_im_Kundenportal_2050.md
+msgid "Die Preiszonen gelten auch im Kundenportal"
+msgstr "The price zones also apply in the customer portal"
 
 #: de/Projektorganisation/Risiken/Die_Product_Owner_des_Kunden_fehlt_im_Sommer_1050.md
 msgid "Die Product Owner des Kunden fehlt im Sommer"
@@ -599,6 +635,10 @@ msgstr "A third fewer speeding violations"
 msgid "Ein Testfall vor dem Review spart die Nacht danach"
 msgstr ""
 
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Ein_bestaetigter_Festpreis_steigt_nicht_2052.md
+msgid "Ein bestätigter Festpreis steigt nicht"
+msgstr "A confirmed fixed price does not rise"
+
 #: de/User_Journeys/Use_Cases/Ein_freies_Fahrzeug_sofort_buchen_1330.md
 msgid "Ein freies Fahrzeug sofort buchen"
 msgstr "Book a free vehicle right away"
@@ -627,9 +667,21 @@ msgstr "A customer route comes first"
 msgid "Eine Kurierfahrt nebenbei beauftragen"
 msgstr "Order a courier trip on the side"
 
+#: de/User_Journeys/Use_Cases/Eine_Kurierfahrt_stornieren_2063.md
+msgid "Eine Kurierfahrt stornieren"
+msgstr "Cancel a courier trip"
+
+#: de/User_Journeys/Use_Cases/Eine_Kurierfahrt_zum_Festpreis_beauftragen_2061.md
+msgid "Eine Kurierfahrt zum Festpreis beauftragen"
+msgstr "Order a courier trip at a fixed price"
+
 #: de/Geschaeftsprozesse/Geschaeftsregeln/Eine_Reservierung_verfaellt_nach_30_Minuten_1235.md
 msgid "Eine Reservierung verfällt nach 30 Minuten"
 msgstr "A reservation expires after 30 minutes"
+
+#: de/User_Journeys/Use_Cases/Eine_Sendung_abholen_und_zustellen_2064.md
+msgid "Eine Sendung abholen und zustellen"
+msgstr "Pick up and deliver a shipment"
 
 #: de/User_Journeys/User_Journeys/Eine_neue_Version_in_den_Einsatz_bringen_1904.md
 msgid "Eine neue Version in den Einsatz bringen"
@@ -650,6 +702,10 @@ msgstr ""
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ende_der_Fahrt_beim_Buchen_angeben_1401.md
 msgid "Ende der Fahrt beim Buchen angeben"
 msgstr "Enter the end of the trip when booking"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Entscheidung_des_Geschaeftskunden_sehen_2087.md
+msgid "Entscheidung des Geschäftskunden sehen"
+msgstr "See the decision of the business customer"
 
 #: de/Ueberblick/Meilensteine/Entscheidung_ueber_die_geschaetzte_Rueckkehr_2024.md
 msgid "Entscheidung über die geschätzte Rückkehr"
@@ -864,6 +920,10 @@ msgstr ""
 msgid "Felix Rademacher"
 msgstr "Felix Rademacher"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Festpreis_vor_dem_Auftrag_sehen_2070.md
+msgid "Festpreis vor dem Auftrag sehen"
+msgstr "See the fixed price before the order"
+
 #: de/Projektorganisation/Inhaltliche_Aenderungen/Fill_the_chapters_of_the_tender_and_performance_2018.md
 msgid "Fill the chapters of the tender and performance specification"
 msgstr ""
@@ -953,6 +1013,10 @@ msgstr "Book a free or reserved vehicle"
 msgid "Freigabe durch die Geschäftsführung"
 msgstr "Approval by the management"
 
+#: de/Qualitaetssicherung/Testfaelle/Fremde_Kurierauftraege_bleiben_unsichtbar_2100.md
+msgid "Fremde Kurieraufträge bleiben unsichtbar"
+msgstr "Foreign courier orders stay invisible"
+
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Fremde_Verstoesse_bleiben_verborgen_1644.md
 #: de/Qualitaetssicherung/Testfaelle/Fremde_Verstoesse_bleiben_verborgen_1532.md
 msgid "Fremde Verstöße bleiben verborgen"
@@ -1020,6 +1084,10 @@ msgstr "Does the estimated return belong in version v2?"
 msgid "Genug Kraftstoff oder Ladung für die nächste Tour"
 msgstr "Enough fuel or charge for the next route"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Gescheiterte_Zustellung_mit_Grund_melden_2085.md
+msgid "Gescheiterte Zustellung mit Grund melden"
+msgstr "Report a failed delivery with a reason"
+
 #: de/Anhang/AI_Rules/Geschlechtergerechte_Sprache_mit_Paarform_1812.md
 msgid "Geschlechtergerechte Sprache mit Paarform"
 msgstr "Gender-fair language with pair forms"
@@ -1037,6 +1105,10 @@ msgstr "Management"
 #, fuzzy
 msgid "Geschäftsführung (Rolle im Einsatz)"
 msgstr "Management"
+
+#: de/User_Journeys/Actors/Geschaeftskunde_2047.md
+msgid "Geschäftskunde"
+msgstr "Business customer"
 
 #: de/Kommunikationsstrategie/Bedarfe/Geschaeftskunden_dauerhaft_binden_2034.md
 msgid "Geschäftskunden dauerhaft binden"
@@ -1081,6 +1153,10 @@ msgstr "Go-live of version v2"
 #: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Grosse_Kunden_wollen_ohne_Telefon_bestellen_2040.md
 msgid "Große Kunden wollen ohne Telefon bestellen"
 msgstr "Large customers want to order without a phone"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Groesse_der_Sendung_waehlen_2069.md
+msgid "Größe der Sendung wählen"
+msgstr "Choose the size of the shipment"
 
 #: de/Ueberblick/Personen/Goekhan_Yilmaz_1107.md
 msgid "Gökhan Yılmaz"
@@ -1139,6 +1215,10 @@ msgstr ""
 msgid "IT des Kurierdienstes"
 msgstr "IT of the courier service"
 
+#: de/User_Journeys/Supporting_Use_Cases/Im_Kundenportal_anmelden_2060.md
+msgid "Im Kundenportal anmelden"
+msgstr "Sign in to the customer portal"
+
 #: de/Ueberblick/Personen/Ines_Hartwig_2027.md
 msgid "Ines Hartwig"
 msgstr "Ines Hartwig"
@@ -1162,6 +1242,10 @@ msgstr ""
 #: de/Kommunikationsstrategie/Kernbotschaften/Jeder_Brief_findet_seinen_Fahrer_1172.md
 msgid "Jeder Brief findet seinen Fahrer"
 msgstr "Every letter finds its driver"
+
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Jeder_Kurierauftrag_nennt_eine_Kostenstelle_2054.md
+msgid "Jeder Kurierauftrag nennt eine Kostenstelle"
+msgstr "Every courier order names a cost centre"
 
 #: de/Architektur/Randbedingungen/Pipeline/Jeder_Merge_nach_main_laeuft_durch_die_Pipeline_des_Kunden_1664.md
 msgid "Jeder Merge nach main läuft durch die Pipeline des Kunden"
@@ -1234,6 +1318,10 @@ msgstr "Concept acceptance"
 msgid "Konzeptfreigabe"
 msgstr "Concept approval"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kostenstelle_beim_Auftrag_angeben_2072.md
+msgid "Kostenstelle beim Auftrag angeben"
+msgstr "Enter the cost centre with the order"
+
 #: de/Architektur/Architecture_Decisions/Kotlin_Multiplatform_statt_zwei_nativer_Apps_1680.md
 msgid "Kotlin Multiplatform statt zwei nativer Apps"
 msgstr "Kotlin Multiplatform instead of two native apps"
@@ -1251,9 +1339,42 @@ msgstr "Critical incident accepted within 30 minutes"
 msgid "Kunden verstehen ihre Sammelrechnung ohne Rückfrage"
 msgstr "Customers understand their collective invoice without a question"
 
+#: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Kurierauftrag_2048.md
+msgid "Kurierauftrag"
+msgstr "Courier order"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kurierauftrag_bestaetigen_2074.md
+msgid "Kurierauftrag bestätigen"
+msgstr "Confirm the courier order"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kurierauftrag_bis_zur_Abholung_stornieren_2077.md
+msgid "Kurierauftrag bis zur Abholung stornieren"
+msgstr "Cancel a courier order until the pickup"
+
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Kurierauftrag_in_zwei_Minuten_2093.md
+msgid "Kurierauftrag in zwei Minuten"
+msgstr "Courier order in two minutes"
+
+#: de/Geschaeftsprozesse/Geschaeftsprozesse/Kurierauftrag_mit_dem_Kundenportal_2055.md
+msgid "Kurierauftrag mit dem Kundenportal"
+msgstr "Courier order with the customer portal"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kurierauftraege_der_eigenen_Tour_sehen_2080.md
+msgid "Kurieraufträge der eigenen Tour sehen"
+msgstr "See the courier orders of the own route"
+
 #: de/Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md
 msgid "Kurierfahrerinnen und Kurierfahrer"
 msgstr "Courier drivers"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kurierfahrt_beauftragen_2073.md
+#: de/User_Journeys/Use_Cases/Kurierfahrt_beauftragen_2057.md
+msgid "Kurierfahrt beauftragen"
+msgstr "Order the courier trip"
+
+#: de/Qualitaetssicherung/Testfaelle/Kurierfahrt_zum_Festpreis_beauftragen_2094.md
+msgid "Kurierfahrt zum Festpreis beauftragen"
+msgstr "Order a courier trip at a fixed price"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Kurzanleitung_und_Betriebshandbuch_1938.md
 msgid "Kurzanleitung und Betriebshandbuch"
@@ -1326,6 +1447,10 @@ msgstr "Mira Haas"
 msgid "Mit dem Firmenkonto anmelden"
 msgstr "Sign in with the company account"
 
+#: de/User_Journeys/Supporting_Use_Cases/Mit_dem_Kundenkonto_anmelden_2067.md
+msgid "Mit dem Kundenkonto anmelden"
+msgstr "Sign in with the customer account"
+
 #: de/Anhang/AI_Rules/Modalverben_im_Deutschen_1810.md
 msgid "Modalverben im Deutschen"
 msgstr "Modal verbs in German"
@@ -1368,6 +1493,10 @@ msgstr "Name of the Fleet App"
 msgid "Name der Fuhrpark-App in den App-Stores"
 msgstr "Name of the Fleet App in the app stores"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Name_des_Empfaengers_sehen_2090.md
+msgid "Name des Empfängers sehen"
+msgstr "See the name of the recipient"
+
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Namen_nur_fuer_Disposition_und_Fuhrparkleitung_1422.md
 msgid "Namen nur für Disposition und Fuhrparkleitung"
 msgstr "Names only for dispatch and fleet management"
@@ -1389,9 +1518,17 @@ msgstr "Check new screens with a screen reader"
 msgid "Neue Hauptversion von iOS oder Android in 30 Tagen"
 msgstr "New major version of iOS or Android within 30 days"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Neuen_Kurierauftrag_der_Disposition_zeigen_2075.md
+msgid "Neuen Kurierauftrag der Disposition zeigen"
+msgstr "Show the new courier order to dispatch"
+
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nicht_zugestellten_Push_Hinweis_wiederholen_1932.md
 msgid "Nicht zugestellten Push-Hinweis wiederholen"
 msgstr ""
+
+#: de/User_Journeys/Use_Cases/Niemand_nimmt_die_Sendung_an_2065.md
+msgid "Niemand nimmt die Sendung an"
+msgstr "Nobody accepts the shipment"
 
 #: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Niemand_sucht_mehr_nach_Schluessel_oder_Fahrzeug_1223.md
 msgid "Niemand sucht mehr nach Schlüssel oder Fahrzeug"
@@ -1400,6 +1537,10 @@ msgstr "Nobody looks for a key or a vehicle any more"
 #: de/Projektorganisation/Offene_Punkte/Nur_Android_oder_auch_iOS_in_Version_v1_1056.md
 msgid "Nur Android oder auch iOS in Version v1?"
 msgstr "Only Android or also iOS in version v1?"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nur_Kurierauftraege_der_eigenen_Firma_sehen_2092.md
+msgid "Nur Kurieraufträge der eigenen Firma sehen"
+msgstr "See only the courier orders of the own company"
 
 #: de/Architektur/Randbedingungen/Pipeline/Nur_die_Pipeline_signiert_1665.md
 msgid "Nur die Pipeline signiert"
@@ -1420,6 +1561,10 @@ msgstr "Book only with a checked driving licence"
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Naechstes_freies_Fahrzeug_nennen_1410.md
 msgid "Nächstes freies Fahrzeug nennen"
 msgstr "Name the next free vehicle"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Naechstes_freies_Zeitfenster_nennen_2076.md
+msgid "Nächstes freies Zeitfenster nennen"
+msgstr "Name the next free time slot"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Offenen_Fall_am_Vortag_des_Fristendes_eskalieren_1925.md
 msgid "Offenen Fall am Vortag des Fristendes eskalieren"
@@ -1679,6 +1824,14 @@ msgstr "Clear space and minimum size of the logo"
 msgid "Schätzt eine KI die Ankunft im Depot genau genug?"
 msgstr "Does an AI estimate the arrival in the depot precisely enough?"
 
+#: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Sendung_2049.md
+msgid "Sendung"
+msgstr "Shipment"
+
+#: de/User_Journeys/Use_Cases/Sendung_verfolgen_2059.md
+msgid "Sendung verfolgen"
+msgstr "Follow a shipment"
+
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Sitzung_endet_nach_14_Stunden_1637.md
 msgid "Sitzung endet nach 14 Stunden"
 msgstr "Session ends after 14 hours"
@@ -1726,6 +1879,34 @@ msgstr "Sprint review with fleet management"
 #: de/Projektorganisation/Teamvereinbarungen/Sprints_von_zwei_Wochen_1042.md
 msgid "Sprints von zwei Wochen"
 msgstr "Sprints of two weeks"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Stand_an_das_Kundenportal_weitergeben_2084.md
+msgid "Stand an das Kundenportal weitergeben"
+msgstr "Pass the state on to the customer portal"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Stand_jeder_Sendung_sehen_2088.md
+msgid "Stand jeder Sendung sehen"
+msgstr "See the state of every shipment"
+
+#: de/Qualitaetssicherung/Testfaelle/Stand_und_Empfaenger_einer_Sendung_sehen_2099.md
+msgid "Stand und Empfänger einer Sendung sehen"
+msgstr "See the state and the recipient of a shipment"
+
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Stornieren_ist_bis_zur_Abholung_kostenlos_2053.md
+msgid "Stornieren ist bis zur Abholung kostenlos"
+msgstr "Cancelling is free until the pickup"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Stornierung_bestaetigen_2078.md
+msgid "Stornierung bestätigen"
+msgstr "Confirm the cancellation"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Stornierung_der_Disposition_zeigen_2079.md
+msgid "Stornierung der Disposition zeigen"
+msgstr "Show the cancellation to dispatch"
+
+#: de/Qualitaetssicherung/Testfaelle/Stornierung_nur_bis_zur_Abholung_2096.md
+msgid "Stornierung nur bis zur Abholung"
+msgstr "Cancellation only until the pickup"
 
 #: de/Anhang/Begriffe/Strafzettel_1756.md
 msgid "Strafzettel"
@@ -1854,6 +2035,10 @@ msgstr "Report an unreadable photo"
 msgid "Unterlagenpaket zur Abnahme"
 msgstr ""
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Unterschrift_des_Empfaengers_erfassen_2082.md
+msgid "Unterschrift des Empfängers erfassen"
+msgstr "Record the signature of the recipient"
+
 #: de/Projektorganisation/Termine/User_Journey_Workshop_mit_Fahrern_und_Disposition_1023.md
 msgid "User-Journey-Workshop mit Fahrern und Disposition"
 msgstr "User journey workshop with drivers and dispatch"
@@ -1923,9 +2108,17 @@ msgstr "Warning fine"
 msgid "Vier-Augen-Prüfung des Konzepts mit dem Kunden"
 msgstr "Four-eyes review of the concept with the customer"
 
+#: de/Qualitaetssicherung/Testfaelle/Volles_Zeitfenster_fuehrt_zum_naechsten_freien_2095.md
+msgid "Volles Zeitfenster führt zum nächsten freien"
+msgstr "A full time slot leads to the next free one"
+
 #: de/User_Journeys/User_Journeys/Vom_Schluesselbrett_zur_Tour_1310.md
 msgid "Vom Schlüsselbrett zur Tour"
 msgstr "From the key board to the route"
+
+#: de/User_Journeys/User_Journeys/Von_der_Bestellung_bis_zur_Uebergabe_2056.md
+msgid "Von der Bestellung bis zur Übergabe"
+msgstr "From the order to the handover"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Vor_dem_Fristende_warnen_1460.md
 msgid "Vor dem Fristende warnen"
@@ -2043,6 +2236,10 @@ msgstr "Workshop on ticket upload with accounting"
 msgid "Wunschfahrzeug ist schon vergeben"
 msgstr "Desired vehicle is already taken"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Zeitfenster_der_Abholung_waehlen_2071.md
+msgid "Zeitfenster der Abholung wählen"
+msgstr "Choose the time slot of the pickup"
+
 #: de/Architektur/Randbedingungen/Zeit/Zeitpunkte_in_UTC_speichern_1660.md
 msgid "Zeitpunkte in UTC speichern"
 msgstr "Store points in time in UTC"
@@ -2063,6 +2260,10 @@ msgstr "Log access to tickets"
 msgid "Zustand jedes Fahrzeugs zeigen"
 msgstr "Show the state of every vehicle"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Zustellung_melden_2083.md
+msgid "Zustellung melden"
+msgstr "Report the delivery"
+
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Zwei_Server_fuer_den_Betrieb_ein_dritter_fuer_Test_1948.md
 msgid "Zwei Server für den Betrieb, ein dritter für Test"
 msgstr ""
@@ -2070,6 +2271,14 @@ msgstr ""
 #: de/Qualitaetssicherung/Testfaelle/Zweiter_Faktor_bei_der_Anmeldung_1531.md
 msgid "Zweiter Faktor bei der Anmeldung"
 msgstr "Second factor at login"
+
+#: de/Qualitaetssicherung/Testfaelle/Zweiter_Versuch_nach_geschlossener_Tuer_2098.md
+msgid "Zweiter Versuch nach geschlossener Tür"
+msgstr "Second attempt after a closed door"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Zwischen_zweitem_Versuch_und_Rueckgabe_waehlen_2086.md
+msgid "Zwischen zweitem Versuch und Rückgabe wählen"
+msgstr "Choose between a second attempt and a return"
 
 #: de/Projektorganisation/Inhaltliche_Aenderungen/approved_ARC6_1592_RQ_1666_3_1982.md
 msgid "approved (ARC6#1592, RQ#1666 +3)"
@@ -2292,6 +2501,10 @@ msgstr "Change freeze for the Christmas business"
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Oeffentliche_Rangliste_Bleifuss_des_Monats_1464.md
 msgid "Öffentliche Rangliste „Bleifuß des Monats“"
 msgstr "Public ranking “Lead Foot of the Month”"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueber_die_Zustellung_benachrichtigen_2089.md
+msgid "Über die Zustellung benachrichtigen"
+msgstr "Inform about the delivery"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueber_einen_zugeordneten_Fall_informieren_1447.md
 msgid "Über einen zugeordneten Fall informieren"

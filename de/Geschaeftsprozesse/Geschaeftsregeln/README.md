@@ -19,3 +19,7 @@ Dieses Kapitel enthält die Regeln des Geschäfts, die gelten, gleich welches Sy
 | [RQ#1238](Eine_Kundentour_geht_vor_1238.md) | Eine Kundentour geht vor | pre-approved |
 | [RQ#1239](Genug_Kraftstoff_oder_Ladung_fuer_die_naechste_Tour_1239.md) | Genug Kraftstoff oder Ladung für die nächste Tour | draft |
 | [RQ#1240](Hoechstens_eine_Privatfahrt_pro_Woche_1240.md) | Höchstens eine Privatfahrt pro Woche | idea |
+| [RQ#2051](Der_Festpreis_folgt_aus_Zone_und_Groesse_2051.md) | Der Festpreis folgt aus Zone und Größe | draft |
+| [RQ#2052](Ein_bestaetigter_Festpreis_steigt_nicht_2052.md) | Ein bestätigter Festpreis steigt nicht | draft |
+| [RQ#2053](Stornieren_ist_bis_zur_Abholung_kostenlos_2053.md) | Stornieren ist bis zur Abholung kostenlos | draft |
+| [RQ#2054](Jeder_Kurierauftrag_nennt_eine_Kostenstelle_2054.md) | Jeder Kurierauftrag nennt eine Kostenstelle | draft |

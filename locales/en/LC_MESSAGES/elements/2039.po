@@ -24,7 +24,7 @@ msgstr ""
 msgid "CO#2039 Jede fünfte Sammelrechnung löst eine Rückfrage aus"
 msgstr ""
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Jede_fuenfte_Sammelrechnung_loest_eine_Rueckfrage_aus_2039.md:11
+#: ../../../../../de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Jede_fuenfte_Sammelrechnung_loest_eine_Rueckfrage_aus_2039.md:11
 msgid ""
 "Der Kurierdienst schickt jeden Monat rund 600 Sammelrechnungen. Bei etwa "
 "120 davon fragt der Kunde nach. Meistens fehlt eine Kostenstelle, oder "
@@ -34,7 +34,7 @@ msgstr ""
 " about 120 of them the customer asks a question. Usually a cost centre is"
 " missing, or a surcharge is not explained."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Jede_fuenfte_Sammelrechnung_loest_eine_Rueckfrage_aus_2039.md:13
+#: ../../../../../de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Jede_fuenfte_Sammelrechnung_loest_eine_Rueckfrage_aus_2039.md:13
 msgid ""
 "Die Buchhaltung sucht dann den Auftragszettel und fragt die Disposition. "
 "Das kostet beide Seiten Zeit, und der Kunde zahlt später. Sandra Okafor "

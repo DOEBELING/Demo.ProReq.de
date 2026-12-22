@@ -24,7 +24,7 @@ msgstr ""
 msgid "CO#2040 Große Kunden wollen ohne Telefon bestellen"
 msgstr ""
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Grosse_Kunden_wollen_ohne_Telefon_bestellen_2040.md:11
+#: ../../../../../de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Grosse_Kunden_wollen_ohne_Telefon_bestellen_2040.md:11
 msgid ""
 "Drei der zehn größten Geschäftskunden haben 2026 gefragt, ob sie online "
 "bestellen können. Ihre Rahmenverträge laufen 2027 aus. Mit einem "
@@ -34,7 +34,7 @@ msgstr ""
 "can order online. Their framework contracts end in 2027. With a customer "
 "portal, sales can keep these customers and win new ones."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Grosse_Kunden_wollen_ohne_Telefon_bestellen_2040.md:13
+#: ../../../../../de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Grosse_Kunden_wollen_ohne_Telefon_bestellen_2040.md:13
 msgid ""
 "Aufträge aus dem Portal kommen außerdem vollständig an. Die Disposition "
 "muss sie nicht mehr abschreiben."

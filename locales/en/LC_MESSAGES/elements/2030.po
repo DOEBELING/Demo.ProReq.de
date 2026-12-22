@@ -24,7 +24,7 @@ msgstr ""
 msgid "PE#2030 Vertrieb und Marketing"
 msgstr ""
 
-#: ../../../../../tr/de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Vertrieb_und_Marketing_2030.md:14
+#: ../../../../../de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Vertrieb_und_Marketing_2030.md:14
 msgid ""
 "Zwei Personen betreuen die Geschäftskunden und verhandeln die "
 "Rahmenverträge. Sie bestellen selbst keine Kurierfahrten. Sie hören als "

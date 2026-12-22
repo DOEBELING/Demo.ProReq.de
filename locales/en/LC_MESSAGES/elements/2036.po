@@ -24,7 +24,7 @@ msgstr ""
 msgid "CS#2036 Will eine Abholung zusagen, ohne zu telefonieren"
 msgstr "CS#2036 Wants to promise a pickup without a phone call"
 
-#: ../../../../../tr/de/Kommunikationsstrategie/Motive/Will_eine_Abholung_zusagen_ohne_zu_telefonieren_2036.md:10
+#: ../../../../../de/Kommunikationsstrategie/Motive/Will_eine_Abholung_zusagen_ohne_zu_telefonieren_2036.md:10
 msgid ""
 "In der Praxis wartet ein Patient auf seine Krone. Aylin will dort sofort "
 "sagen können, wann der Kurier kommt. Sie will dafür nicht erst in einer "

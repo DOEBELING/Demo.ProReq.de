@@ -23,3 +23,4 @@ Dieses Kapitel enthält die Anforderungen an die Qualität des Systems, etwa an 
 | [RQ#1642](Neue_Hauptversion_von_iOS_oder_Android_in_30_Tagen_1642.md) | Neue Hauptversion von iOS oder Android in 30 Tagen | pre-approved |
 | [RQ#1643](Kritische_Stoerung_in_30_Minuten_angenommen_1643.md) | Kritische Störung in 30 Minuten angenommen | approved |
 | [RQ#1644](Fremde_Verstoesse_bleiben_verborgen_1644.md) | Fremde Verstöße bleiben verborgen | approved |
+| [RQ#2093](Kurierauftrag_in_zwei_Minuten_2093.md) | Kurierauftrag in zwei Minuten | draft |

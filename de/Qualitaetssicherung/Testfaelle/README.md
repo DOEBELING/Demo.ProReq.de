@@ -40,3 +40,10 @@ Dieses Kapitel enthält die Testfälle des Projekts, den Wohnort jedes Testfalls
 | [TC#1531](Zweiter_Faktor_bei_der_Anmeldung_1531.md) | Zweiter Faktor bei der Anmeldung | approved |
 | [TC#1532](Fremde_Verstoesse_bleiben_verborgen_1532.md) | Fremde Verstöße bleiben verborgen | specified |
 | [TC#1533](Bildschirmleser_auf_dem_Buchungsbildschirm_1533.md) | Bildschirmleser auf dem Buchungsbildschirm | approved |
+| [TC#2094](Kurierfahrt_zum_Festpreis_beauftragen_2094.md) | Kurierfahrt zum Festpreis beauftragen | draft |
+| [TC#2095](Volles_Zeitfenster_fuehrt_zum_naechsten_freien_2095.md) | Volles Zeitfenster führt zum nächsten freien | draft |
+| [TC#2096](Stornierung_nur_bis_zur_Abholung_2096.md) | Stornierung nur bis zur Abholung | draft |
+| [TC#2097](Abholung_und_Zustellung_mit_Unterschrift_2097.md) | Abholung und Zustellung mit Unterschrift | draft |
+| [TC#2098](Zweiter_Versuch_nach_geschlossener_Tuer_2098.md) | Zweiter Versuch nach geschlossener Tür | draft |
+| [TC#2099](Stand_und_Empfaenger_einer_Sendung_sehen_2099.md) | Stand und Empfänger einer Sendung sehen | draft |
+| [TC#2100](Fremde_Kurierauftraege_bleiben_unsichtbar_2100.md) | Fremde Kurieraufträge bleiben unsichtbar | draft |

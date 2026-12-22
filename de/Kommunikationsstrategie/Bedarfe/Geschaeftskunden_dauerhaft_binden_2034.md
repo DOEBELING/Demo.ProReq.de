@@ -3,7 +3,7 @@ id: 2034
 type: need
 title: Geschäftskunden dauerhaft binden
 kind: requirement_need
-status: idea
+status: draft
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/162
 ---

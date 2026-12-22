@@ -24,7 +24,7 @@ msgstr ""
 msgid "PE#2028 Aylin Kaya"
 msgstr ""
 
-#: ../../../../../tr/de/Ueberblick/Personen/Aylin_Kaya_2028.md:16
+#: ../../../../../de/Ueberblick/Personen/Aylin_Kaya_2028.md:16
 msgid ""
 "Aylin beauftragt fast jeden Tag eine Kurierfahrt vom Labor in eine "
 "Zahnarztpraxis. Am Monatsende prüft sie die Sammelrechnung. Sie bringt "

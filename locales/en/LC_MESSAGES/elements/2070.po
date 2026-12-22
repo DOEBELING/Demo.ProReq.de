@@ -1,0 +1,54 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2070.md:3
+msgid "RQ#2070 Festpreis vor dem Auftrag sehen"
+msgstr ""
+
+#: ../../source/elements/2070.md:11
+msgid ""
+"Das Kundenportal muss dem Geschäftskunden den Festpreis zeigen, bevor er "
+"die Kurierfahrt beauftragt."
+msgstr ""
+"The customer portal shall show the business customer the fixed price "
+"before they order the courier trip."
+
+#: ../../source/elements/2070.md
+msgid "Kundennutzen"
+msgstr ""
+
+#: ../../source/elements/2070.md:18
+msgid ""
+"[CS#2036 Will eine Abholung zusagen, ohne zu telefonieren](2036.md): "
+"Aylin kennt den Preis sofort und muss dafür niemanden anrufen."
+msgstr ""
+"[CS#2036 Wants to promise a pickup without a phone call](2036.md): Aylin "
+"knows the price at once and does not have to call anybody for it."
+
+#: ../../source/elements/2070.md:19
+msgid ""
+"[CS#2037 Will dem Kunden mehr bieten als einen Rabatt](2037.md): Ines "
+"zeigt im Gespräch einen festen Preis statt eines Rabatts."
+msgstr ""
+"[CS#2037 Wants to offer the customer more than a discount](2037.md): In a"
+" conversation, Ines shows a fixed price instead of a discount."
+

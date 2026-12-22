@@ -1,0 +1,127 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2056.md:3
+msgid "UJ#2056 Von der Bestellung bis zur Übergabe"
+msgstr ""
+
+#: ../../source/elements/2056.md
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/elements/2056.md:13
+msgid ""
+"Aylin weiß, dass die Krone rechtzeitig in der Praxis ist, und hat dafür "
+"niemanden angerufen."
+msgstr ""
+"Aylin knows that the crown is at the practice in time, and she has not "
+"called anybody for it."
+
+#: ../../../../../de/User_Journeys/User_Journeys/Von_der_Bestellung_bis_zur_Uebergabe_2056.md:15
+msgid ""
+"Ein Geschäftskunde beauftragt eine Kurierfahrt zum Festpreis und verfolgt"
+" sie bis zur Übergabe. Der Kurierdienst meldet jeden Schritt selbst."
+msgstr ""
+"A business customer orders a courier trip at a fixed price and follows it"
+" until the handover. The courier service reports every step itself."
+
+#: ../../source/elements/2056.md:43
+msgid "Aylin muss am Vormittag eine Krone in eine Zahnarztpraxis schicken."
+msgstr "In the morning, Aylin has to send a crown to a dental practice."
+
+#: ../../../../../de/User_Journeys/User_Journeys/Von_der_Bestellung_bis_zur_Uebergabe_2056.md:17
+msgid "**Beispiel**"
+msgstr "**Example**"
+
+#: ../../../../../de/User_Journeys/User_Journeys/Von_der_Bestellung_bis_zur_Uebergabe_2056.md:19
+msgid ""
+"Aylin arbeitet im Dentallabor Wackelzahn. Eine Krone muss vor 13:00 Uhr "
+"in einer Praxis in Erlangen sein. Sie sieht im Kundenportal den Festpreis"
+" und beauftragt die Fahrt. Lena holt die Krone ab und stellt sie zu. Um "
+"12:20 Uhr sieht Aylin, wer die Krone angenommen hat."
+msgstr ""
+"Aylin works at the dental lab Wackelzahn. A crown has to be at a practice"
+" in Erlangen before 13:00. She sees the fixed price in the customer "
+"portal and orders the trip. Lena picks up the crown and delivers it. At "
+"12:20 Aylin sees who accepted the crown."
+
+#: ../../source/elements/2056.md:50
+msgid ""
+"Die Sendung ist im zugesagten Zeitfenster zugestellt. Preis und "
+"Kostenstelle stehen fest."
+msgstr ""
+"The shipment is delivered in the promised time slot. The price and the "
+"cost centre are fixed."
+
+#: ../../source/elements/2056.md:91
+msgid "[PE#1301 Fahrerin oder Fahrer](1301.md)"
+msgstr ""
+
+#: ../../source/elements/2056.md:92 ../../source/elements/2056.md:95
+msgid "Primary Actor von"
+msgstr ""
+
+#: ../../source/elements/2056.md:93 ../../source/elements/2056.md:104
+#: ../../source/elements/2056.md:107
+msgid "[UC#2058 Abholung und Zustellung melden](2058.md)"
+msgstr ""
+
+#: ../../source/elements/2056.md:94 ../../source/elements/2056.md:106
+msgid "[PE#2047 Geschäftskunde](2047.md)"
+msgstr ""
+
+#: ../../source/elements/2056.md:96 ../../source/elements/2056.md:98
+#: ../../source/elements/2056.md:101
+msgid "[UC#2057 Kurierfahrt beauftragen](2057.md)"
+msgstr ""
+
+#: ../../source/elements/2056.md:97 ../../source/elements/2056.md:110
+#: ../../source/elements/2056.md:113
+msgid "[UC#2059 Sendung verfolgen](2059.md)"
+msgstr ""
+
+#: ../../source/elements/2056.md:99 ../../source/elements/2056.md:105
+#: ../../source/elements/2056.md:111 ../../source/elements/2056.md:117
+msgid "Supporting Actor"
+msgstr ""
+
+#: ../../source/elements/2056.md:100 ../../source/elements/2056.md:112
+msgid "[PE#1302 Disponentin oder Disponent](1302.md)"
+msgstr ""
+
+#: ../../source/elements/2056.md:102 ../../source/elements/2056.md:108
+#: ../../source/elements/2056.md:114
+msgid "bindet ein"
+msgstr ""
+
+#: ../../source/elements/2056.md:103 ../../source/elements/2056.md:115
+msgid "[UC#2060 Im Kundenportal anmelden](2060.md)"
+msgstr ""
+
+#: ../../source/elements/2056.md:109 ../../source/elements/2056.md:116
+msgid "[UC#1329 Mit dem Firmenkonto anmelden](1329.md)"
+msgstr ""
+
+#: ../../source/elements/2056.md:118
+msgid "[CX#1601 Firmenkonto](1601.md)"
+msgstr ""
+

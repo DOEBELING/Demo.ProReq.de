@@ -1,0 +1,454 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2047.md:3
+msgid "PE#2047 Geschäftskunde"
+msgstr ""
+
+#: ../../../../../de/User_Journeys/Actors/Geschaeftskunde_2047.md:10
+msgid ""
+"Eine Person, die für ihre Firma Kurierfahrten beauftragt, z. B. Aylin. "
+"Sie will eine Fahrt nebenbei bestellen, den Stand ohne Anruf sehen und am"
+" Monatsende eine Rechnung bekommen, die sie versteht."
+msgstr ""
+"A person who orders courier trips for their company, for example Aylin. "
+"She wants to order a trip on the side, see the state without a phone call"
+" and get an invoice at the end of the month that she understands."
+
+#: ../../source/elements/2047.md:23
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"none\" data-"
+"doc=\"elements/2032\" data-id=\"2032\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:24 ../../source/elements/2047.md:31
+#: ../../source/elements/2047.md:38 ../../source/elements/2047.md:59
+#: ../../source/elements/2047.md:66
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:25
+msgid "[Eine Kurierfahrt nebenbei beauftragen](2032.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:27
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#2032</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:28 ../../source/elements/2047.md:63
+#: ../../source/elements/2047.md:70 ../../source/elements/2047.md:96
+#: ../../source/elements/2047.md:121 ../../source/elements/2047.md:130
+#: ../../source/elements/2047.md:139 ../../source/elements/2047.md:148
+#: ../../source/elements/2047.md:169 ../../source/elements/2047.md:178
+#: ../../source/elements/2047.md:187 ../../source/elements/2047.md:208
+#: ../../source/elements/2047.md:217 ../../source/elements/2047.md:244
+#: ../../source/elements/2047.md:266
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:29 ../../source/elements/2047.md:36
+#: ../../source/elements/2047.md:64 ../../source/elements/2047.md:71
+#: ../../source/elements/2047.md:99 ../../source/elements/2047.md:124
+#: ../../source/elements/2047.md:133 ../../source/elements/2047.md:142
+#: ../../source/elements/2047.md:151 ../../source/elements/2047.md:172
+#: ../../source/elements/2047.md:181 ../../source/elements/2047.md:190
+#: ../../source/elements/2047.md:211 ../../source/elements/2047.md:220
+#: ../../source/elements/2047.md:245 ../../source/elements/2047.md:267
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:30
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-pr=\"none\" data-"
+"doc=\"elements/2033\" data-id=\"2033\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:32
+msgid "[Die Sammelrechnung ohne Rückfrage verstehen](2033.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:34
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#2033</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:35
+msgid ""
+"<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span class=\"ss\""
+" data-v=\"idea\"></span><span class=\"proreq-visually-"
+"hidden\">idea</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:37
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-pr=\"none\" data-"
+"doc=\"elements/2040\" data-id=\"2040\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:39
+msgid "[Große Kunden wollen ohne Telefon bestellen](2040.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:41
+msgid ""
+"<span class=\"tb-sl\">Geschäftschance <span class=\"tb-"
+"no\">#2040</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:42
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:43
+msgid ""
+"<span class=\"c-co\" title=\"Open business opportunity\" "
+"data-k=\"st:occurred\"><span class=\"cs\" data-c=\"chance\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 3.8-10.2 "
+"10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span><span class=\"proreq-visually-hidden\">Open business"
+" opportunity</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:58
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"none\" data-"
+"doc=\"elements/2035\" data-id=\"2035\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:60
+msgid "[Will die Monatsrechnung ohne Rückfrage freigeben](2035.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:62
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#2035</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:65
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"none\" data-"
+"doc=\"elements/2036\" data-id=\"2036\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:67
+msgid "[Will eine Abholung zusagen, ohne zu telefonieren](2036.md)"
+msgstr "[Wants to promise a pickup without a phone call](2036.md)"
+
+#: ../../source/elements/2047.md:69
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#2036</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:91
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2056\" data-"
+"id=\"2056\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"user_journey\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:92
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Use Case "
+"#2057)\" data-k=\"pr:1:i2057\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:93
+msgid "[Von der Bestellung bis zur Übergabe](2056.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:95
+msgid ""
+"<span class=\"tb-sl\">User Journey <span class=\"tb-"
+"no\">#2056</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:97 ../../source/elements/2047.md:122
+#: ../../source/elements/2047.md:131 ../../source/elements/2047.md:140
+#: ../../source/elements/2047.md:149 ../../source/elements/2047.md:170
+#: ../../source/elements/2047.md:179 ../../source/elements/2047.md:188
+#: ../../source/elements/2047.md:209 ../../source/elements/2047.md:218
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:98 ../../source/elements/2047.md:123
+#: ../../source/elements/2047.md:132 ../../source/elements/2047.md:141
+#: ../../source/elements/2047.md:150 ../../source/elements/2047.md:171
+#: ../../source/elements/2047.md:180 ../../source/elements/2047.md:189
+#: ../../source/elements/2047.md:210 ../../source/elements/2047.md:219
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:116
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"1\" data-"
+"doc=\"elements/2057\" data-id=\"2057\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:117
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2061)\" data-k=\"pr:1:i2061\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:118
+msgid "[Kurierfahrt beauftragen](2057.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:120
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#2057</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:125
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"1\" data-"
+"doc=\"elements/2061\" data-id=\"2061\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:126 ../../source/elements/2047.md:174
+#: ../../source/elements/2047.md:213 ../../source/elements/2047.md:240
+#: ../../source/elements/2047.md:262
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:127
+msgid "[Eine Kurierfahrt zum Festpreis beauftragen](2061.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:129
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#2061</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:134
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/2062\" data-id=\"2062\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:135 ../../source/elements/2047.md:144
+#: ../../source/elements/2047.md:183
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:136
+msgid "[Das gewünschte Zeitfenster ist voll](2062.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:138
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#2062</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:143
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/2063\" data-id=\"2063\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:145
+msgid "[Eine Kurierfahrt stornieren](2063.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:147
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#2063</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:164
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"1\" data-"
+"doc=\"elements/2058\" data-id=\"2058\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:165
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2064)\" data-k=\"pr:1:i2064\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:166
+msgid "[Abholung und Zustellung melden](2058.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:168
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#2058</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:173
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"1\" data-"
+"doc=\"elements/2064\" data-id=\"2064\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:175
+msgid "[Eine Sendung abholen und zustellen](2064.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:177
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#2064</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:182
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/2065\" data-id=\"2065\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:184
+msgid "[Niemand nimmt die Sendung an](2065.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:186
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#2065</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:203
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"1\" data-"
+"doc=\"elements/2059\" data-id=\"2059\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:204
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2066)\" data-k=\"pr:1:i2066\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:205
+msgid "[Sendung verfolgen](2059.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:207
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#2059</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:212
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"1\" data-"
+"doc=\"elements/2066\" data-id=\"2066\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:214
+msgid "[Den Stand einer Sendung sehen](2066.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:216
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#2066</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:239
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"1\" data-"
+"doc=\"elements/2029\" data-id=\"2029\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:241
+msgid "[Geschäftskunden mit regelmäßigen Sendungen](2029.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:243
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#2029</span></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:261
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"1\" data-"
+"doc=\"elements/2046\" data-id=\"2046\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2047.md:263
+msgid "[Die Schnellfreigeber](2046.md)"
+msgstr ""
+
+#: ../../source/elements/2047.md:265
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#2046</span></span>"
+msgstr ""
+

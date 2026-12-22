@@ -24,7 +24,7 @@ msgstr ""
 msgid "PE#2031 Vertrieb und Marketing"
 msgstr ""
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Organisation_und_Rollen/Vertrieb_und_Marketing_2031.md:12
+#: ../../../../../de/Geschaeftsprozesse/Organisation_und_Rollen/Vertrieb_und_Marketing_2031.md:12
 msgid ""
 "Der Vertrieb gewinnt und betreut die Geschäftskunden des Kurierdienstes. "
 "Er verhandelt Preise und Rahmenverträge und verantwortet den Auftritt "

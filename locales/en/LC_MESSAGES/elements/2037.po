@@ -24,7 +24,7 @@ msgstr ""
 msgid "CS#2037 Will dem Kunden mehr bieten als einen Rabatt"
 msgstr ""
 
-#: ../../../../../tr/de/Kommunikationsstrategie/Motive/Will_dem_Kunden_mehr_bieten_als_einen_Rabatt_2037.md:10
+#: ../../../../../de/Kommunikationsstrategie/Motive/Will_dem_Kunden_mehr_bieten_als_einen_Rabatt_2037.md:10
 msgid ""
 "Ines will im Gespräch mit einem Großkunden etwas zeigen, das der "
 "Mitbewerber nicht hat. Über den Preis zu reden, macht ihr keinen Spaß und"

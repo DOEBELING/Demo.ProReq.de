@@ -24,7 +24,7 @@ msgstr ""
 msgid "CS#2035 Will die Monatsrechnung ohne Rückfrage freigeben"
 msgstr ""
 
-#: ../../../../../tr/de/Kommunikationsstrategie/Motive/Will_die_Monatsrechnung_ohne_Rueckfrage_freigeben_2035.md:10
+#: ../../../../../de/Kommunikationsstrategie/Motive/Will_die_Monatsrechnung_ohne_Rueckfrage_freigeben_2035.md:10
 msgid ""
 "Aylin will die Rechnung einmal lesen, abzeichnen und weglegen. Jede "
 "Position, die sie nicht erklären kann, kostet sie einen Anruf und eine "

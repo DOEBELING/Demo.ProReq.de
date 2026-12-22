@@ -1,0 +1,191 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2096.md:3
+msgid "TC#2096 Stornierung nur bis zur Abholung"
+msgstr ""
+
+#: ../../source/elements/2096.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2096.md:11
+msgid "Zwei Kurieraufträge: „A-1001“ ist beauftragt, „A-1002“ ist abgeholt."
+msgstr "Two courier orders: \"A-1001\" is ordered, \"A-1002\" is picked up."
+
+#: ../../source/elements/2096.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2096.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2096.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2096.md:21
+msgid "Testkonto „kunde-01“."
+msgstr "Test account \"kunde-01\"."
+
+#: ../../source/elements/2096.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2096.md:26
+msgid ""
+"Nach Schritt 1 ist „A-1001“ storniert, und das Kundenportal nennt 0 €. In"
+" Schritt 2 lässt sich „A-1002“ nicht stornieren. In Schritt 3 steht "
+"„A-1001“ als entfallen in der Liste."
+msgstr ""
+"After step 1, \"A-1001\" is cancelled, and the customer portal names €0. "
+"In step 2, \"A-1002\" cannot be cancelled. In step 3, \"A-1001\" is "
+"marked as off in the list."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stornierung_nur_bis_zur_Abholung_2096.md:16
+msgid "„kunde-01“ storniert „A-1001“."
+msgstr "\"kunde-01\" cancels \"A-1001\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stornierung_nur_bis_zur_Abholung_2096.md:17
+msgid "„kunde-01“ versucht, „A-1002“ zu stornieren."
+msgstr "\"kunde-01\" tries to cancel \"A-1002\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stornierung_nur_bis_zur_Abholung_2096.md:18
+msgid "„dispo-01“ öffnet die Liste der Kurieraufträge."
+msgstr "\"dispo-01\" opens the list of the courier orders."
+
+#: ../../source/elements/2096.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2096.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2077\" data-"
+"id=\"2077\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2096.md:44 ../../source/elements/2096.md:53
+#: ../../source/elements/2096.md:62
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #2063)\" data-k=\"pr:2:i2063\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2096.md:45
+msgid ""
+"[Der Geschäftskunde muss einen Kurierauftrag bis zur Abholung stornieren "
+"können.](2077.md)"
+msgstr ""
+"[The business customer shall be able to cancel a courier order until the "
+"pickup.](2077.md)"
+
+#: ../../source/elements/2096.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2077</span></span>"
+msgstr ""
+
+#: ../../source/elements/2096.md:48 ../../source/elements/2096.md:57
+#: ../../source/elements/2096.md:66
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2096.md:49 ../../source/elements/2096.md:58
+#: ../../source/elements/2096.md:67
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2096.md:50 ../../source/elements/2096.md:59
+#: ../../source/elements/2096.md:68
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2096.md:51 ../../source/elements/2096.md:60
+#: ../../source/elements/2096.md:69
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2096.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2078\" data-"
+"id=\"2078\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2096.md:54
+msgid ""
+"[Das Kundenportal muss dem Geschäftskunden jede Stornierung mit ihren "
+"Kosten bestätigen.](2078.md)"
+msgstr ""
+"[The customer portal shall confirm every cancellation with its cost to "
+"the business customer.](2078.md)"
+
+#: ../../source/elements/2096.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2078</span></span>"
+msgstr ""
+
+#: ../../source/elements/2096.md:61
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2079\" data-"
+"id=\"2079\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2096.md:63
+msgid ""
+"[Das Kundenportal muss der Disposition eine Stornierung innerhalb einer "
+"Minute zeigen.](2079.md)"
+msgstr ""
+"[The customer portal shall show a cancellation to dispatch within one "
+"minute.](2079.md)"
+
+#: ../../source/elements/2096.md:65
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2079</span></span>"
+msgstr ""
+
+#: ../../source/elements/2096.md:76
+msgid "Verknüpfungen"
+msgstr ""
+

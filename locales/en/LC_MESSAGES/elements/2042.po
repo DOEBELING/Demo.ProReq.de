@@ -24,7 +24,7 @@ msgstr ""
 msgid "GO#2042 Die meisten Aufträge kommen über das Kundenportal"
 msgstr ""
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Die_meisten_Auftraege_kommen_ueber_das_Kundenportal_2042.md:15
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Die_meisten_Auftraege_kommen_ueber_das_Kundenportal_2042.md:15
 msgid ""
 "Geschäftskunden beauftragen ihre Kurierfahrten selbst. Das Telefon bleibt"
 " für Sonderfälle."

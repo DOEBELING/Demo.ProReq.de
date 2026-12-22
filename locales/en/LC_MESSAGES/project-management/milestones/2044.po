@@ -24,7 +24,7 @@ msgstr ""
 msgid "EV#2044 Go-live des Kundenportals"
 msgstr ""
 
-#: ../../../../../tr/de/Ueberblick/Meilensteine/Go_live_des_Kundenportals_2044.md:11
+#: ../../../../../de/Ueberblick/Meilensteine/Go_live_des_Kundenportals_2044.md:11
 msgid ""
 "Das Kundenportal startet mit den Geschäftskunden, die fast jeden Tag eine"
 " Sendung schicken. Die übrigen Kunden folgen im Laufe des Jahres."
