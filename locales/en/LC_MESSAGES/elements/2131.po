@@ -1,0 +1,161 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2131.md:3
+msgid "TC#2131 Zuschlag erst ab der elften Minute"
+msgstr ""
+
+#: ../../source/elements/2131.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2131.md:11
+msgid ""
+"„A-1006“ und „A-1007“ gehören zur Tour von „fahrerin-01“ und sind "
+"beauftragt."
+msgstr ""
+"\"A-1006\" and \"A-1007\" belong to the route of \"fahrerin-01\" and are "
+"ordered."
+
+#: ../../source/elements/2131.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2131.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2131.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2131.md:21
+msgid "Testkonto „fahrerin-01“; Wartezeit 9 Minuten und 14 Minuten."
+msgstr "Test account \"fahrerin-01\"; waiting time 9 minutes and 14 minutes."
+
+#: ../../source/elements/2131.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2131.md:26
+msgid ""
+"Nach Schritt 1 steht an „A-1006“ eine Wartezeit von 9 Minuten ohne "
+"Zuschlag. Nach Schritt 2 stehen an „A-1007“ 14 Minuten und ein Zuschlag."
+msgstr ""
+"After step 1, \"A-1006\" has a waiting time of 9 minutes without a "
+"surcharge. After step 2, \"A-1007\" has 14 minutes and a surcharge."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zuschlag_erst_ab_der_elften_Minute_2131.md:16
+msgid "„fahrerin-01“ erfasst an „A-1006“ 9 Minuten Wartezeit."
+msgstr "\"fahrerin-01\" records 9 minutes of waiting time at \"A-1006\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zuschlag_erst_ab_der_elften_Minute_2131.md:17
+msgid "„fahrerin-01“ erfasst an „A-1007“ 14 Minuten Wartezeit."
+msgstr "\"fahrerin-01\" records 14 minutes of waiting time at \"A-1007\"."
+
+#: ../../source/elements/2131.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2131.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2113\" data-"
+"id=\"2113\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2131.md:44 ../../source/elements/2131.md:53
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #2109)\" data-k=\"pr:2:i2109\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2131.md:45
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die Wartezeit bei einer Abholung "
+"erfassen können.](2113.md)"
+msgstr ""
+"[The driver shall be able to record the waiting time at a "
+"pickup.](2113.md)"
+
+#: ../../source/elements/2131.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2113</span></span>"
+msgstr ""
+
+#: ../../source/elements/2131.md:48 ../../source/elements/2131.md:57
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2131.md:49 ../../source/elements/2131.md:58
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2131.md:50 ../../source/elements/2131.md:59
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2131.md:51 ../../source/elements/2131.md:60
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2131.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2114\" data-"
+"id=\"2114\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2131.md:54
+msgid ""
+"[Die Fuhrpark-App muss die Dauer der Wartezeit und den Zuschlag am "
+"Kurierauftrag vermerken.](2114.md)"
+msgstr ""
+"[The Fleet App shall note the length of the waiting time and the "
+"surcharge at the courier order.](2114.md)"
+
+#: ../../source/elements/2131.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2114</span></span>"
+msgstr ""
+
+#: ../../source/elements/2131.md:67
+msgid "Verknüpfungen"
+msgstr ""
+

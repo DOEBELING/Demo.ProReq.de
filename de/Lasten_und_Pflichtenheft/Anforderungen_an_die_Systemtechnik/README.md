@@ -35,3 +35,4 @@ Dieses Kapitel enthält die Randbedingungen an die Technik des Systems: vorgegeb
 | [RQ#1948](Zwei_Server_fuer_den_Betrieb_ein_dritter_fuer_Test_1948.md) | Zwei Server für den Betrieb, ein dritter für Test | specified |
 | [RQ#1949](Verteilung_ueber_die_App_Stores_fuer_Firmen_1949.md) | Verteilung über die App-Stores für Firmen | specified |
 | [RQ#1950](Texterkennung_Schnittstelle_Version_3_1950.md) | Texterkennung Schnittstelle Version 3 | specified |
+| [RQ#2129](Sammelrechnung_als_E_Rechnung_2129.md) | Sammelrechnung als E-Rechnung | draft |

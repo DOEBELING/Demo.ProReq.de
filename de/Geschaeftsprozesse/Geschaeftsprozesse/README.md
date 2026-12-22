@@ -15,3 +15,4 @@ Dieses Kapitel beschreibt die Prozesse des Geschäfts, wie sie heute sind und wi
 | [UC#1205](Fuehrerscheinkontrolle_1205.md) | Führerscheinkontrolle | pre-approved |
 | [UC#2038](Auftragsannahme_und_Sammelrechnung_heute_2038.md) | Auftragsannahme und Sammelrechnung heute | draft |
 | [UC#2055](Kurierauftrag_mit_dem_Kundenportal_2055.md) | Kurierauftrag mit dem Kundenportal | draft |
+| [UC#2105](Sammelrechnung_mit_dem_Kundenportal_2105.md) | Sammelrechnung mit dem Kundenportal | draft |

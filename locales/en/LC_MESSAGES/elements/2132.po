@@ -1,0 +1,247 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2132.md:3
+msgid "TC#2132 Sammelrechnungen für Mai verschicken"
+msgstr ""
+
+#: ../../source/elements/2132.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2132.md:11
+msgid ""
+"„kunde-01“ hat im Mai 3 zugestellte und 1 stornierten Kurierauftrag. "
+"„kunde-02“ hat im April 100 € und im Mai 250 €."
+msgstr ""
+"In May, \"kunde-01\" has 3 delivered courier orders and 1 cancelled one. "
+"\"kunde-02\" has €100 in April and €250 in May."
+
+#: ../../source/elements/2132.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2132.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2132.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2132.md:21
+msgid "Testkonten „buchhaltung-01“, „kunde-01“ und „kunde-02“; Monat Mai 2027."
+msgstr ""
+"Test accounts \"buchhaltung-01\", \"kunde-01\" and \"kunde-02\"; month "
+"May 2027."
+
+#: ../../source/elements/2132.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2132.md:26
+msgid ""
+"Nach Schritt 1 hat die Rechnung von „kunde-01“ 3 Positionen. Die Rechnung"
+" von „kunde-02“ ist als auffällig markiert. Nach Schritt 2 haben beide "
+"Konten eine E-Mail, und die Finanzbuchhaltung hat zwei Rechnungen mit "
+"Kundennummer, Betrag und Fälligkeit."
+msgstr ""
+"After step 1, the invoice of \"kunde-01\" has 3 items. The invoice of "
+"\"kunde-02\" is marked as standing out. After step 2, both accounts have "
+"an email, and Financial accounting has two invoices with the customer "
+"number, the amount and the due date."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Sammelrechnungen_fuer_Mai_verschicken_2132.md:16
+msgid "„buchhaltung-01“ erstellt die Sammelrechnungen für Mai 2027."
+msgstr "\"buchhaltung-01\" creates the collective invoices for May 2027."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Sammelrechnungen_fuer_Mai_verschicken_2132.md:17
+msgid "„buchhaltung-01“ verschickt alle Sammelrechnungen."
+msgstr "\"buchhaltung-01\" sends all collective invoices."
+
+#: ../../source/elements/2132.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2132.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2115\" data-"
+"id=\"2115\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:44 ../../source/elements/2132.md:53
+#: ../../source/elements/2132.md:62 ../../source/elements/2132.md:71
+#: ../../source/elements/2132.md:80
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2110)\" data-k=\"pr:1:i2110\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:45
+msgid ""
+"[Das Kundenportal muss je Geschäftskunde alle zugestellten Kurieraufträge"
+" eines Monats zu einer Sammelrechnung zusammenfassen.](2115.md)"
+msgstr ""
+"[The customer portal shall put all delivered courier orders of a month "
+"together into one collective invoice per business customer.](2115.md)"
+
+#: ../../source/elements/2132.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2115</span></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:48 ../../source/elements/2132.md:57
+#: ../../source/elements/2132.md:66 ../../source/elements/2132.md:75
+#: ../../source/elements/2132.md:84
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:49 ../../source/elements/2132.md:58
+#: ../../source/elements/2132.md:67 ../../source/elements/2132.md:76
+#: ../../source/elements/2132.md:85
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:50 ../../source/elements/2132.md:59
+#: ../../source/elements/2132.md:68 ../../source/elements/2132.md:77
+#: ../../source/elements/2132.md:86
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:51 ../../source/elements/2132.md:60
+#: ../../source/elements/2132.md:69 ../../source/elements/2132.md:78
+#: ../../source/elements/2132.md:87
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2116\" data-"
+"id=\"2116\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:54
+msgid ""
+"[Das Kundenportal muss der Buchhaltung jede Sammelrechnung zeigen, deren "
+"Betrag mehr als doppelt so hoch ist wie im Vormonat.](2116.md)"
+msgstr ""
+"[The customer portal shall show accounting every collective invoice whose"
+" amount is more than twice as high as in the month before.](2116.md)"
+
+#: ../../source/elements/2132.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2116</span></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:61
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2117\" data-"
+"id=\"2117\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:63
+msgid ""
+"[Die Buchhaltung muss alle Sammelrechnungen eines Monats in einem Schritt"
+" verschicken können.](2117.md)"
+msgstr ""
+"[Accounting shall be able to send all collective invoices of a month in "
+"one step.](2117.md)"
+
+#: ../../source/elements/2132.md:65
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2117</span></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:70
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2118\" data-"
+"id=\"2118\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:72
+msgid ""
+"[Das Kundenportal muss jeden Geschäftskunden per E-Mail über seine neue "
+"Sammelrechnung benachrichtigen.](2118.md)"
+msgstr ""
+"[The customer portal shall inform every business customer about their new"
+" collective invoice by email.](2118.md)"
+
+#: ../../source/elements/2132.md:74
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2118</span></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:79
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2119\" data-"
+"id=\"2119\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:81
+msgid ""
+"[Das Kundenportal muss jede versendete Sammelrechnung mit Kundennummer, "
+"Betrag und Fälligkeit an die Finanzbuchhaltung übergeben.](2119.md)"
+msgstr ""
+"[The customer portal shall hand every sent collective invoice over to "
+"Financial accounting with the customer number, the amount and the due "
+"date.](2119.md)"
+
+#: ../../source/elements/2132.md:83
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2119</span></span>"
+msgstr ""
+
+#: ../../source/elements/2132.md:94
+msgid "Verknüpfungen"
+msgstr ""
+

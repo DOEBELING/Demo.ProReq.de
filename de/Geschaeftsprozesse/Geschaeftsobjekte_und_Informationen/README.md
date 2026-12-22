@@ -17,3 +17,4 @@ Dieses Kapitel beschreibt die Dinge, mit denen das Geschäft arbeitet, und die I
 | [CX#1256](Beleg_1256.md) | Beleg | approved |
 | [CX#2048](Kurierauftrag_2048.md) | Kurierauftrag | draft |
 | [CX#2049](Sendung_2049.md) | Sendung | draft |
+| [CX#2101](Sammelrechnung_2101.md) | Sammelrechnung | draft |

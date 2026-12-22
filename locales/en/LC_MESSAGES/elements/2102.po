@@ -1,0 +1,58 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2102.md:3
+msgid "CX#2102 Finanzbuchhaltung"
+msgstr ""
+
+#: ../../../../../de/Architektur/External_Systems/Finanzbuchhaltung_2102.md:9
+msgid ""
+"Das Programm, mit dem die Buchhaltung des Kurierdienstes Rechnungen und "
+"Zahlungen bucht. Es ist nicht die Lohnbuchhaltung (CX#1603)."
+msgstr ""
+"The program that the accounting of the courier service uses to post "
+"invoices and payments. It is not the payroll accounting (CX#1603)."
+
+#: ../../../../../de/Architektur/External_Systems/Finanzbuchhaltung_2102.md:11
+msgid ""
+"**Das Kundenportal sendet:** jede versendete Sammelrechnung mit "
+"Kundennummer, Betrag und Fälligkeit."
+msgstr ""
+"**The customer portal sends:** every sent collective invoice with the "
+"customer number, the amount and the due date."
+
+#: ../../../../../de/Architektur/External_Systems/Finanzbuchhaltung_2102.md:12
+msgid ""
+"**Das Kundenportal erhält:** nichts. Zahlungen verfolgt die Buchhaltung "
+"weiter in ihrem Programm."
+msgstr ""
+"**The customer portal receives:** nothing. Accounting still follows "
+"payments in its own program."
+
+#: ../../../../../de/Architektur/External_Systems/Finanzbuchhaltung_2102.md:13
+msgid "**Verantwortlich:** die Buchhaltung, Sandra Okafor (PE#1113)."
+msgstr "**Responsible:** accounting, Sandra Okafor (PE#1113)."
+
+#: ../../source/elements/2102.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

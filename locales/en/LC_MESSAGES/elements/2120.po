@@ -1,0 +1,47 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2120.md:3
+msgid "RQ#2120 Jede Position einer Fahrt zuordnen"
+msgstr ""
+
+#: ../../source/elements/2120.md:11
+msgid ""
+"Das Kundenportal muss zu jeder Position einer Sammelrechnung Datum, "
+"Strecke, Kostenstelle und Preis zeigen."
+msgstr ""
+"The customer portal shall show the date, the route, the cost centre and "
+"the price for every item of a collective invoice."
+
+#: ../../source/elements/2120.md
+msgid "Kundennutzen"
+msgstr ""
+
+#: ../../source/elements/2120.md:18
+msgid ""
+"[CS#2035 Will die Monatsrechnung ohne Rückfrage freigeben](2035.md): "
+"Aylin erkennt jede Fahrt wieder und sucht nicht in alten E-Mails."
+msgstr ""
+"[CS#2035 Wants to approve the monthly invoice without a "
+"question](2035.md): Aylin recognises every trip and does not search in "
+"old emails."
+

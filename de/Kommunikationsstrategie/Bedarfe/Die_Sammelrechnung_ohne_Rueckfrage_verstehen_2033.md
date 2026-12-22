@@ -4,7 +4,7 @@ type: need
 title: Die Sammelrechnung ohne Rückfrage verstehen
 kind: requirement_need
 subkind: routine
-status: idea
+status: draft
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/162
 ---
