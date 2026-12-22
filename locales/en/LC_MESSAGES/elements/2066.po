@@ -1,0 +1,67 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2066.md:3
+msgid "FL#2066 Den Stand einer Sendung sehen"
+msgstr ""
+
+#: ../../../../../de/User_Journeys/Use_Cases/Den_Stand_einer_Sendung_sehen_2066.md:13
+msgid "Um 11:40 Uhr ruft die Praxis bei Aylin an und fragt nach der Krone."
+msgstr "At 11:40, the practice calls Aylin and asks about the crown."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Den_Stand_einer_Sendung_sehen_2066.md:15
+msgid "**Anmelden.** Aylin meldet sich im Kundenportal an (UC#2060)."
+msgstr "**Sign in.** Aylin signs in to the customer portal (UC#2060)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Den_Stand_einer_Sendung_sehen_2066.md:16
+msgid ""
+"**Stand sehen.** Das Kundenportal zeigt Aylin, dass die Krone seit 11:12 "
+"Uhr unterwegs ist (RQ#2088). Sie sagt es der Praxis noch am Telefon."
+msgstr ""
+"**See the state.** The customer portal shows Aylin that the crown has "
+"been on the way since 11:12 (RQ#2088). She tells the practice while still"
+" on the phone."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Den_Stand_einer_Sendung_sehen_2066.md:17
+msgid ""
+"**Nachricht erhalten.** Das Kundenportal benachrichtigt Aylin um 12:20 "
+"Uhr per E-Mail über die Zustellung (RQ#2089)."
+msgstr ""
+"**Get the message.** The customer portal informs Aylin about the delivery"
+" by email at 12:20 (RQ#2089)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Den_Stand_einer_Sendung_sehen_2066.md:18
+msgid ""
+"**Empfänger sehen.** Das Kundenportal zeigt Aylin, wer die Krone "
+"angenommen hat (RQ#2090)."
+msgstr ""
+"**See the recipient.** The customer portal shows Aylin who accepted the "
+"crown (RQ#2090)."
+
+#: ../../source/elements/2066.md:10
+msgid ""
+"Aylin kann der Praxis sagen, wo die Krone ist, ohne den Kurierdienst "
+"anzurufen."
+msgstr ""
+"Aylin can tell the practice where the crown is without calling the "
+"courier service."
+

@@ -1,0 +1,195 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2099.md:3
+msgid "TC#2099 Stand und Empfänger einer Sendung sehen"
+msgstr ""
+
+#: ../../source/elements/2099.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2099.md:11
+msgid "„A-1005“ ist seit 11:12 Uhr abgeholt."
+msgstr "\"A-1005\" has been picked up since 11:12."
+
+#: ../../source/elements/2099.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2099.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2099.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2099.md:21
+msgid ""
+"Testkonto „kunde-01“ mit einer E-Mail-Adresse der Testumgebung; "
+"Empfängerin „Dr. Muster“."
+msgstr ""
+"Test account \"kunde-01\" with an email address of the test environment; "
+"recipient \"Dr. Muster\"."
+
+#: ../../source/elements/2099.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2099.md:26
+msgid ""
+"In Schritt 1 steht „abgeholt, 11:12 Uhr“ da. Nach Schritt 2 kommt eine "
+"E-Mail zur Zustellung an. In Schritt 3 stehen „Dr. Muster“ und die "
+"Uhrzeit der Zustellung da."
+msgstr ""
+"In step 1, \"picked up, 11:12\" is shown. After step 2, an email about "
+"the delivery arrives. In step 3, \"Dr. Muster\" and the time of the "
+"delivery are shown."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stand_und_Empfaenger_einer_Sendung_sehen_2099.md:16
+msgid "„kunde-01“ öffnet „A-1005“."
+msgstr "\"kunde-01\" opens \"A-1005\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stand_und_Empfaenger_einer_Sendung_sehen_2099.md:17
+msgid "„fahrerin-01“ meldet die Zustellung mit der Unterschrift von „Dr. Muster“."
+msgstr "\"fahrerin-01\" reports the delivery with the signature of \"Dr. Muster\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stand_und_Empfaenger_einer_Sendung_sehen_2099.md:18
+msgid "„kunde-01“ öffnet „A-1005“ noch einmal."
+msgstr "\"kunde-01\" opens \"A-1005\" again."
+
+#: ../../source/elements/2099.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2099.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2088\" data-"
+"id=\"2088\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2099.md:44 ../../source/elements/2099.md:53
+#: ../../source/elements/2099.md:62
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2066)\" data-k=\"pr:1:i2066\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2099.md:45
+msgid ""
+"[Der Geschäftskunde muss zu jeder eigenen Sendung den aktuellen Stand mit"
+" Uhrzeit sehen können.](2088.md)"
+msgstr ""
+"[The business customer shall be able to see the current state of each of "
+"their own shipments with the time.](2088.md)"
+
+#: ../../source/elements/2099.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2088</span></span>"
+msgstr ""
+
+#: ../../source/elements/2099.md:48 ../../source/elements/2099.md:57
+#: ../../source/elements/2099.md:66
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2099.md:49 ../../source/elements/2099.md:58
+#: ../../source/elements/2099.md:67
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2099.md:50 ../../source/elements/2099.md:59
+#: ../../source/elements/2099.md:68
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2099.md:51 ../../source/elements/2099.md:60
+#: ../../source/elements/2099.md:69
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2099.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2089\" data-"
+"id=\"2089\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2099.md:54
+msgid ""
+"[Das Kundenportal muss den Geschäftskunden per E-Mail über jede "
+"Zustellung benachrichtigen.](2089.md)"
+msgstr ""
+"[The customer portal shall inform the business customer about every "
+"delivery by email.](2089.md)"
+
+#: ../../source/elements/2099.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2089</span></span>"
+msgstr ""
+
+#: ../../source/elements/2099.md:61
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2090\" data-"
+"id=\"2090\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2099.md:63
+msgid ""
+"[Der Geschäftskunde muss sehen können, wer eine Sendung wann angenommen "
+"hat.](2090.md)"
+msgstr ""
+"[The business customer shall be able to see who accepted a shipment and "
+"when.](2090.md)"
+
+#: ../../source/elements/2099.md:65
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2090</span></span>"
+msgstr ""
+
+#: ../../source/elements/2099.md:76
+msgid "Verknüpfungen"
+msgstr ""
+

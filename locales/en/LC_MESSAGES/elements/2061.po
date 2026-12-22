@@ -1,0 +1,103 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2061.md:3
+msgid "FL#2061 Eine Kurierfahrt zum Festpreis beauftragen"
+msgstr ""
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_zum_Festpreis_beauftragen_2061.md:14
+msgid ""
+"Am Dienstag um 10:20 Uhr ist im Dentallabor Wackelzahn eine Krone fertig."
+" Die Praxis in Erlangen braucht sie vor 13:00 Uhr."
+msgstr ""
+"On Tuesday at 10:20, a crown is ready at the dental lab Wackelzahn. The "
+"practice in Erlangen needs it before 13:00."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_zum_Festpreis_beauftragen_2061.md:16
+msgid "**Anmelden.** Aylin meldet sich im Kundenportal an (UC#2060)."
+msgstr "**Sign in.** Aylin signs in to the customer portal (UC#2060)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_zum_Festpreis_beauftragen_2061.md:17
+msgid ""
+"**Strecke angeben.** Aylin gibt das Labor in Fürth als Abholort und die "
+"Praxis in Erlangen als Zielort an (RQ#2068)."
+msgstr ""
+"**Enter the route.** Aylin enters the lab in Fürth as the pickup place "
+"and the practice in Erlangen as the destination (RQ#2068)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_zum_Festpreis_beauftragen_2061.md:18
+msgid "**Größe wählen.** Aylin wählt „Paket bis 10 kg“ (RQ#2069)."
+msgstr "**Choose the size.** Aylin chooses \"parcel up to 10 kg\" (RQ#2069)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_zum_Festpreis_beauftragen_2061.md:19
+msgid ""
+"**Festpreis sehen.** Das Kundenportal zeigt den Festpreis von 24,90 € "
+"netto (RQ#2070, RQ#2051)."
+msgstr ""
+"**See the fixed price.** The customer portal shows the fixed price of "
+"€24.90 net (RQ#2070, RQ#2051)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_zum_Festpreis_beauftragen_2061.md:20
+msgid ""
+"**Zeitfenster wählen.** Aylin wählt die Abholung zwischen 11:00 und 11:30"
+" Uhr (RQ#2071)."
+msgstr ""
+"**Choose the time slot.** Aylin chooses the pickup between 11:00 and "
+"11:30 (RQ#2071)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_zum_Festpreis_beauftragen_2061.md:21
+msgid ""
+"**Kostenstelle angeben.** Aylin gibt die Kostenstelle „Zahnersatz“ an "
+"(RQ#2072, RQ#2054)."
+msgstr ""
+"**Enter the cost centre.** Aylin enters the cost centre \"Zahnersatz\" "
+"(RQ#2072, RQ#2054)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_zum_Festpreis_beauftragen_2061.md:22
+msgid "**Beauftragen.** Aylin beauftragt die Kurierfahrt (RQ#2073)."
+msgstr "**Order.** Aylin orders the courier trip (RQ#2073)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_zum_Festpreis_beauftragen_2061.md:23
+msgid ""
+"**Bestätigung erhalten.** Das Kundenportal bestätigt Aylin den "
+"Kurierauftrag mit Festpreis und Zeitfenster (RQ#2074, RQ#2052)."
+msgstr ""
+"**Get the confirmation.** The customer portal confirms the courier order "
+"with the fixed price and the time slot to Aylin (RQ#2074, RQ#2052)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_zum_Festpreis_beauftragen_2061.md:24
+msgid ""
+"**Disposition informieren.** Das Kundenportal zeigt den neuen "
+"Kurierauftrag der Disposition (RQ#2075). Aylin packt die Krone ein und "
+"arbeitet weiter."
+msgstr ""
+"**Inform dispatch.** The customer portal shows the new courier order to "
+"dispatch (RQ#2075). Aylin packs the crown and carries on with her work."
+
+#: ../../source/elements/2061.md:10
+msgid ""
+"Aylin hat eine Kurierfahrt zum Festpreis beauftragt und kennt das "
+"Zeitfenster der Abholung."
+msgstr ""
+"Aylin has ordered a courier trip at a fixed price and knows the time slot"
+" of the pickup."
+

@@ -1,0 +1,54 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2049.md:3
+msgid "CX#2049 Sendung"
+msgstr ""
+
+#: ../../source/elements/2049.md:8
+msgid ""
+"Das, was der Kurierdienst für einen Geschäftskunden befördert, etwa ein "
+"Umschlag oder ein Paket."
+msgstr ""
+"What the courier service carries for a business customer, for example an "
+"envelope or a parcel."
+
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Sendung_2049.md:15
+msgid ""
+"Eine Sendung ist ein Umschlag, ein Paket bis 10 kg oder ein Paket bis 30 "
+"kg. Schwerere Sendungen befördert der Kurierdienst nur nach Absprache."
+msgstr ""
+"A shipment is an envelope, a parcel up to 10 kg or a parcel up to 30 kg. "
+"The courier service carries heavier shipments only by arrangement."
+
+#: ../../source/elements/2049.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/2049.md:19
+msgid "Zustände"
+msgstr ""
+
+#: ../../source/elements/2049.md:20
+msgid "wartet auf Abholung, unterwegs, beim Empfänger"
+msgstr "waiting for pickup, on the way, with the recipient"
+

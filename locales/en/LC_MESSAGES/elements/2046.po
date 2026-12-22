@@ -36,7 +36,7 @@ msgstr ""
 "With the customer portal I order the trip next to my work. At the end of "
 "the month I recognise every line of the invoice and approve it."
 
-#: ../../../../../tr/de/Kommunikationsstrategie/Zielgruppen/Die_Schnellfreigeber_2046.md:16
+#: ../../../../../de/Kommunikationsstrategie/Zielgruppen/Die_Schnellfreigeber_2046.md:16
 msgid ""
 "Menschen, die für ihre Firma fast jeden Tag eine Kurierfahrt bestellen "
 "und am Monatsende die Rechnung prüfen. Sie haben viele Aufgaben zugleich "
@@ -48,7 +48,7 @@ msgstr ""
 "and do not remember order numbers. They accept a new tool if it is faster"
 " than a phone call with the very first order."
 
-#: ../../../../../tr/de/Kommunikationsstrategie/Zielgruppen/Die_Schnellfreigeber_2046.md:18
+#: ../../../../../de/Kommunikationsstrategie/Zielgruppen/Die_Schnellfreigeber_2046.md:18
 msgid ""
 "Ihr Kernmotiv: Sie wollen die Monatsrechnung ohne Rückfrage freigeben "
 "(CS#2035)."

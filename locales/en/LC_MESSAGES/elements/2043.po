@@ -24,7 +24,7 @@ msgstr ""
 msgid "GO#2043 Das Kundenportal ist im April 2027 im Einsatz"
 msgstr ""
 
-#: ../../../../../tr/de/Projektorganisation/Projektziele/Das_Kundenportal_ist_im_April_2027_im_Einsatz_2043.md:10
+#: ../../../../../de/Projektorganisation/Projektziele/Das_Kundenportal_ist_im_April_2027_im_Einsatz_2043.md:10
 msgid ""
 "Im April 2027 beauftragt der erste Geschäftskunde eine Kurierfahrt im "
 "Kundenportal. Das Portal startet zusammen mit Version v2 der Fuhrpark-App"

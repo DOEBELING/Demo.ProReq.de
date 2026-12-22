@@ -1,0 +1,73 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2048.md:3
+msgid "CX#2048 Kurierauftrag"
+msgstr ""
+
+#: ../../source/elements/2048.md:8
+msgid ""
+"Die Bestellung eines Geschäftskunden, eine Sendung zu einem Festpreis von"
+" einem Ort zu einem anderen zu bringen."
+msgstr ""
+"The order of a business customer to bring a shipment from one place to "
+"another for a fixed price."
+
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Kurierauftrag_2048.md:12
+msgid ""
+"Ein Kurierauftrag nennt Abholort, Zielort, Größe der Sendung, "
+"Zeitfenster, Kostenstelle und Festpreis. Er gehört zu genau einer Sendung"
+" (CX#2049)."
+msgstr ""
+"A courier order names the pickup place, the destination, the size of the "
+"shipment, the time slot, the cost centre and the fixed price. It belongs "
+"to exactly one shipment (CX#2049)."
+
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Kurierauftrag_2048.md:14
+msgid ""
+"Er ist **beauftragt**, bis die Fahrerin die Sendung übernimmt. Dann ist "
+"er **abgeholt**. Mit der Unterschrift des Empfängers ist er "
+"**zugestellt**. Nimmt niemand die Sendung an, ist er **nicht "
+"zugestellt**. Bis zur Abholung kann der Geschäftskunde ihn "
+"**stornieren**."
+msgstr ""
+"It is **ordered** until the driver takes over the shipment. Then it is "
+"**picked up**. With the signature of the recipient it is **delivered**. "
+"If nobody accepts the shipment, it is **not delivered**. Until the "
+"pickup, the business customer can **cancel** it."
+
+#: ../../source/elements/2048.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/2048.md:19
+msgid "Zustände"
+msgstr ""
+
+#: ../../source/elements/2048.md:20
+msgid "beauftragt, abgeholt, zugestellt, nicht zugestellt, storniert"
+msgstr "ordered, picked up, delivered, not delivered, cancelled"
+
+#: ../../source/elements/2048.md:23
+msgid "Verknüpfungen"
+msgstr ""
+

@@ -1,0 +1,187 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2098.md:3
+msgid "TC#2098 Zweiter Versuch nach geschlossener Tür"
+msgstr ""
+
+#: ../../source/elements/2098.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2098.md:11
+msgid "„A-1004“ ist abgeholt und gehört zur Tour von „fahrerin-01“."
+msgstr "\"A-1004\" is picked up and belongs to the route of \"fahrerin-01\"."
+
+#: ../../source/elements/2098.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2098.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2098.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2098.md:21
+msgid "Testkonten „fahrerin-01“ und „kunde-01“; Grund „geschlossen“."
+msgstr "Test accounts \"fahrerin-01\" and \"kunde-01\"; reason \"closed\"."
+
+#: ../../source/elements/2098.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2098.md:26
+msgid ""
+"Nach Schritt 1 zeigt das Kundenportal „nicht zugestellt“ mit dem Grund "
+"und zwei Möglichkeiten. Nach Schritt 2 zeigt die Fuhrpark-App „zweiter "
+"Versuch, 14:00 Uhr“."
+msgstr ""
+"After step 1, the customer portal shows \"not delivered\" with the reason"
+" and two choices. After step 2, the Fleet App shows \"second attempt, "
+"14:00\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zweiter_Versuch_nach_geschlossener_Tuer_2098.md:16
+msgid "„fahrerin-01“ meldet, dass die Praxis geschlossen ist."
+msgstr "\"fahrerin-01\" reports that the practice is closed."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zweiter_Versuch_nach_geschlossener_Tuer_2098.md:17
+msgid "„kunde-01“ wählt den zweiten Versuch um 14:00 Uhr."
+msgstr "\"kunde-01\" chooses the second attempt at 14:00."
+
+#: ../../source/elements/2098.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2098.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2085\" data-"
+"id=\"2085\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2098.md:44 ../../source/elements/2098.md:53
+#: ../../source/elements/2098.md:62
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #2065)\" data-k=\"pr:2:i2065\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2098.md:45
+msgid ""
+"[Die Fahrerin oder der Fahrer muss eine gescheiterte Zustellung mit ihrem"
+" Grund melden können.](2085.md)"
+msgstr ""
+"[The driver shall be able to report a failed delivery with its "
+"reason.](2085.md)"
+
+#: ../../source/elements/2098.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2085</span></span>"
+msgstr ""
+
+#: ../../source/elements/2098.md:48 ../../source/elements/2098.md:57
+#: ../../source/elements/2098.md:66
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2098.md:49 ../../source/elements/2098.md:58
+#: ../../source/elements/2098.md:67
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2098.md:50 ../../source/elements/2098.md:59
+#: ../../source/elements/2098.md:68
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2098.md:51 ../../source/elements/2098.md:60
+#: ../../source/elements/2098.md:69
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2098.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2086\" data-"
+"id=\"2086\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2098.md:54
+msgid ""
+"[Der Geschäftskunde muss nach einer gescheiterten Zustellung zwischen "
+"einem zweiten Versuch und der Rückgabe wählen können.](2086.md)"
+msgstr ""
+"[After a failed delivery, the business customer shall be able to choose "
+"between a second attempt and a return.](2086.md)"
+
+#: ../../source/elements/2098.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2086</span></span>"
+msgstr ""
+
+#: ../../source/elements/2098.md:61
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2087\" data-"
+"id=\"2087\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2098.md:63
+msgid ""
+"[Die Fuhrpark-App muss der Fahrerin oder dem Fahrer die Entscheidung des "
+"Geschäftskunden zeigen.](2087.md)"
+msgstr ""
+"[The Fleet App shall show the driver the decision of the business "
+"customer.](2087.md)"
+
+#: ../../source/elements/2098.md:65
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2087</span></span>"
+msgstr ""
+
+#: ../../source/elements/2098.md:76
+msgid "Verknüpfungen"
+msgstr ""
+

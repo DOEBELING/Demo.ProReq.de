@@ -24,7 +24,7 @@ msgstr ""
 msgid "PE#2027 Ines Hartwig"
 msgstr ""
 
-#: ../../../../../tr/de/Ueberblick/Personen/Ines_Hartwig_2027.md:16
+#: ../../../../../de/Ueberblick/Personen/Ines_Hartwig_2027.md:16
 msgid ""
 "Ines kennt die rund 600 Geschäftskunden des Kurierdienstes und besucht "
 "die größten selbst. Sie bringt deren Wünsche in das Projekt ein. Vom "

@@ -1,0 +1,246 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2097.md:3
+msgid "TC#2097 Abholung und Zustellung mit Unterschrift"
+msgstr ""
+
+#: ../../source/elements/2097.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2097.md:11
+msgid "„A-1003“ gehört zur Tour von „fahrerin-01“ und ist beauftragt."
+msgstr "\"A-1003\" belongs to the route of \"fahrerin-01\" and is ordered."
+
+#: ../../source/elements/2097.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2097.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2097.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2097.md:21
+msgid "Testkonten „fahrerin-01“ und „kunde-01“; Empfängerin „Dr. Muster“."
+msgstr "Test accounts \"fahrerin-01\" and \"kunde-01\"; recipient \"Dr. Muster\"."
+
+#: ../../source/elements/2097.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2097.md:26
+msgid ""
+"In Schritt 1 stehen Abholort, Zielort und Zeitfenster da. Nach Schritt 2 "
+"zeigt das Kundenportal in höchstens einer Minute „abgeholt“. In Schritt 3"
+" verlangt die Fuhrpark-App die Unterschrift. Nach Schritt 4 zeigt das "
+"Kundenportal „zugestellt“ und „Dr. Muster“."
+msgstr ""
+"In step 1, the pickup place, the destination and the time slot are shown."
+" After step 2, the customer portal shows \"picked up\" within one minute."
+" In step 3, the Fleet App asks for the signature. After step 4, the "
+"customer portal shows \"delivered\" and \"Dr. Muster\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Abholung_und_Zustellung_mit_Unterschrift_2097.md:16
+msgid "„fahrerin-01“ öffnet die Kurieraufträge der Tour."
+msgstr "\"fahrerin-01\" opens the courier orders of the route."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Abholung_und_Zustellung_mit_Unterschrift_2097.md:17
+msgid "„fahrerin-01“ meldet die Abholung von „A-1003“."
+msgstr "\"fahrerin-01\" reports the pickup of \"A-1003\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Abholung_und_Zustellung_mit_Unterschrift_2097.md:18
+msgid "„fahrerin-01“ meldet die Zustellung ohne Unterschrift."
+msgstr "\"fahrerin-01\" reports the delivery without a signature."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Abholung_und_Zustellung_mit_Unterschrift_2097.md:19
+msgid ""
+"„Dr. Muster“ unterschreibt, und „fahrerin-01“ meldet die Zustellung noch "
+"einmal."
+msgstr "\"Dr. Muster\" signs, and \"fahrerin-01\" reports the delivery again."
+
+#: ../../source/elements/2097.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2097.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2080\" data-"
+"id=\"2080\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:44 ../../source/elements/2097.md:53
+#: ../../source/elements/2097.md:62 ../../source/elements/2097.md:71
+#: ../../source/elements/2097.md:80
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2064)\" data-k=\"pr:1:i2064\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:45
+msgid ""
+"[Die Fahrerin oder der Fahrer muss alle Kurieraufträge der eigenen Tour "
+"mit Abholort, Zielort und Zeitfenster sehen können.](2080.md)"
+msgstr ""
+"[The driver shall be able to see all courier orders of their own route "
+"with the pickup place, the destination and the time slot.](2080.md)"
+
+#: ../../source/elements/2097.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2080</span></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:48 ../../source/elements/2097.md:57
+#: ../../source/elements/2097.md:66 ../../source/elements/2097.md:75
+#: ../../source/elements/2097.md:84
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:49 ../../source/elements/2097.md:58
+#: ../../source/elements/2097.md:67 ../../source/elements/2097.md:76
+#: ../../source/elements/2097.md:85
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:50 ../../source/elements/2097.md:59
+#: ../../source/elements/2097.md:68 ../../source/elements/2097.md:77
+#: ../../source/elements/2097.md:86
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:51 ../../source/elements/2097.md:60
+#: ../../source/elements/2097.md:69 ../../source/elements/2097.md:78
+#: ../../source/elements/2097.md:87
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2081\" data-"
+"id=\"2081\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:54
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die Abholung einer Sendung melden "
+"können.](2081.md)"
+msgstr "[The driver shall be able to report the pickup of a shipment.](2081.md)"
+
+#: ../../source/elements/2097.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2081</span></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:61
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2082\" data-"
+"id=\"2082\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:63
+msgid ""
+"[Die Fuhrpark-App muss die Unterschrift und den Namen des Empfängers "
+"erfassen.](2082.md)"
+msgstr ""
+"[The Fleet App shall record the signature and the name of the "
+"recipient.](2082.md)"
+
+#: ../../source/elements/2097.md:65
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2082</span></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:70
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2083\" data-"
+"id=\"2083\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:72
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die Zustellung einer Sendung melden "
+"können.](2083.md)"
+msgstr "[The driver shall be able to report the delivery of a shipment.](2083.md)"
+
+#: ../../source/elements/2097.md:74
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2083</span></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:79
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2084\" data-"
+"id=\"2084\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:81
+msgid ""
+"[Die Fuhrpark-App muss jeden neuen Stand einer Sendung innerhalb einer "
+"Minute an das Kundenportal weitergeben.](2084.md)"
+msgstr ""
+"[The Fleet App shall pass every new state of a shipment on to the "
+"customer portal within one minute.](2084.md)"
+
+#: ../../source/elements/2097.md:83
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2084</span></span>"
+msgstr ""
+
+#: ../../source/elements/2097.md:94
+msgid "Verknüpfungen"
+msgstr ""
+

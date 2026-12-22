@@ -24,7 +24,7 @@ msgstr ""
 msgid "CS#2033 Die Sammelrechnung ohne Rückfrage verstehen"
 msgstr ""
 
-#: ../../../../../tr/de/Kommunikationsstrategie/Bedarfe/Die_Sammelrechnung_ohne_Rueckfrage_verstehen_2033.md:11
+#: ../../../../../de/Kommunikationsstrategie/Bedarfe/Die_Sammelrechnung_ohne_Rueckfrage_verstehen_2033.md:11
 msgid ""
 "Auf der Sammelrechnung stehen Datum und Betrag, aber oft keine "
 "Kostenstelle und kein Grund für einen Zuschlag. Wer sie prüft, sucht in "

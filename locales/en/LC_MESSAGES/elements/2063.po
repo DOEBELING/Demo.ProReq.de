@@ -1,0 +1,58 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2063.md:3
+msgid "FL#2063 Eine Kurierfahrt stornieren"
+msgstr ""
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_stornieren_2063.md:13
+msgid "wenn die Praxis den Termin des Patienten verschiebt."
+msgstr "When the practice moves the appointment of the patient."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_stornieren_2063.md:15
+msgid ""
+"**Stornieren.** Aylin storniert den Kurierauftrag um 10:50 Uhr (RQ#2077, "
+"RQ#2053)."
+msgstr "**Cancel.** Aylin cancels the courier order at 10:50 (RQ#2077, RQ#2053)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_stornieren_2063.md:16
+msgid ""
+"**Bestätigung erhalten.** Das Kundenportal bestätigt Aylin, dass die "
+"Stornierung nichts kostet (RQ#2078)."
+msgstr ""
+"**Get the confirmation.** The customer portal confirms to Aylin that the "
+"cancellation is free (RQ#2078)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_stornieren_2063.md:17
+msgid ""
+"**Disposition informieren.** Das Kundenportal zeigt der Disposition, dass"
+" die Fahrt entfällt (RQ#2079)."
+msgstr ""
+"**Inform dispatch.** The customer portal shows dispatch that the trip is "
+"off (RQ#2079)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Kurierfahrt_stornieren_2063.md:19
+msgid ""
+"Der Use Case endet. Es entsteht keine Fahrt und keine Position auf der "
+"Rechnung."
+msgstr "The use case ends. There is no trip and no item on the invoice."
+

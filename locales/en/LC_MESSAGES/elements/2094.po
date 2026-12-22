@@ -1,0 +1,339 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2094.md:3
+msgid "TC#2094 Kurierfahrt zum Festpreis beauftragen"
+msgstr ""
+
+#: ../../source/elements/2094.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2094.md:11
+msgid ""
+"Testtag 04.05.2027, 10:20 Uhr. Das Zeitfenster 11:00 bis 11:30 Uhr ist "
+"frei. Die Strecke Fürth–Erlangen liegt in Zone 3."
+msgstr ""
+"Test day 4 May 2027, 10:20. The time slot from 11:00 to 11:30 is free. "
+"The route Fürth–Erlangen is in zone 3."
+
+#: ../../source/elements/2094.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2094.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2094.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2094.md:21
+msgid ""
+"Testkonto „kunde-01“; Paket bis 10 kg; Kostenstelle „Zahnersatz“; "
+"Festpreis der Zone 3: 24,90 € netto."
+msgstr ""
+"Test account \"kunde-01\"; parcel up to 10 kg; cost centre "
+"\"Zahnersatz\"; fixed price of zone 3: €24.90 net."
+
+#: ../../source/elements/2094.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2094.md:26
+msgid ""
+"Nach Schritt 1 steht der Festpreis 24,90 € netto da. In Schritt 3 lehnt "
+"das Kundenportal den Auftrag ab und nennt die fehlende Kostenstelle. Nach"
+" Schritt 4 zeigt es Auftragsnummer, Festpreis und Zeitfenster. In Schritt"
+" 5 steht der Auftrag nach höchstens einer Minute in der Liste."
+msgstr ""
+"After step 1, the fixed price of €24.90 net is shown. In step 3, the "
+"customer portal refuses the order and names the missing cost centre. "
+"After step 4, it shows the order number, the fixed price and the time "
+"slot. In step 5, the order is in the list after at most one minute."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Kurierfahrt_zum_Festpreis_beauftragen_2094.md:16
+msgid ""
+"„kunde-01“ gibt Fürth als Abholort, Erlangen als Zielort und „Paket bis "
+"10 kg“ an."
+msgstr ""
+"\"kunde-01\" enters Fürth as the pickup place, Erlangen as the "
+"destination and \"parcel up to 10 kg\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Kurierfahrt_zum_Festpreis_beauftragen_2094.md:17
+msgid "„kunde-01“ wählt das Zeitfenster 11:00 bis 11:30 Uhr."
+msgstr "\"kunde-01\" chooses the time slot from 11:00 to 11:30."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Kurierfahrt_zum_Festpreis_beauftragen_2094.md:18
+msgid "„kunde-01“ beauftragt die Fahrt ohne Kostenstelle."
+msgstr "\"kunde-01\" orders the trip without a cost centre."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Kurierfahrt_zum_Festpreis_beauftragen_2094.md:19
+msgid "„kunde-01“ gibt „Zahnersatz“ an und beauftragt die Fahrt noch einmal."
+msgstr "\"kunde-01\" enters \"Zahnersatz\" and orders the trip again."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Kurierfahrt_zum_Festpreis_beauftragen_2094.md:20
+msgid "„dispo-01“ öffnet die Liste der neuen Kurieraufträge."
+msgstr "\"dispo-01\" opens the list of the new courier orders."
+
+#: ../../source/elements/2094.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2094.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2068\" data-"
+"id=\"2068\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:44 ../../source/elements/2094.md:53
+#: ../../source/elements/2094.md:62 ../../source/elements/2094.md:71
+#: ../../source/elements/2094.md:80 ../../source/elements/2094.md:89
+#: ../../source/elements/2094.md:98 ../../source/elements/2094.md:107
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2061)\" data-k=\"pr:1:i2061\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:45
+msgid ""
+"[Der Geschäftskunde muss für einen Kurierauftrag Abholort und Zielort "
+"angeben können.](2068.md)"
+msgstr ""
+"[The business customer shall be able to enter the pickup place and the "
+"destination for a courier order.](2068.md)"
+
+#: ../../source/elements/2094.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2068</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:48 ../../source/elements/2094.md:57
+#: ../../source/elements/2094.md:66 ../../source/elements/2094.md:75
+#: ../../source/elements/2094.md:84 ../../source/elements/2094.md:93
+#: ../../source/elements/2094.md:102 ../../source/elements/2094.md:111
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:49 ../../source/elements/2094.md:58
+#: ../../source/elements/2094.md:67 ../../source/elements/2094.md:76
+#: ../../source/elements/2094.md:85 ../../source/elements/2094.md:94
+#: ../../source/elements/2094.md:103 ../../source/elements/2094.md:112
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:50 ../../source/elements/2094.md:59
+#: ../../source/elements/2094.md:68 ../../source/elements/2094.md:77
+#: ../../source/elements/2094.md:86 ../../source/elements/2094.md:95
+#: ../../source/elements/2094.md:104 ../../source/elements/2094.md:113
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:51 ../../source/elements/2094.md:60
+#: ../../source/elements/2094.md:69 ../../source/elements/2094.md:78
+#: ../../source/elements/2094.md:87 ../../source/elements/2094.md:96
+#: ../../source/elements/2094.md:105 ../../source/elements/2094.md:114
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2069\" data-"
+"id=\"2069\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:54
+msgid ""
+"[Der Geschäftskunde muss die Größe der Sendung aus Umschlag, Paket bis 10"
+" kg und Paket bis 30 kg wählen können.](2069.md)"
+msgstr ""
+"[The business customer shall be able to choose the size of the shipment "
+"from envelope, parcel up to 10 kg and parcel up to 30 kg.](2069.md)"
+
+#: ../../source/elements/2094.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2069</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:61
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2070\" data-"
+"id=\"2070\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:63
+msgid ""
+"[Das Kundenportal muss dem Geschäftskunden den Festpreis zeigen, bevor er"
+" die Kurierfahrt beauftragt.](2070.md)"
+msgstr ""
+"[The customer portal shall show the business customer the fixed price "
+"before they order the courier trip.](2070.md)"
+
+#: ../../source/elements/2094.md:65
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2070</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:70
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2071\" data-"
+"id=\"2071\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:72
+msgid ""
+"[Der Geschäftskunde muss ein Zeitfenster von 30 Minuten für die Abholung "
+"wählen können.](2071.md)"
+msgstr ""
+"[The business customer shall be able to choose a time slot of 30 minutes "
+"for the pickup.](2071.md)"
+
+#: ../../source/elements/2094.md:74
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2071</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:79
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2072\" data-"
+"id=\"2072\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:81
+msgid ""
+"[Das Kundenportal darf einen Kurierauftrag nicht ohne Kostenstelle "
+"annehmen.](2072.md)"
+msgstr ""
+"[The customer portal shall not accept a courier order without a cost "
+"centre.](2072.md)"
+
+#: ../../source/elements/2094.md:83
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2072</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:88
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2073\" data-"
+"id=\"2073\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:90
+msgid ""
+"[Der Geschäftskunde muss eine Kurierfahrt zum gezeigten Festpreis "
+"beauftragen können.](2073.md)"
+msgstr ""
+"[The business customer shall be able to order a courier trip at the shown"
+" fixed price.](2073.md)"
+
+#: ../../source/elements/2094.md:92
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2073</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:97
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2074\" data-"
+"id=\"2074\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:99
+msgid ""
+"[Das Kundenportal muss dem Geschäftskunden jeden Kurierauftrag mit "
+"Auftragsnummer, Festpreis und Zeitfenster bestätigen.](2074.md)"
+msgstr ""
+"[The customer portal shall confirm every courier order to the business "
+"customer with the order number, the fixed price and the time "
+"slot.](2074.md)"
+
+#: ../../source/elements/2094.md:101
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2074</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:106
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2075\" data-"
+"id=\"2075\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:108
+msgid ""
+"[Das Kundenportal muss der Disposition einen neuen Kurierauftrag "
+"innerhalb einer Minute zeigen.](2075.md)"
+msgstr ""
+"[The customer portal shall show a new courier order to dispatch within "
+"one minute.](2075.md)"
+
+#: ../../source/elements/2094.md:110
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2075</span></span>"
+msgstr ""
+
+#: ../../source/elements/2094.md:121
+msgid "Verknüpfungen"
+msgstr ""
+

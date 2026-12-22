@@ -24,7 +24,7 @@ msgstr ""
 msgid "UC#2038 Auftragsannahme und Sammelrechnung heute"
 msgstr ""
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:12
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:12
 msgid ""
 "So kommt ein Auftrag vor dem Kundenportal zum Kurierdienst und auf die "
 "Rechnung."
@@ -36,33 +36,33 @@ msgstr ""
 msgid "Ein Geschäftskunde braucht eine Kurierfahrt."
 msgstr "A business customer needs a courier trip."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:14
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:14
 msgid "Der Geschäftskunde ruft die Disposition an oder schreibt eine E-Mail."
 msgstr "The business customer calls dispatch or writes an email."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:15
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:15
 msgid "Der Disponent nennt den Preis aus der Preisliste."
 msgstr "The dispatcher states the price from the price list."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:16
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:16
 msgid "Der Disponent schreibt den Auftrag auf einen Auftragszettel."
 msgstr "The dispatcher writes the order on an order slip."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:17
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:17
 msgid "Der Disponent teilt den Auftrag einer Tour zu."
 msgstr "The dispatcher assigns the order to a route."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:18
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:18
 msgid "Die Fahrerin holt die Sendung ab."
 msgstr "The driver picks up the shipment."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:19
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:19
 msgid ""
 "Die Fahrerin stellt die Sendung zu und lässt den Lieferschein "
 "unterschreiben."
 msgstr "The driver delivers the shipment and has the delivery note signed."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:20
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:20
 msgid ""
 "Die Buchhaltung überträgt am Monatsende alle Auftragszettel in die "
 "Sammelrechnung."
@@ -70,7 +70,7 @@ msgstr ""
 "At the end of the month, accounting transfers all order slips to the "
 "collective invoice."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:21
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:21
 msgid "Der Geschäftskunde prüft die Sammelrechnung."
 msgstr "The business customer checks the collective invoice."
 
@@ -80,11 +80,11 @@ msgstr ""
 "The shipment is delivered and stands on the collective invoice of the "
 "month."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:23
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:23
 msgid "**Schwachstellen**"
 msgstr "**Weaknesses**"
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:25
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:25
 msgid ""
 "**Schritt 1:** Etwa jeder dritte Auftrag kommt per E-Mail. In der "
 "Frühschicht bleibt er liegen, solange das Telefon klingelt."
@@ -92,7 +92,7 @@ msgstr ""
 "**Step 1:** About every third order comes by email. In the early shift it"
 " stays unanswered as long as the phone keeps ringing."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:26
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:26
 msgid ""
 "**Schritt 2:** Der Preis am Telefon enthält oft keine Zuschläge, etwa für"
 " Wartezeit."
@@ -100,11 +100,11 @@ msgstr ""
 "**Step 2:** The price on the phone often leaves out surcharges, for "
 "example for waiting time."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:27
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:27
 msgid "**Schritt 3:** Auf vielen Zetteln fehlt die Kostenstelle des Kunden."
 msgstr "**Step 3:** Many slips lack the cost centre of the customer."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:28
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:28
 msgid ""
 "**Schritt 7:** Die Übertragung dauert zwei Arbeitstage. Unleserliche "
 "Zettel gehen zurück an die Disposition."
@@ -112,13 +112,13 @@ msgstr ""
 "**Step 7:** The transfer takes two working days. Illegible slips go back "
 "to dispatch."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:29
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:29
 msgid ""
 "**Schritt 8:** Jede fünfte Sammelrechnung löst eine Rückfrage aus "
 "(CO#2039)."
 msgstr "**Step 8:** Every fifth collective invoice leads to a question (CO#2039)."
 
-#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:31
+#: ../../../../../de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:31
 msgid ""
 "Die Anrufe der Kunden kommen zu den Anrufen wegen der Fahrzeuge dazu. Nur"
 " diese hat die Fuhrpark-App verringert."

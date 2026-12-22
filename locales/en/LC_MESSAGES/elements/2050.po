@@ -1,0 +1,48 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:42+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2050.md:3
+msgid "RQ#2050 Die Preiszonen gelten auch im Kundenportal"
+msgstr ""
+
+#: ../../source/elements/2050.md:8
+msgid ""
+"Die vier Preiszonen der Preisliste gelten auch für Kurieraufträge aus dem"
+" Kundenportal."
+msgstr ""
+"The four price zones of the price list also apply to courier orders from "
+"the customer portal."
+
+#: ../../../../../de/Lasten_und_Pflichtenheft/Beschreibung_der_Ausgangssituation_Ist_Zustand/Die_Preiszonen_gelten_auch_im_Kundenportal_2050.md:10
+msgid ""
+"Die Preisliste teilt Nürnberg, Fürth und Erlangen in vier Zonen. Der "
+"Vertrieb bestätigt bis Ende Januar 2027, dass sie auch im Kundenportal "
+"gelten."
+msgstr ""
+"The price list divides Nuremberg, Fürth and Erlangen into four zones. "
+"Sales confirms by the end of January 2027 that they also apply in the "
+"customer portal."
+
+#: ../../source/elements/2050.md:11
+msgid "Verknüpfungen"
+msgstr ""
+
