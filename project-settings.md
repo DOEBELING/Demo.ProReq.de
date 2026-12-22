@@ -26,6 +26,7 @@ first_project_lead: Clara Neumeier
 bot_identity: {kind: github_app, app_id_variable: PROREQ_APP_ID, private_key_secret: PROREQ_APP_PRIVATE_KEY, identity: "Claude Opus 5.5 <noreply@anthropic.com>"}
 translation_identity: "ProReq Übersetzung <translation@rautenfink.example>"
 concept_branch: main
+speaking_paths: true  # the files lie in de/<area>/<chapter>/ (D988 of ProReq); read only by the migration
 four_eyes: true
 ticket_short_forms: {APP: example-bleifuss/fuhrpark-app}
 versions: [v1, v2]
