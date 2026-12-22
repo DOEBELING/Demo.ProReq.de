@@ -14,7 +14,6 @@ model_names:
   claude-opus-5-5: "Claude Opus 5.5 <noreply@anthropic.com>"
   claude-sonnet-5-5: "Claude Sonnet 5.5 <noreply@anthropic.com>"
 monthly_budget_usd: 40
-cost_cap_per_run_usd: 4
 adapters: {tickets: github, git_host: github, mirrors: []}
 ticket_systems: [example-bleifuss/fuhrpark-konzept, example-bleifuss/fuhrpark-app]
 ticket_conditions: {ready: {status: Ready}, done: {status: Done}}
