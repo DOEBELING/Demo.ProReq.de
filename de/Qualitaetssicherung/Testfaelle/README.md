@@ -47,3 +47,7 @@ Dieses Kapitel enthält die Testfälle des Projekts, den Wohnort jedes Testfalls
 | [TC#2098](Zweiter_Versuch_nach_geschlossener_Tuer_2098.md) | Zweiter Versuch nach geschlossener Tür | draft |
 | [TC#2099](Stand_und_Empfaenger_einer_Sendung_sehen_2099.md) | Stand und Empfänger einer Sendung sehen | draft |
 | [TC#2100](Fremde_Kurierauftraege_bleiben_unsichtbar_2100.md) | Fremde Kurieraufträge bleiben unsichtbar | draft |
+| [TC#2131](Zuschlag_erst_ab_der_elften_Minute_2131.md) | Zuschlag erst ab der elften Minute | draft |
+| [TC#2132](Sammelrechnungen_fuer_Mai_verschicken_2132.md) | Sammelrechnungen für Mai verschicken | draft |
+| [TC#2133](Sammelrechnung_mit_Zuschlag_freigeben_2133.md) | Sammelrechnung mit Zuschlag freigeben | draft |
+| [TC#2134](Falsche_Kostenstelle_berichtigen_2134.md) | Falsche Kostenstelle berichtigen | draft |

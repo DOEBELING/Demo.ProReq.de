@@ -56,5 +56,11 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [UC#2058](Abholung_und_Zustellung_melden_2058.md) | Abholung und Zustellung melden | draft |
 | [FL#2064](Eine_Sendung_abholen_und_zustellen_2064.md) | ↳ Eine Sendung abholen und zustellen | draft |
 | [FL#2065](Niemand_nimmt_die_Sendung_an_2065.md) | ↳ Niemand nimmt die Sendung an | draft |
+| [FL#2109](Die_Sendung_ist_noch_nicht_fertig_2109.md) | ↳ Die Sendung ist noch nicht fertig | draft |
 | [UC#2059](Sendung_verfolgen_2059.md) | Sendung verfolgen | draft |
 | [FL#2066](Den_Stand_einer_Sendung_sehen_2066.md) | ↳ Den Stand einer Sendung sehen | draft |
+| [UC#2107](Sammelrechnungen_erstellen_2107.md) | Sammelrechnungen erstellen | draft |
+| [FL#2110](Die_Sammelrechnungen_eines_Monats_verschicken_2110.md) | ↳ Die Sammelrechnungen eines Monats verschicken | draft |
+| [UC#2108](Sammelrechnung_pruefen_und_freigeben_2108.md) | Sammelrechnung prüfen und freigeben | draft |
+| [FL#2111](Eine_Sammelrechnung_ohne_Rueckfrage_freigeben_2111.md) | ↳ Eine Sammelrechnung ohne Rückfrage freigeben | draft |
+| [FL#2112](Eine_Position_beanstanden_2112.md) | ↳ Eine Position beanstanden | draft |
