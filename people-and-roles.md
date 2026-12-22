@@ -32,7 +32,12 @@ people:
   profile: https://github.com/ADoebeling
   accounts: {github: ADoebeling}
   roles: [project_lead]
-  description: Projektleiter, nimmt die Demo ab und darf den Wartungsmodus setzen
+  description: Betreiber dieser Demo, nimmt sie ab und darf den Wartungsmodus setzen. Er gehört nicht zum erfundenen Projektteam.
+- name: Andreas Döbeling [AI]
+  profile: https://github.com/ADoebeling-AI
+  accounts: {github: ADoebeling-AI}
+  roles: [project_lead]
+  description: KI-Konto des Betreibers dieser Demo, pflegt sie in seinem Auftrag und darf den Wartungsmodus setzen. Es gehört nicht zum erfundenen Projektteam.
 - name: Jonas Ebert
   profile: https://github.com/example-jebert
   email: jonas.ebert@doebeling-projektbuero.example
@@ -84,7 +89,7 @@ people:
 ---
 # Personen und Rollen
 
-Die Personen des Demo-Projekts und was ihre Rollen dürfen. Alle Namen, Adressen und Konten sind erfunden.
+Die Personen des Demo-Projekts und was ihre Rollen dürfen. Alle Namen, Adressen und Konten sind erfunden, bis auf die zwei Konten des Betreibers: Andreas Döbeling und sein KI-Konto pflegen diese Demo und haben dafür die Rechte der Projektleitung.
 
 Clara Neumeier leitet das Projekt beim DÖBELING Projektbüro. Jonas Ebert verantwortet die Architektur, Mira Haas und Timo Brandl bauen und testen die App. Petra Wendel ist auf Seite des Kurierdienstes Bleifuß die Product Owner: Sie gibt die fachlichen Inhalte frei. Heiko Bleifuß, Felix Rademacher, Uwe Kessler und Miriam Sauer bringen als Stakeholder ihre Sicht ein.
 
