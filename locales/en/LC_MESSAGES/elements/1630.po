@@ -83,17 +83,19 @@ msgstr ""
 
 #: ../../source/elements/1630.md:46
 msgid ""
-"[Lasttest: 30 Buchungen im Morgenpeak<sup class=\"proreq-"
-"id\">TC#1530</sup>](1530.md)"
+"[Lasttest: 30 Buchungen im Morgenpeak<sup "
+"class=\"proreq-id\">TC#1530</sup>](../../Qualitaetssicherung/Testfaelle/Lasttest_30_Buchungen_im_Morgenpeak_1530.md)"
 msgstr ""
-"[Load test: 30 bookings in the morning peak<sup class=\"proreq-"
-"id\">TC#1530</sup>](1530.md)"
+"[Load test: 30 bookings in the morning peak<sup "
+"class=\"proreq-id\">TC#1530</sup>](../../Qualitaetssicherung/Testfaelle/Lasttest_30_Buchungen_im_Morgenpeak_1530.md)"
 
 #: ../../source/elements/1630.md:47
 msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1630.md:48
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

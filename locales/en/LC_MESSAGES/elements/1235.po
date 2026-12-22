@@ -73,7 +73,9 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1235.md:29
-msgid "[UC#1202 Fahrzeugvergabe mit der App](1202.md): 4"
+msgid ""
+"[UC#1202 Fahrzeugvergabe mit der "
+"App](../Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md): 4"
 msgstr ""
 
 #: ../../source/elements/1235.md:32
@@ -89,7 +91,9 @@ msgid "regelt"
 msgstr ""
 
 #: ../../source/elements/1235.md:48
-msgid "[Reservierung<sup class=\"proreq-id\">CX#1252</sup>](1252.md)"
+msgid ""
+"[Reservierung<sup "
+"class=\"proreq-id\">CX#1252</sup>](../Geschaeftsobjekte_und_Informationen/Reservierung_1252.md)"
 msgstr ""
 
 #: ../../source/elements/1235.md:56
@@ -155,7 +159,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1235.md:70
-msgid "[Reservierungen verfallen öfter als erwartet](1290.md)"
+msgid ""
+"[Reservierungen verfallen öfter als "
+"erwartet](../../Projektorganisation/Offene_Punkte/Reservierungen_verfallen_oefter_als_erwartet_1290.md)"
 msgstr ""
 
 #: ../../source/elements/1235.md:72

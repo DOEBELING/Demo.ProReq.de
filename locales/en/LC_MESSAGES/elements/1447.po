@@ -61,11 +61,13 @@ msgstr ""
 
 #: ../../source/elements/1447.md:24
 msgid ""
-"[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Dennis "
-"erfährt vom Verstoß zuerst selbst, nicht über den Flurfunk."
+"[CS#1144 Will nicht an den Pranger gestellt "
+"werden](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"Dennis erfährt vom Verstoß zuerst selbst, nicht über den Flurfunk."
 msgstr ""
-"[CS#1144 Does not want to be put in the pillory](1144.md): Dennis learns "
-"about the violation first himself, not through office gossip."
+"[CS#1144 Does not want to be put in the "
+"pillory](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"Dennis learns about the violation first himself, not through office gossip."
 
 #: ../../source/elements/1447.md:27
 msgid "Verknüpfungen"
@@ -81,8 +83,8 @@ msgstr ""
 
 #: ../../source/elements/1447.md:43
 msgid ""
-"[Will nicht an den Pranger gestellt werden<sup class=\"proreq-"
-"id\">CS#1144</sup>](1144.md)"
+"[Will nicht an den Pranger gestellt werden<sup "
+"class=\"proreq-id\">CS#1144</sup>](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
 msgstr ""
 
 #: ../../source/elements/1447.md:44
@@ -91,8 +93,8 @@ msgstr ""
 
 #: ../../source/elements/1447.md:45
 msgid ""
-"[Fahrer zur Tatzeit aus der Buchung<sup class=\"proreq-"
-"id\">TC#1516</sup>](1516.md)"
+"[Fahrer zur Tatzeit aus der Buchung<sup "
+"class=\"proreq-id\">TC#1516</sup>](../../Qualitaetssicherung/Testfaelle/Fahrer_zur_Tatzeit_aus_der_Buchung_1516.md)"
 msgstr ""
 
 #: ../../source/elements/1447.md:46
@@ -100,6 +102,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1447.md:47
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid ""
+"[Belegdienst<sup "
+"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 

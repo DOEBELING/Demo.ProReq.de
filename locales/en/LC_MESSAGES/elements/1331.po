@@ -82,8 +82,8 @@ msgstr ""
 
 #: ../../source/elements/1331.md:38
 msgid ""
-"[Reservierung innerhalb von 30 Minuten übernehmen<sup class=\"proreq-"
-"id\">TC#1502</sup>](1502.md)"
+"[Reservierung innerhalb von 30 Minuten übernehmen<sup "
+"class=\"proreq-id\">TC#1502</sup>](../../Qualitaetssicherung/Testfaelle/Reservierung_innerhalb_von_30_Minuten_uebernehmen_1502.md)"
 msgstr ""
 
 #: ../../source/elements/1331.md:39
@@ -92,8 +92,8 @@ msgstr ""
 
 #: ../../source/elements/1331.md:40
 msgid ""
-"[Freies oder reserviertes Fahrzeug buchen<sup class=\"proreq-"
-"id\">SL#1570</sup>](../project-management/slices/1570.md)"
+"[Freies oder reserviertes Fahrzeug buchen<sup "
+"class=\"proreq-id\">SL#1570</sup>](../../../elements/project-management/slices/1570.md)"
 msgstr ""
 
 #: ../../source/elements/1331.md:52

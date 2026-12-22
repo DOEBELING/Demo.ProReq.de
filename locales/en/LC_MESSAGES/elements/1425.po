@@ -70,8 +70,8 @@ msgstr ""
 
 #: ../../source/elements/1425.md:41
 msgid ""
-"[Überfälliges Fahrzeug verlängern<sup class=\"proreq-"
-"id\">TC#1508</sup>](1508.md)"
+"[Überfälliges Fahrzeug verlängern<sup "
+"class=\"proreq-id\">TC#1508</sup>](../../Qualitaetssicherung/Testfaelle/Ueberfaelliges_Fahrzeug_verlaengern_1508.md)"
 msgstr ""
 
 #: ../../source/elements/1425.md:42
@@ -79,6 +79,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1425.md:43
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

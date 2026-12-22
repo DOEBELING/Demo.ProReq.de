@@ -51,7 +51,10 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1323.md:23
-msgid "[UC#1202 Fahrzeugvergabe mit der App](1202.md): 6"
+msgid ""
+"[UC#1202 Fahrzeugvergabe mit der "
+"App](../../Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md): "
+"6"
 msgstr ""
 
 #: ../../source/elements/1323.md:28
@@ -61,7 +64,7 @@ msgstr ""
 #: ../../source/elements/1323.md:34
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Fahrzeug nach der Tour "
-"zurückgeben](1345.md)</span> `FL#1345`"
+"zurückgeben](Fahrzeug_nach_der_Tour_zurueckgeben_1345.md)</span> `FL#1345`"
 msgstr ""
 
 #: ../../source/elements/1323.md:38
@@ -71,13 +74,13 @@ msgstr "Lena is back at the depot at 16:50 and parks Sprinter 7."
 #: ../../source/elements/1323.md:46
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Schaden bei der Rückgabe "
-"melden](1346.md)</span> `FL#1346`"
+"melden](Schaden_bei_der_Rueckgabe_melden_1346.md)</span> `FL#1346`"
 msgstr ""
 
 #: ../../source/elements/1323.md:54
 msgid ""
-"<span class=\"proreq-flow-tile-t\">[Rückgabe vergessen](1347.md)</span> "
-"`FL#1347`"
+"<span class=\"proreq-flow-tile-t\">[Rückgabe "
+"vergessen](Rueckgabe_vergessen_1347.md)</span> `FL#1347`"
 msgstr ""
 
 #: ../../source/elements/1323.md:60
@@ -94,8 +97,8 @@ msgstr ""
 
 #: ../../source/elements/1323.md:76
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
-"id\">UC#1329</sup>](1329.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1323.md:77
@@ -104,17 +107,17 @@ msgstr ""
 
 #: ../../source/elements/1323.md:78
 msgid ""
-"[Sofort ein freies Fahrzeug finden<sup class=\"proreq-"
-"id\">CS#1130</sup>](1130.md)"
+"[Sofort ein freies Fahrzeug finden<sup "
+"class=\"proreq-id\">CS#1130</sup>](../../Kommunikationsstrategie/Bedarfe/Sofort_ein_freies_Fahrzeug_finden_1130.md)"
 msgstr ""
 
 #: ../../source/elements/1323.md:79
 msgid ""
-"[Wissen, wer welches Fahrzeug hat<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Wissen, wer welches Fahrzeug hat<sup "
+"class=\"proreq-id\">CS#1131</sup>](../../Kommunikationsstrategie/Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 msgstr ""
-"[Know who has which vehicle<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Know who has which vehicle<sup "
+"class=\"proreq-id\">CS#1131</sup>](../../Kommunikationsstrategie/Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 
 #: ../../source/elements/1323.md
 msgid "Verweise"
@@ -125,13 +128,15 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1323.md:87
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1303</sup>](../Actors/Fuhrparkleitung_1303.md)"
 msgstr ""
 
 #: ../../source/elements/1323.md:88
 msgid ""
-"[Push-Dienst der Mobilplattformen<sup class=\"proreq-"
-"id\">CX#1602</sup>](1602.md)"
+"[Push-Dienst der Mobilplattformen<sup "
+"class=\"proreq-id\">CX#1602</sup>](../../Architektur/External_Systems/Push_Dienst_der_Mobilplattformen_1602.md)"
 msgstr ""
 
 #: ../../source/elements/1323.md:89
@@ -140,8 +145,8 @@ msgstr ""
 
 #: ../../source/elements/1323.md:90
 msgid ""
-"[Fahrzeugvergabe mit der App<sup class=\"proreq-"
-"id\">UC#1202</sup>](1202.md)"
+"[Fahrzeugvergabe mit der App<sup "
+"class=\"proreq-id\">UC#1202</sup>](../../Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md)"
 msgstr ""
 
 #: ../../source/elements/1323.md:91
@@ -149,6 +154,8 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1323.md:92
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
+msgid ""
+"[Fahrerin oder Fahrer<sup "
+"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrerin_oder_Fahrer_1301.md)"
 msgstr ""
 

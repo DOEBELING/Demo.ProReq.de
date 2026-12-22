@@ -98,8 +98,8 @@ msgstr ""
 
 #: ../../source/elements/1151.md:48
 msgid ""
-"[Will nicht an den Pranger gestellt werden<sup class=\"proreq-"
-"id\">CS#1144</sup>](1144.md)"
+"[Will nicht an den Pranger gestellt werden<sup "
+"class=\"proreq-id\">CS#1144</sup>](../Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
 msgstr ""
 
 #: ../../source/elements/1151.md:49
@@ -108,12 +108,14 @@ msgstr ""
 
 #: ../../source/elements/1151.md:50
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup class=\"proreq-"
-"id\">PE#1120</sup>](1120.md)"
+"[Kurierfahrerinnen und Kurierfahrer<sup "
+"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1151.md:51
-msgid "[Betriebsrat<sup class=\"proreq-id\">PE#1124</sup>](1124.md)"
+msgid ""
+"[Betriebsrat<sup "
+"class=\"proreq-id\">PE#1124</sup>](../Indirekte_Bedarfstraeger/Betriebsrat_1124.md)"
 msgstr ""
 
 #: ../../source/elements/1151.md:52
@@ -122,8 +124,8 @@ msgstr ""
 
 #: ../../source/elements/1151.md:53
 msgid ""
-"[Die Pranger-Gegner sehen die App nicht mehr als Überwachung<sup class"
-"=\"proreq-id\">GO#1161</sup>](1161.md)"
+"[Die Pranger-Gegner sehen die App nicht mehr als Überwachung<sup "
+"class=\"proreq-id\">GO#1161</sup>](../Kommunikationsziele/Die_Pranger_Gegner_sehen_die_App_nicht_mehr_als_Ueberwachung_1161.md)"
 msgstr ""
 
 #: ../../source/elements/1151.md:61
@@ -190,7 +192,7 @@ msgstr ""
 #: ../../source/elements/1151.md:75
 msgid ""
 "[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
-"Schlüsselbrett](1190.md)"
+"Schlüsselbrett](../../Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_buchen_aus_Misstrauen_weiter_am_1190.md)"
 msgstr ""
 
 #: ../../source/elements/1151.md:77

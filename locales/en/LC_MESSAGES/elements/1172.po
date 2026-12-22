@@ -86,11 +86,11 @@ msgstr ""
 
 #: ../../source/elements/1172.md:45
 msgid ""
-"[Die Fristenwahrer sind sicher, dass die App jede Frist hält<sup class"
-"=\"proreq-id\">GO#1163</sup>](1163.md)"
+"[Die Fristenwahrer sind sicher, dass die App jede Frist hält<sup "
+"class=\"proreq-id\">GO#1163</sup>](../Kommunikationsziele/Die_Fristenwahrer_sind_sicher_dass_die_App_jede_Frist_haelt_1163.md)"
 msgstr ""
 "[The Deadline Keepers are sure that the app meets every deadline<sup "
-"class=\"proreq-id\">GO#1163</sup>](1163.md)"
+"class=\"proreq-id\">GO#1163</sup>](../Kommunikationsziele/Die_Fristenwahrer_sind_sicher_dass_die_App_jede_Frist_haelt_1163.md)"
 
 #: ../../source/elements/1172.md:46
 msgid "transportiert durch"
@@ -98,7 +98,7 @@ msgstr ""
 
 #: ../../source/elements/1172.md:47
 msgid ""
-"[Rückblick nach sechs Wochen Betrieb<sup class=\"proreq-"
-"id\">CS#1185</sup>](1185.md)"
+"[Rückblick nach sechs Wochen Betrieb<sup "
+"class=\"proreq-id\">CS#1185</sup>](../Kommunikationsmassnahmen/Rueckblick_nach_sechs_Wochen_Betrieb_1185.md)"
 msgstr ""
 

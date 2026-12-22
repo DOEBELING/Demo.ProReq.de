@@ -69,8 +69,8 @@ msgstr ""
 
 #: ../../source/elements/1432.md:41
 msgid ""
-"[Erinnerung an die Rückgabe<sup class=\"proreq-"
-"id\">TC#1511</sup>](1511.md)"
+"[Erinnerung an die Rückgabe<sup "
+"class=\"proreq-id\">TC#1511</sup>](../../Qualitaetssicherung/Testfaelle/Erinnerung_an_die_Rueckgabe_1511.md)"
 msgstr ""
 
 #: ../../source/elements/1432.md:42
@@ -78,6 +78,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1432.md:43
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

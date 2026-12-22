@@ -116,8 +116,8 @@ msgstr ""
 
 #: ../../source/elements/1350.md:38
 msgid ""
-"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup class"
-"=\"proreq-id\">CS#1132</sup>](1132.md)"
+"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup "
+"class=\"proreq-id\">CS#1132</sup>](../../Kommunikationsstrategie/Bedarfe/Strafzettel_fristgerecht_dem_richtigen_Fahrer_zuordnen_1132.md)"
 msgstr ""
 
 #: ../../source/elements/1350.md:39
@@ -125,7 +125,9 @@ msgid "enthält"
 msgstr ""
 
 #: ../../source/elements/1350.md:40
-msgid "[Anhörungsbogen erfassen<sup class=\"proreq-id\">TC#1512</sup>](1512.md)"
+msgid ""
+"[Anhörungsbogen erfassen<sup "
+"class=\"proreq-id\">TC#1512</sup>](../../Qualitaetssicherung/Testfaelle/Anhoerungsbogen_erfassen_1512.md)"
 msgstr ""
 
 #: ../../source/elements/1350.md:41
@@ -134,8 +136,8 @@ msgstr ""
 
 #: ../../source/elements/1350.md:42
 msgid ""
-"[Anhörungsbogen erfassen<sup class=\"proreq-id\">SL#1576</sup"
-">](../project-management/slices/1576.md)"
+"[Anhörungsbogen erfassen<sup "
+"class=\"proreq-id\">SL#1576</sup>](../../../elements/project-management/slices/1576.md)"
 msgstr ""
 
 #: ../../source/elements/1350.md:54

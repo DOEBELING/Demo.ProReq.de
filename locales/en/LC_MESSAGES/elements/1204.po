@@ -141,23 +141,27 @@ msgid "unterstützt durch"
 msgstr ""
 
 #: ../../source/elements/1204.md:39
-msgid "[Bußgeld verbuchen<sup class=\"proreq-id\">UC#1318</sup>](1318.md)"
+msgid ""
+"[Bußgeld verbuchen<sup "
+"class=\"proreq-id\">UC#1318</sup>](../../User_Journeys/Use_Cases/Bussgeld_verbuchen_1318.md)"
 msgstr ""
 
 #: ../../source/elements/1204.md:40
-msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
+msgid ""
+"[Strafzettel hochladen<sup "
+"class=\"proreq-id\">UC#1324</sup>](../../User_Journeys/Use_Cases/Strafzettel_hochladen_1324.md)"
 msgstr ""
 
 #: ../../source/elements/1204.md:41
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
-"id\">UC#1325</sup>](1325.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">UC#1325</sup>](../../User_Journeys/Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md)"
 msgstr ""
 
 #: ../../source/elements/1204.md:42
 msgid ""
-"[Fahrer der Bußgeldstelle benennen<sup class=\"proreq-"
-"id\">UC#1326</sup>](1326.md)"
+"[Fahrer der Bußgeldstelle benennen<sup "
+"class=\"proreq-id\">UC#1326</sup>](../../User_Journeys/Use_Cases/Fahrer_der_Bussgeldstelle_benennen_1326.md)"
 msgstr ""
 
 #~ msgid "Auslöser"

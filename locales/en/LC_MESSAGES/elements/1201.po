@@ -155,11 +155,11 @@ msgstr ""
 
 #: ../../source/elements/1201.md:39
 msgid ""
-"[Fahrzeuge stehen, während andere suchen<sup class=\"proreq-"
-"id\">CO#1211</sup>](1211.md)"
+"[Fahrzeuge stehen, während andere suchen<sup "
+"class=\"proreq-id\">CO#1211</sup>](../Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md)"
 msgstr ""
-"[Vehicles stand idle while others search<sup class=\"proreq-"
-"id\">CO#1211</sup>](1211.md)"
+"[Vehicles stand idle while others search<sup "
+"class=\"proreq-id\">CO#1211</sup>](../Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md)"
 
 #~ msgid "Auslöser"
 #~ msgstr ""

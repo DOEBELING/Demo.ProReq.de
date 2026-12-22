@@ -47,7 +47,9 @@ msgid "Supporting Actor von"
 msgstr ""
 
 #: ../../source/elements/1303.md:26
-msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">UC#1323</sup>](1323.md)"
+msgid ""
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">UC#1323</sup>](../Use_Cases/Fahrzeug_zurueckgeben_1323.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:27
@@ -55,7 +57,9 @@ msgid "gespielt von"
 msgstr ""
 
 #: ../../source/elements/1303.md:28
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1122</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Fuhrparkleitung_1122.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:29
@@ -64,14 +68,14 @@ msgstr ""
 
 #: ../../source/elements/1303.md:30
 msgid ""
-"[Der Brief von der Bußgeldstelle<sup class=\"proreq-"
-"id\">UC#1311</sup>](1311.md)"
+"[Der Brief von der Bußgeldstelle<sup "
+"class=\"proreq-id\">UC#1311</sup>](../User_Journeys/Der_Brief_von_der_Bussgeldstelle_1311.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:31
 msgid ""
-"[Der Monatsabschluss im Fuhrpark<sup class=\"proreq-"
-"id\">UC#1312</sup>](1312.md)"
+"[Der Monatsabschluss im Fuhrpark<sup "
+"class=\"proreq-id\">UC#1312</sup>](../User_Journeys/Der_Monatsabschluss_im_Fuhrpark_1312.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:32
@@ -80,30 +84,32 @@ msgstr ""
 
 #: ../../source/elements/1303.md:33
 msgid ""
-"[Schutzengel des Monats ehren<sup class=\"proreq-"
-"id\">UC#1319</sup>](1319.md)"
+"[Schutzengel des Monats ehren<sup "
+"class=\"proreq-id\">UC#1319</sup>](../Use_Cases/Schutzengel_des_Monats_ehren_1319.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:34
-msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
+msgid ""
+"[Strafzettel hochladen<sup "
+"class=\"proreq-id\">UC#1324</sup>](../Use_Cases/Strafzettel_hochladen_1324.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:35
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
-"id\">UC#1325</sup>](1325.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">UC#1325</sup>](../Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:36
 msgid ""
-"[Fahrer der Bußgeldstelle benennen<sup class=\"proreq-"
-"id\">UC#1326</sup>](1326.md)"
+"[Fahrer der Bußgeldstelle benennen<sup "
+"class=\"proreq-id\">UC#1326</sup>](../Use_Cases/Fahrer_der_Bussgeldstelle_benennen_1326.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:37
 msgid ""
-"[Tempoverstöße des Monats auswerten<sup class=\"proreq-"
-"id\">UC#1327</sup>](1327.md)"
+"[Tempoverstöße des Monats auswerten<sup "
+"class=\"proreq-id\">UC#1327</sup>](../Use_Cases/Tempoverstoesse_des_Monats_auswerten_1327.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:45
@@ -169,7 +175,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1303.md:59
-msgid "[Wer pflegt nach dem Projekt die Fahrzeuge in der App?](1057.md)"
+msgid ""
+"[Wer pflegt nach dem Projekt die Fahrzeuge in der "
+"App?](../../Projektorganisation/Offene_Punkte/Wer_pflegt_nach_dem_Projekt_die_Fahrzeuge_in_der_App_1057.md)"
 msgstr ""
 
 #: ../../source/elements/1303.md:61

@@ -161,25 +161,25 @@ msgstr ""
 
 #: ../../source/elements/1680.md:26
 msgid ""
-"[Läuft unter iOS ab Version 17<sup class=\"proreq-"
-"id\">RQ#1613</sup>](1613.md)"
+"[Läuft unter iOS ab Version 17<sup "
+"class=\"proreq-id\">RQ#1613</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Laeuft_unter_iOS_ab_Version_17_1613.md)"
 msgstr ""
 
 #: ../../source/elements/1680.md:27
 msgid ""
-"[Läuft unter Android ab Version 12<sup class=\"proreq-"
-"id\">RQ#1614</sup>](1614.md)"
+"[Läuft unter Android ab Version 12<sup "
+"class=\"proreq-id\">RQ#1614</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Laeuft_unter_Android_ab_Version_12_1614.md)"
 msgstr ""
 
 #: ../../source/elements/1680.md:28
 msgid ""
-"[Barrierefrei nach WCAG 2.1 AA<sup class=\"proreq-"
-"id\">RQ#1635</sup>](1635.md)"
+"[Barrierefrei nach WCAG 2.1 AA<sup "
+"class=\"proreq-id\">RQ#1635</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Barrierefrei_nach_WCAG_2_1_AA_1635.md)"
 msgstr ""
 
 #: ../../source/elements/1680.md:29
 msgid ""
-"[Neue Hauptversion von iOS oder Android in 30 Tagen<sup class=\"proreq-"
-"id\">RQ#1642</sup>](1642.md)"
+"[Neue Hauptversion von iOS oder Android in 30 Tagen<sup "
+"class=\"proreq-id\">RQ#1642</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Neue_Hauptversion_von_iOS_oder_Android_in_30_Tagen_1642.md)"
 msgstr ""
 

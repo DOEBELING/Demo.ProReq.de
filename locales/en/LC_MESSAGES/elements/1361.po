@@ -89,8 +89,8 @@ msgstr ""
 
 #: ../../source/elements/1361.md:38
 msgid ""
-"[Bußgelder sauber verbuchen<sup class=\"proreq-"
-"id\">CS#1135</sup>](1135.md)"
+"[Bußgelder sauber verbuchen<sup "
+"class=\"proreq-id\">CS#1135</sup>](../../Kommunikationsstrategie/Bedarfe/Bussgelder_sauber_verbuchen_1135.md)"
 msgstr ""
 
 #: ../../source/elements/1361.md:39
@@ -98,7 +98,9 @@ msgid "enthält"
 msgstr ""
 
 #: ../../source/elements/1361.md:40
-msgid "[Bußgeld einer Privatfahrt<sup class=\"proreq-id\">TC#1520</sup>](1520.md)"
+msgid ""
+"[Bußgeld einer Privatfahrt<sup "
+"class=\"proreq-id\">TC#1520</sup>](../../Qualitaetssicherung/Testfaelle/Bussgeld_einer_Privatfahrt_1520.md)"
 msgstr ""
 
 #: ../../source/elements/1361.md:41
@@ -107,8 +109,8 @@ msgstr ""
 
 #: ../../source/elements/1361.md:42
 msgid ""
-"[Fahrer benennen<sup class=\"proreq-id\">SL#1579</sup>](../project-"
-"management/slices/1579.md)"
+"[Fahrer benennen<sup "
+"class=\"proreq-id\">SL#1579</sup>](../../../elements/project-management/slices/1579.md)"
 msgstr ""
 
 #: ../../source/elements/1361.md:54

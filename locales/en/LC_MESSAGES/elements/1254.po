@@ -74,7 +74,7 @@ msgstr ""
 
 #: ../../source/elements/1254.md:39
 msgid ""
-"[Den Fahrer innerhalb von 5 Arbeitstagen benennen<sup class=\"proreq-"
-"id\">RQ#1236</sup>](1236.md)"
+"[Den Fahrer innerhalb von 5 Arbeitstagen benennen<sup "
+"class=\"proreq-id\">RQ#1236</sup>](../Geschaeftsregeln/Den_Fahrer_innerhalb_von_5_Arbeitstagen_benennen_1236.md)"
 msgstr ""
 

@@ -70,7 +70,7 @@ msgstr ""
 
 #: ../../source/elements/1059.md:40
 msgid ""
-"[Tempoverstöße des Monats auswerten<sup class=\"proreq-"
-"id\">UC#1327</sup>](1327.md)"
+"[Tempoverstöße des Monats auswerten<sup "
+"class=\"proreq-id\">UC#1327</sup>](../../User_Journeys/Use_Cases/Tempoverstoesse_des_Monats_auswerten_1327.md)"
 msgstr ""
 

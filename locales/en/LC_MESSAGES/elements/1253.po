@@ -85,21 +85,21 @@ msgstr ""
 
 #: ../../source/elements/1253.md:39
 msgid ""
-"[Fahrer zur Tatzeit ist, wer gebucht hat<sup class=\"proreq-"
-"id\">RQ#1233</sup>](1233.md)"
+"[Fahrer zur Tatzeit ist, wer gebucht hat<sup "
+"class=\"proreq-id\">RQ#1233</sup>](../Geschaeftsregeln/Fahrer_zur_Tatzeit_ist_wer_gebucht_hat_1233.md)"
 msgstr ""
-"[The driver at the time of the offence is the person who booked<sup class"
-"=\"proreq-id\">RQ#1233</sup>](1233.md)"
+"[The driver at the time of the offence is the person who booked<sup "
+"class=\"proreq-id\">RQ#1233</sup>](../Geschaeftsregeln/Fahrer_zur_Tatzeit_ist_wer_gebucht_hat_1233.md)"
 
 #: ../../source/elements/1253.md:40
 msgid ""
-"[Bußgelder einer Privatfahrt zahlt der Fahrer<sup class=\"proreq-"
-"id\">RQ#1234</sup>](1234.md)"
+"[Bußgelder einer Privatfahrt zahlt der Fahrer<sup "
+"class=\"proreq-id\">RQ#1234</sup>](../Geschaeftsregeln/Bussgelder_einer_Privatfahrt_zahlt_der_Fahrer_1234.md)"
 msgstr ""
 
 #: ../../source/elements/1253.md:41
 msgid ""
-"[Zu jedem Verstoß gehört ein Beleg<sup class=\"proreq-"
-"id\">RQ#1237</sup>](1237.md)"
+"[Zu jedem Verstoß gehört ein Beleg<sup "
+"class=\"proreq-id\">RQ#1237</sup>](../Geschaeftsregeln/Zu_jedem_Verstoss_gehoert_ein_Beleg_1237.md)"
 msgstr ""
 

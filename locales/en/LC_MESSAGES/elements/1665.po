@@ -118,7 +118,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1665.md:47
-msgid "[Rechte in der Pipeline erlauben signierte Versionen](1707.md)"
+msgid ""
+"[Rechte in der Pipeline erlauben signierte "
+"Versionen](../../../Projektorganisation/Risiken/Rechte_in_der_Pipeline_erlauben_signierte_Versionen_1707.md)"
 msgstr ""
 
 #: ../../source/elements/1665.md:49

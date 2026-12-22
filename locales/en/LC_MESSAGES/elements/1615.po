@@ -69,7 +69,9 @@ msgstr ""
 "hidden\">open</span></span></span><span class=\"c-sw\">open</span>"
 
 #: ../../source/elements/1615.md:43
-msgid "[Rechte in der Pipeline erlauben signierte Versionen](1707.md)"
+msgid ""
+"[Rechte in der Pipeline erlauben signierte "
+"Versionen](../../Projektorganisation/Risiken/Rechte_in_der_Pipeline_erlauben_signierte_Versionen_1707.md)"
 msgstr ""
 
 #: ../../source/elements/1615.md:45

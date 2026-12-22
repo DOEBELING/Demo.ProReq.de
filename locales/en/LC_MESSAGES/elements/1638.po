@@ -79,7 +79,9 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1638.md:46
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid ""
+"[Belegdienst<sup "
+"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 
 #: ../../source/elements/1638.md:47
@@ -88,7 +90,7 @@ msgstr ""
 
 #: ../../source/elements/1638.md:48
 msgid ""
-"[Texterkennung über einen EU-Dienst statt auf dem Gerät<sup class"
-"=\"proreq-id\">ARC9#1681</sup>](1681.md)"
+"[Texterkennung über einen EU-Dienst statt auf dem Gerät<sup "
+"class=\"proreq-id\">ARC9#1681</sup>](../../Architektur/Architecture_Decisions/Texterkennung_ueber_einen_EU_Dienst_statt_auf_dem_Geraet_1681.md)"
 msgstr ""
 

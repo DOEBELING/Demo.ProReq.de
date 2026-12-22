@@ -80,66 +80,68 @@ msgstr ""
 
 #: ../../source/elements/1650.md:26
 msgid ""
-"[Haken des Schlüssels zeigen<sup class=\"proreq-"
-"id\">RQ#1403</sup>](1403.md)"
+"[Haken des Schlüssels zeigen<sup "
+"class=\"proreq-id\">RQ#1403</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Haken_des_Schluessels_zeigen_1403.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:27
 msgid ""
-"[Fahrzeug in seiner Lackfarbe zeigen<sup class=\"proreq-"
-"id\">RQ#1406</sup>](1406.md)"
+"[Fahrzeug in seiner Lackfarbe zeigen<sup "
+"class=\"proreq-id\">RQ#1406</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_in_seiner_Lackfarbe_zeigen_1406.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:28
 msgid ""
-"[Fahrzeug in der App übernehmen<sup class=\"proreq-"
-"id\">RQ#1407</sup>](1407.md)"
+"[Fahrzeug in der App übernehmen<sup "
+"class=\"proreq-id\">RQ#1407</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_in_der_App_uebernehmen_1407.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:29
 msgid ""
-"[Fehlenden Schlüssel melden<sup class=\"proreq-"
-"id\">RQ#1412</sup>](1412.md)"
+"[Fehlenden Schlüssel melden<sup "
+"class=\"proreq-id\">RQ#1412</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fehlenden_Schluessel_melden_1412.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:30
-msgid "[Schaden mit Fotos melden<sup class=\"proreq-id\">RQ#1430</sup>](1430.md)"
+msgid ""
+"[Schaden mit Fotos melden<sup "
+"class=\"proreq-id\">RQ#1430</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Schaden_mit_Fotos_melden_1430.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:31
 msgid ""
-"[Strafzettel von der Fahrerin oder vom Fahrer<sup class=\"proreq-"
-"id\">RQ#1443</sup>](1443.md)"
+"[Strafzettel von der Fahrerin oder vom Fahrer<sup "
+"class=\"proreq-id\">RQ#1443</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Strafzettel_von_der_Fahrerin_oder_vom_Fahrer_1443.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:32
 msgid ""
-"[Läuft unter iOS ab Version 17<sup class=\"proreq-"
-"id\">RQ#1613</sup>](1613.md)"
+"[Läuft unter iOS ab Version 17<sup "
+"class=\"proreq-id\">RQ#1613</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Laeuft_unter_iOS_ab_Version_17_1613.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:33
 msgid ""
-"[Läuft unter Android ab Version 12<sup class=\"proreq-"
-"id\">RQ#1614</sup>](1614.md)"
+"[Läuft unter Android ab Version 12<sup "
+"class=\"proreq-id\">RQ#1614</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Laeuft_unter_Android_ab_Version_12_1614.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:34
 msgid ""
-"[Eigene Buchung ohne Netz anzeigen<sup class=\"proreq-"
-"id\">RQ#1633</sup>](1633.md)"
+"[Eigene Buchung ohne Netz anzeigen<sup "
+"class=\"proreq-id\">RQ#1633</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Eigene_Buchung_ohne_Netz_anzeigen_1633.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:35
 msgid ""
-"[Rückgabe ohne Netz wird nachgereicht<sup class=\"proreq-"
-"id\">RQ#1634</sup>](1634.md)"
+"[Rückgabe ohne Netz wird nachgereicht<sup "
+"class=\"proreq-id\">RQ#1634</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Rueckgabe_ohne_Netz_wird_nachgereicht_1634.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:36
 msgid ""
-"[Barrierefrei nach WCAG 2.1 AA<sup class=\"proreq-"
-"id\">RQ#1635</sup>](1635.md)"
+"[Barrierefrei nach WCAG 2.1 AA<sup "
+"class=\"proreq-id\">RQ#1635</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Barrierefrei_nach_WCAG_2_1_AA_1635.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:44
@@ -205,7 +207,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1650.md:58
-msgid "[Nur Android oder auch iOS in Version v1?](1056.md)"
+msgid ""
+"[Nur Android oder auch iOS in Version "
+"v1?](../../Projektorganisation/Offene_Punkte/Nur_Android_oder_auch_iOS_in_Version_v1_1056.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:60 ../../source/elements/1650.md:78
@@ -284,7 +288,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1650.md:76
-msgid "[Die Prüfung in den App-Stores kann den Go-live verzögern](1051.md)"
+msgid ""
+"[Die Prüfung in den App-Stores kann den Go-live "
+"verzögern](../../Projektorganisation/Risiken/Die_Pruefung_in_den_App_Stores_kann_den_Go_live_verzoegern_1051.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:80
@@ -346,7 +352,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1650.md:89
-msgid "[Ein verlorenes Smartphone zeigt Buchungen und Strafzettel](1702.md)"
+msgid ""
+"[Ein verlorenes Smartphone zeigt Buchungen und "
+"Strafzettel](../../Projektorganisation/Risiken/Ein_verlorenes_Smartphone_zeigt_Buchungen_und_Strafzettel_1702.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:93

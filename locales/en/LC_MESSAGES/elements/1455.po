@@ -69,8 +69,8 @@ msgstr ""
 
 #: ../../source/elements/1455.md:41
 msgid ""
-"[Fahrer fristgerecht benennen<sup class=\"proreq-"
-"id\">TC#1519</sup>](1519.md)"
+"[Fahrer fristgerecht benennen<sup "
+"class=\"proreq-id\">TC#1519</sup>](../../Qualitaetssicherung/Testfaelle/Fahrer_fristgerecht_benennen_1519.md)"
 msgstr ""
 
 #: ../../source/elements/1455.md:42
@@ -78,6 +78,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1455.md:43
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid ""
+"[Belegdienst<sup "
+"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 

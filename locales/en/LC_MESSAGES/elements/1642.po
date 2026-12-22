@@ -72,7 +72,7 @@ msgstr ""
 
 #: ../../source/elements/1642.md:44
 msgid ""
-"[Kotlin Multiplatform statt zwei nativer Apps<sup class=\"proreq-"
-"id\">ARC9#1680</sup>](1680.md)"
+"[Kotlin Multiplatform statt zwei nativer Apps<sup "
+"class=\"proreq-id\">ARC9#1680</sup>](../../Architektur/Architecture_Decisions/Kotlin_Multiplatform_statt_zwei_nativer_Apps_1680.md)"
 msgstr ""
 

@@ -75,12 +75,14 @@ msgid "betrifft"
 msgstr ""
 
 #: ../../source/elements/1190.md:40
-msgid "[Die Pranger-Gegner<sup class=\"proreq-id\">PE#1151</sup>](1151.md)"
+msgid ""
+"[Die Pranger-Gegner<sup "
+"class=\"proreq-id\">PE#1151</sup>](../../Kommunikationsstrategie/Zielgruppen/Die_Pranger_Gegner_1151.md)"
 msgstr ""
 
 #: ../../source/elements/1190.md:41
 msgid ""
-"[Die Pranger-Gegner sehen die App nicht mehr als Überwachung<sup class"
-"=\"proreq-id\">GO#1161</sup>](1161.md)"
+"[Die Pranger-Gegner sehen die App nicht mehr als Überwachung<sup "
+"class=\"proreq-id\">GO#1161</sup>](../../Kommunikationsstrategie/Kommunikationsziele/Die_Pranger_Gegner_sehen_die_App_nicht_mehr_als_Ueberwachung_1161.md)"
 msgstr ""
 

@@ -113,7 +113,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1799.md:35
-msgid "[Name der Fuhrpark-App in den App-Stores](1880.md)"
+msgid ""
+"[Name der Fuhrpark-App in den "
+"App-Stores](../../Projektorganisation/Offene_Punkte/Name_der_Fuhrpark_App_in_den_App_Stores_1880.md)"
 msgstr ""
 
 #: ../../source/elements/1799.md:37

@@ -76,7 +76,9 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1233.md:29
-msgid "[UC#1204 Bußgeldbearbeitung mit der App](1204.md): 4"
+msgid ""
+"[UC#1204 Bußgeldbearbeitung mit der "
+"App](../Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md): 4"
 msgstr ""
 
 #: ../../source/elements/1233.md:32
@@ -92,10 +94,14 @@ msgid "regelt"
 msgstr ""
 
 #: ../../source/elements/1233.md:48
-msgid "[Verstoß<sup class=\"proreq-id\">CX#1253</sup>](1253.md)"
+msgid ""
+"[Verstoß<sup "
+"class=\"proreq-id\">CX#1253</sup>](../Geschaeftsobjekte_und_Informationen/Verstoss_1253.md)"
 msgstr ""
 
 #: ../../source/elements/1233.md:49
-msgid "[Buchung<sup class=\"proreq-id\">CX#1251</sup>](1251.md)"
+msgid ""
+"[Buchung<sup "
+"class=\"proreq-id\">CX#1251</sup>](../Geschaeftsobjekte_und_Informationen/Buchung_1251.md)"
 msgstr ""
 

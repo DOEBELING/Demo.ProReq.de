@@ -68,7 +68,9 @@ msgid "geprüft durch"
 msgstr ""
 
 #: ../../source/elements/1458.md:41
-msgid "[Bußgeld einer Privatfahrt<sup class=\"proreq-id\">TC#1520</sup>](1520.md)"
+msgid ""
+"[Bußgeld einer Privatfahrt<sup "
+"class=\"proreq-id\">TC#1520</sup>](../../Qualitaetssicherung/Testfaelle/Bussgeld_einer_Privatfahrt_1520.md)"
 msgstr ""
 
 #: ../../source/elements/1458.md:42
@@ -76,6 +78,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1458.md:43
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

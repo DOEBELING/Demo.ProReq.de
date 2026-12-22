@@ -64,7 +64,9 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1234.md:27
-msgid "[UC#1204 Bußgeldbearbeitung mit der App](1204.md): 7"
+msgid ""
+"[UC#1204 Bußgeldbearbeitung mit der "
+"App](../Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md): 7"
 msgstr ""
 
 #: ../../source/elements/1234.md:30
@@ -80,7 +82,9 @@ msgid "regelt"
 msgstr ""
 
 #: ../../source/elements/1234.md:46
-msgid "[Verstoß<sup class=\"proreq-id\">CX#1253</sup>](1253.md)"
+msgid ""
+"[Verstoß<sup "
+"class=\"proreq-id\">CX#1253</sup>](../Geschaeftsobjekte_und_Informationen/Verstoss_1253.md)"
 msgstr ""
 
 #: ../../source/elements/1234.md:54
@@ -146,7 +150,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1234.md:68
-msgid "[Wer zahlt das Bußgeld einer Privatfahrt?](1292.md)"
+msgid ""
+"[Wer zahlt das Bußgeld einer "
+"Privatfahrt?](../../Projektorganisation/Offene_Punkte/Wer_zahlt_das_Bussgeld_einer_Privatfahrt_1292.md)"
 msgstr ""
 
 #: ../../source/elements/1234.md:70

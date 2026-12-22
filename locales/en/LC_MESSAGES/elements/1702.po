@@ -96,11 +96,15 @@ msgstr ""
 
 #: ../../source/elements/1702.md:40
 msgid ""
-"[Eigene Buchung ohne Netz anzeigen<sup class=\"proreq-"
-"id\">RQ#1633</sup>](1633.md)"
+"[Eigene Buchung ohne Netz anzeigen<sup "
+"class=\"proreq-id\">RQ#1633</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Eigene_Buchung_ohne_Netz_anzeigen_1633.md)"
 msgstr ""
 
 #: ../../source/elements/1702.md:41
-msgid "[Fuhrpark-App (mobil)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
-msgstr "[Fleet App (mobile)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
+msgid ""
+"[Fuhrpark-App (mobil)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+msgstr ""
+"[Fleet App (mobile)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 

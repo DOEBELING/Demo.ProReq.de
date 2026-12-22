@@ -68,7 +68,7 @@ msgstr ""
 
 #: ../../source/elements/1670.md:39
 msgid ""
-"[Anmeldung über OpenID Connect mit dem Firmenkonto<sup class=\"proreq-"
-"id\">ARC9#1684</sup>](1684.md)"
+"[Anmeldung über OpenID Connect mit dem Firmenkonto<sup "
+"class=\"proreq-id\">ARC9#1684</sup>](../../Architecture_Decisions/Anmeldung_ueber_OpenID_Connect_mit_dem_Firmenkonto_1684.md)"
 msgstr ""
 

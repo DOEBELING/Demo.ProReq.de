@@ -91,8 +91,8 @@ msgstr ""
 
 #: ../../source/elements/1353.md:38
 msgid ""
-"[Strafzettel von der Fahrerin<sup class=\"proreq-"
-"id\">TC#1515</sup>](1515.md)"
+"[Strafzettel von der Fahrerin<sup "
+"class=\"proreq-id\">TC#1515</sup>](../../Qualitaetssicherung/Testfaelle/Strafzettel_von_der_Fahrerin_1515.md)"
 msgstr ""
 
 #: ../../source/elements/1353.md:39
@@ -101,8 +101,8 @@ msgstr ""
 
 #: ../../source/elements/1353.md:40
 msgid ""
-"[Anhörungsbogen erfassen<sup class=\"proreq-id\">SL#1576</sup"
-">](../project-management/slices/1576.md)"
+"[Anhörungsbogen erfassen<sup "
+"class=\"proreq-id\">SL#1576</sup>](../../../elements/project-management/slices/1576.md)"
 msgstr ""
 
 #: ../../source/elements/1353.md:52

@@ -54,7 +54,10 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1322.md:23
-msgid "[UC#1202 Fahrzeugvergabe mit der App](1202.md): 1"
+msgid ""
+"[UC#1202 Fahrzeugvergabe mit der "
+"App](../../Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md): "
+"1"
 msgstr ""
 
 #: ../../source/elements/1322.md:28
@@ -64,7 +67,7 @@ msgstr ""
 #: ../../source/elements/1322.md:34
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Den Fuhrpark auf einen Blick "
-"sehen](1340.md)</span> `FL#1340`"
+"sehen](Den_Fuhrpark_auf_einen_Blick_sehen_1340.md)</span> `FL#1340`"
 msgstr ""
 
 #: ../../source/elements/1322.md:38
@@ -74,7 +77,7 @@ msgstr "At 7:05, a customer calls and needs an express route to Fürth."
 #: ../../source/elements/1322.md:46
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Fahrzeug ist "
-"überfällig](1341.md)</span> `FL#1341`"
+"überfällig](Fahrzeug_ist_ueberfaellig_1341.md)</span> `FL#1341`"
 msgstr ""
 
 #: ../../source/elements/1322.md:52
@@ -91,8 +94,8 @@ msgstr ""
 
 #: ../../source/elements/1322.md:68
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
-"id\">UC#1329</sup>](1329.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1322.md:69
@@ -101,24 +104,24 @@ msgstr ""
 
 #: ../../source/elements/1322.md:70
 msgid ""
-"[Wissen, wer welches Fahrzeug hat<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Wissen, wer welches Fahrzeug hat<sup "
+"class=\"proreq-id\">CS#1131</sup>](../../Kommunikationsstrategie/Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 msgstr ""
-"[Know who has which vehicle<sup class=\"proreq-"
-"id\">CS#1131</sup>](1131.md)"
+"[Know who has which vehicle<sup "
+"class=\"proreq-id\">CS#1131</sup>](../../Kommunikationsstrategie/Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md)"
 
 #: ../../source/elements/1322.md:71
 msgid ""
-"[Fahrzeuge stehen, während andere suchen<sup class=\"proreq-"
-"id\">CO#1211</sup>](1211.md)"
+"[Fahrzeuge stehen, während andere suchen<sup "
+"class=\"proreq-id\">CO#1211</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md)"
 msgstr ""
-"[Vehicles stand idle while others search<sup class=\"proreq-"
-"id\">CO#1211</sup>](1211.md)"
+"[Vehicles stand idle while others search<sup "
+"class=\"proreq-id\">CO#1211</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md)"
 
 #: ../../source/elements/1322.md:72
 msgid ""
-"[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen<sup class"
-"=\"proreq-id\">CO#1213</sup>](1213.md)"
+"[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen<sup "
+"class=\"proreq-id\">CO#1213</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Daten_der_Buchungen_zeigen_den_wahren_Bedarf_an_Fahrzeugen_1213.md)"
 msgstr ""
 
 #: ../../source/elements/1322.md
@@ -130,7 +133,9 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1322.md:80
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
+msgid ""
+"[Fahrerin oder Fahrer<sup "
+"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrerin_oder_Fahrer_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1322.md:81
@@ -139,8 +144,8 @@ msgstr ""
 
 #: ../../source/elements/1322.md:82
 msgid ""
-"[Fahrzeugvergabe mit der App<sup class=\"proreq-"
-"id\">UC#1202</sup>](1202.md)"
+"[Fahrzeugvergabe mit der App<sup "
+"class=\"proreq-id\">UC#1202</sup>](../../Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md)"
 msgstr ""
 
 #: ../../source/elements/1322.md:83
@@ -149,8 +154,8 @@ msgstr ""
 
 #: ../../source/elements/1322.md:84
 msgid ""
-"[Disponentin oder Disponent<sup class=\"proreq-"
-"id\">PE#1302</sup>](1302.md)"
+"[Disponentin oder Disponent<sup "
+"class=\"proreq-id\">PE#1302</sup>](../Actors/Disponentin_oder_Disponent_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1322.md:92
@@ -216,7 +221,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1322.md:106
-msgid "[Kennzeichen statt interner Fahrzeugnamen in der Übersicht](1061.md)"
+msgid ""
+"[Kennzeichen statt interner Fahrzeugnamen in der "
+"Übersicht](../../Projektorganisation/Inhaltliche_Aenderungen/Kennzeichen_statt_interner_Fahrzeugnamen_in_der_Uebersicht_1061.md)"
 msgstr ""
 
 #: ../../source/elements/1322.md:108

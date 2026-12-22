@@ -70,36 +70,38 @@ msgstr ""
 
 #: ../../source/elements/1790.md:27
 msgid ""
-"[Vorführung in der Frühbesprechung zum Go-live<sup class=\"proreq-"
-"id\">CS#1180</sup>](1180.md)"
+"[Vorführung in der Frühbesprechung zum Go-live<sup "
+"class=\"proreq-id\">CS#1180</sup>](../../Kommunikationsstrategie/Kommunikationsmassnahmen/Vorfuehrung_in_der_Fruehbesprechung_zum_Go_live_1180.md)"
 msgstr ""
 
 #: ../../source/elements/1790.md:28
 msgid ""
-"[Plakat „Das Schlüsselbrett zieht in die App“<sup class=\"proreq-"
-"id\">CS#1181</sup>](1181.md)"
+"[Plakat „Das Schlüsselbrett zieht in die App“<sup "
+"class=\"proreq-id\">CS#1181</sup>](../../Kommunikationsstrategie/Kommunikationsmassnahmen/Plakat_Das_Schluesselbrett_zieht_in_die_App_1181.md)"
 msgstr ""
 
 #: ../../source/elements/1790.md:29
 msgid ""
-"[Fragestunde mit Betriebsrat und Datenschutz<sup class=\"proreq-"
-"id\">CS#1182</sup>](1182.md)"
+"[Fragestunde mit Betriebsrat und Datenschutz<sup "
+"class=\"proreq-id\">CS#1182</sup>](../../Kommunikationsstrategie/Kommunikationsmassnahmen/Fragestunde_mit_Betriebsrat_und_Datenschutz_1182.md)"
 msgstr ""
 
 #: ../../source/elements/1790.md:30
 msgid ""
-"[Merkblatt „Wer sieht was?“<sup class=\"proreq-"
-"id\">CS#1183</sup>](1183.md)"
+"[Merkblatt „Wer sieht was?“<sup "
+"class=\"proreq-id\">CS#1183</sup>](../../Kommunikationsstrategie/Kommunikationsmassnahmen/Merkblatt_Wer_sieht_was_1183.md)"
 msgstr ""
 
 #: ../../source/elements/1790.md:31
-msgid "[Schutzengel des Monats<sup class=\"proreq-id\">CS#1184</sup>](1184.md)"
+msgid ""
+"[Schutzengel des Monats<sup "
+"class=\"proreq-id\">CS#1184</sup>](../../Kommunikationsstrategie/Kommunikationsmassnahmen/Schutzengel_des_Monats_1184.md)"
 msgstr ""
 
 #: ../../source/elements/1790.md:32
 msgid ""
-"[Rückblick nach sechs Wochen Betrieb<sup class=\"proreq-"
-"id\">CS#1185</sup>](1185.md)"
+"[Rückblick nach sechs Wochen Betrieb<sup "
+"class=\"proreq-id\">CS#1185</sup>](../../Kommunikationsstrategie/Kommunikationsmassnahmen/Rueckblick_nach_sechs_Wochen_Betrieb_1185.md)"
 msgstr ""
 
 #: ../../source/elements/1790.md:40
@@ -165,7 +167,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1790.md:54
-msgid "[Bleifuß-Orange auf Weiß hat zu wenig Kontrast für Text](1881.md)"
+msgid ""
+"[Bleifuß-Orange auf Weiß hat zu wenig Kontrast für "
+"Text](../../Projektorganisation/Offene_Punkte/Bleifuss_Orange_auf_Weiss_hat_zu_wenig_Kontrast_fuer_Text_1881.md)"
 msgstr ""
 
 #: ../../source/elements/1790.md:56

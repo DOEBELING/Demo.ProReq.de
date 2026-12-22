@@ -80,7 +80,9 @@ msgid "enthält"
 msgstr ""
 
 #: ../../source/elements/1346.md:38
-msgid "[Schaden mit Fotos melden<sup class=\"proreq-id\">TC#1510</sup>](1510.md)"
+msgid ""
+"[Schaden mit Fotos melden<sup "
+"class=\"proreq-id\">TC#1510</sup>](../../Qualitaetssicherung/Testfaelle/Schaden_mit_Fotos_melden_1510.md)"
 msgstr ""
 
 #: ../../source/elements/1346.md:39
@@ -89,8 +91,8 @@ msgstr ""
 
 #: ../../source/elements/1346.md:40
 msgid ""
-"[Fahrzeug zurückgeben<sup class=\"proreq-id\">SL#1575</sup>](../project-"
-"management/slices/1575.md)"
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">SL#1575</sup>](../../../elements/project-management/slices/1575.md)"
 msgstr ""
 
 #: ../../source/elements/1346.md:52

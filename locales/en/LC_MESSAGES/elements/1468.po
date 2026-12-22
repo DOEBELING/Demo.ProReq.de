@@ -57,6 +57,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1468.md:39
-msgid "[Auswertungsdienst<sup class=\"proreq-id\">ARC5#1654</sup>](1654.md)"
+msgid ""
+"[Auswertungsdienst<sup "
+"class=\"proreq-id\">ARC5#1654</sup>](../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
 msgstr ""
 

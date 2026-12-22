@@ -80,8 +80,12 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1634.md:46
-msgid "[Fuhrpark-App (mobil)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
-msgstr "[Fleet App (mobile)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
+msgid ""
+"[Fuhrpark-App (mobil)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+msgstr ""
+"[Fleet App (mobile)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 
 #: ../../source/elements/1634.md:47
 msgid "adressiert durch"
@@ -89,7 +93,7 @@ msgstr ""
 
 #: ../../source/elements/1634.md:48
 msgid ""
-"[Schlüssel und Rückgabe ohne Netz mit lokaler Warteschlange<sup class"
-"=\"proreq-id\">ARC9#1685</sup>](1685.md)"
+"[Schlüssel und Rückgabe ohne Netz mit lokaler Warteschlange<sup "
+"class=\"proreq-id\">ARC9#1685</sup>](../../Architektur/Architecture_Decisions/Schluessel_und_Rueckgabe_ohne_Netz_mit_lokaler_Warteschlange_1685.md)"
 msgstr ""
 

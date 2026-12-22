@@ -113,14 +113,14 @@ msgstr ""
 
 #: ../../source/elements/1360.md:38
 msgid ""
-"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup class"
-"=\"proreq-id\">CS#1132</sup>](1132.md)"
+"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup "
+"class=\"proreq-id\">CS#1132</sup>](../../Kommunikationsstrategie/Bedarfe/Strafzettel_fristgerecht_dem_richtigen_Fahrer_zuordnen_1132.md)"
 msgstr ""
 
 #: ../../source/elements/1360.md:39
 msgid ""
-"[Bußgelder sauber verbuchen<sup class=\"proreq-"
-"id\">CS#1135</sup>](1135.md)"
+"[Bußgelder sauber verbuchen<sup "
+"class=\"proreq-id\">CS#1135</sup>](../../Kommunikationsstrategie/Bedarfe/Bussgelder_sauber_verbuchen_1135.md)"
 msgstr ""
 
 #: ../../source/elements/1360.md:40
@@ -129,8 +129,8 @@ msgstr ""
 
 #: ../../source/elements/1360.md:41
 msgid ""
-"[Fahrer fristgerecht benennen<sup class=\"proreq-"
-"id\">TC#1519</sup>](1519.md)"
+"[Fahrer fristgerecht benennen<sup "
+"class=\"proreq-id\">TC#1519</sup>](../../Qualitaetssicherung/Testfaelle/Fahrer_fristgerecht_benennen_1519.md)"
 msgstr ""
 
 #: ../../source/elements/1360.md:42
@@ -139,8 +139,8 @@ msgstr ""
 
 #: ../../source/elements/1360.md:43
 msgid ""
-"[Fahrer benennen<sup class=\"proreq-id\">SL#1579</sup>](../project-"
-"management/slices/1579.md)"
+"[Fahrer benennen<sup "
+"class=\"proreq-id\">SL#1579</sup>](../../../elements/project-management/slices/1579.md)"
 msgstr ""
 
 #: ../../source/elements/1360.md:55

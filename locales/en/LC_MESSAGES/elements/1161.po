@@ -115,7 +115,9 @@ msgid "zielt auf"
 msgstr ""
 
 #: ../../source/elements/1161.md:54
-msgid "[Die Pranger-Gegner<sup class=\"proreq-id\">PE#1151</sup>](1151.md)"
+msgid ""
+"[Die Pranger-Gegner<sup "
+"class=\"proreq-id\">PE#1151</sup>](../Zielgruppen/Die_Pranger_Gegner_1151.md)"
 msgstr ""
 
 #: ../../source/elements/1161.md:55
@@ -124,8 +126,8 @@ msgstr ""
 
 #: ../../source/elements/1161.md:56
 msgid ""
-"[Die Pranger-Gegner erleben den Schutzengel des Monats als "
-"Anerkennung<sup class=\"proreq-id\">GO#1162</sup>](1162.md)"
+"[Die Pranger-Gegner erleben den Schutzengel des Monats als Anerkennung<sup "
+"class=\"proreq-id\">GO#1162</sup>](Die_Pranger_Gegner_erleben_den_Schutzengel_des_Monats_als_1162.md)"
 msgstr ""
 
 #: ../../source/elements/1161.md:57
@@ -133,7 +135,9 @@ msgid "verfolgt durch"
 msgstr ""
 
 #: ../../source/elements/1161.md:58
-msgid "[Deine Werte siehst nur du<sup class=\"proreq-id\">CS#1171</sup>](1171.md)"
+msgid ""
+"[Deine Werte siehst nur du<sup "
+"class=\"proreq-id\">CS#1171</sup>](../Kernbotschaften/Deine_Werte_siehst_nur_du_1171.md)"
 msgstr ""
 
 #: ../../source/elements/1161.md:66
@@ -199,10 +203,12 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1161.md:80
-msgid "[Wie messen wir die Haltung der Fahrer, ohne sie zu überwachen?](1191.md)"
+msgid ""
+"[Wie messen wir die Haltung der Fahrer, ohne sie zu "
+"überwachen?](../../Projektorganisation/Offene_Punkte/Wie_messen_wir_die_Haltung_der_Fahrer_ohne_sie_zu_1191.md)"
 msgstr ""
 "[How do we measure the drivers' attitude without monitoring "
-"them?](1191.md)"
+"them?](../../Projektorganisation/Offene_Punkte/Wie_messen_wir_die_Haltung_der_Fahrer_ohne_sie_zu_1191.md)"
 
 #: ../../source/elements/1161.md:82 ../../source/elements/1161.md:97
 msgid "<span class=\"tt-dm\"></span>"
@@ -284,7 +290,7 @@ msgstr ""
 #: ../../source/elements/1161.md:95
 msgid ""
 "[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
-"Schlüsselbrett](1190.md)"
+"Schlüsselbrett](../../Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_buchen_aus_Misstrauen_weiter_am_1190.md)"
 msgstr ""
 
 #: ../../source/elements/1161.md:99

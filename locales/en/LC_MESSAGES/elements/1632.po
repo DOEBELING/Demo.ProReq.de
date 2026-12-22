@@ -85,7 +85,9 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1632.md:46
-msgid "[Backend<sup class=\"proreq-id\">ARC5#1651</sup>](1651.md)"
+msgid ""
+"[Backend<sup "
+"class=\"proreq-id\">ARC5#1651</sup>](../../Architektur/Building_Blocks/Backend_1651.md)"
 msgstr ""
 
 #: ../../source/elements/1632.md:47
@@ -95,6 +97,6 @@ msgstr ""
 #: ../../source/elements/1632.md:48
 msgid ""
 "[Betrieb im Rechenzentrum des Kurierdienstes statt in einer Cloud<sup "
-"class=\"proreq-id\">ARC9#1682</sup>](1682.md)"
+"class=\"proreq-id\">ARC9#1682</sup>](../../Architektur/Architecture_Decisions/Betrieb_im_Rechenzentrum_des_Kurierdienstes_statt_in_einer_1682.md)"
 msgstr ""
 

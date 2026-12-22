@@ -53,7 +53,7 @@ msgstr ""
 #: ../../source/elements/1327.md:22
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Tempoverstöße eines Monats "
-"auswerten](1365.md)</span> `FL#1365`"
+"auswerten](Tempoverstoesse_eines_Monats_auswerten_1365.md)</span> `FL#1365`"
 msgstr ""
 
 #: ../../source/elements/1327.md:26
@@ -63,7 +63,7 @@ msgstr "On 01.04., Petra closes March."
 #: ../../source/elements/1327.md:34
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Verstoß wird nachträglich "
-"zugeordnet](1366.md)</span> `FL#1366`"
+"zugeordnet](Verstoss_wird_nachtraeglich_zugeordnet_1366.md)</span> `FL#1366`"
 msgstr ""
 
 #: ../../source/elements/1327.md:40
@@ -80,8 +80,8 @@ msgstr ""
 
 #: ../../source/elements/1327.md:56
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
-"id\">UC#1329</sup>](1329.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:57
@@ -89,19 +89,21 @@ msgid "erfüllt"
 msgstr ""
 
 #: ../../source/elements/1327.md:58
-msgid "[Weniger Bußgelder zahlen<sup class=\"proreq-id\">CS#1133</sup>](1133.md)"
+msgid ""
+"[Weniger Bußgelder zahlen<sup "
+"class=\"proreq-id\">CS#1133</sup>](../../Kommunikationsstrategie/Bedarfe/Weniger_Bussgelder_zahlen_1133.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:59
 msgid ""
-"[Tempoverstöße sind ein Kostentreiber<sup class=\"proreq-"
-"id\">CO#1212</sup>](1212.md)"
+"[Tempoverstöße sind ein Kostentreiber<sup "
+"class=\"proreq-id\">CO#1212</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Tempoverstoesse_sind_ein_Kostentreiber_1212.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:60
 msgid ""
-"[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen<sup class"
-"=\"proreq-id\">CO#1213</sup>](1213.md)"
+"[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen<sup "
+"class=\"proreq-id\">CO#1213</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Daten_der_Buchungen_zeigen_den_wahren_Bedarf_an_Fahrzeugen_1213.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md
@@ -113,7 +115,9 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1327.md:68
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1303</sup>](../Actors/Fuhrparkleitung_1303.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:76
@@ -180,7 +184,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1327.md:90
-msgid "[Wer erstellt die Datenschutz-Folgenabschätzung?](1063.md)"
+msgid ""
+"[Wer erstellt die "
+"Datenschutz-Folgenabschätzung?](../../Projektorganisation/Offene_Punkte/Wer_erstellt_die_Datenschutz_Folgenabschaetzung_1063.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:92 ../../source/elements/1327.md:110
@@ -258,7 +264,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1327.md:108
-msgid "[Ohne Betriebsvereinbarung darf die Auswertung nicht starten](1054.md)"
+msgid ""
+"[Ohne Betriebsvereinbarung darf die Auswertung nicht "
+"starten](../../Projektorganisation/Risiken/Ohne_Betriebsvereinbarung_darf_die_Auswertung_nicht_starten_1054.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:112
@@ -305,7 +313,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1327.md:121
-msgid "[Rangliste „Bleifuß des Monats“ öffentlich zeigen](1060.md)"
+msgid ""
+"[Rangliste „Bleifuß des Monats“ öffentlich "
+"zeigen](../../Projektorganisation/Inhaltliche_Aenderungen/Rangliste_Bleifuss_des_Monats_oeffentlich_zeigen_1060.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:125
@@ -358,7 +368,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1327.md:132
-msgid "[Der ruhige Januar kann den Beta-Test von v2 vorziehen](1059.md)"
+msgid ""
+"[Der ruhige Januar kann den Beta-Test von v2 "
+"vorziehen](../../Projektorganisation/Chancen/Der_ruhige_Januar_kann_den_Beta_Test_von_v2_vorziehen_1059.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:136
@@ -408,7 +420,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1327.md:143
-msgid "[Das Budget reicht womöglich nicht für Version v2](1053.md)"
+msgid ""
+"[Das Budget reicht womöglich nicht für Version "
+"v2](../../Projektorganisation/Risiken/Das_Budget_reicht_womoeglich_nicht_fuer_Version_v2_1053.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:147
@@ -445,7 +459,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1327.md:154
-msgid "[Gehören die Telematik-Boxen in Version v2?](1058.md)"
+msgid ""
+"[Gehören die Telematik-Boxen in Version "
+"v2?](../../../elements/1000-1999/1058.md)"
 msgstr ""
 
 #: ../../source/elements/1327.md:158

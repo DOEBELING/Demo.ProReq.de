@@ -94,8 +94,8 @@ msgstr ""
 
 #: ../../source/elements/1152.md:48
 msgid ""
-"[Will keinen Ärger mit der Bußgeldstelle<sup class=\"proreq-"
-"id\">CS#1142</sup>](1142.md)"
+"[Will keinen Ärger mit der Bußgeldstelle<sup "
+"class=\"proreq-id\">CS#1142</sup>](../Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md)"
 msgstr ""
 
 #: ../../source/elements/1152.md:49
@@ -104,8 +104,8 @@ msgstr ""
 
 #: ../../source/elements/1152.md:50
 msgid ""
-"[Will Kosten und Haftung senken<sup class=\"proreq-"
-"id\">CS#1143</sup>](1143.md)"
+"[Will Kosten und Haftung senken<sup "
+"class=\"proreq-id\">CS#1143</sup>](../Motive/Will_Kosten_und_Haftung_senken_1143.md)"
 msgstr ""
 
 #: ../../source/elements/1152.md:51
@@ -113,11 +113,15 @@ msgid "stammt aus"
 msgstr ""
 
 #: ../../source/elements/1152.md:52
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1122</sup>](../Direkte_Bedarfstraeger/Fuhrparkleitung_1122.md)"
 msgstr ""
 
 #: ../../source/elements/1152.md:53
-msgid "[Geschäftsführung<sup class=\"proreq-id\">PE#1123</sup>](1123.md)"
+msgid ""
+"[Geschäftsführung<sup "
+"class=\"proreq-id\">PE#1123</sup>](../Indirekte_Bedarfstraeger/Geschaeftsfuehrung_1123.md)"
 msgstr ""
 
 #: ../../source/elements/1152.md:54
@@ -126,9 +130,9 @@ msgstr ""
 
 #: ../../source/elements/1152.md:55
 msgid ""
-"[Die Fristenwahrer sind sicher, dass die App jede Frist hält<sup class"
-"=\"proreq-id\">GO#1163</sup>](1163.md)"
+"[Die Fristenwahrer sind sicher, dass die App jede Frist hält<sup "
+"class=\"proreq-id\">GO#1163</sup>](../Kommunikationsziele/Die_Fristenwahrer_sind_sicher_dass_die_App_jede_Frist_haelt_1163.md)"
 msgstr ""
 "[The Deadline Keepers are sure that the app meets every deadline<sup "
-"class=\"proreq-id\">GO#1163</sup>](1163.md)"
+"class=\"proreq-id\">GO#1163</sup>](../Kommunikationsziele/Die_Fristenwahrer_sind_sicher_dass_die_App_jede_Frist_haelt_1163.md)"
 

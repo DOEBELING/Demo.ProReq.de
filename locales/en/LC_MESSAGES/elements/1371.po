@@ -66,8 +66,8 @@ msgstr ""
 
 #: ../../source/elements/1371.md:26
 msgid ""
-"[Am Schutzengel teilnehmen und austreten<sup class=\"proreq-"
-"id\">TC#1524</sup>](1524.md)"
+"[Am Schutzengel teilnehmen und austreten<sup "
+"class=\"proreq-id\">TC#1524</sup>](../../Qualitaetssicherung/Testfaelle/Am_Schutzengel_teilnehmen_und_austreten_1524.md)"
 msgstr ""
 
 #: ../../source/elements/1371.md:27
@@ -76,8 +76,8 @@ msgstr ""
 
 #: ../../source/elements/1371.md:28
 msgid ""
-"[Am Schutzengel teilnehmen<sup class=\"proreq-id\">SL#1583</sup"
-">](../project-management/slices/1583.md)"
+"[Am Schutzengel teilnehmen<sup "
+"class=\"proreq-id\">SL#1583</sup>](../../../elements/project-management/slices/1583.md)"
 msgstr ""
 
 #: ../../source/elements/1371.md:40

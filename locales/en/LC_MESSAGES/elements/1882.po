@@ -78,11 +78,13 @@ msgstr ""
 
 #: ../../source/elements/1882.md:38
 msgid ""
-"[Witze nie auf Kosten einer Person<sup class=\"proreq-"
-"id\">RQ#1796</sup>](1796.md)"
+"[Witze nie auf Kosten einer Person<sup "
+"class=\"proreq-id\">RQ#1796</sup>](../../Corporate_Identity/Grundelemente/Witze_nie_auf_Kosten_einer_Person_1796.md)"
 msgstr ""
 
 #: ../../source/elements/1882.md:39
-msgid "[Schutzengel des Monats<sup class=\"proreq-id\">CX#1767</sup>](1767.md)"
+msgid ""
+"[Schutzengel des Monats<sup "
+"class=\"proreq-id\">CX#1767</sup>](../../Anhang/Begriffe/Schutzengel_des_Monats_1767.md)"
 msgstr ""
 

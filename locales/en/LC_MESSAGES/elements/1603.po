@@ -73,12 +73,14 @@ msgid "Supporting Actor von"
 msgstr ""
 
 #: ../../source/elements/1603.md:26
-msgid "[Bußgeld verbuchen<sup class=\"proreq-id\">UC#1318</sup>](1318.md)"
+msgid ""
+"[Bußgeld verbuchen<sup "
+"class=\"proreq-id\">UC#1318</sup>](../../User_Journeys/Use_Cases/Bussgeld_verbuchen_1318.md)"
 msgstr ""
 
 #: ../../source/elements/1603.md:27
 msgid ""
-"[Fahrer der Bußgeldstelle benennen<sup class=\"proreq-"
-"id\">UC#1326</sup>](1326.md)"
+"[Fahrer der Bußgeldstelle benennen<sup "
+"class=\"proreq-id\">UC#1326</sup>](../../User_Journeys/Use_Cases/Fahrer_der_Bussgeldstelle_benennen_1326.md)"
 msgstr ""
 

@@ -159,14 +159,14 @@ msgstr ""
 
 #: ../../source/elements/1203.md:39
 msgid ""
-"[Strafzettel erreichen den Fahrer zu spät<sup class=\"proreq-"
-"id\">CO#1210</sup>](1210.md)"
+"[Strafzettel erreichen den Fahrer zu spät<sup "
+"class=\"proreq-id\">CO#1210</sup>](../Bedarf_und_Ausgangslage/Strafzettel_erreichen_den_Fahrer_zu_spaet_1210.md)"
 msgstr ""
 
 #: ../../source/elements/1203.md:40
 msgid ""
-"[Tempoverstöße sind ein Kostentreiber<sup class=\"proreq-"
-"id\">CO#1212</sup>](1212.md)"
+"[Tempoverstöße sind ein Kostentreiber<sup "
+"class=\"proreq-id\">CO#1212</sup>](../Bedarf_und_Ausgangslage/Tempoverstoesse_sind_ein_Kostentreiber_1212.md)"
 msgstr ""
 
 #~ msgid "Auslöser"

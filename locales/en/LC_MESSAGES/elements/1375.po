@@ -76,8 +76,8 @@ msgstr ""
 
 #: ../../source/elements/1375.md:26
 msgid ""
-"[Fair und nachvollziehbar behandelt werden<sup class=\"proreq-"
-"id\">CS#1134</sup>](1134.md)"
+"[Fair und nachvollziehbar behandelt werden<sup "
+"class=\"proreq-id\">CS#1134</sup>](../../Kommunikationsstrategie/Bedarfe/Fair_und_nachvollziehbar_behandelt_werden_1134.md)"
 msgstr ""
 
 #: ../../source/elements/1375.md:27
@@ -86,8 +86,8 @@ msgstr ""
 
 #: ../../source/elements/1375.md:28
 msgid ""
-"[Schutzengel wählen und zeigen<sup class=\"proreq-"
-"id\">TC#1525</sup>](1525.md)"
+"[Schutzengel wählen und zeigen<sup "
+"class=\"proreq-id\">TC#1525</sup>](../../Qualitaetssicherung/Testfaelle/Schutzengel_waehlen_und_zeigen_1525.md)"
 msgstr ""
 
 #: ../../source/elements/1375.md:29
@@ -96,8 +96,8 @@ msgstr ""
 
 #: ../../source/elements/1375.md:30
 msgid ""
-"[Schutzengel ehren<sup class=\"proreq-id\">SL#1584</sup>](../project-"
-"management/slices/1584.md)"
+"[Schutzengel ehren<sup "
+"class=\"proreq-id\">SL#1584</sup>](../../../elements/project-management/slices/1584.md)"
 msgstr ""
 
 #: ../../source/elements/1375.md:42

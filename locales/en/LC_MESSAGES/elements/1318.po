@@ -55,7 +55,10 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1318.md:23
-msgid "[UC#1204 Bußgeldbearbeitung mit der App](1204.md): 7"
+msgid ""
+"[UC#1204 Bußgeldbearbeitung mit der "
+"App](../../Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md): "
+"7"
 msgstr ""
 
 #: ../../source/elements/1318.md:26
@@ -72,8 +75,8 @@ msgstr ""
 
 #: ../../source/elements/1318.md:42
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
-"id\">UC#1329</sup>](1329.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1318.md:43
@@ -82,8 +85,8 @@ msgstr ""
 
 #: ../../source/elements/1318.md:44
 msgid ""
-"[Bußgelder sauber verbuchen<sup class=\"proreq-"
-"id\">CS#1135</sup>](1135.md)"
+"[Bußgelder sauber verbuchen<sup "
+"class=\"proreq-id\">CS#1135</sup>](../../Kommunikationsstrategie/Bedarfe/Bussgelder_sauber_verbuchen_1135.md)"
 msgstr ""
 
 #: ../../source/elements/1318.md
@@ -95,7 +98,9 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1318.md:52
-msgid "[Lohnbuchhaltung<sup class=\"proreq-id\">CX#1603</sup>](1603.md)"
+msgid ""
+"[Lohnbuchhaltung<sup "
+"class=\"proreq-id\">CX#1603</sup>](../../Architektur/External_Systems/Lohnbuchhaltung_1603.md)"
 msgstr ""
 
 #: ../../source/elements/1318.md:53
@@ -104,8 +109,8 @@ msgstr ""
 
 #: ../../source/elements/1318.md:54
 msgid ""
-"[Bußgeldbearbeitung mit der App<sup class=\"proreq-"
-"id\">UC#1204</sup>](1204.md)"
+"[Bußgeldbearbeitung mit der App<sup "
+"class=\"proreq-id\">UC#1204</sup>](../../Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md)"
 msgstr ""
 
 #: ../../source/elements/1318.md:55
@@ -113,6 +118,8 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1318.md:56
-msgid "[Buchhaltung<sup class=\"proreq-id\">PE#1304</sup>](1304.md)"
+msgid ""
+"[Buchhaltung<sup "
+"class=\"proreq-id\">PE#1304</sup>](../Actors/Buchhaltung_1304.md)"
 msgstr ""
 

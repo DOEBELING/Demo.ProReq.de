@@ -63,11 +63,15 @@ msgid "Bedarf von"
 msgstr ""
 
 #: ../../source/elements/1133.md:42
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1122</sup>](1122.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1122</sup>](../Direkte_Bedarfstraeger/Fuhrparkleitung_1122.md)"
 msgstr ""
 
 #: ../../source/elements/1133.md:43
-msgid "[Geschäftsführung<sup class=\"proreq-id\">PE#1123</sup>](1123.md)"
+msgid ""
+"[Geschäftsführung<sup "
+"class=\"proreq-id\">PE#1123</sup>](../Indirekte_Bedarfstraeger/Geschaeftsfuehrung_1123.md)"
 msgstr ""
 
 #: ../../source/elements/1133.md:44
@@ -76,19 +80,19 @@ msgstr ""
 
 #: ../../source/elements/1133.md:45
 msgid ""
-"[Schutzengel des Monats ehren<sup class=\"proreq-"
-"id\">UC#1319</sup>](1319.md)"
+"[Schutzengel des Monats ehren<sup "
+"class=\"proreq-id\">UC#1319</sup>](../../User_Journeys/Use_Cases/Schutzengel_des_Monats_ehren_1319.md)"
 msgstr ""
 
 #: ../../source/elements/1133.md:46
 msgid ""
-"[Tempoverstöße des Monats auswerten<sup class=\"proreq-"
-"id\">UC#1327</sup>](1327.md)"
+"[Tempoverstöße des Monats auswerten<sup "
+"class=\"proreq-id\">UC#1327</sup>](../../User_Journeys/Use_Cases/Tempoverstoesse_des_Monats_auswerten_1327.md)"
 msgstr ""
 
 #: ../../source/elements/1133.md:47
 msgid ""
-"[Tempoverstöße eines Monats auswerten<sup class=\"proreq-"
-"id\">FL#1365</sup>](1365.md)"
+"[Tempoverstöße eines Monats auswerten<sup "
+"class=\"proreq-id\">FL#1365</sup>](../../User_Journeys/Use_Cases/Tempoverstoesse_eines_Monats_auswerten_1365.md)"
 msgstr ""
 

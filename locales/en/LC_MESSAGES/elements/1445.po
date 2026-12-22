@@ -61,13 +61,15 @@ msgstr ""
 
 #: ../../source/elements/1445.md:24
 msgid ""
-"[CS#1142 Will keinen Ärger mit der Bußgeldstelle](1142.md): Petra findet "
-"den Fahrer zur Tatzeit in Sekunden statt nach Tagen mit Excel und "
-"Telefon."
+"[CS#1142 Will keinen Ärger mit der "
+"Bußgeldstelle](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
+"Petra findet den Fahrer zur Tatzeit in Sekunden statt nach Tagen mit Excel "
+"und Telefon."
 msgstr ""
-"[CS#1142 Wants no trouble with the fine office](1142.md): Petra finds the"
-" driver at the time of the offence in seconds instead of after days with "
-"Excel and the phone."
+"[CS#1142 Wants no trouble with the fine "
+"office](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
+"Petra finds the driver at the time of the offence in seconds instead of "
+"after days with Excel and the phone."
 
 #: ../../source/elements/1445.md:27
 msgid "Verknüpfungen"
@@ -83,8 +85,8 @@ msgstr ""
 
 #: ../../source/elements/1445.md:43
 msgid ""
-"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup class"
-"=\"proreq-id\">CS#1132</sup>](1132.md)"
+"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup "
+"class=\"proreq-id\">CS#1132</sup>](../../Kommunikationsstrategie/Bedarfe/Strafzettel_fristgerecht_dem_richtigen_Fahrer_zuordnen_1132.md)"
 msgstr ""
 
 #: ../../source/elements/1445.md:44
@@ -93,8 +95,8 @@ msgstr ""
 
 #: ../../source/elements/1445.md:45
 msgid ""
-"[Will keinen Ärger mit der Bußgeldstelle<sup class=\"proreq-"
-"id\">CS#1142</sup>](1142.md)"
+"[Will keinen Ärger mit der Bußgeldstelle<sup "
+"class=\"proreq-id\">CS#1142</sup>](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md)"
 msgstr ""
 
 #: ../../source/elements/1445.md:46
@@ -103,8 +105,8 @@ msgstr ""
 
 #: ../../source/elements/1445.md:47
 msgid ""
-"[Fahrer zur Tatzeit aus der Buchung<sup class=\"proreq-"
-"id\">TC#1516</sup>](1516.md)"
+"[Fahrer zur Tatzeit aus der Buchung<sup "
+"class=\"proreq-id\">TC#1516</sup>](../../Qualitaetssicherung/Testfaelle/Fahrer_zur_Tatzeit_aus_der_Buchung_1516.md)"
 msgstr ""
 
 #: ../../source/elements/1445.md:48
@@ -112,6 +114,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1445.md:49
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

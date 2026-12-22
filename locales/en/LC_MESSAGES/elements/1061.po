@@ -72,7 +72,7 @@ msgstr ""
 
 #: ../../source/elements/1061.md:38
 msgid ""
-"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
-"id\">UC#1322</sup>](1322.md)"
+"[Fuhrpark-Übersicht ansehen<sup "
+"class=\"proreq-id\">UC#1322</sup>](../../User_Journeys/Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md)"
 msgstr ""
 

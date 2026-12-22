@@ -63,7 +63,9 @@ msgid "Prozessschritte"
 msgstr ""
 
 #: ../../source/elements/1236.md:27
-msgid "[UC#1204 Bußgeldbearbeitung mit der App](1204.md): 6"
+msgid ""
+"[UC#1204 Bußgeldbearbeitung mit der "
+"App](../Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md): 6"
 msgstr ""
 
 #: ../../source/elements/1236.md:30
@@ -79,6 +81,8 @@ msgid "regelt"
 msgstr ""
 
 #: ../../source/elements/1236.md:46
-msgid "[Anhörungsbogen<sup class=\"proreq-id\">CX#1254</sup>](1254.md)"
+msgid ""
+"[Anhörungsbogen<sup "
+"class=\"proreq-id\">CX#1254</sup>](../Geschaeftsobjekte_und_Informationen/Anhoerungsbogen_1254.md)"
 msgstr ""
 

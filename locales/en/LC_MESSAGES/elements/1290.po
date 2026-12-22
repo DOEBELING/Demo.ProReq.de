@@ -102,7 +102,7 @@ msgstr ""
 
 #: ../../source/elements/1290.md:40
 msgid ""
-"[Eine Reservierung verfällt nach 30 Minuten<sup class=\"proreq-"
-"id\">RQ#1235</sup>](1235.md)"
+"[Eine Reservierung verfällt nach 30 Minuten<sup "
+"class=\"proreq-id\">RQ#1235</sup>](../../Geschaeftsprozesse/Geschaeftsregeln/Eine_Reservierung_verfaellt_nach_30_Minuten_1235.md)"
 msgstr ""
 

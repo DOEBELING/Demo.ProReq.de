@@ -79,8 +79,12 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1613.md:46
-msgid "[Fuhrpark-App (mobil)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
-msgstr "[Fleet App (mobile)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
+msgid ""
+"[Fuhrpark-App (mobil)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+msgstr ""
+"[Fleet App (mobile)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 
 #: ../../source/elements/1613.md:47
 msgid "adressiert durch"
@@ -88,8 +92,8 @@ msgstr ""
 
 #: ../../source/elements/1613.md:48
 msgid ""
-"[Kotlin Multiplatform statt zwei nativer Apps<sup class=\"proreq-"
-"id\">ARC9#1680</sup>](1680.md)"
+"[Kotlin Multiplatform statt zwei nativer Apps<sup "
+"class=\"proreq-id\">ARC9#1680</sup>](../../Architektur/Architecture_Decisions/Kotlin_Multiplatform_statt_zwei_nativer_Apps_1680.md)"
 msgstr ""
 
 #: ../../source/elements/1613.md
@@ -102,7 +106,7 @@ msgstr ""
 
 #: ../../source/elements/1613.md:56
 msgid ""
-"[Fahrerinnen und Fahrer haben ein verwaltetes Smartphone<sup class"
-"=\"proreq-id\">RQ#1621</sup>](1621.md)"
+"[Fahrerinnen und Fahrer haben ein verwaltetes Smartphone<sup "
+"class=\"proreq-id\">RQ#1621</sup>](../Beschreibung_der_Ausgangssituation_Ist_Zustand/Fahrerinnen_und_Fahrer_haben_ein_verwaltetes_Smartphone_1621.md)"
 msgstr ""
 

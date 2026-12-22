@@ -83,8 +83,8 @@ msgstr ""
 
 #: ../../source/elements/1362.md:38
 msgid ""
-"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup class"
-"=\"proreq-id\">CS#1132</sup>](1132.md)"
+"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup "
+"class=\"proreq-id\">CS#1132</sup>](../../Kommunikationsstrategie/Bedarfe/Strafzettel_fristgerecht_dem_richtigen_Fahrer_zuordnen_1132.md)"
 msgstr ""
 
 #: ../../source/elements/1362.md:39
@@ -93,8 +93,8 @@ msgstr ""
 
 #: ../../source/elements/1362.md:40
 msgid ""
-"[Warnung drei Arbeitstage vor Fristende<sup class=\"proreq-"
-"id\">TC#1521</sup>](1521.md)"
+"[Warnung drei Arbeitstage vor Fristende<sup "
+"class=\"proreq-id\">TC#1521</sup>](../../Qualitaetssicherung/Testfaelle/Warnung_drei_Arbeitstage_vor_Fristende_1521.md)"
 msgstr ""
 
 #: ../../source/elements/1362.md:41
@@ -103,8 +103,8 @@ msgstr ""
 
 #: ../../source/elements/1362.md:42
 msgid ""
-"[Fahrer benennen<sup class=\"proreq-id\">SL#1579</sup>](../project-"
-"management/slices/1579.md)"
+"[Fahrer benennen<sup "
+"class=\"proreq-id\">SL#1579</sup>](../../../elements/project-management/slices/1579.md)"
 msgstr ""
 
 #: ../../source/elements/1362.md:54

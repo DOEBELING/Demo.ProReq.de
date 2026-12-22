@@ -94,7 +94,7 @@ msgstr ""
 
 #: ../../source/elements/1881.md:38
 msgid ""
-"[Bleifuß-Orange nur als Akzent<sup class=\"proreq-"
-"id\">RQ#1790</sup>](1790.md)"
+"[Bleifuß-Orange nur als Akzent<sup "
+"class=\"proreq-id\">RQ#1790</sup>](../../Corporate_Identity/Grundelemente/Bleifuss_Orange_nur_als_Akzent_1790.md)"
 msgstr ""
 

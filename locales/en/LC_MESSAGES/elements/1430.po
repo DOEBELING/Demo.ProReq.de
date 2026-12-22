@@ -68,7 +68,9 @@ msgid "geprüft durch"
 msgstr ""
 
 #: ../../source/elements/1430.md:41
-msgid "[Schaden mit Fotos melden<sup class=\"proreq-id\">TC#1510</sup>](1510.md)"
+msgid ""
+"[Schaden mit Fotos melden<sup "
+"class=\"proreq-id\">TC#1510</sup>](../../Qualitaetssicherung/Testfaelle/Schaden_mit_Fotos_melden_1510.md)"
 msgstr ""
 
 #: ../../source/elements/1430.md:42
@@ -76,6 +78,10 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1430.md:43
-msgid "[Fuhrpark-App (mobil)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
-msgstr "[Fleet App (mobile)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
+msgid ""
+"[Fuhrpark-App (mobil)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+msgstr ""
+"[Fleet App (mobile)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 

@@ -74,7 +74,7 @@ msgstr ""
 
 #: ../../source/elements/1256.md:39
 msgid ""
-"[Zu jedem Verstoß gehört ein Beleg<sup class=\"proreq-"
-"id\">RQ#1237</sup>](1237.md)"
+"[Zu jedem Verstoß gehört ein Beleg<sup "
+"class=\"proreq-id\">RQ#1237</sup>](../Geschaeftsregeln/Zu_jedem_Verstoss_gehoert_ein_Beleg_1237.md)"
 msgstr ""
 

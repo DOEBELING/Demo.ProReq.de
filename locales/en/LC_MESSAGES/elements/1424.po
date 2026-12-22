@@ -68,8 +68,8 @@ msgstr ""
 
 #: ../../source/elements/1424.md:44
 msgid ""
-"[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen<sup class"
-"=\"proreq-id\">CO#1213</sup>](1213.md)"
+"[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen<sup "
+"class=\"proreq-id\">CO#1213</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Daten_der_Buchungen_zeigen_den_wahren_Bedarf_an_Fahrzeugen_1213.md)"
 msgstr ""
 
 #: ../../source/elements/1424.md:45
@@ -77,6 +77,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1424.md:46
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

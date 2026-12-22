@@ -61,12 +61,15 @@ msgstr ""
 
 #: ../../source/elements/1451.md:24
 msgid ""
-"[CS#1144 Will nicht an den Pranger gestellt werden](1144.md): Dennis' "
-"Einwand steht schwarz auf weiß neben der Buchung und geht nicht verloren."
+"[CS#1144 Will nicht an den Pranger gestellt "
+"werden](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"Dennis' Einwand steht schwarz auf weiß neben der Buchung und geht nicht "
+"verloren."
 msgstr ""
-"[CS#1144 Does not want to be put in the pillory](1144.md): Dennis's "
-"objection is in black and white next to the booking and does not get "
-"lost."
+"[CS#1144 Does not want to be put in the "
+"pillory](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"Dennis's objection is in black and white next to the booking and does not "
+"get lost."
 
 #: ../../source/elements/1451.md:27
 msgid "Verknüpfungen"
@@ -82,8 +85,8 @@ msgstr ""
 
 #: ../../source/elements/1451.md:43
 msgid ""
-"[Will nicht an den Pranger gestellt werden<sup class=\"proreq-"
-"id\">CS#1144</sup>](1144.md)"
+"[Will nicht an den Pranger gestellt werden<sup "
+"class=\"proreq-id\">CS#1144</sup>](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
 msgstr ""
 
 #: ../../source/elements/1451.md:44
@@ -92,8 +95,8 @@ msgstr ""
 
 #: ../../source/elements/1451.md:45
 msgid ""
-"[Fall mit Begründung bestreiten<sup class=\"proreq-"
-"id\">TC#1518</sup>](1518.md)"
+"[Fall mit Begründung bestreiten<sup "
+"class=\"proreq-id\">TC#1518</sup>](../../Qualitaetssicherung/Testfaelle/Fall_mit_Begruendung_bestreiten_1518.md)"
 msgstr ""
 
 #: ../../source/elements/1451.md:46
@@ -101,6 +104,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1451.md:47
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid ""
+"[Belegdienst<sup "
+"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 

@@ -77,23 +77,27 @@ msgid "erfüllt durch"
 msgstr ""
 
 #: ../../source/elements/1210.md:38
-msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
+msgid ""
+"[Strafzettel hochladen<sup "
+"class=\"proreq-id\">UC#1324</sup>](../../User_Journeys/Use_Cases/Strafzettel_hochladen_1324.md)"
 msgstr ""
 
 #: ../../source/elements/1210.md:39
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
-"id\">UC#1325</sup>](1325.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">UC#1325</sup>](../../User_Journeys/Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md)"
 msgstr ""
 
 #: ../../source/elements/1210.md:40
 msgid ""
-"[Fahrer der Bußgeldstelle benennen<sup class=\"proreq-"
-"id\">UC#1326</sup>](1326.md)"
+"[Fahrer der Bußgeldstelle benennen<sup "
+"class=\"proreq-id\">UC#1326</sup>](../../User_Journeys/Use_Cases/Fahrer_der_Bussgeldstelle_benennen_1326.md)"
 msgstr ""
 
 #: ../../source/elements/1210.md:41
-msgid "[Vor dem Fristende warnen<sup class=\"proreq-id\">RQ#1460</sup>](1460.md)"
+msgid ""
+"[Vor dem Fristende warnen<sup "
+"class=\"proreq-id\">RQ#1460</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Vor_dem_Fristende_warnen_1460.md)"
 msgstr ""
 
 #: ../../source/elements/1210.md
@@ -105,6 +109,8 @@ msgid "entsteht in"
 msgstr ""
 
 #: ../../source/elements/1210.md:49
-msgid "[Bußgeldbearbeitung heute<sup class=\"proreq-id\">UC#1203</sup>](1203.md)"
+msgid ""
+"[Bußgeldbearbeitung heute<sup "
+"class=\"proreq-id\">UC#1203</sup>](../Geschaeftsprozesse/Bussgeldbearbeitung_heute_1203.md)"
 msgstr ""
 

@@ -83,8 +83,8 @@ msgstr ""
 
 #: ../../source/elements/1347.md:38
 msgid ""
-"[Erinnerung an die Rückgabe<sup class=\"proreq-"
-"id\">TC#1511</sup>](1511.md)"
+"[Erinnerung an die Rückgabe<sup "
+"class=\"proreq-id\">TC#1511</sup>](../../Qualitaetssicherung/Testfaelle/Erinnerung_an_die_Rueckgabe_1511.md)"
 msgstr ""
 
 #: ../../source/elements/1347.md:39
@@ -93,8 +93,8 @@ msgstr ""
 
 #: ../../source/elements/1347.md:40
 msgid ""
-"[Fahrzeug zurückgeben<sup class=\"proreq-id\">SL#1575</sup>](../project-"
-"management/slices/1575.md)"
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">SL#1575</sup>](../../../elements/project-management/slices/1575.md)"
 msgstr ""
 
 #: ../../source/elements/1347.md:52

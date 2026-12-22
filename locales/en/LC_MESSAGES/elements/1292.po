@@ -69,7 +69,7 @@ msgstr ""
 
 #: ../../source/elements/1292.md:38
 msgid ""
-"[Bußgelder einer Privatfahrt zahlt der Fahrer<sup class=\"proreq-"
-"id\">RQ#1234</sup>](1234.md)"
+"[Bußgelder einer Privatfahrt zahlt der Fahrer<sup "
+"class=\"proreq-id\">RQ#1234</sup>](../../Geschaeftsprozesse/Geschaeftsregeln/Bussgelder_einer_Privatfahrt_zahlt_der_Fahrer_1234.md)"
 msgstr ""
 

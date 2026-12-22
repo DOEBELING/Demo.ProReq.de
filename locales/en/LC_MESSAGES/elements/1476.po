@@ -61,10 +61,12 @@ msgstr ""
 
 #: ../../source/elements/1476.md:24
 msgid ""
-"[CS#1146 Will die App betreiben, ohne nachts geweckt zu werden](1146.md):"
-" Felix pflegt Rollen nur an einer Stelle, im Verzeichnisdienst."
+"[CS#1146 Will die App betreiben, ohne nachts geweckt zu "
+"werden](../../Kommunikationsstrategie/Motive/Will_die_App_betreiben_ohne_nachts_geweckt_zu_werden_1146.md): "
+"Felix pflegt Rollen nur an einer Stelle, im Verzeichnisdienst."
 msgstr ""
-"[CS#1146 Wants to run the app without being woken up at night](1146.md): "
+"[CS#1146 Wants to run the app without being woken up at "
+"night](../../Kommunikationsstrategie/Motive/Will_die_App_betreiben_ohne_nachts_geweckt_zu_werden_1146.md): "
 "Felix maintains roles in one place only, in the directory service."
 
 #: ../../source/elements/1476.md:27
@@ -81,11 +83,11 @@ msgstr ""
 
 #: ../../source/elements/1476.md:43
 msgid ""
-"[Will die App betreiben, ohne nachts geweckt zu werden<sup class"
-"=\"proreq-id\">CS#1146</sup>](1146.md)"
+"[Will die App betreiben, ohne nachts geweckt zu werden<sup "
+"class=\"proreq-id\">CS#1146</sup>](../../Kommunikationsstrategie/Motive/Will_die_App_betreiben_ohne_nachts_geweckt_zu_werden_1146.md)"
 msgstr ""
-"[Wants to run the app without being woken up at night<sup class=\"proreq-"
-"id\">CS#1146</sup>](1146.md)"
+"[Wants to run the app without being woken up at night<sup "
+"class=\"proreq-id\">CS#1146</sup>](../../Kommunikationsstrategie/Motive/Will_die_App_betreiben_ohne_nachts_geweckt_zu_werden_1146.md)"
 
 #: ../../source/elements/1476.md:44
 msgid "geprüft durch"
@@ -93,8 +95,8 @@ msgstr ""
 
 #: ../../source/elements/1476.md:45
 msgid ""
-"[Anmelden mit Firmenkonto und Rolle<sup class=\"proreq-"
-"id\">TC#1526</sup>](1526.md)"
+"[Anmelden mit Firmenkonto und Rolle<sup "
+"class=\"proreq-id\">TC#1526</sup>](../../Qualitaetssicherung/Testfaelle/Anmelden_mit_Firmenkonto_und_Rolle_1526.md)"
 msgstr ""
 
 #: ../../source/elements/1476.md:46
@@ -102,6 +104,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1476.md:47
-msgid "[Anmeldung<sup class=\"proreq-id\">ARC5#1655</sup>](1655.md)"
+msgid ""
+"[Anmeldung<sup "
+"class=\"proreq-id\">ARC5#1655</sup>](../../Architektur/Building_Blocks/Anmeldung_1655.md)"
 msgstr ""
 

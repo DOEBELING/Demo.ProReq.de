@@ -90,8 +90,8 @@ msgstr ""
 
 #: ../../source/elements/1357.md:38
 msgid ""
-"[Fair und nachvollziehbar behandelt werden<sup class=\"proreq-"
-"id\">CS#1134</sup>](1134.md)"
+"[Fair und nachvollziehbar behandelt werden<sup "
+"class=\"proreq-id\">CS#1134</sup>](../../Kommunikationsstrategie/Bedarfe/Fair_und_nachvollziehbar_behandelt_werden_1134.md)"
 msgstr ""
 
 #: ../../source/elements/1357.md:39
@@ -100,8 +100,8 @@ msgstr ""
 
 #: ../../source/elements/1357.md:40
 msgid ""
-"[Fall mit Begründung bestreiten<sup class=\"proreq-"
-"id\">TC#1518</sup>](1518.md)"
+"[Fall mit Begründung bestreiten<sup "
+"class=\"proreq-id\">TC#1518</sup>](../../Qualitaetssicherung/Testfaelle/Fall_mit_Begruendung_bestreiten_1518.md)"
 msgstr ""
 
 #: ../../source/elements/1357.md:41
@@ -110,8 +110,8 @@ msgstr ""
 
 #: ../../source/elements/1357.md:42
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-id\">SL#1578</sup"
-">](../project-management/slices/1578.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">SL#1578</sup>](../../../elements/project-management/slices/1578.md)"
 msgstr ""
 
 #: ../../source/elements/1357.md:54

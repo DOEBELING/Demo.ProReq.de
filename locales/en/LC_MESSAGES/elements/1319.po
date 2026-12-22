@@ -53,7 +53,7 @@ msgstr ""
 #: ../../source/elements/1319.md:22
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Schutzengel des Monats "
-"ehren](1375.md)</span> `FL#1375`"
+"ehren](Schutzengel_des_Monats_ehren_1375.md)</span> `FL#1375`"
 msgstr ""
 
 #: ../../source/elements/1319.md:26
@@ -63,7 +63,7 @@ msgstr "On 01.04., March has been evaluated."
 #: ../../source/elements/1319.md:34
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Mehrere Schutzengel im selben "
-"Monat](1376.md)</span> `FL#1376`"
+"Monat](Mehrere_Schutzengel_im_selben_Monat_1376.md)</span> `FL#1376`"
 msgstr ""
 
 #: ../../source/elements/1319.md:40
@@ -80,8 +80,8 @@ msgstr ""
 
 #: ../../source/elements/1319.md:56
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
-"id\">UC#1329</sup>](1329.md)"
+"[Mit dem Firmenkonto anmelden<sup "
+"class=\"proreq-id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1319.md:57
@@ -89,13 +89,15 @@ msgid "erfüllt"
 msgstr ""
 
 #: ../../source/elements/1319.md:58
-msgid "[Weniger Bußgelder zahlen<sup class=\"proreq-id\">CS#1133</sup>](1133.md)"
+msgid ""
+"[Weniger Bußgelder zahlen<sup "
+"class=\"proreq-id\">CS#1133</sup>](../../Kommunikationsstrategie/Bedarfe/Weniger_Bussgelder_zahlen_1133.md)"
 msgstr ""
 
 #: ../../source/elements/1319.md:59
 msgid ""
-"[Fair und nachvollziehbar behandelt werden<sup class=\"proreq-"
-"id\">CS#1134</sup>](1134.md)"
+"[Fair und nachvollziehbar behandelt werden<sup "
+"class=\"proreq-id\">CS#1134</sup>](../../Kommunikationsstrategie/Bedarfe/Fair_und_nachvollziehbar_behandelt_werden_1134.md)"
 msgstr ""
 
 #: ../../source/elements/1319.md
@@ -107,7 +109,9 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1319.md:67
-msgid "[Fahrerin oder Fahrer<sup class=\"proreq-id\">PE#1301</sup>](1301.md)"
+msgid ""
+"[Fahrerin oder Fahrer<sup "
+"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrerin_oder_Fahrer_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1319.md:68
@@ -115,6 +119,8 @@ msgid "Primary Actor"
 msgstr ""
 
 #: ../../source/elements/1319.md:69
-msgid "[Fuhrparkleitung<sup class=\"proreq-id\">PE#1303</sup>](1303.md)"
+msgid ""
+"[Fuhrparkleitung<sup "
+"class=\"proreq-id\">PE#1303</sup>](../Actors/Fuhrparkleitung_1303.md)"
 msgstr ""
 

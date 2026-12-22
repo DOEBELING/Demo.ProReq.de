@@ -139,8 +139,8 @@ msgstr ""
 
 #: ../../source/elements/1330.md:38
 msgid ""
-"[Sofort ein freies Fahrzeug finden<sup class=\"proreq-"
-"id\">CS#1130</sup>](1130.md)"
+"[Sofort ein freies Fahrzeug finden<sup "
+"class=\"proreq-id\">CS#1130</sup>](../../Kommunikationsstrategie/Bedarfe/Sofort_ein_freies_Fahrzeug_finden_1130.md)"
 msgstr ""
 
 #: ../../source/elements/1330.md:39
@@ -149,14 +149,14 @@ msgstr ""
 
 #: ../../source/elements/1330.md:40
 msgid ""
-"[Freies Fahrzeug sofort buchen<sup class=\"proreq-"
-"id\">TC#1500</sup>](1500.md)"
+"[Freies Fahrzeug sofort buchen<sup "
+"class=\"proreq-id\">TC#1500</sup>](../../Qualitaetssicherung/Testfaelle/Freies_Fahrzeug_sofort_buchen_1500.md)"
 msgstr ""
 
 #: ../../source/elements/1330.md:41
 msgid ""
-"[Überschneidende Buchung wird abgelehnt<sup class=\"proreq-"
-"id\">TC#1501</sup>](1501.md)"
+"[Überschneidende Buchung wird abgelehnt<sup "
+"class=\"proreq-id\">TC#1501</sup>](../../Qualitaetssicherung/Testfaelle/Ueberschneidende_Buchung_wird_abgelehnt_1501.md)"
 msgstr ""
 
 #: ../../source/elements/1330.md:42
@@ -165,8 +165,8 @@ msgstr ""
 
 #: ../../source/elements/1330.md:43
 msgid ""
-"[Freies oder reserviertes Fahrzeug buchen<sup class=\"proreq-"
-"id\">SL#1570</sup>](../project-management/slices/1570.md)"
+"[Freies oder reserviertes Fahrzeug buchen<sup "
+"class=\"proreq-id\">SL#1570</sup>](../../../elements/project-management/slices/1570.md)"
 msgstr ""
 
 #: ../../source/elements/1330.md:55

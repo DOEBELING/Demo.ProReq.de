@@ -81,8 +81,12 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1633.md:46
-msgid "[Fuhrpark-App (mobil)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
-msgstr "[Fleet App (mobile)<sup class=\"proreq-id\">ARC5#1650</sup>](1650.md)"
+msgid ""
+"[Fuhrpark-App (mobil)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+msgstr ""
+"[Fleet App (mobile)<sup "
+"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 
 #: ../../source/elements/1633.md:47
 msgid "adressiert durch"
@@ -90,8 +94,8 @@ msgstr ""
 
 #: ../../source/elements/1633.md:48
 msgid ""
-"[Schlüssel und Rückgabe ohne Netz mit lokaler Warteschlange<sup class"
-"=\"proreq-id\">ARC9#1685</sup>](1685.md)"
+"[Schlüssel und Rückgabe ohne Netz mit lokaler Warteschlange<sup "
+"class=\"proreq-id\">ARC9#1685</sup>](../../Architektur/Architecture_Decisions/Schluessel_und_Rueckgabe_ohne_Netz_mit_lokaler_Warteschlange_1685.md)"
 msgstr ""
 
 #: ../../source/elements/1633.md
@@ -104,8 +108,8 @@ msgstr ""
 
 #: ../../source/elements/1633.md:56
 msgid ""
-"[Jeder Schlüssel hat seinen festen Haken am Schlüsselbrett<sup class"
-"=\"proreq-id\">RQ#1620</sup>](1620.md)"
+"[Jeder Schlüssel hat seinen festen Haken am Schlüsselbrett<sup "
+"class=\"proreq-id\">RQ#1620</sup>](../Beschreibung_der_Ausgangssituation_Ist_Zustand/Jeder_Schluessel_hat_seinen_festen_Haken_am_Schluesselbrett_1620.md)"
 msgstr ""
 
 #: ../../source/elements/1633.md:64
@@ -170,7 +174,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1633.md:78
-msgid "[Ein verlorenes Smartphone zeigt Buchungen und Strafzettel](1702.md)"
+msgid ""
+"[Ein verlorenes Smartphone zeigt Buchungen und "
+"Strafzettel](../../Projektorganisation/Risiken/Ein_verlorenes_Smartphone_zeigt_Buchungen_und_Strafzettel_1702.md)"
 msgstr ""
 
 #: ../../source/elements/1633.md:80

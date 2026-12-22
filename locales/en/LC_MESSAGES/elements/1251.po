@@ -83,31 +83,33 @@ msgstr ""
 
 #: ../../source/elements/1251.md:39
 msgid ""
-"[Eine Buchung dauert höchstens 12 Stunden<sup class=\"proreq-"
-"id\">RQ#1230</sup>](1230.md)"
+"[Eine Buchung dauert höchstens 12 Stunden<sup "
+"class=\"proreq-id\">RQ#1230</sup>](../Geschaeftsregeln/Eine_Buchung_dauert_hoechstens_12_Stunden_1230.md)"
 msgstr ""
 
 #: ../../source/elements/1251.md:40
 msgid ""
-"[Nur mit kontrolliertem Führerschein buchen<sup class=\"proreq-"
-"id\">RQ#1231</sup>](1231.md)"
+"[Nur mit kontrolliertem Führerschein buchen<sup "
+"class=\"proreq-id\">RQ#1231</sup>](../Geschaeftsregeln/Nur_mit_kontrolliertem_Fuehrerschein_buchen_1231.md)"
 msgstr ""
 
 #: ../../source/elements/1251.md:41
 msgid ""
-"[Fahrer zur Tatzeit ist, wer gebucht hat<sup class=\"proreq-"
-"id\">RQ#1233</sup>](1233.md)"
+"[Fahrer zur Tatzeit ist, wer gebucht hat<sup "
+"class=\"proreq-id\">RQ#1233</sup>](../Geschaeftsregeln/Fahrer_zur_Tatzeit_ist_wer_gebucht_hat_1233.md)"
 msgstr ""
-"[The driver at the time of the offence is the person who booked<sup class"
-"=\"proreq-id\">RQ#1233</sup>](1233.md)"
+"[The driver at the time of the offence is the person who booked<sup "
+"class=\"proreq-id\">RQ#1233</sup>](../Geschaeftsregeln/Fahrer_zur_Tatzeit_ist_wer_gebucht_hat_1233.md)"
 
 #: ../../source/elements/1251.md:42
-msgid "[Eine Kundentour geht vor<sup class=\"proreq-id\">RQ#1238</sup>](1238.md)"
+msgid ""
+"[Eine Kundentour geht vor<sup "
+"class=\"proreq-id\">RQ#1238</sup>](../Geschaeftsregeln/Eine_Kundentour_geht_vor_1238.md)"
 msgstr ""
 
 #: ../../source/elements/1251.md:43
 msgid ""
-"[Höchstens eine Privatfahrt pro Woche<sup class=\"proreq-"
-"id\">RQ#1240</sup>](1240.md)"
+"[Höchstens eine Privatfahrt pro Woche<sup "
+"class=\"proreq-id\">RQ#1240</sup>](../Geschaeftsregeln/Hoechstens_eine_Privatfahrt_pro_Woche_1240.md)"
 msgstr ""
 

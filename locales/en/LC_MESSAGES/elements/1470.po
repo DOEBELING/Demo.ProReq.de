@@ -58,8 +58,8 @@ msgstr ""
 
 #: ../../source/elements/1470.md:39
 msgid ""
-"[Am Schutzengel teilnehmen und austreten<sup class=\"proreq-"
-"id\">TC#1524</sup>](1524.md)"
+"[Am Schutzengel teilnehmen und austreten<sup "
+"class=\"proreq-id\">TC#1524</sup>](../../Qualitaetssicherung/Testfaelle/Am_Schutzengel_teilnehmen_und_austreten_1524.md)"
 msgstr ""
 
 #: ../../source/elements/1470.md:40
@@ -67,6 +67,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1470.md:41
-msgid "[Auswertungsdienst<sup class=\"proreq-id\">ARC5#1654</sup>](1654.md)"
+msgid ""
+"[Auswertungsdienst<sup "
+"class=\"proreq-id\">ARC5#1654</sup>](../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
 msgstr ""
 

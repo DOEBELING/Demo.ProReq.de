@@ -91,7 +91,7 @@ msgstr ""
 
 #: ../../source/elements/1250.md:39
 msgid ""
-"[Genug Kraftstoff oder Ladung für die nächste Tour<sup class=\"proreq-"
-"id\">RQ#1239</sup>](1239.md)"
+"[Genug Kraftstoff oder Ladung für die nächste Tour<sup "
+"class=\"proreq-id\">RQ#1239</sup>](../Geschaeftsregeln/Genug_Kraftstoff_oder_Ladung_fuer_die_naechste_Tour_1239.md)"
 msgstr ""
 

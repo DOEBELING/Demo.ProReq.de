@@ -59,11 +59,13 @@ msgstr ""
 
 #: ../../source/elements/1417.md:24
 msgid ""
-"[CS#1141 Will den Überblick, ohne herumzutelefonieren](1141.md): Gökhan "
-"sieht sofort, für wen ein Fahrzeug bereitsteht."
+"[CS#1141 Will den Überblick, ohne "
+"herumzutelefonieren](../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md): "
+"Gökhan sieht sofort, für wen ein Fahrzeug bereitsteht."
 msgstr ""
-"[CS#1141 Wants the overview without phoning around](1141.md): Gökhan sees"
-" at once for whom a vehicle is ready."
+"[CS#1141 Wants the overview without phoning "
+"around](../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md): "
+"Gökhan sees at once for whom a vehicle is ready."
 
 #: ../../source/elements/1417.md:27
 msgid "Verknüpfungen"
@@ -79,11 +81,11 @@ msgstr ""
 
 #: ../../source/elements/1417.md:43
 msgid ""
-"[Will den Überblick, ohne herumzutelefonieren<sup class=\"proreq-"
-"id\">CS#1141</sup>](1141.md)"
+"[Will den Überblick, ohne herumzutelefonieren<sup "
+"class=\"proreq-id\">CS#1141</sup>](../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
 msgstr ""
-"[Wants the overview without phoning around<sup class=\"proreq-"
-"id\">CS#1141</sup>](1141.md)"
+"[Wants the overview without phoning around<sup "
+"class=\"proreq-id\">CS#1141</sup>](../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
 
 #: ../../source/elements/1417.md:44
 msgid "geprüft durch"
@@ -91,8 +93,8 @@ msgstr ""
 
 #: ../../source/elements/1417.md:45
 msgid ""
-"[Fahrzeug für eine Fahrerin reservieren<sup class=\"proreq-"
-"id\">TC#1505</sup>](1505.md)"
+"[Fahrzeug für eine Fahrerin reservieren<sup "
+"class=\"proreq-id\">TC#1505</sup>](../../Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_eine_Fahrerin_reservieren_1505.md)"
 msgstr ""
 
 #: ../../source/elements/1417.md:46
@@ -100,6 +102,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1417.md:47
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

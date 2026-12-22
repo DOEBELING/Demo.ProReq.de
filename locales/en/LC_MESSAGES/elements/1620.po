@@ -62,7 +62,7 @@ msgstr ""
 
 #: ../../source/elements/1620.md:27
 msgid ""
-"[Eigene Buchung ohne Netz anzeigen<sup class=\"proreq-"
-"id\">RQ#1633</sup>](1633.md)"
+"[Eigene Buchung ohne Netz anzeigen<sup "
+"class=\"proreq-id\">RQ#1633</sup>](../Anforderungen_an_die_Qualitaet/Eigene_Buchung_ohne_Netz_anzeigen_1633.md)"
 msgstr ""
 

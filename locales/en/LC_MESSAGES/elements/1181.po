@@ -90,8 +90,8 @@ msgstr ""
 
 #: ../../source/elements/1181.md:46
 msgid ""
-"[Freier Wagen auf einen Blick<sup class=\"proreq-"
-"id\">CS#1170</sup>](1170.md)"
+"[Freier Wagen auf einen Blick<sup "
+"class=\"proreq-id\">CS#1170</sup>](../Kernbotschaften/Freier_Wagen_auf_einen_Blick_1170.md)"
 msgstr ""
 
 #: ../../source/elements/1181.md:47
@@ -100,8 +100,8 @@ msgstr ""
 
 #: ../../source/elements/1181.md:48
 msgid ""
-"[Aufkleber am Armaturenbrett<sup class=\"proreq-"
-"id\">CS#1186</sup>](1186.md)"
+"[Aufkleber am Armaturenbrett<sup "
+"class=\"proreq-id\">CS#1186</sup>](Aufkleber_am_Armaturenbrett_1186.md)"
 msgstr ""
 
 #: ../../source/elements/1181.md
@@ -114,11 +114,13 @@ msgstr ""
 
 #: ../../source/elements/1181.md:56
 msgid ""
-"[Bleifuß-Orange nur als Akzent<sup class=\"proreq-"
-"id\">RQ#1790</sup>](1790.md)"
+"[Bleifuß-Orange nur als Akzent<sup "
+"class=\"proreq-id\">RQ#1790</sup>](../../Corporate_Identity/Grundelemente/Bleifuss_Orange_nur_als_Akzent_1790.md)"
 msgstr ""
 
 #: ../../source/elements/1181.md:57
-msgid "[Das Logo steht nie schräg<sup class=\"proreq-id\">RQ#1791</sup>](1791.md)"
+msgid ""
+"[Das Logo steht nie schräg<sup "
+"class=\"proreq-id\">RQ#1791</sup>](../../Corporate_Identity/Grundelemente/Das_Logo_steht_nie_schraeg_1791.md)"
 msgstr ""
 

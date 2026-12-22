@@ -61,8 +61,8 @@ msgstr ""
 
 #: ../../source/elements/1127.md:42
 msgid ""
-"[Will jede Verarbeitung von Fahrerdaten belegen können<sup class"
-"=\"proreq-id\">CS#1147</sup>](1147.md)"
+"[Will jede Verarbeitung von Fahrerdaten belegen können<sup "
+"class=\"proreq-id\">CS#1147</sup>](../Motive/Will_jede_Verarbeitung_von_Fahrerdaten_belegen_koennen_1147.md)"
 msgstr ""
 
 #: ../../source/elements/1127.md
@@ -74,6 +74,8 @@ msgid "Mitglieder"
 msgstr ""
 
 #: ../../source/elements/1127.md:50
-msgid "[Dr. Miriam Sauer<sup class=\"proreq-id\">PE#1112</sup>](1112.md)"
+msgid ""
+"[Dr. Miriam Sauer<sup "
+"class=\"proreq-id\">PE#1112</sup>](../../Ueberblick/Personen/Dr_Miriam_Sauer_1112.md)"
 msgstr ""
 

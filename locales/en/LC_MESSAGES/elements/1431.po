@@ -68,7 +68,9 @@ msgid "geprüft durch"
 msgstr ""
 
 #: ../../source/elements/1431.md:41
-msgid "[Schaden mit Fotos melden<sup class=\"proreq-id\">TC#1510</sup>](1510.md)"
+msgid ""
+"[Schaden mit Fotos melden<sup "
+"class=\"proreq-id\">TC#1510</sup>](../../Qualitaetssicherung/Testfaelle/Schaden_mit_Fotos_melden_1510.md)"
 msgstr ""
 
 #: ../../source/elements/1431.md:42
@@ -76,6 +78,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1431.md:43
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

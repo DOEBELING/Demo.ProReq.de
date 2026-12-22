@@ -77,8 +77,8 @@ msgstr ""
 
 #: ../../source/elements/1415.md:46
 msgid ""
-"[Fahrzeug für eine Fahrerin reservieren<sup class=\"proreq-"
-"id\">TC#1505</sup>](1505.md)"
+"[Fahrzeug für eine Fahrerin reservieren<sup "
+"class=\"proreq-id\">TC#1505</sup>](../../Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_eine_Fahrerin_reservieren_1505.md)"
 msgstr ""
 
 #: ../../source/elements/1415.md:47
@@ -86,6 +86,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1415.md:48
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

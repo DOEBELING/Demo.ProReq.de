@@ -81,13 +81,13 @@ msgstr ""
 
 #: ../../source/elements/1707.md:40
 msgid ""
-"[Bauen und Ausliefern nur über die Pipeline des Kunden<sup class"
-"=\"proreq-id\">RQ#1615</sup>](1615.md)"
+"[Bauen und Ausliefern nur über die Pipeline des Kunden<sup "
+"class=\"proreq-id\">RQ#1615</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Bauen_und_Ausliefern_nur_ueber_die_Pipeline_des_Kunden_1615.md)"
 msgstr ""
 
 #: ../../source/elements/1707.md:41
 msgid ""
-"[Nur die Pipeline signiert<sup class=\"proreq-"
-"id\">RQ#1665</sup>](1665.md)"
+"[Nur die Pipeline signiert<sup "
+"class=\"proreq-id\">RQ#1665</sup>](../../Architektur/Randbedingungen/Pipeline/Nur_die_Pipeline_signiert_1665.md)"
 msgstr ""
 

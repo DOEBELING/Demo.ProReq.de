@@ -87,6 +87,8 @@ msgid "gehört zu"
 msgstr ""
 
 #: ../../source/elements/1111.md:44
-msgid "[IT des Kurierdienstes<sup class=\"proreq-id\">PE#1126</sup>](1126.md)"
+msgid ""
+"[IT des Kurierdienstes<sup "
+"class=\"proreq-id\">PE#1126</sup>](../../Kommunikationsstrategie/Indirekte_Bedarfstraeger/IT_des_Kurierdienstes_1126.md)"
 msgstr ""
 

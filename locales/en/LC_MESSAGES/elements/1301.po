@@ -48,28 +48,32 @@ msgstr ""
 
 #: ../../source/elements/1301.md:26
 msgid ""
-"[Schutzengel des Monats ehren<sup class=\"proreq-"
-"id\">UC#1319</sup>](1319.md)"
+"[Schutzengel des Monats ehren<sup "
+"class=\"proreq-id\">UC#1319</sup>](../Use_Cases/Schutzengel_des_Monats_ehren_1319.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:27
-msgid "[Fahrzeug reservieren<sup class=\"proreq-id\">UC#1321</sup>](1321.md)"
+msgid ""
+"[Fahrzeug reservieren<sup "
+"class=\"proreq-id\">UC#1321</sup>](../Use_Cases/Fahrzeug_reservieren_1321.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:28
 msgid ""
-"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
-"id\">UC#1322</sup>](1322.md)"
+"[Fuhrpark-Übersicht ansehen<sup "
+"class=\"proreq-id\">UC#1322</sup>](../Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:29
-msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
+msgid ""
+"[Strafzettel hochladen<sup "
+"class=\"proreq-id\">UC#1324</sup>](../Use_Cases/Strafzettel_hochladen_1324.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:30
 msgid ""
-"[Fahrer zur Tatzeit ermitteln<sup class=\"proreq-"
-"id\">UC#1325</sup>](1325.md)"
+"[Fahrer zur Tatzeit ermitteln<sup "
+"class=\"proreq-id\">UC#1325</sup>](../Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:31
@@ -78,8 +82,8 @@ msgstr ""
 
 #: ../../source/elements/1301.md:32
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup class=\"proreq-"
-"id\">PE#1120</sup>](1120.md)"
+"[Kurierfahrerinnen und Kurierfahrer<sup "
+"class=\"proreq-id\">PE#1120</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:33
@@ -88,8 +92,8 @@ msgstr ""
 
 #: ../../source/elements/1301.md:34
 msgid ""
-"[Vom Schlüsselbrett zur Tour<sup class=\"proreq-"
-"id\">UC#1310</sup>](1310.md)"
+"[Vom Schlüsselbrett zur Tour<sup "
+"class=\"proreq-id\">UC#1310</sup>](../User_Journeys/Vom_Schluesselbrett_zur_Tour_1310.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:35
@@ -97,14 +101,20 @@ msgid "Primary Actor von"
 msgstr ""
 
 #: ../../source/elements/1301.md:36
-msgid "[Fahrzeug buchen<sup class=\"proreq-id\">UC#1320</sup>](1320.md)"
+msgid ""
+"[Fahrzeug buchen<sup "
+"class=\"proreq-id\">UC#1320</sup>](../Use_Cases/Fahrzeug_buchen_1320.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:37
-msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">UC#1323</sup>](1323.md)"
+msgid ""
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">UC#1323</sup>](../Use_Cases/Fahrzeug_zurueckgeben_1323.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:38
-msgid "[Eigene Verstöße einsehen<sup class=\"proreq-id\">UC#1328</sup>](1328.md)"
+msgid ""
+"[Eigene Verstöße einsehen<sup "
+"class=\"proreq-id\">UC#1328</sup>](../Use_Cases/Eigene_Verstoesse_einsehen_1328.md)"
 msgstr ""
 

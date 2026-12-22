@@ -99,11 +99,13 @@ msgstr ""
 
 #: ../../source/elements/1700.md:40
 msgid ""
-"[Schlüssel und Rückgabe ohne Netz mit lokaler Warteschlange<sup class"
-"=\"proreq-id\">ARC9#1685</sup>](1685.md)"
+"[Schlüssel und Rückgabe ohne Netz mit lokaler Warteschlange<sup "
+"class=\"proreq-id\">ARC9#1685</sup>](../../Architektur/Architecture_Decisions/Schluessel_und_Rueckgabe_ohne_Netz_mit_lokaler_Warteschlange_1685.md)"
 msgstr ""
 
 #: ../../source/elements/1700.md:41
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

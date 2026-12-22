@@ -75,7 +75,9 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1616.md:44
-msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](1653.md)"
+msgid ""
+"[Belegdienst<sup "
+"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 
 #: ../../source/elements/1616.md:52
@@ -141,7 +143,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1616.md:66
-msgid "[Passt die Löschfrist für Fotos zur Aufbewahrung von Belegen?](1704.md)"
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../../Projektorganisation/Offene_Punkte/Passt_die_Loeschfrist_fuer_Fotos_zur_Aufbewahrung_von_1704.md)"
 msgstr ""
 
 #: ../../source/elements/1616.md:68

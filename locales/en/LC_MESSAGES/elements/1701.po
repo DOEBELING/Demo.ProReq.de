@@ -90,17 +90,19 @@ msgstr ""
 
 #: ../../source/elements/1701.md:38
 msgid ""
-"[Texterkennung über einen EU-Dienst statt auf dem Gerät<sup class"
-"=\"proreq-id\">ARC9#1681</sup>](1681.md)"
+"[Texterkennung über einen EU-Dienst statt auf dem Gerät<sup "
+"class=\"proreq-id\">ARC9#1681</sup>](../../Architektur/Architecture_Decisions/Texterkennung_ueber_einen_EU_Dienst_statt_auf_dem_Geraet_1681.md)"
 msgstr ""
 
 #: ../../source/elements/1701.md:39
-msgid "[Texterkennungsdienst<sup class=\"proreq-id\">CX#1604</sup>](1604.md)"
+msgid ""
+"[Texterkennungsdienst<sup "
+"class=\"proreq-id\">CX#1604</sup>](../../Architektur/External_Systems/Texterkennungsdienst_1604.md)"
 msgstr ""
 
 #: ../../source/elements/1701.md:40
 msgid ""
-"[Daten im EU-Rechenzentrum in Nürnberg<sup class=\"proreq-"
-"id\">RQ#1610</sup>](1610.md)"
+"[Daten im EU-Rechenzentrum in Nürnberg<sup "
+"class=\"proreq-id\">RQ#1610</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Daten_im_EU_Rechenzentrum_in_Nuernberg_1610.md)"
 msgstr ""
 

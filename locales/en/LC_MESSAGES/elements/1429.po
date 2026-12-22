@@ -62,12 +62,13 @@ msgstr ""
 
 #: ../../source/elements/1429.md:24
 msgid ""
-"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu suchen](1140.md): Die"
-" nächste Fahrerin bekommt das Fahrzeug, sobald Lena es abgestellt hat."
+"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
+"suchen](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md): "
+"Die nächste Fahrerin bekommt das Fahrzeug, sobald Lena es abgestellt hat."
 msgstr ""
 "[CS#1140 Wants to start the route on time without searching for "
-"keys](1140.md): The next driver gets the vehicle as soon as Lena has "
-"parked it."
+"keys](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md): "
+"The next driver gets the vehicle as soon as Lena has parked it."
 
 #: ../../source/elements/1429.md:27
 msgid "Verknüpfungen"
@@ -83,18 +84,20 @@ msgstr ""
 
 #: ../../source/elements/1429.md:43
 msgid ""
-"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup class=\"proreq-"
-"id\">CS#1140</sup>](1140.md)"
+"[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup "
+"class=\"proreq-id\">CS#1140</sup>](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 msgstr ""
-"[Wants to be on time for the route without looking for keys<sup class"
-"=\"proreq-id\">CS#1140</sup>](1140.md)"
+"[Wants to be on time for the route without looking for keys<sup "
+"class=\"proreq-id\">CS#1140</sup>](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 
 #: ../../source/elements/1429.md:44
 msgid "geprüft durch"
 msgstr ""
 
 #: ../../source/elements/1429.md:45
-msgid "[Fahrzeug zurückgeben<sup class=\"proreq-id\">TC#1509</sup>](1509.md)"
+msgid ""
+"[Fahrzeug zurückgeben<sup "
+"class=\"proreq-id\">TC#1509</sup>](../../Qualitaetssicherung/Testfaelle/Fahrzeug_zurueckgeben_1509.md)"
 msgstr ""
 
 #: ../../source/elements/1429.md:46
@@ -102,6 +105,8 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1429.md:47
-msgid "[Buchungsdienst<sup class=\"proreq-id\">ARC5#1652</sup>](1652.md)"
+msgid ""
+"[Buchungsdienst<sup "
+"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

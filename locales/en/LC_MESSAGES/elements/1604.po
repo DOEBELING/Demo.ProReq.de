@@ -76,7 +76,9 @@ msgid "Supporting Actor von"
 msgstr ""
 
 #: ../../source/elements/1604.md:26
-msgid "[Strafzettel hochladen<sup class=\"proreq-id\">UC#1324</sup>](1324.md)"
+msgid ""
+"[Strafzettel hochladen<sup "
+"class=\"proreq-id\">UC#1324</sup>](../../User_Journeys/Use_Cases/Strafzettel_hochladen_1324.md)"
 msgstr ""
 
 #: ../../source/elements/1604.md:34
@@ -141,7 +143,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1604.md:48
-msgid "[Fotos von Bescheiden verlassen kurz das Rechenzentrum](1701.md)"
+msgid ""
+"[Fotos von Bescheiden verlassen kurz das "
+"Rechenzentrum](../../Projektorganisation/Risiken/Fotos_von_Bescheiden_verlassen_kurz_das_Rechenzentrum_1701.md)"
 msgstr ""
 
 #: ../../source/elements/1604.md:50 ../../source/elements/1604.md:65
@@ -218,7 +222,7 @@ msgstr ""
 #: ../../source/elements/1604.md:63
 msgid ""
 "[Der Mock der Texterkennung verhält sich anders als der echte "
-"Dienst](1706.md)"
+"Dienst](../../Projektorganisation/Risiken/Der_Mock_der_Texterkennung_verhaelt_sich_anders_als_der_1706.md)"
 msgstr ""
 
 #: ../../source/elements/1604.md:67

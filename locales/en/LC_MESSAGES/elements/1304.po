@@ -48,8 +48,8 @@ msgstr ""
 
 #: ../../source/elements/1304.md:26
 msgid ""
-"[Fahrer der Bußgeldstelle benennen<sup class=\"proreq-"
-"id\">UC#1326</sup>](1326.md)"
+"[Fahrer der Bußgeldstelle benennen<sup "
+"class=\"proreq-id\">UC#1326</sup>](../Use_Cases/Fahrer_der_Bussgeldstelle_benennen_1326.md)"
 msgstr ""
 
 #: ../../source/elements/1304.md:27
@@ -57,7 +57,9 @@ msgid "gespielt von"
 msgstr ""
 
 #: ../../source/elements/1304.md:28
-msgid "[Buchhaltung<sup class=\"proreq-id\">PE#1125</sup>](1125.md)"
+msgid ""
+"[Buchhaltung<sup "
+"class=\"proreq-id\">PE#1125</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Buchhaltung_1125.md)"
 msgstr ""
 
 #: ../../source/elements/1304.md:29
@@ -65,6 +67,8 @@ msgid "Primary Actor von"
 msgstr ""
 
 #: ../../source/elements/1304.md:30
-msgid "[Bußgeld verbuchen<sup class=\"proreq-id\">UC#1318</sup>](1318.md)"
+msgid ""
+"[Bußgeld verbuchen<sup "
+"class=\"proreq-id\">UC#1318</sup>](../Use_Cases/Bussgeld_verbuchen_1318.md)"
 msgstr ""
 

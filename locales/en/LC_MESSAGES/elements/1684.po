@@ -131,20 +131,20 @@ msgstr ""
 
 #: ../../source/elements/1684.md:26
 msgid ""
-"[Anmeldung nur mit dem Firmenkonto<sup class=\"proreq-"
-"id\">RQ#1617</sup>](1617.md)"
+"[Anmeldung nur mit dem Firmenkonto<sup "
+"class=\"proreq-id\">RQ#1617</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Anmeldung_nur_mit_dem_Firmenkonto_1617.md)"
 msgstr ""
 
 #: ../../source/elements/1684.md:27
 msgid ""
-"[Anmeldung mit zweitem Faktor<sup class=\"proreq-"
-"id\">RQ#1636</sup>](1636.md)"
+"[Anmeldung mit zweitem Faktor<sup "
+"class=\"proreq-id\">RQ#1636</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Anmeldung_mit_zweitem_Faktor_1636.md)"
 msgstr ""
 
 #: ../../source/elements/1684.md:28
 msgid ""
-"[Sitzung endet nach 14 Stunden<sup class=\"proreq-"
-"id\">RQ#1637</sup>](1637.md)"
+"[Sitzung endet nach 14 Stunden<sup "
+"class=\"proreq-id\">RQ#1637</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Sitzung_endet_nach_14_Stunden_1637.md)"
 msgstr ""
 
 #: ../../source/elements/1684.md:29
@@ -153,8 +153,8 @@ msgstr ""
 
 #: ../../source/elements/1684.md:30
 msgid ""
-"[Jedes Token wird vollständig geprüft<sup class=\"proreq-"
-"id\">RQ#1670</sup>](1670.md)"
+"[Jedes Token wird vollständig geprüft<sup "
+"class=\"proreq-id\">RQ#1670</sup>](../Randbedingungen/Anmeldung/Jedes_Token_wird_vollstaendig_geprueft_1670.md)"
 msgstr ""
 
 #: ../../source/elements/1684.md:38
@@ -219,7 +219,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1684.md:52
-msgid "[Ohne Verzeichnisdienst meldet sich am Morgen niemand an](1705.md)"
+msgid ""
+"[Ohne Verzeichnisdienst meldet sich am Morgen niemand "
+"an](../../Projektorganisation/Risiken/Ohne_Verzeichnisdienst_meldet_sich_am_Morgen_niemand_an_1705.md)"
 msgstr ""
 
 #: ../../source/elements/1684.md:54

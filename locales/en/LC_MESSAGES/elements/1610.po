@@ -83,7 +83,9 @@ msgid "realisiert durch"
 msgstr ""
 
 #: ../../source/elements/1610.md:46
-msgid "[Backend<sup class=\"proreq-id\">ARC5#1651</sup>](1651.md)"
+msgid ""
+"[Backend<sup "
+"class=\"proreq-id\">ARC5#1651</sup>](../../Architektur/Building_Blocks/Backend_1651.md)"
 msgstr ""
 
 #: ../../source/elements/1610.md:47
@@ -92,14 +94,14 @@ msgstr ""
 
 #: ../../source/elements/1610.md:48
 msgid ""
-"[Texterkennung über einen EU-Dienst statt auf dem Gerät<sup class"
-"=\"proreq-id\">ARC9#1681</sup>](1681.md)"
+"[Texterkennung über einen EU-Dienst statt auf dem Gerät<sup "
+"class=\"proreq-id\">ARC9#1681</sup>](../../Architektur/Architecture_Decisions/Texterkennung_ueber_einen_EU_Dienst_statt_auf_dem_Geraet_1681.md)"
 msgstr ""
 
 #: ../../source/elements/1610.md:49
 msgid ""
 "[Betrieb im Rechenzentrum des Kurierdienstes statt in einer Cloud<sup "
-"class=\"proreq-id\">ARC9#1682</sup>](1682.md)"
+"class=\"proreq-id\">ARC9#1682</sup>](../../Architektur/Architecture_Decisions/Betrieb_im_Rechenzentrum_des_Kurierdienstes_statt_in_einer_1682.md)"
 msgstr ""
 
 #: ../../source/elements/1610.md:57
@@ -164,7 +166,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1610.md:71
-msgid "[Fotos von Bescheiden verlassen kurz das Rechenzentrum](1701.md)"
+msgid ""
+"[Fotos von Bescheiden verlassen kurz das "
+"Rechenzentrum](../../Projektorganisation/Risiken/Fotos_von_Bescheiden_verlassen_kurz_das_Rechenzentrum_1701.md)"
 msgstr ""
 
 #: ../../source/elements/1610.md:73
