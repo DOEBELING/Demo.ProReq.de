@@ -1,0 +1,124 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2106.md:3
+msgid "UJ#2106 Die Sammelrechnung ohne Anruf"
+msgstr ""
+
+#: ../../source/elements/2106.md
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/elements/2106.md:13
+msgid ""
+"Aylin hat die Rechnung für Mai freigegeben und kann ihrer Chefin jede "
+"Position erklären."
+msgstr ""
+"Aylin has approved the invoice for May and can explain every item to her "
+"boss."
+
+#: ../../../../../de/User_Journeys/User_Journeys/Die_Sammelrechnung_ohne_Anruf_2106.md:15
+msgid ""
+"Der Kurierdienst fasst alle Kurierfahrten eines Monats in einer Rechnung "
+"zusammen. Der Geschäftskunde erkennt jede Fahrt wieder und gibt die "
+"Rechnung frei."
+msgstr ""
+"The courier service puts all courier trips of a month into one invoice. "
+"The business customer recognises every trip and approves the invoice."
+
+#: ../../source/elements/2106.md:43
+msgid ""
+"Der Mai ist zu Ende, und das Dentallabor Wackelzahn hat 22 Kurierfahrten "
+"beauftragt."
+msgstr "May is over, and the dental lab Wackelzahn has ordered 22 courier trips."
+
+#: ../../../../../de/User_Journeys/User_Journeys/Die_Sammelrechnung_ohne_Anruf_2106.md:17
+msgid "**Beispiel**"
+msgstr "**Example**"
+
+#: ../../../../../de/User_Journeys/User_Journeys/Die_Sammelrechnung_ohne_Anruf_2106.md:19
+msgid ""
+"Am 2. Juni verschickt Sandra die Sammelrechnungen für Mai. Aylin öffnet "
+"die Rechnung des Dentallabors und sieht 22 Positionen, geordnet nach "
+"Kostenstelle. Bei einer steht ein Zuschlag mit dem Grund „14 Minuten "
+"Wartezeit“. Aylin erinnert sich an den Tag und gibt die Rechnung frei."
+msgstr ""
+"On 2 June, Sandra sends the collective invoices for May. Aylin opens the "
+"invoice of the dental lab and sees 22 items, ordered by cost centre. One "
+"has a surcharge with the reason \"14 minutes of waiting time\". Aylin "
+"remembers the day and approves the invoice."
+
+#: ../../source/elements/2106.md:50
+msgid ""
+"Die Sammelrechnung ist freigegeben, und beim Kurierdienst hat niemand "
+"nachgefragt."
+msgstr ""
+"The collective invoice is approved, and nobody has asked the courier "
+"service a question."
+
+#: ../../source/elements/2106.md:88 ../../source/elements/2106.md:103
+msgid "[PE#1304 Buchhaltung](1304.md)"
+msgstr ""
+
+#: ../../source/elements/2106.md:89 ../../source/elements/2106.md:92
+msgid "Primary Actor von"
+msgstr ""
+
+#: ../../source/elements/2106.md:90 ../../source/elements/2106.md:94
+#: ../../source/elements/2106.md:98
+msgid "[UC#2107 Sammelrechnungen erstellen](2107.md)"
+msgstr ""
+
+#: ../../source/elements/2106.md:91 ../../source/elements/2106.md:96
+msgid "[PE#2047 Geschäftskunde](2047.md)"
+msgstr ""
+
+#: ../../source/elements/2106.md:93 ../../source/elements/2106.md:101
+#: ../../source/elements/2106.md:104
+msgid "[UC#2108 Sammelrechnung prüfen und freigeben](2108.md)"
+msgstr ""
+
+#: ../../source/elements/2106.md:95 ../../source/elements/2106.md:102
+#: ../../source/elements/2106.md:108
+msgid "Supporting Actor"
+msgstr ""
+
+#: ../../source/elements/2106.md:97
+msgid "[CX#2102 Finanzbuchhaltung](2102.md)"
+msgstr ""
+
+#: ../../source/elements/2106.md:99 ../../source/elements/2106.md:105
+msgid "bindet ein"
+msgstr ""
+
+#: ../../source/elements/2106.md:100 ../../source/elements/2106.md:107
+msgid "[UC#1329 Mit dem Firmenkonto anmelden](1329.md)"
+msgstr ""
+
+#: ../../source/elements/2106.md:106
+msgid "[UC#2060 Im Kundenportal anmelden](2060.md)"
+msgstr ""
+
+#: ../../source/elements/2106.md:109
+msgid "[CX#1601 Firmenkonto](1601.md)"
+msgstr ""
+

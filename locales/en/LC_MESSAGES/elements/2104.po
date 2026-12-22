@@ -1,0 +1,62 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2104.md:3
+msgid "RQ#2104 Jeder Zuschlag nennt seinen Grund"
+msgstr ""
+
+#: ../../source/elements/2104.md:8
+msgid ""
+"Die Buchhaltung muss zu jedem Zuschlag auf einer Sammelrechnung den Grund"
+" nennen."
+msgstr ""
+"Accounting shall name the reason for every surcharge on a collective "
+"invoice."
+
+#: ../../source/elements/2104.md:10
+msgid "Beschreibung"
+msgstr ""
+
+#: ../../source/elements/2104.md:13
+msgid ""
+"Verhaltensregel. Ein Zuschlag ohne Grund löst fast immer eine Rückfrage "
+"aus (CO#2039). Ändern darf die Regel die Buchhaltung."
+msgstr ""
+"Behavioral rule. A surcharge without a reason almost always leads to a "
+"question (CO#2039). Accounting may change the rule."
+
+#: ../../source/elements/2104.md:16
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/2104.md:24
+msgid "Prozessschritte"
+msgstr ""
+
+#: ../../source/elements/2104.md:25
+msgid "[UC#2105 Sammelrechnung mit dem Kundenportal](2105.md): 1"
+msgstr ""
+
+#: ../../source/elements/2104.md:28
+msgid "Verknüpfungen"
+msgstr ""
+

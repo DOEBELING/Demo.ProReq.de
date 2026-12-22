@@ -1,0 +1,79 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2111.md:3
+msgid "FL#2111 Eine Sammelrechnung ohne Rückfrage freigeben"
+msgstr ""
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Sammelrechnung_ohne_Rueckfrage_freigeben_2111.md:13
+msgid "Aylin bekommt am 2. Juni die E-Mail zur Sammelrechnung für Mai."
+msgstr "On 2 June, Aylin gets the email about the collective invoice for May."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Sammelrechnung_ohne_Rueckfrage_freigeben_2111.md:15
+msgid "**Anmelden.** Aylin meldet sich im Kundenportal an (UC#2060)."
+msgstr "**Sign in.** Aylin signs in to the customer portal (UC#2060)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Sammelrechnung_ohne_Rueckfrage_freigeben_2111.md:16
+msgid ""
+"**Positionen sehen.** Das Kundenportal zeigt Aylin 22 Positionen mit "
+"Datum, Strecke, Kostenstelle und Preis (RQ#2120)."
+msgstr ""
+"**See the items.** The customer portal shows Aylin 22 items with the "
+"date, the route, the cost centre and the price (RQ#2120)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Sammelrechnung_ohne_Rueckfrage_freigeben_2111.md:17
+msgid ""
+"**Zuschlag verstehen.** Das Kundenportal nennt bei der Fahrt vom 11. Mai "
+"den Grund des Zuschlags: 14 Minuten Wartezeit (RQ#2121, RQ#2104)."
+msgstr ""
+"**Understand the surcharge.** For the trip of 11 May, the customer portal"
+" names the reason for the surcharge: 14 minutes of waiting time (RQ#2121,"
+" RQ#2104)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Sammelrechnung_ohne_Rueckfrage_freigeben_2111.md:18
+msgid ""
+"**Kostenstellen vergleichen.** Das Kundenportal zeigt Aylin die Summe je "
+"Kostenstelle (RQ#2122)."
+msgstr ""
+"**Compare the cost centres.** The customer portal shows Aylin the total "
+"per cost centre (RQ#2122)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Sammelrechnung_ohne_Rueckfrage_freigeben_2111.md:19
+msgid "**Freigeben.** Aylin gibt die Sammelrechnung frei (RQ#2123)."
+msgstr "**Approve.** Aylin approves the collective invoice (RQ#2123)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Eine_Sammelrechnung_ohne_Rueckfrage_freigeben_2111.md:20
+msgid ""
+"**Buchhaltung informieren.** Das Kundenportal zeigt der Buchhaltung die "
+"Freigabe (RQ#2124). Aylin legt den Mai ab."
+msgstr ""
+"**Inform accounting.** The customer portal shows the approval to "
+"accounting (RQ#2124). Aylin files May away."
+
+#: ../../source/elements/2111.md:10
+msgid ""
+"Aylin hat die Sammelrechnung freigegeben, ohne beim Kurierdienst "
+"anzurufen."
+msgstr ""
+"Aylin has approved the collective invoice without calling the courier "
+"service."
+

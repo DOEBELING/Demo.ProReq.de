@@ -1,0 +1,250 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2133.md:3
+msgid "TC#2133 Sammelrechnung mit Zuschlag freigeben"
+msgstr ""
+
+#: ../../source/elements/2133.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2133.md:11
+msgid ""
+"Die Sammelrechnung für Mai hat 3 Positionen auf 2 Kostenstellen. Eine "
+"Position hat einen Zuschlag für 14 Minuten Wartezeit."
+msgstr ""
+"The collective invoice for May has 3 items on 2 cost centres. One item "
+"has a surcharge for 14 minutes of waiting time."
+
+#: ../../source/elements/2133.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2133.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2133.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2133.md:21
+msgid ""
+"Testkonten „kunde-01“ und „buchhaltung-01“; Kostenstellen „Zahnersatz“ "
+"und „Prothetik“."
+msgstr ""
+"Test accounts \"kunde-01\" and \"buchhaltung-01\"; cost centres "
+"\"Zahnersatz\" and \"Prothetik\"."
+
+#: ../../source/elements/2133.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2133.md:26
+msgid ""
+"In Schritt 1 stehen zu jeder Position Datum, Strecke, Kostenstelle und "
+"Preis da. Am Zuschlag steht „14 Minuten Wartezeit“. Die Rechnung zeigt "
+"zwei Summen. In Schritt 3 stehen „kunde-01“ und die Uhrzeit der Freigabe "
+"da."
+msgstr ""
+"In step 1, every item shows the date, the route, the cost centre and the "
+"price. The surcharge says \"14 minutes of waiting time\". The invoice "
+"shows two totals. In step 3, \"kunde-01\" and the time of the approval "
+"are shown."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Sammelrechnung_mit_Zuschlag_freigeben_2133.md:16
+msgid "„kunde-01“ öffnet die Sammelrechnung für Mai."
+msgstr "\"kunde-01\" opens the collective invoice for May."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Sammelrechnung_mit_Zuschlag_freigeben_2133.md:17
+msgid "„kunde-01“ gibt die Sammelrechnung frei."
+msgstr "\"kunde-01\" approves the collective invoice."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Sammelrechnung_mit_Zuschlag_freigeben_2133.md:18
+msgid "„buchhaltung-01“ öffnet dieselbe Sammelrechnung."
+msgstr "\"buchhaltung-01\" opens the same collective invoice."
+
+#: ../../source/elements/2133.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2133.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2120\" data-"
+"id=\"2120\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:44 ../../source/elements/2133.md:53
+#: ../../source/elements/2133.md:62 ../../source/elements/2133.md:71
+#: ../../source/elements/2133.md:80
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2111)\" data-k=\"pr:1:i2111\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:45
+msgid ""
+"[Das Kundenportal muss zu jeder Position einer Sammelrechnung Datum, "
+"Strecke, Kostenstelle und Preis zeigen.](2120.md)"
+msgstr ""
+"[The customer portal shall show the date, the route, the cost centre and "
+"the price for every item of a collective invoice.](2120.md)"
+
+#: ../../source/elements/2133.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2120</span></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:48 ../../source/elements/2133.md:57
+#: ../../source/elements/2133.md:66 ../../source/elements/2133.md:75
+#: ../../source/elements/2133.md:84
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:49 ../../source/elements/2133.md:58
+#: ../../source/elements/2133.md:67 ../../source/elements/2133.md:76
+#: ../../source/elements/2133.md:85
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:50 ../../source/elements/2133.md:59
+#: ../../source/elements/2133.md:68 ../../source/elements/2133.md:77
+#: ../../source/elements/2133.md:86
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:51 ../../source/elements/2133.md:60
+#: ../../source/elements/2133.md:69 ../../source/elements/2133.md:78
+#: ../../source/elements/2133.md:87
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2121\" data-"
+"id=\"2121\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:54
+msgid ""
+"[Das Kundenportal muss zu jedem Zuschlag auf einer Sammelrechnung den "
+"Grund zeigen.](2121.md)"
+msgstr ""
+"[The customer portal shall show the reason for every surcharge on a "
+"collective invoice.](2121.md)"
+
+#: ../../source/elements/2133.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2121</span></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:61
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2122\" data-"
+"id=\"2122\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:63
+msgid ""
+"[Das Kundenportal muss auf einer Sammelrechnung die Summe je Kostenstelle"
+" zeigen.](2122.md)"
+msgstr ""
+"[The customer portal shall show the total per cost centre on a collective"
+" invoice.](2122.md)"
+
+#: ../../source/elements/2133.md:65
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2122</span></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:70
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2123\" data-"
+"id=\"2123\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:72
+msgid "[Der Geschäftskunde muss eine Sammelrechnung freigeben können.](2123.md)"
+msgstr ""
+"[The business customer shall be able to approve a collective "
+"invoice.](2123.md)"
+
+#: ../../source/elements/2133.md:74
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2123</span></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:79
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2124\" data-"
+"id=\"2124\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:81
+msgid ""
+"[Das Kundenportal muss der Buchhaltung zeigen, wer eine Sammelrechnung "
+"wann freigegeben hat.](2124.md)"
+msgstr ""
+"[The customer portal shall show accounting who approved a collective "
+"invoice and when.](2124.md)"
+
+#: ../../source/elements/2133.md:83
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2124</span></span>"
+msgstr ""
+
+#: ../../source/elements/2133.md:94
+msgid "Verknüpfungen"
+msgstr ""
+

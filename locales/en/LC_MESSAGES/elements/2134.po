@@ -1,0 +1,216 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:51+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2134.md:3
+msgid "TC#2134 Falsche Kostenstelle berichtigen"
+msgstr ""
+
+#: ../../source/elements/2134.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2134.md:11
+msgid "Die Position zu „A-1007“ hat die Kostenstelle „Zahnersatz“."
+msgstr "The item of \"A-1007\" has the cost centre \"Zahnersatz\"."
+
+#: ../../source/elements/2134.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2134.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2134.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2134.md:21
+msgid ""
+"Testkonten „kunde-01“ und „buchhaltung-01“; richtige Kostenstelle "
+"„Prothetik“."
+msgstr ""
+"Test accounts \"kunde-01\" and \"buchhaltung-01\"; right cost centre "
+"\"Prothetik\"."
+
+#: ../../source/elements/2134.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2134.md:26
+msgid ""
+"In Schritt 2 stehen die Frage und „A-1007“ zusammen da. Nach Schritt 3 "
+"hat „kunde-01“ eine Nachricht, und die Position zeigt „Prothetik“."
+msgstr ""
+"In step 2, the question and \"A-1007\" are shown together. After step 3, "
+"\"kunde-01\" has a message, and the item shows \"Prothetik\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Falsche_Kostenstelle_berichtigen_2134.md:16
+msgid "„kunde-01“ stellt zur Position „A-1007“ die Frage nach der Kostenstelle."
+msgstr ""
+"\"kunde-01\" asks the question about the cost centre at the item "
+"\"A-1007\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Falsche_Kostenstelle_berichtigen_2134.md:17
+msgid "„buchhaltung-01“ öffnet die Frage."
+msgstr "\"buchhaltung-01\" opens the question."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Falsche_Kostenstelle_berichtigen_2134.md:18
+msgid "„buchhaltung-01“ ändert die Kostenstelle auf „Prothetik“."
+msgstr "\"buchhaltung-01\" changes the cost centre to \"Prothetik\"."
+
+#: ../../source/elements/2134.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2134.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2125\" data-"
+"id=\"2125\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:44 ../../source/elements/2134.md:53
+#: ../../source/elements/2134.md:62 ../../source/elements/2134.md:71
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #2112)\" data-k=\"pr:2:i2112\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:45
+msgid ""
+"[Der Geschäftskunde muss zu jeder Position einer Sammelrechnung eine "
+"Frage stellen können.](2125.md)"
+msgstr ""
+"[The business customer shall be able to ask a question about every item "
+"of a collective invoice.](2125.md)"
+
+#: ../../source/elements/2134.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2125</span></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:48 ../../source/elements/2134.md:57
+#: ../../source/elements/2134.md:66 ../../source/elements/2134.md:75
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:49 ../../source/elements/2134.md:58
+#: ../../source/elements/2134.md:67 ../../source/elements/2134.md:76
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:50 ../../source/elements/2134.md:59
+#: ../../source/elements/2134.md:68 ../../source/elements/2134.md:77
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:51 ../../source/elements/2134.md:60
+#: ../../source/elements/2134.md:69 ../../source/elements/2134.md:78
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2126\" data-"
+"id=\"2126\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:54
+msgid ""
+"[Das Kundenportal muss der Buchhaltung jede Frage zusammen mit dem "
+"Kurierauftrag der Position zeigen.](2126.md)"
+msgstr ""
+"[The customer portal shall show accounting every question together with "
+"the courier order of the item.](2126.md)"
+
+#: ../../source/elements/2134.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2126</span></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:61
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2127\" data-"
+"id=\"2127\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:63
+msgid ""
+"[Die Buchhaltung muss die Kostenstelle einer Position berichtigen "
+"können.](2127.md)"
+msgstr "[Accounting shall be able to correct the cost centre of an item.](2127.md)"
+
+#: ../../source/elements/2134.md:65
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2127</span></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:70
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2128\" data-"
+"id=\"2128\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:72
+msgid ""
+"[Das Kundenportal muss den Geschäftskunden benachrichtigen, sobald eine "
+"beanstandete Sammelrechnung berichtigt ist.](2128.md)"
+msgstr ""
+"[The customer portal shall inform the business customer as soon as a "
+"disputed collective invoice is corrected.](2128.md)"
+
+#: ../../source/elements/2134.md:74
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2128</span></span>"
+msgstr ""
+
+#: ../../source/elements/2134.md:85
+msgid "Verknüpfungen"
+msgstr ""
+
