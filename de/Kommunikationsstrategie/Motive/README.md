@@ -15,3 +15,6 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [CS#1146](Will_die_App_betreiben_ohne_nachts_geweckt_zu_werden_1146.md) | Will die App betreiben, ohne nachts geweckt zu werden | approved |
 | [CS#1147](Will_jede_Verarbeitung_von_Fahrerdaten_belegen_koennen_1147.md) | Will jede Verarbeitung von Fahrerdaten belegen können | approved |
 | [CS#1898](Will_nach_dem_Go_live_ruhig_schlafen_1898.md) | Will nach dem Go-live ruhig schlafen | specified |
+| [CS#2035](Will_die_Monatsrechnung_ohne_Rueckfrage_freigeben_2035.md) | Will die Monatsrechnung ohne Rückfrage freigeben | draft |
+| [CS#2036](Will_eine_Abholung_zusagen_ohne_zu_telefonieren_2036.md) | Will eine Abholung zusagen, ohne zu telefonieren | draft |
+| [CS#2037](Will_dem_Kunden_mehr_bieten_als_einen_Rabatt_2037.md) | Will dem Kunden mehr bieten als einen Rabatt | draft |

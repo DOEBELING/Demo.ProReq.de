@@ -1,0 +1,106 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:34+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/events/2045.md:3
+msgid "EV#2045 Auftragserweiterung um ein Kundenportal"
+msgstr ""
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:12
+msgid "**Agenda**"
+msgstr "**Agenda**"
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:14
+msgid "Warum bestellen Kunden noch am Telefon?"
+msgstr "Why do customers still order by phone?"
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:15
+msgid "Was soll ein Kundenportal können und was nicht?"
+msgstr "What should a customer portal do, and what not?"
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:16
+msgid "Termin und nächste Schritte"
+msgstr "Date and next steps"
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:18
+msgid "**Ergebnis**"
+msgstr ""
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:20
+msgid ""
+"Heiko Bleifuß (PE#1105) erweitert den Auftrag an Rautenfink Digital um "
+"ein Kundenportal. Der Preis steht im Angebot, nicht im Konzept. Zitat: "
+"„Bei meinem Zahnarzt buche ich den Termin online. Bei uns muss er "
+"anrufen.“"
+msgstr ""
+"Heiko Bleifuß (PE#1105) extends the contract with Rautenfink Digital by a"
+" customer portal. The price is in the offer, not in the concept. Quote: "
+"\"I book my dentist appointment online. To book us, he has to call.\""
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:21
+msgid ""
+"Ines Hartwig (PE#2027) berichtet: Drei der zehn größten Kunden wollen "
+"online bestellen (CO#2040)."
+msgstr ""
+"Ines Hartwig (PE#2027) reports: three of the ten largest customers want "
+"to order online (CO#2040)."
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:22
+msgid ""
+"Sandra Okafor (PE#1113) zeigt ihre Zählung: Jede fünfte Sammelrechnung "
+"löst eine Rückfrage aus (CO#2039)."
+msgstr ""
+"Sandra Okafor (PE#1113) shows her count: every fifth collective invoice "
+"leads to a question (CO#2039)."
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:23
+msgid ""
+"Das Portal deckt den Weg vom Preis über den Auftrag und den "
+"Sendungsstatus bis zur Sammelrechnung ab. Es ist nur für Geschäftskunden."
+msgstr ""
+"The portal covers the way from the price through the order and the "
+"shipment status to the collective invoice. It is only for business "
+"customers."
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:24
+msgid "Privatkunden und die Planung der Touren gehören nicht dazu."
+msgstr "Private customers and route planning are not part of it."
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:25
+msgid ""
+"Das Portal startet im April 2027 (GO#2043). Bis Jahresende gilt der "
+"Änderungsstopp im Weihnachtsgeschäft (EV#1016)."
+msgstr ""
+"The portal starts in April 2027 (GO#2043). Until the end of the year the "
+"change freeze for the Christmas business applies (EV#1016)."
+
+#: ../../../../../tr/de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:26
+msgid ""
+"Aylin Kaya (PE#2028) vom Dentallabor Wackelzahn vertritt die Kunden in "
+"den nächsten Workshops."
+msgstr ""
+"Aylin Kaya (PE#2028) from the dental lab Wackelzahn represents the "
+"customers in the next workshops."
+
+#: ../../source/project-management/events/2045.md:12
+msgid "Ergebnisse"
+msgstr ""
+

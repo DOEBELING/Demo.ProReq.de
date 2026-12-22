@@ -19,3 +19,4 @@ Dieses Kapitel nennt die Meilensteine des Projekts, die Termine, bis zu denen ei
 | [EV#1018](Betreuung_und_Wartung_der_Fuhrpark_App_1018.md) | Betreuung und Wartung der Fuhrpark-App | approved |
 | [EV#2024](Entscheidung_ueber_die_geschaetzte_Rueckkehr_2024.md) | Entscheidung über die geschätzte Rückkehr | draft |
 | [EV#2025](Nachtest_und_endgueltige_Abnahme_von_Version_v1_2025.md) | Nachtest und endgültige Abnahme von Version v1 | specified |
+| [EV#2044](Go_live_des_Kundenportals_2044.md) | Go-live des Kundenportals | draft |

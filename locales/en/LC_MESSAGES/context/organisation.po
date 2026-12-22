@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 23:16+0000\n"
+"POT-Creation-Date: 2026-12-22 23:34+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/context/organisation.md:7
-msgid "Organisation und Rollen"
-msgstr "Organisation and roles"
+#: ../../source/context/organisation.md:6
+msgid "Wer im Fuhrpark was entscheidet"
+msgstr "Who decides what in the fleet"
 
-#: ../../source/context/organisation.md:11
+#: ../../source/context/organisation.md:8
 msgid ""
 "Der Kurierdienst Bleifuß GmbH in Nürnberg hat 52 Kurierfahrerinnen und "
 "Kurierfahrer, drei Personen in der Disposition und 38 Fahrzeuge. Diese "
@@ -37,31 +37,31 @@ msgstr ""
 "responsible for what and who may change which rule. The people and groups"
 " themselves are on the page of the stakeholders."
 
-#: ../../source/context/organisation.md:13
+#: ../../source/context/organisation.md:10
 msgid "Einheiten und ihre Aufgaben"
 msgstr "Units and their tasks"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:12
 msgid "Einheit"
 msgstr "Unit"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:12
 msgid "Aufgabe im Fuhrpark"
 msgstr "Task in the fleet"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:12
 msgid "Entscheidet"
 msgstr "Decides"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:14
 msgid "Geschäftsführung (PE#1123)"
 msgstr ""
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:14
 msgid "vertritt den Halter der Fahrzeuge gegenüber Behörden und Versicherung"
 msgstr "represents the keeper of the vehicles towards authorities and insurance"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:14
 msgid "über Zahl und Art der Fahrzeuge und über Regeln mit Haftungsfolgen"
 msgstr ""
 "on the number and type of vehicles and on rules with liability "
@@ -79,59 +79,71 @@ msgstr "handles tickets, checks driving licences, looks after the vehicles"
 msgid "wer zur Tatzeit fuhr und wer der Bußgeldstelle genannt wird"
 msgstr "who drove at the time of the offence and who is named to the fine office"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:16
 msgid "Disposition (PE#1121)"
 msgstr ""
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:16
 msgid "plant die Touren und reserviert Fahrzeuge für geplante Touren"
 msgstr "plans the routes and reserves vehicles for planned routes"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:16
 msgid "welches Fahrzeug eine Tour bekommt, wenn zwei es brauchen"
 msgstr "which vehicle a route gets when two need it"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:17
 msgid "Kurierfahrerinnen und Kurierfahrer (PE#1120)"
 msgstr ""
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:17
 msgid "buchen, fahren und geben Fahrzeuge zurück"
 msgstr "book, drive and return vehicles"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:17
 msgid "über die eigene Privatfahrt, im Rahmen der Regeln"
 msgstr "about one's own private trip, within the rules"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:18
+msgid "Vertrieb und Marketing (PE#2030)"
+msgstr ""
+
+#: ../../source/context/organisation.md:18
+msgid "betreut die Geschäftskunden, verhandelt Rahmenverträge"
+msgstr "looks after the business customers, negotiates framework contracts"
+
+#: ../../source/context/organisation.md:18
+msgid "über Preise und Zuschläge für Geschäftskunden"
+msgstr "on prices and surcharges for business customers"
+
+#: ../../source/context/organisation.md:19
 msgid "Buchhaltung (PE#1125)"
 msgstr ""
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:19
 msgid "öffnet die Post, bucht Verwarnungs- und Bußgelder"
 msgstr "opens the mail, books warning fines and fines"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:19
 msgid "ob ein Beleg für den Monatsabschluss reicht"
 msgstr "whether one receipt is enough for the month-end closing"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:20
 msgid "IT des Kurierdienstes (PE#1126)"
 msgstr ""
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:20
 msgid "betreibt Firmenkonto, GitLab und Rechenzentrum"
 msgstr "runs the company account, GitLab and the data centre"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:20
 msgid "über Zugänge und Betrieb"
 msgstr "about access and operation"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:21
 msgid "Betriebsrat (PE#1124)"
 msgstr ""
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:21
 msgid ""
 "bestimmt bei der technischen Überwachung von Verhalten mit (§ 87 Abs. 1 "
 "Nr. 6 BetrVG)"
@@ -139,27 +151,37 @@ msgstr ""
 "has a say in the technical monitoring of behaviour (§ 87 Abs. 1 Nr. 6 "
 "BetrVG)"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:21
 msgid "mit über jede Auswertung je Person"
 msgstr "has a say in every evaluation per person"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:22
 msgid "Datenschutz, extern (PE#1127)"
 msgstr "Data protection, external (PE#1127)"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:22
 msgid "berät zur DSGVO und begleitet die Datenschutz-Folgenabschätzung"
 msgstr "advises on the GDPR and supports the data protection impact assessment"
 
-#: ../../source/context/organisation.md:15
+#: ../../source/context/organisation.md:22
 msgid "– (berät, entscheidet nicht)"
 msgstr "– (advises, does not decide)"
 
-#: ../../source/context/organisation.md:26
+#: ../../source/context/organisation.md:24
 msgid "Partner außerhalb"
 msgstr "External partners"
 
-#: ../../source/context/organisation.md:28
+#: ../../source/context/organisation.md:26
+msgid ""
+"**Geschäftskunden:** beauftragen die Kurierfahrten und bekommen jeden "
+"Monat eine Sammelrechnung (PE#2029). Heute läuft das über Telefon, E-Mail"
+" und Zettel (UC#2038)."
+msgstr ""
+"**Business customers:** order the courier trips and get a collective "
+"invoice every month (PE#2029). Today this runs by phone, email and paper "
+"slips (UC#2038)."
+
+#: ../../source/context/organisation.md:27
 msgid ""
 "**Bußgeldstelle:** schickt Anhörungsbogen (CX#1254), Verwarnungsgeld und "
 "Bußgeldbescheid (CX#1255) an den Halter. Sie ist der wichtigste Empfänger"
@@ -169,7 +191,7 @@ msgstr ""
 "the penalty notice (CX#1255) to the keeper. It is the most important "
 "recipient in handling fines (UC#1204)."
 
-#: ../../source/context/organisation.md:29
+#: ../../source/context/organisation.md:28
 msgid ""
 "**Leasinggeber:** besitzt die Fahrzeuge. Die Verträge laufen 2027 aus; "
 "dafür zählt der Geschäftsbedarf zum wahren Fahrzeugbedarf (CO#1213)."
@@ -177,7 +199,7 @@ msgstr ""
 "**Leasing company:** owns the vehicles. The contracts end in 2027; for "
 "this, the business need counts towards the true vehicle need (CO#1213)."
 
-#: ../../source/context/organisation.md:30
+#: ../../source/context/organisation.md:29
 msgid ""
 "**Versicherung:** fragt nach Verstößen und verlangt die "
 "Führerscheinkontrolle (RQ#1232)."
@@ -185,15 +207,15 @@ msgstr ""
 "**Insurance:** asks about violations and requires the driving licence "
 "check (RQ#1232)."
 
-#: ../../source/context/organisation.md:31
+#: ../../source/context/organisation.md:30
 msgid "**Vertragswerkstatt:** bekommt Fahrzeuge zur Inspektion und nach Schäden."
 msgstr "**Contract workshop:** receives vehicles for inspection and after damage."
 
-#: ../../source/context/organisation.md:33
+#: ../../source/context/organisation.md:32
 msgid "Geschäftsrollen"
 msgstr "Business roles"
 
-#: ../../source/context/organisation.md:35
+#: ../../source/context/organisation.md:34
 msgid ""
 "Eine Geschäftsrolle gilt unabhängig davon, wer sie heute innehat. Eine "
 "Person kann mehrere haben."
@@ -201,7 +223,7 @@ msgstr ""
 "A business role applies no matter who holds it today. One person can have"
 " several."
 
-#: ../../source/context/organisation.md:37
+#: ../../source/context/organisation.md:36
 msgid ""
 "**Halter:** die GmbH, vertreten durch die Geschäftsführung. Sie antwortet"
 " der Bußgeldstelle."
@@ -209,7 +231,7 @@ msgstr ""
 "**Keeper:** the GmbH, represented by the management. It answers the fine "
 "office."
 
-#: ../../source/context/organisation.md:38
+#: ../../source/context/organisation.md:37
 msgid ""
 "**Fuhrparkverantwortliche:** heute Petra Wendel (PE#1106). Sie benennt "
 "den Fahrer zur Tatzeit und kontrolliert die Führerscheine."
@@ -217,7 +239,7 @@ msgstr ""
 "**Fleet manager:** today Petra Wendel (PE#1106). She names the driver at "
 "the time of the offence and checks the driving licences."
 
-#: ../../source/context/organisation.md:39
+#: ../../source/context/organisation.md:38
 msgid ""
 "**Disponent:** heute Gökhan Yılmaz (PE#1107) und zwei Kollegen. Er löst "
 "Konflikte zwischen Buchungen (RQ#1238)."
@@ -225,7 +247,7 @@ msgstr ""
 "**Dispatcher:** today Gökhan Yılmaz (PE#1107) and two colleagues. He "
 "solves conflicts between bookings (RQ#1238)."
 
-#: ../../source/context/organisation.md:40
+#: ../../source/context/organisation.md:39
 msgid ""
 "**Nutzerin eines Fahrzeugs:** jede Fahrerin, jeder Fahrer und "
 "gelegentlich die Fuhrparkleitung selbst."
@@ -233,7 +255,7 @@ msgstr ""
 "**User of a vehicle:** every driver and, now and then, fleet management "
 "itself."
 
-#: ../../source/context/organisation.md:42
+#: ../../source/context/organisation.md:41
 msgid ""
 "Welche Rolle welche Geschäftsregel ändern darf, steht bei jeder Regel. "
 "Die Rollen im Projekt, etwa Product Owner, stehen nicht hier, sondern bei"
@@ -242,4 +264,7 @@ msgstr ""
 "Each rule states which role may change it. The roles in the project, such"
 " as Product Owner, are not listed here but with the project's "
 "stakeholders."
+
+#~ msgid "Organisation und Rollen"
+#~ msgstr "Organisation and roles"
 

@@ -19,3 +19,4 @@ Dieses Kapitel beschreibt die Einheiten der Organisation und die Rollen, die an 
 | [PE#1893](Betriebsrat_1893.md) | Betriebsrat | specified |
 | [PE#1894](Datenschutz_extern_1894.md) | Datenschutz (extern) | specified |
 | [PE#1895](Rautenfink_Digital_1895.md) | Rautenfink Digital | specified |
+| [PE#2031](Vertrieb_und_Marketing_2031.md) | Vertrieb und Marketing | draft |

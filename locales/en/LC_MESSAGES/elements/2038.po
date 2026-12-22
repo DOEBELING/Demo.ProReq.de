@@ -1,0 +1,217 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:34+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2038.md:3
+msgid "UC#2038 Auftragsannahme und Sammelrechnung heute"
+msgstr ""
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:12
+msgid ""
+"So kommt ein Auftrag vor dem Kundenportal zum Kurierdienst und auf die "
+"Rechnung."
+msgstr ""
+"This is how an order reaches the courier service and the invoice before "
+"the customer portal."
+
+#: ../../source/elements/2038.md:12
+msgid "Ein Geschäftskunde braucht eine Kurierfahrt."
+msgstr "A business customer needs a courier trip."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:14
+msgid "Der Geschäftskunde ruft die Disposition an oder schreibt eine E-Mail."
+msgstr "The business customer calls dispatch or writes an email."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:15
+msgid "Der Disponent nennt den Preis aus der Preisliste."
+msgstr "The dispatcher states the price from the price list."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:16
+msgid "Der Disponent schreibt den Auftrag auf einen Auftragszettel."
+msgstr "The dispatcher writes the order on an order slip."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:17
+msgid "Der Disponent teilt den Auftrag einer Tour zu."
+msgstr "The dispatcher assigns the order to a route."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:18
+msgid "Die Fahrerin holt die Sendung ab."
+msgstr "The driver picks up the shipment."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:19
+msgid ""
+"Die Fahrerin stellt die Sendung zu und lässt den Lieferschein "
+"unterschreiben."
+msgstr "The driver delivers the shipment and has the delivery note signed."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:20
+msgid ""
+"Die Buchhaltung überträgt am Monatsende alle Auftragszettel in die "
+"Sammelrechnung."
+msgstr ""
+"At the end of the month, accounting transfers all order slips to the "
+"collective invoice."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:21
+msgid "Der Geschäftskunde prüft die Sammelrechnung."
+msgstr "The business customer checks the collective invoice."
+
+#: ../../source/elements/2038.md:19
+msgid "Die Sendung ist zugestellt und steht auf der Sammelrechnung des Monats."
+msgstr ""
+"The shipment is delivered and stands on the collective invoice of the "
+"month."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:23
+msgid "**Schwachstellen**"
+msgstr "**Weaknesses**"
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:25
+msgid ""
+"**Schritt 1:** Etwa jeder dritte Auftrag kommt per E-Mail. In der "
+"Frühschicht bleibt er liegen, solange das Telefon klingelt."
+msgstr ""
+"**Step 1:** About every third order comes by email. In the early shift it"
+" stays unanswered as long as the phone keeps ringing."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:26
+msgid ""
+"**Schritt 2:** Der Preis am Telefon enthält oft keine Zuschläge, etwa für"
+" Wartezeit."
+msgstr ""
+"**Step 2:** The price on the phone often leaves out surcharges, for "
+"example for waiting time."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:27
+msgid "**Schritt 3:** Auf vielen Zetteln fehlt die Kostenstelle des Kunden."
+msgstr "**Step 3:** Many slips lack the cost centre of the customer."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:28
+msgid ""
+"**Schritt 7:** Die Übertragung dauert zwei Arbeitstage. Unleserliche "
+"Zettel gehen zurück an die Disposition."
+msgstr ""
+"**Step 7:** The transfer takes two working days. Illegible slips go back "
+"to dispatch."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:29
+msgid ""
+"**Schritt 8:** Jede fünfte Sammelrechnung löst eine Rückfrage aus "
+"(CO#2039)."
+msgstr "**Step 8:** Every fifth collective invoice leads to a question (CO#2039)."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md:31
+msgid ""
+"Die Anrufe der Kunden kommen zu den Anrufen wegen der Fahrzeuge dazu. Nur"
+" diese hat die Fuhrpark-App verringert."
+msgstr ""
+"The calls of the customers come on top of the calls about the vehicles. "
+"The fleet app has only reduced the latter."
+
+#: ../../source/elements/2038.md:23
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/2038.md:37
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-"
+"kd=\"business_problem\" data-pr=\"none\" data-doc=\"elements/2039\" data-"
+"id=\"2039\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.2 13.9 6.3 17.5 3.2 17 7.6 22.1 6.4 "
+"18.7 10.4 22.4 12 18.7 13.6 22.1 17.6 17 16.4 17.5 20.8 13.9 17.7 12 22.8"
+" 10.1 17.7 6.5 20.8 7 16.4 1.9 17.6 5.3 13.6 1.6 12 5.3 10.4 1.9 6.4 7 "
+"7.6 6.5 3.2 10.1 6.3z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/elements/2038.md:38 ../../source/elements/2038.md:47
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/elements/2038.md:39
+msgid "[Jede fünfte Sammelrechnung löst eine Rückfrage aus](2039.md)"
+msgstr ""
+
+#: ../../source/elements/2038.md:41
+msgid ""
+"<span class=\"tb-sl\">Geschäftsproblem <span class=\"tb-"
+"no\">#2039</span></span>"
+msgstr ""
+
+#: ../../source/elements/2038.md:42 ../../source/elements/2038.md:51
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/elements/2038.md:43 ../../source/elements/2038.md:52
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/elements/2038.md:44 ../../source/elements/2038.md:53
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/elements/2038.md:45
+msgid ""
+"<span class=\"c-co\" title=\"Open business problem\" "
+"data-k=\"cs:business_problem:occurred:0\"><span class=\"cs\" "
+"data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.2 13.9 6.3 17.5 3.2 17 7.6 22.1 6.4 "
+"18.7 10.4 22.4 12 18.7 13.6 22.1 17.6 17 16.4 17.5 20.8 13.9 17.7 12 22.8"
+" 10.1 17.7 6.5 20.8 7 16.4 1.9 17.6 5.3 13.6 1.6 12 5.3 10.4 1.9 6.4 7 "
+"7.6 6.5 3.2 10.1 6.3z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">Open business problem</span></span>"
+msgstr ""
+
+#: ../../source/elements/2038.md:46
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-"
+"kd=\"business_opportunity\" data-pr=\"none\" data-doc=\"elements/2040\" "
+"data-id=\"2040\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 "
+"3.8-10.2 10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/elements/2038.md:48
+msgid "[Große Kunden wollen ohne Telefon bestellen](2040.md)"
+msgstr ""
+
+#: ../../source/elements/2038.md:50
+msgid ""
+"<span class=\"tb-sl\">Geschäftschance <span class=\"tb-"
+"no\">#2040</span></span>"
+msgstr ""
+
+#: ../../source/elements/2038.md:54
+msgid ""
+"<span class=\"c-co\" title=\"Open business opportunity\" "
+"data-k=\"cs:business_opportunity:occurred:0\"><span class=\"cs\" "
+"data-c=\"chance\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 "
+"3.8-10.2 10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span><span class=\"proreq-visually-hidden\">Open business"
+" opportunity</span></span>"
+msgstr ""
+

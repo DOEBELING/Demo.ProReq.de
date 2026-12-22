@@ -1,0 +1,129 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:34+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2030.md:3
+msgid "PE#2030 Vertrieb und Marketing"
+msgstr ""
+
+#: ../../../../../tr/de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Vertrieb_und_Marketing_2030.md:14
+msgid ""
+"Zwei Personen betreuen die Geschäftskunden und verhandeln die "
+"Rahmenverträge. Sie bestellen selbst keine Kurierfahrten. Sie hören als "
+"Erste, wenn ein Kunde unzufrieden ist. Ihr Urteil über das Kundenportal "
+"erreicht die Kunden vor jeder Anzeige."
+msgstr ""
+"Two people look after the business customers and negotiate the framework "
+"contracts. They do not order courier trips themselves. They are the first"
+" to hear when a customer is unhappy. Their opinion of the customer portal"
+" reaches the customers before any advertisement."
+
+#: ../../source/elements/2030.md:23
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"2\" data-"
+"doc=\"elements/2030\" data-id=\"2030\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2030.md:24
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2030.md:25
+msgid "[Vertrieb und Marketing](2030.md)"
+msgstr ""
+
+#: ../../source/elements/2030.md:27
+msgid ""
+"<span class=\"tb-sl\">Indirekter Bedarfsträger <span class=\"tb-"
+"no\">#2030</span></span>"
+msgstr ""
+
+#: ../../source/elements/2030.md:28 ../../source/elements/2030.md:70
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2030.md:29 ../../source/elements/2030.md:50
+#: ../../source/elements/2030.md:71
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2030.md:44
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-pr=\"none\" data-"
+"doc=\"elements/2034\" data-id=\"2034\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2030.md:45 ../../source/elements/2030.md:66
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/elements/2030.md:46
+msgid "[Geschäftskunden dauerhaft binden](2034.md)"
+msgstr ""
+
+#: ../../source/elements/2030.md:48
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#2034</span></span>"
+msgstr ""
+
+#: ../../source/elements/2030.md:49
+msgid ""
+"<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span class=\"ss\""
+" data-v=\"idea\"></span><span class=\"proreq-visually-"
+"hidden\">idea</span></span>"
+msgstr ""
+
+#: ../../source/elements/2030.md:65
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"none\" data-"
+"doc=\"elements/2037\" data-id=\"2037\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2030.md:67
+msgid "[Will dem Kunden mehr bieten als einen Rabatt](2037.md)"
+msgstr ""
+
+#: ../../source/elements/2030.md:69
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#2037</span></span>"
+msgstr ""
+
+#: ../../source/elements/2030.md:95
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/2030.md:99
+msgid "Verknüpfungen"
+msgstr ""
+

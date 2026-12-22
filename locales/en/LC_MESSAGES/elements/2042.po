@@ -1,0 +1,125 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:34+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2042.md:3
+msgid "GO#2042 Die meisten Aufträge kommen über das Kundenportal"
+msgstr ""
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Die_meisten_Auftraege_kommen_ueber_das_Kundenportal_2042.md:15
+msgid ""
+"Geschäftskunden beauftragen ihre Kurierfahrten selbst. Das Telefon bleibt"
+" für Sonderfälle."
+msgstr ""
+"Business customers order their courier trips themselves. The phone "
+"remains for special cases."
+
+#: ../../source/elements/2042.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/2042.md:18
+msgid "Messgröße"
+msgstr ""
+
+#: ../../source/elements/2042.md:19
+msgid "Anteil der Aufträge aus dem Kundenportal"
+msgstr "Share of orders from the customer portal"
+
+#: ../../source/elements/2042.md:20
+msgid "Ausgangswert"
+msgstr ""
+
+#: ../../source/elements/2042.md:21
+msgid "0 % (2026)"
+msgstr ""
+
+#: ../../source/elements/2042.md:22
+msgid "Zielwert"
+msgstr ""
+
+#: ../../source/elements/2042.md:23
+msgid "mindestens 60 %"
+msgstr "at least 60 %"
+
+#: ../../source/elements/2042.md:24
+msgid "Termin"
+msgstr ""
+
+#: ../../source/elements/2042.md:25
+msgid "2027-12-31"
+msgstr ""
+
+#: ../../source/elements/2042.md:28
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/2042.md:42
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-"
+"kd=\"business_opportunity\" data-pr=\"none\" data-doc=\"elements/2040\" "
+"data-id=\"2040\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 "
+"3.8-10.2 10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/elements/2042.md:43
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/elements/2042.md:44
+msgid "[Große Kunden wollen ohne Telefon bestellen](2040.md)"
+msgstr ""
+
+#: ../../source/elements/2042.md:46
+msgid ""
+"<span class=\"tb-sl\">Geschäftschance <span class=\"tb-"
+"no\">#2040</span></span>"
+msgstr ""
+
+#: ../../source/elements/2042.md:47
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/elements/2042.md:48
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/elements/2042.md:49
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/elements/2042.md:50
+msgid ""
+"<span class=\"c-co\" title=\"Open business opportunity\" "
+"data-k=\"cs:business_opportunity:occurred:0\"><span class=\"cs\" "
+"data-c=\"chance\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 "
+"3.8-10.2 10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span><span class=\"proreq-visually-hidden\">Open business"
+" opportunity</span></span>"
+msgstr ""
+
