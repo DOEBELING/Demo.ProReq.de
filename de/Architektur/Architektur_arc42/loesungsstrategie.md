@@ -2,6 +2,7 @@
 type: context_page
 title: Grundsätze der Lösung
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/33
+arc42_chapter: 4
 ---
 # Grundsätze der Lösung
 

@@ -2,6 +2,7 @@
 type: context_page
 title: Datenschutzkonzept mit DSFA
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/41
+arc42_chapter: 8
 ---
 # Datenschutzkonzept mit DSFA
 
