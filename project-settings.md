@@ -12,6 +12,7 @@ models:
 model_names:
   claude-haiku-5-5: "Claude Haiku 5.5 <noreply@anthropic.com>"
   claude-opus-5-5: "Claude Opus 5.5 <noreply@anthropic.com>"
+  claude-opus-5-6: "Claude Opus 5.6 <noreply@anthropic.com>"
   claude-sonnet-5-5: "Claude Sonnet 5.5 <noreply@anthropic.com>"
 monthly_budget_usd: 40
 adapters: {tickets: github, git_host: github, mirrors: []}
@@ -29,7 +30,7 @@ four_eyes: true
 ticket_short_forms: {APP: example-bleifuss/fuhrpark-app}
 versions: [v1, v2]
 current_release: v1
-views: [aspice, iso29148]
+views: [iso29148]
 baseline_names: date
 implementation_part: from_code_comments
 slices: {target_days: 3, warning_days: 5, max_days: 6, max_link_length: 6000, ticket_target: example-bleifuss/fuhrpark-app}
