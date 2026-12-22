@@ -25,12 +25,8 @@ msgid "FL#1336 Wunschfahrzeug ist schon vergeben"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1336.md:17
-msgid ""
-"Zweigt ab in Schritt 3 des Basic Flows „Fahrzeug für eine geplante Tour "
-"reservieren“ (FL#1335), wenn Dennis den Sprinter 7 schon gebucht hat."
-msgstr ""
-"Branches off in step 3 of the basic flow “Reserve a vehicle for a planned"
-" route” (FL#1335) if Dennis has already booked Sprinter 7."
+msgid "wenn Dennis den Sprinter 7 schon gebucht hat."
+msgstr "If Dennis has already booked Sprinter 7."
 
 #: ../../../../../elements/1000-1999/1336.md:19
 msgid ""
@@ -46,11 +42,11 @@ msgstr "**Accept the suggestion.** Gökhan chooses the Sprinter 9."
 
 #: ../../../../../elements/1000-1999/1336.md:22
 msgid ""
-"Weiter mit Schritt 4 des Basic Flows. Geht es um eine Kundentour und eine"
-" Privatfahrt, hat die Kundentour Vorrang (RQ#1238)."
+"Geht es um eine Kundentour und eine Privatfahrt, hat die Kundentour "
+"Vorrang (RQ#1238)."
 msgstr ""
-"Continue with step 4 of the basic flow. If a customer route and a private"
-" trip are involved, the customer route has priority (RQ#1238)."
+"If a customer route and a private trip are involved, the customer route "
+"has priority (RQ#1238)."
 
 #: ../../source/elements/1336.md:10
 msgid "Angaben"

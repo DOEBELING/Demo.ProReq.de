@@ -25,12 +25,8 @@ msgid "FL#1346 Schaden bei der Rückgabe melden"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1346.md:17
-msgid ""
-"Zweigt ab in Schritt 2 des Basic Flows „Fahrzeug nach der Tour "
-"zurückgeben“ (FL#1345), wenn Lena einen Kratzer an der Hecktür sieht."
-msgstr ""
-"Branches off in step 2 of the basic flow “Return the vehicle after the "
-"route” (FL#1345) when Lena sees a scratch on the rear door."
+msgid "wenn Lena einen Kratzer an der Hecktür sieht."
+msgstr "When Lena sees a scratch on the rear door."
 
 #: ../../../../../elements/1000-1999/1346.md:19
 msgid ""

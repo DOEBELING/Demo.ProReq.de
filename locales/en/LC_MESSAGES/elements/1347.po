@@ -26,13 +26,9 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1347.md:17
 msgid ""
-"Zweigt ab vor Schritt 1 des Basic Flows „Fahrzeug nach der Tour "
-"zurückgeben“ (FL#1345), wenn Lena um 17:05 Uhr den Schlüssel aufhängt, "
-"die Buchung aber nicht beendet."
-msgstr ""
-"Branches off before step 1 of the basic flow “Return the vehicle after "
-"the route” (FL#1345) if Lena hangs up the key at 17:05 but does not end "
-"the booking."
+"wenn Lena um 17:05 Uhr den Schlüssel aufhängt, die Buchung aber nicht "
+"beendet."
+msgstr "If Lena hangs up the key at 17:05 but does not end the booking."
 
 #: ../../../../../elements/1000-1999/1347.md:19
 msgid ""

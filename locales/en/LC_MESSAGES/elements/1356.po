@@ -25,14 +25,8 @@ msgid "FL#1356 Keine Buchung zur Tatzeit"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1356.md:17
-msgid ""
-"Zweigt ab in Schritt 2 des Basic Flows „Fahrer aus der Buchung ermitteln“"
-" (FL#1355), wenn für den Caddy 3 am 09.03.2026 um 6:52 Uhr keine Buchung "
-"besteht."
-msgstr ""
-"Branches off in step 2 of the basic flow “Find the driver from the "
-"booking” (FL#1355) when there is no booking for the Caddy 3 on 09.03.2026"
-" at 6:52."
+msgid "wenn für den Caddy 3 am 09.03.2026 um 6:52 Uhr keine Buchung besteht."
+msgstr "When there is no booking for the Caddy 3 on 09.03.2026 at 6:52."
 
 #: ../../../../../elements/1000-1999/1356.md:19
 msgid ""

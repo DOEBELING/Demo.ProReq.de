@@ -25,14 +25,8 @@ msgid "FL#1366 Verstoß wird nachträglich zugeordnet"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1366.md:15
-msgid ""
-"Zweigt ab in Schritt 3 des Basic Flows „Tempoverstöße eines Monats "
-"auswerten“ (FL#1365), wenn im April ein Anhörungsbogen zu einem Verstoß "
-"im Februar kommt."
-msgstr ""
-"Branches off in step 3 of the basic flow “Evaluate the speeding "
-"violations of a month” (FL#1365) when a hearing form arrives in April for"
-" a violation in February."
+msgid "wenn im April ein Anhörungsbogen zu einem Verstoß im Februar kommt."
+msgstr "When a hearing form arrives in April for a violation in February."
 
 #: ../../../../../elements/1000-1999/1366.md:17
 msgid ""
@@ -47,8 +41,8 @@ msgid "**Monat neu öffnen.** Petra öffnet den Februar erneut."
 msgstr "**Reopen the month.** Petra opens February again."
 
 #: ../../../../../elements/1000-1999/1366.md:20
-msgid "Weiter mit Schritt 3 des Basic Flows, jetzt für den Februar."
-msgstr "Continue with step 3 of the basic flow, now for February."
+msgid "jetzt für den Februar."
+msgstr "Now for February."
 
 #: ../../source/elements/1366.md:10
 msgid "Verknüpfungen"

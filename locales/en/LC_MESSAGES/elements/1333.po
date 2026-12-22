@@ -25,12 +25,8 @@ msgid "FL#1333 Schlüssel hängt nicht am Haken"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1333.md:16
-msgid ""
-"Zweigt ab in Schritt 9 des Basic Flows „Ein freies Fahrzeug sofort "
-"buchen“ (FL#1330), wenn am Haken 12 kein Schlüssel hängt."
-msgstr ""
-"Branches off in step 9 of the basic flow “Book a free vehicle at once” "
-"(FL#1330) if no key hangs on hook 12."
+msgid "wenn am Haken 12 kein Schlüssel hängt."
+msgstr "If no key hangs on hook 12."
 
 #: ../../../../../elements/1000-1999/1333.md:18
 msgid ""
@@ -57,10 +53,8 @@ msgstr ""
 "vehicle and the time at once (RQ#1414, RQ#1932)."
 
 #: ../../../../../elements/1000-1999/1333.md:22
-msgid ""
-"Weiter mit Schritt 2 des Basic Flows; Lena wählt ein anderes freies "
-"Fahrzeug."
-msgstr "Continue with step 2 of the basic flow; Lena chooses another free vehicle."
+msgid "Lena wählt ein anderes freies Fahrzeug."
+msgstr "Lena chooses another free vehicle."
 
 #: ../../source/elements/1333.md:10
 msgid "Angaben"

@@ -25,12 +25,8 @@ msgid "FL#1362 Frist läuft bald ab"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1362.md:18
-msgid ""
-"Zweigt ab vor Schritt 1 des Basic Flows „Fahrer fristgerecht benennen“ "
-"(FL#1360), wenn der Fall am 21.03.2026 noch offen ist."
-msgstr ""
-"Branches off before step 1 of the basic flow “Name the driver on time” "
-"(FL#1360) if the case is still open on 21.03.2026."
+msgid "wenn der Fall am 21.03.2026 noch offen ist."
+msgstr "If the case is still open on 21.03.2026."
 
 #: ../../../../../elements/1000-1999/1362.md:20
 msgid ""
@@ -47,12 +43,8 @@ msgstr ""
 "(RQ#1925)."
 
 #: ../../../../../elements/1000-1999/1362.md:23
-msgid ""
-"Weiter mit Schritt 2 des Basic Flows. Eine Fahrtenbuchauflage bleibt "
-"damit ein Wort aus dem Glossar."
-msgstr ""
-"Continue with step 2 of the basic flow. This way, a logbook order stays a"
-" word in the glossary."
+msgid "Eine Fahrtenbuchauflage bleibt damit ein Wort aus dem Glossar."
+msgstr "This way, a logbook order stays a word in the glossary."
 
 #: ../../source/elements/1362.md:10
 msgid "Angaben"

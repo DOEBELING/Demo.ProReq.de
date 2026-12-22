@@ -26,13 +26,9 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1341.md:17
 msgid ""
-"Zweigt ab in Schritt 2 des Basic Flows „Den Fuhrpark auf einen Blick "
-"sehen“ (FL#1340), wenn Lenas Buchung um 17:00 Uhr endete und der Sprinter"
-" 7 um 17:30 Uhr noch fehlt."
-msgstr ""
-"Branches off in step 2 of the basic flow “See the fleet at a glance” "
-"(FL#1340) if Lena's booking ended at 17:00 and Sprinter 7 is still "
-"missing at 17:30."
+"wenn Lenas Buchung um 17:00 Uhr endete und der Sprinter 7 um 17:30 Uhr "
+"noch fehlt."
+msgstr "If Lena's booking ended at 17:00 and Sprinter 7 is still missing at 17:30."
 
 #: ../../../../../elements/1000-1999/1341.md:19
 msgid ""

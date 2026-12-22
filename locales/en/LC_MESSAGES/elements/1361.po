@@ -26,13 +26,11 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1361.md:18
 msgid ""
-"Zweigt ab in Schritt 6 des Basic Flows „Fahrer fristgerecht benennen“ "
-"(FL#1360), wenn Dennis den Sprinter 7 für seinen Umzug am Samstag als "
-"Privatfahrt gebucht hatte."
+"wenn Dennis den Sprinter 7 für seinen Umzug am Samstag als Privatfahrt "
+"gebucht hatte."
 msgstr ""
-"Branches off in step 6 of the basic flow “Name the driver in time” "
-"(FL#1360) if Dennis had booked Sprinter 7 as a private trip for his move "
-"on Saturday."
+"If Dennis had booked Sprinter 7 as a private trip for his move on "
+"Saturday."
 
 #: ../../../../../elements/1000-1999/1361.md:20
 msgid ""
