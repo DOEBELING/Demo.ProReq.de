@@ -1,0 +1,210 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:34+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2028.md:3
+msgid "PE#2028 Aylin Kaya"
+msgstr ""
+
+#: ../../../../../tr/de/Ueberblick/Personen/Aylin_Kaya_2028.md:16
+msgid ""
+"Aylin beauftragt fast jeden Tag eine Kurierfahrt vom Labor in eine "
+"Zahnarztpraxis. Am Monatsende prüft sie die Sammelrechnung. Sie bringt "
+"die Sicht der Geschäftskunden in das Projekt ein."
+msgstr ""
+"Aylin orders a courier trip from the lab to a dental practice almost "
+"every day. At the end of the month she checks the collective invoice. She"
+" brings the view of the business customers into the project."
+
+#: ../../source/elements/2028.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/2028.md:18
+msgid "Funktion"
+msgstr ""
+
+#: ../../source/elements/2028.md:19
+msgid "Auftragsannahme, Dentallabor Wackelzahn GmbH"
+msgstr "Order desk, Dentallabor Wackelzahn GmbH"
+
+#: ../../source/elements/2028.md:20
+msgid "Rollen"
+msgstr ""
+
+#: ../../source/elements/2028.md:21
+msgid "Stakeholder"
+msgstr ""
+
+#: ../../source/elements/2028.md:22
+msgid "Konten"
+msgstr ""
+
+#: ../../source/elements/2028.md:23
+msgid ""
+"Git [aylin.kaya@dentallabor-wackelzahn.example](<mailto:aylin.kaya"
+"@dentallabor-wackelzahn.example>)"
+msgstr ""
+"Git [aylin.kaya@dentallabor-wackelzahn.example](<mailto:aylin.kaya"
+"@dentallabor-wackelzahn.example>)"
+
+#: ../../source/elements/2028.md:24
+msgid "Telefon"
+msgstr ""
+
+#: ../../source/elements/2028.md:25
+msgid "[+49 911 555 0115](<tel:+499115550115>)"
+msgstr ""
+
+#: ../../source/elements/2028.md:41
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"1\" data-"
+"doc=\"elements/2029\" data-id=\"2029\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:42 ../../source/elements/2028.md:123
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:43
+msgid "[Geschäftskunden mit regelmäßigen Sendungen](2029.md)"
+msgstr ""
+
+#: ../../source/elements/2028.md:45
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#2029</span></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:46 ../../source/elements/2028.md:95
+#: ../../source/elements/2028.md:102 ../../source/elements/2028.md:127
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:47 ../../source/elements/2028.md:68
+#: ../../source/elements/2028.md:75 ../../source/elements/2028.md:96
+#: ../../source/elements/2028.md:103 ../../source/elements/2028.md:128
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:62
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-pr=\"none\" data-"
+"doc=\"elements/2032\" data-id=\"2032\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:63 ../../source/elements/2028.md:70
+#: ../../source/elements/2028.md:91 ../../source/elements/2028.md:98
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:64
+msgid "[Eine Kurierfahrt nebenbei beauftragen](2032.md)"
+msgstr ""
+
+#: ../../source/elements/2028.md:66
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#2032</span></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:67 ../../source/elements/2028.md:74
+msgid ""
+"<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span class=\"ss\""
+" data-v=\"idea\"></span><span class=\"proreq-visually-"
+"hidden\">idea</span></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:69
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-pr=\"none\" data-"
+"doc=\"elements/2033\" data-id=\"2033\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:71
+msgid "[Die Sammelrechnung ohne Rückfrage verstehen](2033.md)"
+msgstr ""
+
+#: ../../source/elements/2028.md:73
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#2033</span></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:90
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"none\" data-"
+"doc=\"elements/2035\" data-id=\"2035\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:92
+msgid "[Will die Monatsrechnung ohne Rückfrage freigeben](2035.md)"
+msgstr ""
+
+#: ../../source/elements/2028.md:94
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#2035</span></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:97
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"none\" data-"
+"doc=\"elements/2036\" data-id=\"2036\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:99
+msgid "[Will eine Abholung zusagen, ohne zu telefonieren](2036.md)"
+msgstr "[Wants to promise a pickup without a phone call](2036.md)"
+
+#: ../../source/elements/2028.md:101
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#2036</span></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:122
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"1\" data-"
+"doc=\"elements/2046\" data-id=\"2046\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2028.md:124
+msgid "[Die Schnellfreigeber](2046.md)"
+msgstr ""
+
+#: ../../source/elements/2028.md:126
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#2046</span></span>"
+msgstr ""
+

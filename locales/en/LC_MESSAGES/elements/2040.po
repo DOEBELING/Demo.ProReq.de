@@ -1,0 +1,48 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:34+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2040.md:3
+msgid "CO#2040 Große Kunden wollen ohne Telefon bestellen"
+msgstr ""
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Grosse_Kunden_wollen_ohne_Telefon_bestellen_2040.md:11
+msgid ""
+"Drei der zehn größten Geschäftskunden haben 2026 gefragt, ob sie online "
+"bestellen können. Ihre Rahmenverträge laufen 2027 aus. Mit einem "
+"Kundenportal kann der Vertrieb diese Kunden halten und neue gewinnen."
+msgstr ""
+"In 2026, three of the ten largest business customers asked whether they "
+"can order online. Their framework contracts end in 2027. With a customer "
+"portal, sales can keep these customers and win new ones."
+
+#: ../../../../../tr/de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Grosse_Kunden_wollen_ohne_Telefon_bestellen_2040.md:13
+msgid ""
+"Aufträge aus dem Portal kommen außerdem vollständig an. Die Disposition "
+"muss sie nicht mehr abschreiben."
+msgstr ""
+"Orders from the portal also arrive complete. Dispatch no longer has to "
+"copy them."
+
+#: ../../source/elements/2040.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

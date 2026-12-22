@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 11:07+0000\n"
+"POT-Creation-Date: 2026-12-22 23:34+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -74,23 +74,41 @@ msgstr ""
 msgid "Die Betreuung der App bis Ende 2029 (EV#1018)."
 msgstr "Support of the app until the end of 2029 (EV#1018)."
 
-#: ../../source/context/scope.md:20
+#: ../../source/context/scope.md:19
+msgid ""
+"Ab April 2027 ein Kundenportal im Browser: Geschäftskunden sehen den "
+"Preis, beauftragen eine Kurierfahrt, verfolgen die Sendung und prüfen "
+"ihre Sammelrechnung (GO#2043). Diese Erweiterung ist seit Dezember 2026 "
+"beauftragt (EV#2045)."
+msgstr ""
+"From April 2027 a customer portal in the browser: business customers see "
+"the price, order a courier trip, follow the shipment and check their "
+"collective invoice (GO#2043). This extension has been commissioned since "
+"December 2026 (EV#2045)."
+
+#: ../../source/context/scope.md:21
 msgid "Was nicht dazugehört"
 msgstr "What is not part of it"
 
-#: ../../source/context/scope.md:22
+#: ../../source/context/scope.md:23
 msgid "Routenplanung und die Verteilung der Sendungen auf Touren."
 msgstr "Route planning and the distribution of the parcels to routes."
 
-#: ../../source/context/scope.md:23
+#: ../../source/context/scope.md:24
+msgid "Aufträge von Privatkunden. Das Kundenportal ist nur für Geschäftskunden."
+msgstr ""
+"Orders from private customers. The customer portal is only for business "
+"customers."
+
+#: ../../source/context/scope.md:25
 msgid "Tankkarten und die Abrechnung von Kraftstoff oder Strom."
 msgstr "Fuel cards and the billing of fuel or electricity."
 
-#: ../../source/context/scope.md:24
+#: ../../source/context/scope.md:26
 msgid "Wartung, Werkstatt und Hauptuntersuchung der Fahrzeuge."
 msgstr "Maintenance, workshop and main inspection of the vehicles."
 
-#: ../../source/context/scope.md:25
+#: ../../source/context/scope.md:27
 msgid ""
 "Der Abzug von Bußgeldern vom Lohn. Die App übergibt nur die Belege an die"
 " Lohnbuchhaltung (CX#1603)."
@@ -98,7 +116,7 @@ msgstr ""
 "Deducting fines from wages. The app only passes the receipts to payroll "
 "(CX#1603)."
 
-#: ../../source/context/scope.md:26
+#: ../../source/context/scope.md:28
 msgid ""
 "Eine geschätzte Rückkehrzeit der Fahrzeuge. Ob das geht, prüft erst eine "
 "Erkundung."
@@ -106,23 +124,23 @@ msgstr ""
 "An estimated return time of the vehicles. An exploration first checks "
 "whether this works."
 
-#: ../../source/context/scope.md:27
+#: ../../source/context/scope.md:29
 msgid "Eine öffentliche Rangliste mit Namen. Sie ist abgelehnt (CO#1060)."
 msgstr "A public ranking with names. It is rejected (CO#1060)."
 
-#: ../../source/context/scope.md:29
+#: ../../source/context/scope.md:31
 msgid "Wer wofür verantwortlich ist"
 msgstr "Who is responsible for what"
 
-#: ../../source/context/scope.md:31
+#: ../../source/context/scope.md:33
 msgid ""
-"**Rautenfink Digital:** Konzept, Entwicklung von App und Backend, Tests, "
-"Betreuung."
+"**Rautenfink Digital:** Konzept, Entwicklung von App, Kundenportal und "
+"Backend, Tests, Betreuung."
 msgstr ""
-"**Rautenfink Digital:** concept, development of app and backend, tests, "
-"support."
+"**Rautenfink Digital:** concept, development of the app, the customer "
+"portal and the backend, tests, support."
 
-#: ../../source/context/scope.md:32
+#: ../../source/context/scope.md:34
 msgid ""
 "**Kurierdienst Bleifuß, Fuhrparkleitung:** fachliche Freigabe, Pflege der"
 " Fahrzeugdaten, Bearbeitung der Bußgelder."
@@ -130,7 +148,15 @@ msgstr ""
 "**Kurierdienst Bleifuß, fleet management:** business approval, upkeep of "
 "the vehicle data, handling of the fines."
 
-#: ../../source/context/scope.md:33
+#: ../../source/context/scope.md:35
+msgid ""
+"**Kurierdienst Bleifuß, Vertrieb und Marketing:** Preise, Rahmenverträge "
+"und die Einladung der Kunden zum Portal."
+msgstr ""
+"**Kurierdienst Bleifuß, sales and marketing:** prices, framework "
+"contracts and the invitation of the customers to the portal."
+
+#: ../../source/context/scope.md:36
 msgid ""
 "**Kurierdienst Bleifuß, IT:** GitLab mit Bauen, Signieren und Hochladen "
 "in die Stores, Betrieb im Rechenzentrum in Nürnberg, die Konten in den "
@@ -140,7 +166,7 @@ msgstr ""
 " to the stores, operation in the data centre in Nuremberg, the accounts "
 "in the app stores."
 
-#: ../../source/context/scope.md:34
+#: ../../source/context/scope.md:37
 msgid ""
 "**Kurierdienst Bleifuß, Geschäftsführung und Betriebsrat:** die "
 "Betriebsvereinbarung (EV#1012)."
@@ -148,7 +174,7 @@ msgstr ""
 "**Kurierdienst Bleifuß, management and works council:** the works "
 "agreement (EV#1012)."
 
-#: ../../source/context/scope.md:35
+#: ../../source/context/scope.md:38
 msgid ""
 "**Kurierdienst Bleifuß mit der Datenschutzbeauftragten:** die "
 "Datenschutz-Folgenabschätzung (CO#1063)."
@@ -156,11 +182,11 @@ msgstr ""
 "**Kurierdienst Bleifuß with the data protection officer:** the data "
 "protection impact assessment (CO#1063)."
 
-#: ../../source/context/scope.md:37
+#: ../../source/context/scope.md:40
 msgid "Wovon der Umfang abhängt"
 msgstr "What the scope depends on"
 
-#: ../../source/context/scope.md:39
+#: ../../source/context/scope.md:42
 msgid ""
 "**Gesetze:** die Straßenverkehrs-Zulassungs-Ordnung mit der "
 "Fahrtenbuchauflage, das Ordnungswidrigkeitenrecht mit den Fristen der "
@@ -170,7 +196,7 @@ msgstr ""
 "logbook order, the law on administrative offences with the deadlines of "
 "the hearing, the GDPR and the Works Constitution Act."
 
-#: ../../source/context/scope.md:40
+#: ../../source/context/scope.md:43
 msgid ""
 "**Teile, die andere liefern:** das Firmenkonto (CX#1601), der Push-Dienst"
 " der Mobilplattformen (CX#1602) und der Texterkennungsdienst in der EU "
@@ -180,9 +206,11 @@ msgstr ""
 "service of the mobile platforms (CX#1602) and the text recognition "
 "service in the EU (CX#1604)."
 
-#: ../../source/context/scope.md:41
+#: ../../source/context/scope.md:44
 msgid ""
-"**Einsatz:** nur im eigenen Betrieb; die App ist kein Produkt für den "
-"Markt."
-msgstr "**Use:** only within the company; the app is not a product for the market."
+"**Einsatz:** die App nur im eigenen Betrieb, das Kundenportal nur für die"
+" eigenen Geschäftskunden. Beide sind kein Produkt für den Markt."
+msgstr ""
+"**Use:** the app only in the company itself, the customer portal only for"
+" its own business customers. Neither is a product for the market."
 

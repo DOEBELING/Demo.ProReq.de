@@ -1,0 +1,185 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:34+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2029.md:3
+msgid "PE#2029 Geschäftskunden mit regelmäßigen Sendungen"
+msgstr ""
+
+#: ../../../../../tr/de/Kommunikationsstrategie/Direkte_Bedarfstraeger/Geschaeftskunden_mit_regelmaessigen_Sendungen_2029.md:14
+msgid ""
+"Rund 600 Firmen aus Nürnberg, Fürth und Erlangen lassen beim Kurierdienst"
+" fahren, etwa Dentallabore, Kanzleien und Druckereien. Etwa 40 von ihnen "
+"schicken fast jeden Tag eine Sendung. Dort bestellt eine Person am "
+"Empfang oder in der Auftragsannahme, meist neben einer anderen Aufgabe. "
+"Dieselbe Person sieht am Monatsende die Sammelrechnung als Erste. Sie "
+"bezahlt nicht selbst, aber sie muss jede Position erklären können."
+msgstr ""
+"Around 600 companies from Nuremberg, Fürth and Erlangen use the courier "
+"service, for example dental labs, law firms and print shops. About 40 of "
+"them send something almost every day. There, one person at the reception "
+"or the order desk places the orders, usually next to another task. The "
+"same person is the first to see the collective invoice at the end of the "
+"month. They do not pay it themselves, but they have to be able to explain"
+" every item."
+
+#: ../../source/elements/2029.md:23
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"1\" data-"
+"doc=\"elements/2029\" data-id=\"2029\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:24 ../../source/elements/2029.md:105
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:25
+msgid "[Geschäftskunden mit regelmäßigen Sendungen](2029.md)"
+msgstr ""
+
+#: ../../source/elements/2029.md:27
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#2029</span></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:28 ../../source/elements/2029.md:77
+#: ../../source/elements/2029.md:84 ../../source/elements/2029.md:109
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:29 ../../source/elements/2029.md:50
+#: ../../source/elements/2029.md:57 ../../source/elements/2029.md:78
+#: ../../source/elements/2029.md:85 ../../source/elements/2029.md:110
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:44
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-pr=\"none\" data-"
+"doc=\"elements/2032\" data-id=\"2032\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:45 ../../source/elements/2029.md:52
+#: ../../source/elements/2029.md:73 ../../source/elements/2029.md:80
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:46
+msgid "[Eine Kurierfahrt nebenbei beauftragen](2032.md)"
+msgstr ""
+
+#: ../../source/elements/2029.md:48
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#2032</span></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:49 ../../source/elements/2029.md:56
+msgid ""
+"<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span class=\"ss\""
+" data-v=\"idea\"></span><span class=\"proreq-visually-"
+"hidden\">idea</span></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:51
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-pr=\"none\" data-"
+"doc=\"elements/2033\" data-id=\"2033\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:53
+msgid "[Die Sammelrechnung ohne Rückfrage verstehen](2033.md)"
+msgstr ""
+
+#: ../../source/elements/2029.md:55
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#2033</span></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:72
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"none\" data-"
+"doc=\"elements/2035\" data-id=\"2035\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:74
+msgid "[Will die Monatsrechnung ohne Rückfrage freigeben](2035.md)"
+msgstr ""
+
+#: ../../source/elements/2029.md:76
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#2035</span></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:79
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"none\" data-"
+"doc=\"elements/2036\" data-id=\"2036\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:81
+msgid "[Will eine Abholung zusagen, ohne zu telefonieren](2036.md)"
+msgstr "[Wants to promise a pickup without a phone call](2036.md)"
+
+#: ../../source/elements/2029.md:83
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#2036</span></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:104
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"1\" data-"
+"doc=\"elements/2046\" data-id=\"2046\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:106
+msgid "[Die Schnellfreigeber](2046.md)"
+msgstr ""
+
+#: ../../source/elements/2029.md:108
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#2046</span></span>"
+msgstr ""
+
+#: ../../source/elements/2029.md:132
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/2029.md:136
+msgid "Verknüpfungen"
+msgstr ""
+

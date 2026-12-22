@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-22 11:09+0000\n"
+"POT-Creation-Date: 2026-12-22 23:34+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -18,446 +18,465 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: elements/1000-1999/1943.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Abnahme_sechs_Wochen_nach_dem_Go_live_1943.md
 msgid "Abnahme sechs Wochen nach dem Go-live"
 msgstr ""
 
-#: elements/1000-1999/1015.md
+#: de/Ueberblick/Meilensteine/Abnahme_von_Version_v1_1015.md
 msgid "Abnahme von Version v1"
 msgstr "Acceptance of version v1"
 
-#: elements/1000-1999/1444.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Absender_im_Eingang_zeigen_1444.md
 msgid "Absender im Eingang zeigen"
 msgstr "Show the sender in the inbox"
 
-#: elements/1000-1999/1622.md
+#: de/Lasten_und_Pflichtenheft/Beschreibung_der_Ausgangssituation_Ist_Zustand/Alle_Beschaeftigten_haben_ein_Firmenkonto_mit_zweitem_Faktor_1622.md
 msgid "Alle Beschäftigten haben ein Firmenkonto mit zweitem Faktor"
 msgstr "All employees have a company account with a second factor"
 
-#: elements/1000-1999/1920.md
+#: de/Kommunikationsstrategie/Kernbotschaften/Alle_Unterlagen_liegen_vor_der_Freigabe_bereit_1920.md
 msgid "Alle Unterlagen liegen vor der Freigabe bereit"
 msgstr ""
 
-#: elements/1000-1999/1371.md
+#: de/User_Journeys/Use_Cases/Am_Schutzengel_des_Monats_teilnehmen_1371.md
 msgid "Am Schutzengel des Monats teilnehmen"
 msgstr "Take part in Guardian Angel of the Month"
 
-#: elements/1000-1999/1583.md
+#: de/Projektorganisation/Slices/Am_Schutzengel_teilnehmen_1583.md
 msgid "Am Schutzengel teilnehmen"
 msgstr "Take part in the Guardian Angel"
 
-#: elements/1000-1999/1524.md
+#: de/Qualitaetssicherung/Testfaelle/Am_Schutzengel_teilnehmen_und_austreten_1524.md
 msgid "Am Schutzengel teilnehmen und austreten"
 msgstr "Join and leave the Guardian Angel"
 
-#: elements/1000-1999/1432.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/An_die_Rueckgabe_erinnern_1432.md
 msgid "An die Rückgabe erinnern"
 msgstr "Remind to return"
 
-#: elements/1000-1999/1897.md
+#: de/Kommunikationsstrategie/Bedarfe/Anforderungen_die_man_pruefen_kann_1897.md
 msgid "Anforderungen, die man prüfen kann"
 msgstr ""
 
-#: elements/1000-1999/1436.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Angaben_aus_dem_Foto_erkennen_1436.md
 msgid "Angaben aus dem Foto erkennen"
 msgstr "Recognise the details from the photo"
 
-#: elements/1000-1999/1441.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Angaben_von_Hand_eingeben_1441.md
 msgid "Angaben von Hand eingeben"
 msgstr "Enter the details by hand"
 
-#: elements/1000-1999/1455.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Angaben_zur_Person_vorausfuellen_1455.md
 msgid "Angaben zur Person vorausfüllen"
 msgstr "Pre-fill personal details"
 
-#: elements/1000-1999/1254.md
+#: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Anhoerungsbogen_1254.md
 msgid "Anhörungsbogen"
 msgstr "Hearing form"
 
-#: elements/1000-1999/1512.md elements/1000-1999/1576.md
+#: de/Projektorganisation/Slices/Anhoerungsbogen_erfassen_1576.md
+#: de/Qualitaetssicherung/Testfaelle/Anhoerungsbogen_erfassen_1512.md
 msgid "Anhörungsbogen erfassen"
 msgstr "Record a hearing form"
 
-#: elements/1000-1999/1350.md
+#: de/User_Journeys/Use_Cases/Anhoerungsbogen_fotografieren_und_erfassen_1350.md
 msgid "Anhörungsbogen fotografieren und erfassen"
 msgstr "Photograph and record a hearing form"
 
-#: elements/1000-1999/1526.md
+#: de/Qualitaetssicherung/Testfaelle/Anmelden_mit_Firmenkonto_und_Rolle_1526.md
 msgid "Anmelden mit Firmenkonto und Rolle"
 msgstr "Sign in with company account and role"
 
-#: elements/1000-1999/1655.md
+#: de/Architektur/Building_Blocks/Anmeldung_1655.md
 msgid "Anmeldung"
 msgstr "Login"
 
-#: elements/1000-1999/1931.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Anmeldung_am_Firmenkonto_1931.md
 #, fuzzy
 msgid "Anmeldung am Firmenkonto"
 msgstr "Sign-in only with the company account"
 
-#: elements/1000-1999/1636.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Anmeldung_mit_zweitem_Faktor_1636.md
 msgid "Anmeldung mit zweitem Faktor"
 msgstr "Login with a second factor"
 
-#: elements/1000-1999/1617.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Anmeldung_nur_mit_dem_Firmenkonto_1617.md
 msgid "Anmeldung nur mit dem Firmenkonto"
 msgstr "Sign-in only with the company account"
 
-#: elements/1000-1999/1684.md
+#: de/Architektur/Architecture_Decisions/Anmeldung_ueber_OpenID_Connect_mit_dem_Firmenkonto_1684.md
 msgid "Anmeldung über OpenID Connect mit dem Firmenkonto"
 msgstr "Sign-in via OpenID Connect with the company account"
 
-#: elements/1000-1999/1929.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Anonymen_Teamwert_anzeigen_1929.md
 #, fuzzy
 msgid "Anonymen Teamwert anzeigen"
 msgstr "Anonymous team value"
 
-#: elements/1000-1999/1465.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Anonymer_Teamwert_1465.md
 msgid "Anonymer Teamwert"
 msgstr "Anonymous team value"
 
-#: elements/1000-1999/1438.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Antwortfrist_zeigen_1438.md
 msgid "Antwortfrist zeigen"
 msgstr "Show the response deadline"
 
-#: elements/1000-1999/1026.md
+#: de/Projektorganisation/Termine/Architektur_und_CI_CD_mit_Felix_Rademacher_1026.md
 msgid "Architektur und CI/CD mit Felix Rademacher"
 msgstr "Architecture and CI/CD with Felix Rademacher"
 
-#: elements/1000-1999/1186.md
+#: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Aufkleber_am_Armaturenbrett_1186.md
 msgid "Aufkleber am Armaturenbrett"
 msgstr "Sticker on the dashboard"
 
-#: elements/1000-1999/1930.md
+#: de/Geschaeftsprozesse/Geschaeftsprozesse/Auftragsannahme_und_Sammelrechnung_heute_2038.md
+msgid "Auftragsannahme und Sammelrechnung heute"
+msgstr "Order desk and collective invoice today"
+
+#: de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md
+msgid "Auftragserweiterung um ein Kundenportal"
+msgstr "Extension of the contract by a customer portal"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Auskunft_zu_den_eigenen_Daten_geben_1930.md
 msgid "Auskunft zu den eigenen Daten geben"
 msgstr ""
 
-#: elements/1000-1999/1424.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Auslastung_je_Fahrzeugklasse_1424.md
 msgid "Auslastung je Fahrzeugklasse"
 msgstr "Utilisation per vehicle class"
 
-#: elements/1000-1999/1954.md
+#: de/Architektur/Architecture_Decisions/Auswertung_der_Verstoesse_als_eigener_Dienst_1954.md
 msgid "Auswertung der Verstöße als eigener Dienst"
 msgstr ""
 
-#: elements/1000-1999/1612.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Auswertung_nur_nach_der_Betriebsvereinbarung_1612.md
 msgid "Auswertung nur nach der Betriebsvereinbarung"
 msgstr "Evaluation only under the works agreement"
 
-#: elements/1000-1999/1654.md
+#: de/Architektur/Building_Blocks/Auswertungsdienst_1654.md
 msgid "Auswertungsdienst"
 msgstr "Evaluation service"
 
-#: elements/1000-1999/1667.md
+#: de/Architektur/Randbedingungen/Test/Automatische_Tests_nur_mit_erfundenen_Daten_1667.md
 msgid "Automatische Tests nur mit erfundenen Daten"
 msgstr "Automated tests only with invented data"
 
-#: elements/1000-1999/1651.md
+#: de/Ueberblick/Personen/Aylin_Kaya_2028.md
+msgid "Aylin Kaya"
+msgstr "Aylin Kaya"
+
+#: de/Architektur/Building_Blocks/Backend_1651.md
 msgid "Backend"
 msgstr "Backend"
 
-#: elements/1000-1999/1947.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Backend_als_Container_mit_Langzeitpflege_1947.md
 msgid "Backend als Container mit Langzeitpflege"
 msgstr ""
 
-#: elements/1000-1999/1640.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Backend_nach_Ausfall_in_vier_Stunden_zurueck_1640.md
 msgid "Backend nach Ausfall in vier Stunden zurück"
 msgstr "Back end back within four hours after an outage"
 
-#: elements/1000-1999/1635.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Barrierefrei_nach_WCAG_2_1_AA_1635.md
 msgid "Barrierefrei nach WCAG 2.1 AA"
 msgstr "Accessible according to WCAG 2.1 AA"
 
-#: elements/1000-1999/1615.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Bauen_und_Ausliefern_nur_ueber_die_Pipeline_des_Kunden_1615.md
 msgid "Bauen und Ausliefern nur über die Pipeline des Kunden"
 msgstr "Build and deliver only through the customer's pipeline"
 
-#: elements/1000-1999/1451.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Begruendung_beim_Bestreiten_1451.md
 msgid "Begründung beim Bestreiten"
 msgstr "Reason when disputing"
 
-#: elements/1000-1999/1945.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Beistellungen_des_Kurierdienstes_1945.md
 #, fuzzy
 msgid "Beistellungen des Kurierdienstes"
 msgstr "IT of the courier service"
 
-#: elements/1000-1999/1256.md
+#: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Beleg_1256.md
 msgid "Beleg"
 msgstr "Receipt"
 
-#: elements/1000-1999/1653.md
+#: de/Architektur/Building_Blocks/Belegdienst_1653.md
 msgid "Belegdienst"
 msgstr "Receipt service"
 
-#: elements/1000-1999/1013.md
+#: de/Ueberblick/Meilensteine/Beta_Test_mit_zehn_Fahrerinnen_und_Fahrern_1013.md
 msgid "Beta-Test mit zehn Fahrerinnen und Fahrern"
 msgstr "Beta test with ten drivers"
 
-#: elements/1000-1999/1018.md
+#: de/Ueberblick/Meilensteine/Betreuung_und_Wartung_der_Fuhrpark_App_1018.md
 msgid "Betreuung und Wartung der Fuhrpark-App"
 msgstr "Support and maintenance of the Fleet App"
 
-#: elements/1000-1999/1682.md
+#: de/Architektur/Architecture_Decisions/Betrieb_im_Rechenzentrum_des_Kurierdienstes_statt_in_einer_1682.md
 msgid "Betrieb im Rechenzentrum des Kurierdienstes statt in einer Cloud"
 msgstr "Operation in the courier service's data centre instead of in a cloud"
 
-#: elements/1000-1999/1124.md elements/1000-1999/1893.md
+#: de/Geschaeftsprozesse/Organisation_und_Rollen/Betriebsrat_1893.md
+#: de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Betriebsrat_1124.md
 msgid "Betriebsrat"
 msgstr "Works council"
 
-#: elements/1000-1999/1908.md
+#: de/User_Journeys/Actors/Betriebsrat_Rolle_im_Einsatz_1908.md
 msgid "Betriebsrat (Rolle im Einsatz)"
 msgstr ""
 
-#: elements/1000-1999/1772.md
+#: de/Anhang/Begriffe/Betriebsvereinbarung_1772.md
 msgid "Betriebsvereinbarung"
 msgstr "Works agreement"
 
-#: elements/1000-1999/1012.md
+#: de/Ueberblick/Meilensteine/Betriebsvereinbarung_zur_Fuhrpark_App_unterschrieben_1012.md
 msgid "Betriebsvereinbarung zur Fuhrpark-App unterschrieben"
 msgstr "Works agreement on the Fleet App signed"
 
-#: elements/1000-1999/1533.md
+#: de/Qualitaetssicherung/Testfaelle/Bildschirmleser_auf_dem_Buchungsbildschirm_1533.md
 msgid "Bildschirmleser auf dem Buchungsbildschirm"
 msgstr "Screen reader on the booking screen"
 
-#: elements/1000-1999/1881.md
+#: de/Projektorganisation/Offene_Punkte/Bleifuss_Orange_auf_Weiss_hat_zu_wenig_Kontrast_fuer_Text_1881.md
 msgid "Bleifuß-Orange auf Weiß hat zu wenig Kontrast für Text"
 msgstr "Bleifuß Orange on white has too little contrast for text"
 
-#: elements/1000-1999/1790.md
+#: de/Corporate_Identity/Grundelemente/Bleifuss_Orange_nur_als_Akzent_1790.md
 msgid "Bleifuß-Orange nur als Akzent"
 msgstr "Bleifuß Orange only as an accent"
 
-#: elements/1000-1999/1421.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchende_Person_und_Ende_zeigen_1421.md
 msgid "Buchende Person und Ende zeigen"
 msgstr "Show booking person and end"
 
-#: elements/1000-1999/1125.md elements/1000-1999/1304.md
-#: elements/1000-1999/1891.md
+#: de/Geschaeftsprozesse/Organisation_und_Rollen/Buchhaltung_1891.md
+#: de/Kommunikationsstrategie/Direkte_Bedarfstraeger/Buchhaltung_1125.md
+#: de/User_Journeys/Actors/Buchhaltung_1304.md
 msgid "Buchhaltung"
 msgstr "Accounting"
 
-#: elements/1000-1999/1251.md
+#: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Buchung_1251.md
 msgid "Buchung"
 msgstr "Booking"
 
-#: elements/1000-1999/1427.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchung_beenden_1427.md
 msgid "Buchung beenden"
 msgstr "End the booking"
 
-#: elements/1000-1999/1426.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchung_durch_die_Disposition_verlaengern_1426.md
 msgid "Buchung durch die Disposition verlängern"
 msgstr "Dispatch extends a booking"
 
-#: elements/1000-1999/1630.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Buchung_im_Morgenpeak_in_zwei_Sekunden_1630.md
 msgid "Buchung im Morgenpeak in zwei Sekunden"
 msgstr "Booking in the morning peak in two seconds"
 
-#: elements/1000-1999/1445.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchung_zur_Tatzeit_finden_1445.md
 msgid "Buchung zur Tatzeit finden"
 msgstr "Find the booking at the time of the offence"
 
-#: elements/1000-1999/1449.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchungen_um_die_Tatzeit_zeigen_1449.md
 msgid "Buchungen um die Tatzeit zeigen"
 msgstr "Show bookings around the time of the offence"
 
-#: elements/1000-1999/1618.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Buchungen_zwei_Jahre_nach_ihrem_Ende_loeschen_1618.md
 msgid "Buchungen zwei Jahre nach ihrem Ende löschen"
 msgstr "Delete bookings two years after they end"
 
-#: elements/1000-1999/1611.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Buchungsdaten_nur_fuer_festgelegte_Zwecke_1611.md
 msgid "Buchungsdaten nur für festgelegte Zwecke"
 msgstr "Booking data only for defined purposes"
 
-#: elements/1000-1999/1652.md
+#: de/Architektur/Building_Blocks/Buchungsdienst_1652.md
 msgid "Buchungsdienst"
 msgstr "Booking service"
 
-#: elements/1000-1999/1520.md
+#: de/Qualitaetssicherung/Testfaelle/Bussgeld_einer_Privatfahrt_1520.md
 msgid "Bußgeld einer Privatfahrt"
 msgstr "Fine from a private trip"
 
-#: elements/1000-1999/1459.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Bussgeld_einer_Privatfahrt_fuer_die_Lohnbuchhaltung_1459.md
 msgid "Bußgeld einer Privatfahrt für die Lohnbuchhaltung"
 msgstr "Fine for a private trip for the payroll"
 
-#: elements/1000-1999/1318.md
+#: de/User_Journeys/Use_Cases/Bussgeld_verbuchen_1318.md
 msgid "Bußgeld verbuchen"
 msgstr "Book the fine"
 
-#: elements/1000-1999/1203.md
+#: de/Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_heute_1203.md
 msgid "Bußgeldbearbeitung heute"
 msgstr "Handling fines today"
 
-#: elements/1000-1999/1204.md
+#: de/Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md
 msgid "Bußgeldbearbeitung mit der App"
 msgstr "Handling fines with the app"
 
-#: elements/1000-1999/1255.md
+#: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Bussgeldbescheid_1255.md
 msgid "Bußgeldbescheid"
 msgstr "Penalty notice"
 
-#: elements/1000-1999/1234.md
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Bussgelder_einer_Privatfahrt_zahlt_der_Fahrer_1234.md
 msgid "Bußgelder einer Privatfahrt zahlt der Fahrer"
 msgstr "The driver pays the fines for a private trip"
 
-#: elements/1000-1999/1135.md
+#: de/Kommunikationsstrategie/Bedarfe/Bussgelder_sauber_verbuchen_1135.md
 msgid "Bußgelder sauber verbuchen"
 msgstr "Book fines cleanly"
 
-#: elements/1000-1999/1758.md
+#: de/Anhang/Begriffe/Bussgeldstelle_1758.md
 msgid "Bußgeldstelle"
 msgstr "Fine office"
 
-#: elements/1000-1999/1101.md
+#: de/Ueberblick/Personen/Clara_Neumeier_1101.md
 msgid "Clara Neumeier"
 msgstr "Clara Neumeier"
 
-#: elements/1000-1999/1045.md
+#: de/Projektorganisation/Teamvereinbarungen/Daily_Scrum_um_9_15_Uhr_1045.md
 msgid "Daily Scrum um 9:15 Uhr"
 msgstr "Daily Scrum at 9:15"
 
-#: elements/1000-1999/1053.md
+#: de/Projektorganisation/Risiken/Das_Budget_reicht_womoeglich_nicht_fuer_Version_v2_1053.md
 msgid "Das Budget reicht womöglich nicht für Version v2"
 msgstr "The budget may not be enough for version v2"
 
-#: elements/1000-1999/1002.md
+#: de/Projektorganisation/Projektziele/Das_Konzept_ist_im_Mai_2026_freigegeben_1002.md
 msgid "Das Konzept ist im Mai 2026 freigegeben"
 msgstr "The concept is approved in May 2026"
 
-#: elements/1000-1999/1791.md
+#: de/Projektorganisation/Projektziele/Das_Kundenportal_ist_im_April_2027_im_Einsatz_2043.md
+msgid "Das Kundenportal ist im April 2027 im Einsatz"
+msgstr "The customer portal is in use in April 2027"
+
+#: de/Corporate_Identity/Grundelemente/Das_Logo_steht_nie_schraeg_1791.md
 msgid "Das Logo steht nie schräg"
 msgstr "The logo is never tilted"
 
-#: elements/1000-1999/1901.md
+#: de/Kommunikationsstrategie/Kommunikationsziele/Das_Team_prueft_jede_neue_Anforderung_vor_dem_Review_1901.md
 msgid "Das Team prüft jede neue Anforderung vor dem Review"
 msgstr ""
 
-#: elements/1000-1999/1900.md
+#: de/Kommunikationsstrategie/Zielgruppen/Das_Team_das_die_Qualitaet_traegt_1900.md
 msgid "Das Team, das die Qualität trägt"
 msgstr ""
 
-#: elements/1000-1999/1213.md
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Daten_der_Buchungen_zeigen_den_wahren_Bedarf_an_Fahrzeugen_1213.md
 msgid "Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen"
 msgstr "Booking data shows the true need for vehicles"
 
-#: elements/1000-1999/1610.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Daten_im_EU_Rechenzentrum_in_Nuernberg_1610.md
 msgid "Daten im EU-Rechenzentrum in Nürnberg"
 msgstr "Data in the EU data centre in Nuremberg"
 
-#: elements/1000-1999/1127.md
+#: de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Datenschutz_1127.md
 msgid "Datenschutz"
 msgstr "Data protection"
 
-#: elements/1000-1999/1910.md
+#: de/User_Journeys/Actors/Datenschutz_Rolle_im_Einsatz_1910.md
 #, fuzzy
 msgid "Datenschutz (Rolle im Einsatz)"
 msgstr "Data protection impact assessment"
 
-#: elements/1000-1999/1894.md
+#: de/Geschaeftsprozesse/Organisation_und_Rollen/Datenschutz_extern_1894.md
 #, fuzzy
 msgid "Datenschutz (extern)"
 msgstr "Data protection"
 
-#: elements/1000-1999/1771.md
+#: de/Anhang/Begriffe/Datenschutz_Folgenabschaetzung_1771.md
 msgid "Datenschutz-Folgenabschätzung"
 msgstr "Data protection impact assessment"
 
-#: elements/1000-1999/1027.md
+#: de/Projektorganisation/Termine/Datenschutz_Workshop_mit_Dr_Miriam_Sauer_DSFA_1027.md
 msgid "Datenschutz-Workshop mit Dr. Miriam Sauer (DSFA)"
 msgstr "Data protection workshop with Dr. Miriam Sauer (DPIA)"
 
-#: elements/1000-1999/1802.md
+#: de/Corporate_Identity/Grundelemente/Datum_Uhrzeit_und_Betraege_schreiben_1802.md
 msgid "Datum, Uhrzeit und Beträge schreiben"
 msgstr "Writing dates, times and amounts"
 
-#: elements/1000-1999/1040.md
+#: de/Projektorganisation/Teamvereinbarungen/Definition_of_Done_der_Fuhrpark_App_1040.md
 msgid "Definition of Done der Fuhrpark-App"
 msgstr "Definition of Done of the Fleet App"
 
-#: elements/1000-1999/1041.md
+#: de/Projektorganisation/Teamvereinbarungen/Definition_of_Ready_fuer_Slices_1041.md
 msgid "Definition of Ready für Slices"
 msgstr "Definition of Ready for slices"
 
-#: elements/1000-1999/1171.md
+#: de/Kommunikationsstrategie/Kernbotschaften/Deine_Werte_siehst_nur_du_1171.md
 msgid "Deine Werte siehst nur du"
 msgstr "Only you see your values"
 
-#: elements/1000-1999/1236.md
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Den_Fahrer_innerhalb_von_5_Arbeitstagen_benennen_1236.md
 msgid "Den Fahrer innerhalb von 5 Arbeitstagen benennen"
 msgstr "Name the driver within 5 working days"
 
-#: elements/1000-1999/1340.md
+#: de/User_Journeys/Use_Cases/Den_Fuhrpark_auf_einen_Blick_sehen_1340.md
 msgid "Den Fuhrpark auf einen Blick sehen"
 msgstr "See the fleet at a glance"
 
-#: elements/1000-1999/1109.md
+#: de/Ueberblick/Personen/Dennis_Brandt_1109.md
 msgid "Dennis Brandt"
 msgstr "Dennis Brandt"
 
-#: elements/1000-1999/1760.md
+#: de/Anhang/Begriffe/Depot_1760.md
 msgid "Depot"
 msgstr "Depot"
 
-#: elements/1000-1999/1311.md
+#: de/User_Journeys/User_Journeys/Der_Brief_von_der_Bussgeldstelle_1311.md
 msgid "Der Brief von der Bußgeldstelle"
 msgstr "The letter from the fine office"
 
-#: elements/1000-1999/1885.md
+#: de/Corporate_Identity/Grundelemente/Der_Claim_bleibt_unveraendert_1885.md
 msgid "Der Claim bleibt unverändert"
 msgstr ""
 
-#: elements/1000-1999/1220.md
+#: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Der_Fahrer_ist_innerhalb_von_5_Arbeitstagen_benannt_1220.md
 msgid "Der Fahrer ist innerhalb von 5 Arbeitstagen benannt"
 msgstr "The driver is named within 5 working days"
 
-#: elements/1000-1999/1224.md
+#: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Der_Fuhrpark_hat_die_richtige_Groesse_1224.md
 msgid "Der Fuhrpark hat die richtige Größe"
 msgstr "The fleet has the right size"
 
-#: elements/1000-1999/1221.md
+#: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Der_Kurierdienst_bekommt_keine_Fahrtenbuchauflage_1221.md
 msgid "Der Kurierdienst bekommt keine Fahrtenbuchauflage"
 msgstr "The courier service gets no logbook order"
 
-#: elements/1000-1999/1706.md
+#: de/Projektorganisation/Risiken/Der_Mock_der_Texterkennung_verhaelt_sich_anders_als_der_1706.md
 msgid "Der Mock der Texterkennung verhält sich anders als der echte Dienst"
 msgstr "The mock of the text recognition behaves differently from the real service"
 
-#: elements/1000-1999/1312.md
+#: de/User_Journeys/User_Journeys/Der_Monatsabschluss_im_Fuhrpark_1312.md
 msgid "Der Monatsabschluss im Fuhrpark"
 msgstr "Month-end closing in the fleet"
 
-#: elements/1000-1999/1059.md
+#: de/Projektorganisation/Chancen/Der_ruhige_Januar_kann_den_Beta_Test_von_v2_vorziehen_1059.md
 msgid "Der ruhige Januar kann den Beta-Test von v2 vorziehen"
 msgstr "The quiet January can bring the beta test of v2 forward"
 
-#: elements/1000-1999/1669.md
+#: de/Architektur/Randbedingungen/Auswertung/Die_Auswertung_kennt_nur_Pseudonyme_1669.md
 msgid "Die Auswertung kennt nur Pseudonyme"
 msgstr "The evaluation knows only pseudonyms"
 
-#: elements/1000-1999/1914.md
+#: de/Kommunikationsstrategie/Zielgruppen/Die_Belegsammler_1914.md
 msgid "Die Belegsammler"
 msgstr ""
 
-#: elements/1000-1999/1915.md
+#: de/Kommunikationsstrategie/Kommunikationsziele/Die_Belegsammler_buchen_jeden_Monat_ohne_Rueckfrage_1915.md
 msgid "Die Belegsammler buchen jeden Monat ohne Rückfrage"
 msgstr ""
 
-#: elements/1000-1999/1152.md
+#: de/Kommunikationsstrategie/Zielgruppen/Die_Fristenwahrer_1152.md
 msgid "Die Fristenwahrer"
 msgstr "The deadline keepers"
 
-#: elements/1000-1999/1163.md
+#: de/Kommunikationsstrategie/Kommunikationsziele/Die_Fristenwahrer_sind_sicher_dass_die_App_jede_Frist_haelt_1163.md
 msgid "Die Fristenwahrer sind sicher, dass die App jede Frist hält"
 msgstr "The Deadline Keepers are sure that the app meets every deadline"
 
-#: elements/1000-1999/1884.md
+#: de/Corporate_Identity/Grundelemente/Die_Fuhrpark_App_traegt_keine_eigene_Marke_1884.md
 #, fuzzy
 msgid "Die Fuhrpark-App trägt keine eigene Marke"
 msgstr "The fleet has the right size"
 
-#: elements/1000-1999/1155.md
+#: de/Kommunikationsstrategie/Verkaufspositionierungen/Die_Fuhrpark_App_verbindet_Buchung_und_Strafzettel_fuer_1155.md
 msgid ""
 "Die Fuhrpark-App verbindet Buchung und Strafzettel für kleine "
 "Kurierflotten im eigenen Rechenzentrum"
@@ -465,1125 +484,1194 @@ msgstr ""
 "The Fleet App links booking and tickets for small courier fleets in your "
 "own data centre"
 
-#: elements/1000-1999/1064.md
+#: de/Projektorganisation/Risiken/Die_Konzeptphase_kollidiert_mit_den_Osterferien_1064.md
 msgid "Die Konzeptphase kollidiert mit den Osterferien"
 msgstr "The concept phase clashes with the Easter holidays"
 
-#: elements/1000-1999/1151.md
+#: de/Kommunikationsstrategie/Zielgruppen/Die_Pranger_Gegner_1151.md
 msgid "Die Pranger-Gegner"
 msgstr "The pillory opponents"
 
-#: elements/1000-1999/1162.md
+#: de/Kommunikationsstrategie/Kommunikationsziele/Die_Pranger_Gegner_erleben_den_Schutzengel_des_Monats_als_1162.md
 msgid "Die Pranger-Gegner erleben den Schutzengel des Monats als Anerkennung"
 msgstr "The pillory opponents see Guardian Angel of the Month as recognition"
 
-#: elements/1000-1999/1161.md
+#: de/Kommunikationsstrategie/Kommunikationsziele/Die_Pranger_Gegner_sehen_die_App_nicht_mehr_als_Ueberwachung_1161.md
 msgid "Die Pranger-Gegner sehen die App nicht mehr als Überwachung"
 msgstr "The pillory opponents no longer see the app as surveillance"
 
-#: elements/1000-1999/1050.md
+#: de/Projektorganisation/Risiken/Die_Product_Owner_des_Kunden_fehlt_im_Sommer_1050.md
 msgid "Die Product Owner des Kunden fehlt im Sommer"
 msgstr "The customer's Product Owner is away in the summer"
 
-#: elements/1000-1999/1918.md
+#: de/Kommunikationsstrategie/Zielgruppen/Die_Pruefstellen_1918.md
 msgid "Die Prüfstellen"
 msgstr ""
 
-#: elements/1000-1999/1919.md
+#: de/Kommunikationsstrategie/Kommunikationsziele/Die_Pruefstellen_haben_vor_jeder_Version_alle_Unterlagen_1919.md
 msgid "Die Prüfstellen haben vor jeder Version alle Unterlagen"
 msgstr ""
 
-#: elements/1000-1999/1051.md
+#: de/Projektorganisation/Risiken/Die_Pruefung_in_den_App_Stores_kann_den_Go_live_verzoegern_1051.md
 msgid "Die Prüfung in den App-Stores kann den Go-live verzögern"
 msgstr "The review in the app stores may delay the go-live"
 
-#: elements/1000-1999/1150.md
+#: de/Kommunikationsstrategie/Zielgruppen/Die_Puenktlichstarter_1150.md
 msgid "Die Pünktlichstarter"
 msgstr "The punctual starters"
 
-#: elements/1000-1999/1160.md
+#: de/Kommunikationsstrategie/Kommunikationsziele/Die_Puenktlichstarter_greifen_zuerst_zur_App_statt_zum_1160.md
 msgid "Die Pünktlichstarter greifen zuerst zur App statt zum Schlüsselbrett"
 msgstr "The early starters reach for the app first instead of the key board"
 
-#: elements/1000-1999/1302.md
+#: de/Kommunikationsstrategie/Bedarfe/Die_Sammelrechnung_ohne_Rueckfrage_verstehen_2033.md
+msgid "Die Sammelrechnung ohne Rückfrage verstehen"
+msgstr "Understand the collective invoice without a question"
+
+#: de/Kommunikationsstrategie/Zielgruppen/Die_Schnellfreigeber_2046.md
+msgid "Die Schnellfreigeber"
+msgstr "The quick approvers"
+
+#: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Die_meisten_Auftraege_kommen_ueber_das_Kundenportal_2042.md
+msgid "Die meisten Aufträge kommen über das Kundenportal"
+msgstr "Most orders come through the customer portal"
+
+#: de/User_Journeys/Actors/Disponentin_oder_Disponent_1302.md
 msgid "Disponentin oder Disponent"
 msgstr "Dispatcher"
 
-#: elements/1000-1999/1121.md elements/1000-1999/1889.md
+#: de/Geschaeftsprozesse/Organisation_und_Rollen/Disposition_1889.md
+#: de/Kommunikationsstrategie/Direkte_Bedarfstraeger/Disposition_1121.md
 msgid "Disposition"
 msgstr "Dispatch"
 
-#: elements/1000-1999/1762.md
+#: de/Anhang/Begriffe/Disposition_Taetigkeit_1762.md
 msgid "Disposition (Tätigkeit)"
 msgstr "Dispatch (activity)"
 
-#: elements/1000-1999/1414.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Disposition_ueber_fehlenden_Schluessel_informieren_1414.md
 msgid "Disposition über fehlenden Schlüssel informieren"
 msgstr "Inform dispatch about a missing key"
 
-#: elements/1000-1999/1112.md
+#: de/Ueberblick/Personen/Dr_Miriam_Sauer_1112.md
 msgid "Dr. Miriam Sauer"
 msgstr "Dr. Miriam Sauer"
 
-#: elements/1000-1999/1793.md
+#: de/Corporate_Identity/Grundelemente/Du_in_der_App_1793.md
 msgid "Du in der App"
 msgstr "“Du” (informal you) in the app"
 
-#: elements/1000-1999/1662.md
+#: de/Architektur/Randbedingungen/Datenschutz/EXIF_Daten_vor_dem_Hochladen_entfernen_1662.md
 msgid "EXIF-Daten vor dem Hochladen entfernen"
 msgstr "Remove EXIF data before uploading"
 
-#: elements/1000-1999/1633.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Eigene_Buchung_ohne_Netz_anzeigen_1633.md
 msgid "Eigene Buchung ohne Netz anzeigen"
 msgstr "Show own booking without a network"
 
-#: elements/1000-1999/1922.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Eigene_Buchung_stornieren_1922.md
 #, fuzzy
 msgid "Eigene Buchung stornieren"
 msgstr "Show own booking without a network"
 
-#: elements/1000-1999/1408.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Eigene_Reservierung_zuerst_zeigen_1408.md
 msgid "Eigene Reservierung zuerst zeigen"
 msgstr "Show your own reservation first"
 
-#: elements/1000-1999/1370.md
+#: de/User_Journeys/Use_Cases/Eigene_Tempoverstoesse_ansehen_1370.md
 msgid "Eigene Tempoverstöße ansehen"
 msgstr "View own speeding violations"
 
-#: elements/1000-1999/1328.md elements/1000-1999/1582.md
+#: de/Projektorganisation/Slices/Eigene_Verstoesse_einsehen_1582.md
+#: de/User_Journeys/Use_Cases/Eigene_Verstoesse_einsehen_1328.md
 msgid "Eigene Verstöße einsehen"
 msgstr "View own violations"
 
-#: elements/1000-1999/1523.md
+#: de/Qualitaetssicherung/Testfaelle/Eigene_Verstoesse_und_Teamwert_1523.md
 msgid "Eigene Verstöße und Teamwert"
 msgstr "Own violations and team value"
 
-#: elements/1000-1999/1222.md
+#: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Ein_Drittel_weniger_Tempoverstoesse_1222.md
 msgid "Ein Drittel weniger Tempoverstöße"
 msgstr "A third fewer speeding violations"
 
-#: elements/1000-1999/1902.md
+#: de/Kommunikationsstrategie/Kernbotschaften/Ein_Testfall_vor_dem_Review_spart_die_Nacht_danach_1902.md
 msgid "Ein Testfall vor dem Review spart die Nacht danach"
 msgstr ""
 
-#: elements/1000-1999/1330.md
+#: de/User_Journeys/Use_Cases/Ein_freies_Fahrzeug_sofort_buchen_1330.md
 msgid "Ein freies Fahrzeug sofort buchen"
 msgstr "Book a free vehicle right away"
 
-#: elements/1000-1999/1702.md
+#: de/Projektorganisation/Risiken/Ein_verlorenes_Smartphone_zeigt_Buchungen_und_Strafzettel_1702.md
 msgid "Ein verlorenes Smartphone zeigt Buchungen und Strafzettel"
 msgstr "A lost smartphone shows bookings and tickets"
 
-#: elements/1000-1999/1941.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Eine_Ansprechperson_je_Seite_1941.md
 msgid "Eine Ansprechperson je Seite"
 msgstr ""
 
-#: elements/1000-1999/1912.md
+#: de/Kommunikationsstrategie/Bedarfe/Eine_App_ohne_Sonderbetrieb_1912.md
 msgid "Eine App ohne Sonderbetrieb"
 msgstr ""
 
-#: elements/1000-1999/1230.md
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Eine_Buchung_dauert_hoechstens_12_Stunden_1230.md
 msgid "Eine Buchung dauert höchstens 12 Stunden"
 msgstr "A booking lasts 12 hours at most"
 
-#: elements/1000-1999/1238.md
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Eine_Kundentour_geht_vor_1238.md
 msgid "Eine Kundentour geht vor"
 msgstr "A customer route comes first"
 
-#: elements/1000-1999/1235.md
+#: de/Kommunikationsstrategie/Bedarfe/Eine_Kurierfahrt_nebenbei_beauftragen_2032.md
+msgid "Eine Kurierfahrt nebenbei beauftragen"
+msgstr "Order a courier trip on the side"
+
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Eine_Reservierung_verfaellt_nach_30_Minuten_1235.md
 msgid "Eine Reservierung verfällt nach 30 Minuten"
 msgstr "A reservation expires after 30 minutes"
 
-#: elements/1000-1999/1904.md
+#: de/User_Journeys/User_Journeys/Eine_neue_Version_in_den_Einsatz_bringen_1904.md
 msgid "Eine neue Version in den Einsatz bringen"
 msgstr ""
 
-#: elements/1000-1999/1913.md
+#: de/Kommunikationsstrategie/Bedarfe/Einen_Rechtsgrund_fuer_jede_Verarbeitung_1913.md
 msgid "Einen Rechtsgrund für jede Verarbeitung"
 msgstr ""
 
-#: elements/1000-1999/1028.md
+#: de/Projektorganisation/Termine/Einigung_mit_Betriebsrat_und_Geschaeftsfuehrung_1028.md
 msgid "Einigung mit Betriebsrat und Geschäftsführung"
 msgstr "Agreement with the works council and the management"
 
-#: elements/1000-1999/1917.md
+#: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Einweisung_zur_Monatsliste_1917.md
 msgid "Einweisung zur Monatsliste"
 msgstr ""
 
-#: elements/1000-1999/1401.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ende_der_Fahrt_beim_Buchen_angeben_1401.md
 msgid "Ende der Fahrt beim Buchen angeben"
 msgstr "Enter the end of the trip when booking"
 
-#: elements/2000-2999/2024.md
+#: de/Ueberblick/Meilensteine/Entscheidung_ueber_die_geschaetzte_Rueckkehr_2024.md
 msgid "Entscheidung über die geschätzte Rückkehr"
 msgstr "Decision about the estimated return"
 
-#: elements/1000-1999/1511.md
+#: de/Qualitaetssicherung/Testfaelle/Erinnerung_an_die_Rueckgabe_1511.md
 msgid "Erinnerung an die Rückgabe"
 msgstr "Reminder of the return"
 
-#: elements/1000-1999/1437.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Erkannte_Angaben_pruefen_1437.md
 msgid "Erkannte Angaben prüfen"
 msgstr "Check the recognised details"
 
-#: elements/1000-1999/1506.md
+#: de/Qualitaetssicherung/Testfaelle/Ersatz_derselben_Klasse_vorschlagen_1506.md
 msgid "Ersatz derselben Klasse vorschlagen"
 msgstr "Suggest a replacement of the same class"
 
-#: elements/1000-1999/1020.md
+#: de/Projektorganisation/Termine/Erstes_Telefonat_mit_Heiko_Bleifuss_1020.md
 msgid "Erstes Telefonat mit Heiko Bleifuß"
 msgstr "First phone call with Heiko Bleifuß"
 
-#: elements/1000-1999/1049.md
+#: de/Projektorganisation/Teamvereinbarungen/Eskalationsweg_im_Projekt_1049.md
 msgid "Eskalationsweg im Projekt"
 msgstr "Escalation path in the project"
 
-#: elements/1000-1999/1890.md
+#: de/Geschaeftsprozesse/Organisation_und_Rollen/Fahrdienst_1890.md
 msgid "Fahrdienst"
 msgstr ""
 
-#: elements/1000-1999/1355.md
+#: de/User_Journeys/Use_Cases/Fahrer_aus_der_Buchung_ermitteln_1355.md
 msgid "Fahrer aus der Buchung ermitteln"
 msgstr "Find the driver from the booking"
 
-#: elements/1000-1999/1579.md
+#: de/Projektorganisation/Slices/Fahrer_benennen_1579.md
 msgid "Fahrer benennen"
 msgstr "Name the driver"
 
-#: elements/1000-1999/1357.md
+#: de/User_Journeys/Use_Cases/Fahrer_bestreitet_den_Verstoss_1357.md
 msgid "Fahrer bestreitet den Verstoß"
 msgstr "Driver disputes the violation"
 
-#: elements/1000-1999/1326.md
+#: de/User_Journeys/Use_Cases/Fahrer_der_Bussgeldstelle_benennen_1326.md
 msgid "Fahrer der Bußgeldstelle benennen"
 msgstr "Name the driver to the fine office"
 
-#: elements/1000-1999/1360.md elements/1000-1999/1519.md
+#: de/Qualitaetssicherung/Testfaelle/Fahrer_fristgerecht_benennen_1519.md
+#: de/User_Journeys/Use_Cases/Fahrer_fristgerecht_benennen_1360.md
 msgid "Fahrer fristgerecht benennen"
 msgstr "Name the driver in time"
 
-#: elements/1000-1999/1516.md
+#: de/Qualitaetssicherung/Testfaelle/Fahrer_zur_Tatzeit_aus_der_Buchung_1516.md
 msgid "Fahrer zur Tatzeit aus der Buchung"
 msgstr "Driver at the time of the offence from the booking"
 
-#: elements/1000-1999/1325.md elements/1000-1999/1578.md
+#: de/Projektorganisation/Slices/Fahrer_zur_Tatzeit_ermitteln_1578.md
+#: de/User_Journeys/Use_Cases/Fahrer_zur_Tatzeit_ermitteln_1325.md
 msgid "Fahrer zur Tatzeit ermitteln"
 msgstr "Find the driver at the time of the offence"
 
-#: elements/1000-1999/1592.md
+#: de/User_Journeys/Use_Cases/Fahrer_zur_Tatzeit_ermitteln_Realisierung_1592.md
 msgid "Fahrer zur Tatzeit ermitteln: Realisierung"
 msgstr "Find the driver at the time of the offence: implementation"
 
-#: elements/1000-1999/1233.md
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Fahrer_zur_Tatzeit_ist_wer_gebucht_hat_1233.md
 msgid "Fahrer zur Tatzeit ist, wer gebucht hat"
 msgstr "The driver at the time of the offence is whoever booked"
 
-#: elements/1000-1999/1754.md
+#: de/Anhang/Begriffe/Fahrerbenennung_1754.md
 msgid "Fahrerbenennung"
 msgstr "Naming the driver"
 
-#: elements/1000-1999/1753.md
+#: de/Anhang/Begriffe/Fahrerermittlung_1753.md
 msgid "Fahrerermittlung"
 msgstr "Finding the driver"
 
-#: elements/1000-1999/1301.md
+#: de/User_Journeys/Actors/Fahrerin_oder_Fahrer_1301.md
 msgid "Fahrerin oder Fahrer"
 msgstr "Driver"
 
-#: elements/1000-1999/1190.md
+#: de/Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_buchen_aus_Misstrauen_weiter_am_1190.md
 msgid "Fahrerinnen und Fahrer buchen aus Misstrauen weiter am Schlüsselbrett"
 msgstr "Drivers keep booking at the key board out of mistrust"
 
-#: elements/1000-1999/1621.md
+#: de/Lasten_und_Pflichtenheft/Beschreibung_der_Ausgangssituation_Ist_Zustand/Fahrerinnen_und_Fahrer_haben_ein_verwaltetes_Smartphone_1621.md
 msgid "Fahrerinnen und Fahrer haben ein verwaltetes Smartphone"
 msgstr "Drivers have a managed smartphone"
 
-#: elements/1000-1999/1052.md
+#: de/Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_nutzen_die_App_nicht_1052.md
 msgid "Fahrerinnen und Fahrer nutzen die App nicht"
 msgstr "Drivers do not use the app"
 
-#: elements/1000-1999/1448.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrt_bestaetigen_oder_bestreiten_1448.md
 msgid "Fahrt bestätigen oder bestreiten"
 msgstr "Confirm or dispute a trip"
 
-#: elements/1000-1999/1755.md
+#: de/Anhang/Begriffe/Fahrtenbuchauflage_1755.md
 msgid "Fahrtenbuchauflage"
 msgstr "Logbook order"
 
-#: elements/1000-1999/1250.md
+#: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Fahrzeug_1250.md
 msgid "Fahrzeug"
 msgstr "Vehicle"
 
-#: elements/1000-1999/1320.md
+#: de/User_Journeys/Use_Cases/Fahrzeug_buchen_1320.md
 msgid "Fahrzeug buchen"
 msgstr "Book a vehicle"
 
-#: elements/1000-1999/1590.md
+#: de/User_Journeys/Use_Cases/Fahrzeug_buchen_Realisierung_1590.md
 msgid "Fahrzeug buchen: Realisierung"
 msgstr "Book a vehicle: realisation"
 
-#: elements/1000-1999/1419.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_derselben_Klasse_vorschlagen_1419.md
 msgid "Fahrzeug derselben Klasse vorschlagen"
 msgstr "Suggest a vehicle of the same class"
 
-#: elements/1000-1999/1505.md
+#: de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_eine_Fahrerin_reservieren_1505.md
 msgid "Fahrzeug für eine Fahrerin reservieren"
 msgstr "Reserve a vehicle for a driver"
 
-#: elements/1000-1999/1335.md
+#: de/User_Journeys/Use_Cases/Fahrzeug_fuer_eine_geplante_Tour_reservieren_1335.md
 msgid "Fahrzeug für eine geplante Tour reservieren"
 msgstr "Reserve a vehicle for a planned route"
 
-#: elements/1000-1999/1407.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_in_der_App_uebernehmen_1407.md
 msgid "Fahrzeug in der App übernehmen"
 msgstr "Take over the vehicle in the app"
 
-#: elements/1000-1999/1406.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_in_seiner_Lackfarbe_zeigen_1406.md
 msgid "Fahrzeug in seiner Lackfarbe zeigen"
 msgstr "Show the vehicle in its paint colour"
 
-#: elements/1000-1999/1341.md
+#: de/User_Journeys/Use_Cases/Fahrzeug_ist_ueberfaellig_1341.md
 msgid "Fahrzeug ist überfällig"
 msgstr "Vehicle is overdue"
 
-#: elements/1000-1999/1429.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_nach_der_Rueckgabe_freigeben_1429.md
 msgid "Fahrzeug nach der Rückgabe freigeben"
 msgstr "Release the vehicle after the return"
 
-#: elements/1000-1999/1345.md
+#: de/User_Journeys/Use_Cases/Fahrzeug_nach_der_Tour_zurueckgeben_1345.md
 msgid "Fahrzeug nach der Tour zurückgeben"
 msgstr "Return the vehicle after the route"
 
-#: elements/1000-1999/1413.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_ohne_Schluessel_sperren_1413.md
 msgid "Fahrzeug ohne Schlüssel sperren"
 msgstr "Block a vehicle without a key"
 
-#: elements/1000-1999/1321.md elements/1000-1999/1573.md
+#: de/Projektorganisation/Slices/Fahrzeug_reservieren_1573.md
+#: de/User_Journeys/Use_Cases/Fahrzeug_reservieren_1321.md
 msgid "Fahrzeug reservieren"
 msgstr "Reserve a vehicle"
 
-#: elements/1000-1999/1923.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_sperren_1923.md
 #, fuzzy
 msgid "Fahrzeug sperren"
 msgstr "Reserve a vehicle"
 
-#: elements/1000-1999/1323.md elements/1000-1999/1509.md
-#: elements/1000-1999/1575.md
+#: de/Projektorganisation/Slices/Fahrzeug_zurueckgeben_1575.md
+#: de/Qualitaetssicherung/Testfaelle/Fahrzeug_zurueckgeben_1509.md
+#: de/User_Journeys/Use_Cases/Fahrzeug_zurueckgeben_1323.md
 msgid "Fahrzeug zurückgeben"
 msgstr "Return the vehicle"
 
-#: elements/1000-1999/1935.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Fahrzeugdaten_einmalig_uebernehmen_1935.md
 #, fuzzy
 msgid "Fahrzeugdaten einmalig übernehmen"
 msgstr "Take over the vehicle in the app"
 
-#: elements/1000-1999/1211.md
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md
 msgid "Fahrzeuge stehen, während andere suchen"
 msgstr "Vehicles stand idle while others search"
 
-#: elements/1000-1999/1201.md
+#: de/Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_heute_1201.md
 msgid "Fahrzeugvergabe heute"
 msgstr "Vehicle allocation today"
 
-#: elements/1000-1999/1202.md
+#: de/Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md
 msgid "Fahrzeugvergabe mit der App"
 msgstr "Vehicle allocation with the app"
 
-#: elements/1000-1999/1134.md
+#: de/Kommunikationsstrategie/Bedarfe/Fair_und_nachvollziehbar_behandelt_werden_1134.md
 msgid "Fair und nachvollziehbar behandelt werden"
 msgstr "Be treated fairly and transparently"
 
-#: elements/1000-1999/1926.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fall_abschliessen_1926.md
 msgid "Fall abschließen"
 msgstr ""
 
-#: elements/1000-1999/1457.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fall_an_die_Buchhaltung_geben_1457.md
 msgid "Fall an die Buchhaltung geben"
 msgstr "Pass the case to accounting"
 
-#: elements/1000-1999/1446.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fall_einer_Person_zuordnen_1446.md
 msgid "Fall einer Person zuordnen"
 msgstr "Assign a case to a person"
 
-#: elements/1000-1999/1518.md
+#: de/Qualitaetssicherung/Testfaelle/Fall_mit_Begruendung_bestreiten_1518.md
 msgid "Fall mit Begründung bestreiten"
 msgstr "Dispute a case with reasons"
 
-#: elements/1000-1999/1412.md elements/1000-1999/1504.md
-#: elements/1000-1999/1572.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fehlenden_Schluessel_melden_1412.md
+#: de/Projektorganisation/Slices/Fehlenden_Schluessel_melden_1572.md
+#: de/Qualitaetssicherung/Testfaelle/Fehlenden_Schluessel_melden_1504.md
 msgid "Fehlenden Schlüssel melden"
 msgstr "Report a missing key"
 
-#: elements/1000-1999/1951.md
+#: de/Architektur/Randbedingungen/Fehlerbehandlung/Fehler_ohne_personenbezogene_Daten_melden_1951.md
 msgid "Fehler ohne personenbezogene Daten melden"
 msgstr ""
 
-#: elements/1000-1999/1111.md
+#: de/Ueberblick/Personen/Felix_Rademacher_1111.md
 msgid "Felix Rademacher"
 msgstr "Felix Rademacher"
 
-#: elements/2000-2999/2018.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Fill_the_chapters_of_the_tender_and_performance_2018.md
 msgid "Fill the chapters of the tender and performance specification"
 msgstr ""
 
-#: elements/2000-2999/2017.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Fill_the_gaps_of_people_needs_and_communication_2017.md
 msgid "Fill the gaps of people, needs and communication"
 msgstr ""
 
-#: elements/2000-2999/2016.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Fill_the_gaps_of_the_corporate_identity_area_2016.md
 msgid "Fill the gaps of the corporate identity area"
 msgstr ""
 
-#: elements/1000-1999/1601.md
+#: de/Architektur/External_Systems/Firmenkonto_1601.md
 msgid "Firmenkonto"
 msgstr "Company account"
 
-#: elements/1000-1999/1381.md
+#: de/User_Journeys/Supporting_Use_Cases/Firmenkonto_ist_gesperrt_1381.md
 msgid "Firmenkonto ist gesperrt"
 msgstr "Company account is blocked"
 
-#: elements/1000-1999/1442.md elements/1000-1999/1514.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Folgebrief_dem_Fall_zuordnen_1442.md
+#: de/Qualitaetssicherung/Testfaelle/Folgebrief_dem_Fall_zuordnen_1514.md
 msgid "Folgebrief dem Fall zuordnen"
 msgstr "Assign a follow-up letter to the case"
 
-#: elements/1000-1999/1352.md
+#: de/User_Journeys/Use_Cases/Folgebrief_zu_einem_bestehenden_Fall_1352.md
 msgid "Folgebrief zu einem bestehenden Fall"
 msgstr "Follow-up letter to an existing case"
 
-#: elements/1000-1999/1072.md
+#: de/Projektorganisation/Termine/Folgetermin_Monatsauswertung_1072.md
 msgid "Folgetermin Monatsauswertung"
 msgstr "Follow-up meeting on the monthly evaluation"
 
-#: elements/2000-2999/2015.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Follow_the_migrations_of_ProReq_v0_1_261212_5_46_ge1235b2_2015.md
 msgid "Follow the migrations of ProReq v0.1.261212.5-46-ge1235b2"
 msgstr ""
 
-#: elements/1000-1999/1439.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Foto_als_Beleg_speichern_1439.md
 msgid "Foto als Beleg speichern"
 msgstr "Save the photo as a receipt"
 
-#: elements/1000-1999/1351.md
+#: de/User_Journeys/Use_Cases/Foto_ist_nicht_lesbar_1351.md
 msgid "Foto ist nicht lesbar"
 msgstr "Photo is not readable"
 
-#: elements/1000-1999/1701.md
+#: de/Projektorganisation/Risiken/Fotos_von_Bescheiden_verlassen_kurz_das_Rechenzentrum_1701.md
 msgid "Fotos von Bescheiden verlassen kurz das Rechenzentrum"
 msgstr "Photos of notices briefly leave the data centre"
 
-#: elements/1000-1999/1616.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Fotos_von_Strafzetteln_drei_Jahre_nach_Verfahrensende_1616.md
 msgid "Fotos von Strafzetteln drei Jahre nach Verfahrensende löschen"
 msgstr "Delete photos of tickets three years after the procedure ends"
 
-#: elements/1000-1999/1638.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Fotos_von_Strafzetteln_verschluesselt_speichern_1638.md
 msgid "Fotos von Strafzetteln verschlüsselt speichern"
 msgstr "Store photos of tickets encrypted"
 
-#: elements/1000-1999/1182.md
+#: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Fragestunde_mit_Betriebsrat_und_Datenschutz_1182.md
 msgid "Fragestunde mit Betriebsrat und Datenschutz"
 msgstr "Question time with the works council and data protection"
 
-#: elements/1000-1999/1416.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Freie_Fahrzeuge_ab_dem_Beginn_zeigen_1416.md
 msgid "Freie Fahrzeuge ab dem Beginn zeigen"
 msgstr "Show free vehicles from the start"
 
-#: elements/1000-1999/1400.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Freie_Fahrzeuge_sofort_sehen_1400.md
 msgid "Freie Fahrzeuge sofort sehen"
 msgstr "See free vehicles at once"
 
-#: elements/1000-1999/1170.md
+#: de/Kommunikationsstrategie/Kernbotschaften/Freier_Wagen_auf_einen_Blick_1170.md
 msgid "Freier Wagen auf einen Blick"
 msgstr "Free car at a glance"
 
-#: elements/1000-1999/1402.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Freies_Fahrzeug_fuer_einen_Zeitraum_buchen_1402.md
 msgid "Freies Fahrzeug für einen Zeitraum buchen"
 msgstr "Book a free vehicle for a period"
 
-#: elements/1000-1999/1500.md
+#: de/Qualitaetssicherung/Testfaelle/Freies_Fahrzeug_sofort_buchen_1500.md
 msgid "Freies Fahrzeug sofort buchen"
 msgstr "Book a free vehicle at once"
 
-#: elements/1000-1999/1570.md
+#: de/Projektorganisation/Slices/Freies_oder_reserviertes_Fahrzeug_buchen_1570.md
 msgid "Freies oder reserviertes Fahrzeug buchen"
 msgstr "Book a free or reserved vehicle"
 
-#: elements/1000-1999/1032.md
+#: de/Projektorganisation/Termine/Freigabe_durch_die_Geschaeftsfuehrung_1032.md
 msgid "Freigabe durch die Geschäftsführung"
 msgstr "Approval by the management"
 
-#: elements/1000-1999/1532.md elements/1000-1999/1644.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Fremde_Verstoesse_bleiben_verborgen_1644.md
+#: de/Qualitaetssicherung/Testfaelle/Fremde_Verstoesse_bleiben_verborgen_1532.md
 msgid "Fremde Verstöße bleiben verborgen"
 msgstr "Other people's violations stay hidden"
 
-#: elements/1000-1999/1362.md
+#: de/User_Journeys/Use_Cases/Frist_laeuft_bald_ab_1362.md
 msgid "Frist läuft bald ab"
 msgstr "Deadline runs out soon"
 
-#: elements/1000-1999/1650.md
+#: de/Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md
 msgid "Fuhrpark-App (mobil)"
 msgstr "Fleet App (mobile)"
 
-#: elements/1000-1999/1574.md
+#: de/Projektorganisation/Slices/Fuhrpark_Uebersicht_1574.md
 msgid "Fuhrpark-Übersicht"
 msgstr "Fleet overview"
 
-#: elements/1000-1999/1322.md
+#: de/User_Journeys/Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md
 msgid "Fuhrpark-Übersicht ansehen"
 msgstr "View the fleet overview"
 
-#: elements/1000-1999/1631.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Fuhrpark_Uebersicht_in_drei_Sekunden_1631.md
 msgid "Fuhrpark-Übersicht in drei Sekunden"
 msgstr "Fleet overview in three seconds"
 
-#: elements/1000-1999/1507.md
+#: de/Qualitaetssicherung/Testfaelle/Fuhrpark_Uebersicht_mit_Namen_nur_fuer_berechtigte_Rollen_1507.md
 msgid "Fuhrpark-Übersicht mit Namen nur für berechtigte Rollen"
 msgstr "Fleet overview with names only for authorised roles"
 
-#: elements/1000-1999/1122.md elements/1000-1999/1303.md
-#: elements/1000-1999/1888.md
+#: de/Geschaeftsprozesse/Organisation_und_Rollen/Fuhrparkleitung_1888.md
+#: de/Kommunikationsstrategie/Direkte_Bedarfstraeger/Fuhrparkleitung_1122.md
+#: de/User_Journeys/Actors/Fuhrparkleitung_1303.md
 msgid "Fuhrparkleitung"
 msgstr "Fleet management"
 
-#: elements/1000-1999/1022.md
+#: de/Projektorganisation/Termine/Fuhrparkliste_als_Excel_von_Petra_Wendel_1022.md
 msgid "Fuhrparkliste als Excel von Petra Wendel"
 msgstr "Fleet list as Excel from Petra Wendel"
 
-#: elements/1000-1999/1666.md
+#: de/Architektur/Randbedingungen/Feature_Flags/Funktionen_von_v2_hinter_einem_Feature_Flag_1666.md
 msgid "Funktionen von v2 hinter einem Feature-Flag"
 msgstr "Features of v2 behind a feature flag"
 
-#: elements/1000-1999/1205.md
+#: de/Geschaeftsprozesse/Geschaeftsprozesse/Fuehrerscheinkontrolle_1205.md
 msgid "Führerscheinkontrolle"
 msgstr "Driving licence check"
 
-#: elements/1000-1999/1232.md
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Fuehrerscheinkontrolle_alle_6_Monate_1232.md
 msgid "Führerscheinkontrolle alle 6 Monate"
 msgstr "Driving licence check every 6 months"
 
-#: elements/1000-1999/1417.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuer_eine_Fahrerin_oder_einen_Fahrer_reservieren_1417.md
 msgid "Für eine Fahrerin oder einen Fahrer reservieren"
 msgstr "Reserve for a driver"
 
-#: elements/2000-2999/2023.md
+#: de/Projektorganisation/Offene_Punkte/Fuer_welchen_Use_Case_gilt_jedes_Ziel_der_bisherigen_User_2026.md
+msgid "Für welchen Use Case gilt jedes Ziel der bisherigen User Journeys?"
+msgstr "Which use case does each goal of the former user journeys belong to?"
+
+#: de/Projektorganisation/Offene_Punkte/Gehoert_die_geschaetzte_Rueckkehr_in_Version_v2_2023.md
 msgid "Gehört die geschätzte Rückkehr in Version v2?"
 msgstr "Does the estimated return belong in version v2?"
 
-#: elements/1000-1999/1239.md
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Genug_Kraftstoff_oder_Ladung_fuer_die_naechste_Tour_1239.md
 msgid "Genug Kraftstoff oder Ladung für die nächste Tour"
 msgstr "Enough fuel or charge for the next route"
 
-#: elements/1000-1999/1812.md
+#: de/Anhang/AI_Rules/Geschlechtergerechte_Sprache_mit_Paarform_1812.md
 msgid "Geschlechtergerechte Sprache mit Paarform"
 msgstr "Gender-fair language with pair forms"
 
-#: elements/1000-1999/1800.md
+#: de/Corporate_Identity/Grundelemente/Geschlechtergerechte_Texte_in_der_App_1800.md
 msgid "Geschlechtergerechte Texte in der App"
 msgstr "Gender-fair texts in the app"
 
-#: elements/1000-1999/1123.md elements/1000-1999/1887.md
+#: de/Geschaeftsprozesse/Organisation_und_Rollen/Geschaeftsfuehrung_1887.md
+#: de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Geschaeftsfuehrung_1123.md
 msgid "Geschäftsführung"
 msgstr "Management"
 
-#: elements/1000-1999/1907.md
+#: de/User_Journeys/Actors/Geschaeftsfuehrung_Rolle_im_Einsatz_1907.md
 #, fuzzy
 msgid "Geschäftsführung (Rolle im Einsatz)"
 msgstr "Management"
 
-#: elements/1000-1999/1478.md
+#: de/Kommunikationsstrategie/Bedarfe/Geschaeftskunden_dauerhaft_binden_2034.md
+msgid "Geschäftskunden dauerhaft binden"
+msgstr "Keep business customers for the long term"
+
+#: de/Kommunikationsstrategie/Direkte_Bedarfstraeger/Geschaeftskunden_mit_regelmaessigen_Sendungen_2029.md
+msgid "Geschäftskunden mit regelmäßigen Sendungen"
+msgstr "Business customers with regular shipments"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Gesperrtes_Konto_abweisen_1478.md
 msgid "Gesperrtes Konto abweisen"
 msgstr "Reject a locked account"
 
-#: elements/1000-1999/1527.md
+#: de/Qualitaetssicherung/Testfaelle/Gesperrtes_Konto_wird_abgewiesen_1527.md
 msgid "Gesperrtes Konto wird abgewiesen"
 msgstr "A blocked account is rejected"
 
-#: elements/1000-1999/1025.md
+#: de/Projektorganisation/Termine/Gespraech_mit_dem_Betriebsrat_zum_Ranking_1025.md
 msgid "Gespräch mit dem Betriebsrat zum Ranking"
 msgstr "Talk with the works council about the ranking"
 
-#: elements/2000-2999/2019.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Give_the_project_lead_of_the_demo_her_AI_and_GitHub_accounts_2019.md
 msgid "Give the project lead of the demo her AI and GitHub accounts (D311)"
 msgstr ""
 
-#: elements/1000-1999/1033.md
+#: de/Ueberblick/Meilensteine/Go_live_des_Kundenportals_2044.md
+msgid "Go-live des Kundenportals"
+msgstr "Go-live of the customer portal"
+
+#: de/Projektorganisation/Termine/Go_live_v1_Fruehbesprechung_im_Depot_1033.md
 msgid "Go-live v1 (Frühbesprechung im Depot)"
 msgstr "Go-live v1 (morning meeting in the depot)"
 
-#: elements/1000-1999/1014.md
+#: de/Ueberblick/Meilensteine/Go_live_von_Version_v1_1014.md
 msgid "Go-live von Version v1"
 msgstr "Go-live of version v1"
 
-#: elements/1000-1999/1017.md
+#: de/Ueberblick/Meilensteine/Go_live_von_Version_v2_1017.md
 msgid "Go-live von Version v2"
 msgstr "Go-live of version v2"
 
-#: elements/1000-1999/1107.md
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Grosse_Kunden_wollen_ohne_Telefon_bestellen_2040.md
+msgid "Große Kunden wollen ohne Telefon bestellen"
+msgstr "Large customers want to order without a phone"
+
+#: de/Ueberblick/Personen/Goekhan_Yilmaz_1107.md
 msgid "Gökhan Yılmaz"
 msgstr "Gökhan Yılmaz"
 
-#: elements/1000-1999/1403.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Haken_des_Schluessels_zeigen_1403.md
 msgid "Haken des Schlüssels zeigen"
 msgstr "Show the key's hook"
 
-#: elements/1000-1999/1924.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Haken_in_der_Uebersicht_zeigen_1924.md
 #, fuzzy
 msgid "Haken in der Übersicht zeigen"
 msgstr "Show the key's hook"
 
-#: elements/1000-1999/1752.md
+#: de/Anhang/Begriffe/Halter_1752.md
 msgid "Halter"
 msgstr "Keeper"
 
-#: elements/1000-1999/1797.md
+#: de/Corporate_Identity/Grundelemente/Hausschrift_Bleifuss_Grotesk_1797.md
 msgid "Hausschrift Bleifuß Grotesk"
 msgstr "House font Bleifuß Grotesk"
 
-#: elements/1000-1999/1801.md
+#: de/Corporate_Identity/Grundelemente/Heckaufkleber_der_Fahrzeuge_1801.md
 msgid "Heckaufkleber der Fahrzeuge"
 msgstr "Rear stickers of the vehicles"
 
-#: elements/1000-1999/1105.md
+#: de/Ueberblick/Personen/Heiko_Bleifuss_1105.md
 msgid "Heiko Bleifuß"
 msgstr "Heiko Bleifuß"
 
-#: elements/2000-2999/2021.md
+#: de/Anhang/Explorations/Hinweis_auf_eine_gefaehrdete_Reservierung_2021.md
 msgid "Hinweis auf eine gefährdete Reservierung"
 msgstr "Notice about a reservation at risk"
 
-#: elements/1000-1999/1663.md
+#: de/Architektur/Randbedingungen/Datenschutz/Hinweise_und_Protokolle_ohne_Klarnamen_1663.md
 msgid "Hinweise und Protokolle ohne Klarnamen"
 msgstr "Notices and logs without real names"
 
-#: elements/1000-1999/1240.md
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Hoechstens_eine_Privatfahrt_pro_Woche_1240.md
 msgid "Höchstens eine Privatfahrt pro Woche"
 msgstr "At most one private trip per week"
 
-#: elements/1000-1999/1641.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Hoechstens_eine_Stunde_Datenverlust_1641.md
 msgid "Höchstens eine Stunde Datenverlust"
 msgstr "At most one hour of data loss"
 
-#: elements/1000-1999/1892.md
+#: de/Geschaeftsprozesse/Organisation_und_Rollen/IT_1892.md
 msgid "IT"
 msgstr ""
 
-#: elements/1000-1999/1909.md
+#: de/User_Journeys/Actors/IT_Rolle_im_Einsatz_1909.md
 msgid "IT (Rolle im Einsatz)"
 msgstr ""
 
-#: elements/1000-1999/1126.md
+#: de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/IT_des_Kurierdienstes_1126.md
 msgid "IT des Kurierdienstes"
 msgstr "IT of the courier service"
 
-#: elements/1000-1999/1313.md
+#: de/Ueberblick/Personen/Ines_Hartwig_2027.md
+msgid "Ines Hartwig"
+msgstr "Ines Hartwig"
+
+#: de/Projektorganisation/Offene_Punkte/Ist_der_Hinweis_auf_ein_unlesbares_Foto_in_10_Sekunden_1313.md
 msgid "Ist der Hinweis auf ein unlesbares Foto in 10 Sekunden machbar?"
 msgstr "Is the notice about an unreadable photo possible within 10 seconds?"
 
-#: elements/1000-1999/1001.md
+#: de/Lasten_und_Pflichtenheft/Beschreibung_der_Ausgangssituation_Ist_Zustand/Jede_Fahrt_hat_einen_Namen_1001.md
 msgid "Jede Fahrt hat einen Namen"
 msgstr "Every trip has a name"
 
-#: elements/1000-1999/1916.md
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Jede_fuenfte_Sammelrechnung_loest_eine_Rueckfrage_aus_2039.md
+msgid "Jede fünfte Sammelrechnung löst eine Rückfrage aus"
+msgstr "Every fifth collective invoice leads to a question"
+
+#: de/Kommunikationsstrategie/Kernbotschaften/Jeder_Beleg_kommt_mit_Namen_und_Aktenzeichen_1916.md
 msgid "Jeder Beleg kommt mit Namen und Aktenzeichen"
 msgstr ""
 
-#: elements/1000-1999/1172.md
+#: de/Kommunikationsstrategie/Kernbotschaften/Jeder_Brief_findet_seinen_Fahrer_1172.md
 msgid "Jeder Brief findet seinen Fahrer"
 msgstr "Every letter finds its driver"
 
-#: elements/1000-1999/1664.md
+#: de/Architektur/Randbedingungen/Pipeline/Jeder_Merge_nach_main_laeuft_durch_die_Pipeline_des_Kunden_1664.md
 msgid "Jeder Merge nach main läuft durch die Pipeline des Kunden"
 msgstr "Every merge to main runs through the customer's pipeline"
 
-#: elements/1000-1999/1620.md
+#: de/Lasten_und_Pflichtenheft/Beschreibung_der_Ausgangssituation_Ist_Zustand/Jeder_Schluessel_hat_seinen_festen_Haken_am_Schluesselbrett_1620.md
 msgid "Jeder Schlüssel hat seinen festen Haken am Schlüsselbrett"
 msgstr "Every key has its fixed hook on the key board"
 
-#: elements/1000-1999/1225.md
+#: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Jedes_Bussgeld_ist_vollstaendig_belegt_1225.md
 msgid "Jedes Bußgeld ist vollständig belegt"
 msgstr "Every fine has a full set of receipts"
 
-#: elements/1000-1999/1670.md
+#: de/Architektur/Randbedingungen/Anmeldung/Jedes_Token_wird_vollstaendig_geprueft_1670.md
 msgid "Jedes Token wird vollständig geprüft"
 msgstr "Every token is fully checked"
 
-#: elements/1000-1999/1102.md
+#: de/Ueberblick/Personen/Jonas_Ebert_1102.md
 msgid "Jonas Ebert"
 msgstr "Jonas Ebert"
 
-#: elements/1000-1999/1471.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kandidaten_fuer_den_Schutzengel_1471.md
 msgid "Kandidaten für den Schutzengel"
 msgstr "Candidates for the guardian angel"
 
-#: elements/1000-1999/1332.md elements/1000-1999/1571.md
+#: de/Projektorganisation/Slices/Kein_Fahrzeug_frei_1571.md
+#: de/User_Journeys/Use_Cases/Kein_Fahrzeug_frei_1332.md
 msgid "Kein Fahrzeug frei"
 msgstr "No vehicle free"
 
-#: elements/1000-1999/1503.md
+#: de/Qualitaetssicherung/Testfaelle/Kein_Fahrzeug_frei_Nachricht_bei_Rueckgabe_1503.md
 msgid "Kein Fahrzeug frei, Nachricht bei Rückgabe"
 msgstr "No vehicle free, message on return"
 
-#: elements/1000-1999/1356.md elements/1000-1999/1517.md
+#: de/Qualitaetssicherung/Testfaelle/Keine_Buchung_zur_Tatzeit_1517.md
+#: de/User_Journeys/Use_Cases/Keine_Buchung_zur_Tatzeit_1356.md
 msgid "Keine Buchung zur Tatzeit"
 msgstr "No booking at the time of the offence"
 
-#: elements/1000-1999/1759.md
+#: de/Anhang/Begriffe/Kennzeichen_1759.md
 msgid "Kennzeichen"
 msgstr "Licence plate"
 
-#: elements/1000-1999/1061.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Kennzeichen_statt_interner_Fahrzeugnamen_in_der_Uebersicht_1061.md
 msgid "Kennzeichen statt interner Fahrzeugnamen in der Übersicht"
 msgstr "Licence plates instead of internal vehicle names in the overview"
 
-#: elements/1000-1999/1010.md elements/1000-1999/1021.md
+#: de/Projektorganisation/Termine/Kick_off_in_Nuernberg_1021.md
+#: de/Ueberblick/Meilensteine/Kick_off_in_Nuernberg_1010.md
 msgid "Kick-off in Nürnberg"
 msgstr "Kick-off in Nuremberg"
 
-#: elements/1000-1999/1428.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kilometerstand_bei_der_Rueckgabe_1428.md
 msgid "Kilometerstand bei der Rückgabe"
 msgstr "Mileage at return"
 
-#: elements/1000-1999/1030.md
+#: de/Projektorganisation/Termine/Kommunikationsstrategie_fuer_die_Einfuehrung_1030.md
 msgid "Kommunikationsstrategie für die Einführung"
 msgstr "Communication strategy for the introduction"
 
-#: elements/1000-1999/1700.md
+#: de/Projektorganisation/Risiken/Konflikte_nach_Rueckgaben_ohne_Netz_loest_nur_eine_einfache_1700.md
 msgid "Konflikte nach Rückgaben ohne Netz löst nur eine einfache Regel"
 msgstr "Only a simple rule solves conflicts after returns without a network"
 
-#: elements/1000-1999/1031.md
+#: de/Projektorganisation/Termine/Konzeptabnahme_1031.md
 msgid "Konzeptabnahme"
 msgstr "Concept acceptance"
 
-#: elements/1000-1999/1011.md
+#: de/Ueberblick/Meilensteine/Konzeptfreigabe_1011.md
 msgid "Konzeptfreigabe"
 msgstr "Concept approval"
 
-#: elements/1000-1999/1680.md
+#: de/Architektur/Architecture_Decisions/Kotlin_Multiplatform_statt_zwei_nativer_Apps_1680.md
 msgid "Kotlin Multiplatform statt zwei nativer Apps"
 msgstr "Kotlin Multiplatform instead of two native apps"
 
-#: elements/1000-1999/1939.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Kriterien_der_Abnahme_1939.md
 #, fuzzy
 msgid "Kriterien der Abnahme"
 msgstr "Driver"
 
-#: elements/1000-1999/1643.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Kritische_Stoerung_in_30_Minuten_angenommen_1643.md
 msgid "Kritische Störung in 30 Minuten angenommen"
 msgstr "Critical incident accepted within 30 minutes"
 
-#: elements/1000-1999/1120.md
+#: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Kunden_verstehen_ihre_Sammelrechnung_ohne_Rueckfrage_2041.md
+msgid "Kunden verstehen ihre Sammelrechnung ohne Rückfrage"
+msgstr "Customers understand their collective invoice without a question"
+
+#: de/Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md
 msgid "Kurierfahrerinnen und Kurierfahrer"
 msgstr "Courier drivers"
 
-#: elements/1000-1999/1938.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Kurzanleitung_und_Betriebshandbuch_1938.md
 msgid "Kurzanleitung und Betriebshandbuch"
 msgstr ""
 
-#: elements/1000-1999/1530.md
+#: de/Qualitaetssicherung/Testfaelle/Lasttest_30_Buchungen_im_Morgenpeak_1530.md
 msgid "Lasttest: 30 Buchungen im Morgenpeak"
 msgstr "Load test: 30 bookings in the morning peak"
 
-#: elements/1000-1999/1108.md
+#: de/Ueberblick/Personen/Lena_Hofmann_1108.md
 msgid "Lena Hofmann"
 msgstr "Lena Hofmann"
 
-#: elements/1000-1999/1944.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Lieferung_des_Konzepts_1944.md
 msgid "Lieferung des Konzepts"
 msgstr ""
 
-#: elements/1000-1999/1795.md
+#: de/Corporate_Identity/Grundelemente/Linien_Icons_mit_runden_Enden_1795.md
 msgid "Linien-Icons mit runden Enden"
 msgstr "Line icons with round ends"
 
-#: elements/2000-2999/2014.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Link_the_to_be_processes_to_the_as_is_processes_they_replace_2014.md
 msgid "Link the to-be processes to the as-is processes they replace"
 msgstr ""
 
-#: elements/1000-1999/1603.md
+#: de/Architektur/External_Systems/Lohnbuchhaltung_1603.md
 msgid "Lohnbuchhaltung"
 msgstr "Payroll"
 
-#: elements/1000-1999/1614.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Laeuft_unter_Android_ab_Version_12_1614.md
 msgid "Läuft unter Android ab Version 12"
 msgstr "Runs on Android from version 12"
 
-#: elements/1000-1999/1613.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Laeuft_unter_iOS_ab_Version_17_1613.md
 msgid "Läuft unter iOS ab Version 17"
 msgstr "Runs on iOS from version 17"
 
-#: elements/1000-1999/1376.md elements/1000-1999/1473.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Mehrere_Schutzengel_im_selben_Monat_1473.md
+#: de/User_Journeys/Use_Cases/Mehrere_Schutzengel_im_selben_Monat_1376.md
 msgid "Mehrere Schutzengel im selben Monat"
 msgstr "Several guardian angels in the same month"
 
-#: elements/1000-1999/1183.md
+#: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Merkblatt_Wer_sieht_was_1183.md
 msgid "Merkblatt „Wer sieht was?“"
 msgstr "Leaflet \"Who sees what?\""
 
-#: elements/2000-2999/2008.md
+#: de/Projektorganisation/Redaktionelle_Aenderungen/Migrate_to_one_type_goal_and_one_type_rule_ProReq_D308_2008.md
 msgid "Migrate to one type goal and one type rule (ProReq D308)"
 msgstr ""
 
-#: elements/2000-2999/2011.md
+#: de/Projektorganisation/Redaktionelle_Aenderungen/Migrate_to_one_type_person_group_and_one_type_need_ProReq_2011.md
 msgid "Migrate to one type person group and one type need (ProReq D308)"
 msgstr ""
 
-#: elements/2000-2999/2009.md
+#: de/Projektorganisation/Redaktionelle_Aenderungen/Migrate_to_one_type_requirement_and_one_type_flow_ProReq_2009.md
 msgid "Migrate to one type requirement and one type flow (ProReq D308)"
 msgstr ""
 
-#: elements/2000-2999/2010.md
+#: de/Projektorganisation/Redaktionelle_Aenderungen/Migrate_to_one_type_use_case_with_ordered_children_ProReq_2010.md
 msgid "Migrate to one type use case with ordered children (ProReq D308, D310)"
 msgstr ""
 
-#: elements/1000-1999/1103.md
+#: de/Ueberblick/Personen/Mira_Haas_1103.md
 msgid "Mira Haas"
 msgstr "Mira Haas"
 
-#: elements/1000-1999/1329.md elements/1000-1999/1380.md
-#: elements/1000-1999/1580.md
+#: de/Projektorganisation/Slices/Mit_dem_Firmenkonto_anmelden_1580.md
+#: de/User_Journeys/Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md
+#: de/User_Journeys/Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1380.md
 msgid "Mit dem Firmenkonto anmelden"
 msgstr "Sign in with the company account"
 
-#: elements/1000-1999/1810.md
+#: de/Anhang/AI_Rules/Modalverben_im_Deutschen_1810.md
 msgid "Modalverben im Deutschen"
 msgstr "Modal verbs in German"
 
-#: elements/1000-1999/1581.md elements/1000-1999/1769.md
+#: de/Anhang/Begriffe/Monatsauswertung_1769.md
+#: de/Projektorganisation/Slices/Monatsauswertung_1581.md
 msgid "Monatsauswertung"
 msgstr "Monthly evaluation"
 
-#: elements/1000-1999/1522.md
+#: de/Qualitaetssicherung/Testfaelle/Monatsauswertung_mit_Namen_nur_fuer_die_Fuhrparkleitung_1522.md
 msgid "Monatsauswertung mit Namen nur für die Fuhrparkleitung"
 msgstr "Monthly evaluation with names only for fleet management"
 
-#: elements/1000-1999/1933.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Monatsliste_an_die_Lohnbuchhaltung_uebergeben_1933.md
 #, fuzzy
 msgid "Monatsliste an die Lohnbuchhaltung übergeben"
 msgstr "Pass the case to accounting"
 
-#: elements/1000-1999/1668.md
+#: de/Architektur/Randbedingungen/Test/Nachbarsysteme_in_der_Testumgebung_als_Mock_1668.md
 msgid "Nachbarsysteme in der Testumgebung als Mock"
 msgstr "Neighbouring systems in the test environment as mocks"
 
-#: elements/1000-1999/1411.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nachricht_wenn_ein_Fahrzeug_frei_wird_1411.md
 msgid "Nachricht, wenn ein Fahrzeug frei wird"
 msgstr "Message when a vehicle becomes free"
 
-#: elements/2000-2999/2025.md
+#: de/Ueberblick/Meilensteine/Nachtest_und_endgueltige_Abnahme_von_Version_v1_2025.md
 msgid "Nachtest und endgültige Abnahme von Version v1"
 msgstr "Second test and final acceptance of version v1"
 
-#: elements/1000-1999/1466.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nachtraeglich_geaenderten_Monat_kennzeichnen_1466.md
 msgid "Nachträglich geänderten Monat kennzeichnen"
 msgstr "Mark a month that was changed afterwards"
 
-#: elements/1000-1999/1799.md
+#: de/Corporate_Identity/Grundelemente/Name_der_Fuhrpark_App_1799.md
 msgid "Name der Fuhrpark-App"
 msgstr "Name of the Fleet App"
 
-#: elements/1000-1999/1880.md
+#: de/Projektorganisation/Offene_Punkte/Name_der_Fuhrpark_App_in_den_App_Stores_1880.md
 msgid "Name der Fuhrpark-App in den App-Stores"
 msgstr "Name of the Fleet App in the app stores"
 
-#: elements/1000-1999/1422.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Namen_nur_fuer_Disposition_und_Fuhrparkleitung_1422.md
 msgid "Namen nur für Disposition und Fuhrparkleitung"
 msgstr "Names only for dispatch and fleet management"
 
-#: elements/1000-1999/1927.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Neue_Aufnahme_sofort_anbieten_1927.md
 #, fuzzy
 msgid "Neue Aufnahme sofort anbieten"
 msgstr "See free vehicles at once"
 
-#: elements/1000-1999/1953.md
+#: de/Architektur/Randbedingungen/Abhaengigkeiten/Neue_Bibliotheken_nur_mit_passender_Lizenz_1953.md
 msgid "Neue Bibliotheken nur mit passender Lizenz"
 msgstr ""
 
-#: elements/1000-1999/1671.md
+#: de/Architektur/Randbedingungen/Barrierefreiheit/Neue_Bildschirme_mit_Screenreader_pruefen_1671.md
 msgid "Neue Bildschirme mit Screenreader prüfen"
 msgstr "Check new screens with a screen reader"
 
-#: elements/1000-1999/1642.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Neue_Hauptversion_von_iOS_oder_Android_in_30_Tagen_1642.md
 msgid "Neue Hauptversion von iOS oder Android in 30 Tagen"
 msgstr "New major version of iOS or Android within 30 days"
 
-#: elements/1000-1999/1932.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nicht_zugestellten_Push_Hinweis_wiederholen_1932.md
 msgid "Nicht zugestellten Push-Hinweis wiederholen"
 msgstr ""
 
-#: elements/1000-1999/1223.md
+#: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Niemand_sucht_mehr_nach_Schluessel_oder_Fahrzeug_1223.md
 msgid "Niemand sucht mehr nach Schlüssel oder Fahrzeug"
 msgstr "Nobody looks for a key or a vehicle any more"
 
-#: elements/1000-1999/1056.md
+#: de/Projektorganisation/Offene_Punkte/Nur_Android_oder_auch_iOS_in_Version_v1_1056.md
 msgid "Nur Android oder auch iOS in Version v1?"
 msgstr "Only Android or also iOS in version v1?"
 
-#: elements/1000-1999/1665.md
+#: de/Architektur/Randbedingungen/Pipeline/Nur_die_Pipeline_signiert_1665.md
 msgid "Nur die Pipeline signiert"
 msgstr "Only the pipeline signs"
 
-#: elements/1000-1999/1883.md
+#: de/Anhang/AI_Rules/Nur_die_Standardstruktur_von_ProReq_1883.md
 msgid "Nur die Standardstruktur von ProReq"
 msgstr "Only the standard structure of ProReq"
 
-#: elements/1000-1999/1467.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nur_die_eigenen_Verstoesse_sehen_1467.md
 msgid "Nur die eigenen Verstöße sehen"
 msgstr "See only your own violations"
 
-#: elements/1000-1999/1231.md
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Nur_mit_kontrolliertem_Fuehrerschein_buchen_1231.md
 msgid "Nur mit kontrolliertem Führerschein buchen"
 msgstr "Book only with a checked driving licence"
 
-#: elements/1000-1999/1410.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Naechstes_freies_Fahrzeug_nennen_1410.md
 msgid "Nächstes freies Fahrzeug nennen"
 msgstr "Name the next free vehicle"
 
-#: elements/1000-1999/1925.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Offenen_Fall_am_Vortag_des_Fristendes_eskalieren_1925.md
 msgid "Offenen Fall am Vortag des Fristendes eskalieren"
 msgstr ""
 
-#: elements/1000-1999/1672.md
+#: de/Architektur/Randbedingungen/Offline/Offline_Aktionen_in_Reihenfolge_nachreichen_1672.md
 msgid "Offline-Aktionen in Reihenfolge nachreichen"
 msgstr "Send offline actions later in order"
 
-#: elements/1000-1999/1054.md
+#: de/Projektorganisation/Risiken/Ohne_Betriebsvereinbarung_darf_die_Auswertung_nicht_starten_1054.md
 msgid "Ohne Betriebsvereinbarung darf die Auswertung nicht starten"
 msgstr "Without a works agreement, the evaluation shall not start"
 
-#: elements/1000-1999/1705.md
+#: de/Projektorganisation/Risiken/Ohne_Verzeichnisdienst_meldet_sich_am_Morgen_niemand_an_1705.md
 msgid "Ohne Verzeichnisdienst meldet sich am Morgen niemand an"
 msgstr "Without the directory service, nobody can log in in the morning"
 
-#: elements/1000-1999/1768.md
+#: de/Anhang/Begriffe/Opt_in_1768.md
 msgid "Opt-in"
 msgstr "Opt-in"
 
-#: elements/1000-1999/1704.md
+#: de/Projektorganisation/Offene_Punkte/Passt_die_Loeschfrist_fuer_Fotos_zur_Aufbewahrung_von_1704.md
 msgid "Passt die Löschfrist für Fotos zur Aufbewahrung von Belegen?"
 msgstr "Does the deletion period for photos fit the retention of receipts?"
 
-#: elements/1000-1999/1811.md
+#: de/Anhang/AI_Rules/Personen_in_Anforderungen_nur_mit_ihrer_Rolle_1811.md
 msgid "Personen in Anforderungen nur mit ihrer Rolle"
 msgstr "People in requirements only by their role"
 
-#: elements/1000-1999/1106.md
+#: de/Ueberblick/Personen/Petra_Wendel_1106.md
 msgid "Petra Wendel"
 msgstr "Petra Wendel"
 
-#: elements/1000-1999/1997.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Petra_back_plates_in_the_overview_CO_1050_CO_1061_1997.md
 msgid "Petra back, plates in the overview (CO#1050, CO#1061)"
 msgstr ""
 
-#: elements/1000-1999/1181.md
+#: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Plakat_Das_Schluesselbrett_zieht_in_die_App_1181.md
 msgid "Plakat „Das Schlüsselbrett zieht in die App“"
 msgstr "Poster “The key board moves into the app”"
 
-#: elements/1000-1999/1458.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Privatfahrt_beim_Fall_zeigen_1458.md
 msgid "Privatfahrt beim Fall zeigen"
 msgstr "Show a private trip in the case"
 
-#: elements/1000-1999/1404.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Privatfahrt_kennzeichnen_1404.md
 msgid "Privatfahrt kennzeichnen"
 msgstr "Mark a private trip"
 
-#: elements/1000-1999/1936.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Probebetrieb_vor_dem_Go_live_1936.md
 msgid "Probebetrieb vor dem Go-live"
 msgstr ""
 
-#: elements/1000-1999/1896.md
+#: de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Projektteam_1896.md
 msgid "Projektteam"
 msgstr ""
 
-#: elements/1000-1999/1899.md
+#: de/User_Journeys/Actors/Projektteam_Rolle_im_Einsatz_1899.md
 msgid "Projektteam (Rolle im Einsatz)"
 msgstr ""
 
-#: elements/1000-1999/1683.md
+#: de/Architektur/Architecture_Decisions/Pseudonyme_Auswertung_der_Tempoverstoesse_1683.md
 msgid "Pseudonyme Auswertung der Tempoverstöße"
 msgstr "Pseudonymous evaluation of speeding violations"
 
-#: elements/1000-1999/1703.md
+#: de/Projektorganisation/Risiken/Pseudonyme_lassen_sich_in_kleinen_Gruppen_erraten_1703.md
 msgid "Pseudonyme lassen sich in kleinen Gruppen erraten"
 msgstr "Pseudonyms can be guessed in small groups"
 
-#: elements/1000-1999/1770.md
+#: de/Anhang/Begriffe/Pseudonymisierung_1770.md
 msgid "Pseudonymisierung"
 msgstr "Pseudonymisation"
 
-#: elements/1000-1999/1602.md
+#: de/Architektur/External_Systems/Push_Dienst_der_Mobilplattformen_1602.md
 msgid "Push-Dienst der Mobilplattformen"
 msgstr "Push service of the mobile platforms"
 
-#: elements/1000-1999/1765.md
+#: de/Anhang/Begriffe/Rangliste_1765.md
 msgid "Rangliste"
 msgstr "Ranking"
 
-#: elements/1000-1999/1463.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rangliste_nur_fuer_die_Fuhrparkleitung_1463.md
 msgid "Rangliste nur für die Fuhrparkleitung"
 msgstr "Ranking only for fleet management"
 
-#: elements/1000-1999/1060.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Rangliste_Bleifuss_des_Monats_oeffentlich_zeigen_1060.md
 msgid "Rangliste „Bleifuß des Monats“ öffentlich zeigen"
 msgstr "Show the ranking “Lead Foot of the Month” publicly"
 
-#: elements/1000-1999/1895.md
+#: de/Geschaeftsprozesse/Organisation_und_Rollen/Rautenfink_Digital_1895.md
 msgid "Rautenfink Digital"
 msgstr "Rautenfink Digital"
 
-#: elements/1000-1999/1707.md
+#: de/Projektorganisation/Risiken/Rechte_in_der_Pipeline_erlauben_signierte_Versionen_1707.md
 msgid "Rechte in der Pipeline erlauben signierte Versionen"
 msgstr "Rights in the pipeline allow signed versions"
 
-#: elements/1000-1999/1946.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Relationale_Datenbank_ab_Version_16_1946.md
 msgid "Relationale Datenbank ab Version 16"
 msgstr ""
 
-#: elements/1000-1999/1331.md
+#: de/User_Journeys/Use_Cases/Reserviertes_Fahrzeug_uebernehmen_1331.md
 msgid "Reserviertes Fahrzeug übernehmen"
 msgstr "Take over a reserved vehicle"
 
-#: elements/1000-1999/1252.md
+#: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Reservierung_1252.md
 msgid "Reservierung"
 msgstr "Reservation"
 
-#: elements/1000-1999/1415.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Reservierung_fuer_denselben_Tag_1415.md
 msgid "Reservierung für denselben Tag"
 msgstr "Reservation for the same day"
 
-#: elements/1000-1999/1502.md
+#: de/Qualitaetssicherung/Testfaelle/Reservierung_innerhalb_von_30_Minuten_uebernehmen_1502.md
 msgid "Reservierung innerhalb von 30 Minuten übernehmen"
 msgstr "Take over a reservation within 30 minutes"
 
-#: elements/1000-1999/1418.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Reservierung_melden_1418.md
 msgid "Reservierung melden"
 msgstr "Report a reservation"
 
-#: elements/1000-1999/1062.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Reservierung_ueber_Nacht_fuer_Fruehtouren_1062.md
 msgid "Reservierung über Nacht für Frühtouren"
 msgstr "Reservation overnight for early routes"
 
-#: elements/1000-1999/1409.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Reservierung_uebernehmen_1409.md
 msgid "Reservierung übernehmen"
 msgstr "Take over a reservation"
 
-#: elements/1000-1999/1290.md
+#: de/Projektorganisation/Offene_Punkte/Reservierungen_verfallen_oefter_als_erwartet_1290.md
 msgid "Reservierungen verfallen öfter als erwartet"
 msgstr "Reservations expire more often than expected"
 
-#: elements/1000-1999/1069.md
+#: de/Projektorganisation/Termine/Retrospektive_vor_dem_Beta_Test_1069.md
 msgid "Retrospektive vor dem Beta-Test"
 msgstr "Retrospective before the beta test"
 
-#: elements/1000-1999/1942.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Review_alle_zwei_Wochen_1942.md
 #, fuzzy
 msgid "Review alle zwei Wochen"
 msgstr "Sprints of two weeks"
 
-#: elements/1000-1999/1024.md
+#: de/Projektorganisation/Termine/Review_der_Marktrecherche_1024.md
 msgid "Review der Marktrecherche"
 msgstr "Review of the market research"
 
-#: elements/2000-2999/2013.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Risk_CO_1050_affects_the_person_group_Fuhrparkleitung_2013.md
 msgid "Risk CO#1050 affects the person group Fuhrparkleitung instead of RQ#1043"
 msgstr ""
 
-#: elements/2000-2999/2012.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Risk_CO_1050_also_affects_the_four_eyes_working_agreement_RQ_2012.md
 msgid "Risk CO#1050 also affects the four-eyes working agreement RQ#1043 (D314)"
 msgstr ""
 
-#: elements/1000-1999/1476.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rolle_aus_dem_Firmenkonto_uebernehmen_1476.md
 msgid "Rolle aus dem Firmenkonto übernehmen"
 msgstr "Take over the role from the company account"
 
-#: elements/1000-1999/1034.md elements/1000-1999/1185.md
+#: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Rueckblick_nach_sechs_Wochen_Betrieb_1185.md
+#: de/Projektorganisation/Termine/Rueckblick_nach_sechs_Wochen_Betrieb_1034.md
 msgid "Rückblick nach sechs Wochen Betrieb"
 msgstr "Retrospective after six weeks of operation"
 
-#: elements/1000-1999/1450.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rueckfrage_an_die_Disposition_1450.md
 msgid "Rückfrage an die Disposition"
 msgstr "Question to dispatch"
 
-#: elements/1000-1999/1634.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Rueckgabe_ohne_Netz_wird_nachgereicht_1634.md
 msgid "Rückgabe ohne Netz wird nachgereicht"
 msgstr "A return without a network is sent later"
 
-#: elements/1000-1999/1347.md
+#: de/User_Journeys/Use_Cases/Rueckgabe_vergessen_1347.md
 msgid "Rückgabe vergessen"
 msgstr "Return forgotten"
 
-#: elements/2000-2999/2022.md
+#: de/Anhang/Explorations/Rueckkehr_eines_Fahrzeugs_abschaetzen_2022.md
 msgid "Rückkehr eines Fahrzeugs abschätzen"
 msgstr "Estimate the return of a vehicle"
 
-#: elements/2000-2999/2006.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Safety_rule_the_demo_shows_only_the_default_of_ProReq_CX_2006.md
 msgid "Safety rule: the demo shows only the default of ProReq (CX#1883)"
 msgstr ""
 
-#: elements/1000-1999/1113.md
+#: de/Ueberblick/Personen/Sandra_Okafor_1113.md
 msgid "Sandra Okafor"
 msgstr "Sandra Okafor"
 
-#: elements/1000-1999/1346.md
+#: de/User_Journeys/Use_Cases/Schaden_bei_der_Rueckgabe_melden_1346.md
 msgid "Schaden bei der Rückgabe melden"
 msgstr "Report damage on return"
 
-#: elements/1000-1999/1430.md elements/1000-1999/1510.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Schaden_mit_Fotos_melden_1430.md
+#: de/Qualitaetssicherung/Testfaelle/Schaden_mit_Fotos_melden_1510.md
 msgid "Schaden mit Fotos melden"
 msgstr "Report damage with photos"
 
-#: elements/1000-1999/1431.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Schadensmeldung_an_die_Fuhrparkleitung_1431.md
 msgid "Schadensmeldung an die Fuhrparkleitung"
 msgstr "Damage report to fleet management"
 
-#: elements/1000-1999/1333.md
+#: de/User_Journeys/Use_Cases/Schluessel_haengt_nicht_am_Haken_1333.md
 msgid "Schlüssel hängt nicht am Haken"
 msgstr "Key is not on the hook"
 
-#: elements/1000-1999/1685.md
+#: de/Architektur/Architecture_Decisions/Schluessel_und_Rueckgabe_ohne_Netz_mit_lokaler_Warteschlange_1685.md
 msgid "Schlüssel und Rückgabe ohne Netz mit lokaler Warteschlange"
 msgstr "Key and return without a network with a local queue"
 
-#: elements/1000-1999/1764.md
+#: de/Anhang/Begriffe/Schluesselbox_1764.md
 msgid "Schlüsselbox"
 msgstr "Key box"
 
-#: elements/1000-1999/1763.md
+#: de/Anhang/Begriffe/Schluesselbrett_1763.md
 msgid "Schlüsselbrett"
 msgstr "Key board"
 
-#: elements/1000-1999/1952.md
+#: de/Architektur/Randbedingungen/Schnittstellen/Schnittstellen_tragen_eine_Versionsnummer_1952.md
 msgid "Schnittstellen tragen eine Versionsnummer"
 msgstr ""
 
-#: elements/1000-1999/1798.md
+#: de/Corporate_Identity/Grundelemente/Schreibweise_des_Namens_1798.md
 msgid "Schreibweise des Namens"
 msgstr "Spelling of the name"
 
-#: elements/1000-1999/1937.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Schulung_aller_Nutzergruppen_1937.md
 #, fuzzy
 msgid "Schulung aller Nutzergruppen"
 msgstr "Show the Guardian Angel to everyone"
 
-#: elements/1000-1999/1472.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Schutzengel_allen_zeigen_1472.md
 msgid "Schutzengel allen zeigen"
 msgstr "Show the Guardian Angel to everyone"
 
-#: elements/1000-1999/1184.md elements/1000-1999/1767.md
+#: de/Anhang/Begriffe/Schutzengel_des_Monats_1767.md
+#: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Schutzengel_des_Monats_1184.md
 msgid "Schutzengel des Monats"
 msgstr "Guardian Angel of the Month"
 
-#: elements/1000-1999/1319.md elements/1000-1999/1375.md
+#: de/User_Journeys/Use_Cases/Schutzengel_des_Monats_ehren_1319.md
+#: de/User_Journeys/Use_Cases/Schutzengel_des_Monats_ehren_1375.md
 msgid "Schutzengel des Monats ehren"
 msgstr "Honour the Guardian Angel of the Month"
 
-#: elements/1000-1999/1584.md
+#: de/Projektorganisation/Slices/Schutzengel_ehren_1584.md
 msgid "Schutzengel ehren"
 msgstr "Honour the Guardian Angel"
 
-#: elements/1000-1999/1525.md
+#: de/Qualitaetssicherung/Testfaelle/Schutzengel_waehlen_und_zeigen_1525.md
 msgid "Schutzengel wählen und zeigen"
 msgstr "Choose and show the guardian angel"
 
-#: elements/1000-1999/1792.md
+#: de/Corporate_Identity/Grundelemente/Schutzzone_und_Mindestgroesse_des_Logos_1792.md
 msgid "Schutzzone und Mindestgröße des Logos"
 msgstr "Clear space and minimum size of the logo"
 
@@ -1591,623 +1679,641 @@ msgstr "Clear space and minimum size of the logo"
 msgid "Schätzt eine KI die Ankunft im Depot genau genug?"
 msgstr "Does an AI estimate the arrival in the depot precisely enough?"
 
-#: elements/1000-1999/1637.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Sitzung_endet_nach_14_Stunden_1637.md
 msgid "Sitzung endet nach 14 Stunden"
 msgstr "Session ends after 14 hours"
 
-#: elements/1000-1999/1130.md
+#: de/Kommunikationsstrategie/Bedarfe/Sofort_ein_freies_Fahrzeug_finden_1130.md
 msgid "Sofort ein freies Fahrzeug finden"
 msgstr "Find a free vehicle at once"
 
-#: elements/1000-1999/1291.md
+#: de/Projektorganisation/Offene_Punkte/Soll_Prozess_fuer_die_Fuehrerscheinkontrolle_fehlt_1291.md
 msgid "Soll-Prozess für die Führerscheinkontrolle fehlt"
 msgstr "Target process for the driving licence check is missing"
 
-#: elements/1000-1999/1048.md
+#: de/Projektorganisation/Teamvereinbarungen/Sprint_Planning_am_Montag_1048.md
 msgid "Sprint Planning am Montag"
 msgstr "Sprint Planning on Monday"
 
-#: elements/1000-1999/1046.md
+#: de/Projektorganisation/Teamvereinbarungen/Sprint_Retrospective_1046.md
 msgid "Sprint Retrospective"
 msgstr "Sprint Retrospective"
 
-#: elements/1000-1999/1065.md
+#: de/Projektorganisation/Termine/Sprint_Review_1_Buchen_und_Zurueckgeben_1065.md
 msgid "Sprint Review 1: Buchen und Zurückgeben"
 msgstr "Sprint Review 1: Booking and returning"
 
-#: elements/1000-1999/1066.md
+#: de/Projektorganisation/Termine/Sprint_Review_2_Reservieren_und_Uebersicht_1066.md
 msgid "Sprint Review 2: Reservieren und Übersicht"
 msgstr "Sprint Review 2: reserving and overview"
 
-#: elements/1000-1999/1068.md
+#: de/Projektorganisation/Termine/Sprint_Review_4_Strafzettel_und_Fahrer_zur_Tatzeit_1068.md
 msgid "Sprint Review 4: Strafzettel und Fahrer zur Tatzeit"
 msgstr "Sprint Review 4: Tickets and the driver at the time of the offence"
 
-#: elements/1000-1999/1070.md
+#: de/Projektorganisation/Termine/Sprint_Review_6_Fahrerbenennung_und_Beta_Freigabe_1070.md
 msgid "Sprint Review 6: Fahrerbenennung und Beta-Freigabe"
 msgstr "Sprint Review 6: naming the driver and beta release"
 
-#: elements/1000-1999/1073.md
+#: de/Projektorganisation/Termine/Sprint_Review_9_Erste_Schritte_zu_v2_1073.md
 msgid "Sprint Review 9: Erste Schritte zu v2"
 msgstr "Sprint Review 9: first steps towards v2"
 
-#: elements/1000-1999/1044.md
+#: de/Projektorganisation/Teamvereinbarungen/Sprint_Review_mit_der_Fuhrparkleitung_1044.md
 msgid "Sprint Review mit der Fuhrparkleitung"
 msgstr "Sprint review with fleet management"
 
-#: elements/1000-1999/1042.md
+#: de/Projektorganisation/Teamvereinbarungen/Sprints_von_zwei_Wochen_1042.md
 msgid "Sprints von zwei Wochen"
 msgstr "Sprints of two weeks"
 
-#: elements/1000-1999/1756.md
+#: de/Anhang/Begriffe/Strafzettel_1756.md
 msgid "Strafzettel"
 msgstr "Ticket"
 
-#: elements/1000-1999/1435.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Strafzettel_als_Foto_hochladen_1435.md
 msgid "Strafzettel als Foto hochladen"
 msgstr "Upload a ticket as a photo"
 
-#: elements/1000-1999/1210.md
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Strafzettel_erreichen_den_Fahrer_zu_spaet_1210.md
 msgid "Strafzettel erreichen den Fahrer zu spät"
 msgstr "Tickets reach the driver too late"
 
-#: elements/1000-1999/1132.md
+#: de/Kommunikationsstrategie/Bedarfe/Strafzettel_fristgerecht_dem_richtigen_Fahrer_zuordnen_1132.md
 msgid "Strafzettel fristgerecht dem richtigen Fahrer zuordnen"
 msgstr "Assign tickets to the right driver in time"
 
-#: elements/1000-1999/1324.md
+#: de/User_Journeys/Use_Cases/Strafzettel_hochladen_1324.md
 msgid "Strafzettel hochladen"
 msgstr "Upload a ticket"
 
-#: elements/1000-1999/1591.md
+#: de/User_Journeys/Use_Cases/Strafzettel_hochladen_Realisierung_1591.md
 msgid "Strafzettel hochladen: Realisierung"
 msgstr "Upload tickets: realization"
 
-#: elements/1000-1999/1353.md
+#: de/User_Journeys/Use_Cases/Strafzettel_kommt_von_der_Fahrerin_1353.md
 msgid "Strafzettel kommt von der Fahrerin"
 msgstr "Ticket comes from the driver"
 
-#: elements/1000-1999/1029.md
+#: de/Projektorganisation/Termine/Strafzettel_per_Foto_aus_dem_Handschuhfach_1029.md
 msgid "Strafzettel per Foto aus dem Handschuhfach"
 msgstr "Tickets by photo from the glove box"
 
-#: elements/1000-1999/1515.md
+#: de/Qualitaetssicherung/Testfaelle/Strafzettel_von_der_Fahrerin_1515.md
 msgid "Strafzettel von der Fahrerin"
 msgstr "Ticket from the driver"
 
-#: elements/1000-1999/1443.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Strafzettel_von_der_Fahrerin_oder_vom_Fahrer_1443.md
 msgid "Strafzettel von der Fahrerin oder vom Fahrer"
 msgstr "Ticket from the driver"
 
-#: elements/1000-1999/1934.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Strafzettel_Foto_an_die_Texterkennung_uebergeben_1934.md
 msgid "Strafzettel-Foto an die Texterkennung übergeben"
 msgstr ""
 
-#: elements/1000-1999/1906.md
+#: de/User_Journeys/Use_Cases/Stoerung_der_Stufe_kritisch_beheben_1906.md
 msgid "Störung der Stufe „kritisch“ beheben"
 msgstr ""
 
-#: elements/1000-1999/1751.md
+#: de/Anhang/Begriffe/Tatzeit_1751.md
 msgid "Tatzeit"
 msgstr "Time of the offence"
 
-#: elements/1000-1999/1766.md
+#: de/Anhang/Begriffe/Teamwert_1766.md
 msgid "Teamwert"
 msgstr "Team value"
 
-#: elements/1000-1999/1469.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Teilnahme_am_Schutzengel_nur_nach_Zustimmung_1469.md
 msgid "Teilnahme am Schutzengel nur nach Zustimmung"
 msgstr "Taking part in the guardian angel only after consent"
 
-#: elements/1000-1999/1928.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Teilnahme_am_Schutzengel_widerrufen_1928.md
 #, fuzzy
 msgid "Teilnahme am Schutzengel widerrufen"
 msgstr "Taking part in the guardian angel only after consent"
 
-#: elements/1000-1999/1470.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Teilnahme_jederzeit_beenden_1470.md
 msgid "Teilnahme jederzeit beenden"
 msgstr "End participation at any time"
 
-#: elements/1000-1999/1327.md
+#: de/User_Journeys/Use_Cases/Tempoverstoesse_des_Monats_auswerten_1327.md
 msgid "Tempoverstöße des Monats auswerten"
 msgstr "Evaluate the speeding violations of the month"
 
-#: elements/1000-1999/1365.md elements/1000-1999/1462.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Tempoverstoesse_eines_Monats_auswerten_1462.md
+#: de/User_Journeys/Use_Cases/Tempoverstoesse_eines_Monats_auswerten_1365.md
 msgid "Tempoverstöße eines Monats auswerten"
 msgstr "Evaluate the speeding violations of a month"
 
-#: elements/1000-1999/1212.md
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Tempoverstoesse_sind_ein_Kostentreiber_1212.md
 msgid "Tempoverstöße sind ein Kostentreiber"
 msgstr "Speeding violations drive costs"
 
-#: elements/1000-1999/1903.md
+#: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Testluecken_in_der_Retrospektive_1903.md
 #, fuzzy
 msgid "Testlücken in der Retrospektive"
 msgstr "Sprint Retrospective"
 
-#: elements/1000-1999/1950.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Texterkennung_Schnittstelle_Version_3_1950.md
 msgid "Texterkennung Schnittstelle Version 3"
 msgstr ""
 
-#: elements/1000-1999/1681.md
+#: de/Architektur/Architecture_Decisions/Texterkennung_ueber_einen_EU_Dienst_statt_auf_dem_Geraet_1681.md
 msgid "Texterkennung über einen EU-Dienst statt auf dem Gerät"
 msgstr "Text recognition through an EU service instead of on the device"
 
-#: elements/1000-1999/1604.md
+#: de/Architektur/External_Systems/Texterkennungsdienst_1604.md
 msgid "Texterkennungsdienst"
 msgstr "Text recognition service"
 
-#: elements/1000-1999/1104.md
+#: de/Ueberblick/Personen/Timo_Brandl_1104.md
 msgid "Timo Brandl"
 msgstr "Timo Brandl"
 
-#: elements/1000-1999/1761.md
+#: de/Anhang/Begriffe/Tour_1761.md
 msgid "Tour"
 msgstr "Route"
 
-#: elements/1000-1999/1047.md
+#: de/Projektorganisation/Teamvereinbarungen/Umgang_mit_Fahrer_und_Bussgelddaten_des_Kurierdienstes_1047.md
 msgid "Umgang mit Fahrer- und Bußgelddaten des Kurierdienstes"
 msgstr "Handling the courier service's driver and fine data"
 
-#: elements/1000-1999/1577.md
+#: de/Projektorganisation/Slices/Unlesbare_Fotos_und_Folgebriefe_1577.md
 msgid "Unlesbare Fotos und Folgebriefe"
 msgstr "Unreadable photos and follow-up letters"
 
-#: elements/1000-1999/1513.md
+#: de/Qualitaetssicherung/Testfaelle/Unlesbares_Foto_fuehrt_zur_Eingabe_von_Hand_1513.md
 msgid "Unlesbares Foto führt zur Eingabe von Hand"
 msgstr "An unreadable photo leads to input by hand"
 
-#: elements/1000-1999/1440.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Unlesbares_Foto_melden_1440.md
 msgid "Unlesbares Foto melden"
 msgstr "Report an unreadable photo"
 
-#: elements/1000-1999/1921.md
+#: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Unterlagenpaket_zur_Abnahme_1921.md
 msgid "Unterlagenpaket zur Abnahme"
 msgstr ""
 
-#: elements/1000-1999/1023.md
+#: de/Projektorganisation/Termine/User_Journey_Workshop_mit_Fahrern_und_Disposition_1023.md
 msgid "User-Journey-Workshop mit Fahrern und Disposition"
 msgstr "User journey workshop with drivers and dispatch"
 
-#: elements/1000-1999/1110.md
+#: de/Ueberblick/Personen/Uwe_Kessler_1110.md
 msgid "Uwe Kessler"
 msgstr "Uwe Kessler"
 
-#: elements/1000-1999/1632.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Verfuegbarkeit_von_5_bis_22_Uhr_1632.md
 msgid "Verfügbarkeit von 5 bis 22 Uhr"
 msgstr "Availability from 5:00 to 22:00"
 
-#: elements/1000-1999/1468.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Verlauf_der_eigenen_Verstoesse_1468.md
 msgid "Verlauf der eigenen Verstöße"
 msgstr "History of own violations"
 
-#: elements/1000-1999/1456.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Versanddatum_der_Antwort_festhalten_1456.md
 msgid "Versanddatum der Antwort festhalten"
 msgstr "Record the sending date of the reply"
 
-#: elements/1000-1999/1905.md
+#: de/User_Journeys/Use_Cases/Version_bauen_und_ausliefern_1905.md
 msgid "Version bauen und ausliefern"
 msgstr ""
 
-#: elements/1000-1999/1003.md
+#: de/Projektorganisation/Projektziele/Version_v1_ist_vor_dem_Weihnachtsgeschaeft_2026_im_Einsatz_1003.md
 msgid "Version v1 ist vor dem Weihnachtsgeschäft 2026 im Einsatz"
 msgstr "Version v1 is in use before the Christmas business 2026"
 
-#: elements/1000-1999/1004.md
+#: de/Projektorganisation/Projektziele/Version_v2_mit_der_Monatsauswertung_ist_im_April_2027_im_1004.md
 msgid "Version v2 mit der Monatsauswertung ist im April 2027 im Einsatz"
 msgstr "Version v2 with the monthly evaluation is in use in April 2027"
 
-#: elements/1000-1999/1253.md
+#: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Verstoss_1253.md
 msgid "Verstoß"
 msgstr "Violation"
 
-#: elements/1000-1999/1361.md
+#: de/User_Journeys/Use_Cases/Verstoss_auf_einer_Privatfahrt_1361.md
 msgid "Verstoß auf einer Privatfahrt"
 msgstr "Violation on a private trip"
 
-#: elements/1000-1999/1794.md
+#: de/Corporate_Identity/Grundelemente/Verstoss_statt_Vergehen_1794.md
 msgid "Verstoß statt Vergehen"
 msgstr "Violation instead of offence"
 
-#: elements/1000-1999/1366.md
+#: de/User_Journeys/Use_Cases/Verstoss_wird_nachtraeglich_zugeordnet_1366.md
 msgid "Verstoß wird nachträglich zugeordnet"
 msgstr "Violation is assigned later"
 
-#: elements/1000-1999/1813.md
+#: de/Anhang/AI_Rules/Verstoesse_sachlich_beschreiben_1813.md
 msgid "Verstöße sachlich beschreiben"
 msgstr "Describe violations in a factual way"
 
-#: elements/1000-1999/1949.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Verteilung_ueber_die_App_Stores_fuer_Firmen_1949.md
 msgid "Verteilung über die App-Stores für Firmen"
 msgstr ""
 
-#: elements/1000-1999/1757.md
+#: de/Geschaeftsprozesse/Organisation_und_Rollen/Vertrieb_und_Marketing_2031.md
+#: de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Vertrieb_und_Marketing_2030.md
+msgid "Vertrieb und Marketing"
+msgstr "Sales and marketing"
+
+#: de/Anhang/Begriffe/Verwarnungsgeld_1757.md
 msgid "Verwarnungsgeld"
 msgstr "Warning fine"
 
-#: elements/1000-1999/1043.md
+#: de/Projektorganisation/Teamvereinbarungen/Vier_Augen_Pruefung_des_Konzepts_mit_dem_Kunden_1043.md
 msgid "Vier-Augen-Prüfung des Konzepts mit dem Kunden"
 msgstr "Four-eyes review of the concept with the customer"
 
-#: elements/1000-1999/1310.md
+#: de/User_Journeys/User_Journeys/Vom_Schluesselbrett_zur_Tour_1310.md
 msgid "Vom Schlüsselbrett zur Tour"
 msgstr "From the key board to the route"
 
-#: elements/1000-1999/1460.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Vor_dem_Fristende_warnen_1460.md
 msgid "Vor dem Fristende warnen"
 msgstr "Warn before the deadline ends"
 
-#: elements/2000-2999/2020.md
+#: de/Anhang/Explorations/Voraussichtliche_Rueckkehr_in_der_Uebersicht_2020.md
 msgid "Voraussichtliche Rückkehr in der Übersicht"
 msgstr "Expected return in the overview"
 
-#: elements/1000-1999/1180.md
+#: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Vorfuehrung_in_der_Fruehbesprechung_zum_Go_live_1180.md
 msgid "Vorführung in der Frühbesprechung zum Go-live"
 msgstr "Demo in the morning meeting at go-live"
 
-#: elements/1000-1999/1521.md
+#: de/Qualitaetssicherung/Testfaelle/Warnung_drei_Arbeitstage_vor_Fristende_1521.md
 msgid "Warnung drei Arbeitstage vor Fristende"
 msgstr "Warning three working days before the deadline ends"
 
-#: elements/1000-1999/1940.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Wartung_bis_Ende_2029_1940.md
 msgid "Wartung bis Ende 2029"
 msgstr ""
 
-#: elements/1000-1999/1133.md
+#: de/Kommunikationsstrategie/Bedarfe/Weniger_Bussgelder_zahlen_1133.md
 msgid "Weniger Bußgelder zahlen"
 msgstr "Pay fewer fines"
 
-#: elements/1000-1999/1063.md
+#: de/Projektorganisation/Offene_Punkte/Wer_erstellt_die_Datenschutz_Folgenabschaetzung_1063.md
 msgid "Wer erstellt die Datenschutz-Folgenabschätzung?"
 msgstr "Who writes the data protection impact assessment?"
 
-#: elements/1000-1999/1057.md
+#: de/Projektorganisation/Offene_Punkte/Wer_pflegt_nach_dem_Projekt_die_Fahrzeuge_in_der_App_1057.md
 msgid "Wer pflegt nach dem Projekt die Fahrzeuge in der App?"
 msgstr "Who maintains the vehicles in the app after the project?"
 
-#: elements/1000-1999/1292.md
+#: de/Projektorganisation/Offene_Punkte/Wer_zahlt_das_Bussgeld_einer_Privatfahrt_1292.md
 msgid "Wer zahlt das Bußgeld einer Privatfahrt?"
 msgstr "Who pays the fine for a private trip?"
 
-#: elements/1000-1999/1191.md
+#: de/Projektorganisation/Offene_Punkte/Wie_messen_wir_die_Haltung_der_Fahrer_ohne_sie_zu_1191.md
 msgid "Wie messen wir die Haltung der Fahrer, ohne sie zu überwachen?"
 msgstr "How do we measure the drivers' attitude without watching them?"
 
-#: elements/1000-1999/1145.md
+#: de/Kommunikationsstrategie/Motive/Will_Belege_vollstaendig_haben_1145.md
 msgid "Will Belege vollständig haben"
 msgstr "Wants complete receipts"
 
-#: elements/1000-1999/1143.md
+#: de/Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md
 msgid "Will Kosten und Haftung senken"
 msgstr "Wants to lower costs and liability"
 
-#: elements/1000-1999/1141.md
+#: de/Kommunikationsstrategie/Motive/Will_dem_Kunden_mehr_bieten_als_einen_Rabatt_2037.md
+msgid "Will dem Kunden mehr bieten als einen Rabatt"
+msgstr "Wants to offer the customer more than a discount"
+
+#: de/Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md
 msgid "Will den Überblick, ohne herumzutelefonieren"
 msgstr "Wants the overview without phoning around"
 
-#: elements/1000-1999/1146.md
+#: de/Kommunikationsstrategie/Motive/Will_die_App_betreiben_ohne_nachts_geweckt_zu_werden_1146.md
 msgid "Will die App betreiben, ohne nachts geweckt zu werden"
 msgstr "Wants to run the app without being woken up at night"
 
-#: elements/1000-1999/1147.md
+#: de/Kommunikationsstrategie/Motive/Will_die_Monatsrechnung_ohne_Rueckfrage_freigeben_2035.md
+msgid "Will die Monatsrechnung ohne Rückfrage freigeben"
+msgstr "Wants to approve the monthly invoice without a question"
+
+#: de/Kommunikationsstrategie/Motive/Will_eine_Abholung_zusagen_ohne_zu_telefonieren_2036.md
+msgid "Will eine Abholung zusagen, ohne zu telefonieren"
+msgstr "Wants to promise a pickup without a phone call"
+
+#: de/Kommunikationsstrategie/Motive/Will_jede_Verarbeitung_von_Fahrerdaten_belegen_koennen_1147.md
 msgid "Will jede Verarbeitung von Fahrerdaten belegen können"
 msgstr "Wants to be able to prove every processing of driver data"
 
-#: elements/1000-1999/1142.md
+#: de/Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md
 msgid "Will keinen Ärger mit der Bußgeldstelle"
 msgstr "Wants no trouble with the fine office"
 
-#: elements/1000-1999/1898.md
+#: de/Kommunikationsstrategie/Motive/Will_nach_dem_Go_live_ruhig_schlafen_1898.md
 msgid "Will nach dem Go-live ruhig schlafen"
 msgstr ""
 
-#: elements/1000-1999/1144.md
+#: de/Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md
 msgid "Will nicht an den Pranger gestellt werden"
 msgstr "Does not want to be put in the pillory"
 
-#: elements/1000-1999/1140.md
+#: de/Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md
 msgid "Will pünktlich zur Tour, ohne Schlüssel zu suchen"
 msgstr "Wants to start the route on time without searching for keys"
 
-#: elements/1000-1999/1911.md
+#: de/Kommunikationsstrategie/Bedarfe/Wissen_was_die_App_ueber_Personen_speichert_1911.md
 msgid "Wissen, was die App über Personen speichert"
 msgstr ""
 
-#: elements/1000-1999/1131.md
+#: de/Kommunikationsstrategie/Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md
 msgid "Wissen, wer welches Fahrzeug hat"
 msgstr "Know who has which vehicle"
 
-#: elements/1000-1999/1796.md
+#: de/Corporate_Identity/Grundelemente/Witze_nie_auf_Kosten_einer_Person_1796.md
 msgid "Witze nie auf Kosten einer Person"
 msgstr "Never joke at a person's expense"
 
-#: elements/1000-1999/1882.md
+#: de/Projektorganisation/Risiken/Witze_ueber_den_Namen_koennten_als_Spott_ueber_die_Fahrer_1882.md
 msgid "Witze über den Namen könnten als Spott über die Fahrer verstanden werden"
 msgstr "Jokes about the name could be understood as mocking the drivers"
 
-#: elements/1000-1999/1071.md
+#: de/Projektorganisation/Termine/Workshop_Monatsauswertung_mit_dem_Betriebsrat_1071.md
 msgid "Workshop Monatsauswertung mit dem Betriebsrat"
 msgstr "Workshop on the monthly evaluation with the works council"
 
-#: elements/1000-1999/1067.md
+#: de/Projektorganisation/Termine/Workshop_Strafzettel_Upload_mit_der_Buchhaltung_1067.md
 msgid "Workshop Strafzettel-Upload mit der Buchhaltung"
 msgstr "Workshop on ticket upload with accounting"
 
-#: elements/1000-1999/1336.md
+#: de/User_Journeys/Use_Cases/Wunschfahrzeug_ist_schon_vergeben_1336.md
 msgid "Wunschfahrzeug ist schon vergeben"
 msgstr "Desired vehicle is already taken"
 
-#: elements/1000-1999/1660.md
+#: de/Architektur/Randbedingungen/Zeit/Zeitpunkte_in_UTC_speichern_1660.md
 msgid "Zeitpunkte in UTC speichern"
 msgstr "Store points in time in UTC"
 
-#: elements/1000-1999/1661.md
+#: de/Architektur/Randbedingungen/Zeit/Zeitpunkte_in_deutscher_Ortszeit_anzeigen_1661.md
 msgid "Zeitpunkte in deutscher Ortszeit anzeigen"
 msgstr "Show points in time in German local time"
 
-#: elements/1000-1999/1237.md
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Zu_jedem_Verstoss_gehoert_ein_Beleg_1237.md
 msgid "Zu jedem Verstoß gehört ein Beleg"
 msgstr "Every violation has a receipt"
 
-#: elements/1000-1999/1639.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Zugriffe_auf_Strafzettel_protokollieren_1639.md
 msgid "Zugriffe auf Strafzettel protokollieren"
 msgstr "Log access to tickets"
 
-#: elements/1000-1999/1420.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Zustand_jedes_Fahrzeugs_zeigen_1420.md
 msgid "Zustand jedes Fahrzeugs zeigen"
 msgstr "Show the state of every vehicle"
 
-#: elements/1000-1999/1948.md
+#: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Zwei_Server_fuer_den_Betrieb_ein_dritter_fuer_Test_1948.md
 msgid "Zwei Server für den Betrieb, ein dritter für Test"
 msgstr ""
 
-#: elements/1000-1999/1531.md
+#: de/Qualitaetssicherung/Testfaelle/Zweiter_Faktor_bei_der_Anmeldung_1531.md
 msgid "Zweiter Faktor bei der Anmeldung"
 msgstr "Second factor at login"
 
-#: elements/1000-1999/1982.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/approved_ARC6_1592_RQ_1666_3_1982.md
 msgid "approved (ARC6#1592, RQ#1666 +3)"
 msgstr ""
 
-#: elements/1000-1999/1981.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/approved_EV_1020_EV_1021_88_1981.md
 msgid "approved (EV#1020, EV#1021 +88)"
 msgstr ""
 
-#: elements/1000-1999/1984.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/approved_GO_1001_GO_1004_248_1984.md
 msgid "approved (GO#1001, GO#1004 +248)"
 msgstr ""
 
-#: elements/1000-1999/1988.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/approved_GO_1002_1988.md
 msgid "approved (GO#1002)"
 msgstr ""
 
-#: elements/2000-2999/2002.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/approved_GO_1003_2002.md
 msgid "approved (GO#1003)"
 msgstr ""
 
-#: elements/1000-1999/1963.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/architecture_and_pipeline_of_the_customer_EV_1026_CX_1601_24_1963.md
 msgid "architecture and pipeline of the customer (EV#1026, CX#1601 +24)"
 msgstr ""
 
-#: elements/2000-2999/2007.md
+#: de/Projektorganisation/Redaktionelle_Aenderungen/business_rules_name_their_business_object_and_process_step_2007.md
 msgid "business rules name their business object and process step"
 msgstr ""
 
-#: elements/1000-1999/1976.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/communication_strategy_for_the_roll_out_EV_1030_PE_1150_18_1976.md
 msgid "communication strategy for the roll-out (EV#1030, PE#1150 +18)"
 msgstr ""
 
-#: elements/1000-1999/1985.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/concept_approved_EV_1031_EV_1032_1985.md
 msgid "concept approved (EV#1031, EV#1032)"
 msgstr ""
 
-#: elements/1000-1999/1986.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/concept_approved_goal_reached_GO_1002_1986.md
 msgid "concept approved: goal reached (GO#1002)"
 msgstr ""
 
-#: elements/1000-1999/1962.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/concerns_of_the_works_council_on_the_ranking_EV_1025_CO_1054_1962.md
 msgid "concerns of the works council on the ranking (EV#1025, CO#1054 +2)"
 msgstr ""
 
-#: elements/1000-1999/1965.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/constraints_of_platforms_login_and_pipeline_RQ_1613_RQ_1614_1965.md
 msgid "constraints of platforms, login and pipeline (RQ#1613, RQ#1614 +5)"
 msgstr ""
 
-#: elements/1000-1999/1978.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/corporate_identity_and_AI_rules_RQ_1790_RQ_1791_18_1978.md
 msgid "corporate identity and AI rules (RQ#1790, RQ#1791 +18)"
 msgstr ""
 
-#: elements/1000-1999/1974.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/glossary_and_slices_CX_1751_CX_1752_22_1974.md
 msgid "glossary and slices (CX#1751, CX#1752 +22)"
 msgstr ""
 
-#: elements/1000-1999/1999.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/go_live_of_v1_EV_1033_1999.md
 msgid "go-live of v1 (EV#1033)"
 msgstr ""
 
-#: elements/1000-1999/1964.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/iOS_and_Android_in_v1_CO_1056_1964.md
 msgid "iOS and Android in v1 (CO#1056)"
 msgstr ""
 
-#: elements/1000-1999/1996.md
+#: de/Projektorganisation/Redaktionelle_Aenderungen/implementation_status_from_the_code_booking_reserving_and_1996.md
 msgid ""
 "implementation status from the code: booking, reserving and returning "
 "(RQ#1230, RQ#1231 +49)"
 msgstr ""
 
-#: elements/1000-1999/1998.md
+#: de/Projektorganisation/Redaktionelle_Aenderungen/implementation_status_from_the_code_tickets_and_naming_the_1998.md
 msgid ""
 "implementation status from the code: tickets and naming the driver "
 "(FL#1350, FL#1351 +51)"
 msgstr ""
 
-#: elements/1000-1999/1961.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/market_research_build_instead_of_buy_EV_1024_CS_1155_6_1961.md
 msgid "market research: build instead of buy (EV#1024, CS#1155 +6)"
 msgstr ""
 
-#: elements/1000-1999/1977.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/measuring_attitude_without_surveillance_CO_1191_1977.md
 msgid "measuring attitude without surveillance (CO#1191)"
 msgstr ""
 
-#: elements/1000-1999/1971.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/monthly_evaluation_in_v2_Schutzengel_instead_of_public_1971.md
 msgid ""
 "monthly evaluation in v2, Schutzengel instead of public ranking (EV#1028,"
 " FL#1365 +31)"
 msgstr ""
 
-#: elements/1000-1999/1959.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/needs_actors_and_user_journeys_from_the_workshop_EV_1023_GO_1959.md
 msgid "needs, actors and user journeys from the workshop (EV#1023, GO#1220 +32)"
 msgstr ""
 
-#: elements/1000-1999/1956.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/people_and_person_groups_of_the_project_PE_1101_PE_1102_19_1956.md
 msgid "people and person groups of the project (PE#1101, PE#1102 +19)"
 msgstr ""
 
-#: elements/1000-1999/1966.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/privacy_concept_and_data_protection_impact_assessment_EV_1966.md
 msgid ""
 "privacy concept and data protection impact assessment (EV#1027, RQ#1610 "
 "+16)"
 msgstr ""
 
-#: elements/1000-1999/1958.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/processes_of_today_and_business_objects_from_the_fleet_list_1958.md
 msgid ""
 "processes of today and business objects from the fleet list (EV#1022, "
 "UC#1201 +9)"
 msgstr ""
 
-#: elements/1000-1999/1955.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/project_profile_from_the_kick_off_EV_1020_EV_1021_9_1955.md
 msgid "project profile from the kick-off (EV#1020, EV#1021 +9)"
 msgstr ""
 
-#: elements/1000-1999/1972.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/public_ranking_rejected_CO_1054_CO_1060_3_1972.md
 msgid "public ranking rejected (CO#1054, CO#1060 +3)"
 msgstr ""
 
-#: elements/1000-1999/1979.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/quality_scenarios_operation_and_project_risks_RQ_1630_RQ_1979.md
 msgid "quality scenarios, operation and project risks (RQ#1630, RQ#1631 +26)"
 msgstr ""
 
-#: elements/1000-1999/1975.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/realizations_and_offline_queue_ARC6_1590_ARC6_1591_6_1975.md
 msgid "realizations and offline queue (ARC6#1590, ARC6#1591 +6)"
 msgstr ""
 
-#: elements/1000-1999/1968.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/requirements_for_booking_reserving_and_returning_RQ_1400_RQ_1968.md
 msgid "requirements for booking, reserving and returning (RQ#1400, RQ#1401 +51)"
 msgstr ""
 
-#: elements/1000-1999/1969.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/requirements_for_tickets_and_naming_the_driver_RQ_1435_RQ_1969.md
 msgid "requirements for tickets and naming the driver (RQ#1435, RQ#1436 +28)"
 msgstr ""
 
-#: elements/1000-1999/1994.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/retrospective_and_beta_release_EV_1069_EV_1070_1994.md
 msgid "retrospective and beta release (EV#1069, EV#1070)"
 msgstr ""
 
-#: elements/2000-2999/2003.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/review_after_six_weeks_of_operation_EV_1034_2003.md
 msgid "review after six weeks of operation (EV#1034)"
 msgstr ""
 
-#: elements/2000-2999/2004.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/risk_occurred_OCR_mock_differs_CO_1706_2004.md
 msgid "risk occurred: OCR mock differs (CO#1706)"
 msgstr ""
 
-#: elements/1000-1999/1991.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/risk_Petra_on_leave_occurred_CO_1050_1991.md
 msgid "risk: Petra on leave occurred (CO#1050)"
 msgstr ""
 
-#: elements/1000-1999/1980.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/risks_accepted_CO_1700_CO_1701_2_1980.md
 msgid "risks accepted (CO#1700, CO#1701 +2)"
 msgstr ""
 
-#: elements/1000-1999/1987.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/self_approved_own_content_EV_1031_EV_1032_1987.md
 msgid "self-approved own content (EV#1031, EV#1032)"
 msgstr ""
 
-#: elements/2000-2999/2001.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/self_approved_own_content_EV_1033_2001.md
 msgid "self-approved own content (EV#1033)"
 msgstr ""
 
-#: elements/1000-1999/1990.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/self_approved_own_content_EV_1065_EV_1066_1990.md
 msgid "self-approved own content (EV#1065, EV#1066)"
 msgstr ""
 
-#: elements/1000-1999/1993.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/self_approved_own_content_EV_1067_EV_1068_1993.md
 msgid "self-approved own content (EV#1067, EV#1068)"
 msgstr ""
 
-#: elements/1000-1999/1995.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/self_approved_own_content_EV_1069_EV_1070_1995.md
 msgid "self-approved own content (EV#1069, EV#1070)"
 msgstr ""
 
-#: elements/1000-1999/1983.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/self_approved_own_content_SL_1581_SL_1582_2_1983.md
 msgid "self-approved own content (SL#1581, SL#1582 +2)"
 msgstr ""
 
-#: elements/1000-1999/1989.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/sprint_reviews_1_and_2_EV_1065_EV_1066_1989.md
 msgid "sprint reviews 1 and 2 (EV#1065, EV#1066)"
 msgstr ""
 
-#: elements/1000-1999/1970.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/test_cases_of_v1_TC_1500_TC_1501_21_1970.md
 msgid "test cases of v1 (TC#1500, TC#1501 +21)"
 msgstr ""
 
-#: elements/1000-1999/1992.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/ticket_workshop_and_sprint_review_4_EV_1067_EV_1068_1992.md
 msgid "ticket workshop and sprint review 4 (EV#1067, EV#1068)"
 msgstr ""
 
-#: elements/1000-1999/1973.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/tickets_photographed_by_the_driver_EV_1029_FL_1353_3_1973.md
 msgid "tickets photographed by the driver (EV#1029, FL#1353 +3)"
 msgstr ""
 
-#: elements/1000-1999/1960.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/use_cases_and_basic_flows_UC_1318_UC_1319_18_1960.md
 msgid "use cases and basic flows (UC#1318, UC#1319 +18)"
 msgstr ""
 
-#: elements/2000-2999/2000.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/v1_live_goal_reached_GO_1003_CO_1051_2000.md
 msgid "v1 live: goal reached (GO#1003, CO#1051)"
 msgstr ""
 
-#: elements/1000-1999/1967.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/who_writes_the_DSFA_CO_1063_1967.md
 msgid "who writes the DSFA (CO#1063)"
 msgstr ""
 
-#: elements/1000-1999/1957.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/working_agreements_and_the_plan_up_to_go_live_RQ_1040_RQ_1957.md
 msgid "working agreements and the plan up to go-live (RQ#1040, RQ#1041 +12)"
 msgstr ""
 
-#: elements/2000-2999/2005.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/workshop_on_the_monthly_evaluation_and_next_dates_EV_1071_EV_2005.md
 msgid "workshop on the monthly evaluation and next dates (EV#1071, EV#1072 +1)"
 msgstr ""
 
-#: elements/1000-1999/1016.md
+#: de/Ueberblick/Meilensteine/Aenderungsstopp_im_Weihnachtsgeschaeft_1016.md
 msgid "Änderungsstopp im Weihnachtsgeschäft"
 msgstr "Change freeze for the Christmas business"
 
-#: elements/1000-1999/1464.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Oeffentliche_Rangliste_Bleifuss_des_Monats_1464.md
 msgid "Öffentliche Rangliste „Bleifuß des Monats“"
 msgstr "Public ranking “Lead Foot of the Month”"
 
-#: elements/1000-1999/1447.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueber_einen_zugeordneten_Fall_informieren_1447.md
 msgid "Über einen zugeordneten Fall informieren"
 msgstr "Inform about an assigned case"
 
-#: elements/1000-1999/1425.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueberfaelliges_Fahrzeug_markieren_1425.md
 msgid "Überfälliges Fahrzeug markieren"
 msgstr "Mark an overdue vehicle"
 
-#: elements/1000-1999/1508.md
+#: de/Qualitaetssicherung/Testfaelle/Ueberfaelliges_Fahrzeug_verlaengern_1508.md
 msgid "Überfälliges Fahrzeug verlängern"
 msgstr "Extend an overdue vehicle"
 
-#: elements/1000-1999/1405.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueberschneidende_Buchung_ablehnen_1405.md
 msgid "Überschneidende Buchung ablehnen"
 msgstr "Reject an overlapping booking"
 
-#: elements/1000-1999/1501.md
+#: de/Qualitaetssicherung/Testfaelle/Ueberschneidende_Buchung_wird_abgelehnt_1501.md
 msgid "Überschneidende Buchung wird abgelehnt"
 msgstr "An overlapping booking is rejected"
 
-#: elements/1000-1999/1423.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Uebersicht_ohne_Neuladen_aktuell_1423.md
 msgid "Übersicht ohne Neuladen aktuell"
 msgstr "Overview up to date without reloading"
 
