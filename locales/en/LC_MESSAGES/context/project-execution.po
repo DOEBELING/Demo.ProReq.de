@@ -1,0 +1,228 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/project-execution.md:7
+msgid "8. Anforderungen an die Projektabwicklung"
+msgstr ""
+
+#: ../../source/context/project-execution.md:11
+msgid ""
+"Die Seite sagt, was der Kurierdienst von der Projektabwicklung verlangt "
+"und was er selbst beisteuert. Wie das Team intern arbeitet, steht in den "
+"Arbeitsvereinbarungen in Bereich 2; wer welche Rolle hat, auf der Seite "
+"der Beteiligten."
+msgstr ""
+
+#: ../../source/context/project-execution.md:13
+msgid "Was der Kurierdienst verlangt"
+msgstr ""
+
+#: ../../source/context/project-execution.md:15
+msgid ""
+"**Eine Ansprechperson je Seite.** Für die Agentur ist das Clara Neumeier "
+"(PE#1101), für den Kurierdienst Petra Wendel (PE#1106)."
+msgstr ""
+"**One contact person per side.** For the agency, this is Clara Neumeier "
+"(PE#1101), for the courier service Petra Wendel (PE#1106)."
+
+#: ../../source/context/project-execution.md:16
+msgid ""
+"**Ein Review alle zwei Wochen.** Die Fuhrparkleitung sieht den Stand im "
+"Sprint Review (RQ#1044)."
+msgstr ""
+
+#: ../../source/context/project-execution.md:17
+msgid ""
+"**Der Code beim Kunden.** Gebaut wird nur in der Pipeline des "
+"Kurierdienstes (RQ#1615); der Code wird dorthin gespiegelt."
+msgstr ""
+
+#: ../../source/context/project-execution.md:18
+msgid ""
+"**Umgang mit den Daten des Kunden.** Er folgt der Arbeitsvereinbarung zu "
+"Fahrer- und Bußgelddaten (RQ#1047)."
+msgstr ""
+
+#: ../../source/context/project-execution.md:20
+msgid "Lieferungen"
+msgstr ""
+
+#: ../../source/context/project-execution.md:22
+msgid "Lieferung"
+msgstr ""
+
+#: ../../source/context/project-execution.md:22
+msgid "Form"
+msgstr ""
+
+#: ../../source/context/project-execution.md:22
+msgid "Termin"
+msgstr ""
+
+#: ../../source/context/project-execution.md:24
+msgid "Konzept mit Lasten- und Pflichtenheft"
+msgstr ""
+
+#: ../../source/context/project-execution.md:24
+msgid "dieses Buch; zum Vertrag ein Export des freigegebenen Stands als PDF"
+msgstr "this book; for the contract an export of the approved state as a PDF"
+
+#: ../../source/context/project-execution.md:24
+msgid "zur Konzeptfreigabe (EV#1011)"
+msgstr ""
+
+#: ../../source/context/project-execution.md:25
+msgid "App und Backend von v1"
+msgstr ""
+
+#: ../../source/context/project-execution.md:25
+#: ../../source/context/project-execution.md:27
+msgid "signierte Versionen aus der Pipeline"
+msgstr ""
+
+#: ../../source/context/project-execution.md:25
+msgid "zum Go-live von v1 (EV#1014)"
+msgstr ""
+
+#: ../../source/context/project-execution.md:26
+msgid "Kurzanleitung und Betriebshandbuch"
+msgstr ""
+
+#: ../../source/context/project-execution.md:26
+msgid "PDF und in der App"
+msgstr ""
+
+#: ../../source/context/project-execution.md:26
+msgid "zwei Wochen vor dem Go-live von v1"
+msgstr ""
+
+#: ../../source/context/project-execution.md:27
+msgid "App und Backend von v2"
+msgstr ""
+
+#: ../../source/context/project-execution.md:27
+msgid "zum Go-live von v2 (EV#1017)"
+msgstr ""
+
+#: ../../source/context/project-execution.md:29
+msgid "Was der Kurierdienst beisteuert"
+msgstr ""
+
+#: ../../source/context/project-execution.md:31
+msgid "Beistellung"
+msgstr ""
+
+#: ../../source/context/project-execution.md:31
+msgid "Gebraucht ab"
+msgstr ""
+
+#: ../../source/context/project-execution.md:33
+msgid "Zugang zum GitLab und zur Container-Plattform für das Team"
+msgstr ""
+
+#: ../../source/context/project-execution.md:33
+#: ../../source/context/project-execution.md:34
+msgid "April 2026"
+msgstr ""
+
+#: ../../source/context/project-execution.md:34
+msgid "40 alte Bescheide zur Erprobung der Texterkennung"
+msgstr ""
+
+#: ../../source/context/project-execution.md:35
+msgid "Testmandant des Firmenkontos"
+msgstr ""
+
+#: ../../source/context/project-execution.md:35
+msgid "Mai 2026"
+msgstr ""
+
+#: ../../source/context/project-execution.md:36
+msgid "Firmenkonto mit zweitem Faktor für alle Fahrerinnen und Fahrer (RQ#1622)"
+msgstr ""
+
+#: ../../source/context/project-execution.md:36
+msgid "August 2026"
+msgstr ""
+
+#: ../../source/context/project-execution.md:37
+msgid "Schlüsselbrett mit nummerierten Haken, je Fahrzeug einer (RQ#1620)"
+msgstr ""
+
+#: ../../source/context/project-execution.md:37
+msgid "vor dem Probebetrieb im September 2026"
+msgstr ""
+
+#: ../../source/context/project-execution.md:39
+msgid "Fehlt eine Beistellung, verschiebt sich der Termin, der von ihr abhängt."
+msgstr ""
+
+#: ../../source/context/project-execution.md:41
+msgid "Termine der Abnahme"
+msgstr ""
+
+#: ../../source/context/project-execution.md:43
+msgid ""
+"Die Termine sind Meilensteine des Projektsteckbriefs; hier stehen nur die"
+" Verweise. Was bei der Abnahme geprüft wird, steht in Kapitel 6."
+msgstr ""
+
+#: ../../source/context/project-execution.md:45
+msgid "Konzeptfreigabe im Mai 2026 (EV#1011)"
+msgstr ""
+
+#: ../../source/context/project-execution.md:46
+msgid ""
+"Abnahme von v1 im November 2026 nach sechs Wochen Betrieb, unter "
+"Vorbehalt (EV#1015)"
+msgstr ""
+"Acceptance of v1 in November 2026 after six weeks of operation, with a "
+"reservation (EV#1015)"
+
+#: ../../source/context/project-execution.md:47
+msgid "Nachtest und endgültige Abnahme von v1 am 19. Januar 2027 (EV#2025)"
+msgstr "Second test and final acceptance of v1 on 19 January 2027 (EV#2025)"
+
+#: ../../source/context/project-execution.md:48
+msgid "Abnahme von v2 sechs Wochen nach dem Go-live im April 2027 (EV#1017)"
+msgstr ""
+
+#: ../../source/context/project-execution.md:50
+msgid "Eine Ansprechperson je Seite (RQ#1941)"
+msgstr ""
+
+#: ../../source/context/project-execution.md:51
+msgid "Review alle zwei Wochen (RQ#1942)"
+msgstr ""
+
+#: ../../source/context/project-execution.md:52
+msgid "Abnahme sechs Wochen nach dem Go-live (RQ#1943)"
+msgstr ""
+
+#: ../../source/context/project-execution.md:53
+msgid "Lieferung des Konzepts (RQ#1944)"
+msgstr ""
+
+#: ../../source/context/project-execution.md:54
+msgid "Beistellungen des Kurierdienstes (RQ#1945)"
+msgstr ""
+

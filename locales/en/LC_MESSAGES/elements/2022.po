@@ -1,0 +1,60 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2022.md:3
+msgid "FL#2022 Rückkehr eines Fahrzeugs abschätzen"
+msgstr ""
+
+#: ../../../../../elements/2000-2999/2022.md:16
+msgid ""
+"Zweigt ab in Schritt 3 des Basic Flows „Den Fuhrpark auf einen Blick "
+"sehen“ (FL#1340), wenn Gökhan wissen will, ob der Sprinter 7 für die "
+"Abendtour um 17:30 Uhr rechtzeitig zurück ist."
+msgstr ""
+"Branches off in step 3 of the basic flow “See the fleet at a glance” "
+"(FL#1340) when Gökhan wants to know whether Sprinter 7 will be back in "
+"time for the evening tour at 17:30."
+
+#: ../../../../../elements/2000-2999/2022.md:18
+msgid ""
+"**Schätzung sehen.** Die Fuhrpark-App zeigt Gökhan, dass der Sprinter 7 "
+"voraussichtlich erst um 17:40 Uhr zurück ist (RQ#2020)."
+msgstr ""
+"**See the estimate.** The Fleet App shows Gökhan that Sprinter 7 is "
+"expected back only at 17:40 (RQ#2020)."
+
+#: ../../../../../elements/2000-2999/2022.md:19
+msgid ""
+"**Hinweis bekommen.** Die Fuhrpark-App weist Gökhan darauf hin, dass die "
+"Abendtour das Fahrzeug schon um 17:30 Uhr braucht (RQ#2021)."
+msgstr ""
+"**Get a notice.** The Fleet App points out to Gökhan that the evening "
+"tour needs the vehicle at 17:30 already (RQ#2021)."
+
+#: ../../../../../elements/2000-2999/2022.md:20
+msgid "**Fahrzeug tauschen.** Gökhan gibt der Abendtour den Caddy 3."
+msgstr "**Swap the vehicle.** Gökhan gives Caddy 3 to the evening tour."
+
+#: ../../../../../elements/2000-2999/2022.md:22
+msgid "Der Use Case endet; beide Touren haben ein Fahrzeug."
+msgstr "The use case ends; both tours have a vehicle."
+

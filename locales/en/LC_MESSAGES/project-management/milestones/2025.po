@@ -1,0 +1,47 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/milestones/2025.md:3
+msgid "EV#2025 Nachtest und endgültige Abnahme von Version v1"
+msgstr ""
+
+#: ../../../../../elements/2000-2999/2025.md:11
+msgid ""
+"Petra Wendel und Timo Brandl wiederholen die zwei Testfälle, an denen der"
+" Vorbehalt vom November hängt: der Hinweis auf ein unlesbares Foto "
+"(TC#1513) und das Buchen mit dem Bildschirmleser (TC#1533). Sind beide "
+"bestanden, ist Version v1 endgültig abgenommen (EV#1015)."
+msgstr ""
+"Petra Wendel and Timo Brandl repeat the two test cases on which the "
+"reservation of November depends: the notice about an unreadable photo "
+"(TC#1513) and booking with the screen reader (TC#1533). If both pass, "
+"version v1 is finally accepted (EV#1015)."
+
+#: ../../../../../elements/2000-2999/2025.md:13
+msgid ""
+"Der Änderungsstopp bis Jahresende hält die Korrekturen nicht auf, denn "
+"Fehler darf das Team auch im Weihnachtsgeschäft beheben (EV#1016)."
+msgstr ""
+"The change freeze until the end of the year does not hold up the "
+"corrections, because the team may fix errors in the Christmas business "
+"too (EV#1016)."
+

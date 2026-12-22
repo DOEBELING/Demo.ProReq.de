@@ -1,0 +1,66 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2023.md:3
+msgid "CO#2023 Gehört die geschätzte Rückkehr in Version v2?"
+msgstr ""
+
+#: ../../../../../elements/2000-2999/2023.md:12
+msgid ""
+"Die Erkundung prüft, ob eine KI die Rückkehr eines Fahrzeugs genau genug "
+"schätzt. Dann könnte die Fuhrpark-Übersicht (UC#1322) mehr zeigen als das"
+" Ende, das die Fahrerin selbst eingetragen hat. Soll v2 darauf warten?"
+msgstr ""
+"The exploration checks whether an AI estimates the return of a vehicle "
+"precisely enough. The fleet overview (UC#1322) could then show more than "
+"the end that the driver entered. Should v2 wait for it?"
+
+#: ../../../../../elements/2000-2999/2023.md:14
+msgid "**Optionen**"
+msgstr ""
+
+#: ../../../../../elements/2000-2999/2023.md:16
+msgid ""
+"**A (empfohlen):** nein. v2 bringt die Monatsauswertung wie geplant, die "
+"Erkundung läuft daneben. Die Entscheidung über die Schätzung fällt 2027 "
+"(EV#2024)."
+msgstr ""
+"**A (recommended):** no. v2 brings the monthly evaluation as planned, and"
+" the exploration runs beside it. The decision about the estimate is made "
+"in 2027 (EV#2024)."
+
+#: ../../../../../elements/2000-2999/2023.md:17
+msgid "**B:** ja. v2 kommt erst mit der Schätzung, frühestens im Herbst 2027."
+msgstr ""
+"**B:** yes. v2 comes only with the estimate, in autumn 2027 at the "
+"earliest."
+
+#: ../../../../../elements/2000-2999/2023.md:19
+msgid "**Vorläufige Annahme:** Option A. Version v2 plant ohne die Schätzung."
+msgstr ""
+"**Provisional assumption:** Option A. Version v2 is planned without the "
+"estimate."
+
+#: ../../source/elements/2023.md:12
+msgid "Verknüpfungen"
+msgstr ""
+

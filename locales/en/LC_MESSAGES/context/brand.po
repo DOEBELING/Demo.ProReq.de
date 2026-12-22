@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 23:16+0000\n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -50,35 +50,35 @@ msgstr "Form"
 msgid "Verwendung"
 msgstr "Use"
 
-#: ../../source/context/brand.md:17
+#: ../../source/context/brand.md:19
 msgid "Kurierdienst Bleifuß"
 msgstr "Kurierdienst Bleifuß"
 
-#: ../../source/context/brand.md:17
+#: ../../source/context/brand.md:19
 msgid "im Fließtext, beim ersten Nennen"
 msgstr "in running text, at first mention"
 
-#: ../../source/context/brand.md:17
+#: ../../source/context/brand.md:20
 msgid "Bleifuß"
 msgstr "Bleifuß"
 
-#: ../../source/context/brand.md:17
+#: ../../source/context/brand.md:20
 msgid "im Fließtext danach, in der App"
 msgstr "in running text afterwards, in the app"
 
-#: ../../source/context/brand.md:17
+#: ../../source/context/brand.md:21
 msgid "Kurierdienst Bleifuß GmbH"
 msgstr "Kurierdienst Bleifuß GmbH"
 
-#: ../../source/context/brand.md:17
+#: ../../source/context/brand.md:21
 msgid "Impressum, Verträge, Briefköpfe"
 msgstr "Legal notice, contracts, letterheads"
 
-#: ../../source/context/brand.md:17
+#: ../../source/context/brand.md:22
 msgid "bleifuss"
 msgstr "bleifuss"
 
-#: ../../source/context/brand.md:17
+#: ../../source/context/brand.md:22
 msgid "Mailadressen, Dateinamen, technische Namen"
 msgstr "Email addresses, file names, technical names"
 
@@ -110,13 +110,13 @@ msgstr "Partner brands"
 
 #: ../../source/context/brand.md:32
 msgid ""
-"Das DÖBELING Projektbüro baut die App, erscheint aber in der App nicht "
-"als Marke. Sein Name steht nur im Impressum der App. Ein gemeinsamer "
-"Auftritt beider Marken ist nicht geplant."
+"Die Agentur Rautenfink Digital baut die App, erscheint aber in der App "
+"nicht als Marke. Ihr Name steht nur im Impressum der App. Ein gemeinsamer"
+" Auftritt beider Marken ist nicht geplant."
 msgstr ""
-"DÖBELING Projektbüro builds the app but does not appear in the app as a "
-"brand. Its name is only in the app's legal notice. A joint appearance of "
-"both brands is not planned."
+"The agency Rautenfink Digital builds the app but does not appear in the "
+"app as a brand. Its name is only in the app's legal notice. A joint "
+"appearance of both brands is not planned."
 
 #: ../../source/context/brand.md:34
 msgid "Wer Ausnahmen freigibt"

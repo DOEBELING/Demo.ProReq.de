@@ -1,0 +1,316 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/context/commissioning-and-operation.md:7
+msgid "6. Anforderungen für die Inbetriebnahme und den Einsatz"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:11
+msgid ""
+"Die Seite sagt, wie die Fuhrpark-App in den Einsatz kommt, wer sie danach"
+" betreibt und wie der Kurierdienst eine Version abnimmt. Die Zahlen zum "
+"Betrieb sind Qualitätsanforderungen in Kapitel 7, z. B. die Verfügbarkeit"
+" (RQ#1632); hier stehen sie nicht noch einmal."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:13
+msgid "Von der Lieferung bis zum Einsatz"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:15
+msgid "Schritt"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:15
+msgid "Vereinbart"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:17
+msgid "Lieferung"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:17
+msgid ""
+"Die Pipeline des Kurierdienstes lädt die App in die Verteilung der App-"
+"Stores für Firmen und rollt das Backend aus (RQ#1615)."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:18
+msgid "Installation"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:18
+msgid ""
+"Die Geräteverwaltung der IT installiert die App auf allen Firmen-"
+"Smartphones."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:19
+msgid "Übernahme der Daten"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:19
+msgid ""
+"Die 38 Fahrzeuge kommen einmal aus der Datei „Fuhrpark_FINAL_v7.xlsx“ in "
+"die App. Die Fuhrparkleitung prüft die Liste vor dem Go-live. Alte "
+"Buchungen werden nicht übernommen."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:20
+msgid "Ablösung"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:20
+msgid ""
+"Ab dem Go-live wird nur noch in der App gebucht; das Schlüsselbrett "
+"bleibt. Die Excel-Datei wird nur noch gelesen und nach vier Wochen "
+"archiviert."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:21
+msgid "Probebetrieb"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:21
+msgid ""
+"Zehn Fahrerinnen und Fahrer nutzen die App vier Wochen vor dem Go-live "
+"(EV#1013). Er soll zeigen, dass Buchen am Morgen ohne Anruf klappt."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:22
+msgid "Schulung"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:22
+msgid ""
+"Zwei Termine von 20 Minuten in der Frühbesprechung im Depot für alle "
+"Fahrerinnen und Fahrer, auf Deutsch; ein Termin von einer Stunde für "
+"Disposition, Fuhrparkleitung und Buchhaltung."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:23
+msgid "Dokumentation"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:23
+msgid ""
+"Eine Kurzanleitung als PDF und in der App; ein Betriebshandbuch für die "
+"IT."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:24
+msgid "Wartung"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:24
+msgid "Rautenfink Digital pflegt die App bis Ende 2029 (EV#1018)."
+msgstr "Rautenfink Digital maintains the app until the end of 2029 (EV#1018)."
+
+#: ../../source/context/commissioning-and-operation.md:26
+msgid "Betrieb nach dem Go-live"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:28
+msgid ""
+"Den Betrieb übernimmt die IT des Kurierdienstes mit Felix Rademacher "
+"(PE#1111) seit dem Go-live am 5. Oktober 2026. Die Agentur ist die zweite"
+" Stufe für Fehler in App und Backend."
+msgstr ""
+"The courier service's IT with Felix Rademacher (PE#1111) has been running"
+" the app since the go-live on 5 October 2026. The agency is the second "
+"level for errors in app and backend."
+
+#: ../../source/context/commissioning-and-operation.md:30
+msgid ""
+"**Servicedesk:** die Hotline der IT des Kurierdienstes, Montag bis "
+"Samstag von 5 bis 22 Uhr, per Telefon unter +49 911 555 0150 und per "
+"Mail."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:31
+msgid ""
+"**Abhängigkeiten:** Den Vertrag mit dem Texterkennungsdienst hält der "
+"Kurierdienst, ebenso die Konten der App-Stores. Plattform und "
+"Rechenzentrum gehören der IT."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:32
+msgid ""
+"**Änderungen:** Jede neue Version kommt nur über die Pipeline. Im "
+"Weihnachtsgeschäft gilt ein Änderungsstopp (EV#1016)."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:34
+msgid ""
+"Störungen bekommen eine Stufe. Einzelne Störungen sind Tickets im System "
+"der IT, nie Elemente dieses Buchs."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:36
+msgid "Stufe"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:36
+msgid "Beispiel"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:36
+msgid "Annahme"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:38
+msgid "kritisch"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:38
+msgid "Niemand kann buchen."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:38
+msgid "in 30 Minuten (RQ#1643)"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:39
+msgid "hoch"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:39
+msgid "Strafzettel lassen sich nicht hochladen."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:39
+msgid "am selben Tag"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:40
+msgid "normal"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:40
+msgid "Ein Text ist falsch, eine Liste sortiert falsch."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:40
+msgid "mit der nächsten Version"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:42
+msgid ""
+"Eine kritische Störung bekommt nach der Behebung eine Ursachenanalyse "
+"durch die Agentur, innerhalb von fünf Arbeitstagen."
+msgstr ""
+"After it is fixed, a critical incident gets a root cause analysis by the "
+"agency within five working days."
+
+#: ../../source/context/commissioning-and-operation.md:44
+msgid "Abnahme"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:46
+msgid ""
+"Der Kurierdienst nimmt jede Version nach sechs Wochen Betrieb ab. Abnahme"
+" ist ein Akt des Kunden; ein grüner Test ist nur ein Nachweis dafür."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:48
+msgid "**Kriterien:**"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:50
+msgid ""
+"Alle Testfälle der Version sind auf der Abnahmeumgebung bestanden; der "
+"Testbericht dieses Buchs zeigt das."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:51
+msgid "Es gibt keinen offenen Fehler der Stufe „kritisch“ oder „hoch“."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:52
+msgid ""
+"Die Qualitätsanforderungen der Version sind gemessen, z. B. die Buchung "
+"im Morgenpeak (RQ#1630)."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:53
+msgid "Die Datenschutz-Folgenabschätzung deckt die Version ab."
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:55
+msgid ""
+"**Ablauf:** Petra Wendel (PE#1106) prüft die Kriterien mit Felix "
+"Rademacher und Clara Neumeier (PE#1101). Sind nur noch Fehler der Stufe "
+"„normal“ offen, kann der Kurierdienst unter Vorbehalt abnehmen. Der "
+"Vorbehalt nennt die Testfälle, die noch fehlen, und den Termin für den "
+"Nachtest. Ein Fehler der Stufe „kritisch“ oder „hoch“ verschiebt die "
+"Abnahme, bis er behoben ist. Die Termine der Abnahme stehen in Kapitel 8."
+msgstr ""
+"**Procedure:** Petra Wendel (PE#1106) checks the criteria with Felix "
+"Rademacher and Clara Neumeier (PE#1101). If only errors of the level "
+"“normal” are still open, the courier service can accept with a "
+"reservation. The reservation names the test cases that are still missing "
+"and the date of the second test. An error of the level “critical” or "
+"“high” postpones the acceptance until it is fixed. The dates of the "
+"acceptance are in chapter 8."
+
+#: ../../source/context/commissioning-and-operation.md:57
+msgid ""
+"**Stand von v1:** Seit dem 18. November 2026 ist v1 unter Vorbehalt "
+"abgenommen (EV#1015). Der Testbericht vom 30. November zeigt 25 "
+"bestandene Testfälle und zwei, die noch fehlen: Der Hinweis auf ein "
+"unlesbares Foto kommt zu spät (TC#1513), und der Bildschirmleser liest "
+"beim Buchen nicht alles vor (TC#1533). Beides sind Fehler der Stufe "
+"„normal“. Der Nachtest ist am 19. Januar 2027 (EV#2025). Die fünf "
+"Testfälle ohne Ergebnis gehören zu v2."
+msgstr ""
+"**State of v1:** Since 18 November 2026, v1 has been accepted with a "
+"reservation (EV#1015). The test report of 30 November shows 25 test cases"
+" that passed and two that are still missing: the notice about an "
+"unreadable photo comes too late (TC#1513), and the screen reader does not"
+" read everything aloud when booking (TC#1533). Both are errors of the "
+"level “normal”. The second test is on 19 January 2027 (EV#2025). The five"
+" test cases without a result belong to v2."
+
+#: ../../source/context/commissioning-and-operation.md:59
+msgid "Fahrzeugdaten einmalig übernehmen (RQ#1935)"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:60
+msgid "Probebetrieb vor dem Go-live (RQ#1936)"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:61
+msgid "Schulung aller Nutzergruppen (RQ#1937)"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:62
+msgid "Kurzanleitung und Betriebshandbuch (RQ#1938)"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:63
+msgid "Kriterien der Abnahme (RQ#1939)"
+msgstr ""
+
+#: ../../source/context/commissioning-and-operation.md:64
+msgid "Wartung bis Ende 2029 (RQ#1940)"
+msgstr ""
+

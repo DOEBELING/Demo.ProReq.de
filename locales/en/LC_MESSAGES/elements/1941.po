@@ -1,0 +1,42 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 11:07+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1941.md:3
+msgid "RQ#1941 Eine Ansprechperson je Seite"
+msgstr ""
+
+#: ../../source/elements/1941.md:11
+msgid ""
+"Beide Seiten müssen für die Dauer des Projekts je eine Ansprechperson "
+"benennen."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1941.md:14
+msgid ""
+"Für die Agentur ist das Clara Neumeier (PE#1101), für den Kurierdienst "
+"Petra Wendel (PE#1106). Ein Wechsel wird dem anderen Partner schriftlich "
+"mitgeteilt."
+msgstr ""
+"For the agency, this is Clara Neumeier (PE#1101), for the courier service"
+" Petra Wendel (PE#1106). A change is announced to the other partner in "
+"writing."
+
