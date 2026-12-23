@@ -9,14 +9,13 @@ Diese Seite bewertet, ob die Fuhrpark-App den erhofften Wert bringt. Sie misst g
 
 Die Fuhrparkleitung und die Disposition haben die Messgrößen im Rückblick nach sechs Wochen Betrieb festgelegt (EV#1034). Jede Messung bleibt stehen; eine neue Messung kommt als neue Zeile dazu.
 
-| Messgröße | Ziel | Quelle |
-|---|---|---|
-| Anhörungsbögen, nach höchstens 5 Arbeitstagen beantwortet | 95 % (GO#1220) | Verstöße in der Fuhrpark-App |
-| verpasste Fristen | null (GO#1221) | Fuhrparkleitung |
-| Anrufe wegen eines Fahrzeugs in der Frühschicht | höchstens 3 pro Morgen (GO#1223) | Strichliste der Disposition |
-| Schlüsselsuchen pro Woche | null (GO#1223) | Strichliste der Disposition |
-| Bußgelder mit Beleg beim Monatsabschluss | 100 % (GO#1225) | Buchhaltung |
-| Fahrten ohne Buchung (nur Zettel) | kein Ziel, nur beobachtet | Zettel am Schlüsselbrett |
+Die Zielwerte stehen bei den Geschäftszielen. Hier steht, woher die Zahlen kommen:
+
+- **Anhörungsbögen, nach höchstens 5 Arbeitstagen beantwortet (GO#1220):** die Verstöße in der Fuhrpark-App
+- **Verpasste Fristen (GO#1221):** die Fuhrparkleitung
+- **Anrufe wegen eines Fahrzeugs in der Frühschicht und Schlüsselsuchen pro Woche (GO#1223):** die Strichliste der Disposition
+- **Bußgelder mit Beleg beim Monatsabschluss (GO#1225):** die Buchhaltung
+- **Fahrten ohne Buchung (nur Zettel):** die Zettel am Schlüsselbrett; dafür gibt es kein Ziel, die Zahl wird nur beobachtet
 
 ## Ergebnisse
 

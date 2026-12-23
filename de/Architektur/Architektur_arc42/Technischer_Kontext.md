@@ -6,15 +6,13 @@ arc42_chapter: 3
 ---
 # Technischer Kontext
 
-Die Tabelle zeigt, über welchen Kanal die fachlichen Daten die Grenze der Fuhrpark-App überqueren. Was jeweils ausgetauscht wird, steht bei den Nachbarsystemen; den fachlichen Kontext zeichnet das Buch aus Akteuren und Nachbarsystemen.
+Die Seite zeigt, über welchen Kanal die fachlichen Daten die Grenze der Fuhrpark-App überqueren. Was jeweils ausgetauscht wird, steht im Kapitel „Schnittstellen“ und bei den Nachbarsystemen; den fachlichen Kontext zeichnet das Buch aus Akteuren und Nachbarsystemen.
 
-| Partner | Daten | Kanal und Format |
-|---|---|---|
-| Fuhrpark-App auf dem Smartphone | Buchungen, Rückgaben, Fotos, Übersicht | HTTPS mit TLS 1.3, JSON; Fotos als JPEG ohne EXIF-Daten |
-| Firmenkonto (CX#1601) | Anmeldung mit Rolle | OpenID Connect über HTTPS (ARC9#1684) |
-| Push-Dienst der Mobilplattformen (CX#1602) | kurze Hinweise ohne Personendaten | die Push-Schnittstellen von iOS und Android über HTTPS |
-| Texterkennungsdienst (CX#1604) | Foto hin, erkannte Felder zurück | HTTPS mit TLS 1.3, JSON; Rechenzentrum in der EU |
-| Lohnbuchhaltung (CX#1603) | Monatsliste der bezahlten Bußgelder | CSV-Datei in UTF-8 auf einem Netzlaufwerk der Buchhaltung, einmal im Monat |
+- **Fuhrpark-App auf dem Smartphone:** HTTPS mit TLS 1.3 und JSON für Buchungen, Rückgaben und die Übersicht; Fotos als JPEG ohne EXIF-Daten (RQ#1662)
+- **Firmenkonto (CX#1601):** OpenID Connect über HTTPS (ARC9#1684)
+- **Push-Dienst der Mobilplattformen (CX#1602):** die Push-Schnittstellen von iOS und Android über HTTPS
+- **Texterkennungsdienst (CX#1604):** HTTPS mit TLS 1.3 und JSON
+- **Lohnbuchhaltung (CX#1603):** CSV-Datei in UTF-8 auf einem Netzlaufwerk der Buchhaltung
 
 ## Was bei den Schnittstellen schiefgehen kann
 
