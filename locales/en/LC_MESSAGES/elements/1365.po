@@ -33,8 +33,8 @@ msgid "**Anmelden.** Petra meldet sich mit ihrem Firmenkonto an (UC#1329)."
 msgstr "**Sign in.** Petra signs in with her company account (UC#1329)."
 
 #: ../../../../../elements/1000-1999/1365.md:20
-msgid "**Monat wählen.** Petra wählt den Monat März (RQ#1462, RQ#1612)."
-msgstr "**Choose the month.** Petra chooses the month of March (RQ#1462, RQ#1612)."
+msgid "**Monat wählen.** Petra wählt den Monat März (RQ#1462)."
+msgstr "**Choose the month.** Petra chooses the month of March (RQ#1462)."
 
 #: ../../../../../elements/1000-1999/1365.md:21
 msgid ""
@@ -492,3 +492,5 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">not before "
 #~ "v2</span></span>"
 
+msgid "Übergreifende Anforderungen: RQ#1612."
+msgstr "Overarching requirements: RQ#1612."

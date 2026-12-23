@@ -1,0 +1,53 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid ""
+"Zweigt ab in Schritt 2 des Basic Flows „Den Fuhrpark auf einen Blick sehen“"
+" (FL#1340), wenn Petra weiß, dass der Sprinter 9 am nächsten Tag zur "
+"Hauptuntersuchung muss."
+msgstr ""
+"Branches off in step 2 of the basic flow “Den Fuhrpark auf einen Blick "
+"sehen” (FL#1340) when Petra knows that Sprinter 9 has its main inspection "
+"the next day."
+
+msgid "**Fahrzeug wählen.** Petra wählt in der Übersicht den Sprinter 9."
+msgstr "**Choose the vehicle.** Petra chooses Sprinter 9 in the overview."
+
+msgid ""
+"**Sperre eintragen.** Petra sperrt den Sprinter 9 für den nächsten Tag von "
+"8:00 bis 12:00 Uhr und gibt als Grund „Hauptuntersuchung“ an (RQ#1923)."
+msgstr ""
+"**Enter the block.** Petra blocks Sprinter 9 for the next day from 8:00 to "
+"12:00 and gives “Hauptuntersuchung” (main inspection) as the reason "
+"(RQ#1923)."
+
+msgid ""
+"**Sperre zeigen.** Die Fuhrpark-App zeigt den Sprinter 9 in dieser Zeit als"
+" gesperrt, mit dem Grund."
+msgstr ""
+"**Show the block.** The Fleet App shows Sprinter 9 as blocked during this "
+"time, with the reason."
+
+msgid ""
+"Der Use Case endet; niemand plant den Sprinter 9 für diese Zeit ein."
+msgstr ""
+"The use case ends; nobody plans a tour with Sprinter 9 for this time."
