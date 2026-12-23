@@ -52,3 +52,6 @@ Dieses Kapitel enthält die Testfälle des Projekts, den Wohnort jedes Testfalls
 | [TC#2133](Sammelrechnung_mit_Zuschlag_freigeben_2133.md) | Sammelrechnung mit Zuschlag freigeben | draft |
 | [TC#2134](Falsche_Kostenstelle_berichtigen_2134.md) | Falsche Kostenstelle berichtigen | draft |
 | [TC#2145](Die_20_Sendung_im_Monat_loest_die_Gutschrift_aus_2145.md) | Die 20. Sendung im Monat löst die Gutschrift aus | draft |
+| [TC#2171](Eigenes_Konto_zeigen_und_abmelden_2171.md) | Eigenes Konto zeigen und abmelden | draft |
+| [TC#2172](Einladung_mit_schwachem_Passwort_2172.md) | Einladung mit schwachem Passwort | draft |
+| [TC#2173](Zugang_sperren_und_Verwaltung_behalten_2173.md) | Zugang sperren und Verwaltung behalten | draft |
