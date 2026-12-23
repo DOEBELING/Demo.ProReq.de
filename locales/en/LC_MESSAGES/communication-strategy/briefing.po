@@ -49,11 +49,11 @@ msgstr ""
 #: ../../source-de/communication-strategy/briefing.md:13
 msgid ""
 "[RQ#1790 Bleifuß-Orange nur als Akzent](../elements/1790.md): "
-"Bleifuß-Orange (#F26A1B) füllt höchstens ein Zehntel einer Fläche und "
+"Bleifuß-Orange füllt höchstens ein Zehntel einer Fläche und "
 "färbt nie Fließtext auf hellem Grund."
 msgstr ""
 "[RQ#1790 Bleifuß Orange only as an accent](../elements/1790.md): Bleifuß "
-"orange (#F26A1B) fills at most one tenth of an area and never colours "
+"orange fills at most one tenth of an area and never colours "
 "body text on a light background."
 
 #: ../../source-de/communication-strategy/briefing.md:14

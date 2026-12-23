@@ -26,10 +26,10 @@ msgstr ""
 
 #: ../../source/elements/1790.md:8
 msgid ""
-"Bleifuß-Orange (#F26A1B) füllt höchstens ein Zehntel einer Fläche und "
+"Bleifuß-Orange füllt höchstens ein Zehntel einer Fläche und "
 "färbt nie Fließtext auf hellem Grund."
 msgstr ""
-"Bleifuß orange (#F26A1B) fills at most one tenth of an area and never colours body "
+"Bleifuß orange fills at most one tenth of an area and never colours body "
 "text on a light background."
 
 #: ../../../../../elements/1000-1999/1790.md:10
