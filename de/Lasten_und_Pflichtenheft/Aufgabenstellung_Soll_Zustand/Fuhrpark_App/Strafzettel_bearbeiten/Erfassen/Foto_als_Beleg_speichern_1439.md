@@ -2,13 +2,13 @@
 id: 1439
 type: requirement
 title: Foto als Beleg speichern
-statement: Die Fuhrpark-App muss das Foto eines Strafzettels unverändert als Beleg zum Fall speichern.
+statement: Die Fuhrpark-App muss das Foto eines Strafzettels mit unverändertem Bildinhalt und ohne EXIF-Daten als Beleg zum Fall speichern.
 home_topic: app-erfassen
 level: system
 classification: stakeholder
 kano: basic
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: verified
   missing: null

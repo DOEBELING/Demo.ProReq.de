@@ -12,8 +12,8 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [RQ#1436](Angaben_aus_dem_Foto_erkennen_1436.md) | Angaben aus dem Foto erkennen | approved |
 | [RQ#1437](Erkannte_Angaben_pruefen_1437.md) | Erkannte Angaben prüfen | approved |
 | [RQ#1438](Antwortfrist_zeigen_1438.md) | Antwortfrist zeigen | approved |
-| [RQ#1439](Foto_als_Beleg_speichern_1439.md) | Foto als Beleg speichern | approved |
-| [RQ#1440](Unlesbares_Foto_melden_1440.md) | Unlesbares Foto melden | approved |
+| [RQ#1439](Foto_als_Beleg_speichern_1439.md) | Foto als Beleg speichern | specified |
+| [RQ#1440](Unlesbares_Foto_melden_1440.md) | Unlesbares Foto melden | specified |
 | [RQ#1441](Angaben_von_Hand_eingeben_1441.md) | Angaben von Hand eingeben | approved |
 | [RQ#1442](Folgebrief_dem_Fall_zuordnen_1442.md) | Folgebrief dem Fall zuordnen | approved |
 | [RQ#1443](Strafzettel_von_Fahrer_innen_1443.md) | Strafzettel von Fahrer:innen | pre-approved |

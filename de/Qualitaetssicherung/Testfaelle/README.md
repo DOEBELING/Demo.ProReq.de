@@ -20,7 +20,7 @@ Dieses Kapitel enthält die Testfälle des Projekts, den Wohnort jedes Testfalls
 | [TC#1509](Fahrzeug_zurueckgeben_1509.md) | Fahrzeug zurückgeben | approved |
 | [TC#1510](Schaden_mit_Fotos_melden_1510.md) | Schaden mit Fotos melden | approved |
 | [TC#1511](Erinnerung_an_die_Rueckgabe_1511.md) | Erinnerung an die Rückgabe | approved |
-| [TC#1512](Anhoerungsbogen_erfassen_1512.md) | Anhörungsbogen erfassen | approved |
+| [TC#1512](Anhoerungsbogen_erfassen_1512.md) | Anhörungsbogen erfassen | specified |
 | [TC#1513](Unlesbares_Foto_fuehrt_zur_Eingabe_von_Hand_1513.md) | Unlesbares Foto führt zur Eingabe von Hand | approved |
 | [TC#1514](Folgebrief_dem_Fall_zuordnen_1514.md) | Folgebrief dem Fall zuordnen | approved |
 | [TC#1515](Strafzettel_von_der_Fahrerin_1515.md) | Strafzettel von der Fahrerin | approved |
