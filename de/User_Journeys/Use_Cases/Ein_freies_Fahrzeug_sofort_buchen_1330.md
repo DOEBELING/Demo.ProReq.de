@@ -5,7 +5,7 @@ title: Ein freies Fahrzeug sofort buchen
 kind: basic
 priority: 1
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: verified
   missing: null
@@ -25,6 +25,6 @@ Auslöser: Lena kommt am Dienstag um 6:40 Uhr ins Depot Nürnberg. Ihre Tour nac
 4. **Ende angeben.** Lena gibt 17:00 Uhr als Ende ihrer Fahrt an (RQ#1401, RQ#1230).
 5. **Zweck angeben.** Lena lässt den Zweck auf „Dienstfahrt“ stehen; eine Privatfahrt müsste sie eigens wählen (RQ#1404, RQ#1240).
 6. **Führerschein prüfen.** Die Fuhrpark-App prüft, ob Lenas Führerscheinkontrolle höchstens sechs Monate alt ist (RQ#1231).
-7. **Buchung speichern.** Die Fuhrpark-App bucht das gewählte Fahrzeug für Lena bis 17:00 Uhr (RQ#1402, RQ#1405, RQ#1630, RQ#1922).
+7. **Buchung speichern.** Die Fuhrpark-App bucht das gewählte Fahrzeug für Lena bis 17:00 Uhr (RQ#1402, RQ#1405, RQ#1630).
 8. **Haken zeigen.** Die Fuhrpark-App zeigt Lena den Haken am Schlüsselbrett, an dem der Schlüssel hängt (RQ#1403).
 9. **Fahrzeug übernehmen.** Lena nimmt den Schlüssel und übernimmt das Fahrzeug in der App (RQ#1407). Sie fährt los, ohne jemanden angerufen zu haben.
