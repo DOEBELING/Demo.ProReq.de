@@ -73,8 +73,20 @@ msgid "**B:** Es an allen behalten."
 msgstr "**B:** Keep it at all of them."
 
 #: ../../../../../de/Projektorganisation/Offene_Punkte/Fuer_welchen_Use_Case_gilt_jedes_Ziel_der_bisherigen_User_2026.md:22
-msgid "**Vorläufige Annahme:** B, gültig bis zur Antwort."
-msgstr "**Provisional assumption:** B, valid until the answer."
+msgid ""
+"**Entscheidung:** Option A, 23. Dezember 2026. „Jedes Bußgeld ist "
+"vollständig belegt“ (GO#1225) steht nur noch am Use Case „Strafzettel "
+"hochladen“ (UC#1324), denn dort entsteht der Beleg. „Tempoverstöße des "
+"Monats auswerten“ (UC#1327) und „Eigene Verstöße einsehen“ (UC#1328) dienen"
+" dem Ziel „Ein Drittel weniger Tempoverstöße“ (GO#1222). „Schutzengel des "
+"Monats ehren“ (UC#1319) nennt kein Ziel mehr."
+msgstr ""
+"**Decision:** option A, 23 December 2026. “Every fine has a full set of "
+"receipts” (GO#1225) now stands only at the use case “Upload a ticket” "
+"(UC#1324), because the receipt is created there. “Evaluate the speeding "
+"violations of the month” (UC#1327) and “View own violations” (UC#1328) "
+"serve the goal “A third fewer speeding violations” (GO#1222). “Honour the "
+"Guardian Angel of the Month” (UC#1319) names no goal any more."
 
 #: ../../source-de/elements/2026.md:12
 msgid "Verknüpfungen"
