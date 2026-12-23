@@ -8,9 +8,9 @@ statement: Wenn eine Kundentour und eine Privatfahrt dasselbe Fahrzeug zur selbe
 description: Verhaltensregel. Die Disposition löst den Konflikt und sagt der Fahrerin der Privatfahrt Bescheid. Ändern darf die Regel die Disposition.
 level: system
 status: pre_approved
-process_steps:
-  2203: [2]
 links:
   governs: [1251]
+process_steps:
+  2203: [2]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/38
 ---

@@ -1,12 +1,12 @@
 ---
 id: 2202
 type: flow
-title: "Fahrzeugvergabe heute"
+title: Fahrzeugvergabe heute
 kind: basic
 status: approved
 links:
   belongs_to: [1201]
-source: "https://github.com/example-bleifuss/fuhrpark-konzept/issues/18"
+source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/18
 ---
 1. Die Fahrerin ruft die Disposition an und fragt nach einem freien Fahrzeug.
 2. Der Disponent sucht in der Datei `Fuhrpark_FINAL_v7.xlsx` ein freies Fahrzeug.

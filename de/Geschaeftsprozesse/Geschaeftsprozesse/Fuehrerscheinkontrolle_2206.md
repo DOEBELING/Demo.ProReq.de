@@ -1,12 +1,12 @@
 ---
 id: 2206
 type: flow
-title: "Führerscheinkontrolle"
+title: Führerscheinkontrolle
 kind: basic
 status: pre_approved
 links:
   belongs_to: [1205]
-source: "https://github.com/example-bleifuss/fuhrpark-konzept/issues/34"
+source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/34
 ---
 1. Die Fuhrparkleiterin hängt im Depot einen Aushang mit den Terminen der Kontrolle auf.
 2. Die Fahrerin zeigt ihren Führerschein im Büro der Fuhrparkleitung vor.

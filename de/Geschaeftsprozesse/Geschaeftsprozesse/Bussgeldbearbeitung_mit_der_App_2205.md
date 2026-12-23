@@ -1,12 +1,12 @@
 ---
 id: 2205
 type: flow
-title: "Bußgeldbearbeitung mit der App"
+title: Bußgeldbearbeitung mit der App
 kind: basic
 status: approved
 links:
   belongs_to: [1204]
-source: "https://github.com/example-bleifuss/fuhrpark-konzept/issues/61"
+source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/61
 ---
 1. Die Buchhaltung gibt den Brief am Tag des Eingangs an die Fuhrparkleitung.
 2. Die Fuhrparkleiterin fotografiert das Schreiben und lädt es als Beleg hoch.

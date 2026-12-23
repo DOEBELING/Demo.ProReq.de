@@ -8,9 +8,9 @@ statement: Wenn niemand das Fahrzeug 30 Minuten nach Beginn der Reservierung üb
 description: Verhaltensregel. So bleibt kein reserviertes Fahrzeug ungenutzt auf dem Hof stehen. Ändern darf die Regel die Disposition, im Einvernehmen mit der Fuhrparkleitung.
 level: system
 status: approved
-process_steps:
-  2203: [4]
 links:
   governs: [1252]
+process_steps:
+  2203: [4]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/33
 ---

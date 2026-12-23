@@ -8,8 +8,8 @@ statement: Die Fuhrparkleitung muss den Führerschein jeder Fahrerin und jedes F
 description: Verhaltensregel. Die Frist von 6 Monaten folgt der Empfehlung der Versicherung des Kurierdienstes. Ändern darf die Regel die Geschäftsführung.
 level: system
 status: approved
+links: {}
 process_steps:
   2206: [2, 3]
-links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/34
 ---

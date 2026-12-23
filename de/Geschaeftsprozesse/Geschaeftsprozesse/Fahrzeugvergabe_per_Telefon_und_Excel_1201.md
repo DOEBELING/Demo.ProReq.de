@@ -5,7 +5,7 @@ title: Fahrzeugvergabe per Telefon und Excel
 kind: as_is
 trigger: Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug.
 success: Die Fahrerin fährt mit einem Fahrzeug los, und die Excel-Liste nennt sie meistens als Nutzerin.
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/18
 ---
