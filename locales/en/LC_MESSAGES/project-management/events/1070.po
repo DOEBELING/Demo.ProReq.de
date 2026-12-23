@@ -49,7 +49,7 @@ msgstr ""
 "weeks as before."
 
 #: ../../../../../elements/1000-1999/1070.md:20
-msgid "Der Beta-Test mit zwölf Fahrerinnen und Fahrern startet am 7. September."
+msgid "Der Beta-Test mit zwölf Fahrer:innen startet am 7. September."
 msgstr "The beta test with twelve drivers starts on 7 September."
 
 #: ../../source/project-management/events/1070.md:12

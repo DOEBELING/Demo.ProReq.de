@@ -26,7 +26,7 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1582.md:13
 #: ../../source/project-management/slices/1582.md:87
-msgid "Fahrerinnen und Fahrer sehen ihre eigenen Verstöße neben dem Teamwert."
+msgid "Fahrer:innen sehen ihre eigenen Verstöße neben dem Teamwert."
 msgstr "Drivers see their own violations next to the team value."
 
 #: ../../source/project-management/slices/1582.md:10

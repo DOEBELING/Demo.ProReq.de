@@ -46,8 +46,8 @@ msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1033.md:19
 msgid ""
-"Version v1 ist live (EV#1014). Alle 52 Fahrerinnen und Fahrer melden sich"
-" mit dem Firmenkonto an."
+"Version v1 ist live (EV#1014). Alle 52 Fahrer:innen melden sich mit dem "
+"Firmenkonto an."
 msgstr ""
 "Version v1 is live (EV#1014). All 52 drivers log in with their company "
 "account."

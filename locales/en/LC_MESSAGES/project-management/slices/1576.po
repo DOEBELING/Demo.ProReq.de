@@ -28,7 +28,7 @@ msgstr ""
 #: ../../source/project-management/slices/1576.md:117
 msgid ""
 "Petra erfasst einen Strafzettel als Foto mit Texterkennung; auch "
-"Fahrerinnen und Fahrer schicken Fotos."
+"Fahrer:innen schicken Fotos."
 msgstr ""
 "Petra records a ticket as a photo with text recognition; drivers also "
 "send photos."

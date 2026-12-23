@@ -27,8 +27,7 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1583.md:13
 #: ../../source/project-management/slices/1583.md:77
 msgid ""
-"Fahrerinnen und Fahrer melden sich für den Schutzengel des Monats an und "
-"wieder ab."
+"Fahrer:innen melden sich für den Schutzengel des Monats an und wieder ab."
 msgstr "Drivers sign up for the Guardian Angel of the Month and sign off again."
 
 #: ../../source/project-management/slices/1583.md:10

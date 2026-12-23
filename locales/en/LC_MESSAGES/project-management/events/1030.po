@@ -46,8 +46,8 @@ msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1030.md:19
 msgid ""
-"Die Einführung richtet sich zuerst an die Fahrerinnen und Fahrer. Ohne "
-"sie bleibt das Schlüsselbrett das eigentliche System (CO#1052)."
+"Die Einführung richtet sich zuerst an die Fahrer:innen. Ohne sie bleibt das"
+" Schlüsselbrett das eigentliche System (CO#1052)."
 msgstr ""
 "The roll-out is aimed first at the drivers. Without them, the key board "
 "stays the real system (CO#1052)."

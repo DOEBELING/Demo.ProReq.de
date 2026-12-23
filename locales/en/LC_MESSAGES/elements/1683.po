@@ -54,7 +54,7 @@ msgid "Buchungsdaten dienen nur festgelegten Zwecken (RQ#1611)."
 msgstr "Booking data serves only set purposes (RQ#1611)."
 
 #: ../../../../../elements/1000-1999/1683.md:18
-msgid "Fremde Verstöße bleiben Fahrerinnen und Fahrern verborgen (RQ#1644)."
+msgid "Fremde Verstöße bleiben Fahrer:innen verborgen (RQ#1644)."
 msgstr "Other people's violations stay hidden from drivers (RQ#1644)."
 
 #: ../../../../../elements/1000-1999/1683.md:20

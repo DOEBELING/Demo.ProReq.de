@@ -31,8 +31,7 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1685.md:12
 msgid ""
 "In der Tiefgarage des Depots gibt es kein Mobilnetz. Dort holen die "
-"Fahrerinnen und Fahrer am Morgen die Fahrzeuge und geben sie am Abend "
-"zurück."
+"Fahrer:innen am Morgen die Fahrzeuge und geben sie am Abend zurück."
 msgstr ""
 "There is no mobile network in the depot's underground car park. That is "
 "where the drivers pick up the vehicles in the morning and return them in "
@@ -103,7 +102,7 @@ msgid "Konsequenzen"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1685.md:33
-msgid "Gut: Fahrerinnen und Fahrer finden auch ohne Netz Fahrzeug und Haken."
+msgid "Gut: Fahrer:innen finden auch ohne Netz Fahrzeug und Haken."
 msgstr "Good: drivers find the vehicle and the hook even without a network."
 
 #: ../../../../../elements/1000-1999/1685.md:34
