@@ -53,3 +53,22 @@ msgid "Der Geschäftskunde hat seine Sammelrechnung ohne Rückfrage freigegeben.
 msgstr ""
 "The business customer has approved their collective invoice without a "
 "question."
+
+msgid ""
+"**Rechnungen erstellen.** Sandra erstellt die Sammelrechnungen des Monats."
+msgstr ""
+"**Create the invoices.** Sandra creates the collective invoices of the "
+"month."
+
+msgid "**Auffälligkeiten prüfen.** Sandra prüft die Auffälligkeiten."
+msgstr "**Check what stands out.** Sandra checks what stands out."
+
+msgid ""
+"**Rechnungen verschicken.** Sandra verschickt die Sammelrechnungen."
+msgstr "**Send the invoices.** Sandra sends the collective invoices."
+
+msgid "**Rechnung prüfen.** Aylin prüft ihre Sammelrechnung."
+msgstr "**Check the invoice.** Aylin checks her collective invoice."
+
+msgid "**Rechnung freigeben.** Aylin gibt die Sammelrechnung frei."
+msgstr "**Approve the invoice.** Aylin approves the collective invoice."

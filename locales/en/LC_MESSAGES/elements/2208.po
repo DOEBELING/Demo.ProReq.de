@@ -59,3 +59,28 @@ msgid ""
 msgstr ""
 "The shipment is delivered, and the business customer knows its state at "
 "any time."
+
+msgid ""
+"**Festpreis ermitteln.** Aylin ermittelt im Kundenportal den Festpreis."
+msgstr ""
+"**Get the fixed price.** Aylin gets the fixed price in the customer portal."
+
+msgid "**Kurierfahrt beauftragen.** Aylin beauftragt die Kurierfahrt."
+msgstr "**Order the courier trip.** Aylin orders the courier trip."
+
+msgid "**Tour zuteilen.** Gökhan teilt den Kurierauftrag einer Tour zu."
+msgstr "**Assign a route.** Gökhan assigns the courier order to a route."
+
+msgid ""
+"**Sendung abholen.** Lena holt die Sendung ab und meldet die Abholung."
+msgstr ""
+"**Pick up the delivery.** Lena picks up the delivery and reports the "
+"pickup."
+
+msgid ""
+"**Sendung zustellen.** Lena stellt die Sendung zu und meldet die "
+"Zustellung."
+msgstr "**Deliver.** Lena delivers and reports the delivery."
+
+msgid "**Stand ansehen.** Aylin sieht den Stand der Sendung."
+msgstr "**See the state.** Aylin sees the state of the delivery."
