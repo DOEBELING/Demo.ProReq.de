@@ -2,13 +2,13 @@
 id: 1462
 type: requirement
 title: Tempoverstöße eines Monats auswerten
-statement: Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je Fahrerin und Fahrer auswerten können.
+statement: Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je Person auswerten können.
 home_topic: app-monat
 level: system
 classification: stakeholder
 kano: performance
 effectivity: "<=v2"
-status: pre_approved
+status: specified
 implementation:
   status: not_implemented
   missing: null

@@ -2,14 +2,14 @@
 id: 1447
 type: requirement
 title: Über einen zugeordneten Fall informieren
-statement: Wenn die Fuhrparkleitung einen Fall zuordnet, muss die Fuhrpark-App die Fahrerin oder den Fahrer innerhalb von 5 Minuten benachrichtigen.
+statement: Wenn die Fuhrparkleitung einen Fall zuordnet, muss die Fuhrpark-App die zugeordnete Person innerhalb von 5 Minuten benachrichtigen.
 home_topic: app-fahrer
 alternative_topics: [app-hinweise]
 level: system
 classification: stakeholder
 kano: performance
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: verified
   missing: null

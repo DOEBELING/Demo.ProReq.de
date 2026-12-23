@@ -2,14 +2,14 @@
 id: 1418
 type: requirement
 title: Reservierung melden
-statement: Wenn die Disposition eine Reservierung speichert, muss die Fuhrpark-App die Fahrerin oder den Fahrer innerhalb von einer Minute per Push-Nachricht informieren.
+statement: Wenn die Disposition eine Reservierung speichert, muss die Fuhrpark-App die reservierte Person innerhalb von einer Minute per Push-Nachricht informieren.
 home_topic: app-reservieren
 alternative_topics: [app-hinweise]
 level: system
 classification: stakeholder
 kano: performance
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: verified
   missing: null

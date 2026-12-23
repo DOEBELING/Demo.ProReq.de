@@ -16,4 +16,4 @@ links:
   supports_goal: [2042]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/163
 ---
-Die Fahrerin oder der Fahrer meldet in der Fuhrpark-App, dass eine Sendung abgeholt oder zugestellt ist. Der Empfänger unterschreibt auf dem Smartphone. Der Lieferschein aus Papier entfällt.
+Fahrer:innen melden in der Fuhrpark-App, dass eine Sendung abgeholt oder zugestellt ist. Der Empfänger unterschreibt auf dem Smartphone. Der Lieferschein aus Papier entfällt.

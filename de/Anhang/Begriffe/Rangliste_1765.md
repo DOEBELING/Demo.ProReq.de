@@ -3,9 +3,9 @@ id: 1765
 type: glossary_term
 title: Rangliste
 kind: term
-definition: Namentliche Liste der Fahrerinnen und Fahrer, geordnet nach der Zahl ihrer Tempoverstöße in einem Monat.
+definition: Namentliche Liste der Fahrer:innen, geordnet nach der Zahl ihrer Tempoverstöße in einem Monat.
 synonyms: [Ranking]
-status: approved
+status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/46
 ---

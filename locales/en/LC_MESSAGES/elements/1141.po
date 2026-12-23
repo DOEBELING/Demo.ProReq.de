@@ -75,7 +75,7 @@ msgstr ""
 #: ../../source/elements/1141.md:34
 msgid ""
 "[Für eine Fahrerin oder einen Fahrer reservieren<sup "
-"class=\"proreq-id\">RQ#1417</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Reservieren/Fuer_eine_Fahrerin_oder_einen_Fahrer_reservieren_1417.md)"
+"class=\"proreq-id\">RQ#1417</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Reservieren/Fuer_bestimmte_Fahrer_innen_reservieren_1417.md)"
 msgstr ""
 
 #: ../../source/elements/1141.md:35

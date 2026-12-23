@@ -118,7 +118,7 @@ msgstr ""
 #: ../../source/elements/1121.md:56
 msgid ""
 "[Disponentin oder Disponent<sup "
-"class=\"proreq-id\">PE#1302</sup>](../../User_Journeys/Actors/Disponentin_oder_Disponent_1302.md)"
+"class=\"proreq-id\">PE#1302</sup>](../../User_Journeys/Actors/Disponent_in_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1121.md:57

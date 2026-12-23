@@ -13,7 +13,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/58
 ---
 Für die Texterkennung geht das Foto eines Bescheids an einen Dienst in der EU (CX#1604). Ein Bescheid nennt Name, Anschrift und Verstoß einer Person. Ein Fehler beim Anbieter könnte diese Daten offenlegen.
 
-**Wenn nichts geschieht:** Eine Datenpanne müsste der Kurierdienst nach Art. 33 DSGVO in 72 Stunden melden; das Vertrauen der Fahrerinnen und Fahrer litte.
+**Wenn nichts geschieht:** Eine Datenpanne müsste der Kurierdienst nach Art. 33 DSGVO in 72 Stunden melden; das Vertrauen der Fahrer:innen litte.
 
 **Maßnahmen:** Vertrag zur Auftragsverarbeitung mit Speicherung null; Übertragung nur verschlüsselt; die App entfernt EXIF-Daten (RQ#1662); der Dienst sieht weder Buchung noch Namen aus der App.
 

@@ -2,7 +2,7 @@
 id: 2080
 type: requirement
 title: Kurieraufträge der eigenen Tour sehen
-statement: Die Fahrerin oder der Fahrer muss alle Kurieraufträge der eigenen Tour mit Abholort, Zielort und Zeitfenster sehen können.
+statement: Fahrer:innen müssen alle Kurieraufträge der eigenen Tour mit Abholort, Zielort und Zeitfenster sehen können.
 home_topic: app-touren
 level: system
 classification: stakeholder

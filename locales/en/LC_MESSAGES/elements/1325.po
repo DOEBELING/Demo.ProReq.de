@@ -154,13 +154,13 @@ msgstr ""
 #: ../../source/elements/1325.md:90
 msgid ""
 "[Fahrerin oder Fahrer<sup "
-"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrerin_oder_Fahrer_1301.md)"
+"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrer_in_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1325.md:91
 msgid ""
 "[Disponentin oder Disponent<sup "
-"class=\"proreq-id\">PE#1302</sup>](../Actors/Disponentin_oder_Disponent_1302.md)"
+"class=\"proreq-id\">PE#1302</sup>](../Actors/Disponent_in_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1325.md:92

@@ -2,7 +2,7 @@
 id: 2087
 type: requirement
 title: Entscheidung des Geschäftskunden sehen
-statement: Die Fuhrpark-App muss der Fahrerin oder dem Fahrer die Entscheidung des Geschäftskunden zeigen.
+statement: Die Fuhrpark-App muss Fahrer:innen die Entscheidung des Geschäftskunden zeigen.
 home_topic: portal-verfolgen
 level: software
 classification: stakeholder

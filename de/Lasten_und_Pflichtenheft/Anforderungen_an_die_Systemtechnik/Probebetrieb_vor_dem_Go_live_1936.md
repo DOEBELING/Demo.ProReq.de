@@ -3,11 +3,11 @@ id: 1936
 type: requirement
 title: Probebetrieb vor dem Go-live
 kind: constraint
-statement: Zehn Fahrerinnen und Fahrer müssen die App vier Wochen vor dem Go-live im Probebetrieb nutzen.
+statement: Zehn Fahrer:innen müssen die App vier Wochen vor dem Go-live im Probebetrieb nutzen.
 alternative_topics: [inbetriebnahme]
 level: system
 classification: stakeholder
-effectivity: <=v1
+effectivity: "<=v1"
 status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/152

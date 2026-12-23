@@ -2,13 +2,13 @@
 id: 1465
 type: requirement
 title: Anonymer Teamwert
-statement: Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Fahrerin und Fahrer im Monat ohne Namen zeigen.
+statement: Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Person im Monat ohne Namen zeigen.
 home_topic: app-monat
 level: system
 classification: stakeholder
 kano: performance
 effectivity: "<=v2"
-status: pre_approved
+status: specified
 implementation:
   status: not_implemented
   missing: null

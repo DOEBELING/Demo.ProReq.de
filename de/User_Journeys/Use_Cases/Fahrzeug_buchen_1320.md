@@ -17,4 +17,4 @@ links:
   assumes: [1620, 1621, 1622]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/24
 ---
-Die Fahrerin oder der Fahrer bucht im Depot ein freies Fahrzeug für die Tour und übernimmt es. Die App zeigt, an welchem Haken der Schlüssel hängt. Niemand muss dafür die Disposition anrufen.
+Fahrer:innen buchen im Depot ein freies Fahrzeug für die Tour und übernehmen es. Die App zeigt, an welchem Haken der Schlüssel hängt. Niemand muss dafür die Disposition anrufen.

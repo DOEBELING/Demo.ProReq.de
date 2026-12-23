@@ -2,13 +2,13 @@
 id: 1451
 type: requirement
 title: Begründung beim Bestreiten
-statement: Wenn die Fahrerin oder der Fahrer einen Fall bestreitet, muss die Fuhrpark-App eine Begründung von mindestens 10 Zeichen verlangen.
+statement: Wenn Fahrer:innen einen Fall bestreiten, muss die Fuhrpark-App eine Begründung von mindestens 10 Zeichen verlangen.
 home_topic: app-fahrer
 level: software
 classification: stakeholder
 kano: basic
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: implemented
   missing: null

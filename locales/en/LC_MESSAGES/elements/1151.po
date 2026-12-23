@@ -109,7 +109,7 @@ msgstr ""
 #: ../../source/elements/1151.md:50
 msgid ""
 "[Kurierfahrerinnen und Kurierfahrer<sup "
-"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
+"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrer_innen_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1151.md:51
@@ -192,7 +192,7 @@ msgstr ""
 #: ../../source/elements/1151.md:75
 msgid ""
 "[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
-"Schlüsselbrett](../../Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_buchen_aus_Misstrauen_weiter_am_1190.md)"
+"Schlüsselbrett](../../Projektorganisation/Risiken/Fahrer_innen_buchen_aus_Misstrauen_weiter_am_Schluesselbrett_1190.md)"
 msgstr ""
 
 #: ../../source/elements/1151.md:77

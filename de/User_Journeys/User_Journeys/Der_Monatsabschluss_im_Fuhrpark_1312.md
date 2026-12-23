@@ -4,15 +4,15 @@ type: user_journey
 title: Der Monatsabschluss im Fuhrpark
 primary_actor: 1303
 trigger: Am ersten Arbeitstag des Monats schließt Petra den Vormonat ab.
-goal: Petra kennt die Tempoverstöße des Vormonats und spricht mit den Fahrerinnen und Fahrern, die auffallen.
+goal: Petra kennt die Tempoverstöße des Vormonats und spricht mit den Fahrer:innen, die auffallen.
 success: Jedes nötige Gespräch ist geführt. Der Schutzengel des Monats ist geehrt, wenn jemand teilnimmt.
 effectivity: "<=v2"
-status: pre_approved
+status: specified
 links:
   ordered_children: [1327, 1328, 1319]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/46
 ---
-**Auswerten.** Petra sieht die Tempoverstöße des Monats je Fahrerin und Fahrer. Nur sie sieht dabei Namen; alle anderen sehen den Teamwert.
+**Auswerten.** Petra sieht die Tempoverstöße des Monats je Person. Nur sie sieht dabei Namen; alle anderen sehen den Teamwert.
 
 **Besprechen.** Petra spricht unter vier Augen mit der Person, die auffällt. Sie kennt ihre Zahlen schon aus der App.
 

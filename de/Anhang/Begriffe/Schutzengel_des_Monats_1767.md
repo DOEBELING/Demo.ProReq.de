@@ -3,9 +3,9 @@ id: 1767
 type: glossary_term
 title: Schutzengel des Monats
 kind: term
-definition: Öffentliche Würdigung der Fahrerinnen und Fahrer mit den wenigsten Verstößen in einem Monat; es erscheint nur, wer zugestimmt hat.
+definition: Öffentliche Würdigung der Fahrer:innen mit den wenigsten Verstößen in einem Monat; es erscheint nur, wer zugestimmt hat.
 synonyms: [Schutzengel]
-status: approved
+status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/46
 ---

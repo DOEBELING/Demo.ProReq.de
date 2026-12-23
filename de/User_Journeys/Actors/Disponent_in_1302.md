@@ -1,9 +1,9 @@
 ---
 id: 1302
 type: person_group
-title: Disponentin oder Disponent
+title: Disponent:in
 kind: actor
-status: pre_approved
+status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/9
 ---

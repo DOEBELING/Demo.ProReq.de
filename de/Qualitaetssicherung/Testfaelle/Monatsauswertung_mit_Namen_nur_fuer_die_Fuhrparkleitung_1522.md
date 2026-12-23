@@ -2,7 +2,7 @@
 id: 1522
 type: test_case
 title: Monatsauswertung mit Namen nur für die Fuhrparkleitung
-preconditions: Im März 2027 gibt es 10 Testkonten mit der Rolle Fahrerin oder Fahrer und 6 bestätigte Tempoverstöße; „fahrer-02“ hat 4.
+preconditions: Im März 2027 gibt es 10 Testkonten mit der Rolle Fahrer:in und 6 bestätigte Tempoverstöße; „fahrer-02“ hat 4.
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „fuhrpark-01“ mit der Rolle Fuhrparkleitung; Testkonto „fahrerin-01“ mit der Rolle Fahrerin, Führerscheinkontrolle vom 01.09.2026.
 effectivity: "<=v2"

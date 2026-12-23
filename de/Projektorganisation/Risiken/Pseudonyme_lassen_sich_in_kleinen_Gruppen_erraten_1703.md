@@ -11,7 +11,7 @@ links:
   affects: [1683, 1654]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/52
 ---
-Die Monatsauswertung zeigt jeder Fahrerin und jedem Fahrer den anonymen Teamwert (ARC9#1683). Die acht Fahrzeuge mit Elektroantrieb fahren oft dieselben vier Personen. Wer dort den Teamwert und die eigenen Verstöße kennt, kann auf die Verstöße der anderen schließen.
+Die Monatsauswertung zeigt allen Fahrer:innen den anonymen Teamwert (ARC9#1683). Die acht Fahrzeuge mit Elektroantrieb fahren oft dieselben vier Personen. Wer dort den Teamwert und die eigenen Verstöße kennt, kann auf die Verstöße der anderen schließen.
 
 **Wenn nichts geschieht:** Die Auswertung verletzt die Betriebsvereinbarung (RQ#1612). Der Betriebsrat könnte die Monatsauswertung stoppen.
 

@@ -1,7 +1,7 @@
 ---
 id: 1052
 type: occurrence
-title: Fahrerinnen und Fahrer nutzen die App nicht
+title: Fahrer:innen nutzen die App nicht
 kind: risk
 status: identified
 probability: 3

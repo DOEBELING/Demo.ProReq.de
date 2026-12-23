@@ -3,7 +3,7 @@ id: 1319
 type: use_case
 title: Schutzengel des Monats ehren
 primary_actor: 1303
-goal: Petra hat die Fahrerinnen und Fahrer ohne Tempoverstoß, die teilnehmen, vor dem ganzen Team geehrt.
+goal: Petra hat die Fahrer:innen ohne Tempoverstoß, die teilnehmen, vor dem ganzen Team geehrt.
 narrative_level: bulleted_outline
 effectivity: "<=v2"
 status: specified

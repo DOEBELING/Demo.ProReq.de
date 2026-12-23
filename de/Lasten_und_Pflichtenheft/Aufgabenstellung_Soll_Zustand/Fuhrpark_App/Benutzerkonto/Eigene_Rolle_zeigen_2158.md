@@ -3,7 +3,7 @@ id: 2158
 type: requirement
 title: Eigene Rolle zeigen
 statement: Die Fuhrpark-App muss der angemeldeten Person ihre Rolle zeigen.
-description: Die Rollen sind Fahrerin oder Fahrer, Disposition, Fuhrparkleitung und Buchhaltung. Wie die Rolle in die App kommt, sagt RQ#1476.
+description: Die Rollen sind Fahrer:in, Disposition, Fuhrparkleitung und Buchhaltung. Wie die Rolle in die App kommt, sagt RQ#1476.
 home_topic: app-konto
 level: software
 classification: stakeholder

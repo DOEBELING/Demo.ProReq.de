@@ -2,13 +2,13 @@
 id: 1430
 type: requirement
 title: Schaden mit Fotos melden
-statement: Die Fahrerin oder der Fahrer muss bei der Rückgabe einen Schaden mit bis zu fünf Fotos melden können.
+statement: Fahrer:innen müssen bei der Rückgabe einen Schaden mit bis zu fünf Fotos melden können.
 home_topic: app-rueckgabe
 level: system
 classification: stakeholder
 kano: performance
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: implemented
   missing: null

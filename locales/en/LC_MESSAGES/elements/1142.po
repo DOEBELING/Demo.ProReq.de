@@ -93,7 +93,7 @@ msgstr ""
 #: ../../source/elements/1142.md:37
 msgid ""
 "[Strafzettel von der Fahrerin oder vom Fahrer<sup "
-"class=\"proreq-id\">RQ#1443</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Strafzettel_von_der_Fahrerin_oder_vom_Fahrer_1443.md)"
+"class=\"proreq-id\">RQ#1443</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Strafzettel_von_Fahrer_innen_1443.md)"
 msgstr ""
 
 #: ../../source/elements/1142.md:38

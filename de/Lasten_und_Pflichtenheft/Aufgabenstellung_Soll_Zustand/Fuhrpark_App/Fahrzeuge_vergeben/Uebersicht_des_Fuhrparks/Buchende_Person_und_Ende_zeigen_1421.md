@@ -2,13 +2,13 @@
 id: 1421
 type: requirement
 title: Buchende Person und Ende zeigen
-statement: Die Disponentin oder der Disponent muss zu jedem gebuchten Fahrzeug die buchende Person und das Ende der Buchung sehen können.
+statement: Disponent:innen müssen zu jedem gebuchten Fahrzeug die buchende Person und das Ende der Buchung sehen können.
 home_topic: app-uebersicht
 level: system
 classification: stakeholder
 kano: basic
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: verified
   missing: null

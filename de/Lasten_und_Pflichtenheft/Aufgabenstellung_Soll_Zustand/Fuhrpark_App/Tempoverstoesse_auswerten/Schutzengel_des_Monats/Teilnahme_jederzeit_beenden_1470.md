@@ -2,13 +2,13 @@
 id: 1470
 type: requirement
 title: Teilnahme jederzeit beenden
-statement: Die Fahrerin oder der Fahrer muss die Teilnahme am Schutzengel des Monats jederzeit beenden können.
+statement: Fahrer:innen müssen die Teilnahme am Schutzengel des Monats jederzeit beenden können.
 home_topic: app-schutzengel
 level: system
 classification: stakeholder
 kano: basic
 effectivity: "<=v2"
-status: pre_approved
+status: specified
 implementation:
   status: not_implemented
   missing: null

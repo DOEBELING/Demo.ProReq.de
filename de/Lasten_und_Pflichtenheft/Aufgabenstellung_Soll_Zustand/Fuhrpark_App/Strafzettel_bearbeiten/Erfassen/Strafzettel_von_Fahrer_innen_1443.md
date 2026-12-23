@@ -1,14 +1,14 @@
 ---
 id: 1443
 type: requirement
-title: Strafzettel von der Fahrerin oder vom Fahrer
-statement: Die Fahrerin oder der Fahrer muss das Foto eines Strafzettels an die Fuhrparkleitung schicken können.
+title: Strafzettel von Fahrer:innen
+statement: Fahrer:innen müssen das Foto eines Strafzettels an die Fuhrparkleitung schicken können.
 home_topic: app-erfassen
 level: system
 classification: stakeholder
 kano: performance
 effectivity: "<=v1"
-status: pre_approved
+status: specified
 implementation:
   status: implemented
   missing: null

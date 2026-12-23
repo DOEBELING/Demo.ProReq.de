@@ -5,8 +5,8 @@ title: Halter
 kind: term
 definition: Die Person oder Firma, auf die ein Fahrzeug zugelassen ist und die für seinen Betrieb verantwortlich ist.
 synonyms: [Fahrzeughalter]
-status: approved
+status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/9
 ---
-Halter ist im Projekt immer der Kurierdienst Bleifuß GmbH als Firma, nie eine Fahrerin oder ein Fahrer. Die Bußgeldstelle schreibt deshalb zuerst an die Firma.
+Halter ist im Projekt immer der Kurierdienst Bleifuß GmbH als Firma, nie eine Person aus dem Fahrdienst. Die Bußgeldstelle schreibt deshalb zuerst an die Firma.

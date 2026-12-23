@@ -156,6 +156,6 @@ msgstr ""
 #: ../../source/elements/1323.md:92
 msgid ""
 "[Fahrerin oder Fahrer<sup "
-"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrerin_oder_Fahrer_1301.md)"
+"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrer_in_1301.md)"
 msgstr ""
 

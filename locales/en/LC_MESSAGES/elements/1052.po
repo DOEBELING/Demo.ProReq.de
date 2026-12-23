@@ -83,7 +83,7 @@ msgstr ""
 #: ../../source/elements/1052.md:40
 msgid ""
 "[Kurierfahrerinnen und Kurierfahrer<sup "
-"class=\"proreq-id\">PE#1120</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
+"class=\"proreq-id\">PE#1120</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrer_innen_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1052.md:41

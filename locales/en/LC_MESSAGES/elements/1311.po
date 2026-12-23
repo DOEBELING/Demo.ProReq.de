@@ -183,7 +183,7 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1311.md:142 ../../source/elements/1311.md:149
-msgid "[PE#1301 Fahrerin oder Fahrer](../Actors/Fahrerin_oder_Fahrer_1301.md)"
+msgid "[PE#1301 Fahrerin oder Fahrer](../Actors/Fahrer_in_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:143
@@ -207,8 +207,7 @@ msgstr ""
 
 #: ../../source/elements/1311.md:150
 msgid ""
-"[PE#1302 Disponentin oder "
-"Disponent](../Actors/Disponentin_oder_Disponent_1302.md)"
+"[PE#1302 Disponentin oder Disponent](../Actors/Disponent_in_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:151

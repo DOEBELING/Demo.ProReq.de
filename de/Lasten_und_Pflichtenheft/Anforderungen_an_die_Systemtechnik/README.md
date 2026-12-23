@@ -12,7 +12,7 @@ Dieses Kapitel enthält die Randbedingungen an die Technik des Systems: vorgegeb
 |---|---|---|
 | [RQ#1610](Daten_im_EU_Rechenzentrum_in_Nuernberg_1610.md) | Daten im EU-Rechenzentrum in Nürnberg | approved |
 | [RQ#1611](Buchungsdaten_nur_fuer_festgelegte_Zwecke_1611.md) | Buchungsdaten nur für festgelegte Zwecke | approved |
-| [RQ#1612](Auswertung_nur_nach_der_Betriebsvereinbarung_1612.md) | Auswertung nur nach der Betriebsvereinbarung | approved |
+| [RQ#1612](Auswertung_nur_nach_der_Betriebsvereinbarung_1612.md) | Auswertung nur nach der Betriebsvereinbarung | specified |
 | [RQ#1613](Laeuft_unter_iOS_ab_Version_17_1613.md) | Läuft unter iOS ab Version 17 | approved |
 | [RQ#1614](Laeuft_unter_Android_ab_Version_12_1614.md) | Läuft unter Android ab Version 12 | approved |
 | [RQ#1615](Bauen_und_Ausliefern_nur_ueber_die_Pipeline_des_Kunden_1615.md) | Bauen und Ausliefern nur über die Pipeline des Kunden | approved |

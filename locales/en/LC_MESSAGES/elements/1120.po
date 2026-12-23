@@ -125,7 +125,7 @@ msgstr ""
 #: ../../source/elements/1120.md:57
 msgid ""
 "[Fahrerin oder Fahrer<sup "
-"class=\"proreq-id\">PE#1301</sup>](../../User_Journeys/Actors/Fahrerin_oder_Fahrer_1301.md)"
+"class=\"proreq-id\">PE#1301</sup>](../../User_Journeys/Actors/Fahrer_in_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:58
@@ -208,7 +208,7 @@ msgstr ""
 #: ../../source/elements/1120.md:82
 msgid ""
 "[Fahrerinnen und Fahrer nutzen die App "
-"nicht](../../Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_nutzen_die_App_nicht_1052.md)"
+"nicht](../../Projektorganisation/Risiken/Fahrer_innen_nutzen_die_App_nicht_1052.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:84

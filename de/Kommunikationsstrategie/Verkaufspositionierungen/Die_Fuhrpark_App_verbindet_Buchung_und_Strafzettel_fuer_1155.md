@@ -3,11 +3,11 @@ id: 1155
 type: sales_positioning
 title: Die Fuhrpark-App verbindet Buchung und Strafzettel für kleine Kurierflotten im eigenen Rechenzentrum
 basis: differentiation
-status: approved
+status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/24
 ---
-Das Angebot ist eine App, die die Agentur Rautenfink Digital für den Kurierdienst Bleifuß baut. Sie dient einer kleinen Flotte von 38 Fahrzeugen mit wechselnden Fahrerinnen und Fahrern im Kurierdienst.
+Das Angebot ist eine App, die die Agentur Rautenfink Digital für den Kurierdienst Bleifuß baut. Sie dient einer kleinen Flotte von 38 Fahrzeugen mit wechselnden Fahrer:innen im Kurierdienst.
 
 Kriterien der Segmente:
 

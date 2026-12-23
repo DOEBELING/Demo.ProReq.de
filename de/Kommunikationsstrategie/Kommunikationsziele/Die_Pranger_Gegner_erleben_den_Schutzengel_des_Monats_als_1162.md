@@ -6,9 +6,9 @@ kind: communication_goal
 task: emotions
 component: emotion
 change: build
-measure: "Anteil der Fahrerinnen und Fahrer, die in der Umfrage des Betriebsrats zustimmen: Der Schutzengel des Monats ist eine faire Anerkennung"
-start_value: "0 % (der Schutzengel startet erst mit v2)"
-target_value: "mindestens 60 %"
+measure: 'Anteil der Fahrer:innen, die in der Umfrage des Betriebsrats zustimmen: Der Schutzengel des Monats ist eine faire Anerkennung'
+start_value: 0 % (der Schutzengel startet erst mit v2)
+target_value: mindestens 60 %
 due: 2027-07-31
 status: specified
 links:

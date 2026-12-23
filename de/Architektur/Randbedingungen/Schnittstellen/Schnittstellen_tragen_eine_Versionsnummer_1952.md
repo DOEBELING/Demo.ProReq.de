@@ -7,9 +7,9 @@ statement: Jede Schnittstelle des Backends trägt eine Versionsnummer im Pfad; d
 home_topic: schnittstellen
 level: software
 classification: stakeholder
-effectivity: <=v1
+effectivity: "<=v1"
 status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/155
 ---
-Grund: Nicht jede Fahrerin und jeder Fahrer aktualisiert die App am selben Tag. Die App kann deshalb ältere Schnittstellen noch ansprechen.
+Grund: Nicht alle Fahrer:innen aktualisieren die App am selben Tag. Die App kann deshalb ältere Schnittstellen noch ansprechen.

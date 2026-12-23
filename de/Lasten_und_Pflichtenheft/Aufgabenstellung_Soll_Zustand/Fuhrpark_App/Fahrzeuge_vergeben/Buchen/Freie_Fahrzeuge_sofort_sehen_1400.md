@@ -2,13 +2,13 @@
 id: 1400
 type: requirement
 title: Freie Fahrzeuge sofort sehen
-statement: Die Fahrerin oder der Fahrer muss alle Fahrzeuge sehen können, die zum aktuellen Zeitpunkt frei sind.
+statement: Fahrer:innen müssen alle Fahrzeuge sehen können, die zum aktuellen Zeitpunkt frei sind.
 home_topic: app-buchen
 level: system
 classification: stakeholder
 kano: basic
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: verified
   missing: null

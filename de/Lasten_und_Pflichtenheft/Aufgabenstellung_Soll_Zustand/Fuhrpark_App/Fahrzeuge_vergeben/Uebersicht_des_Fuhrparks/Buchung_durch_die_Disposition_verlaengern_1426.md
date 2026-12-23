@@ -2,13 +2,13 @@
 id: 1426
 type: requirement
 title: Buchung durch die Disposition verlängern
-statement: Die Disponentin oder der Disponent muss das Ende einer laufenden Buchung verschieben können.
+statement: Disponent:innen müssen das Ende einer laufenden Buchung verschieben können.
 home_topic: app-uebersicht
 level: system
 classification: stakeholder
 kano: basic
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: implemented
   missing: null
