@@ -9,6 +9,7 @@ Die Projektorganisation zeigt das Projekt aus Sicht seiner Rollen: die Seite Pro
 - [Projektziele](Projektziele/README.md)
 - [Vorgehen nach Scrum](Vorgehen_nach_Scrum/README.md)
 - [Teamvereinbarungen](Teamvereinbarungen/README.md)
+- [SWOT](SWOT/README.md)
 - [Chancen](Chancen/README.md)
 - [Inhaltliche Änderungen](Inhaltliche_Aenderungen/README.md)
 - [Offene Punkte](Offene_Punkte/README.md)

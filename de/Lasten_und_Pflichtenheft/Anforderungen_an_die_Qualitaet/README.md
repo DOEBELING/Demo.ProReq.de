@@ -25,3 +25,5 @@ Dieses Kapitel enthält die Anforderungen an die Qualität des Systems, etwa an 
 | [RQ#1644](Fremde_Verstoesse_bleiben_verborgen_1644.md) | Fremde Verstöße bleiben verborgen | approved |
 | [RQ#2093](Kurierauftrag_in_zwei_Minuten_2093.md) | Kurierauftrag in zwei Minuten | draft |
 | [RQ#2130](600_Sammelrechnungen_in_zehn_Minuten_2130.md) | 600 Sammelrechnungen in zehn Minuten | draft |
+| [RQ#2227](Fehlerprotokoll_ohne_Personendaten_2227.md) | Fehlerprotokoll ohne Personendaten | specified |
+| [RQ#2228](Buchungslogik_durch_Tests_abgesichert_2228.md) | Buchungslogik durch Tests abgesichert | specified |

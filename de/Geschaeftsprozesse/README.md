@@ -7,6 +7,7 @@ Dieser Bereich beschreibt das Geschäft rund um das Produkt, angelehnt an den BA
 ## In diesem Kapitel
 
 - [Bedarf und Ausgangslage](Bedarf_und_Ausgangslage/README.md)
+- [SWOT-Analyse](SWOT_Analyse/README.md)
 - [Geschäftsziele und Zielzustand](Geschaeftsziele_und_Zielzustand/README.md)
 - [Organisation und Rollen](Organisation_und_Rollen/README.md)
 - [Geschäftsprozesse](Geschaeftsprozesse/README.md)
