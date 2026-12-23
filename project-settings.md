@@ -1,7 +1,7 @@
 ---
 # Settings of the demo project "Fuhrpark-App" (D37). Fictitious content, see README.md.
 type: project_settings
-framework: {repository: DOEBELING/ProReq, version: v1}
+framework: {repository: DOEBELING/ProReq, version: v1, current_version: 1.0.261223.20, applied_migrations: [2026-12-priority-scale, 2026-12-concern-states, 2026-12-type-model, 2026-12-merge-goal-rule, 2026-12-merge-requirement-flow, 2026-12-merge-use-case, 2026-12-merge-person-group-need, 2026-12-merge-concern-types, 2026-12-merge-event, 2026-12-person-accounts, 2026-12-link-model, 2026-12-requirement-level, 2026-12-events-pi-roam, 2026-12-trait-swot, 2026-12-homes-navigation, 2026-12-dod-dor-roles, 2026-12-requirement-subkind, 2026-12-element-files, 2026-12-milestone-fixed-date, 2026-12-order-milestone, 2026-12-home-topic, 2026-12-classification, 2026-12-free-status-transitions, 2026-12-ai-access-found-by-the-run, 2026-12-project-readme, 2026-12-maintenance-ai-communication, 2026-12-maintenance-settings-variables, 2026-12-cost-cap-removed, 2026-12-maintenance-secrets-environment, 2026-12-pull-request-workflow, 2026-12-semantic-search-retired, 2026-12-speaking-paths, 2026-12-folder-readmes, 2026-12-folder-names, 2026-12-translated-sentences, 2026-12-user-journey-type, 2026-12-maintenance-wording, 2026-12-test-case-steps, 2026-12-approving-needs-a-role, 2026-12-process-flows, 2026-12-weaknesses, 2026-12-people-as-elements, 2026-12-realization-flows]}
 languages: {primary: de, secondary: [en]}
 ai: {provider: anthropic, endpoint: default, access: api, api_key_secret: PROREQ_AI_API_KEY}
 models:

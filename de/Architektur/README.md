@@ -11,3 +11,4 @@ Dieser Bereich beschreibt die Architektur des Systems nach den zwölf Kapiteln v
 - [Building Blocks](Building_Blocks/README.md)
 - [External Systems](External_Systems/README.md)
 - [Randbedingungen](Randbedingungen/README.md)
+- [Realizations](Realizations/README.md)

@@ -145,10 +145,10 @@ msgstr ""
 #: ../../source/elements/1324.md:90
 msgid ""
 "[Strafzettel hochladen: Realisierung<sup "
-"class=\"proreq-id\">ARC6#1591</sup>](Strafzettel_hochladen_Realisierung_1591.md)"
+"class=\"proreq-id\">ARC6#1591</sup>](../../Architektur/Realizations/Strafzettel_hochladen_Realisierung_1591.md)"
 msgstr ""
 "[Upload tickets: realisation<sup "
-"class=\"proreq-id\">ARC6#1591</sup>](Strafzettel_hochladen_Realisierung_1591.md)"
+"class=\"proreq-id\">ARC6#1591</sup>](../../Architektur/Realizations/Strafzettel_hochladen_Realisierung_1591.md)"
 
 #: ../../source/elements/1324.md
 msgid "Verweise"
