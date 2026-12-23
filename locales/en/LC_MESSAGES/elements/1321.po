@@ -39,8 +39,8 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1321.md:23
 msgid ""
 "Die Disposition reserviert ein Fahrzeug für eine geplante Tour am selben "
-"Tag. Die Fahrerin oder der Fahrer übernimmt die Reservierung später beim "
-"Abholen. Eine Reservierung über Nacht ist noch offen (CO#1062)."
+"Tag. Fahrer:innen übernehmen die Reservierung später beim Abholen. Eine "
+"Reservierung über Nacht ist noch offen (CO#1062)."
 msgstr ""
 "Dispatch reserves a vehicle for a planned route on the same day. The "
 "driver takes over the reservation later when picking it up. A reservation"
@@ -132,7 +132,7 @@ msgstr ""
 
 #: ../../source/elements/1321.md:79
 msgid ""
-"[Fahrerin oder Fahrer<sup "
+"[Fahrer:in<sup "
 "class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrer_in_1301.md)"
 msgstr ""
 
@@ -158,7 +158,7 @@ msgstr ""
 
 #: ../../source/elements/1321.md:84
 msgid ""
-"[Disponentin oder Disponent<sup "
+"[Disponent:in<sup "
 "class=\"proreq-id\">PE#1302</sup>](../Actors/Disponent_in_1302.md)"
 msgstr ""
 

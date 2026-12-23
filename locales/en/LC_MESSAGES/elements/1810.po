@@ -90,22 +90,13 @@ msgstr ""
 msgid "erlaubt, aber nicht gefordert"
 msgstr "allowed, but not demanded"
 
-#: ../../../../../de/Anhang/AI_Rules/Modalverben_im_Deutschen_1810.md:36
-msgid ""
-"Die Satzschablone lautet: `[Wenn <Bedingung>,] <Subjekt> muss|sollte|kann"
-" [<Objekt>] <Verb> [<Maß>].`"
-msgstr ""
-"The sentence template is: `[If <condition>,] <subject> shall|should|may "
-"[<object>] <verb> [<measure>].`"
-
 #: ../../../../../de/Anhang/AI_Rules/Modalverben_im_Deutschen_1810.md:38
 msgid "Beispiele:"
 msgstr "Examples:"
 
 #: ../../../../../de/Anhang/AI_Rules/Modalverben_im_Deutschen_1810.md:40
 msgid ""
-"„Die Fahrerin oder der Fahrer muss ein freies Fahrzeug für einen Zeitraum"
-" buchen können.“"
+"„Fahrer:innen müssen ein freies Fahrzeug für einen Zeitraum buchen können.“"
 msgstr "“The driver shall be able to book a free vehicle for a period of time.”"
 
 #: ../../../../../de/Anhang/AI_Rules/Modalverben_im_Deutschen_1810.md:41
@@ -118,8 +109,8 @@ msgstr ""
 
 #: ../../../../../de/Anhang/AI_Rules/Modalverben_im_Deutschen_1810.md:42
 msgid ""
-"„Die Disponentin oder der Disponent sollte eine Reservierung bis zu vier "
-"Wochen im Voraus anlegen können.“"
+"„Disponent:innen sollten eine Reservierung bis zu vier Wochen im Voraus "
+"anlegen können.“"
 msgstr ""
 "“The dispatcher should be able to create a reservation up to four weeks "
 "in advance.”"
@@ -214,3 +205,11 @@ msgid ""
 "no\">#1984</span></span>"
 msgstr ""
 
+msgid ""
+"Die Satzschablone lautet: `[Wenn <Bedingung>,] <Subjekt> muss|sollte|kann "
+"[<Objekt>] <Verb> [<Maß>].` Steht das Subjekt im Plural, heißt es „müssen“,"
+" „sollten“ und „können“."
+msgstr ""
+"The sentence template is: `[If <condition>,] <subject> shall|should|may "
+"[<object>] <verb> [<measure>].` In German a subject in the plural takes "
+"“müssen”, “sollten” and “können”."

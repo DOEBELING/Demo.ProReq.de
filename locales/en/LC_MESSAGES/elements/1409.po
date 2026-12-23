@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1409.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer muss eine eigene offene Reservierung mit "
-"einem Schritt übernehmen können."
+"Fahrer:innen müssen eine eigene offene Reservierung mit einem Schritt "
+"übernehmen können."
 msgstr "The driver shall be able to take over an own open reservation in one step."
 
 #: ../../source/elements/1409.md:11

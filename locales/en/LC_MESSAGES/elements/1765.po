@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1765.md:8
 msgid ""
-"Namentliche Liste der Fahrerinnen und Fahrer, geordnet nach der Zahl "
-"ihrer Tempoverstöße in einem Monat."
+"Namentliche Liste der Fahrer:innen, geordnet nach der Zahl ihrer "
+"Tempoverstöße in einem Monat."
 msgstr ""
 "List of drivers by name, ordered by the number of their speeding "
 "violations in a month."

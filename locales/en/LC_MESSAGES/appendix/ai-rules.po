@@ -42,13 +42,13 @@ msgstr ""
 
 #: ../../source/appendix/ai-rules.md:12
 msgid ""
-"Texte des Konzepts nennen Personengruppen und Rollen in der Paarform, z. "
-"B. „die Fahrerin oder der Fahrer“, oder in einer neutralen Form, z. B. "
-"„die Fuhrparkleitung“."
+"Texte des Konzepts nennen Personengruppen und Rollen in einer neutralen "
+"Form, z. B. „die Fuhrparkleitung“, oder mit Doppelpunkt, z. B. "
+"„Fahrer:innen“."
 msgstr ""
-"Texts of the concept name groups of people and roles in the pair form, "
-"e.g. “die Fahrerin oder der Fahrer” (the driver), or in a neutral form, "
-"e.g. “die Fuhrparkleitung” (fleet management)."
+"Texts of the concept name groups of people and roles in a neutral form, "
+"e.g. “die Fuhrparkleitung” (fleet management), or with a colon, e.g. "
+"“Fahrer:innen” (drivers)."
 
 #: ../../source/appendix/ai-rules.md:15
 msgid ""

@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source-de/elements/1928.md:11
 msgid ""
-"Die Fahrerin oder der Fahrer muss die Teilnahme am „Schutzengel des "
-"Monats“ jederzeit mit einem Tipp widerrufen können."
+"Fahrer:innen müssen die Teilnahme am „Schutzengel des Monats“ jederzeit mit"
+" einem Tipp widerrufen können."
 msgstr ""
 "The driver shall be able to withdraw from the “Guardian Angel of the "
 "Month” at any time with one tap."

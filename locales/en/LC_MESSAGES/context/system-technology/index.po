@@ -196,8 +196,8 @@ msgstr "Quantities"
 
 #: ../../source/context/produkte-und-plattformen.md:27
 msgid ""
-"38 Fahrzeuge, 52 Fahrerinnen und Fahrer, drei Personen in der "
-"Disposition, dazu Fuhrparkleitung und Buchhaltung."
+"38 Fahrzeuge, 52 Fahrer:innen, drei Personen in der Disposition, dazu "
+"Fuhrparkleitung und Buchhaltung."
 msgstr ""
 "38 vehicles, 52 drivers, three people in dispatch, plus fleet management "
 "and accounting."

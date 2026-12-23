@@ -38,8 +38,8 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1328.md:19
 msgid ""
-"Die Fahrerin oder der Fahrer sieht nur die eigenen Verstöße und den "
-"Teamwert. Hier meldet sie sich auch für den Schutzengel des Monats an."
+"Fahrer:innen sehen nur die eigenen Verstöße und den Teamwert. Hier melden "
+"sie sich auch für den Schutzengel des Monats an."
 msgstr ""
 "The driver sees only their own violations and the team value. This is "
 "also where they sign up for the Guardian Angel of the Month."
@@ -112,7 +112,7 @@ msgstr ""
 
 #: ../../source/elements/1328.md:67
 msgid ""
-"[Fahrerin oder Fahrer<sup "
+"[Fahrer:in<sup "
 "class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrer_in_1301.md)"
 msgstr ""
 

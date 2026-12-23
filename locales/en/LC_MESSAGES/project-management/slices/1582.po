@@ -219,8 +219,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1582.md:58
 msgid ""
-"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Fahrerin"
-" und Fahrer im Monat ohne Namen zeigen."
+"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Person im "
+"Monat ohne Namen zeigen."
 msgstr ""
 "The Fleet App shall show the team value as the number of speeding "
 "violations per driver per month, without names."
@@ -273,8 +273,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1582.md:63
 msgid ""
-"Die Fahrerin oder der Fahrer muss die eigenen Tempoverstöße mit Tatzeit, "
-"Tatort und Betrag sehen können."
+"Fahrer:innen müssen die eigenen Tempoverstöße mit Tatzeit, Tatort und "
+"Betrag sehen können."
 msgstr ""
 "The driver shall be able to see their own speeding violations with time "
 "of the offence, place of the offence and amount."
@@ -288,8 +288,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1582.md:68
 msgid ""
-"Die Fahrerin oder der Fahrer sollte den Verlauf der eigenen Tempoverstöße"
-" der letzten zwölf Monate sehen können."
+"Fahrer:innen sollten den Verlauf der eigenen Tempoverstöße der letzten "
+"zwölf Monate sehen können."
 msgstr ""
 "The driver should be able to see the history of their own speeding "
 "violations of the last twelve months."

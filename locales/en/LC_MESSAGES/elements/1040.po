@@ -34,8 +34,8 @@ msgstr "The test cases of its flows have passed on iOS and on Android."
 
 #: ../../../../../elements/1000-1999/1040.md:12
 msgid ""
-"Eine zweite Entwicklerin oder ein zweiter Entwickler hat jede Änderung "
-"vor dem Merge geprüft."
+"Eine zweite Person aus der Entwicklung hat jede Änderung vor dem Merge "
+"geprüft."
 msgstr "A second developer has reviewed every change before the merge."
 
 #: ../../../../../elements/1000-1999/1040.md:13

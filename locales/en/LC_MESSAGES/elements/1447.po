@@ -27,7 +27,7 @@ msgstr ""
 #: ../../source/elements/1447.md:8
 msgid ""
 "Wenn die Fuhrparkleitung einen Fall zuordnet, muss die Fuhrpark-App die "
-"Fahrerin oder den Fahrer innerhalb von 5 Minuten benachrichtigen."
+"zugeordnete Person innerhalb von 5 Minuten benachrichtigen."
 msgstr ""
 "When fleet management assigns a case, the Fleet App shall notify the "
 "driver within 5 minutes."

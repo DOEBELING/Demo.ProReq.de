@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1407.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer muss ein gebuchtes Fahrzeug bei der Abfahrt "
-"in der Fuhrpark-App übernehmen können."
+"Fahrer:innen müssen ein gebuchtes Fahrzeug bei der Abfahrt in der "
+"Fuhrpark-App übernehmen können."
 msgstr ""
 "The driver shall be able to take over a booked vehicle in the Fleet App "
 "when leaving."

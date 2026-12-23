@@ -26,9 +26,9 @@ msgstr ""
 
 #: ../../source/elements/1418.md:8
 msgid ""
-"Wenn die Disposition eine Reservierung speichert, muss die Fuhrpark-App "
-"die Fahrerin oder den Fahrer innerhalb von einer Minute per Push-"
-"Nachricht informieren."
+"Wenn die Disposition eine Reservierung speichert, muss die Fuhrpark-App die"
+" reservierte Person innerhalb von einer Minute per Push-Nachricht "
+"informieren."
 msgstr ""
 "When dispatch saves a reservation, the Fleet App shall inform the driver "
 "by push message within one minute."

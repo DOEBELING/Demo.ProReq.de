@@ -41,7 +41,11 @@ msgstr ""
 "without a network (ARC9#1685)."
 
 #: ../../source/context/technical-solution.md
-msgid "Diese Seite hält fest, was für alle Entwicklerinnen und Entwickler gilt: die technischen Regeln des Teams und die Entscheidungen der Architektur. Die Randbedingungen des Kurierdienstes stehen in Kapitel 5, die konkrete Technik in Kapitel 10."
+msgid ""
+"Diese Seite hält fest, was für alle Entwickler:innen gilt: die technischen "
+"Regeln des Teams und die Entscheidungen der Architektur. Die "
+"Randbedingungen des Kurierdienstes stehen in Kapitel 5, die konkrete "
+"Technik in Kapitel 10."
 msgstr "This page records what holds for all developers: the technical rules of the team and the decisions of the architecture. The constraints of the courier service are in chapter 5, the concrete technology in chapter 10."
 
 #: ../../source/context/technical-solution.md

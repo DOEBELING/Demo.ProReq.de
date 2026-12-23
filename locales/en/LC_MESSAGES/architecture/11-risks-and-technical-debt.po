@@ -79,7 +79,7 @@ msgid ""
 msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:20
-msgid "[Fahrerinnen und Fahrer nutzen die App nicht](../elements/1052.md)"
+msgid "[Fahrer:innen nutzen die App nicht](../elements/1052.md)"
 msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:21
@@ -141,7 +141,7 @@ msgstr ""
 
 #: ../../source/architecture/11-risks-and-technical-debt.md:32
 msgid ""
-"[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
+"[Fahrer:innen buchen aus Misstrauen weiter am "
 "Schlüsselbrett](../elements/1190.md)"
 msgstr ""
 

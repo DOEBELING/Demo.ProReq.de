@@ -25,8 +25,6 @@ msgid "RQ#2083 Zustellung melden"
 msgstr ""
 
 #: ../../source/elements/2083.md:11
-msgid ""
-"Die Fahrerin oder der Fahrer muss die Zustellung einer Sendung melden "
-"können."
+msgid "Fahrer:innen müssen die Zustellung einer Sendung melden können."
 msgstr "The driver shall be able to report the delivery of a shipment."
 

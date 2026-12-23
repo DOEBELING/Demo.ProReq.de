@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source-de/elements/1936.md:11
 msgid ""
-"Zehn Fahrerinnen und Fahrer müssen die App vier Wochen vor dem Go-live im"
-" Probebetrieb nutzen."
+"Zehn Fahrer:innen müssen die App vier Wochen vor dem Go-live im "
+"Probebetrieb nutzen."
 msgstr ""
 "Ten drivers must use the app in a trial operation four weeks before the "
 "go-live."

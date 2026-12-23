@@ -34,8 +34,8 @@ msgstr ""
 
 #: ../../source/elements/2158.md:17
 msgid ""
-"Die Rollen sind Fahrerin oder Fahrer, Disposition, Fuhrparkleitung und "
-"Buchhaltung. Wie die Rolle in die App kommt, sagt RQ#1476."
+"Die Rollen sind Fahrer:in, Disposition, Fuhrparkleitung und Buchhaltung. "
+"Wie die Rolle in die App kommt, sagt RQ#1476."
 msgstr ""
 "The roles are driver, dispatch, fleet management and accounting. RQ#1476 "
 "says how the role gets into the app."

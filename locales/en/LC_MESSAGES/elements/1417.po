@@ -21,13 +21,13 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1417.md:3
-msgid "RQ#1417 Für eine Fahrerin oder einen Fahrer reservieren"
+msgid "RQ#1417 Für bestimmte Fahrer:innen reservieren"
 msgstr ""
 
 #: ../../source/elements/1417.md:8
 msgid ""
-"Die Disponentin oder der Disponent muss eine Reservierung einer "
-"bestimmten Fahrerin oder einem bestimmten Fahrer zuordnen können."
+"Disponent:innen müssen eine Reservierung einer bestimmten Person zuordnen "
+"können."
 msgstr "The dispatcher shall be able to assign a reservation to a specific driver."
 
 #: ../../source/elements/1417.md:11

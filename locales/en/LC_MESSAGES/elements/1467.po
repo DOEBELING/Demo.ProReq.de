@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1467.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer muss die eigenen Tempoverstöße mit Tatzeit, "
-"Tatort und Betrag sehen können."
+"Fahrer:innen müssen die eigenen Tempoverstöße mit Tatzeit, Tatort und "
+"Betrag sehen können."
 msgstr ""
 "The driver shall be able to see their own speeding violations with time "
 "of the offence, place of the offence and amount."

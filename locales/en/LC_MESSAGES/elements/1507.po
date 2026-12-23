@@ -171,8 +171,8 @@ msgstr ""
 
 #: ../../source/elements/1507.md:49
 msgid ""
-"Die Disponentin oder der Disponent muss für jedes Fahrzeug sehen können, "
-"ob es frei, gebucht, reserviert oder gesperrt ist."
+"Disponent:innen müssen für jedes Fahrzeug sehen können, ob es frei, "
+"gebucht, reserviert oder gesperrt ist."
 msgstr ""
 "The dispatcher shall be able to see for each vehicle whether it is free, "
 "booked, reserved or blocked."
@@ -220,8 +220,8 @@ msgstr ""
 
 #: ../../source/elements/1507.md:54
 msgid ""
-"Die Disponentin oder der Disponent muss zu jedem gebuchten Fahrzeug die "
-"buchende Person und das Ende der Buchung sehen können."
+"Disponent:innen müssen zu jedem gebuchten Fahrzeug die buchende Person und "
+"das Ende der Buchung sehen können."
 msgstr ""
 "The dispatcher shall be able to see, for each booked vehicle, the person "
 "who booked it and the end of the booking."

@@ -74,8 +74,8 @@ msgstr "The fleet manager gives the list of checked drivers to dispatch."
 
 #: ../../source/elements/1205.md:19
 msgid ""
-"Für jede Fahrerin und jeden Fahrer liegt eine Kontrolle vor, die "
-"höchstens 6 Monate alt ist."
+"Für alle Fahrer:innen liegt eine Kontrolle vor, die höchstens 6 Monate alt "
+"ist."
 msgstr "For each driver there is a check that is at most 6 months old."
 
 #: ../../../../../elements/1000-1999/1205.md:21

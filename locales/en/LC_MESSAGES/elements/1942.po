@@ -35,7 +35,7 @@ msgstr ""
 #: ../../../../../de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Review_alle_zwei_Wochen_1942.md:14
 msgid ""
 "Der Sprint Review ist ein Termin des Kalenders (RQ#1044). Die "
-"Fuhrparkleitung bringt Rückmeldungen der Fahrerinnen und Fahrer mit."
+"Fuhrparkleitung bringt Rückmeldungen der Fahrer:innen mit."
 msgstr ""
 "The sprint review is an event of the calendar (RQ#1044). Fleet management"
 " brings feedback from the drivers."

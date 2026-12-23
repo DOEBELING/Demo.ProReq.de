@@ -21,13 +21,13 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1443.md:3
-msgid "RQ#1443 Strafzettel von der Fahrerin oder vom Fahrer"
+msgid "RQ#1443 Strafzettel von Fahrer:innen"
 msgstr ""
 
 #: ../../source/elements/1443.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer muss das Foto eines Strafzettels an die "
-"Fuhrparkleitung schicken können."
+"Fahrer:innen müssen das Foto eines Strafzettels an die Fuhrparkleitung "
+"schicken können."
 msgstr ""
 "The driver shall be able to send the photo of a ticket to fleet "
 "management."

@@ -26,17 +26,16 @@ msgstr ""
 
 #: ../../source/elements/1766.md:8
 msgid ""
-"Kennzahl der Tempoverstöße aller Fahrerinnen und Fahrer in einem Monat, "
-"die keine einzelne Person erkennen lässt."
+"Kennzahl der Tempoverstöße aller Fahrer:innen in einem Monat, die keine "
+"einzelne Person erkennen lässt."
 msgstr ""
 "Figure for the speeding violations of all drivers in a month that does "
 "not identify any single person."
 
 #: ../../../../../elements/1000-1999/1766.md:12
 msgid ""
-"Jede Fahrerin und jeder Fahrer sieht die eigenen Werte neben dem "
-"Teamwert. Wie er berechnet wird, legt die Anforderung der "
-"Monatsauswertung fest."
+"Alle Fahrer:innen sehen die eigenen Werte neben dem Teamwert. Wie er "
+"berechnet wird, legt die Anforderung der Monatsauswertung fest."
 msgstr ""
 "Every driver sees their own values next to the team value. How it is "
 "calculated is set by the requirement of the monthly evaluation."

@@ -30,8 +30,8 @@ msgstr ""
 
 #: ../../source/elements/1522.md:11
 msgid ""
-"Im März 2027 gibt es 10 Testkonten mit der Rolle Fahrerin oder Fahrer und"
-" 6 bestätigte Tempoverstöße; „fahrer-02“ hat 4."
+"Im März 2027 gibt es 10 Testkonten mit der Rolle Fahrer:in und 6 bestätigte"
+" Tempoverstöße; „fahrer-02“ hat 4."
 msgstr ""
 "In March 2027, there are 10 test accounts with the role driver and 6 "
 "confirmed speeding violations; \"fahrer-02\" has 4."
@@ -184,8 +184,8 @@ msgstr ""
 
 #: ../../source/elements/1522.md:49
 msgid ""
-"Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je "
-"Fahrerin und Fahrer auswerten können."
+"Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je Person "
+"auswerten können."
 msgstr ""
 "Fleet management shall be able to evaluate the speeding violations of a "
 "calendar month per driver."
@@ -272,8 +272,8 @@ msgstr ""
 
 #: ../../source/elements/1522.md:63
 msgid ""
-"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Fahrerin"
-" und Fahrer im Monat ohne Namen zeigen."
+"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Person im "
+"Monat ohne Namen zeigen."
 msgstr ""
 "The Fleet App shall show the team value as the number of speeding "
 "violations per driver per month, without names."

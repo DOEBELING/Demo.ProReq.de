@@ -95,7 +95,7 @@ msgid "Wahrscheinlichkeit 3, Impact 5: hoch (15)"
 msgstr ""
 
 #: ../../source/project-management/risk-matrix.md:44
-msgid "[Fahrerinnen und Fahrer nutzen die App nicht](../elements/1052.md)"
+msgid "[Fahrer:innen nutzen die App nicht](../elements/1052.md)"
 msgstr ""
 
 #: ../../source/project-management/risk-matrix.md:45
@@ -121,7 +121,7 @@ msgstr ""
 
 #: ../../source/project-management/risk-matrix.md:62
 msgid ""
-"[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
+"[Fahrer:innen buchen aus Misstrauen weiter am "
 "Schlüsselbrett](../elements/1190.md)"
 msgstr ""
 

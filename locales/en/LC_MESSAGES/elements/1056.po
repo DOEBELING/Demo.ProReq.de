@@ -26,9 +26,9 @@ msgstr ""
 
 #: ../../../../../de/Projektorganisation/Offene_Punkte/Nur_Android_oder_auch_iOS_in_Version_v1_1056.md:12
 msgid ""
-"Die Firmenhandys sind Android-Geräte. Etwa ein Drittel der Fahrerinnen "
-"und Fahrer nutzt aber ein eigenes iPhone. Braucht Version v1 beide "
-"Plattformen (ARC5#1650)?"
+"Die Firmenhandys sind Android-Geräte. Etwa ein Drittel der Fahrer:innen "
+"nutzt aber ein eigenes iPhone. Braucht Version v1 beide Plattformen "
+"(ARC5#1650)?"
 msgstr ""
 "The company phones are Android devices. But about a third of the drivers "
 "use an iPhone of their own. Does version v1 need both platforms "
@@ -48,8 +48,8 @@ msgstr ""
 
 #: ../../../../../de/Projektorganisation/Offene_Punkte/Nur_Android_oder_auch_iOS_in_Version_v1_1056.md:17
 msgid ""
-"**B:** nur Android in v1, iOS in v2. Ein Drittel der Fahrerinnen und "
-"Fahrer bliebe beim Schlüsselbrett."
+"**B:** nur Android in v1, iOS in v2. Ein Drittel der Fahrer:innen bliebe "
+"beim Schlüsselbrett."
 msgstr ""
 "**B:** only Android in v1, iOS in v2. A third of the drivers would stay "
 "with the key board."

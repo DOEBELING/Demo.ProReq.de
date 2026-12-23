@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/2080.md:11
 msgid ""
-"Die Fahrerin oder der Fahrer muss alle Kurieraufträge der eigenen Tour "
-"mit Abholort, Zielort und Zeitfenster sehen können."
+"Fahrer:innen müssen alle Kurieraufträge der eigenen Tour mit Abholort, "
+"Zielort und Zeitfenster sehen können."
 msgstr ""
 "The driver shall be able to see all courier orders of their own route "
 "with the pickup place, the destination and the time slot."

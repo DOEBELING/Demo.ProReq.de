@@ -26,8 +26,7 @@ msgstr ""
 
 #: ../../source/elements/1401.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer muss beim Buchen das geplante Ende der Fahrt"
-" angeben."
+"Fahrer:innen müssen beim Buchen das geplante Ende der Fahrt angeben."
 msgstr "When booking, the driver shall enter the planned end of the trip."
 
 #: ../../source/elements/1401.md:11

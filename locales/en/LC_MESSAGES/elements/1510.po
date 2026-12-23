@@ -167,8 +167,8 @@ msgstr ""
 
 #: ../../source/elements/1510.md:49
 msgid ""
-"Die Fahrerin oder der Fahrer muss bei der Rückgabe einen Schaden mit bis "
-"zu fünf Fotos melden können."
+"Fahrer:innen müssen bei der Rückgabe einen Schaden mit bis zu fünf Fotos "
+"melden können."
 msgstr ""
 "On return, the driver shall be able to report damage with up to five "
 "photos."

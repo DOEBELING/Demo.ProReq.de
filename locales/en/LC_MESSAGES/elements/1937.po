@@ -26,9 +26,9 @@ msgstr ""
 
 #: ../../source-de/elements/1937.md:11
 msgid ""
-"Jede Fahrerin und jeder Fahrer muss vor dem Go-live an einer Schulung von"
-" 20 Minuten teilnehmen; Disposition, Fuhrparkleitung und Buchhaltung an "
-"einer Schulung von einer Stunde."
+"Alle Fahrer:innen müssen vor dem Go-live an einer Schulung von 20 Minuten "
+"teilnehmen; Disposition, Fuhrparkleitung und Buchhaltung an einer Schulung "
+"von einer Stunde."
 msgstr ""
 "Every driver must take part in a training of 20 minutes before the go-"
 "live; dispatch, fleet management and accounting in a training of one "

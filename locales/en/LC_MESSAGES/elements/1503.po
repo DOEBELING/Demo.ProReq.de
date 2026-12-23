@@ -220,8 +220,8 @@ msgstr ""
 
 #: ../../source/elements/1503.md:54
 msgid ""
-"Die Fuhrpark-App muss die Fahrerin oder den Fahrer auf Wunsch per Push-"
-"Nachricht benachrichtigen, sobald ein bestimmtes Fahrzeug frei ist."
+"Die Fuhrpark-App muss Fahrer:innen auf Wunsch per Push-Nachricht "
+"benachrichtigen, sobald ein bestimmtes Fahrzeug frei ist."
 msgstr ""
 "On request, the Fleet App shall notify the driver by push message as soon"
 " as a specific vehicle is free."

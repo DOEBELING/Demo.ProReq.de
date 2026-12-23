@@ -26,10 +26,9 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1144.md:9
 msgid ""
-"Die Fahrerinnen und Fahrer wollen nicht, dass Kolleginnen und Kollegen "
-"ihre Verstöße sehen. Der Betriebsrat will dasselbe für sie. Anlass war "
-"der Wunsch der Geschäftsführung nach einem öffentlichen Ranking „Bleifuß "
-"des Monats“."
+"Die Fahrer:innen wollen nicht, dass Kolleg:innen ihre Verstöße sehen. Der "
+"Betriebsrat will dasselbe für sie. Anlass war der Wunsch der "
+"Geschäftsführung nach einem öffentlichen Ranking „Bleifuß des Monats“."
 msgstr ""
 "The drivers do not want colleagues to see their violations. The works "
 "council wants the same for them. The trigger was the management's wish "
@@ -53,7 +52,7 @@ msgstr ""
 
 #: ../../source/elements/1144.md:30
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup "
+"[Kurierfahrer:innen<sup "
 "class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrer_innen_1120.md)"
 msgstr ""
 

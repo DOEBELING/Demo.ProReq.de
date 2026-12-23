@@ -26,8 +26,8 @@ msgstr "RQ#1411 Message when a vehicle becomes free"
 
 #: ../../source/elements/1411.md:8
 msgid ""
-"Die Fuhrpark-App muss die Fahrerin oder den Fahrer auf Wunsch per Push-"
-"Nachricht benachrichtigen, sobald ein bestimmtes Fahrzeug frei ist."
+"Die Fuhrpark-App muss Fahrer:innen auf Wunsch per Push-Nachricht "
+"benachrichtigen, sobald ein bestimmtes Fahrzeug frei ist."
 msgstr ""
 "On request, the Fleet App shall notify the driver by push message as soon"
 " as a specific vehicle is free."

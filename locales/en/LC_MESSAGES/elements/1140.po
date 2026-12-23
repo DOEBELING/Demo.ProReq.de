@@ -52,7 +52,7 @@ msgstr ""
 
 #: ../../source/elements/1140.md:30
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup "
+"[Kurierfahrer:innen<sup "
 "class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrer_innen_1120.md)"
 msgstr ""
 

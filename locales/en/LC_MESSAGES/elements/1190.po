@@ -21,17 +21,15 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1190.md:3
-msgid ""
-"CO#1190 Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
-"Schlüsselbrett"
+msgid "CO#1190 Fahrer:innen buchen aus Misstrauen weiter am Schlüsselbrett"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1190.md:14
 msgid ""
-"Viele Fahrerinnen und Fahrer haben vom Ranking „Bleifuß des Monats“ "
-"gehört, bevor die Einigung vom 9. April 2026 bekannt war. Wer der App "
-"misstraut, bucht weiter am Schlüsselbrett. Dann fehlt die Buchung, und "
-"die App findet den Fahrer zur Tatzeit nicht."
+"Viele Fahrer:innen haben vom Ranking „Bleifuß des Monats“ gehört, bevor die"
+" Einigung vom 9. April 2026 bekannt war. Wer der App misstraut, bucht "
+"weiter am Schlüsselbrett. Dann fehlt die Buchung, und die App findet den "
+"Fahrer zur Tatzeit nicht."
 msgstr ""
 "Many drivers heard about the “Lead Foot of the Month” ranking before the "
 "agreement of 9 April 2026 was known. Whoever distrusts the app keeps "

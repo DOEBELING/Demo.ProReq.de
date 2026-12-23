@@ -235,8 +235,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1574.md:64
 msgid ""
-"Die Disponentin oder der Disponent muss für jedes Fahrzeug sehen können, "
-"ob es frei, gebucht, reserviert oder gesperrt ist."
+"Disponent:innen müssen für jedes Fahrzeug sehen können, ob es frei, "
+"gebucht, reserviert oder gesperrt ist."
 msgstr ""
 "The dispatcher shall be able to see for each vehicle whether it is free, "
 "booked, reserved or blocked."
@@ -294,8 +294,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1574.md:69
 msgid ""
-"Die Disponentin oder der Disponent muss zu jedem gebuchten Fahrzeug die "
-"buchende Person und das Ende der Buchung sehen können."
+"Disponent:innen müssen zu jedem gebuchten Fahrzeug die buchende Person und "
+"das Ende der Buchung sehen können."
 msgstr ""
 "The dispatcher shall be able to see, for each booked vehicle, the person "
 "who booked it and the end of the booking."
@@ -339,8 +339,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1574.md:84
 msgid ""
-"Die Disponentin oder der Disponent sollte sehen können, wie viele Stunden"
-" jede Fahrzeugklasse in den letzten 30 Tagen gebucht war."
+"Disponent:innen sollten sehen können, wie viele Stunden jede Fahrzeugklasse"
+" in den letzten 30 Tagen gebucht war."
 msgstr ""
 "The dispatcher should be able to see how many hours each vehicle class "
 "was booked in the last 30 days."
@@ -430,8 +430,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1574.md:103
 msgid ""
-"Die Disponentin oder der Disponent muss das Ende einer laufenden Buchung "
-"verschieben können."
+"Disponent:innen müssen das Ende einer laufenden Buchung verschieben können."
 msgstr "The dispatcher shall be able to move the end of a running booking."
 
 #: ../../source/project-management/slices/1574.md:113

@@ -53,8 +53,7 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1311.md:22
 msgid ""
 "**Fahrer ermitteln.** Petra sucht, wer das Fahrzeug zur Tatzeit gebucht "
-"hatte. Die Fahrerin oder der Fahrer erfährt vom Verstoß und kann "
-"widersprechen."
+"hatte. Diese Person erfährt vom Verstoß und kann widersprechen."
 msgstr ""
 "**Find the driver.** Petra looks up who had booked the vehicle at the "
 "time of the offence. The driver learns about the violation and may "
@@ -71,7 +70,7 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1311.md:26
 msgid ""
 "**Abschließen.** Die Buchhaltung bucht das Geld mit dem Beleg. Bei einer "
-"Privatfahrt zahlt die Fahrerin oder der Fahrer selbst."
+"Privatfahrt zahlen Fahrer:innen selbst."
 msgstr ""
 "**Close.** Accounting books the money with the receipt. For a private "
 "trip, the driver pays."
@@ -183,7 +182,7 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/1311.md:142 ../../source/elements/1311.md:149
-msgid "[PE#1301 Fahrerin oder Fahrer](../Actors/Fahrer_in_1301.md)"
+msgid "[PE#1301 Fahrer:in](../Actors/Fahrer_in_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:143
@@ -206,8 +205,7 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/1311.md:150
-msgid ""
-"[PE#1302 Disponentin oder Disponent](../Actors/Disponent_in_1302.md)"
+msgid "[PE#1302 Disponent:in](../Actors/Disponent_in_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1311.md:151

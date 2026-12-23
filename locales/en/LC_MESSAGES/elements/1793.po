@@ -39,8 +39,8 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1793.md:12
 msgid ""
-"Briefe und Mails an Kundinnen, Kunden und Behörden bleiben beim „Sie“. "
-"Die Fahrerbenennung an die Bußgeldstelle (CX#1754) ist ein solcher Brief."
+"Briefe und Mails an Kund:innen und Behörden bleiben beim „Sie“. Die "
+"Fahrerbenennung an die Bußgeldstelle (CX#1754) ist ein solcher Brief."
 msgstr ""
 "Letters and emails to customers and authorities stay formal (“Sie”). "
 "Naming the driver to the fine office (CX#1754) is such a letter."

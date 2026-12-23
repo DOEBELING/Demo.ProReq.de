@@ -43,11 +43,11 @@ msgid "Textfassung des Diagramms"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:38
-msgid "[PE#1301 Fahrerin oder Fahrer](../elements/1301.md)"
+msgid "[PE#1301 Fahrer:in](../elements/1301.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:39
-msgid "[PE#1302 Disponentin oder Disponent](../elements/1302.md)"
+msgid "[PE#1302 Disponent:in](../elements/1302.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:40
@@ -99,7 +99,7 @@ msgid "Concerns"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:57
-msgid "[Fahrerin oder Fahrer](../elements/1301.md)"
+msgid "[Fahrer:in](../elements/1301.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:58
@@ -117,7 +117,7 @@ msgid ""
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:61
-msgid "[Disponentin oder Disponent](../elements/1302.md)"
+msgid "[Disponent:in](../elements/1302.md)"
 msgstr ""
 
 #: ../../source/architecture/03-context-and-scope.md:62

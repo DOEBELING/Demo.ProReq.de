@@ -120,8 +120,8 @@ msgstr "Tests before use"
 
 #: ../../source/context/communication-strategy/assignment.md:29
 msgid ""
-"Plakat und Merkblatt zeigt Petra Wendel (PE#1106) zwei Wochen vorher fünf"
-" Fahrerinnen und Fahrern. Sie fragt, was hängen bleibt."
+"Plakat und Merkblatt zeigt Petra Wendel (PE#1106) zwei Wochen vorher fünf "
+"Fahrer:innen. Sie fragt, was hängen bleibt."
 msgstr ""
 "Two weeks before, Petra Wendel (PE#1106) shows the poster and the leaflet"
 " to five drivers. She asks what sticks."

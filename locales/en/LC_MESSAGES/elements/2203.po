@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/2203.md
-msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."
+msgid "Fahrer:innen brauchen für die nächste Tour ein Fahrzeug."
 msgstr "A driver needs a vehicle for the next route."
 
 #: ../../source/elements/2203.md

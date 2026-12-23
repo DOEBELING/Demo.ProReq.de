@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1014.md:10
 msgid ""
-"Alle Fahrerinnen und Fahrer buchen ihre Fahrzeuge ab diesem Tag in der "
-"App. Die Fuhrparkleitung erfasst Strafzettel nur noch dort."
+"Alle Fahrer:innen buchen ihre Fahrzeuge ab diesem Tag in der App. Die "
+"Fuhrparkleitung erfasst Strafzettel nur noch dort."
 msgstr ""
 "From this day all drivers book their vehicles in the app. Fleet "
 "management records tickets only there."

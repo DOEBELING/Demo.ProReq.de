@@ -106,7 +106,7 @@ msgstr ""
 
 #: ../../source/elements/1613.md:56
 msgid ""
-"[Fahrerinnen und Fahrer haben ein verwaltetes Smartphone<sup "
+"[Fahrer:innen haben ein verwaltetes Smartphone<sup "
 "class=\"proreq-id\">RQ#1621</sup>](../Beschreibung_der_Ausgangssituation_Ist_Zustand/Fahrer_innen_haben_ein_verwaltetes_Smartphone_1621.md)"
 msgstr ""
 

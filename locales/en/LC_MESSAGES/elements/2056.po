@@ -73,7 +73,7 @@ msgstr ""
 "cost centre are fixed."
 
 #: ../../source/elements/2056.md:91
-msgid "[PE#1301 Fahrerin oder Fahrer](1301.md)"
+msgid "[PE#1301 Fahrer:in](1301.md)"
 msgstr ""
 
 #: ../../source/elements/2056.md:92 ../../source/elements/2056.md:95
@@ -105,7 +105,7 @@ msgid "Supporting Actor"
 msgstr ""
 
 #: ../../source/elements/2056.md:100 ../../source/elements/2056.md:112
-msgid "[PE#1302 Disponentin oder Disponent](1302.md)"
+msgid "[PE#1302 Disponent:in](1302.md)"
 msgstr ""
 
 #: ../../source/elements/2056.md:102 ../../source/elements/2056.md:108

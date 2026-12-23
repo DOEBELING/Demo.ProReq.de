@@ -163,8 +163,8 @@ msgstr ""
 
 #: ../../source/elements/1532.md:49
 msgid ""
-"Wenn eine Fahrerin oder ein Fahrer die Schnittstelle des Backends direkt "
-"aufruft, muss das Backend die Verstöße anderer Personen verweigern."
+"Wenn Fahrer:innen die Schnittstelle des Backends direkt aufrufen, muss das "
+"Backend die Verstöße anderer Personen verweigern."
 msgstr ""
 "When a driver calls the backend interface directly, the backend shall "
 "refuse the violations of other people."

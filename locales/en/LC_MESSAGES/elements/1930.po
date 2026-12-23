@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source-de/elements/1930.md:11
 msgid ""
-"Die App muss einer Fahrerin oder einem Fahrer auf Anfrage eine Liste "
-"aller zu ihr oder ihm gespeicherten Daten zeigen."
+"Die App muss Fahrer:innen auf Anfrage eine Liste aller Daten zeigen, die zu"
+" ihnen gespeichert sind."
 msgstr ""
 "On request, the app shall show a driver a list of all data stored about "
 "them."

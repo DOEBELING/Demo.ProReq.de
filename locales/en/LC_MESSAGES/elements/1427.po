@@ -26,8 +26,7 @@ msgstr ""
 
 #: ../../source/elements/1427.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer muss die eigene laufende Buchung jederzeit "
-"beenden können."
+"Fahrer:innen müssen die eigene laufende Buchung jederzeit beenden können."
 msgstr "The driver shall be able to end their own current booking at any time."
 
 #: ../../source/elements/1427.md:11

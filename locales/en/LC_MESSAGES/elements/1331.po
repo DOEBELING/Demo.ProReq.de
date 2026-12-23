@@ -196,8 +196,8 @@ msgstr ""
 
 #: ../../source/elements/1331.md:58
 msgid ""
-"Wenn die Fahrerin oder der Fahrer für heute eine Reservierung hat, muss "
-"die Fuhrpark-App diese Reservierung vor den freien Fahrzeugen zeigen."
+"Wenn Fahrer:innen für heute eine Reservierung haben, muss die Fuhrpark-App "
+"diese Reservierung vor den freien Fahrzeugen zeigen."
 msgstr ""
 "If the driver has a reservation for today, the Fleet App shall show this "
 "reservation before the free vehicles."
@@ -242,8 +242,8 @@ msgstr ""
 
 #: ../../source/elements/1331.md:63
 msgid ""
-"Die Fahrerin oder der Fahrer muss eine eigene offene Reservierung mit "
-"einem Schritt übernehmen können."
+"Fahrer:innen müssen eine eigene offene Reservierung mit einem Schritt "
+"übernehmen können."
 msgstr "The driver shall be able to take over an own open reservation in one step."
 
 #~ msgid ""

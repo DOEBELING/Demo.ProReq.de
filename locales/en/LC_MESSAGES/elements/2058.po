@@ -38,9 +38,9 @@ msgstr ""
 
 #: ../../../../../de/User_Journeys/Use_Cases/Abholung_und_Zustellung_melden_2058.md:19
 msgid ""
-"Die Fahrerin oder der Fahrer meldet in der Fuhrpark-App, dass eine "
-"Sendung abgeholt oder zugestellt ist. Der Empfänger unterschreibt auf dem"
-" Smartphone. Der Lieferschein aus Papier entfällt."
+"Fahrer:innen melden in der Fuhrpark-App, dass eine Sendung abgeholt oder "
+"zugestellt ist. Der Empfänger unterschreibt auf dem Smartphone. Der "
+"Lieferschein aus Papier entfällt."
 msgstr ""
 "The driver reports in the Fleet App that a shipment is picked up or "
 "delivered. The recipient signs on the smartphone. The delivery note on "

@@ -177,8 +177,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1583.md:58
 msgid ""
-"Die Fuhrpark-App muss eine Fahrerin oder einen Fahrer nur nach eigener "
-"Zustimmung am Schutzengel des Monats teilnehmen lassen."
+"Die Fuhrpark-App muss Fahrer:innen nur nach eigener Zustimmung am "
+"Schutzengel des Monats teilnehmen lassen."
 msgstr ""
 "The Fleet App shall let a driver take part in Guardian Angel of the Month"
 " only with their own consent."
@@ -228,8 +228,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1583.md:63
 msgid ""
-"Die Fahrerin oder der Fahrer muss die Teilnahme am Schutzengel des Monats"
-" jederzeit beenden können."
+"Fahrer:innen müssen die Teilnahme am Schutzengel des Monats jederzeit "
+"beenden können."
 msgstr ""
 "The driver shall be able to end taking part in the Guardian Angel of the "
 "Month at any time."

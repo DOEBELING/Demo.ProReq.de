@@ -54,7 +54,7 @@ msgid "„du“ (RQ#1793)"
 msgstr "informal “you” (“du”, RQ#1793)"
 
 #: ../../source/context/language-and-tone.md:15
-msgid "Briefe und Mails an Kundinnen und Kunden"
+msgid "Briefe und Mails an Kund:innen"
 msgstr "Letters and emails to customers"
 
 #: ../../source/context/language-and-tone.md:15
@@ -147,14 +147,13 @@ msgstr "Gender-fair language"
 
 #: ../../source/context/language-and-tone.md:34
 msgid ""
-"Die Marke schreibt Paarformen oder neutrale Formen, nie ein "
-"Gendersternchen (RQ#1800). In der App ist die direkte Anrede oft der "
-"kürzeste Weg: „Dein Fahrzeug“ statt „Fahrzeug der Fahrerin oder des "
-"Fahrers“."
+"Die Marke schreibt neutrale Formen oder den Doppelpunkt, nie Paarformen "
+"oder ein Gendersternchen (RQ#1800). In der App ist die direkte Anrede oft "
+"der kürzeste Weg: „Dein Fahrzeug“ statt „Fahrzeug der Fahrer:innen“."
 msgstr ""
-"The brand writes pair forms or neutral forms, never a gender star "
-"(RQ#1800). In the app, addressing the reader directly is often the "
-"shortest way: “Your vehicle” instead of “the driver's vehicle”."
+"The brand writes neutral forms or the colon, never pair forms or a gender "
+"star (RQ#1800). In the app, addressing the reader directly is often the "
+"shortest way: “Your vehicle” instead of “the drivers' vehicle”."
 
 #: ../../source/context/language-and-tone.md:36
 msgid "Schreibweisen"

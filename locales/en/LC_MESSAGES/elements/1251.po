@@ -26,7 +26,7 @@ msgstr ""
 
 #: ../../source/elements/1251.md:8
 msgid ""
-"Die Zusage eines Fahrzeugs an eine Fahrerin oder einen Fahrer für einen "
+"Die Zusage eines Fahrzeugs an eine Person aus dem Fahrdienst für einen "
 "Zeitraum, als Dienstfahrt oder als Privatfahrt."
 msgstr ""
 "The promise of a vehicle to a driver for a period of time, as a business "

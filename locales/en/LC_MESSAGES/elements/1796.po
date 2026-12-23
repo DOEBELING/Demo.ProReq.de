@@ -27,7 +27,7 @@ msgstr ""
 #: ../../source-de/elements/1796.md:8
 msgid ""
 "Ein Wortspiel mit „Bleifuß“ meint immer die Marke oder den Kurierdienst, "
-"nie eine einzelne Fahrerin oder einen einzelnen Fahrer."
+"nie einzelne Fahrer:innen."
 msgstr ""
 "A pun on “Bleifuß” always means the brand or the courier service, never a"
 " single driver."

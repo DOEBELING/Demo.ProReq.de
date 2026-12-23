@@ -56,8 +56,8 @@ msgstr ""
 
 #: ../../source/elements/1375.md:8
 msgid ""
-"Petra hat die Fahrerinnen und Fahrer ohne Tempoverstoß, die teilnehmen, "
-"vor dem ganzen Team geehrt."
+"Petra hat die Fahrer:innen ohne Tempoverstoß, die teilnehmen, vor dem "
+"ganzen Team geehrt."
 msgstr ""
 "Petra has honoured the participating drivers without a speeding violation"
 " in front of the whole team."

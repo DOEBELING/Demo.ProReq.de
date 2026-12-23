@@ -167,7 +167,7 @@ msgid "Mai 2026"
 msgstr ""
 
 #: ../../source/context/project-execution.md:36
-msgid "Firmenkonto mit zweitem Faktor für alle Fahrerinnen und Fahrer (RQ#1622)"
+msgid "Firmenkonto mit zweitem Faktor für alle Fahrer:innen (RQ#1622)"
 msgstr "Company account with a second factor for all drivers (RQ#1622)"
 
 #: ../../source/context/project-execution.md:36

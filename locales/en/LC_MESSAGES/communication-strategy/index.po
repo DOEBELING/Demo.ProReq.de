@@ -657,7 +657,7 @@ msgid "<span class=\"c-id\">RQ#1416</span>"
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:223
-msgid "[Für eine Fahrerin oder einen Fahrer reservieren](../elements/1417.md)"
+msgid "[Für bestimmte Fahrer:innen reservieren](../elements/1417.md)"
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:224
@@ -743,8 +743,8 @@ msgstr ""
 
 #: ../../source/communication-strategy/index.md:270
 msgid ""
-"[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
-" Lenas Kolleginnen und Kollegen sehen nicht, wer wann wohin fährt."
+"[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md): "
+"Lenas Kolleg:innen sehen nicht, wer wann wohin fährt."
 msgstr ""
 "[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
 "Lena's colleagues do not see who drives where and when."
@@ -1033,7 +1033,7 @@ msgstr ""
 "hearing form and the penalty notice of a violation in one place."
 
 #: ../../source/communication-strategy/index.md:417
-msgid "[Strafzettel von der Fahrerin oder vom Fahrer](../elements/1443.md)"
+msgid "[Strafzettel von Fahrer:innen](../elements/1443.md)"
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:418
@@ -1676,7 +1676,7 @@ msgstr ""
 #: ../../source/communication-strategy/index.md:803
 msgid ""
 "Ein Wortspiel mit „Bleifuß“ meint immer die Marke oder den Kurierdienst, "
-"nie eine einzelne Fahrerin oder einen einzelnen Fahrer."
+"nie einzelne Fahrer:innen."
 msgstr ""
 "A pun on “Bleifuß” always means the brand or the courier service, never a"
 " single driver."
@@ -1707,11 +1707,12 @@ msgstr ""
 
 #: ../../source/communication-strategy/index.md:815
 msgid ""
-"Texte der Marke nennen Gruppen in der Paarform oder einer neutralen Form "
-"und verwenden kein Gendersternchen und keinen Doppelpunkt im Wort."
+"Texte der Marke nennen Gruppen in einer neutralen Form oder mit "
+"Doppelpunkt, z. B. „Fahrer:innen“, und verwenden weder die Paarform noch "
+"ein Gendersternchen."
 msgstr ""
-"Brand texts name groups in the pair form or a neutral form and use no "
-"gender star and no colon inside the word."
+"Brand texts name groups in a neutral form or with a colon, e.g. "
+"“Fahrer:innen” (drivers), and use neither the pair form nor a gender star."
 
 #: ../../source/communication-strategy/index.md:818
 msgid ""
@@ -1771,8 +1772,8 @@ msgstr ""
 
 #: ../../source/communication-strategy/index.md:852
 msgid ""
-"Anteil der Fahrerinnen und Fahrer, die in der anonymen Umfrage des "
-"Betriebsrats der Aussage zustimmen: Die App dient der Überwachung"
+"Anteil der Fahrer:innen, die in der anonymen Umfrage des Betriebsrats der "
+"Aussage zustimmen: Die App dient der Überwachung"
 msgstr ""
 "Share of drivers who agree with this statement in the works council's "
 "anonymous survey: The app is used for surveillance"
@@ -1801,8 +1802,8 @@ msgstr ""
 
 #: ../../source/communication-strategy/index.md:860
 msgid ""
-"Anteil der Fahrerinnen und Fahrer, die in der Umfrage des Betriebsrats "
-"zustimmen: Der Schutzengel des Monats ist eine faire Anerkennung"
+"Anteil der Fahrer:innen, die in der Umfrage des Betriebsrats zustimmen: Der"
+" Schutzengel des Monats ist eine faire Anerkennung"
 msgstr ""
 "Share of drivers who agree in the works council's survey: the Guardian "
 "Angel of the Month is a fair recognition"
@@ -1909,7 +1910,7 @@ msgid ""
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:898
-msgid "[Fahrerinnen und Fahrer nutzen die App nicht](../elements/1052.md)"
+msgid "[Fahrer:innen nutzen die App nicht](../elements/1052.md)"
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:900
@@ -1978,16 +1979,16 @@ msgstr ""
 
 #: ../../source/communication-strategy/index.md:911
 msgid ""
-"[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
+"[Fahrer:innen buchen aus Misstrauen weiter am "
 "Schlüsselbrett](../elements/1190.md)"
 msgstr ""
 
 #: ../../source/communication-strategy/index.md:915
 msgid ""
-"Viele Fahrerinnen und Fahrer haben vom Ranking „Bleifuß des Monats“ "
-"gehört, bevor die Einigung vom 9. April 2026 bekannt war. Wer der App "
-"misstraut, bucht weiter am Schlüsselbrett. Dann fehlt die Buchung, und "
-"die App findet den Fahrer zur Tatzeit nicht."
+"Viele Fahrer:innen haben vom Ranking „Bleifuß des Monats“ gehört, bevor die"
+" Einigung vom 9. April 2026 bekannt war. Wer der App misstraut, bucht "
+"weiter am Schlüsselbrett. Dann fehlt die Buchung, und die App findet den "
+"Fahrer zur Tatzeit nicht."
 msgstr ""
 "Many drivers heard about the “Lead Foot of the Month” ranking before the "
 "agreement of 9 April 2026 was known. Whoever distrusts the app keeps "
