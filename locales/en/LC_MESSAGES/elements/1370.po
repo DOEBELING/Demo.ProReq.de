@@ -55,11 +55,11 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1370.md:22
 msgid ""
-"**Verlauf sehen.** Die Fuhrpark-App zeigt den Verlauf seiner letzten "
-"zwölf Monate (RQ#1468, RQ#1930). Dennis geht vorbereitet ins Gespräch."
+"**Verlauf sehen.** Die Fuhrpark-App zeigt den Verlauf seiner letzten zwölf "
+"Monate (RQ#1468). Dennis geht vorbereitet ins Gespräch."
 msgstr ""
 "**See the history.** The Fleet App shows the history of his last twelve "
-"months (RQ#1468, RQ#1930). Dennis goes into the talk well prepared."
+"months (RQ#1468). Dennis goes into the talk well prepared."
 
 #: ../../source/elements/1370.md:10
 msgid ""

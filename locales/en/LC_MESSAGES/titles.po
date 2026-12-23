@@ -2956,3 +2956,12 @@ msgstr "Booking logic covered by tests"
 
 msgid "Monatsauswertung schon mit Version v1"
 msgstr "Monthly evaluation already with version v1"
+
+msgid "Buchung vor der Tour stornieren"
+msgstr "Cancel a booking before the tour"
+
+msgid "Fahrzeug für die Werkstatt sperren"
+msgstr "Block a vehicle for the garage"
+
+msgid "Auskunft zu den eigenen Daten ansehen"
+msgstr "See what data is stored about you"

@@ -20,7 +20,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/26
 Auslöser: Um 7:05 Uhr ruft ein Kunde an und braucht eine Eiltour nach Fürth.
 
 1. **Anmelden.** Gökhan meldet sich mit seinem Firmenkonto an (UC#1329).
-2. **Übersicht öffnen.** Die Fuhrpark-App zeigt Gökhan alle 38 Fahrzeuge mit Kennzeichen und Zustand: frei, gebucht, reserviert oder gesperrt (RQ#1420, RQ#1631, RQ#1923).
+2. **Übersicht öffnen.** Die Fuhrpark-App zeigt Gökhan alle 38 Fahrzeuge mit Kennzeichen und Zustand: frei, gebucht, reserviert oder gesperrt (RQ#1420, RQ#1631).
 3. **Fahrzeug prüfen.** Gökhan sieht beim Sprinter 7, dass Lena ihn bis 17:00 Uhr gebucht hat (RQ#1421, RQ#1422, RQ#1924).
 4. **Neue Buchung sehen.** Bucht jemand ein Fahrzeug, zeigt die Fuhrpark-App die Änderung in der offenen Übersicht (RQ#1423).
 5. **Auslastung ansehen.** Gökhan sieht in der Übersicht auch, wie oft jede Fahrzeugklasse in den letzten 30 Tagen gebucht war (RQ#1424).

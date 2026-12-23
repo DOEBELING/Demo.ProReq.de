@@ -1,0 +1,47 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid ""
+"Zweigt ab in Schritt 4 des Basic Flows „Eigene Tempoverstöße ansehen“ "
+"(FL#1370), wenn Dennis wissen will, was sonst noch über ihn gespeichert "
+"ist."
+msgstr ""
+"Branches off in step 4 of the basic flow “Eigene Tempoverstöße ansehen” "
+"(FL#1370) when Dennis wants to know what else is stored about him."
+
+msgid ""
+"**Auskunft anfordern.** Dennis fordert in der Fuhrpark-App die Liste seiner"
+" Daten an."
+msgstr ""
+"**Ask for the list.** Dennis asks for the list of his data in the Fleet "
+"App."
+
+msgid ""
+"**Liste sehen.** Die Fuhrpark-App zeigt Dennis alle Buchungen, Strafzettel "
+"und Verstöße, die zu ihm gespeichert sind, jeweils mit der Löschfrist "
+"(RQ#1930)."
+msgstr ""
+"**See the list.** The Fleet App shows Dennis all bookings, tickets and "
+"violations stored about him, each with its deletion period (RQ#1930)."
+
+msgid "Weiter mit Schritt 4 des Basic Flows."
+msgstr "Continue with step 4 of the basic flow."

@@ -9,7 +9,7 @@ classification: stakeholder
 effectivity: ">=v2"
 status: specified
 links:
-  belongs_to: [1370]
+  belongs_to: [2232]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/150
 ---
 Die Liste zeigt Buchungen, Strafzettel und Verstöße der Person, jeweils mit Löschfrist. Die Datenschutzbeauftragte (PE#1112) prüft die Liste vor v2.

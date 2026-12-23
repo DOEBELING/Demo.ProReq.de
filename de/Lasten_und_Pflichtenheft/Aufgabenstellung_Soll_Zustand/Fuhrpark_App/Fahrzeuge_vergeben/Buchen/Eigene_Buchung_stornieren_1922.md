@@ -9,7 +9,7 @@ classification: stakeholder
 effectivity: "<=v1"
 status: specified
 links:
-  belongs_to: [1330]
+  belongs_to: [2230]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/148
 ---
 Das Fahrzeug ist danach sofort wieder frei und für alle in der Übersicht sichtbar. Die Disposition sieht die Stornierung mit Zeit und Name.
