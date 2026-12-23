@@ -62,15 +62,15 @@ msgstr ""
 
 #: ../../source/elements/2133.md:26
 msgid ""
-"In Schritt 1 stehen zu jeder Position Datum, Strecke, Kostenstelle und "
-"Preis da. Am Zuschlag steht „14 Minuten Wartezeit“. Die Rechnung zeigt "
-"zwei Summen. In Schritt 3 stehen „kunde-01“ und die Uhrzeit der Freigabe "
-"da."
+"Erwartet: In Schritt 1 stehen zu jeder Position Datum, Strecke, "
+"Kostenstelle und Preis da. Am Zuschlag steht „14 Minuten Wartezeit“. Die "
+"Rechnung zeigt zwei Summen. In Schritt 3 stehen „kunde-01“ und die "
+"Uhrzeit der Freigabe da (RQ#2120, RQ#2121, RQ#2122, RQ#2123, RQ#2124)."
 msgstr ""
-"In step 1, every item shows the date, the route, the cost centre and the "
-"price. The surcharge says \"14 minutes of waiting time\". The invoice "
-"shows two totals. In step 3, \"kunde-01\" and the time of the approval "
-"are shown."
+"Expected: In step 1, every item shows the date, the route, the cost "
+"centre and the price. The surcharge says \"14 minutes of waiting time\". "
+"The invoice shows two totals. In step 3, \"kunde-01\" and the time of the"
+" approval are shown (RQ#2120, RQ#2121, RQ#2122, RQ#2123, RQ#2124)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Sammelrechnung_mit_Zuschlag_freigeben_2133.md:16
 msgid "„kunde-01“ öffnet die Sammelrechnung für Mai."

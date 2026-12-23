@@ -58,11 +58,13 @@ msgstr ""
 
 #: ../../source/elements/2134.md:26
 msgid ""
-"In Schritt 2 stehen die Frage und „A-1007“ zusammen da. Nach Schritt 3 "
-"hat „kunde-01“ eine Nachricht, und die Position zeigt „Prothetik“."
+"Erwartet: In Schritt 2 stehen die Frage und „A-1007“ zusammen da. Nach "
+"Schritt 3 hat „kunde-01“ eine Nachricht, und die Position zeigt "
+"„Prothetik“ (RQ#2125, RQ#2126, RQ#2127, RQ#2128)."
 msgstr ""
-"In step 2, the question and \"A-1007\" are shown together. After step 3, "
-"\"kunde-01\" has a message, and the item shows \"Prothetik\"."
+"Expected: In step 2, the question and \"A-1007\" are shown together. "
+"After step 3, \"kunde-01\" has a message, and the item shows "
+"\"Prothetik\" (RQ#2125, RQ#2126, RQ#2127, RQ#2128)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Falsche_Kostenstelle_berichtigen_2134.md:16
 msgid "„kunde-01“ stellt zur Position „A-1007“ die Frage nach der Kostenstelle."

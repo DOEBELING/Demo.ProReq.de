@@ -63,12 +63,13 @@ msgstr ""
 
 #: ../../source/elements/1501.md:26
 msgid ""
-"Die Buchungen 6:40–8:00 Uhr und 12:00–14:00 Uhr werden gespeichert. Die "
-"Buchung 6:40–8:01 Uhr lehnt die App mit dem Hinweis auf die Reservierung "
-"ab."
+"Erwartet: Die Buchungen 6:40–8:00 Uhr und 12:00–14:00 Uhr werden "
+"gespeichert. Die Buchung 6:40–8:01 Uhr lehnt die App mit dem Hinweis auf "
+"die Reservierung ab (RQ#1405)."
 msgstr ""
-"The bookings 6:40–8:00 and 12:00–14:00 are saved. The app rejects the "
-"booking 6:40–8:01 with a note about the reservation."
+"Expected: The bookings 6:40–8:00 and 12:00–14:00 are saved. The app "
+"rejects the booking 6:40–8:01 with a note about the reservation "
+"(RQ#1405)."
 
 #: ../../../../../elements/1000-1999/1501.md:16
 msgid "Die Fahrerin bucht „N-TE 107“ von 6:40 bis 8:01 Uhr."

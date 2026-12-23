@@ -58,13 +58,15 @@ msgstr ""
 
 #: ../../source/elements/2173.md:26
 msgid ""
-"Spätestens eine Minute nach Schritt 1 ist die Sitzung von „kunde-03“ "
-"beendet. In Schritt 2 lehnt das Kundenportal die Anmeldung ab. In Schritt"
-" 3 lehnt es das Sperren ab und nennt den Grund."
+"Erwartet: Spätestens eine Minute nach Schritt 1 ist die Sitzung von "
+"„kunde-03“ beendet. In Schritt 2 lehnt das Kundenportal die Anmeldung ab."
+" In Schritt 3 lehnt es das Sperren ab und nennt den Grund (RQ#2166, "
+"RQ#2167)."
 msgstr ""
-"At the latest one minute after step 1, the session of \"kunde-03\" is "
-"ended. In step 2, the customer portal refuses the sign-in. In step 3, it "
-"refuses the blocking and names the reason."
+"Expected: At the latest one minute after step 1, the session of "
+"\"kunde-03\" is ended. In step 2, the customer portal refuses the sign-"
+"in. In step 3, it refuses the blocking and names the reason (RQ#2166, "
+"RQ#2167)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Zugang_sperren_und_Verwaltung_behalten_2173.md:16
 msgid "„kunde-01“ sperrt den Zugang „kunde-03“."

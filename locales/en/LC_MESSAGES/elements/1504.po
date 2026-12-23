@@ -62,11 +62,13 @@ msgstr ""
 
 #: ../../source/elements/1504.md:26
 msgid ""
-"Die Buchung ist beendet, „N-TE 107“ ist gesperrt. Beim Mock des Push-"
-"Dienstes kommt innerhalb einer Minute eine Nachricht für „dispo-01“ an."
+"Erwartet: Die Buchung ist beendet, „N-TE 107“ ist gesperrt. Beim Mock des"
+" Push-Dienstes kommt innerhalb einer Minute eine Nachricht für „dispo-01“"
+" an (RQ#1412, RQ#1413, RQ#1414)."
 msgstr ""
-"The booking has ended, and “N-TE 107” is blocked. In the mock of the push"
-" service, a message for “dispo-01” arrives within one minute."
+"Expected: The booking has ended, and “N-TE 107” is blocked. In the mock "
+"of the push service, a message for “dispo-01” arrives within one minute "
+"(RQ#1412, RQ#1413, RQ#1414)."
 
 #: ../../../../../elements/1000-1999/1504.md:16
 msgid "Die Fahrerin meldet den fehlenden Schlüssel."

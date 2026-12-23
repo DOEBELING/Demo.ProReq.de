@@ -62,11 +62,11 @@ msgstr ""
 
 #: ../../source/elements/1518.md:26
 msgid ""
-"Die App lehnt „nein“ ab und nimmt „Übergabe 14 Uhr“ an. Die "
-"Fuhrparkleitung sieht die Begründung neben der Buchung."
+"Erwartet: Die App lehnt „nein“ ab und nimmt „Übergabe 14 Uhr“ an. Die "
+"Fuhrparkleitung sieht die Begründung neben der Buchung (RQ#1451)."
 msgstr ""
-"The app rejects “no” and accepts “handover at 2 pm”. Fleet management "
-"sees the reason next to the booking."
+"Expected: The app rejects “no” and accepts “handover at 2 pm”. Fleet "
+"management sees the reason next to the booking (RQ#1451)."
 
 #: ../../../../../elements/1000-1999/1518.md:16
 msgid "Der Fahrer wählt „Ich bin nicht gefahren“ und gibt „nein“ ein."

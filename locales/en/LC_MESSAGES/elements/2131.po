@@ -58,11 +58,13 @@ msgstr ""
 
 #: ../../source/elements/2131.md:26
 msgid ""
-"Nach Schritt 1 steht an „A-1006“ eine Wartezeit von 9 Minuten ohne "
-"Zuschlag. Nach Schritt 2 stehen an „A-1007“ 14 Minuten und ein Zuschlag."
+"Erwartet: Nach Schritt 1 steht an „A-1006“ eine Wartezeit von 9 Minuten "
+"ohne Zuschlag. Nach Schritt 2 stehen an „A-1007“ 14 Minuten und ein "
+"Zuschlag (RQ#2113, RQ#2114)."
 msgstr ""
-"After step 1, \"A-1006\" has a waiting time of 9 minutes without a "
-"surcharge. After step 2, \"A-1007\" has 14 minutes and a surcharge."
+"Expected: After step 1, \"A-1006\" has a waiting time of 9 minutes "
+"without a surcharge. After step 2, \"A-1007\" has 14 minutes and a "
+"surcharge (RQ#2113, RQ#2114)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Zuschlag_erst_ab_der_elften_Minute_2131.md:16
 msgid "„fahrerin-01“ erfasst an „A-1006“ 9 Minuten Wartezeit."

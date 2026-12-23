@@ -58,11 +58,11 @@ msgstr ""
 
 #: ../../source/elements/2095.md:26
 msgid ""
-"Nach Schritt 1 nennt das Kundenportal 11:30 bis 12:00 Uhr. Nach Schritt 2"
-" steht dieses Zeitfenster im Kurierauftrag."
+"Erwartet: Nach Schritt 1 nennt das Kundenportal 11:30 bis 12:00 Uhr. Nach"
+" Schritt 2 steht dieses Zeitfenster im Kurierauftrag (RQ#2076)."
 msgstr ""
-"After step 1, the customer portal names 11:30 to 12:00. After step 2, "
-"this time slot is in the courier order."
+"Expected: After step 1, the customer portal names 11:30 to 12:00. After "
+"step 2, this time slot is in the courier order (RQ#2076)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Volles_Zeitfenster_fuehrt_zum_naechsten_freien_2095.md:16
 msgid "„kunde-01“ wählt das Zeitfenster 11:00 bis 11:30 Uhr."

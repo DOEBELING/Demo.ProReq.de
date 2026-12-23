@@ -64,11 +64,11 @@ msgstr ""
 
 #: ../../source/elements/1515.md:26
 msgid ""
-"Im Eingang der Fuhrparkleitung liegt ein Foto mit „fahrerin-01“ als "
-"Absenderin."
+"Erwartet: Im Eingang der Fuhrparkleitung liegt ein Foto mit „fahrerin-01“"
+" als Absenderin (RQ#1443, RQ#1444)."
 msgstr ""
-"In fleet management's inbox there is a photo with “fahrerin-01” as the "
-"sender."
+"Expected: In fleet management's inbox there is a photo with “fahrerin-01”"
+" as the sender (RQ#1443, RQ#1444)."
 
 #: ../../../../../elements/1000-1999/1515.md:16
 msgid "Die Fahrerin fotografiert „verwarnung-01.jpg“ und schickt es."

@@ -62,11 +62,12 @@ msgstr ""
 
 #: ../../source/elements/1524.md:26
 msgid ""
-"Nach der Anmeldung nimmt die Fahrerin teil; nach dem Austritt ist sie "
-"nicht mehr unter den Kandidaten der Fuhrparkleitung."
+"Erwartet: Nach der Anmeldung nimmt die Fahrerin teil; nach dem Austritt "
+"ist sie nicht mehr unter den Kandidaten der Fuhrparkleitung (RQ#1469, "
+"RQ#1470)."
 msgstr ""
-"After signing up, the driver takes part; after leaving, she is no longer "
-"among fleet management's candidates."
+"Expected: After signing up, the driver takes part; after leaving, she is "
+"no longer among fleet management's candidates (RQ#1469, RQ#1470)."
 
 #: ../../../../../elements/1000-1999/1524.md:16
 msgid "Die Fahrerin meldet sich an."
