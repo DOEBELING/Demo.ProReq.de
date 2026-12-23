@@ -2,7 +2,7 @@
 id: 1934
 type: requirement
 title: Strafzettel-Foto an die Texterkennung übergeben
-statement: Die App muss das Foto eines Strafzettels an den Texterkennungsdienst in der EU senden und Aktenzeichen, Tatzeit und Kennzeichen aus der Antwort übernehmen.
+statement: Die App muss das Foto eines Strafzettels an den Texterkennungsdienst in der EU senden und Kennzeichen, Tatzeit, Tatort, Aktenzeichen, Betrag und Frist aus der Antwort übernehmen.
 home_topic: app-erfassen
 level: system
 classification: stakeholder

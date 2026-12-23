@@ -9,10 +9,10 @@ Die Fuhrpark-App tauscht mit vier Systemen außerhalb des Produkts Daten aus, da
 
 | System | Richtung | Was fließt |
 |---|---|---|
-| Firmenkonto (CX#1601) | App holt | Anmeldung, Kennung, Name und Rolle der Person |
-| Push-Dienst der Mobilplattformen (CX#1602) | App sendet | Hinweise mit internen Nummern, nie mit Namen |
+| Firmenkonto (CX#1601) | App holt | Anmeldung mit Name, Personalnummer und Rolle der Person; ab v2 auch die Kennung |
+| Push-Dienst der Mobilplattformen (CX#1602) | App sendet und holt | Hinweise mit internen Nummern hin, nie mit Namen; Bestätigung der Zustellung zurück |
 | Lohnbuchhaltung (CX#1603) | App sendet | einmal im Monat die Liste der bezahlten Bußgelder |
-| Texterkennungsdienst (CX#1604) | App sendet und holt | Foto eines Strafzettels hin, Aktenzeichen, Tatzeit und Kennzeichen zurück |
+| Texterkennungsdienst (CX#1604) | App sendet und holt | Foto eines Strafzettels hin; Kennzeichen, Tatzeit, Tatort, Aktenzeichen, Betrag und Frist zurück |
 | Finanzbuchhaltung (CX#2102) | Kundenportal sendet | jede versendete Sammelrechnung mit Kundennummer, Betrag und Fälligkeit |
 
 - Anmeldung am Firmenkonto (RQ#1931)
