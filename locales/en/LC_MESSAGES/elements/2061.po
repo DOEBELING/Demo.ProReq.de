@@ -101,3 +101,5 @@ msgstr ""
 "Aylin has ordered a courier trip at a fixed price and knows the time slot"
 " of the pickup."
 
+msgid "Übergreifende Anforderungen: RQ#2093, RQ#2139."
+msgstr "Overarching requirements: RQ#2093, RQ#2139."

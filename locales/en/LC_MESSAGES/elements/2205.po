@@ -120,3 +120,6 @@ msgid ""
 msgstr ""
 "**Book the fine.** Sandra books the warning charge or the fine with the "
 "receipt."
+
+msgid "Übergreifende Anforderungen: RQ#1639."
+msgstr "Overarching requirements: RQ#1639."
