@@ -333,11 +333,11 @@ msgstr ""
 
 #: ../../source/project-management/slices/1576.md:88
 msgid ""
-"Die Fuhrpark-App muss das Foto eines Strafzettels unverändert als Beleg "
-"zum Fall speichern."
+"Die Fuhrpark-App muss das Foto eines Strafzettels mit unverändertem "
+"Bildinhalt und ohne EXIF-Daten als Beleg zum Fall speichern."
 msgstr ""
-"The Fleet App shall store the photo of a ticket unchanged as a receipt "
-"for the case."
+"The Fleet App shall store the photo of a ticket as a receipt for the case, "
+"with unchanged image content and without EXIF data."
 
 #: ../../source/project-management/slices/1576.md:93
 msgid "Strafzettel kommt von der Fahrerin (FL#1353)"

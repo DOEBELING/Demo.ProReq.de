@@ -64,20 +64,20 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1350.md:24
 msgid ""
 "**Frist zeigen.** Die Fuhrpark-App zeigt die Frist für die Antwort: fünf "
-"Arbeitstage ab Eingang, also bis 24.03.2026 (RQ#1438, RQ#1236)."
+"Arbeitstage ab Eingang, also bis 24.03.2026 (RQ#1438, RQ#1236). Der Brief "
+"ist erfasst, und die Frist läuft sichtbar mit."
 msgstr ""
 "**Show the deadline.** The Fleet App shows the deadline for the answer: "
-"five working days from receipt, so by 24.03.2026 (RQ#1438, RQ#1236)."
+"five working days from receipt, so by 24.03.2026 (RQ#1438, RQ#1236). The "
+"letter is recorded, and the deadline runs visibly alongside."
 
 #: ../../../../../elements/1000-1999/1350.md:25
 msgid ""
 "**Fall anlegen.** Die Fuhrpark-App legt den Fall mit dem Foto als Beleg an "
-"(RQ#1439, RQ#1237, RQ#1638). Der Brief ist erfasst, und die Frist läuft "
-"sichtbar mit."
+"(RQ#1439, RQ#1237, RQ#1638)."
 msgstr ""
 "**Create the case.** The Fleet App creates the case with the photo as a "
-"receipt (RQ#1439, RQ#1237, RQ#1638). The letter is recorded, and the "
-"deadline runs visibly alongside."
+"receipt (RQ#1439, RQ#1237, RQ#1638)."
 
 #: ../../source/elements/1350.md:8
 msgid ""
@@ -348,11 +348,11 @@ msgstr ""
 
 #: ../../source/elements/1350.md:84
 msgid ""
-"Die Fuhrpark-App muss das Foto eines Strafzettels unverändert als Beleg "
-"zum Fall speichern."
+"Die Fuhrpark-App muss das Foto eines Strafzettels mit unverändertem "
+"Bildinhalt und ohne EXIF-Daten als Beleg zum Fall speichern."
 msgstr ""
-"The Fleet App shall store the photo of a ticket unchanged as a receipt "
-"for the case."
+"The Fleet App shall store the photo of a ticket as a receipt for the case, "
+"with unchanged image content and without EXIF data."
 
 #~ msgid ""
 #~ "<span class=\"tt-c\" hidden "

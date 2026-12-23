@@ -26,11 +26,11 @@ msgstr ""
 
 #: ../../source/elements/1439.md:8
 msgid ""
-"Die Fuhrpark-App muss das Foto eines Strafzettels unverändert als Beleg "
-"zum Fall speichern."
+"Die Fuhrpark-App muss das Foto eines Strafzettels mit unverändertem "
+"Bildinhalt und ohne EXIF-Daten als Beleg zum Fall speichern."
 msgstr ""
-"The Fleet App shall store the photo of a ticket unchanged as a receipt "
-"for the case."
+"The Fleet App shall store the photo of a ticket as a receipt for the case, "
+"with unchanged image content and without EXIF data."
 
 #: ../../source/elements/1439.md:11
 msgid "Angaben"
