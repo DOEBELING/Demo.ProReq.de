@@ -1,0 +1,52 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:58+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2141.md:3
+msgid "FL#2141 Der Treuebonus steht auf der Rechnung"
+msgstr ""
+
+#: ../../../../../de/User_Journeys/Use_Cases/Der_Treuebonus_steht_auf_der_Rechnung_2141.md:14
+msgid "wenn das Dentallabor im Mai mindestens 20 Sendungen hatte."
+msgstr "When the dental lab had at least 20 shipments in May."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Der_Treuebonus_steht_auf_der_Rechnung_2141.md:16
+msgid ""
+"**Treuebonus sehen.** Das Kundenportal zeigt Aylin den Treuebonus für 22 "
+"Sendungen als eigene Zeile (RQ#2142, RQ#2140)."
+msgstr ""
+"**See the loyalty bonus.** The customer portal shows Aylin the loyalty "
+"bonus for 22 shipments as a line of its own (RQ#2142, RQ#2140)."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Der_Treuebonus_steht_auf_der_Rechnung_2141.md:17
+msgid ""
+"**Chefin informieren.** Aylin zeigt ihrer Chefin die Gutschrift für die "
+"Firma."
+msgstr "**Inform the boss.** Aylin shows her boss the credit for the company."
+
+#: ../../../../../de/User_Journeys/Use_Cases/Der_Treuebonus_steht_auf_der_Rechnung_2141.md:18
+msgid ""
+"**Gutschrift buchen.** Das Kundenportal übergibt den Treuebonus mit der "
+"Sammelrechnung an die Finanzbuchhaltung (RQ#2143)."
+msgstr ""
+"**Post the credit.** The customer portal hands the loyalty bonus over to "
+"Financial accounting with the collective invoice (RQ#2143)."
+

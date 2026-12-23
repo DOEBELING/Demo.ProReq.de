@@ -1,0 +1,86 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:58+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2148.md:3
+msgid "CS#2148 Rechnung zum Anfassen beim Kundenbesuch"
+msgstr ""
+
+#: ../../../../../de/Kommunikationsstrategie/Kommunikationsmassnahmen/Rechnung_zum_Anfassen_beim_Kundenbesuch_2148.md:17
+msgid ""
+"Ines Hartwig (PE#2027) bringt kein Geschenk mit. Sie zeigt den Treuebonus"
+" als Zeile auf der Rechnung."
+msgstr ""
+"Ines Hartwig (PE#2027) brings no gift. She shows the loyalty bonus as a "
+"line on the invoice."
+
+#: ../../source/elements/2148.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/2148.md:18
+msgid "Kommunikationsinstrument"
+msgstr ""
+
+#: ../../source/elements/2148.md:19
+msgid "personale Kommunikation"
+msgstr ""
+
+#: ../../source/elements/2148.md:20
+msgid "Kommunikationsmittel"
+msgstr ""
+
+#: ../../source/elements/2148.md:21
+msgid ""
+"Ines Hartwig öffnet beim Besuch die letzte Rechnung des Kunden im "
+"Kundenportal und lässt ihn drei Zeilen selbst erklären"
+msgstr ""
+"During the visit, Ines Hartwig opens the last invoice of the customer in "
+"the customer portal and lets them explain three lines themselves"
+
+#: ../../source/elements/2148.md:22
+msgid "Kommunikationsträger"
+msgstr ""
+
+#: ../../source/elements/2148.md:23
+msgid "Besuch bei den 40 Kunden mit täglichen Sendungen"
+msgstr "Visit to the 40 customers with daily shipments"
+
+#: ../../source/elements/2148.md:24
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source/elements/2148.md:25
+msgid "Kaufentscheidungsphase"
+msgstr ""
+
+#: ../../source/elements/2148.md:26
+msgid "Zeitpunkt"
+msgstr ""
+
+#: ../../source/elements/2148.md:27
+msgid "März und April 2027, vor dem Start des Kundenportals"
+msgstr "March and April 2027, before the start of the customer portal"
+
+#: ../../source/elements/2148.md:30
+msgid "Verknüpfungen"
+msgstr ""
+

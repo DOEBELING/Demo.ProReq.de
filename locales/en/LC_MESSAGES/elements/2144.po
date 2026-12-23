@@ -1,0 +1,129 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:58+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2144.md:3
+msgid "ARC9#2144 Der Treuebonus entsteht in der Abrechnung"
+msgstr ""
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:10
+msgid "Kontext"
+msgstr ""
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:12
+msgid ""
+"Der Prototyp zählt bei jeder Bestellung Punkte und speichert sie je "
+"Person. Der vorläufige Weg ist ein Treuebonus für die Firma (CO#2137). "
+"Dafür muss das Kundenportal die zugestellten Sendungen eines Monats "
+"kennen."
+msgstr ""
+"The prototype counts points with every order and stores them per person. "
+"The provisional way is a loyalty bonus for the company (CO#2137). For "
+"this, the customer portal has to know the delivered shipments of a month."
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:14
+msgid "Entscheidungstreiber"
+msgstr ""
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:16
+msgid "Der Treuebonus steht als eigene Zeile auf der Sammelrechnung (RQ#2142)."
+msgstr ""
+"The loyalty bonus is a line of its own on the collective invoice "
+"(RQ#2142)."
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:17
+msgid "Die Finanzbuchhaltung bekommt eine Gutschrift (RQ#2143)."
+msgstr "Financial accounting gets a credit (RQ#2143)."
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:18
+msgid "Gezählt werden zugestellte Sendungen, keine Bestellungen (RQ#2140)."
+msgstr "Delivered shipments count, not orders (RQ#2140)."
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:20
+msgid "Optionen"
+msgstr ""
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:22
+msgid ""
+"**A:** Das Kundenportal berechnet den Treuebonus einmal im Monat, wenn es"
+" die Sammelrechnung erstellt."
+msgstr ""
+"**A:** The customer portal calculates the loyalty bonus once a month, "
+"when it creates the collective invoice."
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:23
+msgid ""
+"**B:** Das Kundenportal führt ein Punktekonto und zählt bei jeder "
+"Bestellung."
+msgstr ""
+"**B:** The customer portal keeps a points account and counts with every "
+"order."
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:24
+msgid "**C:** Die Buchhaltung trägt den Treuebonus von Hand ein."
+msgstr "**C:** Accounting enters the loyalty bonus by hand."
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:26
+msgid "Entscheidung"
+msgstr ""
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:28
+msgid ""
+"A. Beim Erstellen der Sammelrechnung stehen alle zugestellten Sendungen "
+"fest. Ein eigener Speicher ist nicht nötig."
+msgstr ""
+"A. When the collective invoice is created, all delivered shipments are "
+"known. No store of its own is needed."
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:30
+msgid ""
+"B verliert, weil ein Punktekonto stornierte Fahrten zurückrechnen muss "
+"und Daten je Person sammelt. C verliert, weil Handarbeit bei 600 "
+"Rechnungen Fehler macht. Wählt Heiko Bleifuß Punkte für die Person, gilt "
+"diese Entscheidung nicht mehr."
+msgstr ""
+"B loses, because a points account has to take back cancelled trips and "
+"collects data per person. C loses, because manual work on 600 invoices "
+"leads to mistakes. If Heiko Bleifuß chooses points for the person, this "
+"decision no longer holds."
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:32
+msgid "Konsequenzen"
+msgstr ""
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:34
+msgid "Gut: Es entstehen keine neuen Daten über Personen."
+msgstr "Good: No new data about persons arises."
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:35
+msgid "Gut: Eine Stornierung braucht keine Sonderbehandlung."
+msgstr "Good: A cancellation needs no special treatment."
+
+#: ../../../../../de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md:36
+msgid "Schlecht: Der Geschäftskunde sieht den Treuebonus erst am Monatsende."
+msgstr ""
+"Bad: The business customer sees the loyalty bonus only at the end of the "
+"month."
+
+#: ../../source/elements/2144.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

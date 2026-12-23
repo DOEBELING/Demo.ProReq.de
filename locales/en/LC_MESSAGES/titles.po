@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-22 23:51+0000\n"
+"POT-Creation-Date: 2026-12-22 23:58+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -275,6 +275,10 @@ msgstr "Bleifuß Orange on white has too little contrast for text"
 msgid "Bleifuß-Orange nur als Akzent"
 msgstr "Bleifuß Orange only as an accent"
 
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Bonuspunkte_fuer_jede_Bestellung_2135.md
+msgid "Bonuspunkte für jede Bestellung"
+msgstr "Bonus points for every order"
+
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchende_Person_und_Ende_zeigen_1421.md
 msgid "Buchende Person und Ende zeigen"
 msgstr "Show booking person and end"
@@ -491,9 +495,21 @@ msgstr "The mock of the text recognition behaves differently from the real servi
 msgid "Der Monatsabschluss im Fuhrpark"
 msgstr "Month-end closing in the fleet"
 
+#: de/Architektur/Architecture_Decisions/Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md
+msgid "Der Treuebonus entsteht in der Abrechnung"
+msgstr "The loyalty bonus arises in the settlement"
+
+#: de/User_Journeys/Use_Cases/Der_Treuebonus_steht_auf_der_Rechnung_2141.md
+msgid "Der Treuebonus steht auf der Rechnung"
+msgstr "The loyalty bonus is on the invoice"
+
 #: de/Projektorganisation/Chancen/Der_ruhige_Januar_kann_den_Beta_Test_von_v2_vorziehen_1059.md
 msgid "Der ruhige Januar kann den Beta-Test von v2 vorziehen"
 msgstr "The quiet January can bring the beta test of v2 forward"
+
+#: de/Qualitaetssicherung/Testfaelle/Die_20_Sendung_im_Monat_loest_die_Gutschrift_aus_2145.md
+msgid "Die 20. Sendung im Monat löst die Gutschrift aus"
+msgstr "The 20th shipment of the month triggers the credit"
 
 #: de/Architektur/Randbedingungen/Auswertung/Die_Auswertung_kennt_nur_Pseudonyme_1669.md
 msgid "Die Auswertung kennt nur Pseudonyme"
@@ -587,6 +603,10 @@ msgstr "Send the collective invoices of a month"
 #: de/Kommunikationsstrategie/Zielgruppen/Die_Schnellfreigeber_2046.md
 msgid "Die Schnellfreigeber"
 msgstr "The quick approvers"
+
+#: de/Kommunikationsstrategie/Kommunikationsziele/Die_Schnellfreigeber_wissen_dass_jede_Zeile_der_Rechnung_2146.md
+msgid "Die Schnellfreigeber wissen, dass jede Zeile der Rechnung erklärt ist"
+msgstr "The quick approvers know that every line of the invoice is explained"
 
 #: de/User_Journeys/Use_Cases/Die_Sendung_ist_noch_nicht_fertig_2109.md
 msgid "Die Sendung ist noch nicht fertig"
@@ -1279,6 +1299,10 @@ msgstr "Sign in to the customer portal"
 msgid "Ines Hartwig"
 msgstr "Ines Hartwig"
 
+#: de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md
+msgid "Ines zeigt ihren Prototyp"
+msgstr "Ines shows her prototype"
+
 #: de/Projektorganisation/Offene_Punkte/Ist_der_Hinweis_auf_ein_unlesbares_Foto_in_10_Sekunden_1313.md
 msgid "Ist der Hinweis auf ein unlesbares Foto in 10 Sekunden machbar?"
 msgstr "Is the notice about an unreadable photo possible within 10 seconds?"
@@ -1290,6 +1314,10 @@ msgstr "Every trip has a name"
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Jede_Position_einer_Fahrt_zuordnen_2120.md
 msgid "Jede Position einer Fahrt zuordnen"
 msgstr "Match every item to a trip"
+
+#: de/Kommunikationsstrategie/Kernbotschaften/Jede_Zeile_Ihrer_Rechnung_erklaert_sich_selbst_2147.md
+msgid "Jede Zeile Ihrer Rechnung erklärt sich selbst"
+msgstr "Every line of your invoice explains itself"
 
 #: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Jede_fuenfte_Sammelrechnung_loest_eine_Rueckfrage_aus_2039.md
 msgid "Jede fünfte Sammelrechnung löst eine Rückfrage aus"
@@ -1348,6 +1376,10 @@ msgstr "No vehicle free, message on return"
 #: de/User_Journeys/Use_Cases/Keine_Buchung_zur_Tatzeit_1356.md
 msgid "Keine Buchung zur Tatzeit"
 msgstr "No booking at the time of the offence"
+
+#: de/Corporate_Identity/Grundelemente/Keine_Spielerei_im_Arbeitsablauf_2139.md
+msgid "Keine Spielerei im Arbeitsablauf"
+msgstr "No gimmicks in the workflow"
 
 #: de/Anhang/Begriffe/Kennzeichen_1759.md
 msgid "Kennzeichen"
@@ -1658,6 +1690,10 @@ msgstr "Does the deletion period for photos fit the retention of receipts?"
 msgid "Personen in Anforderungen nur mit ihrer Rolle"
 msgstr "People in requirements only by their role"
 
+#: de/Projektorganisation/Risiken/Persoenliche_Praemien_verstossen_gegen_Regeln_der_Kunden_2138.md
+msgid "Persönliche Prämien verstoßen gegen Regeln der Kunden"
+msgstr "Personal rewards break rules of the customers"
+
 #: de/Ueberblick/Personen/Petra_Wendel_1106.md
 msgid "Petra Wendel"
 msgstr "Petra Wendel"
@@ -1725,6 +1761,10 @@ msgstr "Show the ranking “Lead Foot of the Month” publicly"
 #: de/Geschaeftsprozesse/Organisation_und_Rollen/Rautenfink_Digital_1895.md
 msgid "Rautenfink Digital"
 msgstr "Rautenfink Digital"
+
+#: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Rechnung_zum_Anfassen_beim_Kundenbesuch_2148.md
+msgid "Rechnung zum Anfassen beim Kundenbesuch"
+msgstr "An invoice to look at during the customer visit"
 
 #: de/Projektorganisation/Risiken/Rechte_in_der_Pipeline_erlauben_signierte_Versionen_1707.md
 msgid "Rechte in der Pipeline erlauben signierte Versionen"
@@ -2127,6 +2167,18 @@ msgstr "Timo Brandl"
 msgid "Tour"
 msgstr "Route"
 
+#: de/Geschaeftsprozesse/Geschaeftsregeln/Treuebonus_ab_20_Sendungen_im_Monat_2140.md
+msgid "Treuebonus ab 20 Sendungen im Monat"
+msgstr "Loyalty bonus from 20 shipments a month"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Treuebonus_als_Gutschrift_uebergeben_2143.md
+msgid "Treuebonus als Gutschrift übergeben"
+msgstr "Hand over the loyalty bonus as a credit"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Treuebonus_auf_der_Sammelrechnung_2142.md
+msgid "Treuebonus auf der Sammelrechnung"
+msgstr "Loyalty bonus on the collective invoice"
+
 #: de/Projektorganisation/Teamvereinbarungen/Umgang_mit_Fahrer_und_Bussgelddaten_des_Kurierdienstes_1047.md
 msgid "Umgang mit Fahrer- und Bußgelddaten des Kurierdienstes"
 msgstr "Handling the courier service's driver and fine data"
@@ -2263,6 +2315,10 @@ msgstr "Waiting time costs from the eleventh minute"
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Wartung_bis_Ende_2029_1940.md
 msgid "Wartung bis Ende 2029"
 msgstr ""
+
+#: de/Projektorganisation/Offene_Punkte/Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md
+msgid "Wem gehört ein Bonus: der Firma oder der Person, die bestellt?"
+msgstr "Who owns a bonus: the company or the person who orders?"
 
 #: de/Kommunikationsstrategie/Bedarfe/Weniger_Bussgelder_zahlen_1133.md
 msgid "Weniger Bußgelder zahlen"

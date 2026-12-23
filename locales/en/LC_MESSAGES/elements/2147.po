@@ -1,0 +1,77 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:58+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2147.md:3
+msgid "CS#2147 Jede Zeile Ihrer Rechnung erklärt sich selbst"
+msgstr ""
+
+#: ../../source/elements/2147.md:8
+msgid ""
+"Auf Ihrer Sammelrechnung steht zu jeder Fahrt die Kostenstelle und zu "
+"jedem Zuschlag der Grund. Auch Ihr Treuebonus steht dort, als Gutschrift "
+"für Ihre Firma."
+msgstr ""
+"Your collective invoice shows the cost centre for every trip and the "
+"reason for every surcharge. Your loyalty bonus is there too, as a credit "
+"for your company."
+
+#: ../../../../../de/Kommunikationsstrategie/Kernbotschaften/Jede_Zeile_Ihrer_Rechnung_erklaert_sich_selbst_2147.md:15
+msgid ""
+"Argumentationslinie: sachlich, am Beispiel einer echten Rechnung. Die "
+"Schnellfreigeber glauben eher einer Zeile, die sie wiedererkennen, als "
+"einem Versprechen."
+msgstr ""
+"Line of argument: factual, with a real invoice as the example. The quick "
+"approvers rather believe a line that they recognise than a promise."
+
+#: ../../source/elements/2147.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/2147.md:19
+msgid "Argumente"
+msgstr ""
+
+#: ../../source/elements/2147.md:20
+msgid ""
+"Sie finden jede Fahrt mit Datum und Strecke wieder., Der Bonus geht an "
+"Ihre Firma, also müssen Sie niemanden um Erlaubnis bitten."
+msgstr ""
+"You find every trip again with its date and route., The bonus goes to "
+"your company, so you do not have to ask anybody for permission."
+
+#: ../../source/elements/2147.md:21
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source/elements/2147.md:22
+msgid "Kaufentscheidungsphase"
+msgstr ""
+
+#: ../../source/elements/2147.md:25
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/2147.md:29
+msgid "Verknüpfungen"
+msgstr ""
+

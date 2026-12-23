@@ -1,0 +1,157 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:58+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2135.md:3
+msgid "CO#2135 Bonuspunkte für jede Bestellung"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/Bonuspunkte_fuer_jede_Bestellung_2135.md:16
+msgid ""
+"Ines Hartwig (PE#2027) will jede Bestellung im Kundenportal mit Punkten "
+"belohnen. Wer bestellt, sammelt Punkte und tauscht sie gegen Prämien. Am "
+"Wochenende hat sie dafür mit einer KI einen Prototyp gebaut. Ihr Satz "
+"dazu: „Alle finden ihn toll. Können wir das bis Quartalsende haben?“"
+msgstr ""
+"Ines Hartwig (PE#2027) wants to reward every order in the customer portal"
+" with points. Whoever orders collects points and trades them for rewards."
+" At the weekend she built a prototype for it with an AI. Her sentence: "
+"\"Everybody loves it. Can we have it by the end of the quarter?\""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/Bonuspunkte_fuer_jede_Bestellung_2135.md:18
+msgid ""
+"Der Wunsch dahinter ist echt: Kunden sollen bleiben (CS#2034). Beim "
+"Vorführen kamen aber Fragen auf, die der Prototyp nicht beantwortet "
+"(EV#2136)."
+msgstr ""
+"The wish behind it is real: customers should stay (CS#2034). But the "
+"demonstration raised questions that the prototype does not answer "
+"(EV#2136)."
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/Bonuspunkte_fuer_jede_Bestellung_2135.md:20
+msgid ""
+"**Stand:** nicht entschieden. Zuerst muss klar sein, wem ein Bonus gehört"
+" (CO#2137). Bis dahin gilt ein Treuebonus für die Firma als vorläufiger "
+"Weg (RQ#2142)."
+msgstr ""
+"**State:** not decided. First it must be clear who owns a bonus "
+"(CO#2137). Until then, a loyalty bonus for the company is the provisional"
+" way (RQ#2142)."
+
+#: ../../source/elements/2135.md
+msgid "Bilder und Dateien"
+msgstr ""
+
+#: ../../source/elements/2135.md:17
+msgid ""
+"Skizze eines Portals mit einem großen Punktezähler, 240 Punkten und drei "
+"Prämien: Kaffeebecher, Kinogutschein und Kopfhörer"
+msgstr ""
+"Sketch of a portal with a large points counter, 240 points and three "
+"rewards: coffee mug, cinema voucher and headphones"
+
+#: ../../source/elements/2135.md:20
+msgid "Skizze des Prototyps, den Ines Hartwig gezeigt hat"
+msgstr "Sketch of the prototype that Ines Hartwig showed"
+
+#: ../../source/elements/2135.md:24
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/2135.md:32
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/elements/2135.md:47
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/2138\" data-id=\"2138\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/elements/2135.md:48 ../../source/elements/2135.md:71
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2135.md:49
+msgid "[Persönliche Prämien verstoßen gegen Regeln der Kunden](2138.md)"
+msgstr ""
+
+#: ../../source/elements/2135.md:51
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#2138</span></span>"
+msgstr ""
+
+#: ../../source/elements/2135.md:52 ../../source/elements/2135.md:75
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/elements/2135.md:53 ../../source/elements/2135.md:76
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/elements/2135.md:54 ../../source/elements/2135.md:77
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/elements/2135.md:55
+msgid ""
+"<span class=\"c-co\" title=\"Identified risk\" "
+"data-k=\"cs:risk:identified:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Identified risk</span></span>"
+msgstr ""
+
+#: ../../source/elements/2135.md:70
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/2137\" data-id=\"2137\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/elements/2135.md:72
+msgid "[Wem gehört ein Bonus: der Firma oder der Person, die bestellt?](2137.md)"
+msgstr "[Who owns a bonus: the company or the person who orders?](2137.md)"
+
+#: ../../source/elements/2135.md:74
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#2137</span></span>"
+msgstr ""
+
+#: ../../source/elements/2135.md:78
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
