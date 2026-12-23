@@ -7,7 +7,7 @@ trigger: Am ersten Arbeitstag des Monats schließt Petra den Vormonat ab.
 goal: Petra kennt die Tempoverstöße des Vormonats und spricht mit den Fahrer:innen, die auffallen.
 success: Jedes nötige Gespräch ist geführt. Der Schutzengel des Monats ist geehrt, wenn jemand teilnimmt.
 effectivity: "<=v2"
-status: specified
+status: pre_approved
 links:
   ordered_children: [1327, 1328, 1319]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/46

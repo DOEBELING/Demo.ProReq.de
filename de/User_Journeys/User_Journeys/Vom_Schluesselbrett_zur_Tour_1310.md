@@ -7,7 +7,7 @@ trigger: Lena kommt um 6:40 Uhr ins Depot und braucht für ihre Tour einen Trans
 goal: Lena fährt pünktlich los und gibt das Fahrzeug abends ohne Rückfragen zurück.
 success: Das Fahrzeug ist gebucht, abgeholt und zurückgegeben. Jede Fahrt hat einen Namen.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   ordered_children: [1322, 1321, 1320, 1323]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/10

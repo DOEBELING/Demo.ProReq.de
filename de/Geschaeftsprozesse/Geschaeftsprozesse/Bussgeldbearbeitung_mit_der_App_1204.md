@@ -5,7 +5,7 @@ title: Bußgeldbearbeitung mit der App
 kind: to_be
 trigger: Ein Schreiben der Bußgeldstelle zu einem Fahrzeug des Kurierdienstes kommt an.
 success: Die Bußgeldstelle kennt den Fahrer zur Tatzeit innerhalb der Frist, und der Beleg liegt vollständig vor.
-status: specified
+status: approved
 links:
   ordered_children: [1324, 1325, 1326, 1318]
   replaces: [1203]
