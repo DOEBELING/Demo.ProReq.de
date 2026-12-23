@@ -46,11 +46,13 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1333.md:20
 msgid ""
-"**Disposition informieren.** Die Fuhrpark-App schickt Gökhan sofort eine "
-"Push-Nachricht mit Fahrzeug und Uhrzeit (RQ#1414, RQ#1932)."
+"**Disposition informieren.** Die Fuhrpark-App schickt Gökhan sofort über "
+"den Push-Dienst der Mobilplattformen eine Nachricht mit Fahrzeug und "
+"Uhrzeit (RQ#1414, RQ#1932)."
 msgstr ""
-"**Inform dispatch.** The Fleet App sends Gökhan a push message with the "
-"vehicle and the time at once (RQ#1414, RQ#1932)."
+"**Inform dispatch.** The Fleet App sends Gökhan a message with the vehicle "
+"and the time at once, through the Push service of the mobile platforms "
+"(RQ#1414, RQ#1932)."
 
 #: ../../../../../elements/1000-1999/1333.md:22
 msgid "Lena wählt ein anderes freies Fahrzeug."

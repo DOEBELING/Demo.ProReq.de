@@ -10,11 +10,11 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [UC#1319](Schutzengel_des_Monats_ehren_1319.md) | Schutzengel des Monats ehren | specified |
 | [FL#1375](Schutzengel_des_Monats_ehren_1375.md) | ↳ Schutzengel des Monats ehren | specified |
 | [FL#1376](Mehrere_Schutzengel_im_selben_Monat_1376.md) | ↳ Mehrere Schutzengel im selben Monat | draft |
-| [UC#1320](Fahrzeug_buchen_1320.md) | Fahrzeug buchen | approved |
+| [UC#1320](Fahrzeug_buchen_1320.md) | Fahrzeug buchen | specified |
 | [FL#1330](Ein_freies_Fahrzeug_sofort_buchen_1330.md) | ↳ Ein freies Fahrzeug sofort buchen | approved |
 | [FL#1331](Reserviertes_Fahrzeug_uebernehmen_1331.md) | ↳ Reserviertes Fahrzeug übernehmen | approved |
-| [FL#1332](Kein_Fahrzeug_frei_1332.md) | ↳ Kein Fahrzeug frei | approved |
-| [FL#1333](Schluessel_haengt_nicht_am_Haken_1333.md) | ↳ Schlüssel hängt nicht am Haken | approved |
+| [FL#1332](Kein_Fahrzeug_frei_1332.md) | ↳ Kein Fahrzeug frei | specified |
+| [FL#1333](Schluessel_haengt_nicht_am_Haken_1333.md) | ↳ Schlüssel hängt nicht am Haken | specified |
 | [ARC6#1590](Fahrzeug_buchen_Realisierung_1590.md) | ↳ Fahrzeug buchen: Realisierung | approved |
 | [UC#1321](Fahrzeug_reservieren_1321.md) | Fahrzeug reservieren | approved |
 | [FL#1335](Fahrzeug_fuer_eine_geplante_Tour_reservieren_1335.md) | ↳ Fahrzeug für eine geplante Tour reservieren | approved |
