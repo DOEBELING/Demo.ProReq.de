@@ -24,49 +24,17 @@ msgstr ""
 msgid "Technischer Kontext"
 msgstr ""
 
-#: ../../source/context/architecture/03-technischer-kontext.md:8
-msgid ""
-"Die Tabelle zeigt, über welchen Kanal die fachlichen Daten die Grenze der"
-" Fuhrpark-App überqueren. Was jeweils ausgetauscht wird, steht bei den "
-"Nachbarsystemen; den fachlichen Kontext zeichnet das Buch aus Akteuren "
-"und Nachbarsystemen."
-msgstr ""
-"The table shows through which channel the business data crosses the "
-"boundary of the Fleet App. What is exchanged in each case is described "
-"with the neighbouring systems; the book draws the business context from "
-"actors and neighbouring systems."
-
-#: ../../source/context/architecture/03-technischer-kontext.md:10
-msgid "Partner"
-msgstr "Partner"
-
 #: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "Daten"
 msgstr "Data"
-
-#: ../../source/context/architecture/03-technischer-kontext.md:10
-msgid "Kanal und Format"
-msgstr "Channel and format"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "Fuhrpark-App auf dem Smartphone"
 msgstr "Fleet App on the smartphone"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
-msgid "Buchungen, Rückgaben, Fotos, Übersicht"
-msgstr "Bookings, returns, photos, overview"
-
-#: ../../source/context/architecture/03-technischer-kontext.md:10
-msgid "HTTPS mit TLS 1.3, JSON; Fotos als JPEG ohne EXIF-Daten"
-msgstr "HTTPS with TLS 1.3, JSON; photos as JPEG without EXIF data"
-
-#: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "Firmenkonto (CX#1601)"
 msgstr "Company account (CX#1601)"
-
-#: ../../source/context/architecture/03-technischer-kontext.md:10
-msgid "Anmeldung mit Rolle"
-msgstr "Login with role"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "OpenID Connect über HTTPS (ARC9#1684)"
@@ -77,10 +45,6 @@ msgid "Push-Dienst der Mobilplattformen (CX#1602)"
 msgstr "Push service of the mobile platforms (CX#1602)"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
-msgid "kurze Hinweise ohne Personendaten"
-msgstr "short notes without personal data"
-
-#: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "die Push-Schnittstellen von iOS und Android über HTTPS"
 msgstr "the push interfaces of iOS and Android over HTTPS"
 
@@ -89,24 +53,8 @@ msgid "Texterkennungsdienst (CX#1604)"
 msgstr "Text recognition service (CX#1604)"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
-msgid "Foto hin, erkannte Felder zurück"
-msgstr "Photo out, recognised fields back"
-
-#: ../../source/context/architecture/03-technischer-kontext.md:10
-msgid "HTTPS mit TLS 1.3, JSON; Rechenzentrum in der EU"
-msgstr "HTTPS with TLS 1.3, JSON; data centre in the EU"
-
-#: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "Lohnbuchhaltung (CX#1603)"
 msgstr "Payroll (CX#1603)"
-
-#: ../../source/context/architecture/03-technischer-kontext.md:10
-msgid "Monatsliste der bezahlten Bußgelder"
-msgstr "Monthly list of paid fines"
-
-#: ../../source/context/architecture/03-technischer-kontext.md:10
-msgid "CSV-Datei in UTF-8 auf einem Netzlaufwerk der Buchhaltung, einmal im Monat"
-msgstr "CSV file in UTF-8 on a network drive of accounting, once a month"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:18
 msgid "Was bei den Schnittstellen schiefgehen kann"
@@ -132,3 +80,42 @@ msgstr ""
 "The monthly list for payroll is a file without feedback. That is why "
 "accounting checks the total against the notices every month."
 
+msgid ""
+"Die Seite zeigt, über welchen Kanal die fachlichen Daten die Grenze der "
+"Fuhrpark-App überqueren. Was jeweils ausgetauscht wird, steht im Kapitel "
+"„Schnittstellen“ und bei den Nachbarsystemen; den fachlichen Kontext "
+"zeichnet das Buch aus Akteuren und Nachbarsystemen."
+msgstr ""
+"The page shows through which channel the business data crosses the boundary"
+" of the Fleet App. What is exchanged in each case is described in the "
+"chapter “Schnittstellen” (interfaces) and with the neighbouring systems; "
+"the book draws the business context from actors and neighbouring systems."
+
+msgid ""
+"**Fuhrpark-App auf dem Smartphone:** HTTPS mit TLS 1.3 und JSON für "
+"Buchungen, Rückgaben und die Übersicht; Fotos als JPEG ohne EXIF-Daten "
+"(RQ#1662)"
+msgstr ""
+"**Fleet App on the smartphone:** HTTPS with TLS 1.3 and JSON for bookings, "
+"returns and the overview; photos as JPEG without EXIF data (RQ#1662)"
+
+msgid "**Firmenkonto (CX#1601):** OpenID Connect über HTTPS (ARC9#1684)"
+msgstr ""
+"**Company account (CX#1601):** OpenID Connect over HTTPS (ARC9#1684)"
+
+msgid ""
+"**Push-Dienst der Mobilplattformen (CX#1602):** die Push-Schnittstellen von"
+" iOS und Android über HTTPS"
+msgstr ""
+"**Push service of the mobile platforms (CX#1602):** the push interfaces of "
+"iOS and Android over HTTPS"
+
+msgid "**Texterkennungsdienst (CX#1604):** HTTPS mit TLS 1.3 und JSON"
+msgstr ""
+"**Text recognition service (CX#1604):** HTTPS with TLS 1.3 and JSON"
+
+msgid ""
+"**Lohnbuchhaltung (CX#1603):** CSV-Datei in UTF-8 auf einem Netzlaufwerk "
+"der Buchhaltung"
+msgstr ""
+"**Payroll (CX#1603):** CSV file in UTF-8 on a network drive of accounting"

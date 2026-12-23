@@ -58,16 +58,8 @@ msgid "Ziel"
 msgstr ""
 
 #: ../../source/context/solution-evaluation.md:17
-msgid "Quelle"
-msgstr ""
-
-#: ../../source/context/solution-evaluation.md:17
 msgid "Anhörungsbögen, nach höchstens 5 Arbeitstagen beantwortet"
 msgstr "Hearing forms, answered within 5 working days at most"
-
-#: ../../source/context/solution-evaluation.md:17
-msgid "95 % (GO#1220)"
-msgstr "95 % (GO#1220)"
 
 #: ../../source/context/solution-evaluation.md:17
 msgid "Verstöße in der Fuhrpark-App"
@@ -79,20 +71,12 @@ msgid "verpasste Fristen"
 msgstr "missed deadlines"
 
 #: ../../source/context/solution-evaluation.md:17
-msgid "null (GO#1221)"
-msgstr "zero (GO#1221)"
-
-#: ../../source/context/solution-evaluation.md:17
 msgid "Fuhrparkleitung"
 msgstr ""
 
 #: ../../source/context/solution-evaluation.md:17
 msgid "Anrufe wegen eines Fahrzeugs in der Frühschicht"
 msgstr "Calls about a vehicle in the early shift"
-
-#: ../../source/context/solution-evaluation.md:17
-msgid "höchstens 3 pro Morgen (GO#1223)"
-msgstr "at most 3 per morning (GO#1223)"
 
 #: ../../source/context/solution-evaluation.md:17
 msgid "Strichliste der Disposition"
@@ -103,16 +87,8 @@ msgid "Schlüsselsuchen pro Woche"
 msgstr "Key searches per week"
 
 #: ../../source/context/solution-evaluation.md:17
-msgid "null (GO#1223)"
-msgstr "zero (GO#1223)"
-
-#: ../../source/context/solution-evaluation.md:17
 msgid "Bußgelder mit Beleg beim Monatsabschluss"
 msgstr "Fines with receipts at the monthly closing"
-
-#: ../../source/context/solution-evaluation.md:17
-msgid "100 % (GO#1225)"
-msgstr "100 % (GO#1225)"
 
 #: ../../source/context/solution-evaluation.md:17
 msgid "Buchhaltung"
@@ -121,10 +97,6 @@ msgstr ""
 #: ../../source/context/solution-evaluation.md:17
 msgid "Fahrten ohne Buchung (nur Zettel)"
 msgstr "Trips without a booking (only a note)"
-
-#: ../../source/context/solution-evaluation.md:17
-msgid "kein Ziel, nur beobachtet"
-msgstr "no target, only observed"
 
 #: ../../source/context/solution-evaluation.md:17
 msgid "Zettel am Schlüsselbrett"
@@ -323,3 +295,38 @@ msgstr ""
 "Every recommendation becomes work only through the Product Owner Petra "
 "Wendel."
 
+msgid ""
+"Die Zielwerte stehen bei den Geschäftszielen. Hier steht, woher die Zahlen "
+"kommen:"
+msgstr ""
+"The target values are given with the business goals. This list says where "
+"the figures come from:"
+
+msgid ""
+"**Anhörungsbögen, nach höchstens 5 Arbeitstagen beantwortet (GO#1220):** "
+"die Verstöße in der Fuhrpark-App"
+msgstr ""
+"**Hearing forms, answered within 5 working days at most (GO#1220):** the "
+"violations in the Fleet App"
+
+msgid "**Verpasste Fristen (GO#1221):** die Fuhrparkleitung"
+msgstr "**Missed deadlines (GO#1221):** fleet management"
+
+msgid ""
+"**Anrufe wegen eines Fahrzeugs in der Frühschicht und Schlüsselsuchen pro "
+"Woche (GO#1223):** die Strichliste der Disposition"
+msgstr ""
+"**Calls about a vehicle in the early shift and key searches per week "
+"(GO#1223):** dispatch's tally sheet"
+
+msgid ""
+"**Bußgelder mit Beleg beim Monatsabschluss (GO#1225):** die Buchhaltung"
+msgstr ""
+"**Fines with receipts at the monthly closing (GO#1225):** accounting"
+
+msgid ""
+"**Fahrten ohne Buchung (nur Zettel):** die Zettel am Schlüsselbrett; dafür "
+"gibt es kein Ziel, die Zahl wird nur beobachtet"
+msgstr ""
+"**Trips without a booking (only a note):** the notes on the key board; "
+"there is no target for this, the figure is only observed"
