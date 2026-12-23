@@ -17,8 +17,4 @@ exceptions:
     The project of the demo works with Scrum, not with SAFe.
 
 # Errors of today that will be filled. This list only shrinks: remove an entry as soon as the demo has an example.
-known:
-  - type:trait
-  - status:event.retired
-  - page:business-processes/swot-analysis
-  - view:iso29148/srs-attributes
+known: []
