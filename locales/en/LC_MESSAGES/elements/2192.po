@@ -1,0 +1,47 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 02:19+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2192.md:3
+msgid "CO#2192 Ein englisches Wort für Frühtouren"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Uebersetzungen/Ein_englisches_Wort_fuer_Fruehtouren_2192.md:12
+msgid ""
+"Im englischen Buch hießen die Frühtouren einmal „early tours“ und einmal "
+"„early routes“. Wer beide Seiten liest, sucht nach dem Unterschied."
+msgstr ""
+"In the English book, the early routes were called \"early tours\" in one "
+"place and \"early routes\" in another. Whoever reads both pages looks for"
+" the difference."
+
+#: ../../../../../de/Projektorganisation/Uebersetzungen/Ein_englisches_Wort_fuer_Fruehtouren_2192.md:14
+msgid ""
+"**Änderung:** Überall steht jetzt „early routes“, wie im Titel des "
+"Antrags (CO#1062). Der deutsche Text bleibt gleich."
+msgstr ""
+"**Change:** It now says \"early routes\" everywhere, as in the title of "
+"the request (CO#1062). The German text stays the same."
+
+#: ../../source/elements/2192.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

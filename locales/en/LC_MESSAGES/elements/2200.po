@@ -1,0 +1,94 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 02:19+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2200.md:3
+msgid "PE#2200 Empfänger von Sendungen"
+msgstr ""
+
+#: ../../../../../de/Kommunikationsstrategie/Sonstige_Relevante/Empfaenger_von_Sendungen_2200.md:12
+msgid ""
+"Sie nehmen die Sendung an, zum Beispiel am Empfang einer Zahnarztpraxis. "
+"Sie bestellen nichts und sehen das Kundenportal nie. Kommt eine Fahrt zu "
+"spät oder ist niemand da, beschweren sie sich beim Geschäftskunden, und "
+"der beim Kurierdienst."
+msgstr ""
+"They accept the shipment, for example at the reception of a dental "
+"practice. They order nothing and never see the customer portal. If a trip"
+" is late or nobody is there, they complain to the business customer, and "
+"the customer to the courier service."
+
+#: ../../source/elements/2200.md:23
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"none\" data-"
+"doc=\"elements/2200\" data-id=\"2200\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2200.md:24 ../../source/elements/2200.md:47
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/elements/2200.md:25
+msgid "[Empfänger von Sendungen](2200.md)"
+msgstr ""
+
+#: ../../source/elements/2200.md:27
+msgid ""
+"<span class=\"tb-sl\">Sonstige Relevante <span class=\"tb-"
+"no\">#2200</span></span>"
+msgstr ""
+
+#: ../../source/elements/2200.md:28 ../../source/elements/2200.md:51
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2200.md:29 ../../source/elements/2200.md:52
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2200.md:46
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"none\" data-"
+"doc=\"elements/2201\" data-id=\"2201\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2200.md:48
+msgid "[Will keinen Patienten ohne Krone wegschicken](2201.md)"
+msgstr ""
+
+#: ../../source/elements/2200.md:50
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#2201</span></span>"
+msgstr ""
+
+#: ../../source/elements/2200.md:76
+msgid "Kommunikationsstrategie"
+msgstr ""
+

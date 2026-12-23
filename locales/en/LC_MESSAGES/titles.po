@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-23 00:29+0000\n"
+"POT-Creation-Date: 2026-12-23 02:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -22,11 +22,15 @@ msgstr ""
 msgid "600 Sammelrechnungen in zehn Minuten"
 msgstr "600 collective invoices in ten minutes"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Abholort_und_Zielort_angeben_2068.md
+#: de/Ueberblick/Meilensteine/95_Prozent_der_Fahrten_sind_gebucht_2197.md
+msgid "95 Prozent der Fahrten sind gebucht"
+msgstr "95 percent of the trips are booked"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Abholort_und_Zielort_angeben_2068.md
 msgid "Abholort und Zielort angeben"
 msgstr "Enter pickup place and destination"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Abholung_melden_2081.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Kurierauftraege_der_Tour/Abholung_melden_2081.md
 msgid "Abholung melden"
 msgstr "Report the pickup"
 
@@ -46,7 +50,7 @@ msgstr ""
 msgid "Abnahme von Version v1"
 msgstr "Acceptance of version v1"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Absender_im_Eingang_zeigen_1444.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Absender_im_Eingang_zeigen_1444.md
 msgid "Absender im Eingang zeigen"
 msgstr "Show the sender in the inbox"
 
@@ -54,7 +58,7 @@ msgstr "Show the sender in the inbox"
 msgid "Alle Beschäftigten haben ein Firmenkonto mit zweitem Faktor"
 msgstr "All employees have a company account with a second factor"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Alle_Sammelrechnungen_zusammen_verschicken_2117.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Erstellen_und_uebergeben/Alle_Sammelrechnungen_zusammen_verschicken_2117.md
 msgid "Alle Sammelrechnungen zusammen verschicken"
 msgstr "Send all collective invoices together"
 
@@ -74,7 +78,7 @@ msgstr "Take part in the Guardian Angel"
 msgid "Am Schutzengel teilnehmen und austreten"
 msgstr "Join and leave the Guardian Angel"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/An_die_Rueckgabe_erinnern_1432.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Rueckgabe_und_Schaden/An_die_Rueckgabe_erinnern_1432.md
 msgid "An die Rückgabe erinnern"
 msgstr "Remind to return"
 
@@ -82,15 +86,15 @@ msgstr "Remind to return"
 msgid "Anforderungen, die man prüfen kann"
 msgstr ""
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Angaben_aus_dem_Foto_erkennen_1436.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Angaben_aus_dem_Foto_erkennen_1436.md
 msgid "Angaben aus dem Foto erkennen"
 msgstr "Recognise the details from the photo"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Angaben_von_Hand_eingeben_1441.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Angaben_von_Hand_eingeben_1441.md
 msgid "Angaben von Hand eingeben"
 msgstr "Enter the details by hand"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Angaben_zur_Person_vorausfuellen_1455.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_benennen_und_Frist/Angaben_zur_Person_vorausfuellen_1455.md
 msgid "Angaben zur Person vorausfüllen"
 msgstr "Pre-fill personal details"
 
@@ -115,7 +119,7 @@ msgstr "Sign in with company account and role"
 msgid "Anmeldung"
 msgstr "Login"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Anmeldung_am_Firmenkonto_1931.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Anmeldung_am_Firmenkonto_1931.md
 #, fuzzy
 msgid "Anmeldung am Firmenkonto"
 msgstr "Sign-in only with the company account"
@@ -124,7 +128,7 @@ msgstr "Sign-in only with the company account"
 msgid "Anmeldung mit zweitem Faktor"
 msgstr "Login with a second factor"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Anmeldung_mit_zweitem_Faktor_im_Kundenportal_2091.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kundenkonto/Anmeldung_mit_zweitem_Faktor_im_Kundenportal_2091.md
 msgid "Anmeldung mit zweitem Faktor im Kundenportal"
 msgstr "Sign-in with a second factor in the customer portal"
 
@@ -136,12 +140,12 @@ msgstr "Sign-in only with the company account"
 msgid "Anmeldung über OpenID Connect mit dem Firmenkonto"
 msgstr "Sign-in via OpenID Connect with the company account"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Anonymen_Teamwert_anzeigen_1929.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Eigene_Verstoesse/Anonymen_Teamwert_anzeigen_1929.md
 #, fuzzy
 msgid "Anonymen Teamwert anzeigen"
 msgstr "Anonymous team value"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Anonymer_Teamwert_1465.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Monatsauswertung/Anonymer_Teamwert_1465.md
 msgid "Anonymer Teamwert"
 msgstr "Anonymous team value"
 
@@ -149,7 +153,7 @@ msgstr "Anonymous team value"
 msgid "Ansprechpartner für falsche Angaben nennen"
 msgstr "Name the contact for wrong details"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Antwortfrist_zeigen_1438.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Antwortfrist_zeigen_1438.md
 msgid "Antwortfrist zeigen"
 msgstr "Show the response deadline"
 
@@ -157,7 +161,7 @@ msgstr "Show the response deadline"
 msgid "Architektur und CI/CD mit Felix Rademacher"
 msgstr "Architecture and CI/CD with Felix Rademacher"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Auffaellige_Sammelrechnungen_zeigen_2116.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Erstellen_und_uebergeben/Auffaellige_Sammelrechnungen_zeigen_2116.md
 msgid "Auffällige Sammelrechnungen zeigen"
 msgstr "Show collective invoices that stand out"
 
@@ -173,11 +177,11 @@ msgstr "Order desk and collective invoice today"
 msgid "Auftragserweiterung um ein Kundenportal"
 msgstr "Extension of the contract by a customer portal"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Auskunft_zu_den_eigenen_Daten_geben_1930.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Auskunft_zu_den_eigenen_Daten_geben_1930.md
 msgid "Auskunft zu den eigenen Daten geben"
 msgstr ""
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Auslastung_je_Fahrzeugklasse_1424.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Auslastung_je_Fahrzeugklasse_1424.md
 msgid "Auslastung je Fahrzeugklasse"
 msgstr "Utilisation per vehicle class"
 
@@ -221,7 +225,11 @@ msgstr "Accessible according to WCAG 2.1 AA"
 msgid "Bauen und Ausliefern nur über die Pipeline des Kunden"
 msgstr "Build and deliver only through the customer's pipeline"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Begruendung_beim_Bestreiten_1451.md
+#: de/Ueberblick/Meilensteine/Beauftragung_des_Kundenportals_2196.md
+msgid "Beauftragung des Kundenportals"
+msgstr "Order of the customer portal"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_ermitteln/Begruendung_beim_Bestreiten_1451.md
 msgid "Begründung beim Bestreiten"
 msgstr "Reason when disputing"
 
@@ -295,7 +303,11 @@ msgstr "Bleifuß Orange only as an accent"
 msgid "Bonuspunkte für jede Bestellung"
 msgstr "Bonus points for every order"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchende_Person_und_Ende_zeigen_1421.md
+#: de/Projektorganisation/Offene_Punkte/Braucht_das_Kundenportal_eine_eigene_App_2195.md
+msgid "Braucht das Kundenportal eine eigene App?"
+msgstr "Does the customer portal need an app of its own?"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Buchende_Person_und_Ende_zeigen_1421.md
 msgid "Buchende Person und Ende zeigen"
 msgstr "Show booking person and end"
 
@@ -309,11 +321,11 @@ msgstr "Accounting"
 msgid "Buchung"
 msgstr "Booking"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchung_beenden_1427.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Rueckgabe_und_Schaden/Buchung_beenden_1427.md
 msgid "Buchung beenden"
 msgstr "End the booking"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchung_durch_die_Disposition_verlaengern_1426.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Buchung_durch_die_Disposition_verlaengern_1426.md
 msgid "Buchung durch die Disposition verlängern"
 msgstr "Dispatch extends a booking"
 
@@ -321,11 +333,11 @@ msgstr "Dispatch extends a booking"
 msgid "Buchung im Morgenpeak in zwei Sekunden"
 msgstr "Booking in the morning peak in two seconds"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchung_zur_Tatzeit_finden_1445.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_ermitteln/Buchung_zur_Tatzeit_finden_1445.md
 msgid "Buchung zur Tatzeit finden"
 msgstr "Find the booking at the time of the offence"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Buchungen_um_die_Tatzeit_zeigen_1449.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_ermitteln/Buchungen_um_die_Tatzeit_zeigen_1449.md
 msgid "Buchungen um die Tatzeit zeigen"
 msgstr "Show bookings around the time of the offence"
 
@@ -345,7 +357,7 @@ msgstr "Booking service"
 msgid "Bußgeld einer Privatfahrt"
 msgstr "Fine from a private trip"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Bussgeld_einer_Privatfahrt_fuer_die_Lohnbuchhaltung_1459.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Bussgeld_abrechnen/Bussgeld_einer_Privatfahrt_fuer_die_Lohnbuchhaltung_1459.md
 msgid "Bußgeld einer Privatfahrt für die Lohnbuchhaltung"
 msgstr "Fine for a private trip for the payroll"
 
@@ -650,7 +662,7 @@ msgstr "Dispatch"
 msgid "Disposition (Tätigkeit)"
 msgstr "Dispatch (activity)"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Disposition_ueber_fehlenden_Schluessel_informieren_1414.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Schluessel/Disposition_ueber_fehlenden_Schluessel_informieren_1414.md
 msgid "Disposition über fehlenden Schlüssel informieren"
 msgstr "Inform dispatch about a missing key"
 
@@ -674,12 +686,16 @@ msgstr "Remove EXIF data before uploading"
 msgid "Eigene Buchung ohne Netz anzeigen"
 msgstr "Show own booking without a network"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Eigene_Buchung_stornieren_1922.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Eigene_Buchung_stornieren_1922.md
 #, fuzzy
 msgid "Eigene Buchung stornieren"
 msgstr "Show own booking without a network"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Eigene_Reservierung_zuerst_zeigen_1408.md
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Eigene_Rechnungsadresse_fuer_jeden_Geschaeftskunden_2191.md
+msgid "Eigene Rechnungsadresse für jeden Geschäftskunden"
+msgstr "A separate billing address for every business customer"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Eigene_Reservierung_zuerst_zeigen_1408.md
 msgid "Eigene Reservierung zuerst zeigen"
 msgstr "Show your own reservation first"
 
@@ -719,6 +735,10 @@ msgstr ""
 #: de/Geschaeftsprozesse/Geschaeftsregeln/Ein_bestaetigter_Festpreis_steigt_nicht_2052.md
 msgid "Ein bestätigter Festpreis steigt nicht"
 msgstr "A confirmed fixed price does not rise"
+
+#: de/Projektorganisation/Uebersetzungen/Ein_englisches_Wort_fuer_Fruehtouren_2192.md
+msgid "Ein englisches Wort für Frühtouren"
+msgstr "One English word for the early routes"
 
 #: de/User_Journeys/Use_Cases/Ein_freies_Fahrzeug_sofort_buchen_1330.md
 msgid "Ein freies Fahrzeug sofort buchen"
@@ -804,11 +824,15 @@ msgstr "Invitation with a weak password"
 msgid "Einweisung zur Monatsliste"
 msgstr ""
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ende_der_Fahrt_beim_Buchen_angeben_1401.md
+#: de/Kommunikationsstrategie/Sonstige_Relevante/Empfaenger_von_Sendungen_2200.md
+msgid "Empfänger von Sendungen"
+msgstr "Recipients of shipments"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Ende_der_Fahrt_beim_Buchen_angeben_1401.md
 msgid "Ende der Fahrt beim Buchen angeben"
 msgstr "Enter the end of the trip when booking"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Entscheidung_des_Geschaeftskunden_sehen_2087.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sendung_verfolgen/Entscheidung_des_Geschaeftskunden_sehen_2087.md
 msgid "Entscheidung des Geschäftskunden sehen"
 msgstr "See the decision of the business customer"
 
@@ -820,7 +844,7 @@ msgstr "Decision about the estimated return"
 msgid "Erinnerung an die Rückgabe"
 msgstr "Reminder of the return"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Erkannte_Angaben_pruefen_1437.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Erkannte_Angaben_pruefen_1437.md
 msgid "Erkannte Angaben prüfen"
 msgstr "Check the recognised details"
 
@@ -902,13 +926,17 @@ msgstr "Drivers have a managed smartphone"
 msgid "Fahrerinnen und Fahrer nutzen die App nicht"
 msgstr "Drivers do not use the app"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrt_bestaetigen_oder_bestreiten_1448.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_ermitteln/Fahrt_bestaetigen_oder_bestreiten_1448.md
 msgid "Fahrt bestätigen oder bestreiten"
 msgstr "Confirm or dispute a trip"
 
 #: de/Anhang/Begriffe/Fahrtenbuchauflage_1755.md
 msgid "Fahrtenbuchauflage"
 msgstr "Logbook order"
+
+#: de/Kommunikationsstrategie/Gesetze_und_Normen/Fahrtenbuchauflage_31a_StVZO_2193.md
+msgid "Fahrtenbuchauflage (§ 31a StVZO)"
+msgstr "Order to keep a driver logbook (§ 31a StVZO)"
 
 #: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Fahrzeug_1250.md
 msgid "Fahrzeug"
@@ -922,7 +950,7 @@ msgstr "Book a vehicle"
 msgid "Fahrzeug buchen: Realisierung"
 msgstr "Book a vehicle: realisation"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_derselben_Klasse_vorschlagen_1419.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Reservieren/Fahrzeug_derselben_Klasse_vorschlagen_1419.md
 msgid "Fahrzeug derselben Klasse vorschlagen"
 msgstr "Suggest a vehicle of the same class"
 
@@ -934,11 +962,11 @@ msgstr "Reserve a vehicle for a driver"
 msgid "Fahrzeug für eine geplante Tour reservieren"
 msgstr "Reserve a vehicle for a planned route"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_in_der_App_uebernehmen_1407.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Fahrzeug_in_der_App_uebernehmen_1407.md
 msgid "Fahrzeug in der App übernehmen"
 msgstr "Take over the vehicle in the app"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_in_seiner_Lackfarbe_zeigen_1406.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Fahrzeug_in_seiner_Lackfarbe_zeigen_1406.md
 msgid "Fahrzeug in seiner Lackfarbe zeigen"
 msgstr "Show the vehicle in its paint colour"
 
@@ -946,7 +974,7 @@ msgstr "Show the vehicle in its paint colour"
 msgid "Fahrzeug ist überfällig"
 msgstr "Vehicle is overdue"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_nach_der_Rueckgabe_freigeben_1429.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Rueckgabe_und_Schaden/Fahrzeug_nach_der_Rueckgabe_freigeben_1429.md
 msgid "Fahrzeug nach der Rückgabe freigeben"
 msgstr "Release the vehicle after the return"
 
@@ -954,7 +982,7 @@ msgstr "Release the vehicle after the return"
 msgid "Fahrzeug nach der Tour zurückgeben"
 msgstr "Return the vehicle after the route"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_ohne_Schluessel_sperren_1413.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Schluessel/Fahrzeug_ohne_Schluessel_sperren_1413.md
 msgid "Fahrzeug ohne Schlüssel sperren"
 msgstr "Block a vehicle without a key"
 
@@ -963,7 +991,7 @@ msgstr "Block a vehicle without a key"
 msgid "Fahrzeug reservieren"
 msgstr "Reserve a vehicle"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_sperren_1923.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Fahrzeug_sperren_1923.md
 #, fuzzy
 msgid "Fahrzeug sperren"
 msgstr "Reserve a vehicle"
@@ -995,15 +1023,15 @@ msgstr "Vehicle allocation with the app"
 msgid "Fair und nachvollziehbar behandelt werden"
 msgstr "Be treated fairly and transparently"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fall_abschliessen_1926.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_benennen_und_Frist/Fall_abschliessen_1926.md
 msgid "Fall abschließen"
 msgstr ""
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fall_an_die_Buchhaltung_geben_1457.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Bussgeld_abrechnen/Fall_an_die_Buchhaltung_geben_1457.md
 msgid "Fall an die Buchhaltung geben"
 msgstr "Pass the case to accounting"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fall_einer_Person_zuordnen_1446.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_ermitteln/Fall_einer_Person_zuordnen_1446.md
 msgid "Fall einer Person zuordnen"
 msgstr "Assign a case to a person"
 
@@ -1015,7 +1043,7 @@ msgstr "Dispute a case with reasons"
 msgid "Falsche Kostenstelle berichtigen"
 msgstr "Correct a wrong cost centre"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fehlenden_Schluessel_melden_1412.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Schluessel/Fehlenden_Schluessel_melden_1412.md
 #: de/Projektorganisation/Slices/Fehlenden_Schluessel_melden_1572.md
 #: de/Qualitaetssicherung/Testfaelle/Fehlenden_Schluessel_melden_1504.md
 msgid "Fehlenden Schlüssel melden"
@@ -1029,7 +1057,7 @@ msgstr ""
 msgid "Felix Rademacher"
 msgstr "Felix Rademacher"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Festpreis_vor_dem_Auftrag_sehen_2070.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Festpreis_vor_dem_Auftrag_sehen_2070.md
 msgid "Festpreis vor dem Auftrag sehen"
 msgstr "See the fixed price before the order"
 
@@ -1057,7 +1085,7 @@ msgstr "Company account"
 msgid "Firmenkonto ist gesperrt"
 msgstr "Company account is blocked"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Folgebrief_dem_Fall_zuordnen_1442.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Folgebrief_dem_Fall_zuordnen_1442.md
 #: de/Qualitaetssicherung/Testfaelle/Folgebrief_dem_Fall_zuordnen_1514.md
 msgid "Folgebrief dem Fall zuordnen"
 msgstr "Assign a follow-up letter to the case"
@@ -1074,7 +1102,7 @@ msgstr "Follow-up meeting on the monthly evaluation"
 msgid "Follow the migrations of ProReq v0.1.261212.5-46-ge1235b2"
 msgstr ""
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Foto_als_Beleg_speichern_1439.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Foto_als_Beleg_speichern_1439.md
 msgid "Foto als Beleg speichern"
 msgstr "Save the photo as a receipt"
 
@@ -1094,11 +1122,11 @@ msgstr "Delete photos of tickets three years after the procedure ends"
 msgid "Fotos von Strafzetteln verschlüsselt speichern"
 msgstr "Store photos of tickets encrypted"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Frage_mit_dem_Kurierauftrag_zeigen_2126.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Pruefen_und_freigeben/Frage_mit_dem_Kurierauftrag_zeigen_2126.md
 msgid "Frage mit dem Kurierauftrag zeigen"
 msgstr "Show the question with the courier order"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Frage_zu_einer_Position_stellen_2125.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Pruefen_und_freigeben/Frage_zu_einer_Position_stellen_2125.md
 msgid "Frage zu einer Position stellen"
 msgstr "Ask a question about an item"
 
@@ -1106,11 +1134,11 @@ msgstr "Ask a question about an item"
 msgid "Fragestunde mit Betriebsrat und Datenschutz"
 msgstr "Question time with the works council and data protection"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Freie_Fahrzeuge_ab_dem_Beginn_zeigen_1416.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Reservieren/Freie_Fahrzeuge_ab_dem_Beginn_zeigen_1416.md
 msgid "Freie Fahrzeuge ab dem Beginn zeigen"
 msgstr "Show free vehicles from the start"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Freie_Fahrzeuge_sofort_sehen_1400.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Freie_Fahrzeuge_sofort_sehen_1400.md
 msgid "Freie Fahrzeuge sofort sehen"
 msgstr "See free vehicles at once"
 
@@ -1118,7 +1146,7 @@ msgstr "See free vehicles at once"
 msgid "Freier Wagen auf einen Blick"
 msgstr "Free car at a glance"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Freies_Fahrzeug_fuer_einen_Zeitraum_buchen_1402.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Freies_Fahrzeug_fuer_einen_Zeitraum_buchen_1402.md
 msgid "Freies Fahrzeug für einen Zeitraum buchen"
 msgstr "Book a free vehicle for a period"
 
@@ -1130,7 +1158,7 @@ msgstr "Book a free vehicle at once"
 msgid "Freies oder reserviertes Fahrzeug buchen"
 msgstr "Book a free or reserved vehicle"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Freigabe_der_Buchhaltung_zeigen_2124.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Pruefen_und_freigeben/Freigabe_der_Buchhaltung_zeigen_2124.md
 msgid "Freigabe der Buchhaltung zeigen"
 msgstr "Show the approval to accounting"
 
@@ -1193,7 +1221,7 @@ msgstr "Driving licence check"
 msgid "Führerscheinkontrolle alle 6 Monate"
 msgstr "Driving licence check every 6 months"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuer_eine_Fahrerin_oder_einen_Fahrer_reservieren_1417.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Reservieren/Fuer_eine_Fahrerin_oder_einen_Fahrer_reservieren_1417.md
 msgid "Für eine Fahrerin oder einen Fahrer reservieren"
 msgstr "Reserve for a driver"
 
@@ -1209,11 +1237,11 @@ msgstr "Does the estimated return belong in version v2?"
 msgid "Genug Kraftstoff oder Ladung für die nächste Tour"
 msgstr "Enough fuel or charge for the next route"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Gescheiterte_Zustellung_mit_Grund_melden_2085.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Kurierauftraege_der_Tour/Gescheiterte_Zustellung_mit_Grund_melden_2085.md
 msgid "Gescheiterte Zustellung mit Grund melden"
 msgstr "Report a failed delivery with a reason"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Gescheiterte_Uebergabe_melden_2170.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Erstellen_und_uebergeben/Gescheiterte_Uebergabe_melden_2170.md
 msgid "Gescheiterte Übergabe melden"
 msgstr "Report a failed transfer"
 
@@ -1247,7 +1275,7 @@ msgstr "Keep business customers for the long term"
 msgid "Geschäftskunden mit regelmäßigen Sendungen"
 msgstr "Business customers with regular shipments"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Gesperrtes_Konto_abweisen_1478.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Gesperrtes_Konto_abweisen_1478.md
 msgid "Gesperrtes Konto abweisen"
 msgstr "Reject a locked account"
 
@@ -1287,11 +1315,11 @@ msgstr "Go-live of version v2"
 msgid "Große Kunden wollen ohne Telefon bestellen"
 msgstr "Large customers want to order without a phone"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Grund_eines_Zuschlags_sehen_2121.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Pruefen_und_freigeben/Grund_eines_Zuschlags_sehen_2121.md
 msgid "Grund eines Zuschlags sehen"
 msgstr "See the reason for a surcharge"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Groesse_der_Sendung_waehlen_2069.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Groesse_der_Sendung_waehlen_2069.md
 msgid "Größe der Sendung wählen"
 msgstr "Choose the size of the shipment"
 
@@ -1299,11 +1327,11 @@ msgstr "Choose the size of the shipment"
 msgid "Gökhan Yılmaz"
 msgstr "Gökhan Yılmaz"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Haken_des_Schluessels_zeigen_1403.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Haken_des_Schluessels_zeigen_1403.md
 msgid "Haken des Schlüssels zeigen"
 msgstr "Show the key's hook"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Haken_in_der_Uebersicht_zeigen_1924.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Haken_in_der_Uebersicht_zeigen_1924.md
 #, fuzzy
 msgid "Haken in der Übersicht zeigen"
 msgstr "Show the key's hook"
@@ -1372,11 +1400,11 @@ msgstr "Is the notice about an unreadable photo possible within 10 seconds?"
 msgid "Jede Fahrt hat einen Namen"
 msgstr "Every trip has a name"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Jede_Position_einer_Fahrt_zuordnen_2120.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Pruefen_und_freigeben/Jede_Position_einer_Fahrt_zuordnen_2120.md
 msgid "Jede Position einer Fahrt zuordnen"
 msgstr "Match every item to a trip"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Jede_Sammelrechnung_nur_einmal_uebergeben_2169.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Erstellen_und_uebergeben/Jede_Sammelrechnung_nur_einmal_uebergeben_2169.md
 msgid "Jede Sammelrechnung nur einmal übergeben"
 msgstr "Hand over every collective invoice only once"
 
@@ -1424,7 +1452,7 @@ msgstr "Every token is fully checked"
 msgid "Jonas Ebert"
 msgstr "Jonas Ebert"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kandidaten_fuer_den_Schutzengel_1471.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Schutzengel_des_Monats/Kandidaten_fuer_den_Schutzengel_1471.md
 msgid "Kandidaten für den Schutzengel"
 msgstr "Candidates for the guardian angel"
 
@@ -1459,7 +1487,7 @@ msgstr "Licence plates instead of internal vehicle names in the overview"
 msgid "Kick-off in Nürnberg"
 msgstr "Kick-off in Nuremberg"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kilometerstand_bei_der_Rueckgabe_1428.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Rueckgabe_und_Schaden/Kilometerstand_bei_der_Rueckgabe_1428.md
 msgid "Kilometerstand bei der Rückgabe"
 msgstr "Mileage at return"
 
@@ -1479,7 +1507,7 @@ msgstr "Concept acceptance"
 msgid "Konzeptfreigabe"
 msgstr "Concept approval"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kostenstelle_beim_Auftrag_angeben_2072.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Kostenstelle_beim_Auftrag_angeben_2072.md
 msgid "Kostenstelle beim Auftrag angeben"
 msgstr "Enter the cost centre with the order"
 
@@ -1503,11 +1531,11 @@ msgstr "Customers understand their collective invoice without a question"
 msgid "Kurierauftrag"
 msgstr "Courier order"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kurierauftrag_bestaetigen_2074.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Kurierauftrag_bestaetigen_2074.md
 msgid "Kurierauftrag bestätigen"
 msgstr "Confirm the courier order"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kurierauftrag_bis_zur_Abholung_stornieren_2077.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Kurierauftrag_bis_zur_Abholung_stornieren_2077.md
 msgid "Kurierauftrag bis zur Abholung stornieren"
 msgstr "Cancel a courier order until the pickup"
 
@@ -1519,7 +1547,7 @@ msgstr "Courier order in two minutes"
 msgid "Kurierauftrag mit dem Kundenportal"
 msgstr "Courier order with the customer portal"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kurierauftraege_der_eigenen_Tour_sehen_2080.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Kurierauftraege_der_Tour/Kurierauftraege_der_eigenen_Tour_sehen_2080.md
 msgid "Kurieraufträge der eigenen Tour sehen"
 msgstr "See the courier orders of the own route"
 
@@ -1527,7 +1555,7 @@ msgstr "See the courier orders of the own route"
 msgid "Kurierfahrerinnen und Kurierfahrer"
 msgstr "Courier drivers"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kurierfahrt_beauftragen_2073.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Kurierfahrt_beauftragen_2073.md
 #: de/User_Journeys/Use_Cases/Kurierfahrt_beauftragen_2057.md
 msgid "Kurierfahrt beauftragen"
 msgstr "Order the courier trip"
@@ -1576,7 +1604,7 @@ msgstr "Runs on Android from version 12"
 msgid "Läuft unter iOS ab Version 17"
 msgstr "Runs on iOS from version 17"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Mehrere_Schutzengel_im_selben_Monat_1473.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Schutzengel_des_Monats/Mehrere_Schutzengel_im_selben_Monat_1473.md
 #: de/User_Journeys/Use_Cases/Mehrere_Schutzengel_im_selben_Monat_1376.md
 msgid "Mehrere Schutzengel im selben Monat"
 msgstr "Several guardian angels in the same month"
@@ -1615,6 +1643,10 @@ msgstr "Sign in with the company account"
 msgid "Mit dem Kundenkonto anmelden"
 msgstr "Sign in with the customer account"
 
+#: de/Kommunikationsstrategie/Gesetze_und_Normen/Mitbestimmung_bei_Ueberwachung_87_BetrVG_2194.md
+msgid "Mitbestimmung bei Überwachung (§ 87 BetrVG)"
+msgstr "Co-determination on monitoring (§ 87 BetrVG)"
+
 #: de/Anhang/AI_Rules/Modalverben_im_Deutschen_1810.md
 msgid "Modalverben im Deutschen"
 msgstr "Modal verbs in German"
@@ -1628,7 +1660,7 @@ msgstr "Monthly evaluation"
 msgid "Monatsauswertung mit Namen nur für die Fuhrparkleitung"
 msgstr "Monthly evaluation with names only for fleet management"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Monatsliste_an_die_Lohnbuchhaltung_uebergeben_1933.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Bussgeld_abrechnen/Monatsliste_an_die_Lohnbuchhaltung_uebergeben_1933.md
 #, fuzzy
 msgid "Monatsliste an die Lohnbuchhaltung übergeben"
 msgstr "Pass the case to accounting"
@@ -1637,7 +1669,7 @@ msgstr "Pass the case to accounting"
 msgid "Nachbarsysteme in der Testumgebung als Mock"
 msgstr "Neighbouring systems in the test environment as mocks"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nachricht_wenn_ein_Fahrzeug_frei_wird_1411.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Nachricht_wenn_ein_Fahrzeug_frei_wird_1411.md
 msgid "Nachricht, wenn ein Fahrzeug frei wird"
 msgstr "Message when a vehicle becomes free"
 
@@ -1645,7 +1677,7 @@ msgstr "Message when a vehicle becomes free"
 msgid "Nachtest und endgültige Abnahme von Version v1"
 msgstr "Second test and final acceptance of version v1"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nachtraeglich_geaenderten_Monat_kennzeichnen_1466.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Monatsauswertung/Nachtraeglich_geaenderten_Monat_kennzeichnen_1466.md
 msgid "Nachträglich geänderten Monat kennzeichnen"
 msgstr "Mark a month that was changed afterwards"
 
@@ -1657,15 +1689,15 @@ msgstr "Name of the Fleet App"
 msgid "Name der Fuhrpark-App in den App-Stores"
 msgstr "Name of the Fleet App in the app stores"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Name_des_Empfaengers_sehen_2090.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sendung_verfolgen/Name_des_Empfaengers_sehen_2090.md
 msgid "Name des Empfängers sehen"
 msgstr "See the name of the recipient"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Namen_nur_fuer_Disposition_und_Fuhrparkleitung_1422.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Namen_nur_fuer_Disposition_und_Fuhrparkleitung_1422.md
 msgid "Namen nur für Disposition und Fuhrparkleitung"
 msgstr "Names only for dispatch and fleet management"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Neue_Aufnahme_sofort_anbieten_1927.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Neue_Aufnahme_sofort_anbieten_1927.md
 #, fuzzy
 msgid "Neue Aufnahme sofort anbieten"
 msgstr "See free vehicles at once"
@@ -1682,11 +1714,11 @@ msgstr "Check new screens with a screen reader"
 msgid "Neue Hauptversion von iOS oder Android in 30 Tagen"
 msgstr "New major version of iOS or Android within 30 days"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Neuen_Kurierauftrag_der_Disposition_zeigen_2075.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Neuen_Kurierauftrag_der_Disposition_zeigen_2075.md
 msgid "Neuen Kurierauftrag der Disposition zeigen"
 msgstr "Show the new courier order to dispatch"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nicht_zugestellten_Push_Hinweis_wiederholen_1932.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Hinweise_auf_dem_Smartphone/Nicht_zugestellten_Push_Hinweis_wiederholen_1932.md
 msgid "Nicht zugestellten Push-Hinweis wiederholen"
 msgstr ""
 
@@ -1702,7 +1734,7 @@ msgstr "Nobody looks for a key or a vehicle any more"
 msgid "Nur Android oder auch iOS in Version v1?"
 msgstr "Only Android or also iOS in version v1?"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nur_Kurierauftraege_der_eigenen_Firma_sehen_2092.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kundenkonto/Nur_Kurierauftraege_der_eigenen_Firma_sehen_2092.md
 msgid "Nur Kurieraufträge der eigenen Firma sehen"
 msgstr "See only the courier orders of the own company"
 
@@ -1714,7 +1746,7 @@ msgstr "Only the pipeline signs"
 msgid "Nur die Standardstruktur von ProReq"
 msgstr "Only the standard structure of ProReq"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Nur_die_eigenen_Verstoesse_sehen_1467.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Eigene_Verstoesse/Nur_die_eigenen_Verstoesse_sehen_1467.md
 msgid "Nur die eigenen Verstöße sehen"
 msgstr "See only your own violations"
 
@@ -1722,15 +1754,15 @@ msgstr "See only your own violations"
 msgid "Nur mit kontrolliertem Führerschein buchen"
 msgstr "Book only with a checked driving licence"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Naechstes_freies_Fahrzeug_nennen_1410.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Naechstes_freies_Fahrzeug_nennen_1410.md
 msgid "Nächstes freies Fahrzeug nennen"
 msgstr "Name the next free vehicle"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Naechstes_freies_Zeitfenster_nennen_2076.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Naechstes_freies_Zeitfenster_nennen_2076.md
 msgid "Nächstes freies Zeitfenster nennen"
 msgstr "Name the next free time slot"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Offenen_Fall_am_Vortag_des_Fristendes_eskalieren_1925.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_benennen_und_Frist/Offenen_Fall_am_Vortag_des_Fristendes_eskalieren_1925.md
 msgid "Offenen Fall am Vortag des Fristendes eskalieren"
 msgstr ""
 
@@ -1786,15 +1818,15 @@ msgstr ""
 msgid "Plakat „Das Schlüsselbrett zieht in die App“"
 msgstr "Poster “The key board moves into the app”"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Position_berichtigen_2127.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Pruefen_und_freigeben/Position_berichtigen_2127.md
 msgid "Position berichtigen"
 msgstr "Correct an item"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Privatfahrt_beim_Fall_zeigen_1458.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Bussgeld_abrechnen/Privatfahrt_beim_Fall_zeigen_1458.md
 msgid "Privatfahrt beim Fall zeigen"
 msgstr "Show a private trip in the case"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Privatfahrt_kennzeichnen_1404.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Privatfahrt_kennzeichnen_1404.md
 msgid "Privatfahrt kennzeichnen"
 msgstr "Mark a private trip"
 
@@ -1830,7 +1862,7 @@ msgstr "Push service of the mobile platforms"
 msgid "Rangliste"
 msgstr "Ranking"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rangliste_nur_fuer_die_Fuhrparkleitung_1463.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Monatsauswertung/Rangliste_nur_fuer_die_Fuhrparkleitung_1463.md
 msgid "Rangliste nur für die Fuhrparkleitung"
 msgstr "Ranking only for fleet management"
 
@@ -1866,7 +1898,7 @@ msgstr "Take over a reserved vehicle"
 msgid "Reservierung"
 msgstr "Reservation"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Reservierung_fuer_denselben_Tag_1415.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Reservieren/Reservierung_fuer_denselben_Tag_1415.md
 msgid "Reservierung für denselben Tag"
 msgstr "Reservation for the same day"
 
@@ -1874,7 +1906,7 @@ msgstr "Reservation for the same day"
 msgid "Reservierung innerhalb von 30 Minuten übernehmen"
 msgstr "Take over a reservation within 30 minutes"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Reservierung_melden_1418.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Reservieren/Reservierung_melden_1418.md
 msgid "Reservierung melden"
 msgstr "Report a reservation"
 
@@ -1882,7 +1914,7 @@ msgstr "Report a reservation"
 msgid "Reservierung über Nacht für Frühtouren"
 msgstr "Reservation overnight for early routes"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Reservierung_uebernehmen_1409.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Reservierung_uebernehmen_1409.md
 msgid "Reservierung übernehmen"
 msgstr "Take over a reservation"
 
@@ -1911,7 +1943,7 @@ msgstr ""
 msgid "Risk CO#1050 also affects the four-eyes working agreement RQ#1043 (D314)"
 msgstr ""
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rolle_aus_dem_Firmenkonto_uebernehmen_1476.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Rolle_aus_dem_Firmenkonto_uebernehmen_1476.md
 msgid "Rolle aus dem Firmenkonto übernehmen"
 msgstr "Take over the role from the company account"
 
@@ -1920,7 +1952,7 @@ msgstr "Take over the role from the company account"
 msgid "Rückblick nach sechs Wochen Betrieb"
 msgstr "Retrospective after six weeks of operation"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rueckfrage_an_die_Disposition_1450.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_ermitteln/Rueckfrage_an_die_Disposition_1450.md
 msgid "Rückfrage an die Disposition"
 msgstr "Question to dispatch"
 
@@ -1948,7 +1980,7 @@ msgstr "Collective invoice"
 msgid "Sammelrechnung als E-Rechnung"
 msgstr "Collective invoice as an e-invoice"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Sammelrechnung_freigeben_2123.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Pruefen_und_freigeben/Sammelrechnung_freigeben_2123.md
 msgid "Sammelrechnung freigeben"
 msgstr "Approve a collective invoice"
 
@@ -1964,11 +1996,11 @@ msgstr "Collective invoice with the customer portal"
 msgid "Sammelrechnung prüfen und freigeben"
 msgstr "Check and approve a collective invoice"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Sammelrechnungen_an_die_Finanzbuchhaltung_uebergeben_2119.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Erstellen_und_uebergeben/Sammelrechnungen_an_die_Finanzbuchhaltung_uebergeben_2119.md
 msgid "Sammelrechnungen an die Finanzbuchhaltung übergeben"
 msgstr "Hand collective invoices over to Financial accounting"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Sammelrechnungen_aus_Kurierauftraegen_erstellen_2115.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Erstellen_und_uebergeben/Sammelrechnungen_aus_Kurierauftraegen_erstellen_2115.md
 msgid "Sammelrechnungen aus Kurieraufträgen erstellen"
 msgstr "Create collective invoices from courier orders"
 
@@ -1988,12 +2020,12 @@ msgstr "Sandra Okafor"
 msgid "Schaden bei der Rückgabe melden"
 msgstr "Report damage on return"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Schaden_mit_Fotos_melden_1430.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Rueckgabe_und_Schaden/Schaden_mit_Fotos_melden_1430.md
 #: de/Qualitaetssicherung/Testfaelle/Schaden_mit_Fotos_melden_1510.md
 msgid "Schaden mit Fotos melden"
 msgstr "Report damage with photos"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Schadensmeldung_an_die_Fuhrparkleitung_1431.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Rueckgabe_und_Schaden/Schadensmeldung_an_die_Fuhrparkleitung_1431.md
 msgid "Schadensmeldung an die Fuhrparkleitung"
 msgstr "Damage report to fleet management"
 
@@ -2026,7 +2058,7 @@ msgstr "Spelling of the name"
 msgid "Schulung aller Nutzergruppen"
 msgstr "Show the Guardian Angel to everyone"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Schutzengel_allen_zeigen_1472.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Schutzengel_des_Monats/Schutzengel_allen_zeigen_1472.md
 msgid "Schutzengel allen zeigen"
 msgstr "Show the Guardian Angel to everyone"
 
@@ -2063,6 +2095,10 @@ msgstr "Shipment"
 #: de/User_Journeys/Use_Cases/Sendung_verfolgen_2059.md
 msgid "Sendung verfolgen"
 msgstr "Follow a shipment"
+
+#: de/Projektorganisation/Termine/Siegerehrung_Bleifuss_des_Monats_2199.md
+msgid "Siegerehrung „Bleifuß des Monats“"
+msgstr "Award ceremony \"Lead Foot of the Month\""
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Sitzung_endet_nach_14_Stunden_1637.md
 msgid "Sitzung endet nach 14 Stunden"
@@ -2112,11 +2148,11 @@ msgstr "Sprint review with fleet management"
 msgid "Sprints von zwei Wochen"
 msgstr "Sprints of two weeks"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Stand_an_das_Kundenportal_weitergeben_2084.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Kurierauftraege_der_Tour/Stand_an_das_Kundenportal_weitergeben_2084.md
 msgid "Stand an das Kundenportal weitergeben"
 msgstr "Pass the state on to the customer portal"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Stand_jeder_Sendung_sehen_2088.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sendung_verfolgen/Stand_jeder_Sendung_sehen_2088.md
 msgid "Stand jeder Sendung sehen"
 msgstr "See the state of every shipment"
 
@@ -2128,11 +2164,11 @@ msgstr "See the state and the recipient of a shipment"
 msgid "Stornieren ist bis zur Abholung kostenlos"
 msgstr "Cancelling is free until the pickup"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Stornierung_bestaetigen_2078.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Stornierung_bestaetigen_2078.md
 msgid "Stornierung bestätigen"
 msgstr "Confirm the cancellation"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Stornierung_der_Disposition_zeigen_2079.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Stornierung_der_Disposition_zeigen_2079.md
 msgid "Stornierung der Disposition zeigen"
 msgstr "Show the cancellation to dispatch"
 
@@ -2144,7 +2180,7 @@ msgstr "Cancellation only until the pickup"
 msgid "Strafzettel"
 msgstr "Ticket"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Strafzettel_als_Foto_hochladen_1435.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Strafzettel_als_Foto_hochladen_1435.md
 msgid "Strafzettel als Foto hochladen"
 msgstr "Upload a ticket as a photo"
 
@@ -2176,11 +2212,11 @@ msgstr "Tickets by photo from the glove box"
 msgid "Strafzettel von der Fahrerin"
 msgstr "Ticket from the driver"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Strafzettel_von_der_Fahrerin_oder_vom_Fahrer_1443.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Strafzettel_von_der_Fahrerin_oder_vom_Fahrer_1443.md
 msgid "Strafzettel von der Fahrerin oder vom Fahrer"
 msgstr "Ticket from the driver"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Strafzettel_Foto_an_die_Texterkennung_uebergeben_1934.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Strafzettel_Foto_an_die_Texterkennung_uebergeben_1934.md
 msgid "Strafzettel-Foto an die Texterkennung übergeben"
 msgstr ""
 
@@ -2188,9 +2224,13 @@ msgstr ""
 msgid "Störung der Stufe „kritisch“ beheben"
 msgstr ""
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Summe_je_Kostenstelle_sehen_2122.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Pruefen_und_freigeben/Summe_je_Kostenstelle_sehen_2122.md
 msgid "Summe je Kostenstelle sehen"
 msgstr "See the total per cost centre"
+
+#: de/Projektorganisation/Termine/Tag_der_offenen_Rampe_fuer_Geschaeftskunden_2198.md
+msgid "Tag der offenen Rampe für Geschäftskunden"
+msgstr "Open loading dock day for business customers"
 
 #: de/Anhang/Begriffe/Tatzeit_1751.md
 msgid "Tatzeit"
@@ -2200,16 +2240,16 @@ msgstr "Time of the offence"
 msgid "Teamwert"
 msgstr "Team value"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Teilnahme_am_Schutzengel_nur_nach_Zustimmung_1469.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Schutzengel_des_Monats/Teilnahme_am_Schutzengel_nur_nach_Zustimmung_1469.md
 msgid "Teilnahme am Schutzengel nur nach Zustimmung"
 msgstr "Taking part in the guardian angel only after consent"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Teilnahme_am_Schutzengel_widerrufen_1928.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Schutzengel_des_Monats/Teilnahme_am_Schutzengel_widerrufen_1928.md
 #, fuzzy
 msgid "Teilnahme am Schutzengel widerrufen"
 msgstr "Taking part in the guardian angel only after consent"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Teilnahme_jederzeit_beenden_1470.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Schutzengel_des_Monats/Teilnahme_jederzeit_beenden_1470.md
 msgid "Teilnahme jederzeit beenden"
 msgstr "End participation at any time"
 
@@ -2217,7 +2257,7 @@ msgstr "End participation at any time"
 msgid "Tempoverstöße des Monats auswerten"
 msgstr "Evaluate the speeding violations of the month"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Tempoverstoesse_eines_Monats_auswerten_1462.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Monatsauswertung/Tempoverstoesse_eines_Monats_auswerten_1462.md
 #: de/User_Journeys/Use_Cases/Tempoverstoesse_eines_Monats_auswerten_1365.md
 msgid "Tempoverstöße eines Monats auswerten"
 msgstr "Evaluate the speeding violations of a month"
@@ -2234,6 +2274,14 @@ msgstr "Sprint Retrospective"
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Texterkennung_Schnittstelle_Version_3_1950.md
 msgid "Texterkennung Schnittstelle Version 3"
 msgstr ""
+
+#: de/Architektur/Architecture_Decisions/Texterkennung_auf_dem_Smartphone_2189.md
+msgid "Texterkennung auf dem Smartphone"
+msgstr "Text recognition on the smartphone"
+
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Texterkennung_vom_Smartphone_zum_EU_Dienst_verlegen_2190.md
+msgid "Texterkennung vom Smartphone zum EU-Dienst verlegen"
+msgstr "Move text recognition from the smartphone to the EU service"
 
 #: de/Architektur/Architecture_Decisions/Texterkennung_ueber_einen_EU_Dienst_statt_auf_dem_Geraet_1681.md
 msgid "Texterkennung über einen EU-Dienst statt auf dem Gerät"
@@ -2255,11 +2303,11 @@ msgstr "Route"
 msgid "Treuebonus ab 20 Sendungen im Monat"
 msgstr "Loyalty bonus from 20 shipments a month"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Treuebonus_als_Gutschrift_uebergeben_2143.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Treuebonus/Treuebonus_als_Gutschrift_uebergeben_2143.md
 msgid "Treuebonus als Gutschrift übergeben"
 msgstr "Hand over the loyalty bonus as a credit"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Treuebonus_auf_der_Sammelrechnung_2142.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Treuebonus/Treuebonus_auf_der_Sammelrechnung_2142.md
 msgid "Treuebonus auf der Sammelrechnung"
 msgstr "Loyalty bonus on the collective invoice"
 
@@ -2275,7 +2323,7 @@ msgstr "Unreadable photos and follow-up letters"
 msgid "Unlesbares Foto führt zur Eingabe von Hand"
 msgstr "An unreadable photo leads to input by hand"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Unlesbares_Foto_melden_1440.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Unlesbares_Foto_melden_1440.md
 msgid "Unlesbares Foto melden"
 msgstr "Report an unreadable photo"
 
@@ -2283,7 +2331,7 @@ msgstr "Report an unreadable photo"
 msgid "Unterlagenpaket zur Abnahme"
 msgstr ""
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Unterschrift_des_Empfaengers_erfassen_2082.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Kurierauftraege_der_Tour/Unterschrift_des_Empfaengers_erfassen_2082.md
 msgid "Unterschrift des Empfängers erfassen"
 msgstr "Record the signature of the recipient"
 
@@ -2299,11 +2347,11 @@ msgstr "Uwe Kessler"
 msgid "Verfügbarkeit von 5 bis 22 Uhr"
 msgstr "Availability from 5:00 to 22:00"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Verlauf_der_eigenen_Verstoesse_1468.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Eigene_Verstoesse/Verlauf_der_eigenen_Verstoesse_1468.md
 msgid "Verlauf der eigenen Verstöße"
 msgstr "History of own violations"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Versanddatum_der_Antwort_festhalten_1456.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_benennen_und_Frist/Versanddatum_der_Antwort_festhalten_1456.md
 msgid "Versanddatum der Antwort festhalten"
 msgstr "Record the sending date of the reply"
 
@@ -2368,7 +2416,7 @@ msgstr "From the key board to the route"
 msgid "Von der Bestellung bis zur Übergabe"
 msgstr "From the order to the handover"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Vor_dem_Fristende_warnen_1460.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_benennen_und_Frist/Vor_dem_Fristende_warnen_1460.md
 msgid "Vor dem Fristende warnen"
 msgstr "Warn before the deadline ends"
 
@@ -2384,11 +2432,11 @@ msgstr "Demo in the morning meeting at go-live"
 msgid "Warnung drei Arbeitstage vor Fristende"
 msgstr "Warning three working days before the deadline ends"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Wartezeit_am_Kurierauftrag_vermerken_2114.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Kurierauftraege_der_Tour/Wartezeit_am_Kurierauftrag_vermerken_2114.md
 msgid "Wartezeit am Kurierauftrag vermerken"
 msgstr "Note the waiting time at the courier order"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Wartezeit_bei_der_Abholung_erfassen_2113.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Kurierauftraege_der_Tour/Wartezeit_bei_der_Abholung_erfassen_2113.md
 msgid "Wartezeit bei der Abholung erfassen"
 msgstr "Record the waiting time at the pickup"
 
@@ -2456,6 +2504,10 @@ msgstr "Wants to promise a pickup without a phone call"
 msgid "Will jede Verarbeitung von Fahrerdaten belegen können"
 msgstr "Wants to be able to prove every processing of driver data"
 
+#: de/Kommunikationsstrategie/Motive/Will_keinen_Patienten_ohne_Krone_wegschicken_2201.md
+msgid "Will keinen Patienten ohne Krone wegschicken"
+msgstr "Does not want to send a patient away without the crown"
+
 #: de/Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md
 msgid "Will keinen Ärger mit der Bußgeldstelle"
 msgstr "Wants no trouble with the fine office"
@@ -2500,7 +2552,7 @@ msgstr "Workshop on ticket upload with accounting"
 msgid "Wunschfahrzeug ist schon vergeben"
 msgstr "Desired vehicle is already taken"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Zeitfenster_der_Abholung_waehlen_2071.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Zeitfenster_der_Abholung_waehlen_2071.md
 msgid "Zeitfenster der Abholung wählen"
 msgstr "Choose the time slot of the pickup"
 
@@ -2536,11 +2588,11 @@ msgstr "Manage the accounts of the own company"
 msgid "Zuschlag erst ab der elften Minute"
 msgstr "Surcharge only from the eleventh minute"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Zustand_jedes_Fahrzeugs_zeigen_1420.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Zustand_jedes_Fahrzeugs_zeigen_1420.md
 msgid "Zustand jedes Fahrzeugs zeigen"
 msgstr "Show the state of every vehicle"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Zustellung_melden_2083.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Kurierauftraege_der_Tour/Zustellung_melden_2083.md
 msgid "Zustellung melden"
 msgstr "Report the delivery"
 
@@ -2556,7 +2608,7 @@ msgstr "Second factor at login"
 msgid "Zweiter Versuch nach geschlossener Tür"
 msgstr "Second attempt after a closed door"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Zwischen_zweitem_Versuch_und_Rueckgabe_waehlen_2086.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sendung_verfolgen/Zwischen_zweitem_Versuch_und_Rueckgabe_waehlen_2086.md
 msgid "Zwischen zweitem Versuch und Rückgabe wählen"
 msgstr "Choose between a second attempt and a return"
 
@@ -2778,27 +2830,27 @@ msgstr ""
 msgid "Änderungsstopp im Weihnachtsgeschäft"
 msgstr "Change freeze for the Christmas business"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Oeffentliche_Rangliste_Bleifuss_des_Monats_1464.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Monatsauswertung/Oeffentliche_Rangliste_Bleifuss_des_Monats_1464.md
 msgid "Öffentliche Rangliste „Bleifuß des Monats“"
 msgstr "Public ranking “Lead Foot of the Month”"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueber_die_Sammelrechnung_benachrichtigen_2118.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Erstellen_und_uebergeben/Ueber_die_Sammelrechnung_benachrichtigen_2118.md
 msgid "Über die Sammelrechnung benachrichtigen"
 msgstr "Inform about the collective invoice"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueber_die_Zustellung_benachrichtigen_2089.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sendung_verfolgen/Ueber_die_Zustellung_benachrichtigen_2089.md
 msgid "Über die Zustellung benachrichtigen"
 msgstr "Inform about the delivery"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueber_die_berichtigte_Rechnung_benachrichtigen_2128.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Pruefen_und_freigeben/Ueber_die_berichtigte_Rechnung_benachrichtigen_2128.md
 msgid "Über die berichtigte Rechnung benachrichtigen"
 msgstr "Inform about the corrected invoice"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueber_einen_zugeordneten_Fall_informieren_1447.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_ermitteln/Ueber_einen_zugeordneten_Fall_informieren_1447.md
 msgid "Über einen zugeordneten Fall informieren"
 msgstr "Inform about an assigned case"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueberfaelliges_Fahrzeug_markieren_1425.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Ueberfaelliges_Fahrzeug_markieren_1425.md
 msgid "Überfälliges Fahrzeug markieren"
 msgstr "Mark an overdue vehicle"
 
@@ -2810,7 +2862,7 @@ msgstr "Extend an overdue vehicle"
 msgid "Übergabe an die Finanzbuchhaltung bricht ab"
 msgstr "The transfer to the financial accounting breaks off"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueberschneidende_Buchung_ablehnen_1405.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Ueberschneidende_Buchung_ablehnen_1405.md
 msgid "Überschneidende Buchung ablehnen"
 msgstr "Reject an overlapping booking"
 
@@ -2818,7 +2870,7 @@ msgstr "Reject an overlapping booking"
 msgid "Überschneidende Buchung wird abgelehnt"
 msgstr "An overlapping booking is rejected"
 
-#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Uebersicht_ohne_Neuladen_aktuell_1423.md
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Uebersicht_ohne_Neuladen_aktuell_1423.md
 msgid "Übersicht ohne Neuladen aktuell"
 msgstr "Overview up to date without reloading"
 

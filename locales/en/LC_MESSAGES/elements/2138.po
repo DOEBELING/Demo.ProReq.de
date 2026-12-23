@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 23:58+0000\n"
+"POT-Creation-Date: 2026-12-23 02:14+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -49,23 +49,31 @@ msgstr ""
 "Hartwig (PE#2027) asks the ten largest customers about their rules "
 "beforehand."
 
-#: ../../source/elements/2138.md:12
+#: ../../../../../de/Projektorganisation/Risiken/Persoenliche_Praemien_verstossen_gegen_Regeln_der_Kunden_2138.md:20
+msgid ""
+"**Verantwortlich:** Ines Hartwig trägt das Risiko, bis Heiko Bleifuß über"
+" den Bonus entschieden hat."
+msgstr ""
+"**Responsible:** Ines Hartwig owns the risk until Heiko Bleifuß has "
+"decided on the bonus."
+
+#: ../../source/elements/2138.md:10
 msgid "Angaben"
 msgstr ""
 
-#: ../../source/elements/2138.md:20
+#: ../../source/elements/2138.md:18
 msgid "Kategorie"
 msgstr ""
 
-#: ../../source/elements/2138.md:21
+#: ../../source/elements/2138.md:19
 msgid "Law or Norm"
 msgstr ""
 
-#: ../../source/elements/2138.md:24
+#: ../../source/elements/2138.md:22
 msgid "Verknüpfungen"
 msgstr ""
 
-#: ../../source/elements/2138.md:38
+#: ../../source/elements/2138.md:36
 msgid ""
 "<span class=\"tb-r\" hidden data-st=\"requested\" data-"
 "kd=\"change_request\" data-pr=\"2\" data-doc=\"elements/2135\" data-"
@@ -76,36 +84,36 @@ msgid ""
 "2-2z\"/></svg></span></span>"
 msgstr ""
 
-#: ../../source/elements/2138.md:39
+#: ../../source/elements/2138.md:37
 msgid ""
 "<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
 "data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
 "2</span></span>"
 msgstr ""
 
-#: ../../source/elements/2138.md:40
+#: ../../source/elements/2138.md:38
 msgid "[Bonuspunkte für jede Bestellung](2135.md)"
 msgstr ""
 
-#: ../../source/elements/2138.md:42
+#: ../../source/elements/2138.md:40
 msgid ""
 "<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
 "no\">#2135</span></span>"
 msgstr ""
 
-#: ../../source/elements/2138.md:43
+#: ../../source/elements/2138.md:41
 msgid "<span class=\"c-st\"></span>"
 msgstr ""
 
-#: ../../source/elements/2138.md:44
+#: ../../source/elements/2138.md:42
 msgid "<span class=\"c-va\"></span>"
 msgstr ""
 
-#: ../../source/elements/2138.md:45
+#: ../../source/elements/2138.md:43
 msgid "<span class=\"c-im\"></span>"
 msgstr ""
 
-#: ../../source/elements/2138.md:46
+#: ../../source/elements/2138.md:44
 msgid ""
 "<span class=\"c-co\" title=\"Requested change\" "
 "data-k=\"cs:change_request:requested:0\"><span class=\"cs\" "
