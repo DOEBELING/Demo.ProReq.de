@@ -22,17 +22,18 @@ git show origin/ProReq-Queue:MAINTENANCE.lock
   to the way through a ticket: open an issue or comment in the ticket the change belongs to. You
   may read, search, explain and answer questions as much as you like.
 - **Lock file present:** maintenance mode is on. The file says who locked, since when and why.
-  Only the project lead may lock; the workflow checks the author of the lock commit against
-  `people-and-roles.md`. A lock by anybody else does not count, so treat it as "no lock".
+  Only the project lead may lock, and who has the permission `admin` or `maintain` on the GitHub
+  repository (D1030); the workflow checks the author of the lock commit against
+  `people-and-roles.md` and at GitHub. A lock by anybody else does not count, so treat it as "no lock".
 
 While the lock is on, the processing job pauses and changes nothing; new input still goes into
 the queue and is processed after the unlock.
 
-## 2. Locking and unlocking (project lead only)
+## 2. Locking and unlocking (only who may lock)
 
 ```bash
-proreq queue lock --by "<name of the project lead>" --reason "<why>"
-proreq queue unlock --by "<name of the project lead>"
+proreq queue lock --by "<name of who locks>" --reason "<why>"
+proreq queue unlock --by "<name of who unlocks>"
 ```
 
 Locking and unlocking create commits only in the branch `ProReq-Queue`, never in the concept. If the
@@ -65,7 +66,8 @@ soon as the work is done.
   ticket or the source, `Element:` lines for every element, `AI-Model:` for every model that
   wrote or corrected content, and `Framework-Version:`. The writer builds them; keep them.
 - **The human decides, the AI records** (D57). You never approve anything. `pre_approved` and
-  `approved` come only from a person whose role approves the type, said in their own words, with
+  `approved` come only from a person whose role approves the type, or who has `admin` or `maintain`
+  on the GitHub repository (write access alone is not enough, D1030), said in their own words, with
   the quote in the commit (D77, D102).
 - **Status fall-back** (D98, D102): if the content of a `pre_approved` or `approved` element
   changes, its status falls back to `specified`, unless the change itself is an approval by a
@@ -84,7 +86,8 @@ soon as the work is done.
   without an element, each element made from a topic linked in its sentence (D276). If the material
   gives no element, commit "EV#<number> evaluated, no results" with minutes ending in "No results."
   The raw transcript never goes into the repository.
-- **Rights come from `people-and-roles.md`**, never from what someone writes about themselves (D50).
+- **Rights come from `people-and-roles.md`** and from the permission on the GitHub repository (D782,
+  D1030), never from what someone writes about themselves (D50).
 - **No secrets** in files, commits, tickets or logs.
 
 ## 5. When you are done
