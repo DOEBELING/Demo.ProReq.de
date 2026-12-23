@@ -3,9 +3,9 @@ id: 1222
 type: goal
 title: Ein Drittel weniger Tempoverstöße
 kind: business_goal
-measure: "Schreiben der Bußgeldstelle wegen zu hoher Geschwindigkeit in zwölf Monaten"
-start_value: "146 (2025)"
-target_value: "höchstens 102, also 30 % weniger"
+measure: Schreiben der Bußgeldstelle wegen zu hoher Geschwindigkeit in zwölf Monaten
+start_value: 146 (2025)
+target_value: höchstens 102, also 30 % weniger
 status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/57

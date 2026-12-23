@@ -6,7 +6,7 @@ preconditions: Im Mock des Firmenkontos hat „fahrerin-01“ die Rolle Fahrerin
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „fahrerin-01“ mit der Rolle Fahrerin, Führerscheinkontrolle vom 01.09.2026; Testkonto „dispo-01“ mit der Rolle Disponentin.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1380]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/70

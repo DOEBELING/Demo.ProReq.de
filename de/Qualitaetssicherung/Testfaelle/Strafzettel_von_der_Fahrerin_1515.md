@@ -6,7 +6,7 @@ preconditions: Der Eingang der Fuhrparkleitung ist leer.
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „fahrerin-01“ mit der Rolle Fahrerin, Führerscheinkontrolle vom 01.09.2026; Testkonto „fuhrpark-01“ mit der Rolle Fuhrparkleitung; Testfoto „verwarnung-01.jpg“.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1353]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/76

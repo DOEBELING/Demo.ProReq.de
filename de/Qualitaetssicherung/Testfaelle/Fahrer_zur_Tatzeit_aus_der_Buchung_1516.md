@@ -6,7 +6,7 @@ preconditions: Fall „N-TE 107, 03.03.2026, 14:37 Uhr“. Buchung von „fahrer
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „fuhrpark-01“ mit der Rolle Fuhrparkleitung; Testkonto „fahrer-02“ mit der Rolle Fahrer.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1355]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/77

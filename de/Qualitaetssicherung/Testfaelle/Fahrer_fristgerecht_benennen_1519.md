@@ -6,7 +6,7 @@ preconditions: 'Bestätigter Fall von „fahrer-02“ mit Frist 24.03.2026. Stam
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „fuhrpark-01“ mit der Rolle Fuhrparkleitung; Versanddatum 19.03.2026; Testkonto „buchhaltung-01“.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1360]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/78

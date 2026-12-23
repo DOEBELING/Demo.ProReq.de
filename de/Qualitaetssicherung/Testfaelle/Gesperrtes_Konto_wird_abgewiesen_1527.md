@@ -6,7 +6,7 @@ preconditions: Das Testkonto „aushilfe-01“ ist angemeldet. Der Mock des Firm
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „aushilfe-01“.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1381]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/70

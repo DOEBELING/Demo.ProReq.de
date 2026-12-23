@@ -6,7 +6,7 @@ preconditions: Die Buchung von „N-TE 107“ endete um 17:00 Uhr. Die Uhr steht
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „dispo-01“ mit der Rolle Disponentin; neues Ende 18:30 Uhr.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1341]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/73

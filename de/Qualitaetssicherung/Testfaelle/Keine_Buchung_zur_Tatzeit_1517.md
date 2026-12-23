@@ -6,7 +6,7 @@ preconditions: 'Fall „N-TE 103, 09.03.2026, 6:52 Uhr“. Buchungen von „N-TE
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „fuhrpark-01“ mit der Rolle Fuhrparkleitung; Testkonto „dispo-01“ mit der Rolle Disponentin.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1356]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/77

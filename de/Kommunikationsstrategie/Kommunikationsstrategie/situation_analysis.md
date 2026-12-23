@@ -41,7 +41,7 @@ Die App konkurriert im Kopf der Beschäftigten nicht mit anderen Apps. Sie konku
 
 ## Bedarfsträger und weitere Gruppen
 
-Direkte Bedarfsträger sind die Fahrerinnen und Fahrer (PE#1120), die Disposition (PE#1121), die Fuhrparkleitung (PE#1122) und die Buchhaltung (PE#1125). Indirekter Bedarfsträger ist die Geschäftsführung (PE#1123). Weitere relevante Gruppen sind der Betriebsrat (PE#1124), die IT (PE#1126) und der Datenschutz (PE#1127).
+Direkte Bedarfsträger sind die Fahrerinnen und Fahrer (PE#1120), die Disposition (PE#1121), die Fuhrparkleitung (PE#1122) und die Buchhaltung (PE#1125). Indirekte Bedarfsträger sind die Geschäftsführung (PE#1123), der Betriebsrat (PE#1124), die IT (PE#1126) und der Datenschutz (PE#1127).
 
 **Folge:** Die Buchhaltung und die IT erreicht das Projekt im persönlichen Gespräch. Sie bekommen keine eigene Zielgruppe.
 
