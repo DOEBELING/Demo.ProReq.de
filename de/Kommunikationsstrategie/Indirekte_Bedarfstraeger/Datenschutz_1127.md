@@ -5,7 +5,7 @@ title: Datenschutz
 kind: indirect_need_owner
 subkind: influencer
 priority: 2
-status: approved
+status: specified
 links:
   has_need: [1913]
   has_motive: [1147]
