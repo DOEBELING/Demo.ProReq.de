@@ -1,0 +1,51 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 00:21+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2154.md:3
+msgid "FL#2154 Einen Zugang sperren"
+msgstr ""
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_sperren_2154.md:13
+msgid "wenn eine Person die Firma verlässt."
+msgstr "if a person leaves the company."
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_sperren_2154.md:15
+msgid "**Zugang wählen.** Aylin wählt den Zugang des früheren Kollegen aus."
+msgstr "**Choose the account.** Aylin chooses the account of the former colleague."
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_sperren_2154.md:16
+msgid ""
+"**Sperren.** Das Kundenportal beendet seine Sitzung und lässt keine neue "
+"Anmeldung zu (RQ#2166)."
+msgstr ""
+"**Block.** The customer portal ends his session and allows no new sign-in"
+" (RQ#2166)."
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_sperren_2154.md:17
+msgid ""
+"**Verwaltung behalten.** Das Kundenportal verhindert, dass Aylin den "
+"letzten Zugang mit dem Recht „Zugänge verwalten“ sperrt (RQ#2167)."
+msgstr ""
+"**Keep the administration.** The customer portal prevents Aylin from "
+"blocking the last account with the permission \"Manage accounts\" "
+"(RQ#2167)."
+

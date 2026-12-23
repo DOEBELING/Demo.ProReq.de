@@ -1,0 +1,50 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 00:21+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2155.md:3
+msgid "FL#2155 Passwort vergessen"
+msgstr ""
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Passwort_vergessen_2155.md:13
+msgid "wenn die Person ihr Passwort nicht mehr weiß."
+msgstr "if the person no longer knows the password."
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Passwort_vergessen_2155.md:15
+msgid "**Hilfe anfordern.** Aylin gibt ihre E-Mail-Adresse ein."
+msgstr "**Ask for help.** Aylin enters her e-mail address."
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Passwort_vergessen_2155.md:16
+msgid ""
+"**Antwort bekommen.** Das Kundenportal antwortet immer gleich, auch bei "
+"einer unbekannten Adresse (RQ#2168)."
+msgstr ""
+"**Get the answer.** The customer portal always gives the same answer, "
+"also for an unknown address (RQ#2168)."
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Passwort_vergessen_2155.md:17
+msgid ""
+"**Neues Passwort setzen.** Aylin öffnet den Link aus der E-Mail und setzt"
+" ein neues Passwort (RQ#2164, RQ#2165)."
+msgstr ""
+"**Set a new password.** Aylin opens the link from the e-mail and sets a "
+"new password (RQ#2164, RQ#2165)."
+

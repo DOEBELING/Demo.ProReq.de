@@ -1,0 +1,66 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 00:21+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2153.md:3
+msgid "FL#2153 Einen Zugang für eine Kollegin anlegen"
+msgstr ""
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_fuer_eine_Kollegin_anlegen_2153.md:13
+msgid ""
+"Aylin geht zwei Wochen in Urlaub, und eine Kollegin soll in dieser Zeit "
+"bestellen."
+msgstr ""
+"Aylin goes on holiday for two weeks, and a colleague is to order during "
+"this time."
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_fuer_eine_Kollegin_anlegen_2153.md:15
+msgid ""
+"**Zugang anlegen.** Aylin gibt die geschäftliche E-Mail-Adresse der "
+"Kollegin ein (RQ#2161)."
+msgstr ""
+"**Create the account.** Aylin enters the business e-mail address of the "
+"colleague (RQ#2161)."
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_fuer_eine_Kollegin_anlegen_2153.md:16
+msgid ""
+"**Rechte wählen.** Aylin wählt „Bestellen“, aber nicht „Rechnungen "
+"freigeben“ (RQ#2162)."
+msgstr ""
+"**Choose the permissions.** Aylin chooses \"Order\", but not \"Approve "
+"invoices\" (RQ#2162)."
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_fuer_eine_Kollegin_anlegen_2153.md:17
+msgid ""
+"**Einladen.** Das Kundenportal schickt der Kollegin einen Link, der 72 "
+"Stunden gilt (RQ#2163)."
+msgstr ""
+"**Invite.** The customer portal sends the colleague a link that is valid "
+"for 72 hours (RQ#2163)."
+
+#: ../../../../../de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_fuer_eine_Kollegin_anlegen_2153.md:18
+msgid ""
+"**Passwort setzen.** Das Kundenportal prüft das Passwort, das die "
+"Kollegin wählt (RQ#2164, RQ#2165)."
+msgstr ""
+"**Set the password.** The customer portal checks the password that the "
+"colleague chooses (RQ#2164, RQ#2165)."
+

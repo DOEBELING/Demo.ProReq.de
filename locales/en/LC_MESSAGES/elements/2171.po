@@ -1,0 +1,241 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 00:21+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2171.md:3
+msgid "TC#2171 Eigenes Konto zeigen und abmelden"
+msgstr ""
+
+#: ../../source/elements/2171.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2171.md:11
+msgid ""
+"Das Firmenkonto von „Jörg Müller“ hat die Kennung „joerg.mueller“ und die"
+" Rolle „Fahrer“. Auf dem Smartphone liegt eine Buchung von ihm."
+msgstr ""
+"The company account of \"Jörg Müller\" has the identifier "
+"\"joerg.mueller\" and the role \"driver\". A booking of his is on the "
+"smartphone."
+
+#: ../../source/elements/2171.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2171.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2171.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2171.md:21
+msgid "Testkonto „joerg.mueller“."
+msgstr "Test account \"joerg.mueller\"."
+
+#: ../../source/elements/2171.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2171.md:26
+msgid ""
+"In Schritt 1 zeigt die App „Jörg Müller“, „joerg.mueller“, „Fahrer“ und "
+"die IT als Ansprechpartner. Nach Schritt 2 enthält der Speicher der App "
+"keine Buchung mehr."
+msgstr ""
+"In step 1, the app shows \"Jörg Müller\", \"joerg.mueller\", \"driver\" "
+"and the IT as the contact. After step 2, the storage of the app contains "
+"no booking any more."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Eigenes_Konto_zeigen_und_abmelden_2171.md:16
+msgid "„joerg.mueller“ öffnet die Seite „Mein Konto“."
+msgstr "\"joerg.mueller\" opens the page \"My account\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Eigenes_Konto_zeigen_und_abmelden_2171.md:17
+msgid "„joerg.mueller“ meldet sich ab."
+msgstr "\"joerg.mueller\" signs out."
+
+#: ../../source/elements/2171.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2171.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2156\" data-"
+"id=\"2156\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:44 ../../source/elements/2171.md:53
+#: ../../source/elements/2171.md:62 ../../source/elements/2171.md:71
+#: ../../source/elements/2171.md:80
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2151)\" data-k=\"pr:1:i2151\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:45
+msgid ""
+"[Die Fuhrpark-App muss die Kennung des Firmenkontos als Benutzernamen "
+"verwenden.](2156.md)"
+msgstr ""
+"[The Fleet App must use the identifier of the company account as the user"
+" name.](2156.md)"
+
+#: ../../source/elements/2171.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2156</span></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:48 ../../source/elements/2171.md:57
+#: ../../source/elements/2171.md:66 ../../source/elements/2171.md:75
+#: ../../source/elements/2171.md:84
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:49 ../../source/elements/2171.md:58
+#: ../../source/elements/2171.md:67 ../../source/elements/2171.md:76
+#: ../../source/elements/2171.md:85
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:50 ../../source/elements/2171.md:59
+#: ../../source/elements/2171.md:68 ../../source/elements/2171.md:77
+#: ../../source/elements/2171.md:86
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:51 ../../source/elements/2171.md:60
+#: ../../source/elements/2171.md:69 ../../source/elements/2171.md:78
+#: ../../source/elements/2171.md:87
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2157\" data-"
+"id=\"2157\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:54
+msgid ""
+"[Die Fuhrpark-App muss der angemeldeten Person ihren Vornamen und "
+"Nachnamen zeigen.](2157.md)"
+msgstr ""
+"[The Fleet App must show the signed-in person their first name and last "
+"name.](2157.md)"
+
+#: ../../source/elements/2171.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2157</span></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:61
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2158\" data-"
+"id=\"2158\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:63
+msgid ""
+"[Die Fuhrpark-App muss der angemeldeten Person ihre Rolle "
+"zeigen.](2158.md)"
+msgstr "[The Fleet App must show the signed-in person their role.](2158.md)"
+
+#: ../../source/elements/2171.md:65
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2158</span></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:70
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2159\" data-"
+"id=\"2159\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:72
+msgid ""
+"[Die Fuhrpark-App muss auf der Seite „Mein Konto“ die IT des "
+"Kurierdienstes als Ansprechpartner für falsche Angaben nennen.](2159.md)"
+msgstr ""
+"[The Fleet App must name the IT of the courier service on the page \"My "
+"account\" as the contact for wrong details.](2159.md)"
+
+#: ../../source/elements/2171.md:74
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2159</span></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:79
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2160\" data-"
+"id=\"2160\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:81
+msgid ""
+"[Wenn sich eine Person abmeldet, muss die Fuhrpark-App alle Daten dieser "
+"Person vom Smartphone löschen.](2160.md)"
+msgstr ""
+"[When a person signs out, the Fleet App must delete all data of this "
+"person from the smartphone.](2160.md)"
+
+#: ../../source/elements/2171.md:83
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2160</span></span>"
+msgstr ""
+
+#: ../../source/elements/2171.md:94
+msgid "Verknüpfungen"
+msgstr ""
+
