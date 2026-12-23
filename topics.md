@@ -14,6 +14,9 @@ topics:
   schnittstellen: {name: "Schnittstellen"}
   test: {name: "Test"}
   zeit: {name: "Zeit"}
+  projektabwicklung: {name: {de: "Projektabwicklung", en: "Project execution"}}
+  inbetriebnahme: {name: {de: "Inbetriebnahme und Betrieb", en: "Commissioning and operation"}}
+  loesungstechnik: {name: {de: "Technik der Lösung", en: "Technology of the solution"}}
   fuhrpark-app: {name: {de: "Fuhrpark-App", en: "Fleet App"}}
   app-konto: {name: {de: "Benutzerkonto", en: "User account"}, parent: fuhrpark-app}
   app-vergabe: {name: {de: "Fahrzeuge vergeben", en: "Allocate vehicles"}, parent: fuhrpark-app}

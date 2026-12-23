@@ -222,23 +222,6 @@ msgstr ""
 "Two servers of the container platform for the backend; test and "
 "acceptance share a third one."
 
-#: ../../source-de/context/system-technology.md:31
-msgid "Relationale Datenbank ab Version 16 (RQ#1946)"
-msgstr "Relational database from version 16 on (RQ#1946)"
-
-#: ../../source-de/context/system-technology.md:32
-msgid "Backend als Container mit Langzeitpflege (RQ#1947)"
-msgstr "Backend as a container with long-term support (RQ#1947)"
-
-#: ../../source-de/context/system-technology.md:33
-msgid "Zwei Server für den Betrieb, ein dritter für Test (RQ#1948)"
-msgstr "Two servers for operation, a third one for testing (RQ#1948)"
-
-#: ../../source-de/context/system-technology.md:34
-msgid "Verteilung über die App-Stores für Firmen (RQ#1949)"
-msgstr "Distribution through the app stores for companies (RQ#1949)"
-
-#: ../../source-de/context/system-technology.md:35
-msgid "Texterkennung Schnittstelle Version 3 (RQ#1950)"
-msgstr "Text recognition interface version 3 (RQ#1950)"
-
+#: ../../source/context/system-technology.md
+msgid "Anforderungen"
+msgstr "Requirements"

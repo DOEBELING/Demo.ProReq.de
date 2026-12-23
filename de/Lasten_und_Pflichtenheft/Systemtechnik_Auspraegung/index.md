@@ -25,8 +25,9 @@ Die Seite nennt die konkrete Technik der Lösung. Vorgaben des Kunden stehen in 
 - Etwa 40 Strafzettel im Monat und bis zu 30 Buchungen in der halben Stunde vor 7 Uhr.
 - Zwei Server der Container-Plattform für das Backend; Test und Abnahme teilen sich einen dritten.
 
-- Relationale Datenbank ab Version 16 (RQ#1946)
-- Backend als Container mit Langzeitpflege (RQ#1947)
-- Zwei Server für den Betrieb, ein dritter für Test (RQ#1948)
-- Verteilung über die App-Stores für Firmen (RQ#1949)
-- Texterkennung Schnittstelle Version 3 (RQ#1950)
+## Anforderungen
+
+```{elements}
+:type: requirement:constraint
+:topic: loesungstechnik
+```

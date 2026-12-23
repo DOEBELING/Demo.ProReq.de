@@ -4,6 +4,7 @@ type: requirement
 title: Beistellungen des Kurierdienstes
 kind: constraint
 statement: Der Kurierdienst muss dem Projektteam bis April 2026 Zugang zum GitLab und zur Container-Plattform sowie 40 alte Bescheide zur Erprobung der Texterkennung stellen.
+alternative_topics: [projektabwicklung]
 level: system
 classification: stakeholder
 effectivity: <=v1

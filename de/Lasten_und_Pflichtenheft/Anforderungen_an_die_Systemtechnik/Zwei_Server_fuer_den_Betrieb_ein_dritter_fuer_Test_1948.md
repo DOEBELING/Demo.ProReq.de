@@ -4,6 +4,7 @@ type: requirement
 title: "Zwei Server für den Betrieb, ein dritter für Test"
 kind: constraint
 statement: Die Container-Plattform stellt zwei Server für das Backend im Betrieb und einen dritten gemeinsam für Test und Abnahme bereit.
+alternative_topics: [loesungstechnik]
 level: system
 classification: stakeholder
 effectivity: <=v1

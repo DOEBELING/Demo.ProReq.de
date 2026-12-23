@@ -4,6 +4,7 @@ type: requirement
 title: Fahrzeugdaten einmalig übernehmen
 kind: constraint
 statement: "Die Fuhrparkleitung muss die 38 Fahrzeuge einmalig aus einer CSV-Datei in die App importieren können; die App meldet jede Zeile, die sie nicht lesen kann."
+alternative_topics: [inbetriebnahme]
 level: system
 classification: stakeholder
 effectivity: <=v1

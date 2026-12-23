@@ -4,6 +4,7 @@ type: requirement
 title: Wartung bis Ende 2029
 kind: constraint
 statement: Die Agentur muss die App bis Ende 2029 warten und Sicherheitsupdates innerhalb von 30 Tagen nach deren Erscheinen ausliefern.
+alternative_topics: [inbetriebnahme]
 level: system
 classification: stakeholder
 effectivity: "<=v1"

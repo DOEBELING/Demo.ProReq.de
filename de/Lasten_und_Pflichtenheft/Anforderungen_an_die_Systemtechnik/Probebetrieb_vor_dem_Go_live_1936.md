@@ -4,6 +4,7 @@ type: requirement
 title: Probebetrieb vor dem Go-live
 kind: constraint
 statement: Zehn Fahrerinnen und Fahrer müssen die App vier Wochen vor dem Go-live im Probebetrieb nutzen.
+alternative_topics: [inbetriebnahme]
 level: system
 classification: stakeholder
 effectivity: <=v1

@@ -53,9 +53,9 @@ Der Kurierdienst nimmt jede Version nach sechs Wochen Betrieb ab. Abnahme ist ei
 
 **Stand von v1:** Seit dem 18. November 2026 ist v1 unter Vorbehalt abgenommen (EV#1015). Der Testbericht vom 30. November zeigt 25 bestandene Testfälle und zwei, die noch fehlen: Der Hinweis auf ein unlesbares Foto kommt zu spät (TC#1513), und der Bildschirmleser liest beim Buchen nicht alles vor (TC#1533). Beides sind Fehler der Stufe „normal“. Der Nachtest ist am 19. Januar 2027 (EV#2025). Die fünf Testfälle ohne Ergebnis gehören zu v2.
 
-- Fahrzeugdaten einmalig übernehmen (RQ#1935)
-- Probebetrieb vor dem Go-live (RQ#1936)
-- Schulung aller Nutzergruppen (RQ#1937)
-- Kurzanleitung und Betriebshandbuch (RQ#1938)
-- Kriterien der Abnahme (RQ#1939)
-- Wartung bis Ende 2029 (RQ#1940)
+## Anforderungen
+
+```{elements}
+:type: requirement:constraint
+:topic: inbetriebnahme
+```

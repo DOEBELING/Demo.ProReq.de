@@ -4,6 +4,7 @@ type: requirement
 title: Kurzanleitung und Betriebshandbuch
 kind: constraint
 statement: Das Projektteam muss zwei Wochen vor dem Go-live eine Kurzanleitung als PDF und in der App sowie ein Betriebshandbuch für die IT liefern.
+alternative_topics: [inbetriebnahme]
 level: system
 classification: stakeholder
 effectivity: <=v1
