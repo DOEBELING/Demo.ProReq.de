@@ -40,31 +40,14 @@ msgstr ""
 "Multiplatform instead of two native apps (ARC9#1680) and the local queue "
 "without a network (ARC9#1685)."
 
-#: ../../source-de/context/technical-solution.md:13
-msgid ""
-"Diese Seite hält fest, was für alle Entwicklerinnen und Entwickler gilt: "
-"die technischen Regeln des Teams und die Entscheidung zur Auswertung der "
-"Verstöße. Die Randbedingungen des Kurierdienstes stehen in Kapitel 5, die"
-" konkrete Technik in Kapitel 10."
-msgstr ""
-"This page records what holds for all developers: the technical rules of "
-"the team and the decision on the evaluation of the violations. The "
-"constraints of the courier service are in chapter 5, the concrete "
-"technology in chapter 10."
+#: ../../source/context/technical-solution.md
+msgid "Diese Seite hält fest, was für alle Entwicklerinnen und Entwickler gilt: die technischen Regeln des Teams und die Entscheidungen der Architektur. Die Randbedingungen des Kurierdienstes stehen in Kapitel 5, die konkrete Technik in Kapitel 10."
+msgstr "This page records what holds for all developers: the technical rules of the team and the decisions of the architecture. The constraints of the courier service are in chapter 5, the concrete technology in chapter 10."
 
-#: ../../source-de/context/technical-solution.md:15
-msgid "Fehler ohne personenbezogene Daten melden (RQ#1951)"
-msgstr "Report errors without personal data (RQ#1951)"
+#: ../../source/context/technical-solution.md
+msgid "Technische Regeln"
+msgstr "Technical rules"
 
-#: ../../source-de/context/technical-solution.md:16
-msgid "Schnittstellen tragen eine Versionsnummer (RQ#1952)"
-msgstr "Interfaces carry a version number (RQ#1952)"
-
-#: ../../source-de/context/technical-solution.md:17
-msgid "Neue Bibliotheken nur mit passender Lizenz (RQ#1953)"
-msgstr "New libraries only with a suitable licence (RQ#1953)"
-
-#: ../../source-de/context/technical-solution.md:18
-msgid "Auswertung der Verstöße als eigener Dienst (ARC9#1954)"
-msgstr "Evaluation of the violations as a service of its own (ARC9#1954)"
-
+#: ../../source/context/technical-solution.md
+msgid "Entscheidungen"
+msgstr "Decisions"
