@@ -10,9 +10,9 @@ Dieses Kapitel enthält die Regeln des Geschäfts, die gelten, gleich welches Sy
 |---|---|---|
 | [RQ#1230](Eine_Buchung_dauert_hoechstens_12_Stunden_1230.md) | Eine Buchung dauert höchstens 12 Stunden | approved |
 | [RQ#1231](Nur_mit_kontrolliertem_Fuehrerschein_buchen_1231.md) | Nur mit kontrolliertem Führerschein buchen | approved |
-| [RQ#1232](Fuehrerscheinkontrolle_alle_6_Monate_1232.md) | Führerscheinkontrolle alle 6 Monate | specified |
+| [RQ#1232](Fuehrerscheinkontrolle_alle_6_Monate_1232.md) | Führerscheinkontrolle alle 6 Monate | approved |
 | [RQ#1233](Fahrer_zur_Tatzeit_ist_wer_gebucht_hat_1233.md) | Fahrer zur Tatzeit ist, wer gebucht hat | approved |
-| [RQ#1234](Bussgelder_einer_Privatfahrt_zahlt_der_Fahrer_1234.md) | Bußgelder einer Privatfahrt zahlt der Fahrer | specified |
+| [RQ#1234](Bussgelder_einer_Privatfahrt_zahlt_der_Fahrer_1234.md) | Bußgelder einer Privatfahrt zahlt der Fahrer | approved |
 | [RQ#1235](Eine_Reservierung_verfaellt_nach_30_Minuten_1235.md) | Eine Reservierung verfällt nach 30 Minuten | approved |
 | [RQ#1236](Den_Fahrer_innerhalb_von_5_Arbeitstagen_benennen_1236.md) | Den Fahrer innerhalb von 5 Arbeitstagen benennen | approved |
 | [RQ#1237](Zu_jedem_Verstoss_gehoert_ein_Beleg_1237.md) | Zu jedem Verstoß gehört ein Beleg | approved |

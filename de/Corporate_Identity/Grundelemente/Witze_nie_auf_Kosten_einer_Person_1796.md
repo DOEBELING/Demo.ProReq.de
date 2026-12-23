@@ -5,7 +5,7 @@ title: Witze nie auf Kosten einer Person
 kind: brand_rule
 subkind: language
 statement: Ein Wortspiel mit „Bleifuß“ meint immer die Marke oder den Kurierdienst, nie einzelne Fahrer:innen.
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/55
 ---

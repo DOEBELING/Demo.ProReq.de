@@ -8,7 +8,7 @@ description: 'Die technische Auswertung von Verhalten braucht die Mitbestimmung 
 level: system
 classification: stakeholder
 effectivity: "<=v2"
-status: specified
+status: approved
 implementation:
   status: not_implemented
   missing: null

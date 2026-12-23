@@ -3,7 +3,7 @@ id: 1040
 type: rule
 title: Definition of Done der Fuhrpark-App
 kind: working_agreement
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/3
 ---

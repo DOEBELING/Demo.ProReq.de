@@ -3,7 +3,7 @@ id: 1144
 type: need
 title: Will nicht an den Pranger gestellt werden
 kind: motive
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/31
 ---

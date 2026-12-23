@@ -6,7 +6,7 @@ primary_actor: 1303
 goal: Petra kennt die Tempoverstöße des Vormonats je Person und weiß, mit wem sie sprechen will.
 narrative_level: bulleted_outline
 effectivity: ">=v2"
-status: specified
+status: pre_approved
 links:
   includes: [1329]
   supporting_actor: [1908, 1910]

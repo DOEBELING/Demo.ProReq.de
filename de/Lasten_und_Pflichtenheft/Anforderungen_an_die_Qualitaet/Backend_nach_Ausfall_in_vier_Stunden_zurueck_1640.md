@@ -8,7 +8,7 @@ description: 'Szenario des Ausfalls. Bis dahin sehen Fahrer:innen ihre eigenen B
 level: system
 classification: stakeholder
 effectivity: "<=v1"
-status: specified
+status: approved
 implementation:
   status: implemented
   missing: null

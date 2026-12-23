@@ -8,7 +8,7 @@ level: software
 classification: stakeholder
 kano: performance
 effectivity: "<=v1"
-status: specified
+status: approved
 implementation:
   status: verified
   missing: null

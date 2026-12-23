@@ -5,7 +5,7 @@ title: Beta-Test mit zehn Fahrer:innen
 kind: milestone
 date: 2026-09-07
 end: 2026-09-25
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/104
 ---

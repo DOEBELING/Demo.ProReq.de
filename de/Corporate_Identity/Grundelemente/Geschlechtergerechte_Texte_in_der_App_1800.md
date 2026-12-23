@@ -5,7 +5,7 @@ title: Geschlechtergerechte Texte in der App
 kind: brand_rule
 subkind: language
 statement: Texte der Marke nennen Gruppen in einer neutralen Form oder mit Doppelpunkt, z. B. „Fahrer:innen“, und verwenden weder die Paarform noch ein Gendersternchen.
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/6
 ---

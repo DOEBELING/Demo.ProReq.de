@@ -5,7 +5,7 @@ title: Führerscheinkontrolle
 kind: as_is
 trigger: Das Halbjahr beginnt im Januar oder Juli, oder eine neue Fahrerin fängt an.
 success: Für alle Fahrer:innen liegt eine Kontrolle vor, die höchstens 6 Monate alt ist.
-status: specified
+status: pre_approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/34
 ---

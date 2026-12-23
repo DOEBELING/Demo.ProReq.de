@@ -5,7 +5,7 @@ title: Du in der App
 kind: brand_rule
 subkind: language
 statement: Die Texte der Fuhrpark-App sprechen alle Beschäftigten mit „du“ an.
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/52
 ---

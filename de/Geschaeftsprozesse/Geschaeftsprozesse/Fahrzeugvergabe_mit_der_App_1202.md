@@ -7,7 +7,7 @@ primary_actor: 1301
 trigger: Fahrer:innen brauchen für die nächste Tour ein Fahrzeug.
 goal: Jede Tour startet mit einem gebuchten Fahrzeug, und niemand sucht mehr nach Schlüsseln.
 success: Das Fahrzeug steht wieder bereit, und die Buchung zeigt lückenlos, wer es hatte.
-status: specified
+status: approved
 links:
   ordered_children: [1320, 1322, 1321, 1323]
   supporting_actor: [1302]

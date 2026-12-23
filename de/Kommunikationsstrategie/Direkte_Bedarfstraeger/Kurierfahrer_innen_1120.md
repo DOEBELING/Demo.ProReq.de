@@ -5,7 +5,7 @@ title: Kurierfahrer:innen
 kind: direct_need_owner
 subkind: user
 priority: 1
-status: specified
+status: approved
 links:
   has_need: [1130, 1134]
   has_motive: [1140, 1144]

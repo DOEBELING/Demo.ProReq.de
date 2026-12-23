@@ -7,7 +7,7 @@ subkind: behavioral
 statement: Die Fuhrparkleitung muss den Führerschein aller Fahrer:innen spätestens alle 6 Monate kontrollieren.
 description: Verhaltensregel. Die Frist von 6 Monaten folgt der Empfehlung der Versicherung des Kurierdienstes. Ändern darf die Regel die Geschäftsführung.
 level: system
-status: specified
+status: approved
 links: {}
 process_steps:
   2206: [2, 3]

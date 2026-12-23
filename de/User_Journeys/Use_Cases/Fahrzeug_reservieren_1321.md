@@ -6,7 +6,7 @@ primary_actor: 1302
 goal: Gökhan hat für eine geplante Tour ein Fahrzeug gesichert, das bei Tourbeginn bereitsteht.
 narrative_level: essential_outline
 effectivity: "<=v1"
-status: specified
+status: approved
 process_steps:
   2203: [2, 4]
 links:

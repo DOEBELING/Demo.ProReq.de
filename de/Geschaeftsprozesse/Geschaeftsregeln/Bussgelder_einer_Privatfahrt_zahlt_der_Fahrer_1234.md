@@ -7,7 +7,7 @@ subkind: behavioral
 statement: Wenn ein Verstoß auf einer Privatfahrt geschieht, müssen Fahrer:innen das Bußgeld selbst zahlen.
 description: Verhaltensregel. Fahrer dürfen ein Fahrzeug nach Buchung auch privat nutzen, etwa für einen Umzug am Wochenende. Für Dienstfahrten gilt die Betriebsvereinbarung zur Fuhrpark-App. Ändern darf die Regel die Geschäftsführung.
 level: system
-status: specified
+status: approved
 links:
   governs: [1253]
 process_steps:

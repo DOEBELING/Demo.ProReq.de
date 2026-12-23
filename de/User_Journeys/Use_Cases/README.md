@@ -16,13 +16,13 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1332](Kein_Fahrzeug_frei_1332.md) | ↳ Kein Fahrzeug frei | specified |
 | [FL#1333](Schluessel_haengt_nicht_am_Haken_1333.md) | ↳ Schlüssel hängt nicht am Haken | specified |
 | [ARC6#1590](Fahrzeug_buchen_Realisierung_1590.md) | ↳ Fahrzeug buchen: Realisierung | approved |
-| [UC#1321](Fahrzeug_reservieren_1321.md) | Fahrzeug reservieren | specified |
+| [UC#1321](Fahrzeug_reservieren_1321.md) | Fahrzeug reservieren | approved |
 | [FL#1335](Fahrzeug_fuer_eine_geplante_Tour_reservieren_1335.md) | ↳ Fahrzeug für eine geplante Tour reservieren | approved |
 | [FL#1336](Wunschfahrzeug_ist_schon_vergeben_1336.md) | ↳ Wunschfahrzeug ist schon vergeben | approved |
 | [UC#1322](Fuhrpark_Uebersicht_ansehen_1322.md) | Fuhrpark-Übersicht ansehen | approved |
 | [FL#1340](Den_Fuhrpark_auf_einen_Blick_sehen_1340.md) | ↳ Den Fuhrpark auf einen Blick sehen | approved |
 | [FL#1341](Fahrzeug_ist_ueberfaellig_1341.md) | ↳ Fahrzeug ist überfällig | approved |
-| [UC#1323](Fahrzeug_zurueckgeben_1323.md) | Fahrzeug zurückgeben | specified |
+| [UC#1323](Fahrzeug_zurueckgeben_1323.md) | Fahrzeug zurückgeben | approved |
 | [FL#1345](Fahrzeug_nach_der_Tour_zurueckgeben_1345.md) | ↳ Fahrzeug nach der Tour zurückgeben | approved |
 | [FL#1346](Schaden_bei_der_Rueckgabe_melden_1346.md) | ↳ Schaden bei der Rückgabe melden | approved |
 | [FL#1347](Rueckgabe_vergessen_1347.md) | ↳ Rückgabe vergessen | approved |
@@ -32,7 +32,7 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1352](Folgebrief_zu_einem_bestehenden_Fall_1352.md) | ↳ Folgebrief zu einem bestehenden Fall | approved |
 | [FL#1353](Strafzettel_kommt_von_der_Fahrerin_1353.md) | ↳ Strafzettel kommt von der Fahrerin | pre-approved |
 | [ARC6#1591](Strafzettel_hochladen_Realisierung_1591.md) | ↳ Strafzettel hochladen: Realisierung | approved |
-| [UC#1325](Fahrer_zur_Tatzeit_ermitteln_1325.md) | Fahrer zur Tatzeit ermitteln | specified |
+| [UC#1325](Fahrer_zur_Tatzeit_ermitteln_1325.md) | Fahrer zur Tatzeit ermitteln | approved |
 | [FL#1355](Fahrer_aus_der_Buchung_ermitteln_1355.md) | ↳ Fahrer aus der Buchung ermitteln | approved |
 | [FL#1356](Keine_Buchung_zur_Tatzeit_1356.md) | ↳ Keine Buchung zur Tatzeit | approved |
 | [FL#1357](Fahrer_bestreitet_den_Verstoss_1357.md) | ↳ Fahrer bestreitet den Verstoß | approved |
@@ -41,10 +41,10 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1360](Fahrer_fristgerecht_benennen_1360.md) | ↳ Fahrer fristgerecht benennen | approved |
 | [FL#1361](Verstoss_auf_einer_Privatfahrt_1361.md) | ↳ Verstoß auf einer Privatfahrt | approved |
 | [FL#1362](Frist_laeuft_bald_ab_1362.md) | ↳ Frist läuft bald ab | approved |
-| [UC#1327](Tempoverstoesse_des_Monats_auswerten_1327.md) | Tempoverstöße des Monats auswerten | specified |
-| [FL#1365](Tempoverstoesse_eines_Monats_auswerten_1365.md) | ↳ Tempoverstöße eines Monats auswerten | specified |
+| [UC#1327](Tempoverstoesse_des_Monats_auswerten_1327.md) | Tempoverstöße des Monats auswerten | pre-approved |
+| [FL#1365](Tempoverstoesse_eines_Monats_auswerten_1365.md) | ↳ Tempoverstöße eines Monats auswerten | pre-approved |
 | [FL#1366](Verstoss_wird_nachtraeglich_zugeordnet_1366.md) | ↳ Verstoß wird nachträglich zugeordnet | draft |
-| [UC#1328](Eigene_Verstoesse_einsehen_1328.md) | Eigene Verstöße einsehen | specified |
+| [UC#1328](Eigene_Verstoesse_einsehen_1328.md) | Eigene Verstöße einsehen | pre-approved |
 | [FL#1370](Eigene_Tempoverstoesse_ansehen_1370.md) | ↳ Eigene Tempoverstöße ansehen | pre-approved |
 | [FL#1371](Am_Schutzengel_des_Monats_teilnehmen_1371.md) | ↳ Am Schutzengel des Monats teilnehmen | approved |
 | [UC#1905](Version_bauen_und_ausliefern_1905.md) | Version bauen und ausliefern | specified |

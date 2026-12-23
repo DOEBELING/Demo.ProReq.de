@@ -6,7 +6,7 @@ primary_actor: 1301
 goal: Dennis kennt seine eigenen Tempoverstöße und den anonymen Teamwert, bevor er mit Petra spricht.
 narrative_level: bulleted_outline
 effectivity: "<=v2"
-status: specified
+status: pre_approved
 links:
   includes: [1329]
   fulfils: [1134, 1212]

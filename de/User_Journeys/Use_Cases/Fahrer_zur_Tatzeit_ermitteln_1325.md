@@ -6,7 +6,7 @@ primary_actor: 1303
 goal: Petra weiß, wer das Fahrzeug zur Tatzeit gefahren hat, und Dennis weiß es auch.
 narrative_level: fully_described
 effectivity: "<=v1"
-status: specified
+status: approved
 process_steps:
   2205: [4, 5]
 links:

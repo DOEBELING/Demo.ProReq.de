@@ -6,7 +6,7 @@ positioning: Mit der Fuhrpark-App sehe ich morgens sofort, welcher Wagen frei is
 positioning_strategy: performance_advantage
 priority: 1
 purchase_phase: decision
-status: specified
+status: approved
 links:
   core_motive: [1140]
   drawn_from: [1120, 1121]

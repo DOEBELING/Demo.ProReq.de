@@ -8,7 +8,7 @@ accounts:
 - system: git_email
   name: lena.hofmann@kurierdienst-bleifuss.example
 phone: +49 911 555 0108
-status: specified
+status: pre_approved
 links:
   member_of: [1120]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/12

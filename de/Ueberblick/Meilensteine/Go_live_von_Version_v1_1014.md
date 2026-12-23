@@ -4,7 +4,7 @@ type: event
 title: Go-live von Version v1
 kind: milestone
 date: 2026-10-05
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/118
 ---

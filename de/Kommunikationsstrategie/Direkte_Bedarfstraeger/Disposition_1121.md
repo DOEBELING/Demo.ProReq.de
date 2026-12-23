@@ -5,7 +5,7 @@ title: Disposition
 kind: direct_need_owner
 subkind: user
 priority: 1
-status: specified
+status: approved
 links:
   has_need: [1130, 1131]
   has_motive: [1140, 1141]

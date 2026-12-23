@@ -4,7 +4,7 @@ type: need
 title: Fair und nachvollziehbar behandelt werden
 kind: requirement_need
 subkind: well_being
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/57
 ---

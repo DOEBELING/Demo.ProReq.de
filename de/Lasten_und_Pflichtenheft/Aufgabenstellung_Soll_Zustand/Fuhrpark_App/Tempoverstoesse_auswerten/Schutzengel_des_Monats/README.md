@@ -8,8 +8,8 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 
 | ID | Titel | Status |
 |---|---|---|
-| [RQ#1469](Teilnahme_am_Schutzengel_nur_nach_Zustimmung_1469.md) | Teilnahme am Schutzengel nur nach Zustimmung | specified |
-| [RQ#1470](Teilnahme_jederzeit_beenden_1470.md) | Teilnahme jederzeit beenden | specified |
+| [RQ#1469](Teilnahme_am_Schutzengel_nur_nach_Zustimmung_1469.md) | Teilnahme am Schutzengel nur nach Zustimmung | pre-approved |
+| [RQ#1470](Teilnahme_jederzeit_beenden_1470.md) | Teilnahme jederzeit beenden | pre-approved |
 | [RQ#1471](Kandidaten_fuer_den_Schutzengel_1471.md) | Kandidaten für den Schutzengel | specified |
 | [RQ#1472](Schutzengel_allen_zeigen_1472.md) | Schutzengel allen zeigen | specified |
 | [RQ#1473](Mehrere_Schutzengel_im_selben_Monat_1473.md) | Mehrere Schutzengel im selben Monat | idea |

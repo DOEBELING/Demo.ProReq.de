@@ -9,7 +9,7 @@ level: system
 classification: stakeholder
 kano: excitement
 effectivity: "<=v1"
-status: specified
+status: approved
 implementation:
   status: implemented
   missing: null

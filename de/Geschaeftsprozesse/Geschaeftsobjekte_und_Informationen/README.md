@@ -9,7 +9,7 @@ Dieses Kapitel beschreibt die Dinge, mit denen das Geschäft arbeitet, und die I
 | ID | Titel | Status |
 |---|---|---|
 | [CX#1250](Fahrzeug_1250.md) | Fahrzeug | approved |
-| [CX#1251](Buchung_1251.md) | Buchung | specified |
+| [CX#1251](Buchung_1251.md) | Buchung | approved |
 | [CX#1252](Reservierung_1252.md) | Reservierung | approved |
 | [CX#1253](Verstoss_1253.md) | Verstoß | approved |
 | [CX#1254](Anhoerungsbogen_1254.md) | Anhörungsbogen | approved |

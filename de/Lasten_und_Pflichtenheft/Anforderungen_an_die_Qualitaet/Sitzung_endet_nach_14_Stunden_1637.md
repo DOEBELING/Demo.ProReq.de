@@ -8,7 +8,7 @@ description: 'Schutzziel Vertraulichkeit. 14 Stunden decken eine lange Schicht v
 level: system
 classification: stakeholder
 effectivity: "<=v1"
-status: specified
+status: approved
 implementation:
   status: implemented
   missing: null

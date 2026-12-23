@@ -6,8 +6,8 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 
 | ID | Titel | Status |
 |---|---|---|
-| [PE#1301](Fahrer_in_1301.md) | Fahrer:in | specified |
-| [PE#1302](Disponent_in_1302.md) | Disponent:in | specified |
+| [PE#1301](Fahrer_in_1301.md) | Fahrer:in | pre-approved |
+| [PE#1302](Disponent_in_1302.md) | Disponent:in | pre-approved |
 | [PE#1303](Fuhrparkleitung_1303.md) | Fuhrparkleitung | pre-approved |
 | [PE#1304](Buchhaltung_1304.md) | Buchhaltung | pre-approved |
 | [PE#1899](Projektteam_Rolle_im_Einsatz_1899.md) | Projektteam (Rolle im Einsatz) | specified |

@@ -3,7 +3,7 @@ id: 1301
 type: person_group
 title: Fahrer:in
 kind: actor
-status: specified
+status: pre_approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/9
 ---

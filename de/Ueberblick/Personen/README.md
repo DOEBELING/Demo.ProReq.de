@@ -13,7 +13,7 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [PE#1105](Heiko_Bleifuss_1105.md) | Heiko Bleifuß | pre-approved |
 | [PE#1106](Petra_Wendel_1106.md) | Petra Wendel | pre-approved |
 | [PE#1107](Goekhan_Yilmaz_1107.md) | Gökhan Yılmaz | pre-approved |
-| [PE#1108](Lena_Hofmann_1108.md) | Lena Hofmann | specified |
+| [PE#1108](Lena_Hofmann_1108.md) | Lena Hofmann | pre-approved |
 | [PE#1109](Dennis_Brandt_1109.md) | Dennis Brandt | pre-approved |
 | [PE#1110](Uwe_Kessler_1110.md) | Uwe Kessler | pre-approved |
 | [PE#1111](Felix_Rademacher_1111.md) | Felix Rademacher | pre-approved |

@@ -8,7 +8,7 @@ description: 'Schutzziel Vertraulichkeit; das wichtigste Qualitätsziel der Arch
 level: system
 classification: stakeholder
 effectivity: "<=v1"
-status: specified
+status: approved
 implementation:
   status: implemented
   missing: null

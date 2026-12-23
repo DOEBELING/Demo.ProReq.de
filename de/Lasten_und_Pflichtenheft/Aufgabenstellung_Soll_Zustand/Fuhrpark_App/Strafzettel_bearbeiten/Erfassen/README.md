@@ -16,7 +16,7 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [RQ#1440](Unlesbares_Foto_melden_1440.md) | Unlesbares Foto melden | approved |
 | [RQ#1441](Angaben_von_Hand_eingeben_1441.md) | Angaben von Hand eingeben | approved |
 | [RQ#1442](Folgebrief_dem_Fall_zuordnen_1442.md) | Folgebrief dem Fall zuordnen | approved |
-| [RQ#1443](Strafzettel_von_Fahrer_innen_1443.md) | Strafzettel von Fahrer:innen | specified |
+| [RQ#1443](Strafzettel_von_Fahrer_innen_1443.md) | Strafzettel von Fahrer:innen | pre-approved |
 | [RQ#1444](Absender_im_Eingang_zeigen_1444.md) | Absender im Eingang zeigen | pre-approved |
 | [RQ#1927](Neue_Aufnahme_sofort_anbieten_1927.md) | Neue Aufnahme sofort anbieten | specified |
 | [RQ#1934](Strafzettel_Foto_an_die_Texterkennung_uebergeben_1934.md) | Strafzettel-Foto an die Texterkennung übergeben | specified |

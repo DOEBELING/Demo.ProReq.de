@@ -3,7 +3,7 @@ id: 1044
 type: rule
 title: Sprint Review mit der Fuhrparkleitung
 kind: working_agreement
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/3
 ---

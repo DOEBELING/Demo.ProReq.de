@@ -8,7 +8,7 @@ description: 'Szenario der Nutzung. Zwischen 6:30 und 7:00 Uhr starten die meist
 level: system
 classification: stakeholder
 effectivity: "<=v1"
-status: specified
+status: approved
 implementation:
   status: implemented
   missing: null

@@ -11,8 +11,8 @@ Dieses Kapitel nennt die Meilensteine des Projekts, die Termine, bis zu denen ei
 | [EV#1010](Kick_off_in_Nuernberg_1010.md) | Kick-off in Nürnberg | approved |
 | [EV#1011](Konzeptfreigabe_1011.md) | Konzeptfreigabe | approved |
 | [EV#1012](Betriebsvereinbarung_zur_Fuhrpark_App_unterschrieben_1012.md) | Betriebsvereinbarung zur Fuhrpark-App unterschrieben | approved |
-| [EV#1013](Beta_Test_mit_zehn_Fahrer_innen_1013.md) | Beta-Test mit zehn Fahrer:innen | specified |
-| [EV#1014](Go_live_von_Version_v1_1014.md) | Go-live von Version v1 | specified |
+| [EV#1013](Beta_Test_mit_zehn_Fahrer_innen_1013.md) | Beta-Test mit zehn Fahrer:innen | approved |
+| [EV#1014](Go_live_von_Version_v1_1014.md) | Go-live von Version v1 | approved |
 | [EV#1015](Abnahme_von_Version_v1_1015.md) | Abnahme von Version v1 | pre-approved |
 | [EV#1016](Aenderungsstopp_im_Weihnachtsgeschaeft_1016.md) | Änderungsstopp im Weihnachtsgeschäft | approved |
 | [EV#1017](Go_live_von_Version_v2_1017.md) | Go-live von Version v2 | approved |

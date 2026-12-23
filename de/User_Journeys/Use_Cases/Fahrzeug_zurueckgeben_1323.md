@@ -6,7 +6,7 @@ primary_actor: 1301
 goal: Lena hat ihre Fahrt beendet, und das Fahrzeug ist für die nächste Tour frei.
 narrative_level: essential_outline
 effectivity: "<=v1"
-status: specified
+status: approved
 process_steps:
   2203: [6]
 links:

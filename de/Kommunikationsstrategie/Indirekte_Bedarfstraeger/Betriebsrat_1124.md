@@ -5,7 +5,7 @@ title: Betriebsrat
 kind: indirect_need_owner
 subkind: influencer
 priority: 1
-status: specified
+status: approved
 links:
   has_need: [1911]
   has_motive: [1144]

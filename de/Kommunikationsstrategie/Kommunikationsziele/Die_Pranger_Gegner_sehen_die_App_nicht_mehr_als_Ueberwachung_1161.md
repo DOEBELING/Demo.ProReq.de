@@ -10,7 +10,7 @@ measure: 'Anteil der Fahrer:innen, die in der anonymen Umfrage des Betriebsrats 
 start_value: 58 % (Umfrage des Betriebsrats, April 2026)
 target_value: höchstens 20 %
 due: 2026-12-31
-status: specified
+status: approved
 links:
   aims_at: [1151]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/78

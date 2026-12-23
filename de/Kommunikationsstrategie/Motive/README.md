@@ -10,7 +10,7 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [CS#1141](Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md) | Will den Überblick, ohne herumzutelefonieren | approved |
 | [CS#1142](Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md) | Will keinen Ärger mit der Bußgeldstelle | approved |
 | [CS#1143](Will_Kosten_und_Haftung_senken_1143.md) | Will Kosten und Haftung senken | approved |
-| [CS#1144](Will_nicht_an_den_Pranger_gestellt_werden_1144.md) | Will nicht an den Pranger gestellt werden | specified |
+| [CS#1144](Will_nicht_an_den_Pranger_gestellt_werden_1144.md) | Will nicht an den Pranger gestellt werden | approved |
 | [CS#1145](Will_Belege_vollstaendig_haben_1145.md) | Will Belege vollständig haben | approved |
 | [CS#1146](Will_die_App_betreiben_ohne_nachts_geweckt_zu_werden_1146.md) | Will die App betreiben, ohne nachts geweckt zu werden | approved |
 | [CS#1147](Will_jede_Verarbeitung_von_Fahrerdaten_belegen_koennen_1147.md) | Will jede Verarbeitung von Fahrerdaten belegen können | approved |
