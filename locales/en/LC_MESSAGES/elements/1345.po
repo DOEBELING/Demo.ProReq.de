@@ -31,10 +31,10 @@ msgstr "Lena is back at the depot at 16:50 and parks Sprinter 7."
 #: ../../../../../elements/1000-1999/1345.md:20
 msgid ""
 "**Rückgabe starten.** Lena beendet in der Fuhrpark-App ihre Buchung des "
-"Sprinter 7 (RQ#1427)."
+"Sprinter 7 (RQ#1427, RQ#1634, RQ#1672)."
 msgstr ""
 "**Start the return.** In the Fleet App, Lena ends her booking of the "
-"Sprinter 7 (RQ#1427)."
+"Sprinter 7 (RQ#1427, RQ#1634, RQ#1672)."
 
 #: ../../../../../elements/1000-1999/1345.md:21
 msgid ""

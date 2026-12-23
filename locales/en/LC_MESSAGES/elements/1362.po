@@ -30,11 +30,11 @@ msgstr "If the case is still open on 21.03.2026."
 
 #: ../../../../../elements/1000-1999/1362.md:20
 msgid ""
-"**Warnung erhalten.** Drei Arbeitstage vor Fristende warnt die Fuhrpark-"
-"App Petra mit einer Push-Nachricht (RQ#1460)."
+"**Warnung erhalten.** Drei Arbeitstage vor Fristende warnt die Fuhrpark-App"
+" Petra mit einer Push-Nachricht (RQ#1460, RQ#1663)."
 msgstr ""
-"**Get a warning.** Three working days before the deadline ends, the Fleet"
-" App warns Petra with a push message (RQ#1460)."
+"**Get a warning.** Three working days before the deadline ends, the Fleet "
+"App warns Petra with a push message (RQ#1460, RQ#1663)."
 
 #: ../../../../../elements/1000-1999/1362.md:21
 msgid "**Fall vorziehen.** Petra öffnet den Fall aus der Warnung (RQ#1925)."

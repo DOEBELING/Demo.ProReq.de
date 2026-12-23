@@ -30,11 +30,11 @@ msgstr "When Lena finds a warning fine behind the windscreen wiper."
 
 #: ../../../../../elements/1000-1999/1353.md:19
 msgid ""
-"**Zettel fotografieren.** Lena fotografiert das Verwarnungsgeld und "
-"schickt es an die Fuhrparkleitung (RQ#1443)."
+"**Zettel fotografieren.** Lena fotografiert das Verwarnungsgeld und schickt"
+" es an die Fuhrparkleitung (RQ#1443, RQ#1662)."
 msgstr ""
-"**Photograph the slip.** Lena photographs the warning fine and sends it "
-"to fleet management (RQ#1443)."
+"**Photograph the slip.** Lena photographs the warning fine and sends it to "
+"fleet management (RQ#1443, RQ#1662)."
 
 #: ../../../../../elements/1000-1999/1353.md:20
 msgid ""

@@ -30,11 +30,11 @@ msgstr "When Lena sees a scratch on the rear door."
 
 #: ../../../../../elements/1000-1999/1346.md:19
 msgid ""
-"**Schaden beschreiben.** Lena meldet einen Kratzer an der Hecktür und "
-"fügt zwei Fotos hinzu (RQ#1430)."
+"**Schaden beschreiben.** Lena meldet einen Kratzer an der Hecktür und fügt "
+"zwei Fotos hinzu (RQ#1430, RQ#1662)."
 msgstr ""
-"**Describe the damage.** Lena reports a scratch on the rear door and adds"
-" two photos (RQ#1430)."
+"**Describe the damage.** Lena reports a scratch on the rear door and adds "
+"two photos (RQ#1430, RQ#1662)."
 
 #: ../../../../../elements/1000-1999/1346.md:20
 msgid ""

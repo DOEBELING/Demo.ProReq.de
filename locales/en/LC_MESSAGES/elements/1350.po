@@ -39,10 +39,10 @@ msgstr "**Sign in.** Petra signs in with her company account (UC#1329)."
 #: ../../../../../elements/1000-1999/1350.md:21
 msgid ""
 "**Brief fotografieren.** Petra fotografiert den Anhörungsbogen mit ihrem "
-"Smartphone (RQ#1435)."
+"Smartphone (RQ#1435, RQ#1662)."
 msgstr ""
 "**Photograph the letter.** Petra photographs the hearing form with her "
-"smartphone (RQ#1435)."
+"smartphone (RQ#1435, RQ#1662)."
 
 #: ../../../../../elements/1000-1999/1350.md:22
 msgid ""
@@ -71,13 +71,13 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1350.md:25
 msgid ""
-"**Fall anlegen.** Die Fuhrpark-App legt den Fall mit dem Foto als Beleg "
-"an (RQ#1439, RQ#1237). Der Brief ist erfasst, und die Frist läuft "
+"**Fall anlegen.** Die Fuhrpark-App legt den Fall mit dem Foto als Beleg an "
+"(RQ#1439, RQ#1237, RQ#1638). Der Brief ist erfasst, und die Frist läuft "
 "sichtbar mit."
 msgstr ""
 "**Create the case.** The Fleet App creates the case with the photo as a "
-"receipt (RQ#1439, RQ#1237). The letter is recorded, and the deadline runs"
-" visibly alongside."
+"receipt (RQ#1439, RQ#1237, RQ#1638). The letter is recorded, and the "
+"deadline runs visibly alongside."
 
 #: ../../source/elements/1350.md:8
 msgid ""

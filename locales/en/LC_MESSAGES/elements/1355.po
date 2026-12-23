@@ -33,8 +33,10 @@ msgstr ""
 "who was driving."
 
 #: ../../../../../elements/1000-1999/1355.md:20
-msgid "**Fall öffnen.** Petra öffnet den Fall in der Fuhrpark-App."
-msgstr "**Open the case.** Petra opens the case in the Fleet App."
+msgid ""
+"**Fall öffnen.** Petra öffnet den Fall in der Fuhrpark-App (RQ#1639)."
+msgstr ""
+"**Open the case.** Petra opens the case in the Fleet App (RQ#1639)."
 
 #: ../../../../../elements/1000-1999/1355.md:21
 msgid ""
@@ -53,10 +55,10 @@ msgstr "**Assign the driver.** Petra assigns the case to Dennis (RQ#1446)."
 #: ../../../../../elements/1000-1999/1355.md:23
 msgid ""
 "**Fahrer informieren.** Die Fuhrpark-App teilt Dennis per Push-Nachricht "
-"mit, dass ein Verstoß auf ihn wartet (RQ#1447)."
+"mit, dass ein Verstoß auf ihn wartet (RQ#1447, RQ#1663)."
 msgstr ""
 "**Inform the driver.** The Fleet App tells Dennis by push message that a "
-"violation is waiting for him (RQ#1447)."
+"violation is waiting for him (RQ#1447, RQ#1663)."
 
 #: ../../../../../elements/1000-1999/1355.md:24
 msgid ""

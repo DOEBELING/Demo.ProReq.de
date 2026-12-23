@@ -33,10 +33,10 @@ msgstr "If Lena hangs up the key at 17:05 but does not end the booking."
 #: ../../../../../elements/1000-1999/1347.md:19
 msgid ""
 "**Erinnerung erhalten.** Um 17:15 Uhr erinnert die Fuhrpark-App Lena mit "
-"einer Push-Nachricht an die Rückgabe (RQ#1432)."
+"einer Push-Nachricht an die Rückgabe (RQ#1432, RQ#1663)."
 msgstr ""
 "**Get a reminder.** At 17:15, the Fleet App reminds Lena with a push "
-"message to return the vehicle (RQ#1432)."
+"message to return the vehicle (RQ#1432, RQ#1663)."
 
 #: ../../../../../elements/1000-1999/1347.md:20
 msgid ""

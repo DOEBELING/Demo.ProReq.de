@@ -59,12 +59,12 @@ msgstr "**Choose the person.** Gökhan reserves Sprinter 7 for Lena (RQ#1417)."
 #: ../../../../../elements/1000-1999/1335.md:23
 msgid ""
 "**Reservierung melden.** Die Fuhrpark-App zeigt Lena die Reservierung in "
-"ihren Fahrten und schickt ihr eine Push-Nachricht (RQ#1418). Der Sprinter"
-" 7 wartet auf Lena."
+"ihren Fahrten und schickt ihr eine Push-Nachricht (RQ#1418, RQ#1663). Der "
+"Sprinter 7 wartet auf Lena."
 msgstr ""
-"**Report the reservation.** The Fleet App shows Lena the reservation in "
-"her trips and sends her a push message (RQ#1418). Sprinter 7 is waiting "
-"for Lena."
+"**Report the reservation.** The Fleet App shows Lena the reservation in her"
+" trips and sends her a push message (RQ#1418, RQ#1663). Sprinter 7 is "
+"waiting for Lena."
 
 #: ../../source/elements/1335.md:8
 msgid ""
