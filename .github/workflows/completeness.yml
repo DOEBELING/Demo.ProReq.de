@@ -1,0 +1,65 @@
+# Completeness check of the demo (ProReq #846): every element type, kind, state, link type and standard view of
+# the installed ProReq has an example, else the run fails and names what is missing. No AI. What it checks and
+# how to list an exception: .github/scripts/completeness.py and .github/completeness.yml.
+#
+# It runs on every pull request and on a release of ProReq (repository_dispatch `proreq-release`, as book.yml),
+# with the released version. A pull request from a fork has no access to the secret of the App "ProReq Read"
+# and is skipped.
+name: Completeness
+
+on:
+  pull_request:
+  repository_dispatch:
+    types: [proreq-release]
+  workflow_dispatch:
+
+env:
+  PROREQ_REF: v1
+
+permissions:
+  contents: read
+
+concurrency:
+  group: completeness-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  completeness:
+    name: Every default of ProReq has an example
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Token of the App ProReq Read
+        id: read-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.PROREQ_READONLY_APP_ID }}
+          private-key: ${{ secrets.PROREQ_READONLY_PRIVATE_KEY }}
+          owner: DOEBELING
+          repositories: ProReq
+          permission-contents: read
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install ProReq (the released tag of a dispatch, else PROREQ_REF)
+        env:
+          TOKEN: ${{ steps.read-token.outputs.token }}
+          RELEASE_TAG: ${{ github.event.client_payload.tag }}
+        run: |
+          ref="${RELEASE_TAG:-$PROREQ_REF}"
+          case "$ref" in *[!A-Za-z0-9._/-]*) echo "::error::unexpected ProReq ref: $ref"; exit 1;; esac
+          echo "::notice::ProReq $ref"
+          python -m pip install --quiet pytest "proreq @ git+https://x-access-token:${TOKEN}@github.com/DOEBELING/ProReq@${ref}"
+      - name: Carry out the open migrations (D232)
+        run: proreq migrate
+      - name: Test the check
+        run: python -m pytest -q -p no:cacheprovider .github/scripts/test_completeness.py
+      - name: Compare the defaults of ProReq with the demo
+        env:
+          BASE: ${{ github.base_ref }}
+        run: python .github/scripts/completeness.py . ${BASE:+--base "origin/$BASE"}

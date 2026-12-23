@@ -58,3 +58,9 @@ A new tag shows in the next run: push to `main`, the daily run, or a manual star
 chapters, no own schema. Every context page fills a place of the standard navigation and is named after it.
 `.github/scripts/default_only.py` checks this before every build and stops the build if anything deviates; the AI rule
 CX#1883 tells the AI workflow the same.
+
+**Complete.** Every element type, kind, state, link type and standard view of ProReq has an example here.
+`completeness.yml` checks this without AI on every pull request and after every release of ProReq
+(`.github/scripts/completeness.py`). Subkinds without an example are only hints. What does not fit the story stands
+with its reason in `.github/completeness.yml`; the list `known` in the same file holds the gaps that are still to be
+filled and only shrinks.
