@@ -2890,3 +2890,31 @@ msgstr "Routes start on time"
 
 msgid "Alle Fahrer:innen wissen: Freie Fahrzeuge stehen in der App"
 msgstr "All drivers know: free vehicles are in the app"
+
+#: de/Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeug_am_Telefon_anfragen_2202.md
+msgid "Fahrzeug am Telefon anfragen"
+msgstr "Ask for a vehicle by phone"
+
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Fahrzeuge_werden_ohne_kontrollierten_Fuehrerschein_vergeben_2215.md
+msgid "Fahrzeuge werden ohne kontrollierten Führerschein vergeben"
+msgstr "Vehicles are given out without a checked driving licence"
+
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Morgens_klingelt_das_Telefon_der_Disposition_etwa_25_mal_2216.md
+msgid "Morgens klingelt das Telefon der Disposition etwa 25-mal"
+msgstr "In the morning the dispatch phone rings about 25 times"
+
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Die_Excel_Liste_ist_oft_nicht_aktuell_2217.md
+msgid "Die Excel-Liste ist oft nicht aktuell"
+msgstr "The Excel list is often out of date"
+
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Niemand_prueft_ob_der_Fuehrerschein_kontrolliert_ist_2218.md
+msgid "Niemand prüft, ob der Führerschein kontrolliert ist"
+msgstr "Nobody checks whether the driving licence was checked"
+
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Etwa_zweimal_pro_Woche_fehlt_ein_Schluessel_2219.md
+msgid "Etwa zweimal pro Woche fehlt ein Schlüssel"
+msgstr "About twice a week a key is missing"
+
+#: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Jede_fuenfte_Rueckgabe_fehlt_in_der_Liste_2220.md
+msgid "Jede fünfte Rückgabe fehlt in der Liste"
+msgstr "Every fifth return is missing from the list"
