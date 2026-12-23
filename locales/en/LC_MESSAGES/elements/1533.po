@@ -54,12 +54,13 @@ msgstr ""
 
 #: ../../source/elements/1533.md:26
 msgid ""
-"Der Bildschirmleser liest Kennzeichen, Haken und Ende der Fahrt vor. Jede"
-" Schaltfläche hat einen Namen. Die Buchung gelingt ohne Blick auf den "
-"Bildschirm."
+"Erwartet: Der Bildschirmleser liest Kennzeichen, Haken und Ende der Fahrt"
+" vor. Jede Schaltfläche hat einen Namen. Die Buchung gelingt ohne Blick "
+"auf den Bildschirm (RQ#1635)."
 msgstr ""
-"The screen reader reads out the licence plate, hook and end of the trip. "
-"Every button has a name. Booking works without looking at the screen."
+"Expected: The screen reader reads out the licence plate, hook and end of "
+"the trip. Every button has a name. Booking works without looking at the "
+"screen (RQ#1635)."
 
 #: ../../../../../elements/1000-1999/1533.md:16
 msgid "Die Testperson öffnet die Liste der freien Fahrzeuge mit Bildschirmleser."

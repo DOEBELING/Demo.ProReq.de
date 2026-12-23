@@ -58,13 +58,13 @@ msgstr ""
 
 #: ../../source/elements/1532.md:26
 msgid ""
-"„fahrerin-03“ sieht nur die eigenen zwei Verstöße und den Teamwert. Ein "
-"Aufruf der Verstöße von „fahrer-04“ über die Schnittstelle gibt „keine "
-"Berechtigung“ zurück."
+"Erwartet: „fahrerin-03“ sieht nur die eigenen zwei Verstöße und den "
+"Teamwert. Ein Aufruf der Verstöße von „fahrer-04“ über die Schnittstelle "
+"gibt „keine Berechtigung“ zurück (RQ#1644)."
 msgstr ""
-"“fahrerin-03” only sees her own two violations and the team value. A call"
-" through the interface for the violations of “fahrer-04” returns “no "
-"permission”."
+"Expected: “fahrerin-03” only sees her own two violations and the team "
+"value. A call through the interface for the violations of “fahrer-04” "
+"returns “no permission” (RQ#1644)."
 
 #: ../../../../../elements/1000-1999/1532.md:16
 msgid "„fahrerin-03“ öffnet die eigenen Verstöße."

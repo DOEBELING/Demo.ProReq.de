@@ -66,11 +66,11 @@ msgstr ""
 
 #: ../../source/elements/1530.md:26
 msgid ""
-"Jede der 30 Buchungen ist in höchstens zwei Sekunden bestätigt. Keine "
-"Buchung schlägt fehl."
+"Erwartet: Jede der 30 Buchungen ist in höchstens zwei Sekunden bestätigt."
+" Keine Buchung schlägt fehl (RQ#1630)."
 msgstr ""
-"Each of the 30 bookings is confirmed in at most two seconds. No booking "
-"fails."
+"Expected: Each of the 30 bookings is confirmed in at most two seconds. No"
+" booking fails (RQ#1630)."
 
 #: ../../../../../elements/1000-1999/1530.md:16
 msgid "Das Lastwerkzeug meldet 30 Testkonten innerhalb einer Minute an."

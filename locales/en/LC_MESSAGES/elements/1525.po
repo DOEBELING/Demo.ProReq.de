@@ -68,11 +68,12 @@ msgstr ""
 
 #: ../../source/elements/1525.md:26
 msgid ""
-"Die Kandidatenliste nennt nur „fahrerin-01“. Nach der Wahl sehen alle "
-"Testkonten sie als Schutzengel des Monats."
+"Erwartet: Die Kandidatenliste nennt nur „fahrerin-01“. Nach der Wahl "
+"sehen alle Testkonten sie als Schutzengel des Monats (RQ#1471, RQ#1472)."
 msgstr ""
-"The list of candidates names only “fahrerin-01”. After the choice, all "
-"test accounts see her as the Guardian Angel of the Month."
+"Expected: The list of candidates names only “fahrerin-01”. After the "
+"choice, all test accounts see her as the Guardian Angel of the Month "
+"(RQ#1471, RQ#1472)."
 
 #: ../../../../../elements/1000-1999/1525.md:16
 msgid "Die Fuhrparkleitung öffnet die Kandidaten."

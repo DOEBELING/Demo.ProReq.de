@@ -62,12 +62,13 @@ msgstr ""
 
 #: ../../source/elements/1523.md:26
 msgid ""
-"Der Fahrer sieht seine 4 Verstöße mit Tatzeit, Tatort und Betrag und den "
-"Teamwert 0,6, aber keinen fremden Verstoß."
+"Erwartet: Der Fahrer sieht seine 4 Verstöße mit Tatzeit, Tatort und "
+"Betrag und den Teamwert 0,6, aber keinen fremden Verstoß (RQ#1467, "
+"RQ#1465)."
 msgstr ""
-"The driver sees his 4 violations with time of the offence, place of the "
-"offence and amount, and the team value 0.6, but no violation of anyone "
-"else."
+"Expected: The driver sees his 4 violations with time of the offence, "
+"place of the offence and amount, and the team value 0.6, but no violation"
+" of anyone else (RQ#1467, RQ#1465)."
 
 #: ../../../../../elements/1000-1999/1523.md:16
 msgid "Der Fahrer öffnet seine Verstöße."

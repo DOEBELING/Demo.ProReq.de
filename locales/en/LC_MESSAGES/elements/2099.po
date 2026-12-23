@@ -58,13 +58,13 @@ msgstr ""
 
 #: ../../source/elements/2099.md:26
 msgid ""
-"In Schritt 1 steht „abgeholt, 11:12 Uhr“ da. Nach Schritt 2 kommt eine "
-"E-Mail zur Zustellung an. In Schritt 3 stehen „Dr. Muster“ und die "
-"Uhrzeit der Zustellung da."
+"Erwartet: In Schritt 1 steht „abgeholt, 11:12 Uhr“ da. Nach Schritt 2 "
+"kommt eine E-Mail zur Zustellung an. In Schritt 3 stehen „Dr. Muster“ und"
+" die Uhrzeit der Zustellung da (RQ#2088, RQ#2089, RQ#2090)."
 msgstr ""
-"In step 1, \"picked up, 11:12\" is shown. After step 2, an email about "
-"the delivery arrives. In step 3, \"Dr. Muster\" and the time of the "
-"delivery are shown."
+"Expected: In step 1, \"picked up, 11:12\" is shown. After step 2, an "
+"email about the delivery arrives. In step 3, \"Dr. Muster\" and the time "
+"of the delivery are shown (RQ#2088, RQ#2089, RQ#2090)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Stand_und_Empfaenger_einer_Sendung_sehen_2099.md:16
 msgid "„kunde-01“ öffnet „A-1005“."

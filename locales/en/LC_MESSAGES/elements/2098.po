@@ -54,13 +54,13 @@ msgstr ""
 
 #: ../../source/elements/2098.md:26
 msgid ""
-"Nach Schritt 1 zeigt das Kundenportal „nicht zugestellt“ mit dem Grund "
-"und zwei Möglichkeiten. Nach Schritt 2 zeigt die Fuhrpark-App „zweiter "
-"Versuch, 14:00 Uhr“."
+"Erwartet: Nach Schritt 1 zeigt das Kundenportal „nicht zugestellt“ mit "
+"dem Grund und zwei Möglichkeiten. Nach Schritt 2 zeigt die Fuhrpark-App "
+"„zweiter Versuch, 14:00 Uhr“ (RQ#2085, RQ#2086, RQ#2087)."
 msgstr ""
-"After step 1, the customer portal shows \"not delivered\" with the reason"
-" and two choices. After step 2, the Fleet App shows \"second attempt, "
-"14:00\"."
+"Expected: After step 1, the customer portal shows \"not delivered\" with "
+"the reason and two choices. After step 2, the Fleet App shows \"second "
+"attempt, 14:00\" (RQ#2085, RQ#2086, RQ#2087)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Zweiter_Versuch_nach_geschlossener_Tuer_2098.md:16
 msgid "„fahrerin-01“ meldet, dass die Praxis geschlossen ist."

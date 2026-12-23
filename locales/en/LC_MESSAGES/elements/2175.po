@@ -62,13 +62,13 @@ msgstr ""
 
 #: ../../source/elements/2175.md:26
 msgid ""
-"In Schritt 1 zeigt das Kundenportal „R-503“ mit dem Grund „Kundennummer "
-"fehlt“. Nach Schritt 3 hat der Mock jede der drei Rechnungen genau "
-"einmal."
+"Erwartet: In Schritt 1 zeigt das Kundenportal „R-503“ mit dem Grund "
+"„Kundennummer fehlt“. Nach Schritt 3 hat der Mock jede der drei "
+"Rechnungen genau einmal (RQ#2169, RQ#2170)."
 msgstr ""
-"In step 1, the customer portal shows \"R-503\" with the reason \"customer"
-" number missing\". After step 3, the mock has each of the three invoices "
-"exactly once."
+"Expected: In step 1, the customer portal shows \"R-503\" with the reason "
+"\"customer number missing\". After step 3, the mock has each of the three"
+" invoices exactly once (RQ#2169, RQ#2170)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Uebergabe_an_die_Finanzbuchhaltung_bricht_ab_2175.md:16
 msgid "„buchhaltung-01“ verschickt alle drei Sammelrechnungen."

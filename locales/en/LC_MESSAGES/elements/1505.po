@@ -62,13 +62,15 @@ msgstr ""
 
 #: ../../source/elements/1505.md:26
 msgid ""
-"Die Reservierung für den 10.11. wird gespeichert, und beim Mock des Push-"
-"Dienstes kommt innerhalb einer Minute eine Nachricht für „fahrerin-01“ "
-"an. Den Beginn am 11.11. bietet die App nicht an."
+"Erwartet: Die Reservierung für den 10.11. wird gespeichert, und beim Mock"
+" des Push-Dienstes kommt innerhalb einer Minute eine Nachricht für "
+"„fahrerin-01“ an. Den Beginn am 11.11. bietet die App nicht an (RQ#1415, "
+"RQ#1416, RQ#1417, RQ#1418)."
 msgstr ""
-"The reservation for 10.11. is saved, and within one minute a message for "
-"“fahrerin-01” arrives at the mock of the push service. The app does not "
-"offer the start on 11.11."
+"Expected: The reservation for 10.11. is saved, and within one minute a "
+"message for “fahrerin-01” arrives at the mock of the push service. The "
+"app does not offer the start on 11.11 (RQ#1415, RQ#1416, RQ#1417, "
+"RQ#1418)."
 
 #: ../../../../../elements/1000-1999/1505.md:16
 msgid "Die Disponentin wählt den Beginn 11.11.2026, 6:30 Uhr."

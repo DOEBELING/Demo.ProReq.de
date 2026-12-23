@@ -67,11 +67,12 @@ msgstr ""
 
 #: ../../source/elements/1503.md:26
 msgid ""
-"Die App nennt „N-TE 103“ um 7:15 Uhr. Um 7:12 Uhr kommt beim Mock des "
-"Push-Dienstes genau eine Nachricht für „fahrerin-01“ an."
+"Erwartet: Die App nennt „N-TE 103“ um 7:15 Uhr. Um 7:12 Uhr kommt beim "
+"Mock des Push-Dienstes genau eine Nachricht für „fahrerin-01“ an "
+"(RQ#1410, RQ#1411)."
 msgstr ""
-"The app names “N-TE 103” at 7:15. At 7:12 exactly one message for "
-"“fahrerin-01” arrives at the push service mock."
+"Expected: The app names “N-TE 103” at 7:15. At 7:12 exactly one message "
+"for “fahrerin-01” arrives at the push service mock (RQ#1410, RQ#1411)."
 
 #: ../../../../../elements/1000-1999/1503.md:16
 msgid "Die Fahrerin öffnet die Liste der freien Fahrzeuge."

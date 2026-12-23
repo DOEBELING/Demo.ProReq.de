@@ -66,13 +66,13 @@ msgstr ""
 
 #: ../../source/elements/1519.md:26
 msgid ""
-"Die Antwort enthält Name und Anschrift aus den Stammdaten. Der Fall zeigt"
-" das Versanddatum 19.03.2026. „buchhaltung-01“ hat eine Nachricht mit "
-"Beleg."
+"Erwartet: Die Antwort enthält Name und Anschrift aus den Stammdaten. Der "
+"Fall zeigt das Versanddatum 19.03.2026. „buchhaltung-01“ hat eine "
+"Nachricht mit Beleg (RQ#1455, RQ#1456, RQ#1457)."
 msgstr ""
-"The response contains the name and address from the master data. The case"
-" shows the sending date 19.03.2026. \"buchhaltung-01\" has a message with"
-" the receipt."
+"Expected: The response contains the name and address from the master "
+"data. The case shows the sending date 19.03.2026. \"buchhaltung-01\" has "
+"a message with the receipt (RQ#1455, RQ#1456, RQ#1457)."
 
 #: ../../../../../elements/1000-1999/1519.md:16
 msgid "Die Fuhrparkleitung öffnet den Fall."

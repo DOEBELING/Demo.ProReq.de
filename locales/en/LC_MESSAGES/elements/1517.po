@@ -66,11 +66,13 @@ msgstr ""
 
 #: ../../source/elements/1517.md:26
 msgid ""
-"Die App zeigt „keine Buchung zur Tatzeit“ und die Buchungen bis 6:00 Uhr "
-"und ab 9:30 Uhr. Die Rückfrage erscheint bei „dispo-01“."
+"Erwartet: Die App zeigt „keine Buchung zur Tatzeit“ und die Buchungen bis"
+" 6:00 Uhr und ab 9:30 Uhr. Die Rückfrage erscheint bei „dispo-01“ "
+"(RQ#1449, RQ#1450)."
 msgstr ""
-"The app shows “no booking at the time of the offence” and the bookings "
-"until 6:00 and from 9:30. The question appears for “dispo-01”."
+"Expected: The app shows “no booking at the time of the offence” and the "
+"bookings until 6:00 and from 9:30. The question appears for “dispo-01” "
+"(RQ#1449, RQ#1450)."
 
 #: ../../../../../elements/1000-1999/1517.md:16
 msgid "Die Fuhrparkleitung öffnet den Fall."

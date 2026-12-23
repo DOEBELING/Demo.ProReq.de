@@ -66,13 +66,15 @@ msgstr ""
 
 #: ../../source/elements/1516.md:26
 msgid ""
-"Die App nennt die Buchung von „fahrer-02“. Nach der Zuordnung kommt "
-"innerhalb von 5 Minuten eine Nachricht für „fahrer-02“ an. Nach seiner "
-"Antwort steht der Fall auf „Fahrer ermittelt“."
+"Erwartet: Die App nennt die Buchung von „fahrer-02“. Nach der Zuordnung "
+"kommt innerhalb von 5 Minuten eine Nachricht für „fahrer-02“ an. Nach "
+"seiner Antwort steht der Fall auf „Fahrer ermittelt“ (RQ#1445, RQ#1446, "
+"RQ#1447, RQ#1448)."
 msgstr ""
-"The app names the booking of “fahrer-02”. After the assignment, a message"
-" for “fahrer-02” arrives within 5 minutes. After his answer, the case has"
-" the status “Driver found”."
+"Expected: The app names the booking of “fahrer-02”. After the assignment,"
+" a message for “fahrer-02” arrives within 5 minutes. After his answer, "
+"the case has the status “Driver found” (RQ#1445, RQ#1446, RQ#1447, "
+"RQ#1448)."
 
 #: ../../../../../elements/1000-1999/1516.md:16
 msgid "Die Fuhrparkleitung öffnet den Fall."

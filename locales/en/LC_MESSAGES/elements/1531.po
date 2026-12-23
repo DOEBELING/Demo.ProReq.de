@@ -54,11 +54,11 @@ msgstr ""
 
 #: ../../source/elements/1531.md:26
 msgid ""
-"Mit falschem Code lehnt die App die Anmeldung ab. Mit richtigem Code "
-"zeigt sie die Liste der freien Fahrzeuge."
+"Erwartet: Mit falschem Code lehnt die App die Anmeldung ab. Mit richtigem"
+" Code zeigt sie die Liste der freien Fahrzeuge (RQ#1636)."
 msgstr ""
-"With a wrong code, the app rejects the sign-in. With the correct code, it"
-" shows the list of free vehicles."
+"Expected: With a wrong code, the app rejects the sign-in. With the "
+"correct code, it shows the list of free vehicles (RQ#1636)."
 
 #: ../../../../../elements/1000-1999/1531.md:16
 msgid "Die Testperson meldet sich mit Passwort und falschem Code an."

@@ -61,8 +61,12 @@ msgid "Erwartetes Ergebnis"
 msgstr ""
 
 #: ../../source/elements/1514.md:26
-msgid "Die App legt keinen neuen Fall an. Der bestehende Fall hat zwei Belege."
-msgstr "The app does not create a new case. The existing case has two receipts."
+msgid ""
+"Erwartet: Die App legt keinen neuen Fall an. Der bestehende Fall hat zwei"
+" Belege (RQ#1442)."
+msgstr ""
+"Expected: The app does not create a new case. The existing case has two "
+"receipts (RQ#1442)."
 
 #: ../../../../../elements/1000-1999/1514.md:16
 msgid "Die Fuhrparkleitung lädt „bescheid-01.jpg“ hoch."

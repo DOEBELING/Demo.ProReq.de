@@ -64,11 +64,11 @@ msgstr ""
 
 #: ../../source/elements/1520.md:26
 msgid ""
-"Der Fall zeigt „Privatfahrt“. Der Mock der Lohnbuchhaltung erhält genau "
-"einen Abzug über 70 € für „fahrer-02“."
+"Erwartet: Der Fall zeigt „Privatfahrt“. Der Mock der Lohnbuchhaltung "
+"erhält genau einen Abzug über 70 € für „fahrer-02“ (RQ#1458, RQ#1459)."
 msgstr ""
-"The case shows “Private trip”. The payroll mock receives exactly one "
-"deduction of 70 € for “fahrer-02”."
+"Expected: The case shows “Private trip”. The payroll mock receives "
+"exactly one deduction of 70 € for “fahrer-02” (RQ#1458, RQ#1459)."
 
 #: ../../../../../elements/1000-1999/1520.md:16
 msgid "Die Fuhrparkleitung öffnet den Fall."

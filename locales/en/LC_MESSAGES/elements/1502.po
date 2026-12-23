@@ -66,11 +66,13 @@ msgstr ""
 
 #: ../../source/elements/1502.md:26
 msgid ""
-"Die Reservierung steht über den freien Fahrzeugen. Nach der Übernahme ist"
-" sie eine laufende Buchung, und die App zeigt Haken 12."
+"Erwartet: Die Reservierung steht über den freien Fahrzeugen. Nach der "
+"Übernahme ist sie eine laufende Buchung, und die App zeigt Haken 12 "
+"(RQ#1408, RQ#1409)."
 msgstr ""
-"The reservation is shown above the free vehicles. After the takeover, it "
-"is a running booking, and the app shows hook 12."
+"Expected: The reservation is shown above the free vehicles. After the "
+"takeover, it is a running booking, and the app shows hook 12 (RQ#1408, "
+"RQ#1409)."
 
 #: ../../../../../elements/1000-1999/1502.md:16
 msgid "Die Fahrerin öffnet die App."

@@ -67,11 +67,13 @@ msgstr ""
 
 #: ../../source/elements/1522.md:26
 msgid ""
-"Die Fuhrparkleitung sieht „fahrer-02“ mit 4 Verstößen oben und den "
-"Teamwert 0,6. Die Fahrerin sieht keine Rangliste."
+"Erwartet: Die Fuhrparkleitung sieht „fahrer-02“ mit 4 Verstößen oben und "
+"den Teamwert 0,6. Die Fahrerin sieht keine Rangliste (RQ#1462, RQ#1463, "
+"RQ#1465)."
 msgstr ""
-"Fleet management sees “fahrer-02” with 4 violations at the top and the "
-"team value 0,6. The driver sees no ranking."
+"Expected: Fleet management sees “fahrer-02” with 4 violations at the top "
+"and the team value 0,6. The driver sees no ranking (RQ#1462, RQ#1463, "
+"RQ#1465)."
 
 #: ../../../../../elements/1000-1999/1522.md:16
 msgid "Die Fuhrparkleitung wählt März 2027."

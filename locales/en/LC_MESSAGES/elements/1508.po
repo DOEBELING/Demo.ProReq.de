@@ -60,12 +60,13 @@ msgstr ""
 
 #: ../../source/elements/1508.md:26
 msgid ""
-"Um 17:29 Uhr ist „N-TE 107“ nicht markiert, ab 17:30 Uhr als überfällig. "
-"Nach der Verlängerung endet die Buchung um 18:30 Uhr, und die Markierung "
-"ist weg."
+"Erwartet: Um 17:29 Uhr ist „N-TE 107“ nicht markiert, ab 17:30 Uhr als "
+"überfällig. Nach der Verlängerung endet die Buchung um 18:30 Uhr, und die"
+" Markierung ist weg (RQ#1425, RQ#1426)."
 msgstr ""
-"At 17:29, “N-TE 107” is not marked; from 17:30 it is marked as overdue. "
-"After the extension, the booking ends at 18:30, and the mark is gone."
+"Expected: At 17:29, “N-TE 107” is not marked; from 17:30 it is marked as "
+"overdue. After the extension, the booking ends at 18:30, and the mark is "
+"gone (RQ#1425, RQ#1426)."
 
 #: ../../../../../elements/1000-1999/1508.md:16
 msgid "Die Disponentin öffnet die Übersicht um 17:29 Uhr."

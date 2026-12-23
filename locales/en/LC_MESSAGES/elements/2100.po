@@ -56,13 +56,13 @@ msgstr ""
 
 #: ../../source/elements/2100.md:26
 msgid ""
-"In Schritt 1 lehnt das Kundenportal die Anmeldung ab. Nach Schritt 2 "
-"zeigt die Liste „A-1005“, aber nicht „B-2001“. In Schritt 3 zeigt das "
-"Kundenportal keine Daten von „B-2001“."
+"Erwartet: In Schritt 1 lehnt das Kundenportal die Anmeldung ab. Nach "
+"Schritt 2 zeigt die Liste „A-1005“, aber nicht „B-2001“. In Schritt 3 "
+"zeigt das Kundenportal keine Daten von „B-2001“ (RQ#2091, RQ#2092)."
 msgstr ""
-"In step 1, the customer portal refuses the sign-in. After step 2, the "
-"list shows \"A-1005\", but not \"B-2001\". In step 3, the customer portal"
-" shows no data of \"B-2001\"."
+"Expected: In step 1, the customer portal refuses the sign-in. After step "
+"2, the list shows \"A-1005\", but not \"B-2001\". In step 3, the customer"
+" portal shows no data of \"B-2001\" (RQ#2091, RQ#2092)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Fremde_Kurierauftraege_bleiben_unsichtbar_2100.md:16
 msgid "„kunde-01“ meldet sich mit falschem zweiten Faktor an."

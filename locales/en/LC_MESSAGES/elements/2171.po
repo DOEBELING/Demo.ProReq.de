@@ -59,13 +59,15 @@ msgstr ""
 
 #: ../../source/elements/2171.md:26
 msgid ""
-"In Schritt 1 zeigt die App „Jörg Müller“, „joerg.mueller“, „Fahrer“ und "
-"die IT als Ansprechpartner. Nach Schritt 2 enthält der Speicher der App "
-"keine Buchung mehr."
+"Erwartet: In Schritt 1 zeigt die App „Jörg Müller“, „joerg.mueller“, "
+"„Fahrer“ und die IT als Ansprechpartner. Nach Schritt 2 enthält der "
+"Speicher der App keine Buchung mehr (RQ#2156, RQ#2157, RQ#2158, RQ#2159, "
+"RQ#2160)."
 msgstr ""
-"In step 1, the app shows \"Jörg Müller\", \"joerg.mueller\", \"driver\" "
-"and the IT as the contact. After step 2, the storage of the app contains "
-"no booking any more."
+"Expected: In step 1, the app shows \"Jörg Müller\", \"joerg.mueller\", "
+"\"driver\" and the IT as the contact. After step 2, the storage of the "
+"app contains no booking any more (RQ#2156, RQ#2157, RQ#2158, RQ#2159, "
+"RQ#2160)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Eigenes_Konto_zeigen_und_abmelden_2171.md:16
 msgid "„joerg.mueller“ öffnet die Seite „Mein Konto“."

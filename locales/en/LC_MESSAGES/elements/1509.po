@@ -66,11 +66,12 @@ msgstr ""
 
 #: ../../source/elements/1509.md:26
 msgid ""
-"Die App lehnt 47.999 ab und nimmt 48.213 an. „N-TE 107“ ist nach "
-"höchstens 10 Sekunden in der Übersicht frei."
+"Erwartet: Die App lehnt 47.999 ab und nimmt 48.213 an. „N-TE 107“ ist "
+"nach höchstens 10 Sekunden in der Übersicht frei (RQ#1427, RQ#1428, "
+"RQ#1429)."
 msgstr ""
-"The app rejects 47,999 and accepts 48,213. \"N-TE 107\" is free in the "
-"overview after 10 seconds at most."
+"Expected: The app rejects 47,999 and accepts 48,213. \"N-TE 107\" is free"
+" in the overview after 10 seconds at most (RQ#1427, RQ#1428, RQ#1429)."
 
 #: ../../../../../elements/1000-1999/1509.md:16
 msgid "Die Fahrerin beendet die Buchung."

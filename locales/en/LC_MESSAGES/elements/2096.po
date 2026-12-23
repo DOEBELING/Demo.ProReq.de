@@ -54,13 +54,13 @@ msgstr ""
 
 #: ../../source/elements/2096.md:26
 msgid ""
-"Nach Schritt 1 ist „A-1001“ storniert, und das Kundenportal nennt 0 €. In"
-" Schritt 2 lässt sich „A-1002“ nicht stornieren. In Schritt 3 steht "
-"„A-1001“ als entfallen in der Liste."
+"Erwartet: Nach Schritt 1 ist „A-1001“ storniert, und das Kundenportal "
+"nennt 0 €. In Schritt 2 lässt sich „A-1002“ nicht stornieren. In Schritt "
+"3 steht „A-1001“ als entfallen in der Liste (RQ#2077, RQ#2078, RQ#2079)."
 msgstr ""
-"After step 1, \"A-1001\" is cancelled, and the customer portal names €0. "
-"In step 2, \"A-1002\" cannot be cancelled. In step 3, \"A-1001\" is "
-"marked as off in the list."
+"Expected: After step 1, \"A-1001\" is cancelled, and the customer portal "
+"names €0. In step 2, \"A-1002\" cannot be cancelled. In step 3, "
+"\"A-1001\" is marked as off in the list (RQ#2077, RQ#2078, RQ#2079)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Stornierung_nur_bis_zur_Abholung_2096.md:16
 msgid "„kunde-01“ storniert „A-1001“."

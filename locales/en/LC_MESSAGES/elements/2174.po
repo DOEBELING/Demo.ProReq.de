@@ -62,12 +62,13 @@ msgstr ""
 
 #: ../../source/elements/2174.md:26
 msgid ""
-"In Schritt 1 und in Schritt 2 zeigt das Kundenportal denselben Text. In "
-"Schritt 3 liegt nur bei „kunde-01@wackelzahn.example“ eine E-Mail mit "
-"einem Link."
+"Erwartet: In Schritt 1 und in Schritt 2 zeigt das Kundenportal denselben "
+"Text. In Schritt 3 liegt nur bei „kunde-01@wackelzahn.example“ eine "
+"E-Mail mit einem Link (RQ#2168)."
 msgstr ""
-"In step 1 and in step 2, the customer portal shows the same text. In step"
-" 3, only \"kunde-01@wackelzahn.example\" has an e-mail with a link."
+"Expected: In step 1 and in step 2, the customer portal shows the same "
+"text. In step 3, only \"kunde-01@wackelzahn.example\" has an e-mail with "
+"a link (RQ#2168)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Passwort_vergessen_mit_unbekannter_Adresse_2174.md:16
 msgid ""

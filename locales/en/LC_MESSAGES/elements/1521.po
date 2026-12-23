@@ -62,11 +62,11 @@ msgstr ""
 
 #: ../../source/elements/1521.md:26
 msgid ""
-"Am 18.03. kommt keine Warnung. Am 19.03. kommt genau eine Nachricht für "
-"„fuhrpark-01“ beim Mock des Push-Dienstes an."
+"Erwartet: Am 18.03. kommt keine Warnung. Am 19.03. kommt genau eine "
+"Nachricht für „fuhrpark-01“ beim Mock des Push-Dienstes an (RQ#1460)."
 msgstr ""
-"On 18.03. no warning comes. On 19.03. exactly one message for "
-"“fuhrpark-01” arrives at the mock of the push service."
+"Expected: On 18.03. no warning comes. On 19.03. exactly one message for "
+"“fuhrpark-01” arrives at the mock of the push service (RQ#1460)."
 
 #: ../../../../../elements/1000-1999/1521.md:16
 msgid "Die Uhr springt auf den 18.03.2026, 8:00 Uhr."

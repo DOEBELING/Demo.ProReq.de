@@ -64,13 +64,15 @@ msgstr ""
 
 #: ../../source/elements/1507.md:26
 msgid ""
-"Die Disponentin sieht 38 Fahrzeuge mit Zustand, bei „N-TE 107“ die "
-"buchende Person und 17:00 Uhr. Die neue Buchung erscheint in höchstens 10"
-" Sekunden. Die Fahrerin sieht die Zustände, aber keine Namen."
+"Erwartet: Die Disponentin sieht 38 Fahrzeuge mit Zustand, bei „N-TE 107“ "
+"die buchende Person und 17:00 Uhr. Die neue Buchung erscheint in "
+"höchstens 10 Sekunden. Die Fahrerin sieht die Zustände, aber keine Namen "
+"(RQ#1420, RQ#1421, RQ#1422, RQ#1423)."
 msgstr ""
-"The dispatcher sees 38 vehicles with their status, and for “N-TE 107” the"
-" person who booked it and 17:00 The new booking appears within 10 seconds"
-" at most. The driver sees the statuses, but no names."
+"Expected: The dispatcher sees 38 vehicles with their status, and for "
+"“N-TE 107” the person who booked it and 17:00 The new booking appears "
+"within 10 seconds at most. The driver sees the statuses, but no names "
+"(RQ#1420, RQ#1421, RQ#1422, RQ#1423)."
 
 #: ../../../../../elements/1000-1999/1507.md:16
 msgid "Die Disponentin öffnet die Übersicht."

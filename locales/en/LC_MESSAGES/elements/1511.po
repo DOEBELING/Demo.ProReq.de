@@ -62,11 +62,11 @@ msgstr ""
 
 #: ../../source/elements/1511.md:26
 msgid ""
-"Um 17:14 Uhr kommt keine Nachricht, um 17:15 Uhr genau eine Nachricht für"
-" „fahrerin-01“ beim Mock des Push-Dienstes an."
+"Erwartet: Um 17:14 Uhr kommt keine Nachricht, um 17:15 Uhr genau eine "
+"Nachricht für „fahrerin-01“ beim Mock des Push-Dienstes an (RQ#1432)."
 msgstr ""
-"At 17:14 no message arrives; at 17:15 exactly one message for "
-"“fahrerin-01” arrives at the mock of the push service."
+"Expected: At 17:14 no message arrives; at 17:15 exactly one message for "
+"“fahrerin-01” arrives at the mock of the push service (RQ#1432)."
 
 #: ../../../../../elements/1000-1999/1511.md:16
 msgid "Die Uhr der Testumgebung springt auf 17:14 Uhr."

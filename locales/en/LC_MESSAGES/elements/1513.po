@@ -68,13 +68,13 @@ msgstr ""
 
 #: ../../source/elements/1513.md:26
 msgid ""
-"Höchstens 10 Sekunden nach dem Hochladen zeigt die App den Hinweis und "
-"die Felder für die Eingabe von Hand. Der Fall wird mit den eingetippten "
-"Angaben gespeichert."
+"Erwartet: Höchstens 10 Sekunden nach dem Hochladen zeigt die App den "
+"Hinweis und die Felder für die Eingabe von Hand. Der Fall wird mit den "
+"eingetippten Angaben gespeichert (RQ#1440, RQ#1441)."
 msgstr ""
-"At most 10 seconds after the upload, the app shows the notice and the "
-"fields for entering data by hand. The case is saved with the typed "
-"details."
+"Expected: At most 10 seconds after the upload, the app shows the notice "
+"and the fields for entering data by hand. The case is saved with the "
+"typed details (RQ#1440, RQ#1441)."
 
 #: ../../../../../elements/1000-1999/1513.md:16
 msgid "Die Fuhrparkleitung lädt „verwackelt-01.jpg“ hoch."

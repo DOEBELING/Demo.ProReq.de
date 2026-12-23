@@ -62,11 +62,11 @@ msgstr ""
 
 #: ../../source/elements/1527.md:26
 msgid ""
-"Spätestens um 12:05 Uhr ist die Sitzung beendet, und eine neue Anmeldung "
-"wird mit Hinweis auf die Disposition abgelehnt."
+"Erwartet: Spätestens um 12:05 Uhr ist die Sitzung beendet, und eine neue "
+"Anmeldung wird mit Hinweis auf die Disposition abgelehnt (RQ#1478)."
 msgstr ""
-"By 12:05 at the latest the session has ended, and a new login is rejected"
-" with a note to contact dispatch."
+"Expected: By 12:05 at the latest the session has ended, and a new login "
+"is rejected with a note to contact dispatch (RQ#1478)."
 
 #: ../../../../../elements/1000-1999/1527.md:16
 msgid "Der Mock sperrt das Konto."

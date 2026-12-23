@@ -66,11 +66,11 @@ msgstr ""
 
 #: ../../source/elements/1526.md:26
 msgid ""
-"Die Fahrerin sieht die Buchung, aber keine Übersicht mit Namen. Die "
-"Disponentin sieht die Übersicht mit Namen."
+"Erwartet: Die Fahrerin sieht die Buchung, aber keine Übersicht mit Namen."
+" Die Disponentin sieht die Übersicht mit Namen (RQ#1476)."
 msgstr ""
-"The driver sees the booking, but no overview with names. The dispatcher "
-"sees the overview with names."
+"Expected: The driver sees the booking, but no overview with names. The "
+"dispatcher sees the overview with names (RQ#1476)."
 
 #: ../../../../../elements/1000-1999/1526.md:16
 msgid "Die Fahrerin meldet sich an."

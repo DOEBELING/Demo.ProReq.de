@@ -64,12 +64,13 @@ msgstr ""
 
 #: ../../source/elements/1512.md:26
 msgid ""
-"Die App zeigt die vier Angaben des Testfotos und die Frist 24.03.2026. "
-"Der Fall hat das Foto als Beleg, Byte für Byte gleich dem Testfoto."
+"Erwartet: Die App zeigt die vier Angaben des Testfotos und die Frist "
+"24.03.2026. Der Fall hat das Foto als Beleg, Byte für Byte gleich dem "
+"Testfoto (RQ#1435, RQ#1436, RQ#1437, RQ#1438, RQ#1439)."
 msgstr ""
-"The app shows the four details of the test photo and the deadline "
-"24.03.2026. The case has the photo as a receipt, byte for byte equal to "
-"the test photo."
+"Expected: The app shows the four details of the test photo and the "
+"deadline 24.03.2026. The case has the photo as a receipt, byte for byte "
+"equal to the test photo (RQ#1435, RQ#1436, RQ#1437, RQ#1438, RQ#1439)."
 
 #: ../../../../../elements/1000-1999/1512.md:16
 msgid "Die Fuhrparkleitung lädt „anhoerung-01.jpg“ hoch."

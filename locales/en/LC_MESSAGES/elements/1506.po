@@ -61,8 +61,8 @@ msgid "Erwartetes Ergebnis"
 msgstr ""
 
 #: ../../source/elements/1506.md:26
-msgid "Die App schlägt „N-TE 109“ vor und nicht „N-TE 103“."
-msgstr "The app suggests “N-TE 109” and not “N-TE 103”."
+msgid "Erwartet: Die App schlägt „N-TE 109“ vor und nicht „N-TE 103“ (RQ#1419)."
+msgstr "Expected: The app suggests “N-TE 109” and not “N-TE 103” (RQ#1419)."
 
 #: ../../../../../elements/1000-1999/1506.md:16
 msgid "Die Disponentin wählt „N-TE 107“ für eine Reservierung ab 6:30 Uhr."

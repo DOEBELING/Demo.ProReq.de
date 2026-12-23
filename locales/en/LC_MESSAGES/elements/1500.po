@@ -66,13 +66,15 @@ msgstr ""
 
 #: ../../source/elements/1500.md:26
 msgid ""
-"Die Liste zeigt genau 5 freie Fahrzeuge. Nach dem Speichern zeigt die App"
-" Haken 12. Die Übersicht der Disposition zeigt „N-TE 107“ als gebucht bis"
-" 17:00 Uhr, Zweck Dienstfahrt, und nach der Übernahme als laufend."
+"Erwartet: Die Liste zeigt genau 5 freie Fahrzeuge. Nach dem Speichern "
+"zeigt die App Haken 12. Die Übersicht der Disposition zeigt „N-TE 107“ "
+"als gebucht bis 17:00 Uhr, Zweck Dienstfahrt, und nach der Übernahme als "
+"laufend (RQ#1400, RQ#1401, RQ#1402, RQ#1403, RQ#1404, RQ#1407)."
 msgstr ""
-"The list shows exactly 5 free vehicles. After saving, the app shows hook "
-"12. Dispatch's overview shows “N-TE 107” as booked until 17:00, purpose "
-"business trip, and after the takeover as in use."
+"Expected: The list shows exactly 5 free vehicles. After saving, the app "
+"shows hook 12. Dispatch's overview shows “N-TE 107” as booked until "
+"17:00, purpose business trip, and after the takeover as in use (RQ#1400, "
+"RQ#1401, RQ#1402, RQ#1403, RQ#1404, RQ#1407)."
 
 #: ../../../../../elements/1000-1999/1500.md:16
 msgid "Die Fahrerin öffnet die Liste der freien Fahrzeuge."

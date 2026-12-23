@@ -62,11 +62,12 @@ msgstr ""
 
 #: ../../source/elements/1510.md:26
 msgid ""
-"Die App nimmt fünf Fotos an und lehnt das sechste ab. Die Fuhrparkleitung"
-" hat am selben Tag eine Nachricht mit fünf Fotos."
+"Erwartet: Die App nimmt fünf Fotos an und lehnt das sechste ab. Die "
+"Fuhrparkleitung hat am selben Tag eine Nachricht mit fünf Fotos (RQ#1430,"
+" RQ#1431)."
 msgstr ""
-"The app accepts five photos and rejects the sixth. On the same day, fleet"
-" management has a message with five photos."
+"Expected: The app accepts five photos and rejects the sixth. On the same "
+"day, fleet management has a message with five photos (RQ#1430, RQ#1431)."
 
 #: ../../../../../elements/1000-1999/1510.md:16
 msgid "Die Fahrerin meldet einen Schaden."
