@@ -9,7 +9,7 @@ description: Verhaltensregel. Der Halter haftet, wenn er ein Fahrzeug an jemande
 level: system
 status: approved
 process_steps:
-  1202: [2]
+  2203: [2]
 links:
   governs: [1251]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/34

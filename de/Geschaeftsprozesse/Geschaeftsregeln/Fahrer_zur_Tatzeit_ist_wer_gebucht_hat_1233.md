@@ -9,7 +9,7 @@ description: Definitorische Regel. Hat zur Tatzeit niemand gebucht, ermittelt di
 level: system
 status: approved
 process_steps:
-  1204: [4]
+  2205: [4]
 links:
   governs: [1253, 1251]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/61

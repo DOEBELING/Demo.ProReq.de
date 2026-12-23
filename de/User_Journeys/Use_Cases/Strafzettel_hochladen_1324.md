@@ -8,7 +8,7 @@ narrative_level: fully_described
 effectivity: "<=v1"
 status: approved
 process_steps:
-  1204: [2, 3]
+  2205: [2, 3]
 links:
   includes: [1329]
   supporting_actor: [1301, 1604]

@@ -14,13 +14,6 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/163
 ---
 So läuft ein Kurierauftrag mit dem Kundenportal. Der Ablauf ersetzt die Auftragsannahme von heute (UC#2038).
 
-1. Der Geschäftskunde ermittelt im Kundenportal den Festpreis.
-2. Der Geschäftskunde beauftragt die Kurierfahrt.
-3. Der Disponent teilt den Kurierauftrag einer Tour zu.
-4. Die Fahrerin holt die Sendung ab und meldet die Abholung.
-5. Die Fahrerin stellt die Sendung zu und meldet die Zustellung.
-6. Der Geschäftskunde sieht den Stand der Sendung.
-
 Schritt 3 bleibt Handarbeit der Disposition. Die Planung der Touren gehört nicht zum Projekt. Wer lieber anruft, wird weiter bedient; dann legt die Disposition den Kurierauftrag im Kundenportal an.
 
 **Regeln der Schritte**

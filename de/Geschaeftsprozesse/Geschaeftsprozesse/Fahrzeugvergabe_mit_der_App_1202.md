@@ -14,14 +14,6 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/24
 ---
 So läuft die Vergabe mit der Fuhrpark-App. Sie ersetzt die Fahrzeugvergabe von heute (UC#1201).
 
-1. Die Fahrerin sucht in der Fuhrpark-App ein freies Fahrzeug.
-2. Die Fahrerin bucht das Fahrzeug für die Dauer ihrer Tour.
-3. Die Fahrerin holt den Schlüssel vom Haken des Fahrzeugs am Schlüsselbrett.
-4. Die Fahrerin übernimmt das Fahrzeug in der Fuhrpark-App.
-5. Die Fahrerin fährt die Tour.
-6. Die Fahrerin gibt das Fahrzeug in der Fuhrpark-App zurück.
-7. Die Fahrerin hängt den Schlüssel an den Haken des Fahrzeugs.
-
 Für geplante Touren reserviert die Disposition das Fahrzeug schon am Vortag. Die Fahrerin beginnt dann bei Schritt 3. Die Disposition sieht in der Fuhrpark-Übersicht jederzeit, wer welches Fahrzeug gebucht oder reserviert hat. Sie muss dafür niemanden anrufen.
 
 **Regeln der Schritte**

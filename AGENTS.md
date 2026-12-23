@@ -5,7 +5,8 @@
 
 # Guide for AI agents: Demo: Fuhrpark-App für den Kurierdienst Bleifuß
 
-This repository holds the **requirements specification** of Demo: Fuhrpark-App für den Kurierdienst Bleifuß, not its code. It is managed with ProReq:
+This repository is the **project book** of Demo: Fuhrpark-App für den Kurierdienst Bleifuß: it holds the requirements specification, not the code. The
+application ProReq manages it:
 every element of the concept (use case, flow, requirement, test case, rule, …) is one Markdown file with a YAML
 header, and a book is built from these files. Everything you need to implement a feature is in this
 repository; you need no access to ProReq itself.
@@ -25,7 +26,7 @@ repository; you need no access to ProReq itself.
 | `de/` | the only source of the specification: elements and context pages |
 | `de/<area>/<chapter>/<title>_<number>.md` | one element per file, the folders are the chapters of the book; the number at the end of the name is the ID |
 | `de/<area>/<chapter>/<title>_<number>/` | the files of an element (pictures, PDFs …), listed in its field `files` |
-| `de/<area>/<chapter>/index.md` | the chapter page: the text of the chapter and its list `contents`; every other `.md` file without a number is a context page (purpose, scope, vision, background): the "why" |
+| `de/<area>/<chapter>/index.md` | the chapter page: the text of the chapter and its list `contents`; a block `{elements}` with `:type:` or `:topic:` shows a table of elements; every other `.md` file without a number is a context page (purpose, scope, vision, background): the "why" |
 | `explorations/E<n>.md` | explorations: something tried out; elements name it in `effectivity` |
 | `de/…/README.md` | the generated overview of a folder (ProReq writes it after every change): read it, never edit it |
 | `project-settings.md` | settings of the project (YAML header): releases, languages, repositories |

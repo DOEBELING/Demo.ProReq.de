@@ -9,7 +9,7 @@ description: Verhaltensregel. Eine Tour dauert höchstens 10 Stunden; so bleibt 
 level: system
 status: approved
 process_steps:
-  1202: [2]
+  2203: [2]
 links:
   governs: [1251]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/31
