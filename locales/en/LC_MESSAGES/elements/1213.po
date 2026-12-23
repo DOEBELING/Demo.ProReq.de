@@ -84,7 +84,7 @@ msgstr ""
 #: ../../source/elements/1213.md:40
 msgid ""
 "[Auslastung je Fahrzeugklasse<sup "
-"class=\"proreq-id\">RQ#1424</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Auslastung_je_Fahrzeugklasse_1424.md)"
+"class=\"proreq-id\">RQ#1424</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Auslastung_je_Fahrzeugklasse_1424.md)"
 msgstr ""
 
 #: ../../source/elements/1213.md

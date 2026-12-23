@@ -51,11 +51,11 @@ msgstr ""
 #: ../../source/elements/1469.md:22
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt "
-"werden](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"werden](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
 "Lena entscheidet selbst, ob ihr Name in der App erscheint."
 msgstr ""
 "[CS#1144 Does not want to be put in the "
-"pillory](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"pillory](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
 "Lena decides herself whether her name appears in the app."
 
 #: ../../source/elements/1469.md:25
@@ -73,7 +73,7 @@ msgstr ""
 #: ../../source/elements/1469.md:41
 msgid ""
 "[Will nicht an den Pranger gestellt werden<sup "
-"class=\"proreq-id\">CS#1144</sup>](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
+"class=\"proreq-id\">CS#1144</sup>](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
 msgstr ""
 
 #: ../../source/elements/1469.md:42
@@ -83,7 +83,7 @@ msgstr ""
 #: ../../source/elements/1469.md:43
 msgid ""
 "[Am Schutzengel teilnehmen und austreten<sup "
-"class=\"proreq-id\">TC#1524</sup>](../../Qualitaetssicherung/Testfaelle/Am_Schutzengel_teilnehmen_und_austreten_1524.md)"
+"class=\"proreq-id\">TC#1524</sup>](../../../../../Qualitaetssicherung/Testfaelle/Am_Schutzengel_teilnehmen_und_austreten_1524.md)"
 msgstr ""
 
 #: ../../source/elements/1469.md:44
@@ -93,6 +93,6 @@ msgstr ""
 #: ../../source/elements/1469.md:45
 msgid ""
 "[Auswertungsdienst<sup "
-"class=\"proreq-id\">ARC5#1654</sup>](../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
+"class=\"proreq-id\">ARC5#1654</sup>](../../../../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
 msgstr ""
 

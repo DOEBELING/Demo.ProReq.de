@@ -70,7 +70,7 @@ msgstr ""
 #: ../../source/elements/1428.md:41
 msgid ""
 "[Fahrzeug zurückgeben<sup "
-"class=\"proreq-id\">TC#1509</sup>](../../Qualitaetssicherung/Testfaelle/Fahrzeug_zurueckgeben_1509.md)"
+"class=\"proreq-id\">TC#1509</sup>](../../../../../Qualitaetssicherung/Testfaelle/Fahrzeug_zurueckgeben_1509.md)"
 msgstr ""
 
 #: ../../source/elements/1428.md:42
@@ -80,6 +80,6 @@ msgstr ""
 #: ../../source/elements/1428.md:43
 msgid ""
 "[Buchungsdienst<sup "
-"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
+"class=\"proreq-id\">ARC5#1652</sup>](../../../../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

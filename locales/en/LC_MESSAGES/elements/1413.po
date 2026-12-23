@@ -70,7 +70,7 @@ msgstr ""
 #: ../../source/elements/1413.md:41
 msgid ""
 "[Fehlenden Schlüssel melden<sup "
-"class=\"proreq-id\">TC#1504</sup>](../../Qualitaetssicherung/Testfaelle/Fehlenden_Schluessel_melden_1504.md)"
+"class=\"proreq-id\">TC#1504</sup>](../../../../../Qualitaetssicherung/Testfaelle/Fehlenden_Schluessel_melden_1504.md)"
 msgstr ""
 
 #: ../../source/elements/1413.md:42
@@ -80,6 +80,6 @@ msgstr ""
 #: ../../source/elements/1413.md:43
 msgid ""
 "[Buchungsdienst<sup "
-"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
+"class=\"proreq-id\">ARC5#1652</sup>](../../../../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

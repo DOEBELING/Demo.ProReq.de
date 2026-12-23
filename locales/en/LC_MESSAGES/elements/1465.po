@@ -51,11 +51,11 @@ msgstr ""
 #: ../../source/elements/1465.md:22
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt "
-"werden](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"werden](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
 "Lena sieht, wo das Team steht, ohne dass jemand bloßgestellt wird."
 msgstr ""
 "[CS#1144 Does not want to be put in the "
-"pillory](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"pillory](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
 "Lena sees where the team stands without anyone being exposed."
 
 #: ../../source/elements/1465.md:25
@@ -73,7 +73,7 @@ msgstr ""
 #: ../../source/elements/1465.md:41
 msgid ""
 "[Will nicht an den Pranger gestellt werden<sup "
-"class=\"proreq-id\">CS#1144</sup>](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
+"class=\"proreq-id\">CS#1144</sup>](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
 msgstr ""
 
 #: ../../source/elements/1465.md:42
@@ -83,13 +83,13 @@ msgstr ""
 #: ../../source/elements/1465.md:43
 msgid ""
 "[Monatsauswertung mit Namen nur für die Fuhrparkleitung<sup "
-"class=\"proreq-id\">TC#1522</sup>](../../Qualitaetssicherung/Testfaelle/Monatsauswertung_mit_Namen_nur_fuer_die_Fuhrparkleitung_1522.md)"
+"class=\"proreq-id\">TC#1522</sup>](../../../../../Qualitaetssicherung/Testfaelle/Monatsauswertung_mit_Namen_nur_fuer_die_Fuhrparkleitung_1522.md)"
 msgstr ""
 
 #: ../../source/elements/1465.md:44
 msgid ""
 "[Eigene Verstöße und Teamwert<sup "
-"class=\"proreq-id\">TC#1523</sup>](../../Qualitaetssicherung/Testfaelle/Eigene_Verstoesse_und_Teamwert_1523.md)"
+"class=\"proreq-id\">TC#1523</sup>](../../../../../Qualitaetssicherung/Testfaelle/Eigene_Verstoesse_und_Teamwert_1523.md)"
 msgstr ""
 
 #: ../../source/elements/1465.md:45
@@ -99,6 +99,6 @@ msgstr ""
 #: ../../source/elements/1465.md:46
 msgid ""
 "[Auswertungsdienst<sup "
-"class=\"proreq-id\">ARC5#1654</sup>](../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
+"class=\"proreq-id\">ARC5#1654</sup>](../../../../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
 msgstr ""
 

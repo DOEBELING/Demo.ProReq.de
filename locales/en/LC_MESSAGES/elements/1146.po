@@ -63,6 +63,6 @@ msgstr ""
 #: ../../source/elements/1146.md:32
 msgid ""
 "[Rolle aus dem Firmenkonto übernehmen<sup "
-"class=\"proreq-id\">RQ#1476</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rolle_aus_dem_Firmenkonto_uebernehmen_1476.md)"
+"class=\"proreq-id\">RQ#1476</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Rolle_aus_dem_Firmenkonto_uebernehmen_1476.md)"
 msgstr ""
 

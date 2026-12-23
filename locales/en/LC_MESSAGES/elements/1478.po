@@ -82,7 +82,7 @@ msgstr ""
 #: ../../source/elements/1478.md:46
 msgid ""
 "[Gesperrtes Konto wird abgewiesen<sup "
-"class=\"proreq-id\">TC#1527</sup>](../../Qualitaetssicherung/Testfaelle/Gesperrtes_Konto_wird_abgewiesen_1527.md)"
+"class=\"proreq-id\">TC#1527</sup>](../../../../Qualitaetssicherung/Testfaelle/Gesperrtes_Konto_wird_abgewiesen_1527.md)"
 msgstr ""
 
 #: ../../source/elements/1478.md:47
@@ -92,6 +92,6 @@ msgstr ""
 #: ../../source/elements/1478.md:48
 msgid ""
 "[Anmeldung<sup "
-"class=\"proreq-id\">ARC5#1655</sup>](../../Architektur/Building_Blocks/Anmeldung_1655.md)"
+"class=\"proreq-id\">ARC5#1655</sup>](../../../../Architektur/Building_Blocks/Anmeldung_1655.md)"
 msgstr ""
 

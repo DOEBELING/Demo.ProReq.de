@@ -51,11 +51,11 @@ msgstr ""
 #: ../../source/elements/1472.md:22
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt "
-"werden](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"werden](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
 "Gelobt wird öffentlich, getadelt wird unter vier Augen."
 msgstr ""
 "[CS#1144 Does not want to be put in the "
-"pillory](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"pillory](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
 "Praise is given in public, criticism in private."
 
 #: ../../source/elements/1472.md:25
@@ -73,7 +73,7 @@ msgstr ""
 #: ../../source/elements/1472.md:41
 msgid ""
 "[Will nicht an den Pranger gestellt werden<sup "
-"class=\"proreq-id\">CS#1144</sup>](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
+"class=\"proreq-id\">CS#1144</sup>](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
 msgstr ""
 
 #: ../../source/elements/1472.md:42
@@ -83,7 +83,7 @@ msgstr ""
 #: ../../source/elements/1472.md:43
 msgid ""
 "[Schutzengel wählen und zeigen<sup "
-"class=\"proreq-id\">TC#1525</sup>](../../Qualitaetssicherung/Testfaelle/Schutzengel_waehlen_und_zeigen_1525.md)"
+"class=\"proreq-id\">TC#1525</sup>](../../../../../Qualitaetssicherung/Testfaelle/Schutzengel_waehlen_und_zeigen_1525.md)"
 msgstr ""
 
 #: ../../source/elements/1472.md:44
@@ -93,6 +93,6 @@ msgstr ""
 #: ../../source/elements/1472.md:45
 msgid ""
 "[Auswertungsdienst<sup "
-"class=\"proreq-id\">ARC5#1654</sup>](../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
+"class=\"proreq-id\">ARC5#1654</sup>](../../../../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
 msgstr ""
 

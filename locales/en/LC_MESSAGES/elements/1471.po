@@ -61,7 +61,7 @@ msgstr ""
 #: ../../source/elements/1471.md:39
 msgid ""
 "[Schutzengel wählen und zeigen<sup "
-"class=\"proreq-id\">TC#1525</sup>](../../Qualitaetssicherung/Testfaelle/Schutzengel_waehlen_und_zeigen_1525.md)"
+"class=\"proreq-id\">TC#1525</sup>](../../../../../Qualitaetssicherung/Testfaelle/Schutzengel_waehlen_und_zeigen_1525.md)"
 msgstr ""
 
 #: ../../source/elements/1471.md:40
@@ -71,6 +71,6 @@ msgstr ""
 #: ../../source/elements/1471.md:41
 msgid ""
 "[Auswertungsdienst<sup "
-"class=\"proreq-id\">ARC5#1654</sup>](../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
+"class=\"proreq-id\">ARC5#1654</sup>](../../../../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
 msgstr ""
 

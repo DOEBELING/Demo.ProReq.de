@@ -38,10 +38,11 @@ msgstr ""
 
 #: ../../source/elements/2120.md:18
 msgid ""
-"[CS#2035 Will die Monatsrechnung ohne Rückfrage freigeben](2035.md): "
-"Aylin erkennt jede Fahrt wieder und sucht nicht in alten E-Mails."
+"[CS#2035 Will die Monatsrechnung ohne Rückfrage "
+"freigeben](../../../2035.md): Aylin erkennt jede Fahrt wieder und sucht "
+"nicht in alten E-Mails."
 msgstr ""
 "[CS#2035 Wants to approve the monthly invoice without a "
-"question](2035.md): Aylin recognises every trip and does not search in "
-"old emails."
+"question](../../../2035.md): Aylin recognises every trip and does not "
+"search in old emails."
 

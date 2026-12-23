@@ -38,11 +38,11 @@ msgstr ""
 
 #: ../../source/elements/2143.md:18
 msgid ""
-"[CS#1145 Will Belege vollständig haben](1145.md): Sandra bucht eine "
-"Gutschrift statt offener Punkte."
+"[CS#1145 Will Belege vollständig haben](../../../1145.md): Sandra bucht "
+"eine Gutschrift statt offener Punkte."
 msgstr ""
-"[CS#1145 Wants complete receipts](1145.md): Sandra posts a credit instead"
-" of open points."
+"[CS#1145 Wants complete receipts](../../../1145.md): Sandra posts a credit "
+"instead of open points."
 
 #: ../../source/elements/2143.md:77
 msgid ""
@@ -62,8 +62,10 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/2143.md:79
-msgid "[Wem gehört ein Bonus: der Firma oder der Person, die bestellt?](2137.md)"
-msgstr "[Who owns a bonus: the company or the person who orders?](2137.md)"
+msgid ""
+"[Wem gehört ein Bonus: der Firma oder der Person, die "
+"bestellt?](../../../2137.md)"
+msgstr "[Who owns a bonus: the company or the person who orders?](../../../2137.md)"
 
 #: ../../source/elements/2143.md:81
 msgid ""

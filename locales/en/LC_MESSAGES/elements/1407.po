@@ -78,7 +78,7 @@ msgstr ""
 #: ../../source/elements/1407.md:46
 msgid ""
 "[Freies Fahrzeug sofort buchen<sup "
-"class=\"proreq-id\">TC#1500</sup>](../../Qualitaetssicherung/Testfaelle/Freies_Fahrzeug_sofort_buchen_1500.md)"
+"class=\"proreq-id\">TC#1500</sup>](../../../../../Qualitaetssicherung/Testfaelle/Freies_Fahrzeug_sofort_buchen_1500.md)"
 msgstr ""
 
 #: ../../source/elements/1407.md:47
@@ -88,8 +88,8 @@ msgstr ""
 #: ../../source/elements/1407.md:48
 msgid ""
 "[Fuhrpark-App (mobil)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+"class=\"proreq-id\">ARC5#1650</sup>](../../../../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 msgstr ""
 "[Fleet App (mobile)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+"class=\"proreq-id\">ARC5#1650</sup>](../../../../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 

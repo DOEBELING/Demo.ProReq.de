@@ -51,11 +51,11 @@ msgstr ""
 #: ../../source/elements/1462.md:22
 msgid ""
 "[CS#1143 Will Kosten und Haftung "
-"senken](../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md): "
+"senken](../../../../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md): "
 "Heiko sieht, ob die Zahl der Tempoverstöße sinkt."
 msgstr ""
 "[CS#1143 Wants to lower costs and "
-"liability](../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md): "
+"liability](../../../../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md): "
 "Heiko sees whether the number of speeding violations goes down."
 
 #: ../../source/elements/1462.md:25
@@ -73,7 +73,7 @@ msgstr ""
 #: ../../source/elements/1462.md:41
 msgid ""
 "[Will Kosten und Haftung senken<sup "
-"class=\"proreq-id\">CS#1143</sup>](../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md)"
+"class=\"proreq-id\">CS#1143</sup>](../../../../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md)"
 msgstr ""
 
 #: ../../source/elements/1462.md:42
@@ -83,7 +83,7 @@ msgstr ""
 #: ../../source/elements/1462.md:43
 msgid ""
 "[Monatsauswertung mit Namen nur für die Fuhrparkleitung<sup "
-"class=\"proreq-id\">TC#1522</sup>](../../Qualitaetssicherung/Testfaelle/Monatsauswertung_mit_Namen_nur_fuer_die_Fuhrparkleitung_1522.md)"
+"class=\"proreq-id\">TC#1522</sup>](../../../../../Qualitaetssicherung/Testfaelle/Monatsauswertung_mit_Namen_nur_fuer_die_Fuhrparkleitung_1522.md)"
 msgstr ""
 
 #: ../../source/elements/1462.md:44
@@ -93,6 +93,6 @@ msgstr ""
 #: ../../source/elements/1462.md:45
 msgid ""
 "[Auswertungsdienst<sup "
-"class=\"proreq-id\">ARC5#1654</sup>](../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
+"class=\"proreq-id\">ARC5#1654</sup>](../../../../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
 msgstr ""
 

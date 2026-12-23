@@ -62,12 +62,12 @@ msgstr ""
 #: ../../source/elements/1400.md:24
 msgid ""
 "[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
-"suchen](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md): "
+"suchen](../../../../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md): "
 "Lena sieht in Sekunden, welcher Transporter frei ist, statt am "
 "Schlüsselbrett zu suchen."
 msgstr ""
 "[CS#1140 Wants to start the route on time without searching for "
-"keys](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md): "
+"keys](../../../../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md): "
 "Lena sees in seconds which van is free, instead of searching at the key "
 "board."
 
@@ -86,10 +86,10 @@ msgstr ""
 #: ../../source/elements/1400.md:43
 msgid ""
 "[Will pünktlich zur Tour, ohne Schlüssel zu suchen<sup "
-"class=\"proreq-id\">CS#1140</sup>](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
+"class=\"proreq-id\">CS#1140</sup>](../../../../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 msgstr ""
 "[Wants to be on time for the route without looking for keys<sup "
-"class=\"proreq-id\">CS#1140</sup>](../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
+"class=\"proreq-id\">CS#1140</sup>](../../../../../Kommunikationsstrategie/Motive/Will_puenktlich_zur_Tour_ohne_Schluessel_zu_suchen_1140.md)"
 
 #: ../../source/elements/1400.md:44
 msgid "geprüft durch"
@@ -98,7 +98,7 @@ msgstr ""
 #: ../../source/elements/1400.md:45
 msgid ""
 "[Freies Fahrzeug sofort buchen<sup "
-"class=\"proreq-id\">TC#1500</sup>](../../Qualitaetssicherung/Testfaelle/Freies_Fahrzeug_sofort_buchen_1500.md)"
+"class=\"proreq-id\">TC#1500</sup>](../../../../../Qualitaetssicherung/Testfaelle/Freies_Fahrzeug_sofort_buchen_1500.md)"
 msgstr ""
 
 #: ../../source/elements/1400.md:46
@@ -108,6 +108,6 @@ msgstr ""
 #: ../../source/elements/1400.md:47
 msgid ""
 "[Buchungsdienst<sup "
-"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
+"class=\"proreq-id\">ARC5#1652</sup>](../../../../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

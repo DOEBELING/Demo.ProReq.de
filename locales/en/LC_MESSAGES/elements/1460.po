@@ -62,17 +62,17 @@ msgstr ""
 #: ../../source/elements/1460.md:24
 msgid ""
 "[CS#1142 Will keinen Ärger mit der "
-"Bußgeldstelle](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
+"Bußgeldstelle](../../../../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
 "Petra verpasst keine Frist mehr, auch nicht im Urlaub der Vertretung., "
 "[CS#1143 Will Kosten und Haftung "
-"senken](../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md): "
+"senken](../../../../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md): "
 "Der Kurierdienst entgeht einer Fahrtenbuchauflage und ihren Kosten."
 msgstr ""
 "[CS#1142 Wants no trouble with the fine "
-"office](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
+"office](../../../../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
 "Petra no longer misses a deadline, not even while her deputy is on "
 "holiday., [CS#1143 Wants to lower costs and "
-"liability](../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md): "
+"liability](../../../../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md): "
 "The courier service avoids a logbook order and its costs."
 
 #: ../../source/elements/1460.md:27
@@ -90,7 +90,7 @@ msgstr ""
 #: ../../source/elements/1460.md:43
 msgid ""
 "[Strafzettel erreichen den Fahrer zu spät<sup "
-"class=\"proreq-id\">CO#1210</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Strafzettel_erreichen_den_Fahrer_zu_spaet_1210.md)"
+"class=\"proreq-id\">CO#1210</sup>](../../../../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Strafzettel_erreichen_den_Fahrer_zu_spaet_1210.md)"
 msgstr ""
 
 #: ../../source/elements/1460.md:44
@@ -100,13 +100,13 @@ msgstr ""
 #: ../../source/elements/1460.md:45
 msgid ""
 "[Will keinen Ärger mit der Bußgeldstelle<sup "
-"class=\"proreq-id\">CS#1142</sup>](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md)"
+"class=\"proreq-id\">CS#1142</sup>](../../../../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md)"
 msgstr ""
 
 #: ../../source/elements/1460.md:46
 msgid ""
 "[Will Kosten und Haftung senken<sup "
-"class=\"proreq-id\">CS#1143</sup>](../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md)"
+"class=\"proreq-id\">CS#1143</sup>](../../../../../Kommunikationsstrategie/Motive/Will_Kosten_und_Haftung_senken_1143.md)"
 msgstr ""
 
 #: ../../source/elements/1460.md:47
@@ -116,7 +116,7 @@ msgstr ""
 #: ../../source/elements/1460.md:48
 msgid ""
 "[Warnung drei Arbeitstage vor Fristende<sup "
-"class=\"proreq-id\">TC#1521</sup>](../../Qualitaetssicherung/Testfaelle/Warnung_drei_Arbeitstage_vor_Fristende_1521.md)"
+"class=\"proreq-id\">TC#1521</sup>](../../../../../Qualitaetssicherung/Testfaelle/Warnung_drei_Arbeitstage_vor_Fristende_1521.md)"
 msgstr ""
 
 #: ../../source/elements/1460.md:49
@@ -126,6 +126,6 @@ msgstr ""
 #: ../../source/elements/1460.md:50
 msgid ""
 "[Belegdienst<sup "
-"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
+"class=\"proreq-id\">ARC5#1653</sup>](../../../../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 

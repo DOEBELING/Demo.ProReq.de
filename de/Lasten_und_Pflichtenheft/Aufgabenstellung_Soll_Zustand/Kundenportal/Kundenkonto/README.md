@@ -8,6 +8,8 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 
 | ID | Titel | Status |
 |---|---|---|
+| [RQ#2091](Anmeldung_mit_zweitem_Faktor_im_Kundenportal_2091.md) | Anmeldung mit zweitem Faktor im Kundenportal | draft |
+| [RQ#2092](Nur_Kurierauftraege_der_eigenen_Firma_sehen_2092.md) | Nur Kurieraufträge der eigenen Firma sehen | draft |
 | [RQ#2161](E_Mail_Adresse_als_Benutzername_2161.md) | E-Mail-Adresse als Benutzername | draft |
 | [RQ#2162](Rechte_je_Zugang_waehlen_2162.md) | Rechte je Zugang wählen | draft |
 | [RQ#2163](Einladung_gilt_72_Stunden_2163.md) | Einladung gilt 72 Stunden | draft |

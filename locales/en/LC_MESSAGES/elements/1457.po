@@ -62,11 +62,11 @@ msgstr ""
 #: ../../source/elements/1457.md:24
 msgid ""
 "[CS#1145 Will Belege vollständig "
-"haben](../../Kommunikationsstrategie/Motive/Will_Belege_vollstaendig_haben_1145.md): "
+"haben](../../../../../Kommunikationsstrategie/Motive/Will_Belege_vollstaendig_haben_1145.md): "
 "Sandra bekommt Betrag und Beleg zusammen und muss nicht nachfragen."
 msgstr ""
 "[CS#1145 Wants complete "
-"receipts](../../Kommunikationsstrategie/Motive/Will_Belege_vollstaendig_haben_1145.md): "
+"receipts](../../../../../Kommunikationsstrategie/Motive/Will_Belege_vollstaendig_haben_1145.md): "
 "Sandra gets the amount and the receipt together and does not have to ask."
 
 #: ../../source/elements/1457.md:27
@@ -84,7 +84,7 @@ msgstr ""
 #: ../../source/elements/1457.md:43
 msgid ""
 "[Will Belege vollständig haben<sup "
-"class=\"proreq-id\">CS#1145</sup>](../../Kommunikationsstrategie/Motive/Will_Belege_vollstaendig_haben_1145.md)"
+"class=\"proreq-id\">CS#1145</sup>](../../../../../Kommunikationsstrategie/Motive/Will_Belege_vollstaendig_haben_1145.md)"
 msgstr ""
 
 #: ../../source/elements/1457.md:44
@@ -94,7 +94,7 @@ msgstr ""
 #: ../../source/elements/1457.md:45
 msgid ""
 "[Fahrer fristgerecht benennen<sup "
-"class=\"proreq-id\">TC#1519</sup>](../../Qualitaetssicherung/Testfaelle/Fahrer_fristgerecht_benennen_1519.md)"
+"class=\"proreq-id\">TC#1519</sup>](../../../../../Qualitaetssicherung/Testfaelle/Fahrer_fristgerecht_benennen_1519.md)"
 msgstr ""
 
 #: ../../source/elements/1457.md:46
@@ -104,6 +104,6 @@ msgstr ""
 #: ../../source/elements/1457.md:47
 msgid ""
 "[Belegdienst<sup "
-"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
+"class=\"proreq-id\">ARC5#1653</sup>](../../../../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 

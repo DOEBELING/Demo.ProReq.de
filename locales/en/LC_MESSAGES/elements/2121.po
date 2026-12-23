@@ -38,9 +38,10 @@ msgstr ""
 
 #: ../../source/elements/2121.md:18
 msgid ""
-"[CS#2035 Will die Monatsrechnung ohne Rückfrage freigeben](2035.md): "
-"Aylin kann ihrer Chefin jeden Zuschlag erklären."
+"[CS#2035 Will die Monatsrechnung ohne Rückfrage "
+"freigeben](../../../2035.md): Aylin kann ihrer Chefin jeden Zuschlag "
+"erklären."
 msgstr ""
 "[CS#2035 Wants to approve the monthly invoice without a "
-"question](2035.md): Aylin can explain every surcharge to her boss."
+"question](../../../2035.md): Aylin can explain every surcharge to her boss."
 

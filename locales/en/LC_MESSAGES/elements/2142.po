@@ -38,19 +38,22 @@ msgstr ""
 
 #: ../../source/elements/2142.md:18
 msgid ""
-"[CS#2035 Will die Monatsrechnung ohne Rückfrage freigeben](2035.md): "
-"Aylin sieht den Bonus dort, wo ihre Chefin ihn sucht."
+"[CS#2035 Will die Monatsrechnung ohne Rückfrage "
+"freigeben](../../../2035.md): Aylin sieht den Bonus dort, wo ihre Chefin "
+"ihn sucht."
 msgstr ""
 "[CS#2035 Wants to approve the monthly invoice without a "
-"question](2035.md): Aylin sees the bonus where her boss looks for it."
+"question](../../../2035.md): Aylin sees the bonus where her boss looks for "
+"it."
 
 #: ../../source/elements/2142.md:19
 msgid ""
-"[CS#2037 Will dem Kunden mehr bieten als einen Rabatt](2037.md): Ines "
-"bietet einen Vorteil, den der Kunde annehmen darf."
+"[CS#2037 Will dem Kunden mehr bieten als einen Rabatt](../../../2037.md): "
+"Ines bietet einen Vorteil, den der Kunde annehmen darf."
 msgstr ""
-"[CS#2037 Wants to offer the customer more than a discount](2037.md): Ines"
-" offers a benefit that the customer may accept."
+"[CS#2037 Wants to offer the customer more than a "
+"discount](../../../2037.md): Ines offers a benefit that the customer may "
+"accept."
 
 #: ../../source/elements/2142.md:78
 msgid ""
@@ -70,8 +73,10 @@ msgid ""
 msgstr ""
 
 #: ../../source/elements/2142.md:80
-msgid "[Wem gehört ein Bonus: der Firma oder der Person, die bestellt?](2137.md)"
-msgstr "[Who owns a bonus: the company or the person who orders?](2137.md)"
+msgid ""
+"[Wem gehört ein Bonus: der Firma oder der Person, die "
+"bestellt?](../../../2137.md)"
+msgstr "[Who owns a bonus: the company or the person who orders?](../../../2137.md)"
 
 #: ../../source/elements/2142.md:82
 msgid ""
