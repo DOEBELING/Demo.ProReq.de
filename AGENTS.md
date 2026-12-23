@@ -178,6 +178,12 @@ blocks `realize` requirements; concerns `affect` or `block` any element.
 ## Do not
 
 - change files of this repository without the maintenance lock (`MAINTENANCE.md`);
+- write content from a source (a document, code, a ticket) under your own name or that of the person who asked you:
+  its author is whoever wrote the source. Always follow the history of the place, also when only one person shows
+  up: `git blame` and ProReq name only who last wrote the lines of today. One commit per change of its content, oldest
+  first, each with its own author and date. What you derive or judge yourself is a separate commit with the person who
+  ordered it. If the author is not clear, ask. Read the full history first (no shallow clone); where ProReq is
+  installed, `proreq source-authors show <source>` names the authors of a file, lines, a folder or a commit;
 - edit generated files (`locales/`, the part `schemas` of `schemas.json`, `.github/workflows/`) or this file
   outside the section "Notes of this project";
 - pick or change a number, rename or move an element file (ProReq names it from its title, type and chapter), or reuse a number of a deleted element;
