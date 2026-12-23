@@ -36,7 +36,7 @@ msgstr ""
 
 #: ../../source-de/context/system-technology.md:13
 msgid "Teil"
-msgstr ""
+msgstr "Part"
 
 #: ../../source-de/context/system-technology.md:13
 msgid "Technik"
