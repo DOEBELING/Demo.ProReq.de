@@ -1,0 +1,44 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1897.md:3
+msgid "CS#1897 Anforderungen, die man prüfen kann"
+msgstr "CS#1897 Requirements that can be tested"
+
+#: ../../../../../de/Kommunikationsstrategie/Bedarfe/Anforderungen_die_man_pruefen_kann_1897.md:11
+msgid ""
+"Das Team baut nur, was es testen kann. Eine Anforderung ohne Zahl oder "
+"Kriterium kostet bei jedem Review eine Rückfrage. Der Bedarf entsteht mit"
+" jeder neuen Anforderung."
+msgstr ""
+"The team builds only what it can test. A requirement without a number or "
+"a criterion costs a question in every review. The need arises with every "
+"new requirement."
+
+#: ../../source-de/elements/1897.md:10
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source-de/elements/1897.md:14
+msgid "Verknüpfungen"
+msgstr ""
+

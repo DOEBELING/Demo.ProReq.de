@@ -1,0 +1,42 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1952.md:3
+msgid "RQ#1952 Schnittstellen tragen eine Versionsnummer"
+msgstr ""
+
+#: ../../source-de/elements/1952.md:11
+msgid ""
+"Jede Schnittstelle des Backends trägt eine Versionsnummer im Pfad; die "
+"ältere Version bleibt nach einer neuen sechs Monate erreichbar."
+msgstr ""
+"Every interface of the backend carries a version number in its path; "
+"after a new version, the older one stays reachable for six months."
+
+#: ../../../../../de/Architektur/Randbedingungen/Schnittstellen/Schnittstellen_tragen_eine_Versionsnummer_1952.md:15
+msgid ""
+"Grund: Nicht jede Fahrerin und jeder Fahrer aktualisiert die App am "
+"selben Tag. Die App kann deshalb ältere Schnittstellen noch ansprechen."
+msgstr ""
+"Reason: not every driver updates the app on the same day. So the app can "
+"still call older interfaces."
+

@@ -1,0 +1,80 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1902.md:3
+msgid "CS#1902 Ein Testfall vor dem Review spart die Nacht danach"
+msgstr ""
+
+#: ../../source-de/elements/1902.md:8
+msgid ""
+"Wer eine Anforderung vor dem Review mit einem Testfall belegt, findet den"
+" Fehler im Büro und nicht um 2 Uhr nachts. Das spart die Rückfrage und "
+"den Anruf."
+msgstr ""
+"Whoever backs a requirement with a test case before the review finds the "
+"error in the office and not at 2 a.m. That saves the question and the "
+"call."
+
+#: ../../../../../de/Kommunikationsstrategie/Kernbotschaften/Ein_Testfall_vor_dem_Review_spart_die_Nacht_danach_1902.md:16
+msgid ""
+"Argumentationslinie: sachlich und kurz. Das Team glaubt Zahlen aus dem "
+"eigenen Betrieb."
+msgstr ""
+"Line of argument: factual and short. The team believes numbers from its "
+"own operation."
+
+#: ../../source-de/elements/1902.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1902.md:19
+msgid "Argumente"
+msgstr ""
+
+#: ../../source-de/elements/1902.md:20
+msgid ""
+"Die Störungen der letzten sechs Wochen im Betrieb gingen auf zwei "
+"Anforderungen ohne Testfall zurück., Der Testbericht dieses Buchs zeigt "
+"jede Lücke sofort., Ein Testfall braucht meist weniger als eine "
+"Viertelstunde."
+msgstr ""
+"The incidents of the last six weeks of operation came from two "
+"requirements without a test case., The test report of this book shows "
+"every gap at once., A test case usually needs less than a quarter of an "
+"hour."
+
+#: ../../source-de/elements/1902.md:21
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source-de/elements/1902.md:22
+msgid "Erfahrungsphase"
+msgstr ""
+
+#: ../../source-de/elements/1902.md:25
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source-de/elements/1902.md:29
+msgid "Verknüpfungen"
+msgstr ""
+

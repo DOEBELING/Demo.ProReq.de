@@ -1,0 +1,50 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1974.md:3
+msgid "CO#1974 glossary and slices (CX#1751, CX#1752 +22)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/glossary_and_slices_CX_1751_CX_1752_22_1974.md:13
+msgid ""
+"Mira hat das Glossar ergänzt und die Flows in Slices von höchstens fünf "
+"Tagen geschnitten."
+msgstr ""
+"Mira extended the glossary and cut the flows into slices of at most five "
+"days."
+
+#: ../../source-de/elements/1974.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1974.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/1974.md:19
+msgid "ec910f84a1f8a0add863eb9db2325ae97a8daa33"
+msgstr ""
+
+#: ../../source-de/elements/1974.md:22
+msgid "Verknüpfungen"
+msgstr ""
+

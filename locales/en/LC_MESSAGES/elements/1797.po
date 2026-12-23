@@ -40,6 +40,11 @@ msgid ""
 "Fuhrpark-App nutzt deshalb die Systemschrift von iOS und Android. "
 "Büroprogramme nutzen ihre serifenlose Standardschrift."
 msgstr ""
+"The house typeface is a sans serif that the courier service had drawn for"
+" its logo and vehicles in 2019. The licence allows print, vehicles and "
+"the website, but not embedding in an app. That is why the Fleet App uses "
+"the system typeface of iOS and Android. Office programs use their "
+"standard sans serif typeface."
 
 #: ../../source/elements/1797.md:11
 msgid "Verknüpfungen"

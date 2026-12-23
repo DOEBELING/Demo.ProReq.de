@@ -1,0 +1,46 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1986.md:3
+msgid "CO#1986 concept approved: goal reached (GO#1002)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/concept_approved_goal_reached_GO_1002_1986.md:13
+msgid "Das Projektziel für das Konzept ist erreicht."
+msgstr "The project goal for the concept is reached."
+
+#: ../../source-de/elements/1986.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1986.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/1986.md:19
+msgid "76763f9fa627c38986a401629c51d720106b4e87"
+msgstr ""
+
+#: ../../source-de/elements/1986.md:22
+msgid "Verknüpfungen"
+msgstr ""
+

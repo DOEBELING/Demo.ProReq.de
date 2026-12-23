@@ -1,0 +1,58 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/2006.md:3
+msgid "CO#2006 Safety rule: the demo shows only the default of ProReq (CX#1883)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/Safety_rule_the_demo_shows_only_the_default_of_ProReq_CX_2006.md:13
+msgid ""
+"Der Projektleiter will in der Demo nur den Standard von ProReq sehen. "
+".github/scripts/default_only.py prüft das vor jedem Build: keine Wurzel-"
+"Kapitelseite, Kontextseiten nur an den Plätzen der Standardnavigation, "
+"arc42-Seiten als NN-name.md, keine eigenen Ordner, kein contents, part "
+"oder group, kein eigenes Schema, in book/ nur conf.py. Die KI-Regel "
+"CX#1883 sagt dem KI-Workflow dasselbe."
+msgstr ""
+"The project lead wants to see only the standard of ProReq in the demo. "
+".github/scripts/default_only.py checks that before every build: no root "
+"chapter page, context pages only in the places of the standard "
+"navigation, arc42 pages as NN-name.md, no folders of its own, no "
+"contents, part or group, no schema of its own, only conf.py in book/. The"
+" AI rule CX#1883 tells the AI workflow the same."
+
+#: ../../source-de/elements/2006.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/2006.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/2006.md:19
+msgid "b38209128371c4de5e8b4401042a8aab51814b85"
+msgstr ""
+
+#: ../../source-de/elements/2006.md:22
+msgid "Verknüpfungen"
+msgstr ""
+

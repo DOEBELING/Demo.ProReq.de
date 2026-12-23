@@ -1,0 +1,42 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1946.md:3
+msgid "RQ#1946 Relationale Datenbank ab Version 16"
+msgstr ""
+
+#: ../../source-de/elements/1946.md:11
+msgid ""
+"Das Backend speichert seine Daten in einer relationalen Open-Source-"
+"Datenbank ab Version 16."
+msgstr ""
+"The backend stores its data in a relational open source database from "
+"version 16 on."
+
+#: ../../../../../de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Relationale_Datenbank_ab_Version_16_1946.md:14
+msgid ""
+"Die Datenbank läuft auf der Container-Plattform des Kurierdienstes. Die "
+"genaue Ausgabe steht in der Lock-Datei des Repositorys."
+msgstr ""
+"The database runs on the container platform of the courier service. The "
+"exact edition is in the lock file of the repository."
+

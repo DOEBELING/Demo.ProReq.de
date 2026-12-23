@@ -88,7 +88,7 @@ msgstr "Devices of the courier service"
 
 #: ../../source/context/produkte-und-plattformen.md:13
 msgid "Backend (ARC5#1651)"
-msgstr ""
+msgstr "Backend (ARC5#1651)"
 
 #: ../../source/context/produkte-und-plattformen.md:13
 msgid ""

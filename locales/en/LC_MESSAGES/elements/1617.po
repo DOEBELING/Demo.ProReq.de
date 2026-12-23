@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,85 +20,80 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/elements/1617.md:3
+#: ../../source-de/elements/1617.md:3
 msgid "RQ#1617 Anmeldung nur mit dem Firmenkonto"
 msgstr ""
 
-#: ../../source/elements/1617.md:8
+#: ../../source-de/elements/1617.md:11
 msgid "Die Fuhrpark-App muss jede Person über ihr Firmenkonto anmelden."
 msgstr "The Fleet App shall sign in every person through their company account."
 
-#: ../../source/elements/1617.md:10
-msgid "Beschreibung"
+#: ../../source-de/elements/1617.md:13
+msgid "Erläuterung und Abgrenzung"
 msgstr ""
 
-#: ../../source/elements/1617.md:13
+#: ../../source-de/elements/1617.md:17
 msgid ""
 "Vorgabe aus der Richtlinie zur Informationssicherheit des Kurierdienstes."
 " Folge für die Architektur: Die App kennt keine eigenen Passwörter; sie "
 "nutzt den Verzeichnisdienst des Kurierdienstes (CX#1601) über OpenID "
 "Connect (ARC9#1684)."
 msgstr ""
+"Demand from the information security policy of the courier service. "
+"Consequence for the architecture: the app has no passwords of its own; it"
+" uses the directory service of the courier service (CX#1601) through "
+"OpenID Connect (ARC9#1684)."
 
-#: ../../source/elements/1617.md:16
-msgid "Angaben"
-msgstr ""
+#~ msgid "Beschreibung"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md:24
-msgid "Art"
-msgstr ""
+#~ msgid "Angaben"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md:25
-msgid "Randbedingung"
-msgstr ""
+#~ msgid "Art"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md:26
-msgid "Nachweis"
-msgstr ""
+#~ msgid "Randbedingung"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md:27
-msgid "<https://github.com/example-bleifuss/fuhrpark-app/pull/15>"
-msgstr ""
+#~ msgid "Nachweis"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md:30
-msgid "Verknüpfungen"
-msgstr ""
+#~ msgid "<https://github.com/example-bleifuss/fuhrpark-app/pull/15>"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md
-msgid "Ableitend"
-msgstr ""
+#~ msgid "Verknüpfungen"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md:45
-msgid "realisiert durch"
-msgstr ""
+#~ msgid "Ableitend"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md:46
-msgid ""
-"[Anmeldung<sup "
-"class=\"proreq-id\">ARC5#1655</sup>](../../Architektur/Building_Blocks/Anmeldung_1655.md)"
-msgstr ""
+#~ msgid "realisiert durch"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md:47
-msgid "adressiert durch"
-msgstr ""
+#~ msgid ""
+#~ "[Anmeldung<sup class=\"proreq-"
+#~ "id\">ARC5#1655</sup>](../../Architektur/Building_Blocks/Anmeldung_1655.md)"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md:48
-msgid ""
-"[Anmeldung über OpenID Connect mit dem Firmenkonto<sup "
-"class=\"proreq-id\">ARC9#1684</sup>](../../Architektur/Architecture_Decisions/Anmeldung_ueber_OpenID_Connect_mit_dem_Firmenkonto_1684.md)"
-msgstr ""
+#~ msgid "adressiert durch"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md
-msgid "Betreffend"
-msgstr ""
+#~ msgid ""
+#~ "[Anmeldung über OpenID Connect mit dem"
+#~ " Firmenkonto<sup class=\"proreq-"
+#~ "id\">ARC9#1684</sup>](../../Architektur/Architecture_Decisions/Anmeldung_ueber_OpenID_Connect_mit_dem_Firmenkonto_1684.md)"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md:55
-msgid "setzt voraus"
-msgstr ""
+#~ msgid "Betreffend"
+#~ msgstr ""
 
-#: ../../source/elements/1617.md:56
-msgid ""
-"[Alle Beschäftigten haben ein Firmenkonto mit zweitem Faktor<sup "
-"class=\"proreq-id\">RQ#1622</sup>](../Beschreibung_der_Ausgangssituation_Ist_Zustand/Alle_Beschaeftigten_haben_ein_Firmenkonto_mit_zweitem_Faktor_1622.md)"
-msgstr ""
+#~ msgid "setzt voraus"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Alle Beschäftigten haben ein Firmenkonto "
+#~ "mit zweitem Faktor<sup class=\"proreq-"
+#~ "id\">RQ#1622</sup>](../Beschreibung_der_Ausgangssituation_Ist_Zustand/Alle_Beschaeftigten_haben_ein_Firmenkonto_mit_zweitem_Faktor_1622.md)"
+#~ msgstr ""
 

@@ -1,0 +1,54 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1957.md:3
+msgid ""
+"CO#1957 working agreements and the plan up to go-live (RQ#1040, RQ#1041 "
+"+12)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/working_agreements_and_the_plan_up_to_go_live_RQ_1040_RQ_1957.md:13
+msgid ""
+"Clara und Petra haben die Arbeitsweise vereinbart: Sprints von zwei "
+"Wochen, Definition of Done und Ready, Vier-Augen-Prüfung des Konzepts mit"
+" dem Kunden."
+msgstr ""
+"Clara and Petra agreed on the way of working: sprints of two weeks, "
+"Definition of Done and Ready, four-eyes review of the concept with the "
+"customer."
+
+#: ../../source-de/elements/1957.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1957.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/1957.md:19
+msgid "22545d3a7f9508624be10d76d60b85df9b230c34"
+msgstr ""
+
+#: ../../source-de/elements/1957.md:22
+msgid "Verknüpfungen"
+msgstr ""
+

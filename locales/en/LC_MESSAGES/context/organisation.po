@@ -55,7 +55,7 @@ msgstr "Decides"
 
 #: ../../source/context/organisation.md:14
 msgid "Geschäftsführung (PE#1123)"
-msgstr ""
+msgstr "Management (PE#1123)"
 
 #: ../../source/context/organisation.md:14
 msgid "vertritt den Halter der Fahrzeuge gegenüber Behörden und Versicherung"
@@ -69,7 +69,7 @@ msgstr ""
 
 #: ../../source/context/organisation.md:15
 msgid "Fuhrparkleitung (PE#1122)"
-msgstr ""
+msgstr "Fleet management (PE#1122)"
 
 #: ../../source/context/organisation.md:15
 msgid "bearbeitet Strafzettel, kontrolliert Führerscheine, betreut die Fahrzeuge"
@@ -81,7 +81,7 @@ msgstr "who drove at the time of the offence and who is named to the fine office
 
 #: ../../source/context/organisation.md:16
 msgid "Disposition (PE#1121)"
-msgstr ""
+msgstr "Dispatch (PE#1121)"
 
 #: ../../source/context/organisation.md:16
 msgid "plant die Touren und reserviert Fahrzeuge für geplante Touren"
@@ -93,7 +93,7 @@ msgstr "which vehicle a route gets when two need it"
 
 #: ../../source/context/organisation.md:17
 msgid "Kurierfahrerinnen und Kurierfahrer (PE#1120)"
-msgstr ""
+msgstr "Courier drivers (PE#1120)"
 
 #: ../../source/context/organisation.md:17
 msgid "buchen, fahren und geben Fahrzeuge zurück"
@@ -105,7 +105,7 @@ msgstr "about one's own private trip, within the rules"
 
 #: ../../source/context/organisation.md:18
 msgid "Vertrieb und Marketing (PE#2030)"
-msgstr ""
+msgstr "Sales and marketing (PE#2030)"
 
 #: ../../source/context/organisation.md:18
 msgid "betreut die Geschäftskunden, verhandelt Rahmenverträge"
@@ -117,7 +117,7 @@ msgstr "on prices and surcharges for business customers"
 
 #: ../../source/context/organisation.md:19
 msgid "Buchhaltung (PE#1125)"
-msgstr ""
+msgstr "Accounting (PE#1125)"
 
 #: ../../source/context/organisation.md:19
 msgid "öffnet die Post, bucht Verwarnungs- und Bußgelder"
@@ -129,7 +129,7 @@ msgstr "whether one receipt is enough for the month-end closing"
 
 #: ../../source/context/organisation.md:20
 msgid "IT des Kurierdienstes (PE#1126)"
-msgstr ""
+msgstr "IT of the courier service (PE#1126)"
 
 #: ../../source/context/organisation.md:20
 msgid "betreibt Firmenkonto, GitLab und Rechenzentrum"
@@ -141,7 +141,7 @@ msgstr "about access and operation"
 
 #: ../../source/context/organisation.md:21
 msgid "Betriebsrat (PE#1124)"
-msgstr ""
+msgstr "Works council (PE#1124)"
 
 #: ../../source/context/organisation.md:21
 msgid ""

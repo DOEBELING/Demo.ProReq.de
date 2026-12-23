@@ -29,6 +29,8 @@ msgid ""
 "Beide Seiten müssen für die Dauer des Projekts je eine Ansprechperson "
 "benennen."
 msgstr ""
+"Both sides must each name one contact person for the duration of the "
+"project."
 
 #: ../../../../../elements/1000-1999/1941.md:14
 msgid ""

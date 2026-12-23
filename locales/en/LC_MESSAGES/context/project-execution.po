@@ -31,10 +31,14 @@ msgid ""
 "Arbeitsvereinbarungen in Bereich 2; wer welche Rolle hat, auf der Seite "
 "der Beteiligten."
 msgstr ""
+"The page says what the courier service expects from the running of the "
+"project and what it contributes itself. How the team works internally is "
+"in the working agreements in area 2; who has which role is on the page of"
+" the stakeholders."
 
 #: ../../source/context/project-execution.md:13
 msgid "Was der Kurierdienst verlangt"
-msgstr ""
+msgstr "What the courier service requires"
 
 #: ../../source/context/project-execution.md:15
 msgid ""
@@ -49,18 +53,24 @@ msgid ""
 "**Ein Review alle zwei Wochen.** Die Fuhrparkleitung sieht den Stand im "
 "Sprint Review (RQ#1044)."
 msgstr ""
+"**A review every two weeks.** Fleet management sees the progress in the "
+"Sprint Review (RQ#1044)."
 
 #: ../../source/context/project-execution.md:17
 msgid ""
 "**Der Code beim Kunden.** Gebaut wird nur in der Pipeline des "
 "Kurierdienstes (RQ#1615); der Code wird dorthin gespiegelt."
 msgstr ""
+"**The code at the customer.** Builds happen only in the courier service's"
+" pipeline (RQ#1615); the code is mirrored there."
 
 #: ../../source/context/project-execution.md:18
 msgid ""
 "**Umgang mit den Daten des Kunden.** Er folgt der Arbeitsvereinbarung zu "
 "Fahrer- und Bußgelddaten (RQ#1047)."
 msgstr ""
+"**Handling the customer's data.** He follows the working agreement on "
+"driver and fine data (RQ#1047)."
 
 #: ../../source/context/project-execution.md:20
 msgid "Lieferungen"
@@ -80,7 +90,7 @@ msgstr ""
 
 #: ../../source/context/project-execution.md:24
 msgid "Konzept mit Lasten- und Pflichtenheft"
-msgstr ""
+msgstr "Concept with tender and performance specification"
 
 #: ../../source/context/project-execution.md:24
 msgid "dieses Buch; zum Vertrag ein Export des freigegebenen Stands als PDF"
@@ -88,24 +98,24 @@ msgstr "this book; for the contract an export of the approved state as a PDF"
 
 #: ../../source/context/project-execution.md:24
 msgid "zur Konzeptfreigabe (EV#1011)"
-msgstr ""
+msgstr "for the concept approval (EV#1011)"
 
 #: ../../source/context/project-execution.md:25
 msgid "App und Backend von v1"
-msgstr ""
+msgstr "App and backend of v1"
 
 #: ../../source/context/project-execution.md:25
 #: ../../source/context/project-execution.md:27
 msgid "signierte Versionen aus der Pipeline"
-msgstr ""
+msgstr "signed versions from the pipeline"
 
 #: ../../source/context/project-execution.md:25
 msgid "zum Go-live von v1 (EV#1014)"
-msgstr ""
+msgstr "at the go-live of v1 (EV#1014)"
 
 #: ../../source/context/project-execution.md:26
 msgid "Kurzanleitung und Betriebshandbuch"
-msgstr ""
+msgstr "Quick guide and operations manual"
 
 #: ../../source/context/project-execution.md:26
 msgid "PDF und in der App"
@@ -113,19 +123,19 @@ msgstr ""
 
 #: ../../source/context/project-execution.md:26
 msgid "zwei Wochen vor dem Go-live von v1"
-msgstr ""
+msgstr "two weeks before the go-live of v1"
 
 #: ../../source/context/project-execution.md:27
 msgid "App und Backend von v2"
-msgstr ""
+msgstr "App and backend of v2"
 
 #: ../../source/context/project-execution.md:27
 msgid "zum Go-live von v2 (EV#1017)"
-msgstr ""
+msgstr "at the go-live of v2 (EV#1017)"
 
 #: ../../source/context/project-execution.md:29
 msgid "Was der Kurierdienst beisteuert"
-msgstr ""
+msgstr "What the courier service contributes"
 
 #: ../../source/context/project-execution.md:31
 msgid "Beistellung"
@@ -137,7 +147,7 @@ msgstr ""
 
 #: ../../source/context/project-execution.md:33
 msgid "Zugang zum GitLab und zur Container-Plattform für das Team"
-msgstr ""
+msgstr "Access to GitLab and to the container platform for the team"
 
 #: ../../source/context/project-execution.md:33
 #: ../../source/context/project-execution.md:34
@@ -146,11 +156,11 @@ msgstr ""
 
 #: ../../source/context/project-execution.md:34
 msgid "40 alte Bescheide zur Erprobung der Texterkennung"
-msgstr ""
+msgstr "40 old notices for testing the text recognition"
 
 #: ../../source/context/project-execution.md:35
 msgid "Testmandant des Firmenkontos"
-msgstr ""
+msgstr "Test tenant of the company account"
 
 #: ../../source/context/project-execution.md:35
 msgid "Mai 2026"
@@ -158,7 +168,7 @@ msgstr ""
 
 #: ../../source/context/project-execution.md:36
 msgid "Firmenkonto mit zweitem Faktor für alle Fahrerinnen und Fahrer (RQ#1622)"
-msgstr ""
+msgstr "Company account with a second factor for all drivers (RQ#1622)"
 
 #: ../../source/context/project-execution.md:36
 msgid "August 2026"
@@ -166,15 +176,15 @@ msgstr ""
 
 #: ../../source/context/project-execution.md:37
 msgid "Schlüsselbrett mit nummerierten Haken, je Fahrzeug einer (RQ#1620)"
-msgstr ""
+msgstr "Key board with numbered hooks, one per vehicle (RQ#1620)"
 
 #: ../../source/context/project-execution.md:37
 msgid "vor dem Probebetrieb im September 2026"
-msgstr ""
+msgstr "before the trial run in September 2026"
 
 #: ../../source/context/project-execution.md:39
 msgid "Fehlt eine Beistellung, verschiebt sich der Termin, der von ihr abhängt."
-msgstr ""
+msgstr "If a contribution is missing, the date that depends on it moves."
 
 #: ../../source/context/project-execution.md:41
 msgid "Termine der Abnahme"
@@ -185,10 +195,12 @@ msgid ""
 "Die Termine sind Meilensteine des Projektsteckbriefs; hier stehen nur die"
 " Verweise. Was bei der Abnahme geprüft wird, steht in Kapitel 6."
 msgstr ""
+"The dates are milestones of the project profile; only the references are "
+"here. What is checked at acceptance is in chapter 6."
 
 #: ../../source/context/project-execution.md:45
 msgid "Konzeptfreigabe im Mai 2026 (EV#1011)"
-msgstr ""
+msgstr "Concept approval in May 2026 (EV#1011)"
 
 #: ../../source/context/project-execution.md:46
 msgid ""
@@ -204,25 +216,25 @@ msgstr "Second test and final acceptance of v1 on 19 January 2027 (EV#2025)"
 
 #: ../../source/context/project-execution.md:48
 msgid "Abnahme von v2 sechs Wochen nach dem Go-live im April 2027 (EV#1017)"
-msgstr ""
+msgstr "Acceptance of v2 six weeks after the go-live in April 2027 (EV#1017)"
 
 #: ../../source/context/project-execution.md:50
 msgid "Eine Ansprechperson je Seite (RQ#1941)"
-msgstr ""
+msgstr "One contact person per side (RQ#1941)"
 
 #: ../../source/context/project-execution.md:51
 msgid "Review alle zwei Wochen (RQ#1942)"
-msgstr ""
+msgstr "Review every two weeks (RQ#1942)"
 
 #: ../../source/context/project-execution.md:52
 msgid "Abnahme sechs Wochen nach dem Go-live (RQ#1943)"
-msgstr ""
+msgstr "Acceptance six weeks after the go-live (RQ#1943)"
 
 #: ../../source/context/project-execution.md:53
 msgid "Lieferung des Konzepts (RQ#1944)"
-msgstr ""
+msgstr "Delivery of the concept (RQ#1944)"
 
 #: ../../source/context/project-execution.md:54
 msgid "Beistellungen des Kurierdienstes (RQ#1945)"
-msgstr ""
+msgstr "Contributions of the courier service (RQ#1945)"
 

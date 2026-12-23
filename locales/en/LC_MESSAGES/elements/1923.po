@@ -1,0 +1,44 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1923.md:3
+msgid "RQ#1923 Fahrzeug sperren"
+msgstr ""
+
+#: ../../source-de/elements/1923.md:11
+msgid ""
+"Die Fuhrparkleitung muss ein Fahrzeug mit Grund und Zeitraum für "
+"Buchungen sperren können."
+msgstr ""
+"Fleet management shall be able to block a vehicle for bookings, with a "
+"reason and a period."
+
+#: ../../../../../de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Fahrzeug_sperren_1923.md:15
+msgid ""
+"Gründe sind z. B. Werkstatt, Hauptuntersuchung oder Unfall. Ein "
+"gesperrtes Fahrzeug erscheint in der Übersicht als nicht frei, mit dem "
+"Grund. Bestehende Buchungen im Zeitraum meldet die App der Disposition."
+msgstr ""
+"Reasons are e.g. the garage, the general inspection or an accident. A "
+"blocked vehicle appears in the overview as not free, with the reason. The"
+" app reports existing bookings in the period to dispatch."
+

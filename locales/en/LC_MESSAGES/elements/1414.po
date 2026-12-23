@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/elements/1414.md:3
+#: ../../source-de/elements/1414.md:3
 msgid "RQ#1414 Disposition über fehlenden Schlüssel informieren"
 msgstr ""
 
-#: ../../source/elements/1414.md:8
+#: ../../source-de/elements/1414.md:11
 msgid ""
 "Wenn ein Schlüssel als fehlend gemeldet ist, muss die Fuhrpark-App die "
 "Disposition innerhalb von einer Minute per Push-Nachricht informieren."
@@ -32,77 +32,78 @@ msgstr ""
 "If a key is reported missing, the Fleet App shall inform dispatch by push"
 " message within one minute."
 
-#: ../../source/elements/1414.md:11
-msgid "Angaben"
-msgstr ""
-
-#: ../../source/elements/1414.md:19
-msgid "Kano-Kategorie"
-msgstr ""
-
-#: ../../source/elements/1414.md:20
-msgid "Leistungsmerkmal"
-msgstr ""
-
-#: ../../source/elements/1414.md:21
-msgid "Nachweis"
-msgstr ""
-
-#: ../../source/elements/1414.md:22
-msgid "<https://github.com/example-bleifuss/fuhrpark-app/pull/44>"
-msgstr ""
-
-#: ../../source/elements/1414.md:23
+#: ../../source-de/elements/1414.md
 msgid "Kundennutzen"
 msgstr ""
 
-#: ../../source/elements/1414.md:24
+#: ../../source-de/elements/1414.md:18
+#, fuzzy
 msgid ""
-"[CS#1141 Will den Überblick, ohne "
-"herumzutelefonieren](../../../../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md): "
-"Gökhan erfährt vom fehlenden Schlüssel, ohne dass Lena ihn anrufen muss."
+"[CS#1141 Will den Überblick, ohne herumzutelefonieren](1141.md): Gökhan "
+"erfährt vom fehlenden Schlüssel, ohne dass Lena ihn anrufen muss."
 msgstr ""
 "[CS#1141 Wants the overview without phoning "
-"around](../../../../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md): "
-"Gökhan learns about the missing key without Lena having to call him."
+"around](../../../../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md):"
+" Gökhan learns about the missing key without Lena having to call him."
 
-#: ../../source/elements/1414.md:27
-msgid "Verknüpfungen"
+#: ../../source-de/elements/1414.md:58
+msgid "Fehlt"
 msgstr ""
 
-#: ../../source/elements/1414.md
-msgid "Ableitend"
-msgstr ""
-
-#: ../../source/elements/1414.md:42
-msgid "begründet durch"
-msgstr ""
-
-#: ../../source/elements/1414.md:43
+#: ../../source-de/elements/1414.md:61
 msgid ""
-"[Will den Überblick, ohne herumzutelefonieren<sup "
-"class=\"proreq-id\">CS#1141</sup>](../../../../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
+"Die Push-Nachricht an die Disposition fehlt noch. Die Meldung erscheint "
+"erst, wenn die Übersicht neu geladen wird."
 msgstr ""
-"[Wants the overview without phoning around<sup "
-"class=\"proreq-id\">CS#1141</sup>](../../../../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
+"The push message to dispatch is still missing. The report appears only "
+"when the overview is reloaded."
 
-#: ../../source/elements/1414.md:44
-msgid "geprüft durch"
-msgstr ""
+#~ msgid "Angaben"
+#~ msgstr ""
 
-#: ../../source/elements/1414.md:45
-msgid ""
-"[Fehlenden Schlüssel melden<sup "
-"class=\"proreq-id\">TC#1504</sup>](../../../../../Qualitaetssicherung/Testfaelle/Fehlenden_Schluessel_melden_1504.md)"
-msgstr ""
+#~ msgid "Kano-Kategorie"
+#~ msgstr ""
 
-#: ../../source/elements/1414.md:46
-msgid "realisiert durch"
-msgstr ""
+#~ msgid "Leistungsmerkmal"
+#~ msgstr ""
 
-#: ../../source/elements/1414.md:47
-msgid ""
-"[Buchungsdienst<sup "
-"class=\"proreq-id\">ARC5#1652</sup>](../../../../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
-msgstr ""
+#~ msgid "Nachweis"
+#~ msgstr ""
+
+#~ msgid "<https://github.com/example-bleifuss/fuhrpark-app/pull/44>"
+#~ msgstr ""
+
+#~ msgid "Verknüpfungen"
+#~ msgstr ""
+
+#~ msgid "Ableitend"
+#~ msgstr ""
+
+#~ msgid "begründet durch"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Will den Überblick, ohne "
+#~ "herumzutelefonieren<sup class=\"proreq-"
+#~ "id\">CS#1141</sup>](../../../../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
+#~ msgstr ""
+#~ "[Wants the overview without phoning "
+#~ "around<sup class=\"proreq-"
+#~ "id\">CS#1141</sup>](../../../../../Kommunikationsstrategie/Motive/Will_den_Ueberblick_ohne_herumzutelefonieren_1141.md)"
+
+#~ msgid "geprüft durch"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Fehlenden Schlüssel melden<sup class=\"proreq-"
+#~ "id\">TC#1504</sup>](../../../../../Qualitaetssicherung/Testfaelle/Fehlenden_Schluessel_melden_1504.md)"
+#~ msgstr ""
+
+#~ msgid "realisiert durch"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Buchungsdienst<sup class=\"proreq-"
+#~ "id\">ARC5#1652</sup>](../../../../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
+#~ msgstr ""
 

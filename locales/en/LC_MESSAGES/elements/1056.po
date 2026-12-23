@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,22 +20,25 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/elements/1056.md:3
+#: ../../source-de/elements/1056.md:3
 msgid "CO#1056 Nur Android oder auch iOS in Version v1?"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1056.md:13
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Nur_Android_oder_auch_iOS_in_Version_v1_1056.md:12
 msgid ""
 "Die Firmenhandys sind Android-Geräte. Etwa ein Drittel der Fahrerinnen "
 "und Fahrer nutzt aber ein eigenes iPhone. Braucht Version v1 beide "
 "Plattformen (ARC5#1650)?"
 msgstr ""
+"The company phones are Android devices. But about a third of the drivers "
+"use an iPhone of their own. Does version v1 need both platforms "
+"(ARC5#1650)?"
 
-#: ../../../../../elements/1000-1999/1056.md:15
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Nur_Android_oder_auch_iOS_in_Version_v1_1056.md:14
 msgid "**Optionen**"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1056.md:17
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Nur_Android_oder_auch_iOS_in_Version_v1_1056.md:16
 msgid ""
 "**A (empfohlen):** iOS und Android mit einer gemeinsamen Codebasis. Alle "
 "können buchen; der Mehraufwand ist klein."
@@ -43,7 +46,7 @@ msgstr ""
 "**A (recommended):** iOS and Android with one shared code base. Everyone "
 "can book; the extra effort is small."
 
-#: ../../../../../elements/1000-1999/1056.md:18
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Nur_Android_oder_auch_iOS_in_Version_v1_1056.md:17
 msgid ""
 "**B:** nur Android in v1, iOS in v2. Ein Drittel der Fahrerinnen und "
 "Fahrer bliebe beim Schlüsselbrett."
@@ -51,7 +54,7 @@ msgstr ""
 "**B:** only Android in v1, iOS in v2. A third of the drivers would stay "
 "with the key board."
 
-#: ../../../../../elements/1000-1999/1056.md:20
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Nur_Android_oder_auch_iOS_in_Version_v1_1056.md:19
 msgid ""
 "**Vorläufige Annahme:** beide Plattformen, bis Felix Rademacher "
 "entscheidet."
@@ -59,7 +62,7 @@ msgstr ""
 "**Provisional assumption:** both platforms, until Felix Rademacher "
 "decides."
 
-#: ../../../../../elements/1000-1999/1056.md:22
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Nur_Android_oder_auch_iOS_in_Version_v1_1056.md:21
 msgid ""
 "**Entscheidung:** Option A. Felix Rademacher hat am 19. März 2026 "
 "zugestimmt (EV#1026)."
@@ -67,35 +70,29 @@ msgstr ""
 "**Decision:** Option A. Felix Rademacher agreed on 19 March 2026 "
 "(EV#1026)."
 
-#: ../../source/elements/1056.md:10
-msgid "Angaben"
-msgstr ""
-
-#: ../../source/elements/1056.md:18
-msgid "Kategorie"
-msgstr ""
-
-#: ../../source/elements/1056.md:19
-msgid "technisch"
-msgstr ""
-
-#: ../../source/elements/1056.md:22
+#: ../../source-de/elements/1056.md:10
 msgid "Verknüpfungen"
 msgstr ""
 
-#: ../../source/elements/1056.md
-msgid "Betreffend"
-msgstr ""
+#~ msgid "Angaben"
+#~ msgstr ""
 
-#: ../../source/elements/1056.md:37
-msgid "betrifft"
-msgstr ""
+#~ msgid "Kategorie"
+#~ msgstr ""
 
-#: ../../source/elements/1056.md:38
-msgid ""
-"[Fuhrpark-App (mobil)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
-msgstr ""
-"[Fleet App (mobile)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+#~ msgid "technisch"
+#~ msgstr ""
+
+#~ msgid "Betreffend"
+#~ msgstr ""
+
+#~ msgid "betrifft"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Fuhrpark-App (mobil)<sup class=\"proreq-"
+#~ "id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+#~ msgstr ""
+#~ "[Fleet App (mobile)<sup class=\"proreq-"
+#~ "id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 

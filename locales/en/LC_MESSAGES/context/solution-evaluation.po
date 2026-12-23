@@ -67,7 +67,7 @@ msgstr "Hearing forms, answered within 5 working days at most"
 
 #: ../../source/context/solution-evaluation.md:17
 msgid "95 % (GO#1220)"
-msgstr ""
+msgstr "95 % (GO#1220)"
 
 #: ../../source/context/solution-evaluation.md:17
 msgid "Verstöße in der Fuhrpark-App"
@@ -112,7 +112,7 @@ msgstr "Fines with receipts at the monthly closing"
 
 #: ../../source/context/solution-evaluation.md:17
 msgid "100 % (GO#1225)"
-msgstr ""
+msgstr "100 % (GO#1225)"
 
 #: ../../source/context/solution-evaluation.md:17
 msgid "Buchhaltung"

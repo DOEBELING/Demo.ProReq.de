@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/elements/1123.md:3
+#: ../../source-de/elements/1123.md:3
 msgid "PE#1123 Geschäftsführung"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1123.md:14
+#: ../../../../../de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Geschaeftsfuehrung_1123.md:14
 msgid ""
 "Die Geschäftsführung nutzt die App nicht selbst. Sie entscheidet über das"
 " Projekt und haftet, wenn eine Frist der Bußgeldstelle verstreicht. "
@@ -32,78 +32,312 @@ msgid ""
 "Seit der Einigung vom 9. April 2026 trägt sie die Lösung ohne "
 "öffentliches Ranking mit."
 msgstr ""
+"The management does not use the app itself. It decides on the project and"
+" is liable when a deadline of the fine office passes. Twice in 2025, the "
+"courier service was close to a logbook order. Since the agreement of 9 "
+"April 2026, it supports the solution without a public ranking."
 
-#: ../../source/elements/1123.md:10
-msgid "Angaben"
+#: ../../source-de/elements/1123.md:23
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1123\" data-id=\"1123\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
 msgstr ""
 
-#: ../../source/elements/1123.md:18
-msgid "Rolle im Buying Center"
+#: ../../source-de/elements/1123.md:24 ../../source-de/elements/1123.md:98
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
 msgstr ""
 
-#: ../../source/elements/1123.md:19
-msgid "Entscheider"
+#: ../../source-de/elements/1123.md:25
+msgid "[Geschäftsführung](1123.md)"
 msgstr ""
 
-#: ../../source/elements/1123.md:22
+#: ../../source-de/elements/1123.md:27
+msgid ""
+"<span class=\"tb-sl\">Indirekter Bedarfsträger <span class=\"tb-"
+"no\">#1123</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:28 ../../source-de/elements/1123.md:49
+#: ../../source-de/elements/1123.md:70 ../../source-de/elements/1123.md:77
+#: ../../source-de/elements/1123.md:102 ../../source-de/elements/1123.md:123
+#: ../../source-de/elements/1123.md:145
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:29 ../../source-de/elements/1123.md:50
+#: ../../source-de/elements/1123.md:71 ../../source-de/elements/1123.md:78
+#: ../../source-de/elements/1123.md:103 ../../source-de/elements/1123.md:124
+#: ../../source-de/elements/1123.md:146
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:44
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1133\" data-id=\"1133\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:45 ../../source-de/elements/1123.md:66
+#: ../../source-de/elements/1123.md:73 ../../source-de/elements/1123.md:119
+#: ../../source-de/elements/1123.md:141
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:46
+msgid "[Weniger Bußgelder zahlen](1133.md)"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:48
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1133</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:65
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1142\" data-id=\"1142\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:67
+msgid "[Will keinen Ärger mit der Bußgeldstelle](1142.md)"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:69
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1142</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:72
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1143\" data-id=\"1143\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:74
+msgid "[Will Kosten und Haftung senken](1143.md)"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:76
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1143</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:97
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1152\" data-id=\"1152\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:99
+msgid "[Die Fristenwahrer](1152.md)"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:101
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1152</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:118
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1172\" data-id=\"1172\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"key_message\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:120
+msgid "[Jeder Brief findet seinen Fahrer](1172.md)"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:122
+msgid ""
+"<span class=\"tb-sl\">Kernbotschaft <span class=\"tb-"
+"no\">#1172</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:140
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1185\" data-id=\"1185\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:142
+msgid "[Rückblick nach sechs Wochen Betrieb](1185.md)"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:144
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1185</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:165
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-co=\"o\" data-pr=\"2\" data-"
+"doc=\"elements/1312\" data-id=\"1312\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"user_journey\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:166
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Use Case "
+"#1327)\" data-k=\"pr:2:i1327\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:167
+msgid "[Der Monatsabschluss im Fuhrpark](1312.md)"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:169
+msgid ""
+"<span class=\"tb-sl\">User Journey <span class=\"tb-"
+"no\">#1312</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:170
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:171 ../../source-de/elements/1123.md:196
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:172 ../../source-de/elements/1123.md:197
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:173 ../../source-de/elements/1123.md:198
+msgid ""
+"<a class=\"c-co\" href=\"2026.html\" title=\"1 Offener Punkt\"><span "
+"class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 "
+"5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">1 Offener "
+"Punkt</span></a>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:190
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-co=\"o\" data-pr=\"4\" data-"
+"doc=\"elements/1319\" data-id=\"1319\" data-go=\"\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:191
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4 (geerbt von Basic "
+"Flow #1375)\" data-k=\"pr:4:i1375\"><span class=\"proreq-visually-"
+"hidden\">Priorität 4 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:192
+msgid "[Schutzengel des Monats ehren](1319.md)"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:194
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1319</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:195
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1123.md:205
 msgid "Kommunikationsstrategie"
 msgstr ""
 
-#: ../../source/elements/1123.md:26
+#: ../../source-de/elements/1123.md:209
 msgid "Verknüpfungen"
 msgstr ""
 
-#: ../../source/elements/1123.md
-msgid "Ableitend"
-msgstr ""
+#~ msgid "Angaben"
+#~ msgstr ""
 
-#: ../../source/elements/1123.md:41
-msgid "hat Bedarf"
-msgstr ""
+#~ msgid "Rolle im Buying Center"
+#~ msgstr ""
 
-#: ../../source/elements/1123.md:42
-msgid ""
-"[Weniger Bußgelder zahlen<sup "
-"class=\"proreq-id\">CS#1133</sup>](../Bedarfe/Weniger_Bussgelder_zahlen_1133.md)"
-msgstr ""
+#~ msgid "Entscheider"
+#~ msgstr ""
 
-#: ../../source/elements/1123.md:43
-msgid "hat Motiv"
-msgstr ""
+#~ msgid "Ableitend"
+#~ msgstr ""
 
-#: ../../source/elements/1123.md:44
-msgid ""
-"[Will keinen Ärger mit der Bußgeldstelle<sup "
-"class=\"proreq-id\">CS#1142</sup>](../Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md)"
-msgstr ""
+#~ msgid "hat Bedarf"
+#~ msgstr ""
 
-#: ../../source/elements/1123.md:45
-msgid ""
-"[Will Kosten und Haftung senken<sup "
-"class=\"proreq-id\">CS#1143</sup>](../Motive/Will_Kosten_und_Haftung_senken_1143.md)"
-msgstr ""
+#~ msgid ""
+#~ "[Weniger Bußgelder zahlen<sup class=\"proreq-"
+#~ "id\">CS#1133</sup>](../Bedarfe/Weniger_Bussgelder_zahlen_1133.md)"
+#~ msgstr ""
 
-#: ../../source/elements/1123.md:46
-msgid "Herkunft von"
-msgstr ""
+#~ msgid "hat Motiv"
+#~ msgstr ""
 
-#: ../../source/elements/1123.md:47
-msgid ""
-"[Die Fristenwahrer<sup "
-"class=\"proreq-id\">PE#1152</sup>](../Zielgruppen/Die_Fristenwahrer_1152.md)"
-msgstr ""
+#~ msgid ""
+#~ "[Will keinen Ärger mit der "
+#~ "Bußgeldstelle<sup class=\"proreq-"
+#~ "id\">CS#1142</sup>](../Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md)"
+#~ msgstr ""
 
-#: ../../source/elements/1123.md
-msgid "Verweise"
-msgstr ""
+#~ msgid ""
+#~ "[Will Kosten und Haftung senken<sup "
+#~ "class=\"proreq-"
+#~ "id\">CS#1143</sup>](../Motive/Will_Kosten_und_Haftung_senken_1143.md)"
+#~ msgstr ""
 
-#: ../../source/elements/1123.md:54
-msgid "Mitglieder"
-msgstr ""
+#~ msgid "Herkunft von"
+#~ msgstr ""
 
-#: ../../source/elements/1123.md:55
-msgid ""
-"[Heiko Bleifuß<sup "
-"class=\"proreq-id\">PE#1105</sup>](../../Ueberblick/Personen/Heiko_Bleifuss_1105.md)"
-msgstr ""
+#~ msgid ""
+#~ "[Die Fristenwahrer<sup class=\"proreq-"
+#~ "id\">PE#1152</sup>](../Zielgruppen/Die_Fristenwahrer_1152.md)"
+#~ msgstr ""
+
+#~ msgid "Verweise"
+#~ msgstr ""
+
+#~ msgid "Mitglieder"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Heiko Bleifuß<sup class=\"proreq-"
+#~ "id\">PE#1105</sup>](../../Ueberblick/Personen/Heiko_Bleifuss_1105.md)"
+#~ msgstr ""
 

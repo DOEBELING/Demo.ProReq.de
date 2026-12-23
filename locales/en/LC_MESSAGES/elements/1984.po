@@ -1,0 +1,50 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1984.md:3
+msgid "CO#1984 approved (GO#1001, GO#1004 +248)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/approved_GO_1001_GO_1004_248_1984.md:13
+msgid ""
+"Petra Wendel hat diese Elemente für den Kunden im Vier-Augen-Prinzip "
+"freigegeben."
+msgstr ""
+"Petra Wendel approved these elements for the customer under the four-eyes"
+" principle."
+
+#: ../../source-de/elements/1984.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1984.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/1984.md:19
+msgid "d88c32904cbf4edda317c1870bfe7c70598f5413"
+msgstr ""
+
+#: ../../source-de/elements/1984.md:22
+msgid "Verknüpfungen"
+msgstr ""
+

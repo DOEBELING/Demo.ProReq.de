@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 11:07+0000\n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,44 +20,43 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/communication-strategy/briefing.md:3
+#: ../../source-de/communication-strategy/briefing.md:3
 msgid "Briefing"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:5
+#: ../../source-de/communication-strategy/briefing.md:5
 msgid ""
 "Das Briefing folgt der Kommunikationsstrategie nach Hartleben, Checkliste"
 " 42. Das Budget (Punkt 12) gehört nicht ins Buch; der Auftraggeber "
 "ergänzt es außerhalb."
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:7
+#: ../../source-de/communication-strategy/briefing.md:7
 msgid "1. Aufgabe des Auftraggebers und Auftrag an den Auftragnehmer"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:9
-#: ../../source/communication-strategy/briefing.md:133
-#: ../../source/communication-strategy/briefing.md:137
-#: ../../source/communication-strategy/briefing.md:153
+#: ../../source-de/communication-strategy/briefing.md:9
+#: ../../source-de/communication-strategy/briefing.md:149
+#: ../../source-de/communication-strategy/briefing.md:153
+#: ../../source-de/communication-strategy/briefing.md:169
 msgid "Nicht im Buch: der Auftrag ergänzt es."
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:11
+#: ../../source-de/communication-strategy/briefing.md:11
 msgid "2. Feste Rahmenbedingungen"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:13
-#, fuzzy
+#: ../../source-de/communication-strategy/briefing.md:13
 msgid ""
 "[RQ#1790 Bleifuß-Orange nur als Akzent](../elements/1790.md): "
 "Bleifuß-Orange (#F26A1B) füllt höchstens ein Zehntel einer Fläche und "
 "färbt nie Fließtext auf hellem Grund."
 msgstr ""
 "[RQ#1790 Bleifuß Orange only as an accent](../elements/1790.md): Bleifuß "
-"Orange fills at most one tenth of an area and never colours body text on "
-"a light background."
+"orange (#F26A1B) fills at most one tenth of an area and never colours "
+"body text on a light background."
 
-#: ../../source/communication-strategy/briefing.md:14
+#: ../../source-de/communication-strategy/briefing.md:14
 msgid ""
 "[RQ#1791 Das Logo steht nie schräg](../elements/1791.md): Das Logo steht "
 "in jeder Anwendung waagerecht; es wird weder gedreht noch geneigt noch "
@@ -67,7 +66,7 @@ msgstr ""
 "horizontal in every application; it is never rotated, slanted or "
 "distorted."
 
-#: ../../source/communication-strategy/briefing.md:15
+#: ../../source-de/communication-strategy/briefing.md:15
 msgid ""
 "[RQ#1792 Schutzzone und Mindestgröße des Logos](../elements/1792.md): Das"
 " Logo hält auf jeder Seite eine freie Zone von der halben Höhe des "
@@ -77,7 +76,7 @@ msgstr ""
 "On every side the logo keeps a clear zone of half the height of the "
 "winged foot and is at least 24 px or 12 mm high."
 
-#: ../../source/communication-strategy/briefing.md:16
+#: ../../source-de/communication-strategy/briefing.md:16
 msgid ""
 "[RQ#1793 Du in der App](../elements/1793.md): Die Texte der Fuhrpark-App "
 "sprechen alle Beschäftigten mit „du“ an."
@@ -85,7 +84,7 @@ msgstr ""
 "[RQ#1793 “Du” in the app](../elements/1793.md): The texts of the Fleet "
 "App address all employees with the informal “du”."
 
-#: ../../source/communication-strategy/briefing.md:17
+#: ../../source-de/communication-strategy/briefing.md:17
 msgid ""
 "[RQ#1794 Verstoß statt Vergehen](../elements/1794.md): Texte der Marke "
 "nennen eine Ordnungswidrigkeit im Straßenverkehr „Verstoß“, nie "
@@ -95,7 +94,7 @@ msgstr ""
 " traffic infringement a “violation”, never an “offence”, a “crime” or a "
 "“sin”."
 
-#: ../../source/communication-strategy/briefing.md:18
+#: ../../source-de/communication-strategy/briefing.md:18
 msgid ""
 "[RQ#1795 Linien-Icons mit runden Enden](../elements/1795.md): Icons der "
 "Fuhrpark-App sind Linien-Icons in 24 px mit 2 px Strich, runden Enden und"
@@ -105,7 +104,7 @@ msgstr ""
 "Fleet App are line icons at 24 px with a 2 px stroke, round ends and no "
 "fill."
 
-#: ../../source/communication-strategy/briefing.md:19
+#: ../../source-de/communication-strategy/briefing.md:19
 msgid ""
 "[RQ#1796 Witze nie auf Kosten einer Person](../elements/1796.md): Ein "
 "Wortspiel mit „Bleifuß“ meint immer die Marke oder den Kurierdienst, nie "
@@ -115,7 +114,7 @@ msgstr ""
 " “Bleifuß” always means the brand or the courier service, never a single "
 "driver."
 
-#: ../../source/communication-strategy/briefing.md:20
+#: ../../source-de/communication-strategy/briefing.md:20
 msgid ""
 "[RQ#1797 Hausschrift Bleifuß Grotesk](../elements/1797.md): Alle "
 "Anwendungen setzen Text in der Hausschrift „Bleifuß Grotesk“; wo sie "
@@ -125,7 +124,7 @@ msgstr ""
 "applications set text in the house font “Bleifuß Grotesk”; where it is "
 "not available, the device's system font is used."
 
-#: ../../source/communication-strategy/briefing.md:21
+#: ../../source-de/communication-strategy/briefing.md:21
 msgid ""
 "[RQ#1798 Schreibweise des Namens](../elements/1798.md): Der Name steht im"
 " Fließtext als „Kurierdienst Bleifuß“, kurz „Bleifuß“, und in technischen"
@@ -135,7 +134,7 @@ msgstr ""
 " name is “Kurierdienst Bleifuß”, short “Bleifuß”, and in technical names "
 "“bleifuss”."
 
-#: ../../source/communication-strategy/briefing.md:22
+#: ../../source-de/communication-strategy/briefing.md:22
 msgid ""
 "[RQ#1799 Name der Fuhrpark-App](../elements/1799.md): Die App heißt in "
 "allen Texten „Fuhrpark-App“, mit Bindestrich und großem F."
@@ -143,7 +142,7 @@ msgstr ""
 "[RQ#1799 Name of the Fleet App](../elements/1799.md): In all texts, the "
 "app is called “Fuhrpark-App”, with a hyphen and a capital F."
 
-#: ../../source/communication-strategy/briefing.md:23
+#: ../../source-de/communication-strategy/briefing.md:23
 msgid ""
 "[RQ#1800 Geschlechtergerechte Texte in der App](../elements/1800.md): "
 "Texte der Marke nennen Gruppen in der Paarform oder einer neutralen Form "
@@ -153,7 +152,7 @@ msgstr ""
 "name groups with the pair form or a neutral form and use no gender star "
 "and no colon inside the word."
 
-#: ../../source/communication-strategy/briefing.md:24
+#: ../../source-de/communication-strategy/briefing.md:24
 msgid ""
 "[RQ#1801 Heckaufkleber der Fahrzeuge](../elements/1801.md): Jedes "
 "Fahrzeug trägt am Heck das Logo mit dem Claim „Schnell. Aber nicht zu "
@@ -163,7 +162,7 @@ msgstr ""
 "vehicle carries the logo with the claim “Fast. But not too fast.” and its"
 " internal number on the rear."
 
-#: ../../source/communication-strategy/briefing.md:25
+#: ../../source-de/communication-strategy/briefing.md:25
 msgid ""
 "[RQ#1802 Datum, Uhrzeit und Beträge schreiben](../elements/1802.md): "
 "Texte der Marke schreiben das Datum als „14.03.2026“, die Uhrzeit als "
@@ -173,25 +172,41 @@ msgstr ""
 "texts write the date as “14.03.2026”, the time as “9:42 Uhr” and amounts "
 "as “50 €”."
 
-#: ../../source/communication-strategy/briefing.md:26
+#: ../../source-de/communication-strategy/briefing.md:26
 msgid ""
 "[RQ#1884 Die Fuhrpark-App trägt keine eigene Marke](../elements/1884.md):"
 " Die Fuhrpark-App erscheint immer als Werkzeug der Marke Bleifuß; sie hat"
 " kein eigenes Logo und keinen eigenen Claim."
 msgstr ""
+"[RQ#1884 The Fleet App carries no brand of its own](../elements/1884.md):"
+" The Fleet App always appears as a tool of the brand Bleifuß; it has no "
+"logo and no claim of its own."
 
-#: ../../source/communication-strategy/briefing.md:27
+#: ../../source-de/communication-strategy/briefing.md:27
 msgid ""
 "[RQ#1885 Der Claim bleibt unverändert](../elements/1885.md): Der Claim "
 "„Schnell. Aber nicht zu schnell.“ steht immer im vollen Wortlaut und wird"
 " nie gekürzt, umgestellt oder übersetzt."
 msgstr ""
+"[RQ#1885 The claim stays unchanged](../elements/1885.md): The claim "
+"„Schnell. Aber nicht zu schnell.“ always stands in its full wording and "
+"is never shortened, rearranged or translated."
 
-#: ../../source/communication-strategy/briefing.md:29
+#: ../../source-de/communication-strategy/briefing.md:28
+msgid ""
+"[RQ#2139 Keine Spielerei im Arbeitsablauf](../elements/2139.md): Das "
+"Kundenportal zeigt keine blinkenden, zählenden oder springenden Elemente,"
+" die zu mehr Bestellungen drängen."
+msgstr ""
+"[RQ#2139 No gimmicks in the workflow](../elements/2139.md): The customer "
+"portal shows no blinking, counting or jumping elements that push for more"
+" orders."
+
+#: ../../source-de/communication-strategy/briefing.md:30
 msgid "3. Fakten zum Angebot und zur Situationsanalyse"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:31
+#: ../../source-de/communication-strategy/briefing.md:32
 msgid ""
 "[Auftrag und Leitplanken für die Gestaltung](../context/communication-"
 "strategy/assignment.md)"
@@ -199,142 +214,171 @@ msgstr ""
 "[Brief and guard rails for the design](../context/communication-"
 "strategy/assignment.md)"
 
-#: ../../source/communication-strategy/briefing.md:32
+#: ../../source-de/communication-strategy/briefing.md:33
 msgid ""
-"[Markt- und "
-"Wettbewerbsrecherche](../context/communication-strategy/market_research.md)"
+"[Markt- und Wettbewerbsrecherche](../context/communication-"
+"strategy/market_research.md)"
 msgstr ""
-"[Market and competitor "
-"research](../context/communication-strategy/market_research.md)"
+"[Market and competitor research](../context/communication-"
+"strategy/market_research.md)"
 
-#: ../../source/communication-strategy/briefing.md:33
+#: ../../source-de/communication-strategy/briefing.md:34
 msgid ""
-"[Situationsanalyse der "
-"Einführung](../context/communication-strategy/situation_analysis.md)"
+"[Situationsanalyse der Einführung](../context/communication-"
+"strategy/situation_analysis.md)"
 msgstr ""
-"[Situation analysis of the "
-"roll-out](../context/communication-strategy/situation_analysis.md)"
+"[Situation analysis of the roll-out](../context/communication-"
+"strategy/situation_analysis.md)"
 
-#: ../../source/communication-strategy/briefing.md:34
+#: ../../source-de/communication-strategy/briefing.md:35
 msgid "[PE#1120 Kurierfahrerinnen und Kurierfahrer](../elements/1120.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:35
+#: ../../source-de/communication-strategy/briefing.md:36
 msgid "[PE#1121 Disposition](../elements/1121.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:36
+#: ../../source-de/communication-strategy/briefing.md:37
 msgid "[PE#1122 Fuhrparkleitung](../elements/1122.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:37
+#: ../../source-de/communication-strategy/briefing.md:38
 msgid "[PE#1123 Geschäftsführung](../elements/1123.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:38
+#: ../../source-de/communication-strategy/briefing.md:39
 msgid "[PE#1124 Betriebsrat](../elements/1124.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:39
+#: ../../source-de/communication-strategy/briefing.md:40
 msgid "[PE#1125 Buchhaltung](../elements/1125.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:40
+#: ../../source-de/communication-strategy/briefing.md:41
 msgid "[PE#1126 IT des Kurierdienstes](../elements/1126.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:41
+#: ../../source-de/communication-strategy/briefing.md:42
 msgid "[PE#1127 Datenschutz](../elements/1127.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:42
+#: ../../source-de/communication-strategy/briefing.md:43
 msgid "[CS#1130 Sofort ein freies Fahrzeug finden](../elements/1130.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:43
+#: ../../source-de/communication-strategy/briefing.md:44
 msgid "[CS#1131 Wissen, wer welches Fahrzeug hat](../elements/1131.md)"
 msgstr "[CS#1131 Know who has which vehicle](../elements/1131.md)"
 
-#: ../../source/communication-strategy/briefing.md:44
+#: ../../source-de/communication-strategy/briefing.md:45
 msgid ""
 "[CS#1132 Strafzettel fristgerecht dem richtigen Fahrer "
 "zuordnen](../elements/1132.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:45
+#: ../../source-de/communication-strategy/briefing.md:46
 msgid "[CS#1133 Weniger Bußgelder zahlen](../elements/1133.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:46
+#: ../../source-de/communication-strategy/briefing.md:47
 msgid "[CS#1134 Fair und nachvollziehbar behandelt werden](../elements/1134.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:47
+#: ../../source-de/communication-strategy/briefing.md:48
 msgid "[CS#1135 Bußgelder sauber verbuchen](../elements/1135.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:48
+#: ../../source-de/communication-strategy/briefing.md:49
 msgid ""
 "[CS#1155 Die Fuhrpark-App verbindet Buchung und Strafzettel für kleine "
 "Kurierflotten im eigenen Rechenzentrum](../elements/1155.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:49
+#: ../../source-de/communication-strategy/briefing.md:50
 msgid "[PE#1896 Projektteam](../elements/1896.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:50
+#: ../../source-de/communication-strategy/briefing.md:51
 msgid "[CS#1897 Anforderungen, die man prüfen kann](../elements/1897.md)"
-msgstr ""
+msgstr "[CS#1897 Requirements that can be tested](../elements/1897.md)"
 
-#: ../../source/communication-strategy/briefing.md:51
-#, fuzzy
+#: ../../source-de/communication-strategy/briefing.md:52
 msgid "[CS#1911 Wissen, was die App über Personen speichert](../elements/1911.md)"
-msgstr "[CS#1131 Know who has which vehicle](../elements/1131.md)"
+msgstr "[CS#1911 Know what the app stores about people](../elements/1911.md)"
 
-#: ../../source/communication-strategy/briefing.md:52
+#: ../../source-de/communication-strategy/briefing.md:53
 msgid "[CS#1912 Eine App ohne Sonderbetrieb](../elements/1912.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:53
+#: ../../source-de/communication-strategy/briefing.md:54
 msgid "[CS#1913 Einen Rechtsgrund für jede Verarbeitung](../elements/1913.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:55
+#: ../../source-de/communication-strategy/briefing.md:55
+msgid "[PE#2029 Geschäftskunden mit regelmäßigen Sendungen](../elements/2029.md)"
+msgstr ""
+
+#: ../../source-de/communication-strategy/briefing.md:56
+msgid "[PE#2030 Vertrieb und Marketing](../elements/2030.md)"
+msgstr ""
+
+#: ../../source-de/communication-strategy/briefing.md:57
+msgid "[CS#2032 Eine Kurierfahrt nebenbei beauftragen](../elements/2032.md)"
+msgstr ""
+
+#: ../../source-de/communication-strategy/briefing.md:58
+msgid "[CS#2033 Die Sammelrechnung ohne Rückfrage verstehen](../elements/2033.md)"
+msgstr ""
+
+#: ../../source-de/communication-strategy/briefing.md:59
+msgid "[CS#2034 Geschäftskunden dauerhaft binden](../elements/2034.md)"
+msgstr ""
+
+#: ../../source-de/communication-strategy/briefing.md:60
+msgid "[PE#2200 Empfänger von Sendungen](../elements/2200.md)"
+msgstr ""
+
+#: ../../source-de/communication-strategy/briefing.md:62
 msgid "4. Zielgruppen"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:57
+#: ../../source-de/communication-strategy/briefing.md:64
 msgid "[PE#1150 Die Pünktlichstarter](../elements/1150.md) (Priorität 1)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:58
+#: ../../source-de/communication-strategy/briefing.md:65
 msgid "[PE#1151 Die Pranger-Gegner](../elements/1151.md) (Priorität 1)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:59
+#: ../../source-de/communication-strategy/briefing.md:66
 msgid "[PE#1152 Die Fristenwahrer](../elements/1152.md) (Priorität 1)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:60
+#: ../../source-de/communication-strategy/briefing.md:67
 msgid ""
 "[PE#1900 Das Team, das die Qualität trägt](../elements/1900.md) "
 "(Priorität 3)"
 msgstr ""
+"[PE#1900 The Team That Carries the Quality](../elements/1900.md) "
+"(Priority 3)"
 
-#: ../../source/communication-strategy/briefing.md:61
+#: ../../source-de/communication-strategy/briefing.md:68
 msgid "[PE#1914 Die Belegsammler](../elements/1914.md) (Priorität 2)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:62
+#: ../../source-de/communication-strategy/briefing.md:69
 msgid "[PE#1918 Die Prüfstellen](../elements/1918.md) (Priorität 2)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:64
+#: ../../source-de/communication-strategy/briefing.md:70
+msgid "[PE#2046 Die Schnellfreigeber](../elements/2046.md) (Priorität 1)"
+msgstr ""
+
+#: ../../source-de/communication-strategy/briefing.md:72
 msgid "5. Psychologische Positionierung je Zielgruppe"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:66
+#: ../../source-de/communication-strategy/briefing.md:74
 msgid ""
 "[PE#1150 Die Pünktlichstarter](../elements/1150.md): „Mit der Fuhrpark-"
 "App sehe ich morgens sofort, welcher Wagen frei ist. Ich buche ihn auf "
@@ -344,7 +388,7 @@ msgstr ""
 "I see straight away in the morning which car is free. I book it on my way"
 " to the depot and I'm the first out of the yard.”"
 
-#: ../../source/communication-strategy/briefing.md:67
+#: ../../source-de/communication-strategy/briefing.md:75
 msgid ""
 "[PE#1151 Die Pranger-Gegner](../elements/1151.md): „Meine Tempoverstöße "
 "sehe nur ich und die Fuhrparkleitung. Keiner hängt mich ans schwarze "
@@ -355,7 +399,7 @@ msgstr ""
 "management see my speeding violations. Nobody pins me to the notice "
 "board, and our works council co-signed what the app stores.”"
 
-#: ../../source/communication-strategy/briefing.md:68
+#: ../../source-de/communication-strategy/briefing.md:76
 msgid ""
 "[PE#1152 Die Fristenwahrer](../elements/1152.md): „Seit wir die Fuhrpark-"
 "App haben, weiß ich am Tag des Briefs, wer gefahren ist. Keine Frist der "
@@ -365,36 +409,52 @@ msgstr ""
 "the Fleet App, I know who drove on the day the letter arrives. I no "
 "longer miss a single deadline of the fine office.”"
 
-#: ../../source/communication-strategy/briefing.md:69
+#: ../../source-de/communication-strategy/briefing.md:77
 msgid ""
 "[PE#1900 Das Team, das die Qualität trägt](../elements/1900.md): „Wenn "
 "ich eine Anforderung lese, weiß ich sofort, wie ich sie teste. Das spart "
 "mir die Rückfrage vor dem Review.“"
 msgstr ""
+"[PE#1900 The Team That Carries the Quality](../elements/1900.md): “When I"
+" read a requirement, I know at once how to test it. That saves me the "
+"question before the review.”"
 
-#: ../../source/communication-strategy/briefing.md:70
+#: ../../source-de/communication-strategy/briefing.md:78
 msgid ""
 "[PE#1914 Die Belegsammler](../elements/1914.md): „Mit der Fuhrpark-App "
 "kommt jedes Bußgeld mit Beleg und Namen bei mir an. Ich muss nicht mehr "
 "nachfragen.“"
 msgstr ""
+"[PE#1914 The Receipt Collectors](../elements/1914.md): “With the Fleet "
+"App, every fine reaches me with a receipt and a name. I do not have to "
+"ask any more.”"
 
-#: ../../source/communication-strategy/briefing.md:71
+#: ../../source-de/communication-strategy/briefing.md:79
 msgid ""
 "[PE#1918 Die Prüfstellen](../elements/1918.md): „Die Fuhrpark-App läuft "
 "auf unserer Plattform und hat für jede Verarbeitung einen Rechtsgrund. "
 "Ich muss keine Ausnahme verantworten.“"
 msgstr ""
+"[PE#1918 The Checking Offices](../elements/1918.md): “The Fleet App runs "
+"on our platform and has a legal basis for every processing. I do not have"
+" to answer for any exception.”"
 
-#: ../../source/communication-strategy/briefing.md:73
+#: ../../source-de/communication-strategy/briefing.md:80
+msgid ""
+"[PE#2046 Die Schnellfreigeber](../elements/2046.md): „Mit dem "
+"Kundenportal beauftrage ich die Fahrt neben meiner Arbeit. Am Monatsende "
+"erkenne ich jede Zeile der Rechnung wieder und gebe sie frei.“"
+msgstr ""
+
+#: ../../source-de/communication-strategy/briefing.md:82
 msgid "6. Kommunikationsziel je Zielgruppe, mit Kernbotschaft und Termin"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:75
+#: ../../source-de/communication-strategy/briefing.md:84
 msgid "[PE#1150 Die Pünktlichstarter](../elements/1150.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:77
+#: ../../source-de/communication-strategy/briefing.md:86
 msgid ""
 "[GO#1160 Die Pünktlichstarter greifen zuerst zur App statt zum "
 "Schlüsselbrett](../elements/1160.md) · [CS#1170 Freier Wagen auf einen "
@@ -408,11 +468,11 @@ msgstr ""
 "car is free, and you book it with two taps. No searching at the key "
 "board, no call to dispatch. · Date 2026-11-30"
 
-#: ../../source/communication-strategy/briefing.md:78
+#: ../../source-de/communication-strategy/briefing.md:87
 msgid "[PE#1151 Die Pranger-Gegner](../elements/1151.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:80
+#: ../../source-de/communication-strategy/briefing.md:89
 msgid ""
 "[GO#1161 Die Pranger-Gegner sehen die App nicht mehr als "
 "Überwachung](../elements/1161.md) · [CS#1171 Deine Werte siehst nur "
@@ -426,7 +486,7 @@ msgstr ""
 "speeding violations. Nobody puts up a ranking with names. The works "
 "agreement rules what the app stores. · Date 2026-12-31"
 
-#: ../../source/communication-strategy/briefing.md:81
+#: ../../source-de/communication-strategy/briefing.md:90
 msgid ""
 "[GO#1162 Die Pranger-Gegner erleben den Schutzengel des Monats als "
 "Anerkennung](../elements/1162.md) · Termin 2027-07-31"
@@ -434,11 +494,11 @@ msgstr ""
 "[GO#1162 The pillory opponents experience the Guardian Angel of the Month"
 " as recognition](../elements/1162.md) · date 2027-07-31"
 
-#: ../../source/communication-strategy/briefing.md:82
+#: ../../source-de/communication-strategy/briefing.md:91
 msgid "[PE#1152 Die Fristenwahrer](../elements/1152.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:84
+#: ../../source-de/communication-strategy/briefing.md:93
 msgid ""
 "[GO#1163 Die Fristenwahrer sind sicher, dass die App jede Frist "
 "hält](../elements/1163.md) · [CS#1172 Jeder Brief findet seinen "
@@ -452,11 +512,11 @@ msgstr ""
 "app names the driver at the time of the offence. This way you meet every "
 "deadline of the fine office without searching in Excel. · Date 2026-11-18"
 
-#: ../../source/communication-strategy/briefing.md:85
+#: ../../source-de/communication-strategy/briefing.md:94
 msgid "[PE#1900 Das Team, das die Qualität trägt](../elements/1900.md)"
-msgstr ""
+msgstr "[PE#1900 The Team That Carries the Quality](../elements/1900.md)"
 
-#: ../../source/communication-strategy/briefing.md:87
+#: ../../source-de/communication-strategy/briefing.md:96
 msgid ""
 "[GO#1901 Das Team prüft jede neue Anforderung vor dem "
 "Review](../elements/1901.md) · [CS#1902 Ein Testfall vor dem Review spart"
@@ -464,12 +524,18 @@ msgid ""
 "Review mit einem Testfall belegt, findet den Fehler im Büro und nicht um "
 "2 Uhr nachts. Das spart die Rückfrage und den Anruf. · Termin 2027-03-31"
 msgstr ""
+"[GO#1901 The team checks every new requirement before the "
+"review](../elements/1901.md) · [CS#1902 A test case before the review "
+"saves the night after it](../elements/1902.md): Whoever backs a "
+"requirement with a test case before the review finds the error in the "
+"office and not at 2 a.m. That saves the question and the call. · Date "
+"2027-03-31"
 
-#: ../../source/communication-strategy/briefing.md:88
+#: ../../source-de/communication-strategy/briefing.md:97
 msgid "[PE#1914 Die Belegsammler](../elements/1914.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:90
+#: ../../source-de/communication-strategy/briefing.md:99
 msgid ""
 "[GO#1915 Die Belegsammler buchen jeden Monat ohne "
 "Rückfrage](../elements/1915.md) · [CS#1916 Jeder Beleg kommt mit Namen "
@@ -477,12 +543,17 @@ msgid ""
 "nennt zu jedem bezahlten Bußgeld Aktenzeichen, Fahrzeug, Betrag und "
 "Kostenstelle. Ein Fall ohne Beleg steht nicht darin. · Termin 2027-03-31"
 msgstr ""
+"[GO#1915 The Receipt Collectors post every month without a "
+"question](../elements/1915.md) · [CS#1916 Every receipt comes with a name"
+" and a file number](../elements/1916.md): The monthly list of the Fleet "
+"App names the file number, vehicle, amount and cost centre of every paid "
+"fine. A case without a receipt is not in it. · Date 2027-03-31"
 
-#: ../../source/communication-strategy/briefing.md:91
+#: ../../source-de/communication-strategy/briefing.md:100
 msgid "[PE#1918 Die Prüfstellen](../elements/1918.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:93
+#: ../../source-de/communication-strategy/briefing.md:102
 msgid ""
 "[GO#1919 Die Prüfstellen haben vor jeder Version alle "
 "Unterlagen](../elements/1919.md) · [CS#1920 Alle Unterlagen liegen vor "
@@ -490,22 +561,47 @@ msgid ""
 "Betriebshandbuch, Verzeichnis der Verarbeitungen und Testbericht vor, "
 "bevor die Abnahme beginnt. · Termin 2027-04-30"
 msgstr ""
+"[GO#1919 The Checking Offices have all documents before every "
+"version](../elements/1919.md) · [CS#1920 All documents are ready before "
+"the approval](../elements/1920.md): For every version, the operations "
+"manual, the record of processing activities and the test report are ready"
+" before the acceptance begins. · Date 2027-04-30"
 
-#: ../../source/communication-strategy/briefing.md:95
+#: ../../source-de/communication-strategy/briefing.md:103
+msgid "[PE#2046 Die Schnellfreigeber](../elements/2046.md)"
+msgstr ""
+
+#: ../../source-de/communication-strategy/briefing.md:105
+msgid ""
+"[GO#2146 Die Schnellfreigeber wissen, dass jede Zeile der Rechnung "
+"erklärt ist](../elements/2146.md) · [CS#2147 Jede Zeile Ihrer Rechnung "
+"erklärt sich selbst](../elements/2147.md): Auf Ihrer Sammelrechnung steht"
+" zu jeder Fahrt die Kostenstelle und zu jedem Zuschlag der Grund. Auch "
+"Ihr Treuebonus steht dort, als Gutschrift für Ihre Firma. · Termin "
+"2027-09-30"
+msgstr ""
+"[GO#2146 The quick approvers know that every line of the invoice is "
+"explained](../elements/2146.md) · [CS#2147 Every line of your invoice "
+"explains itself](../elements/2147.md): Your collective invoice shows the "
+"cost centre for every trip and the reason for every surcharge. Your "
+"loyalty bonus is there too, as a credit for your company. · Date "
+"2027-09-30"
+
+#: ../../source-de/communication-strategy/briefing.md:107
 msgid "7. Argumente je Kernbotschaft"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:97
+#: ../../source-de/communication-strategy/briefing.md:109
 msgid "[CS#1170 Freier Wagen auf einen Blick](../elements/1170.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:99
+#: ../../source-de/communication-strategy/briefing.md:111
 msgid ""
 "Die App zeigt alle 38 Fahrzeuge mit dem Stand frei, gebucht oder "
 "reserviert."
 msgstr "The app shows all 38 vehicles with the status free, booked or reserved."
 
-#: ../../source/communication-strategy/briefing.md:100
+#: ../../source-de/communication-strategy/briefing.md:112
 msgid ""
 "Im Test dauerte eine Buchung unter 20 Sekunden, vom Öffnen bis zur "
 "Bestätigung."
@@ -513,21 +609,21 @@ msgstr ""
 "In the test, a booking took less than 20 seconds, from opening to "
 "confirmation."
 
-#: ../../source/communication-strategy/briefing.md:101
+#: ../../source-de/communication-strategy/briefing.md:113
 msgid "Die Disposition sieht jede Buchung sofort und ruft nicht mehr nach."
 msgstr "Dispatch sees every booking at once and no longer calls to ask."
 
-#: ../../source/communication-strategy/briefing.md:102
+#: ../../source-de/communication-strategy/briefing.md:114
 msgid "[CS#1171 Deine Werte siehst nur du](../elements/1171.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:104
+#: ../../source-de/communication-strategy/briefing.md:116
 msgid ""
 "Der Betriebsrat hat die Betriebsvereinbarung zur App verhandelt und "
 "unterschrieben."
 msgstr "The works council negotiated and signed the works agreement for the app."
 
-#: ../../source/communication-strategy/briefing.md:105
+#: ../../source-de/communication-strategy/briefing.md:117
 msgid ""
 "Die Datenschutzbeauftragte hat die Datenschutz-Folgenabschätzung "
 "begleitet und beantwortet Fragen."
@@ -535,7 +631,7 @@ msgstr ""
 "The data protection officer accompanied the data protection impact "
 "assessment and answers questions."
 
-#: ../../source/communication-strategy/briefing.md:106
+#: ../../source-de/communication-strategy/briefing.md:118
 msgid ""
 "Öffentlich gibt es nur den Schutzengel des Monats, und nur mit deiner "
 "Zustimmung."
@@ -543,108 +639,132 @@ msgstr ""
 "The only public thing is the Guardian Angel of the Month, and only with "
 "your consent."
 
-#: ../../source/communication-strategy/briefing.md:107
+#: ../../source-de/communication-strategy/briefing.md:119
 msgid "[CS#1172 Jeder Brief findet seinen Fahrer](../elements/1172.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:109
+#: ../../source-de/communication-strategy/briefing.md:121
 msgid "Die App findet den Fahrer aus der Buchung, die zur Tatzeit galt."
 msgstr ""
 "The app finds the driver from the booking that was valid at the time of "
 "the offence."
 
-#: ../../source/communication-strategy/briefing.md:110
+#: ../../source-de/communication-strategy/briefing.md:122
 msgid "Die App erinnert an die Frist des Anhörungsbogens, bevor sie abläuft."
 msgstr ""
 "The app gives a reminder of the hearing form's deadline before it runs "
 "out."
 
-#: ../../source/communication-strategy/briefing.md:111
+#: ../../source-de/communication-strategy/briefing.md:123
 msgid ""
 "2025 wäre der Kurierdienst zweimal fast in eine Fahrtenbuchauflage "
 "gerutscht."
 msgstr "In 2025, the courier service twice nearly slipped into a logbook order."
 
-#: ../../source/communication-strategy/briefing.md:112
+#: ../../source-de/communication-strategy/briefing.md:124
 msgid ""
 "[CS#1902 Ein Testfall vor dem Review spart die Nacht "
 "danach](../elements/1902.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:114
+#: ../../source-de/communication-strategy/briefing.md:126
 msgid ""
 "Die Störungen der letzten sechs Wochen im Betrieb gingen auf zwei "
 "Anforderungen ohne Testfall zurück."
 msgstr ""
+"The incidents of the last six weeks of operation came from two "
+"requirements without a test case."
 
-#: ../../source/communication-strategy/briefing.md:115
+#: ../../source-de/communication-strategy/briefing.md:127
 msgid "Der Testbericht dieses Buchs zeigt jede Lücke sofort."
-msgstr ""
+msgstr "The test report of this book shows every gap at once."
 
-#: ../../source/communication-strategy/briefing.md:116
+#: ../../source-de/communication-strategy/briefing.md:128
 msgid "Ein Testfall braucht meist weniger als eine Viertelstunde."
-msgstr ""
+msgstr "A test case usually needs less than a quarter of an hour."
 
-#: ../../source/communication-strategy/briefing.md:117
+#: ../../source-de/communication-strategy/briefing.md:129
 msgid ""
 "[CS#1916 Jeder Beleg kommt mit Namen und "
 "Aktenzeichen](../elements/1916.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:119
+#: ../../source-de/communication-strategy/briefing.md:131
 msgid ""
 "Die Liste kommt als CSV-Datei einmal im Monat und passt in den Import der"
 " Lohnbuchhaltung."
 msgstr ""
+"The list comes once a month as a CSV file and fits the import of the "
+"payroll."
 
-#: ../../source/communication-strategy/briefing.md:120
+#: ../../source-de/communication-strategy/briefing.md:132
 msgid ""
 "Ein Fall ohne Namen der Fahrerin oder des Fahrers wird nicht "
 "abgeschlossen."
-msgstr ""
+msgstr "A case without the name of the driver is not closed."
 
-#: ../../source/communication-strategy/briefing.md:121
+#: ../../source-de/communication-strategy/briefing.md:133
 msgid ""
 "[CS#1920 Alle Unterlagen liegen vor der Freigabe "
 "bereit](../elements/1920.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:123
+#: ../../source-de/communication-strategy/briefing.md:135
 msgid "Das Betriebshandbuch nennt Ports, Konten, Sicherung und Wiederanlauf."
-msgstr ""
+msgstr "The operations manual names ports, accounts, backup and restart."
 
-#: ../../source/communication-strategy/briefing.md:124
+#: ../../source-de/communication-strategy/briefing.md:136
 msgid ""
 "Das Verzeichnis der Verarbeitungen nennt zu jeder Verarbeitung "
 "Rechtsgrund und Löschfrist (RQ#1618)."
 msgstr ""
+"The record of processing activities names the legal basis and the "
+"deletion period of every processing (RQ#1618)."
 
-#: ../../source/communication-strategy/briefing.md:125
+#: ../../source-de/communication-strategy/briefing.md:137
 msgid "Der Testbericht stammt aus der Pipeline des Kurierdienstes."
+msgstr "The test report comes from the pipeline of the courier service."
+
+#: ../../source-de/communication-strategy/briefing.md:138
+msgid ""
+"[CS#2147 Jede Zeile Ihrer Rechnung erklärt sich "
+"selbst](../elements/2147.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:127
+#: ../../source-de/communication-strategy/briefing.md:140
+msgid "Sie finden jede Fahrt mit Datum und Strecke wieder."
+msgstr "You find every trip again, with its date and route."
+
+#: ../../source-de/communication-strategy/briefing.md:141
+msgid ""
+"Der Bonus geht an Ihre Firma, also müssen Sie niemanden um Erlaubnis "
+"bitten."
+msgstr ""
+"The bonus goes to your company, so you do not have to ask anybody for "
+"permission."
+
+#: ../../source-de/communication-strategy/briefing.md:143
 msgid "8. Geplanter Kommunikations-Mix"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:129
+#: ../../source-de/communication-strategy/briefing.md:145
 msgid "[Mittel- und Maßnahmenplan](plan.md)"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:131
+#: ../../source-de/communication-strategy/briefing.md:147
 msgid "9. Ziel für die kreative Qualität"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:135
+#: ../../source-de/communication-strategy/briefing.md:151
 msgid "10. Pretests und wann"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:139
+#: ../../source-de/communication-strategy/briefing.md:155
 msgid "11. Termine, Team und Abstimmungsschritte"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:141
-#: ../../source/communication-strategy/briefing.md:149
+#: ../../source-de/communication-strategy/briefing.md:157
+#: ../../source-de/communication-strategy/briefing.md:165
 msgid ""
 "[PE#1101 Clara Neumeier](../elements/1101.md): Projektleiterin und "
 "Requirements Engineer, Rautenfink Digital, Projektleitung"
@@ -652,7 +772,7 @@ msgstr ""
 "[PE#1101 Clara Neumeier](../elements/1101.md): Project lead and "
 "requirements engineer, Rautenfink Digital, project management"
 
-#: ../../source/communication-strategy/briefing.md:142
+#: ../../source-de/communication-strategy/briefing.md:158
 msgid ""
 "[PE#1102 Jonas Ebert](../elements/1102.md): Software-Architekt, "
 "Rautenfink Digital, Architektur"
@@ -660,7 +780,7 @@ msgstr ""
 "[PE#1102 Jonas Ebert](../elements/1102.md): Software architect, "
 "Rautenfink Digital, architecture"
 
-#: ../../source/communication-strategy/briefing.md:143
+#: ../../source-de/communication-strategy/briefing.md:159
 msgid ""
 "[PE#1103 Mira Haas](../elements/1103.md): App-Entwicklerin, Rautenfink "
 "Digital, Entwicklung"
@@ -668,7 +788,7 @@ msgstr ""
 "[PE#1103 Mira Haas](../elements/1103.md): App developer, Rautenfink "
 "Digital, development"
 
-#: ../../source/communication-strategy/briefing.md:144
+#: ../../source-de/communication-strategy/briefing.md:160
 msgid ""
 "[PE#1104 Timo Brandl](../elements/1104.md): Tester, Rautenfink Digital, "
 "Entwicklung"
@@ -676,7 +796,7 @@ msgstr ""
 "[PE#1104 Timo Brandl](../elements/1104.md): Tester, Rautenfink Digital, "
 "development"
 
-#: ../../source/communication-strategy/briefing.md:145
+#: ../../source-de/communication-strategy/briefing.md:161
 msgid ""
 "[PE#1106 Petra Wendel](../elements/1106.md): Fuhrparkleiterin, "
 "Kurierdienst Bleifuß GmbH, customer product owner, Stakeholder"
@@ -684,11 +804,11 @@ msgstr ""
 "[PE#1106 Petra Wendel](../elements/1106.md): Fleet manager, Kurierdienst "
 "Bleifuß GmbH, customer product owner, stakeholder"
 
-#: ../../source/communication-strategy/briefing.md:147
-msgid "13. Koordination und Ansprechpartner"
+#: ../../source-de/communication-strategy/briefing.md:163
+msgid "13. Koordination und Ansprechpartner:innen"
 msgstr ""
 
-#: ../../source/communication-strategy/briefing.md:151
+#: ../../source-de/communication-strategy/briefing.md:167
 msgid "14. Wer liefert welchen Input bis wann"
 msgstr ""
 
@@ -713,5 +833,8 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid "[PE#1152 Die Fristenwahrer](../elements/1152.md) (muss)"
+#~ msgstr ""
+
+#~ msgid "13. Koordination und Ansprechpartner"
 #~ msgstr ""
 

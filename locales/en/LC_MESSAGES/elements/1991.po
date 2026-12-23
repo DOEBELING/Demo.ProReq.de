@@ -1,0 +1,96 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1991.md:3
+msgid "CO#1991 risk: Petra on leave occurred (CO#1050)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/risk_Petra_on_leave_occurred_CO_1050_1991.md:13
+msgid "Petra ist ab Juli in Elternzeit; Gökhan vertritt."
+msgstr "Petra is on parental leave from July; Gökhan stands in."
+
+#: ../../source-de/elements/1991.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1991.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/1991.md:19
+msgid "0b69a87f35294f8228cb63839d7054a283994747"
+msgstr ""
+
+#: ../../source-de/elements/1991.md:22
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source-de/elements/1991.md:36
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"overcome\" data-kd=\"risk\" "
+"data-pr=\"2\" data-doc=\"elements/1050\" data-id=\"1050\"></span><span "
+"class=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 "
+"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 1.2 13.9 6.3 "
+"17.5 3.2 17 7.6 22.1 6.4 18.7 10.4 22.4 12 18.7 13.6 22.1 17.6 17 16.4 "
+"17.5 20.8 13.9 17.7 12 22.8 10.1 17.7 6.5 20.8 7 16.4 1.9 17.6 5.3 13.6 "
+"1.6 12 5.3 10.4 1.9 6.4 7 7.6 6.5 3.2 10.1 6.3z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1991.md:37
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1991.md:38
+msgid "[Die Product Owner des Kunden fehlt im Sommer](1050.md)"
+msgstr ""
+
+#: ../../source-de/elements/1991.md:40
+msgid "<span class=\"tb-sl\">Impediment <span class=\"tb-no\">#1050</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1991.md:41
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source-de/elements/1991.md:42
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source-de/elements/1991.md:43
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source-de/elements/1991.md:44
+msgid ""
+"<span class=\"c-co\" title=\"Removed impediment\" "
+"data-k=\"cs:risk:overcome:0\"><span class=\"cs\" data-c=\"ok\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M12 1.2 13.9 6.3 17.5 3.2 17 7.6 22.1 6.4 18.7 10.4 22.4 12 18.7 13.6"
+" 22.1 17.6 17 16.4 17.5 20.8 13.9 17.7 12 22.8 10.1 17.7 6.5 20.8 7 16.4 "
+"1.9 17.6 5.3 13.6 1.6 12 5.3 10.4 1.9 6.4 7 7.6 6.5 3.2 10.1 "
+"6.3z\"/></svg></span><span class=\"proreq-visually-hidden\">Removed "
+"impediment</span></span>"
+msgstr ""
+

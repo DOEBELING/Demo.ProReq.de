@@ -1,0 +1,54 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1958.md:3
+msgid ""
+"CO#1958 processes of today and business objects from the fleet list "
+"(EV#1022, UC#1201 +9)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/processes_of_today_and_business_objects_from_the_fleet_list_1958.md:13
+msgid ""
+"Die KI hat die Excel-Liste des Fuhrparks und Petras Mail gelesen. Sie hat"
+" daraus die Abläufe von heute und die Geschäftsobjekte abgeleitet. Clara "
+"hat sie geprüft."
+msgstr ""
+"The AI read the Excel list of the fleet and Petra's mail. From them, it "
+"derived the processes of today and the business objects. Clara checked "
+"them."
+
+#: ../../source-de/elements/1958.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1958.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/1958.md:19
+msgid "792562c46cabcbcd3713d1bba88fb2aea0b8a979"
+msgstr ""
+
+#: ../../source-de/elements/1958.md:22
+msgid "Verknüpfungen"
+msgstr ""
+

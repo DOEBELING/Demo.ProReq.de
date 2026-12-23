@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 11:07+0000\n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,11 +20,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/elements/2021.md:3
+#: ../../source-de/elements/2021.md:3
 msgid "RQ#2021 Hinweis auf eine gefährdete Reservierung"
 msgstr ""
 
-#: ../../source/elements/2021.md:11
+#: ../../source-de/elements/2021.md:11
 msgid ""
 "Wenn ein Fahrzeug voraussichtlich erst nach dem Beginn der nächsten "
 "Reservierung zurück ist, muss die Fuhrpark-App die Disposition darauf "
@@ -33,14 +33,25 @@ msgstr ""
 "If a vehicle is expected back only after the start of the next "
 "reservation, the Fleet App shall point this out to dispatch."
 
-#: ../../source/elements/2021.md
+#: ../../source-de/elements/2021.md
 msgid "Kundennutzen"
 msgstr ""
 
-#: ../../source/elements/2021.md:18
+#: ../../source-de/elements/2021.md:18
 msgid ""
-"[CS#1141 Will den Überblick, ohne "
-"herumzutelefonieren](../../../elements/2000-2999/1141.md): Gökhan tauscht "
-"das Fahrzeug, bevor die nächste Fahrerin vor einem leeren Stellplatz steht."
+"[CS#1141 Will den Überblick, ohne herumzutelefonieren](1141.md): Gökhan "
+"tauscht das Fahrzeug, bevor die nächste Fahrerin vor einem leeren "
+"Stellplatz steht."
 msgstr ""
+"[CS#1141 Wants the overview without phoning around](1141.md): Gökhan "
+"swaps the vehicle before the next driver stands in front of an empty "
+"parking space."
+
+#~ msgid ""
+#~ "[CS#1141 Will den Überblick, ohne "
+#~ "herumzutelefonieren](../../../elements/2000-2999/1141.md): "
+#~ "Gökhan tauscht das Fahrzeug, bevor die"
+#~ " nächste Fahrerin vor einem leeren "
+#~ "Stellplatz steht."
+#~ msgstr ""
 

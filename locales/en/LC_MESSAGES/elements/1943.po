@@ -29,6 +29,8 @@ msgid ""
 "Der Kurierdienst muss jede Version spätestens sechs Wochen nach ihrem Go-"
 "live abnehmen; die Abnahme von v1 ist für November 2026 vereinbart."
 msgstr ""
+"The courier service must accept every version at the latest six weeks "
+"after its go-live; the acceptance of v1 is agreed for November 2026."
 
 #: ../../../../../elements/1000-1999/1943.md:14
 msgid ""

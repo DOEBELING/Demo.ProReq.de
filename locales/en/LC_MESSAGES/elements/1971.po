@@ -1,0 +1,56 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1971.md:3
+msgid ""
+"CO#1971 monthly evaluation in v2, Schutzengel instead of public ranking "
+"(EV#1028, FL#1365 +31)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/monthly_evaluation_in_v2_Schutzengel_instead_of_public_1971.md:13
+msgid ""
+"Einigung von Geschäftsführung und Betriebsrat: Die namentliche Rangliste "
+"sieht nur die Fuhrparkleitung, Fahrerinnen und Fahrer sehen ihre eigenen "
+"Werte und den Teamwert, aus der öffentlichen Rangliste wird der "
+"Schutzengel des Monats mit Opt-in. Die Monatsauswertung kommt in v2."
+msgstr ""
+"Agreement of management and works council: only fleet management sees the"
+" ranking with names, drivers see their own values and the team value, and"
+" the public ranking becomes the Guardian Angel of the Month with opt-in. "
+"The monthly evaluation comes in v2."
+
+#: ../../source-de/elements/1971.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1971.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/1971.md:19
+msgid "499cf8bf544f0f1b4e1fe26a32912b3ef5ab9bf9"
+msgstr ""
+
+#: ../../source-de/elements/1971.md:22
+msgid "Verknüpfungen"
+msgstr ""
+

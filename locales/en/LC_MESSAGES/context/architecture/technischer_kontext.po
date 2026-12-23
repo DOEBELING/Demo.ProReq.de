@@ -62,7 +62,7 @@ msgstr "HTTPS with TLS 1.3, JSON; photos as JPEG without EXIF data"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "Firmenkonto (CX#1601)"
-msgstr ""
+msgstr "Company account (CX#1601)"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "Anmeldung mit Rolle"
@@ -74,7 +74,7 @@ msgstr "OpenID Connect over HTTPS (ARC9#1684)"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "Push-Dienst der Mobilplattformen (CX#1602)"
-msgstr ""
+msgstr "Push service of the mobile platforms (CX#1602)"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "kurze Hinweise ohne Personendaten"
@@ -86,7 +86,7 @@ msgstr "the push interfaces of iOS and Android over HTTPS"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "Texterkennungsdienst (CX#1604)"
-msgstr ""
+msgstr "Text recognition service (CX#1604)"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "Foto hin, erkannte Felder zurück"
@@ -98,7 +98,7 @@ msgstr "HTTPS with TLS 1.3, JSON; data centre in the EU"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "Lohnbuchhaltung (CX#1603)"
-msgstr ""
+msgstr "Payroll (CX#1603)"
 
 #: ../../source/context/architecture/03-technischer-kontext.md:10
 msgid "Monatsliste der bezahlten Bußgelder"

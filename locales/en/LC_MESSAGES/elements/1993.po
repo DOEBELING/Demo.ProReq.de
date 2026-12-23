@@ -1,0 +1,50 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1993.md:3
+msgid "CO#1993 self-approved own content (EV#1067, EV#1068)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/self_approved_own_content_EV_1067_EV_1068_1993.md:13
+msgid ""
+"Clara Neumeier hat diese Elemente freigegeben. Für eigene Inhalte ist das"
+" nur eine Vorfreigabe (D83)."
+msgstr ""
+"Clara Neumeier approved these elements. For her own content, this is only"
+" a pre-approval (D83)."
+
+#: ../../source-de/elements/1993.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1993.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/1993.md:19
+msgid "c7b1cc1002c7b61946b11b715cdb55978100d82f"
+msgstr ""
+
+#: ../../source-de/elements/1993.md:22
+msgid "Verknüpfungen"
+msgstr ""
+
