@@ -6,7 +6,9 @@ dort NUR den Default erleben"). This script fails the build when the project has
 
 - the pages lie in the folder of the primary language (`de/<area>/<chapter>/`, ProReq D988); ProReq itself says
   which place a path means, so the rule follows its folder names;
-- no root chapter page (`de/index.md`) and no page of a whole area: it would add own areas and chapters;
+- the root page (`de/index.md`) holds only the short text of the start page (ProReq #873): without `contents` it
+  adds no area and no chapter;
+- no page of a whole area: it would add own chapters;
 - a page fills a fixed chapter of the standard navigation (`<area>/<chapter>/index.md`); no own area or chapter;
 - the architecture holds only arc42 pages with `arc42_chapter: 1` to `12` in the header, no chapter page;
 - the communication strategy holds only pages of the situation analysis, no chapter page;
@@ -56,6 +58,8 @@ def page_problem(key: str, area: str | None, header: dict, keys: set[str]) -> st
     stem = page.removesuffix(".md")
     if (area or "").startswith("own:"):
         return "no own area"
+    if key == "index.md" and not area:
+        return None  # the text of the start page; `contents`, `part` and `group` are refused for every page
     if not part:
         return None if stem in keys else "a page fills a fixed chapter of the standard navigation, nothing else"
     if stem in ("README", "index") or part not in ("architecture", "communication-strategy"):
