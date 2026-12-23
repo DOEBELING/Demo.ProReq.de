@@ -2929,3 +2929,30 @@ msgstr ""
 
 msgid "Geschäftskunden beauftragen und prüfen ihre Kurierfahrten selbst"
 msgstr "Business customers order and check their courier trips themselves"
+
+msgid "Ortskenntnis und feste Kundschaft"
+msgstr "Local knowledge and regular customers"
+
+msgid "Kurze Wege im eigenen Depot"
+msgstr "Short distances in the depot"
+
+msgid "Viele Abläufe laufen über Papier und Telefon"
+msgstr "Many processes run on paper and by phone"
+
+msgid "Wissen über den Fuhrpark liegt bei wenigen"
+msgstr "Few people know the fleet in detail"
+
+msgid "Schnelle Antworten von der Fuhrparkleitung"
+msgstr "Quick answers from fleet management"
+
+msgid "Fachliche Freigaben hängen an einer Person"
+msgstr "Business approvals depend on one person"
+
+msgid "Fehlerprotokoll ohne Personendaten"
+msgstr "Error log without personal data"
+
+msgid "Buchungslogik durch Tests abgesichert"
+msgstr "Booking logic covered by tests"
+
+msgid "Monatsauswertung schon mit Version v1"
+msgstr "Monthly evaluation already with version v1"
