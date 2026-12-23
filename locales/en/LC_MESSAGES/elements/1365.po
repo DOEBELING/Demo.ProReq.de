@@ -40,11 +40,10 @@ msgstr "**Choose the month.** Petra chooses the month of March (RQ#1462, RQ#1612
 msgid ""
 "**Rangliste sehen.** Die Fuhrpark-App zeigt Petra die Tempoverstöße je "
 "Person mit Namen; Dennis hat vier (RQ#1463). Eine öffentliche Rangliste "
-"gibt es nicht (RQ#1464)."
+"gibt es nicht."
 msgstr ""
-"**See the ranking.** The Fleet App shows Petra the speeding violations "
-"per driver with names; Dennis has four (RQ#1463). There is no public "
-"ranking (RQ#1464)."
+"**See the ranking.** The Fleet App shows Petra the speeding violations per "
+"driver with names; Dennis has four (RQ#1463). There is no public ranking."
 
 #: ../../../../../elements/1000-1999/1365.md:22
 msgid ""
