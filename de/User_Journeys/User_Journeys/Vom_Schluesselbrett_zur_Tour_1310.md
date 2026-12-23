@@ -12,10 +12,8 @@ links:
   ordered_children: [1322, 1321, 1320, 1323]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/10
 ---
-**Fahrzeug finden.** Lena will wissen, welches Fahrzeug heute frei ist. Die Disposition sieht dazu den ganzen Fuhrpark auf einen Blick.
+Wer eine Tour fährt, braucht schnell ein passendes Fahrzeug aus dem Fuhrpark. Diese User Journey umfasst alles vom Finden und Buchen bis zur Rückgabe.
 
-**Buchen.** Für geplante Touren sichert die Disposition ein Fahrzeug schon vorher. So wartet der Transporter auf Lena, wenn sie kommt.
+### Beispiel
 
-**Abholen.** Im Depot bucht Lena ein freies Fahrzeug oder übernimmt ihre Reservierung. Sie nimmt den Schlüssel vom Haken und fährt los.
-
-**Zurückgeben.** Nach der Tour gibt Lena das Fahrzeug in der App zurück und hängt den Schlüssel an seinen Haken. Das Fahrzeug ist sofort wieder frei.
+Lena kommt um 6:40 Uhr ins Depot und braucht für ihre Tour einen Transporter. In der App sieht sie, welche Fahrzeuge frei sind, und bucht den Sprinter 7. Die App zeigt ihr den Haken, an dem der Schlüssel hängt, und sie fährt pünktlich los. Nach der Tour gibt sie das Fahrzeug in der App zurück und hängt den Schlüssel wieder auf. Niemand musste dafür die Disposition anrufen.

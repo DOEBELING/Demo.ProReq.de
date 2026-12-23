@@ -2884,3 +2884,9 @@ msgstr "Book a vehicle yourself"
 #: de/Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeug_am_Vortag_reservieren_2210.md
 msgid "Fahrzeug am Vortag reservieren"
 msgstr "Reserve a vehicle the day before"
+
+msgid "Touren starten pünktlich"
+msgstr "Routes start on time"
+
+msgid "Alle Fahrer:innen wissen: Freie Fahrzeuge stehen in der App"
+msgstr "All drivers know: free vehicles are in the app"

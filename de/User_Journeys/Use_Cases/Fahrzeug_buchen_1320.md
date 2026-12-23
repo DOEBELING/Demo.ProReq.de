@@ -13,7 +13,7 @@ links:
   includes: [1329]
   supporting_actor: [1302, 1602]
   fulfils: [1130, 1211]
-  supports_goal: [1160]
+  supports_goal: [2211, 1160, 2212]
   assumes: [1620, 1621, 1622]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/24
 ---

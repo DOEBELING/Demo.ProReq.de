@@ -11,7 +11,7 @@ status: approved
 links:
   ordered_children: [1320, 1322, 1321, 1323]
   supporting_actor: [1302]
-  supports_goal: [1224]
+  supports_goal: [2211, 1224]
   assumes: [1620]
   replaces: [1201]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/24

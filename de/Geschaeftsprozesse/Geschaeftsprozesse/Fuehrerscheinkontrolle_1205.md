@@ -9,9 +9,7 @@ status: pre_approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/34
 ---
-Der Halter muss prüfen, ob die Fahrer seiner Fahrzeuge eine gültige Fahrerlaubnis haben. Beim Kurierdienst Bleifuß läuft das so:
-
-Die Regeln dazu: Die Kontrolle findet spätestens alle 6 Monate statt (RQ#1232). Ohne gültige Kontrolle bucht niemand ein Fahrzeug (RQ#1231).
+Der Halter muss prüfen, ob die Fahrer seiner Fahrzeuge eine gültige Fahrerlaubnis haben. Die Kontrolle findet spätestens alle 6 Monate statt (RQ#1232). Ohne gültige Kontrolle bucht niemand ein Fahrzeug (RQ#1231).
 
 **Schwachstellen**
 

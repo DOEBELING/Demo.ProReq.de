@@ -46,11 +46,9 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1330.md:22
 msgid ""
-"**Fahrzeug wählen.** Lena wählt den Sprinter 7 mit dem Kennzeichen „N-BF "
-"412“ (RQ#1406)."
+"**Fahrzeug wählen.** Lena wählt eines der freien Fahrzeuge (RQ#1406)."
 msgstr ""
-"**Choose a vehicle.** Lena chooses Sprinter 7 with the licence plate "
-"“N-BF 412” (RQ#1406)."
+"**Choose a vehicle.** Lena chooses one of the free vehicles (RQ#1406)."
 
 #: ../../../../../elements/1000-1999/1330.md:23
 msgid ""
@@ -78,29 +76,28 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1330.md:26
 msgid ""
-"**Buchung speichern.** Die Fuhrpark-App bucht den Sprinter 7 für Lena bis"
-" 17:00 Uhr (RQ#1402, RQ#1405, RQ#1630, RQ#1922)."
+"**Buchung speichern.** Die Fuhrpark-App bucht das gewählte Fahrzeug für "
+"Lena bis 17:00 Uhr (RQ#1402, RQ#1405, RQ#1630, RQ#1922)."
 msgstr ""
-"**Save the booking.** The Fleet App books Sprinter 7 for Lena until 17:00"
-" (RQ#1402, RQ#1405, RQ#1630, RQ#1922)."
+"**Save the booking.** The Fleet App books the chosen vehicle for Lena until"
+" 17:00 (RQ#1402, RQ#1405, RQ#1630, RQ#1922)."
 
 #: ../../../../../elements/1000-1999/1330.md:27
 msgid ""
-"**Haken zeigen.** Die Fuhrpark-App zeigt Lena den Haken 12 am "
-"Schlüsselbrett, an dem der Schlüssel hängt (RQ#1403)."
+"**Haken zeigen.** Die Fuhrpark-App zeigt Lena den Haken am Schlüsselbrett, "
+"an dem der Schlüssel hängt (RQ#1403)."
 msgstr ""
-"**Show the hook.** The Fleet App shows Lena hook 12 on the key board, "
-"where the key hangs (RQ#1403)."
+"**Show the hook.** The Fleet App shows Lena the hook on the key board where"
+" the key hangs (RQ#1403)."
 
 #: ../../../../../elements/1000-1999/1330.md:28
 msgid ""
-"**Fahrzeug übernehmen.** Lena nimmt den Schlüssel und übernimmt den "
-"Sprinter 7 in der App (RQ#1407). Sie fährt um 6:52 Uhr los, ohne jemanden"
-" angerufen zu haben."
+"**Fahrzeug übernehmen.** Lena nimmt den Schlüssel und übernimmt das "
+"Fahrzeug in der App (RQ#1407). Sie fährt los, ohne jemanden angerufen zu "
+"haben."
 msgstr ""
-"**Take over the vehicle.** Lena takes the key and takes over the Sprinter"
-" 7 in the app (RQ#1407). She drives off at 6:52 without having called "
-"anyone."
+"**Take over the vehicle.** Lena takes the key and takes over the vehicle in"
+" the app (RQ#1407). She drives off without having called anyone."
 
 #: ../../source/elements/1330.md:8
 msgid ""
