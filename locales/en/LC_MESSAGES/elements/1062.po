@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-23 00:10+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -24,7 +24,7 @@ msgstr ""
 msgid "CO#1062 Reservierung über Nacht für Frühtouren"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1062.md:13
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/Reservierung_ueber_Nacht_fuer_Fruehtouren_1062.md:12
 msgid ""
 "Dennis Brandt (PE#1109) fährt oft die Tour um 5:30 Uhr. Er möchte am "
 "Vorabend ein Fahrzeug für den nächsten Morgen reservieren (UC#1321). "
@@ -38,37 +38,62 @@ msgstr ""
 "effort at two person-days; version v1 would get the change after the "
 "change freeze (EV#1016)."
 
-#: ../../../../../elements/1000-1999/1062.md:15
-msgid "Petra Wendel entscheidet im Januar 2027."
-msgstr "Petra Wendel decides in January 2027."
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/Reservierung_ueber_Nacht_fuer_Fruehtouren_1062.md:14
+msgid ""
+"**Vertrag:** Das Konzept vom 12. Mai 2026 ist Teil des Vertrags "
+"(RQ#1944). Es sagt nur die Reservierung für denselben Tag zu (RQ#1415) "
+"und nennt diesen Antrag als offen. Die Änderung gehört also nicht zum "
+"vereinbarten Umfang."
+msgstr ""
+"**Contract:** The concept of 12 May 2026 is part of the contract "
+"(RQ#1944). It only promises the reservation for the same day (RQ#1415) "
+"and names this request as open. So the change is not part of the agreed "
+"scope."
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/Reservierung_ueber_Nacht_fuer_Fruehtouren_1062.md:16
+msgid ""
+"**Folgen einer Zusage:** Die Anforderung (RQ#1415), der Use Case "
+"(UC#1321) und der Testfall (TC#1505) ändern sich. Heute prüft der "
+"Testfall, dass die App den nächsten Tag nicht anbietet."
+msgstr ""
+"**Consequences of a yes:** The requirement (RQ#1415), the use case "
+"(UC#1321) and the test case (TC#1505) change. Today the test case checks "
+"that the app does not offer the next day."
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/Reservierung_ueber_Nacht_fuer_Fruehtouren_1062.md:18
+msgid ""
+"**Stand:** nicht entschieden. Heiko Bleifuß hat am Telefon nach der "
+"Funktion gefragt (EV#2149), aber ein Anruf ist kein Auftrag. Petra Wendel"
+" entscheidet im Januar 2027 schriftlich."
+msgstr ""
+"**State:** not decided. Heiko Bleifuß asked for the function on the phone"
+" (EV#2149), but a call is not an order. Petra Wendel decides in writing "
+"in January 2027."
 
 #: ../../source/elements/1062.md:12
-msgid "Angaben"
-msgstr ""
-
-#: ../../source/elements/1062.md:20
-msgid "Kategorie"
-msgstr ""
-
-#: ../../source/elements/1062.md:21
-msgid "fachlich"
-msgstr ""
-
-#: ../../source/elements/1062.md:24
 msgid "Verknüpfungen"
 msgstr ""
 
-#: ../../source/elements/1062.md
-msgid "Betreffend"
-msgstr ""
+#~ msgid "Petra Wendel entscheidet im Januar 2027."
+#~ msgstr "Petra Wendel decides in January 2027."
 
-#: ../../source/elements/1062.md:39
-msgid "betrifft"
-msgstr ""
+#~ msgid "Angaben"
+#~ msgstr ""
 
-#: ../../source/elements/1062.md:40
-msgid ""
-"[Fahrzeug reservieren<sup "
-"class=\"proreq-id\">UC#1321</sup>](../../User_Journeys/Use_Cases/Fahrzeug_reservieren_1321.md)"
-msgstr ""
+#~ msgid "Kategorie"
+#~ msgstr ""
+
+#~ msgid "fachlich"
+#~ msgstr ""
+
+#~ msgid "Betreffend"
+#~ msgstr ""
+
+#~ msgid "betrifft"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Fahrzeug reservieren<sup class=\"proreq-"
+#~ "id\">UC#1321</sup>](../../User_Journeys/Use_Cases/Fahrzeug_reservieren_1321.md)"
+#~ msgstr ""
 
