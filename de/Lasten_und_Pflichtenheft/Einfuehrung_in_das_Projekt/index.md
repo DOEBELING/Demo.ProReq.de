@@ -15,7 +15,11 @@ Die Fuhrpark-App übernimmt drei Aufgaben:
 2. Sie findet zu einem Strafzettel den Fahrer zur Tatzeit und hilft, ihn der Bußgeldstelle zu benennen.
 3. Ab v2 wertet sie die Tempoverstöße eines Monats aus, so wie es die Betriebsvereinbarung erlaubt (RQ#1612).
 
-Wofür das gut ist, sagen das Produktziel „Jede Fahrt hat einen Namen“ (GO#1001) und die Geschäftsziele in Bereich 5.
+Wofür das gut ist, sagen das Produktziel und die Geschäftsziele:
+
+```{elements}
+:type: goal:product_goal, goal:business_goal
+```
 
 ## Umfang im Detail
 
