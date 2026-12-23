@@ -1,12 +1,12 @@
 ---
 id: 2204
 type: flow
-title: "Bußgeldbearbeitung heute"
+title: Bußgeldbearbeitung heute
 kind: basic
 status: approved
 links:
   belongs_to: [1203]
-source: "https://github.com/example-bleifuss/fuhrpark-konzept/issues/19"
+source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/19
 ---
 1. Die Buchhaltung öffnet die Post und legt den Brief in das Fach der Fuhrparkleitung.
 2. Die Fuhrparkleiterin liest Kennzeichen, Tatzeit und Tatort vom Anhörungsbogen ab.

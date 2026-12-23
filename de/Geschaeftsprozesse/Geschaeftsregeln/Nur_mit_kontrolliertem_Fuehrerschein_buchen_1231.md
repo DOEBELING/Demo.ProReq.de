@@ -8,9 +8,9 @@ statement: Wer ein Fahrzeug bucht, muss eine Führerscheinkontrolle haben, die h
 description: Verhaltensregel. Der Halter haftet, wenn er ein Fahrzeug an jemanden ohne gültige Fahrerlaubnis gibt. Die Kontrolle selbst regelt die Führerscheinkontrolle (UC#1205). Ändern darf die Regel die Geschäftsführung.
 level: system
 status: approved
-process_steps:
-  2203: [2]
 links:
   governs: [1251]
+process_steps:
+  2203: [2]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/34
 ---

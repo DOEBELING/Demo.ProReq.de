@@ -8,9 +8,9 @@ statement: Eine Buchung muss spätestens 12 Stunden nach ihrem Beginn enden.
 description: Verhaltensregel. Eine Tour dauert höchstens 10 Stunden; so bleibt Luft für Tanken und Laden. Längere Buchungen blockierten früher Fahrzeuge über Nacht. Ändern darf die Regel die Fuhrparkleitung.
 level: system
 status: approved
-process_steps:
-  2203: [2]
 links:
   governs: [1251]
+process_steps:
+  2203: [2]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/31
 ---

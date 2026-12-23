@@ -8,9 +8,9 @@ statement: Wenn ein Anhörungsbogen eingeht, muss die Fuhrparkleitung den Fahrer
 description: Verhaltensregel. Die Frist des Anhörungsbogens beträgt 2 Wochen. Die eigene Frist von 5 Arbeitstagen lässt Luft für Urlaub und Rückfragen. Ändern darf die Regel die Fuhrparkleitung.
 level: system
 status: approved
-process_steps:
-  2205: [6]
 links:
   governs: [1254]
+process_steps:
+  2205: [6]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/22
 ---

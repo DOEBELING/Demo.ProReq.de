@@ -1,12 +1,12 @@
 ---
 id: 2203
 type: flow
-title: "Fahrzeug selbst buchen"
+title: Fahrzeug selbst buchen
 kind: basic
-status: specified
+status: approved
 links:
   belongs_to: [1202]
-source: "https://github.com/example-bleifuss/fuhrpark-konzept/issues/24"
+source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/24
 ---
 1. **Freies Fahrzeug suchen.** Lena sucht in der Fuhrpark-App ein freies Fahrzeug.
 2. **Fahrzeug buchen.** Lena bucht das Fahrzeug für die Dauer der Tour.

@@ -8,9 +8,9 @@ statement: Als Fahrer zur Tatzeit muss die Person gelten, deren Buchung des Fahr
 description: Definitorische Regel. Hat zur Tatzeit niemand gebucht, ermittelt die Fuhrparkleitung den Fahrer wie bisher durch Nachfragen. Die Person bekommt vor der Benennung die Gelegenheit, sich zu äußern. Ändern darf die Regel die Fuhrparkleitung, nach Rücksprache mit dem Betriebsrat.
 level: system
 status: approved
-process_steps:
-  2205: [4]
 links:
   governs: [1253, 1251]
+process_steps:
+  2205: [4]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/61
 ---

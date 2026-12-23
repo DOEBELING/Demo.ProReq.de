@@ -8,9 +8,9 @@ statement: Wenn ein Verstoß auf einer Privatfahrt geschieht, muss die Fahrerin 
 description: Verhaltensregel. Fahrer dürfen ein Fahrzeug nach Buchung auch privat nutzen, etwa für einen Umzug am Wochenende. Für Dienstfahrten gilt die Betriebsvereinbarung zur Fuhrpark-App. Ändern darf die Regel die Geschäftsführung.
 level: system
 status: approved
-process_steps:
-  2205: [7]
 links:
   governs: [1253]
+process_steps:
+  2205: [7]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/38
 ---
