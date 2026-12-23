@@ -6,6 +6,7 @@ roles:
     approves: all
     may_add_ideas: true
   customer_product_owner:
+    titles: {de: "Product Owner des Kunden", en: "Customer product owner"}
     supports: [user_journey, use_case, flow, requirement, rule]
     approves: [person, user_journey, use_case, flow, requirement, rule, goal, need, occurrence:business_problem, occurrence:business_opportunity, person_group, target_group, sales_positioning, key_message, communication_action, glossary_term, test_case, assumption, event:milestone, ai_rule]
     may_add_ideas: true
