@@ -11,7 +11,7 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1375](Schutzengel_des_Monats_ehren_1375.md) | ↳ Schutzengel des Monats ehren | specified |
 | [FL#1376](Mehrere_Schutzengel_im_selben_Monat_1376.md) | ↳ Mehrere Schutzengel im selben Monat | draft |
 | [UC#1320](Fahrzeug_buchen_1320.md) | Fahrzeug buchen | specified |
-| [FL#1330](Ein_freies_Fahrzeug_sofort_buchen_1330.md) | ↳ Ein freies Fahrzeug sofort buchen | specified |
+| [FL#1330](Ein_freies_Fahrzeug_sofort_buchen_1330.md) | ↳ Ein freies Fahrzeug sofort buchen | approved |
 | [FL#1331](Reserviertes_Fahrzeug_uebernehmen_1331.md) | ↳ Reserviertes Fahrzeug übernehmen | approved |
 | [FL#1332](Kein_Fahrzeug_frei_1332.md) | ↳ Kein Fahrzeug frei | specified |
 | [FL#1333](Schluessel_haengt_nicht_am_Haken_1333.md) | ↳ Schlüssel hängt nicht am Haken | specified |
@@ -21,7 +21,7 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1335](Fahrzeug_fuer_eine_geplante_Tour_reservieren_1335.md) | ↳ Fahrzeug für eine geplante Tour reservieren | approved |
 | [FL#1336](Wunschfahrzeug_ist_schon_vergeben_1336.md) | ↳ Wunschfahrzeug ist schon vergeben | approved |
 | [UC#1322](Fuhrpark_Uebersicht_ansehen_1322.md) | Fuhrpark-Übersicht ansehen | approved |
-| [FL#1340](Den_Fuhrpark_auf_einen_Blick_sehen_1340.md) | ↳ Den Fuhrpark auf einen Blick sehen | specified |
+| [FL#1340](Den_Fuhrpark_auf_einen_Blick_sehen_1340.md) | ↳ Den Fuhrpark auf einen Blick sehen | approved |
 | [FL#1341](Fahrzeug_ist_ueberfaellig_1341.md) | ↳ Fahrzeug ist überfällig | approved |
 | [FL#2231](Fahrzeug_fuer_die_Werkstatt_sperren_2231.md) | ↳ Fahrzeug für die Werkstatt sperren | draft |
 | [UC#1323](Fahrzeug_zurueckgeben_1323.md) | Fahrzeug zurückgeben | approved |
@@ -44,10 +44,10 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1361](Verstoss_auf_einer_Privatfahrt_1361.md) | ↳ Verstoß auf einer Privatfahrt | approved |
 | [FL#1362](Frist_laeuft_bald_ab_1362.md) | ↳ Frist läuft bald ab | approved |
 | [UC#1327](Tempoverstoesse_des_Monats_auswerten_1327.md) | Tempoverstöße des Monats auswerten | pre-approved |
-| [FL#1365](Tempoverstoesse_eines_Monats_auswerten_1365.md) | ↳ Tempoverstöße eines Monats auswerten | specified |
+| [FL#1365](Tempoverstoesse_eines_Monats_auswerten_1365.md) | ↳ Tempoverstöße eines Monats auswerten | pre-approved |
 | [FL#1366](Verstoss_wird_nachtraeglich_zugeordnet_1366.md) | ↳ Verstoß wird nachträglich zugeordnet | draft |
 | [UC#1328](Eigene_Verstoesse_einsehen_1328.md) | Eigene Verstöße einsehen | pre-approved |
-| [FL#1370](Eigene_Tempoverstoesse_ansehen_1370.md) | ↳ Eigene Tempoverstöße ansehen | specified |
+| [FL#1370](Eigene_Tempoverstoesse_ansehen_1370.md) | ↳ Eigene Tempoverstöße ansehen | pre-approved |
 | [FL#1371](Am_Schutzengel_des_Monats_teilnehmen_1371.md) | ↳ Am Schutzengel des Monats teilnehmen | approved |
 | [FL#2232](Auskunft_zu_den_eigenen_Daten_ansehen_2232.md) | ↳ Auskunft zu den eigenen Daten ansehen | draft |
 | [UC#1905](Version_bauen_und_ausliefern_1905.md) | Version bauen und ausliefern | specified |

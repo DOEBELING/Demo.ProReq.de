@@ -5,7 +5,7 @@ title: Den Fuhrpark auf einen Blick sehen
 kind: basic
 priority: 1
 effectivity: "<=v1"
-status: specified
+status: approved
 implementation:
   status: verified
   missing: null

@@ -5,7 +5,7 @@ title: Tempoverstöße eines Monats auswerten
 kind: basic
 priority: 2
 effectivity: ">=v2"
-status: specified
+status: pre_approved
 implementation:
   status: not_implemented
   missing: null
