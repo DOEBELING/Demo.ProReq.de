@@ -7,13 +7,13 @@ trigger: Am ersten Arbeitstag des Monats schließt Petra den Vormonat ab.
 goal: Petra kennt die Tempoverstöße des Vormonats und spricht mit den Fahrer:innen, die auffallen.
 success: Jedes nötige Gespräch ist geführt. Der Schutzengel des Monats ist geehrt, wenn jemand teilnimmt.
 effectivity: "<=v2"
-status: pre_approved
+status: specified
 links:
   ordered_children: [1327, 1328, 1319]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/46
 ---
-**Auswerten.** Petra sieht die Tempoverstöße des Monats je Person. Nur sie sieht dabei Namen; alle anderen sehen den Teamwert.
+Einmal im Monat wertet die Fuhrparkleitung die Tempoverstöße aus und spricht mit denen, die auffallen. Diese User Journey umfasst die Auswertung, das Gespräch und das Lob.
 
-**Besprechen.** Petra spricht unter vier Augen mit der Person, die auffällt. Sie kennt ihre Zahlen schon aus der App.
+### Beispiel
 
-**Würdigen.** Wer am Schutzengel des Monats teilnimmt und keinen Verstoß hatte, wird in der App geehrt. Ein Pokal ist nicht geplant, ein Lob schon.
+Am ersten Arbeitstag des Monats schließt Petra den Vormonat ab. Sie sieht die Tempoverstöße je Person mit Namen, alle anderen sehen nur den Teamwert. Dennis hat vier Verstöße, und Petra spricht mit ihm unter vier Augen. Er kennt seine Zahlen schon aus der App. Lena hatte keinen Verstoß und nimmt am Schutzengel des Monats teil, also wird sie in der App geehrt.

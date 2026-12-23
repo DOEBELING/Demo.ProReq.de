@@ -14,3 +14,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [GO#1915](Die_Belegsammler_buchen_jeden_Monat_ohne_Rueckfrage_1915.md) | Die Belegsammler buchen jeden Monat ohne Rückfrage | specified |
 | [GO#1919](Die_Pruefstellen_haben_vor_jeder_Version_alle_Unterlagen_1919.md) | Die Prüfstellen haben vor jeder Version alle Unterlagen | specified |
 | [GO#2146](Die_Schnellfreigeber_wissen_dass_jede_Zeile_der_Rechnung_2146.md) | Die Schnellfreigeber wissen, dass jede Zeile der Rechnung erklärt ist | draft |
+| [GO#2212](Alle_Fahrer_innen_wissen_Freie_Fahrzeuge_stehen_in_der_App_2212.md) | Alle Fahrer:innen wissen: Freie Fahrzeuge stehen in der App | specified |

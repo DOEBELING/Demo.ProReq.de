@@ -7,15 +7,13 @@ trigger: Am 17.03.2026 liegt ein Anhörungsbogen der Stadt Fürth in der Post.
 goal: Petra benennt den Fahrer zur Tatzeit, bevor die Frist abläuft.
 success: Die Antwort ist fristgerecht verschickt, der Beleg liegt vor, und die Buchhaltung kann den Betrag buchen.
 effectivity: "<=v1"
-status: approved
+status: specified
 links:
   ordered_children: [1324, 1325, 1326, 1318]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/11
 ---
-**Brief erfassen.** Petra fotografiert den Strafzettel noch am Tag des Eingangs. Ab jetzt läuft die Frist sichtbar mit.
+Zu jedem Schreiben der Bußgeldstelle muss die Fuhrparkleitung den Fahrer zur Tatzeit fristgerecht benennen. Diese User Journey umfasst alles vom Eingang des Briefs bis zur Buchung des Bußgelds.
 
-**Fahrer ermitteln.** Petra sucht, wer das Fahrzeug zur Tatzeit gebucht hatte. Diese Person erfährt vom Verstoß und kann widersprechen.
+### Beispiel
 
-**Fahrer benennen.** Petra schickt der Bußgeldstelle Name und Anschrift der Person, die gefahren ist. Sie hält fest, wann sie geantwortet hat.
-
-**Abschließen.** Die Buchhaltung bucht das Geld mit dem Beleg. Bei einer Privatfahrt zahlen Fahrer:innen selbst.
+Am 17.03.2026 liegt ein Anhörungsbogen der Stadt Fürth in der Post. Petra fotografiert ihn noch am selben Tag, und ab jetzt läuft die Frist sichtbar mit. Die App zeigt ihr, dass Dennis das Fahrzeug zur Tatzeit gebucht hatte, und Dennis bestätigt die Fahrt. Petra schickt der Bußgeldstelle am 19.03.2026 seinen Namen und seine Anschrift, fünf Tage vor dem Ende der Frist. Sandra bucht das Bußgeld mit dem Beleg aus der App.

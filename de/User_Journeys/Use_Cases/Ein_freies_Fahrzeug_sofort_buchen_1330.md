@@ -5,7 +5,7 @@ title: Ein freies Fahrzeug sofort buchen
 kind: basic
 priority: 1
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: verified
   missing: null
@@ -21,10 +21,10 @@ Auslöser: Lena kommt am Dienstag um 6:40 Uhr ins Depot Nürnberg. Ihre Tour nac
 
 1. **Anmelden.** Lena meldet sich mit ihrem Firmenkonto an (UC#1329).
 2. **Freie Fahrzeuge sehen.** Die Fuhrpark-App zeigt Lena alle Fahrzeuge, die jetzt frei sind, mit Kennzeichen und interner Nummer (RQ#1400).
-3. **Fahrzeug wählen.** Lena wählt den Sprinter 7 mit dem Kennzeichen „N-BF 412“ (RQ#1406).
+3. **Fahrzeug wählen.** Lena wählt eines der freien Fahrzeuge (RQ#1406).
 4. **Ende angeben.** Lena gibt 17:00 Uhr als Ende ihrer Fahrt an (RQ#1401, RQ#1230).
 5. **Zweck angeben.** Lena lässt den Zweck auf „Dienstfahrt“ stehen; eine Privatfahrt müsste sie eigens wählen (RQ#1404, RQ#1240).
 6. **Führerschein prüfen.** Die Fuhrpark-App prüft, ob Lenas Führerscheinkontrolle höchstens sechs Monate alt ist (RQ#1231).
-7. **Buchung speichern.** Die Fuhrpark-App bucht den Sprinter 7 für Lena bis 17:00 Uhr (RQ#1402, RQ#1405, RQ#1630, RQ#1922).
-8. **Haken zeigen.** Die Fuhrpark-App zeigt Lena den Haken 12 am Schlüsselbrett, an dem der Schlüssel hängt (RQ#1403).
-9. **Fahrzeug übernehmen.** Lena nimmt den Schlüssel und übernimmt den Sprinter 7 in der App (RQ#1407). Sie fährt um 6:52 Uhr los, ohne jemanden angerufen zu haben.
+7. **Buchung speichern.** Die Fuhrpark-App bucht das gewählte Fahrzeug für Lena bis 17:00 Uhr (RQ#1402, RQ#1405, RQ#1630, RQ#1922).
+8. **Haken zeigen.** Die Fuhrpark-App zeigt Lena den Haken am Schlüsselbrett, an dem der Schlüssel hängt (RQ#1403).
+9. **Fahrzeug übernehmen.** Lena nimmt den Schlüssel und übernimmt das Fahrzeug in der App (RQ#1407). Sie fährt los, ohne jemanden angerufen zu haben.

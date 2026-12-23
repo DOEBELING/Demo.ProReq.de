@@ -5,13 +5,11 @@ title: Führerscheinkontrolle
 kind: as_is
 trigger: Das Halbjahr beginnt im Januar oder Juli, oder eine neue Fahrerin fängt an.
 success: Für alle Fahrer:innen liegt eine Kontrolle vor, die höchstens 6 Monate alt ist.
-status: pre_approved
+status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/34
 ---
-Der Halter muss prüfen, ob die Fahrer seiner Fahrzeuge eine gültige Fahrerlaubnis haben. Beim Kurierdienst Bleifuß läuft das so:
-
-Die Regeln dazu: Die Kontrolle findet spätestens alle 6 Monate statt (RQ#1232). Ohne gültige Kontrolle bucht niemand ein Fahrzeug (RQ#1231).
+Der Halter muss prüfen, ob die Fahrer seiner Fahrzeuge eine gültige Fahrerlaubnis haben. Die Kontrolle findet spätestens alle 6 Monate statt (RQ#1232). Ohne gültige Kontrolle bucht niemand ein Fahrzeug (RQ#1231).
 
 **Schwachstellen**
 
