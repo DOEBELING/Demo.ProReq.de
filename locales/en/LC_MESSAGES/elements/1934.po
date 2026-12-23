@@ -26,13 +26,13 @@ msgstr ""
 
 #: ../../source-de/elements/1934.md:11
 msgid ""
-"Die App muss das Foto eines Strafzettels an den Texterkennungsdienst in "
-"der EU senden und Aktenzeichen, Tatzeit und Kennzeichen aus der Antwort "
-"übernehmen."
+"Die App muss das Foto eines Strafzettels an den Texterkennungsdienst in der"
+" EU senden und Kennzeichen, Tatzeit, Tatort, Aktenzeichen, Betrag und Frist"
+" aus der Antwort übernehmen."
 msgstr ""
-"The app shall send the photo of a ticket to the text recognition service "
-"in the EU and take over the file number, time of the offence and licence "
-"plate from the answer."
+"The app shall send the photo of a ticket to the text recognition service in"
+" the EU and take over the licence plate, time of the offence, place of the "
+"offence, file number, amount and deadline from the answer."
 
 #: ../../../../../de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Strafzettel_Foto_an_die_Texterkennung_uebergeben_1934.md:15
 msgid ""

@@ -57,8 +57,12 @@ msgid "App holt"
 msgstr "the app gets"
 
 #: ../../source-de/context/interfaces.md:15
-msgid "Anmeldung, Kennung, Name und Rolle der Person"
-msgstr "login, identifier, name and role of the person"
+msgid ""
+"Anmeldung mit Name, Personalnummer und Rolle der Person; ab v2 auch die "
+"Kennung"
+msgstr ""
+"login with name, personnel number and role of the person; from v2 on also "
+"the identifier"
 
 #: ../../source-de/context/interfaces.md:16
 msgid "Push-Dienst der Mobilplattformen (CX#1602)"
@@ -70,8 +74,12 @@ msgid "App sendet"
 msgstr "the app sends"
 
 #: ../../source-de/context/interfaces.md:16
-msgid "Hinweise mit internen Nummern, nie mit Namen"
-msgstr "notices with internal numbers, never with names"
+msgid ""
+"Hinweise mit internen Nummern hin, nie mit Namen; Bestätigung der "
+"Zustellung zurück"
+msgstr ""
+"notices with internal numbers out, never with names; confirmation of "
+"delivery back"
 
 #: ../../source-de/context/interfaces.md:17
 msgid "Lohnbuchhaltung (CX#1603)"
@@ -90,10 +98,12 @@ msgid "App sendet und holt"
 msgstr "the app sends and gets"
 
 #: ../../source-de/context/interfaces.md:18
-msgid "Foto eines Strafzettels hin, Aktenzeichen, Tatzeit und Kennzeichen zurück"
+msgid ""
+"Foto eines Strafzettels hin; Kennzeichen, Tatzeit, Tatort, Aktenzeichen, "
+"Betrag und Frist zurück"
 msgstr ""
-"photo of a ticket out; file number, time of the offence and licence plate"
-" back"
+"photo of a ticket out; licence plate, time of the offence, place of the "
+"offence, file number, amount and deadline back"
 
 #: ../../source-de/context/interfaces.md:20
 msgid "Anmeldung am Firmenkonto (RQ#1931)"
