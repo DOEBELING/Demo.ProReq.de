@@ -1,0 +1,72 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Petra hat das Foto eines Strafzettels aufgenommen."
+msgstr "Petra has taken the photo of a ticket."
+
+msgid ""
+"**Foto bereinigen.** Die Fuhrpark-App (mobil) entfernt die EXIF-Daten des "
+"Fotos (FL#1350 Schritt 2, RQ#1662)."
+msgstr ""
+"**Clean the photo.** The Fleet App (mobile) removes the EXIF data of the "
+"photo (FL#1350 step 2, RQ#1662)."
+
+msgid ""
+"**Foto hochladen.** Die Fuhrpark-App (mobil) lädt das Foto zum Belegdienst."
+msgstr ""
+"**Upload the photo.** The Fleet App (mobile) uploads the photo to the "
+"receipt service."
+
+msgid ""
+"**Foto speichern.** Der Belegdienst speichert das Foto verschlüsselt "
+"(RQ#1638)."
+msgstr ""
+"**Store the photo.** The receipt service stores the photo encrypted "
+"(RQ#1638)."
+
+msgid ""
+"**Kopie senden.** Der Belegdienst schickt eine Kopie des Fotos an den "
+"Texterkennungsdienst (FL#1350 Schritt 3, ARC9#1681)."
+msgstr ""
+"**Send a copy.** The receipt service sends a copy of the photo to the text "
+"recognition service (FL#1350 step 3, ARC9#1681)."
+
+msgid ""
+"**Angaben liefern.** Der Texterkennungsdienst liefert die erkannten Angaben"
+" zurück."
+msgstr ""
+"**Deliver the details.** The text recognition service returns the "
+"recognised details."
+
+msgid ""
+"**Angaben zeigen.** Die Fuhrpark-App (mobil) zeigt die erkannten Angaben "
+"zur Prüfung (FL#1350 Schritt 4)."
+msgstr ""
+"**Show the details.** The Fleet App (mobile) shows the recognised details "
+"for checking (FL#1350 step 4)."
+
+msgid ""
+"**Fall anlegen.** Der Belegdienst legt den Fall nach der Prüfung durch die "
+"Fuhrparkleitung an und berechnet die Frist (FL#1350 Schritt 6)."
+msgstr ""
+"**Create the case.** The receipt service creates the case after the check "
+"by fleet management and calculates the deadline (FL#1350 step 6)."
