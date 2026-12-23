@@ -1,0 +1,24 @@
+# Lists of the completeness check (.github/scripts/completeness.py, ProReq #846).
+
+# What does not fit the story of the demo, each with its reason. An entry without a reason, or for something that
+# ProReq does not have any more, fails the check.
+exceptions:
+  kind:event.program_increment: >-
+    A Program Increment belongs to SAFe. The project of the demo works with Scrum, so an example would be invented.
+  link:planned_in: >-
+    The schema lets this link point only to a Program Increment, and Scrum has none.
+  status:event.tolerated: >-
+    "tolerated" means built and allowed to stay. There is no sensible case for a date of the project.
+  page:project-management/kanban: >-
+    The project of the demo works with Scrum, not with Kanban; ProReq shows this page only when a project describes it.
+  view:aspice: >-
+    Removed on purpose (ProReq #846): the app of a courier service is not developed after Automotive SPICE.
+  view:safe: >-
+    The project of the demo works with Scrum, not with SAFe.
+
+# Errors of today that will be filled. This list only shrinks: remove an entry as soon as the demo has an example.
+known:
+  - type:trait
+  - status:event.retired
+  - page:business-processes/swot-analysis
+  - view:iso29148/srs-attributes
