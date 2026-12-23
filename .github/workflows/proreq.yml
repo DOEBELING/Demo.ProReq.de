@@ -5,7 +5,7 @@
 # On the first push of a new repository there are no settings yet: the entry opens the setup issue (D253).
 #
 # Frozen with the template, so it holds everything ProReq may need: the union of the triggers of all jobs
-# (book, intake, process, ticket conditions, code watch, setup), one schedule every 15 minutes whose jobs
+# (book, intake, process, ticket conditions, code watch, setup), one schedule every 2 hours whose jobs
 # decide themselves whether there is work, and the widest permissions any job needs. The jobs get only
 # what the entry grants each of them. DOEBELING is the owner of the ProReq repository.
 name: ProReq
@@ -26,7 +26,7 @@ on:
     types: [published]
   repository_dispatch:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "17 */2 * * *"
   workflow_dispatch:
     inputs:
       purpose:
