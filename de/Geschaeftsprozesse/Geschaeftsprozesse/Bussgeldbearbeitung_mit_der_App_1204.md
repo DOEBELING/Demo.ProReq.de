@@ -3,11 +3,14 @@ id: 1204
 type: use_case
 title: Bußgeldbearbeitung mit der App
 kind: to_be
+primary_actor: 1303
 trigger: Ein Schreiben der Bußgeldstelle zu einem Fahrzeug des Kurierdienstes kommt an.
+goal: Jedes Schreiben der Bußgeldstelle ist fristgerecht beantwortet, und niemand sucht nach Fahrer oder Beleg.
 success: Die Bußgeldstelle kennt den Fahrer zur Tatzeit innerhalb der Frist, und der Beleg liegt vollständig vor.
-status: approved
+status: specified
 links:
   ordered_children: [1324, 1325, 1326, 1318]
+  supporting_actor: [1301, 1304]
   replaces: [1203]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/61
 ---
