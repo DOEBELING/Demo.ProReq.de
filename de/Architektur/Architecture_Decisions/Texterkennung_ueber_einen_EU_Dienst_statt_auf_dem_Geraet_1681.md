@@ -4,6 +4,7 @@ type: architecture_decision
 title: Texterkennung über einen EU-Dienst statt auf dem Gerät
 status: approved
 links:
+  supersedes: [2189]
   addresses: [1610, 1611, 1638]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/58
 ---
