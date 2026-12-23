@@ -1,0 +1,167 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 00:21+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2173.md:3
+msgid "TC#2173 Zugang sperren und Verwaltung behalten"
+msgstr ""
+
+#: ../../source/elements/2173.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2173.md:11
+msgid ""
+"„kunde-01“ hat als Einziger das Recht „Zugänge verwalten“. „kunde-03“ "
+"gehört zur selben Firma und ist angemeldet."
+msgstr ""
+"Only \"kunde-01\" has the permission \"Manage accounts\". \"kunde-03\" "
+"belongs to the same company and is signed in."
+
+#: ../../source/elements/2173.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2173.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2173.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2173.md:21
+msgid "Testkonten „kunde-01“ und „kunde-03“."
+msgstr "Test accounts \"kunde-01\" and \"kunde-03\"."
+
+#: ../../source/elements/2173.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2173.md:26
+msgid ""
+"Spätestens eine Minute nach Schritt 1 ist die Sitzung von „kunde-03“ "
+"beendet. In Schritt 2 lehnt das Kundenportal die Anmeldung ab. In Schritt"
+" 3 lehnt es das Sperren ab und nennt den Grund."
+msgstr ""
+"At the latest one minute after step 1, the session of \"kunde-03\" is "
+"ended. In step 2, the customer portal refuses the sign-in. In step 3, it "
+"refuses the blocking and names the reason."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zugang_sperren_und_Verwaltung_behalten_2173.md:16
+msgid "„kunde-01“ sperrt den Zugang „kunde-03“."
+msgstr "\"kunde-01\" blocks the account \"kunde-03\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zugang_sperren_und_Verwaltung_behalten_2173.md:17
+msgid "„kunde-03“ versucht, sich neu anzumelden."
+msgstr "\"kunde-03\" tries to sign in again."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zugang_sperren_und_Verwaltung_behalten_2173.md:18
+msgid "„kunde-01“ versucht, den eigenen Zugang zu sperren."
+msgstr "\"kunde-01\" tries to block their own account."
+
+#: ../../source/elements/2173.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2173.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2166\" data-"
+"id=\"2166\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2173.md:44 ../../source/elements/2173.md:53
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #2154)\" data-k=\"pr:2:i2154\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2173.md:45
+msgid ""
+"[Wenn ein Geschäftskunde einen Zugang sperrt, muss das Kundenportal alle "
+"Sitzungen dieses Zugangs innerhalb einer Minute beenden.](2166.md)"
+msgstr ""
+"[When a business customer blocks an account, the customer portal must end"
+" all sessions of this account within one minute.](2166.md)"
+
+#: ../../source/elements/2173.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2166</span></span>"
+msgstr ""
+
+#: ../../source/elements/2173.md:48 ../../source/elements/2173.md:57
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2173.md:49 ../../source/elements/2173.md:58
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2173.md:50 ../../source/elements/2173.md:59
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2173.md:51 ../../source/elements/2173.md:60
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2173.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2167\" data-"
+"id=\"2167\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2173.md:54
+msgid ""
+"[Das Kundenportal muss das Sperren des letzten Zugangs einer Firma mit "
+"dem Recht „Zugänge verwalten“ ablehnen.](2167.md)"
+msgstr ""
+"[The customer portal must refuse to block the last account of a company "
+"with the permission \"Manage accounts\".](2167.md)"
+
+#: ../../source/elements/2173.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2167</span></span>"
+msgstr ""
+
+#: ../../source/elements/2173.md:67
+msgid "Verknüpfungen"
+msgstr ""
+

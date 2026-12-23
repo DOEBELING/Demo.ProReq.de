@@ -1,0 +1,268 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 00:21+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2172.md:3
+msgid "TC#2172 Einladung mit schwachem Passwort"
+msgstr ""
+
+#: ../../source/elements/2172.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2172.md:11
+msgid ""
+"„kunde-01“ hat das Recht „Zugänge verwalten“. „Passwort1234“ steht auf "
+"der Testliste gestohlener Passwörter."
+msgstr ""
+"\"kunde-01\" has the permission \"Manage accounts\". \"Passwort1234\" is "
+"on the test list of stolen passwords."
+
+#: ../../source/elements/2172.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2172.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2172.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2172.md:21
+msgid ""
+"E-Mail-Adressen „neu-01@wackelzahn.example“ und "
+"„neu-02@wackelzahn.example“; Passwörter mit 11, 12 und 16 Zeichen."
+msgstr ""
+"E-mail addresses \"neu-01@wackelzahn.example\" and "
+"\"neu-02@wackelzahn.example\"; passwords with 11, 12 and 16 characters."
+
+#: ../../source/elements/2172.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2172.md:26
+msgid ""
+"Nach Schritt 1 haben beide Adressen eine Einladung. In Schritt 2 lehnt "
+"das Kundenportal das Passwort ab, weil es zu kurz ist. In Schritt 3 lehnt"
+" es das Passwort ab, weil es gestohlen ist. Nach Schritt 4 ist "
+"„neu-01@wackelzahn.example“ angemeldet und sieht „Bestellen“, aber nicht "
+"„Rechnungen freigeben“. In Schritt 5 lehnt das Kundenportal den Link ab."
+msgstr ""
+"After step 1, both addresses have an invitation. In step 2, the customer "
+"portal refuses the password because it is too short. In step 3, it "
+"refuses the password because it is stolen. After step 4, "
+"\"neu-01@wackelzahn.example\" is signed in and sees \"Order\", but not "
+"\"Approve invoices\". In step 5, the customer portal refuses the link."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Einladung_mit_schwachem_Passwort_2172.md:16
+msgid "„kunde-01“ lädt beide Adressen nur mit dem Recht „Bestellen“ ein."
+msgstr "\"kunde-01\" invites both addresses with the permission \"Order\" only."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Einladung_mit_schwachem_Passwort_2172.md:17
+msgid "„neu-01“ öffnet den Link und wählt ein Passwort mit 11 Zeichen."
+msgstr "\"neu-01\" opens the link and chooses a password with 11 characters."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Einladung_mit_schwachem_Passwort_2172.md:18
+msgid "„neu-01“ wählt „Passwort1234“."
+msgstr "\"neu-01\" chooses \"Passwort1234\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Einladung_mit_schwachem_Passwort_2172.md:19
+msgid ""
+"„neu-01“ wählt ein Passwort mit 16 Zeichen und meldet sich als "
+"„NEU-01@wackelzahn.example“ an."
+msgstr ""
+"\"neu-01\" chooses a password with 16 characters and signs in as "
+"\"NEU-01@wackelzahn.example\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Einladung_mit_schwachem_Passwort_2172.md:20
+msgid "„neu-02“ öffnet den Link nach 72 Stunden und einer Minute."
+msgstr "\"neu-02\" opens the link after 72 hours and one minute."
+
+#: ../../source/elements/2172.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2172.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2161\" data-"
+"id=\"2161\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:44 ../../source/elements/2172.md:53
+#: ../../source/elements/2172.md:62 ../../source/elements/2172.md:71
+#: ../../source/elements/2172.md:80
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2153)\" data-k=\"pr:1:i2153\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:45
+msgid ""
+"[Das Kundenportal muss die geschäftliche E-Mail-Adresse einer Person als "
+"Benutzernamen verwenden.](2161.md)"
+msgstr ""
+"[The customer portal must use the business e-mail address of a person as "
+"the user name.](2161.md)"
+
+#: ../../source/elements/2172.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2161</span></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:48 ../../source/elements/2172.md:57
+#: ../../source/elements/2172.md:66 ../../source/elements/2172.md:75
+#: ../../source/elements/2172.md:84
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:49 ../../source/elements/2172.md:58
+#: ../../source/elements/2172.md:67 ../../source/elements/2172.md:76
+#: ../../source/elements/2172.md:85
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:50 ../../source/elements/2172.md:59
+#: ../../source/elements/2172.md:68 ../../source/elements/2172.md:77
+#: ../../source/elements/2172.md:86
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:51 ../../source/elements/2172.md:60
+#: ../../source/elements/2172.md:69 ../../source/elements/2172.md:78
+#: ../../source/elements/2172.md:87
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2162\" data-"
+"id=\"2162\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:54
+msgid ""
+"[Ein Geschäftskunde muss für jeden Zugang der eigenen Firma die Rechte "
+"„Bestellen“, „Rechnungen freigeben“ und „Zugänge verwalten“ einzeln "
+"wählen können.](2162.md)"
+msgstr ""
+"[A business customer must be able to choose the permissions \"Order\", "
+"\"Approve invoices\" and \"Manage accounts\" separately for each account "
+"of its own company.](2162.md)"
+
+#: ../../source/elements/2172.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2162</span></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:61
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2163\" data-"
+"id=\"2163\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:63
+msgid ""
+"[Das Kundenportal muss einen Link zur Einladung 72 Stunden nach dem "
+"Versand ablehnen.](2163.md)"
+msgstr ""
+"[The customer portal must refuse an invitation link 72 hours after it was"
+" sent.](2163.md)"
+
+#: ../../source/elements/2172.md:65
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2163</span></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:70
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2164\" data-"
+"id=\"2164\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:72
+msgid ""
+"[Das Kundenportal muss ein Passwort mit weniger als 12 Zeichen "
+"ablehnen.](2164.md)"
+msgstr ""
+"[The customer portal must refuse a password with fewer than 12 "
+"characters.](2164.md)"
+
+#: ../../source/elements/2172.md:74
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2164</span></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:79
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2165\" data-"
+"id=\"2165\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:81
+msgid ""
+"[Das Kundenportal muss ein Passwort ablehnen, das auf einer Liste "
+"gestohlener Passwörter steht.](2165.md)"
+msgstr ""
+"[The customer portal must refuse a password that is on a list of stolen "
+"passwords.](2165.md)"
+
+#: ../../source/elements/2172.md:83
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2165</span></span>"
+msgstr ""
+
+#: ../../source/elements/2172.md:94
+msgid "Verknüpfungen"
+msgstr ""
+

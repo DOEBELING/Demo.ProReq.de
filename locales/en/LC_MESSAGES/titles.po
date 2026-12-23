@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-23 00:11+0000\n"
+"POT-Creation-Date: 2026-12-23 00:22+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -145,6 +145,10 @@ msgstr "Anonymous team value"
 msgid "Anonymer Teamwert"
 msgstr "Anonymous team value"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Ansprechpartner_fuer_falsche_Angaben_nennen_2159.md
+msgid "Ansprechpartner für falsche Angaben nennen"
+msgstr "Name the contact for wrong details"
+
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Antwortfrist_zeigen_1438.md
 msgid "Antwortfrist zeigen"
 msgstr "Show the response deadline"
@@ -221,10 +225,18 @@ msgstr "Build and deliver only through the customer's pipeline"
 msgid "Begründung beim Bestreiten"
 msgstr "Reason when disputing"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Beim_Abmelden_Daten_vom_Geraet_loeschen_2160.md
+msgid "Beim Abmelden Daten vom Gerät löschen"
+msgstr "Delete data from the device when signing out"
+
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Beistellungen_des_Kurierdienstes_1945.md
 #, fuzzy
 msgid "Beistellungen des Kurierdienstes"
 msgstr "IT of the courier service"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kundenkonto/Bekanntes_gestohlenes_Passwort_ablehnen_2165.md
+msgid "Bekanntes gestohlenes Passwort ablehnen"
+msgstr "Refuse a known stolen password"
 
 #: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Beleg_1256.md
 msgid "Beleg"
@@ -233,6 +245,10 @@ msgstr "Receipt"
 #: de/Architektur/Building_Blocks/Belegdienst_1653.md
 msgid "Belegdienst"
 msgstr "Receipt service"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Benutzername_aus_dem_Firmenkonto_2156.md
+msgid "Benutzername aus dem Firmenkonto"
+msgstr "User name from the company account"
 
 #: de/Ueberblick/Meilensteine/Beta_Test_mit_zehn_Fahrerinnen_und_Fahrern_1013.md
 msgid "Beta-Test mit zehn Fahrerinnen und Fahrern"
@@ -392,6 +408,11 @@ msgstr ""
 #: de/Kommunikationsstrategie/Zielgruppen/Das_Team_das_die_Qualitaet_traegt_1900.md
 msgid "Das Team, das die Qualität trägt"
 msgstr ""
+
+#: de/User_Journeys/Supporting_Use_Cases/Das_eigene_Konto_ansehen_2150.md
+#: de/User_Journeys/Supporting_Use_Cases/Das_eigene_Konto_ansehen_2151.md
+msgid "Das eigene Konto ansehen"
+msgstr "View the own account"
 
 #: de/User_Journeys/Use_Cases/Das_gewuenschte_Zeitfenster_ist_voll_2062.md
 msgid "Das gewünschte Zeitfenster ist voll"
@@ -641,6 +662,10 @@ msgstr "Dr. Miriam Sauer"
 msgid "Du in der App"
 msgstr "“Du” (informal you) in the app"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kundenkonto/E_Mail_Adresse_als_Benutzername_2161.md
+msgid "E-Mail-Adresse als Benutzername"
+msgstr "E-mail address as the user name"
+
 #: de/Architektur/Randbedingungen/Datenschutz/EXIF_Daten_vor_dem_Hochladen_entfernen_1662.md
 msgid "EXIF-Daten vor dem Hochladen entfernen"
 msgstr "Remove EXIF data before uploading"
@@ -658,6 +683,10 @@ msgstr "Show own booking without a network"
 msgid "Eigene Reservierung zuerst zeigen"
 msgstr "Show your own reservation first"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Eigene_Rolle_zeigen_2158.md
+msgid "Eigene Rolle zeigen"
+msgstr "Show the own role"
+
 #: de/User_Journeys/Use_Cases/Eigene_Tempoverstoesse_ansehen_1370.md
 msgid "Eigene Tempoverstöße ansehen"
 msgstr "View own speeding violations"
@@ -670,6 +699,14 @@ msgstr "View own violations"
 #: de/Qualitaetssicherung/Testfaelle/Eigene_Verstoesse_und_Teamwert_1523.md
 msgid "Eigene Verstöße und Teamwert"
 msgstr "Own violations and team value"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Eigenen_Namen_zeigen_2157.md
+msgid "Eigenen Namen zeigen"
+msgstr "Show the own name"
+
+#: de/Qualitaetssicherung/Testfaelle/Eigenes_Konto_zeigen_und_abmelden_2171.md
+msgid "Eigenes Konto zeigen und abmelden"
+msgstr "Show the own account and sign out"
 
 #: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Ein_Drittel_weniger_Tempoverstoesse_1222.md
 msgid "Ein Drittel weniger Tempoverstöße"
@@ -743,9 +780,25 @@ msgstr ""
 msgid "Einen Rechtsgrund für jede Verarbeitung"
 msgstr ""
 
+#: de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_fuer_eine_Kollegin_anlegen_2153.md
+msgid "Einen Zugang für eine Kollegin anlegen"
+msgstr "Create an account for a colleague"
+
+#: de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_sperren_2154.md
+msgid "Einen Zugang sperren"
+msgstr "Block an account"
+
 #: de/Projektorganisation/Termine/Einigung_mit_Betriebsrat_und_Geschaeftsfuehrung_1028.md
 msgid "Einigung mit Betriebsrat und Geschäftsführung"
 msgstr "Agreement with the works council and the management"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kundenkonto/Einladung_gilt_72_Stunden_2163.md
+msgid "Einladung gilt 72 Stunden"
+msgstr "The invitation is valid for 72 hours"
+
+#: de/Qualitaetssicherung/Testfaelle/Einladung_mit_schwachem_Passwort_2172.md
+msgid "Einladung mit schwachem Passwort"
+msgstr "Invitation with a weak password"
 
 #: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Einweisung_zur_Monatsliste_1917.md
 msgid "Einweisung zur Monatsliste"
@@ -1160,6 +1213,10 @@ msgstr "Enough fuel or charge for the next route"
 msgid "Gescheiterte Zustellung mit Grund melden"
 msgstr "Report a failed delivery with a reason"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Gescheiterte_Uebergabe_melden_2170.md
+msgid "Gescheiterte Übergabe melden"
+msgstr "Report a failed transfer"
+
 #: de/Anhang/AI_Rules/Geschlechtergerechte_Sprache_mit_Paarform_1812.md
 msgid "Geschlechtergerechte Sprache mit Paarform"
 msgstr "Gender-fair language with pair forms"
@@ -1205,6 +1262,10 @@ msgstr "Talk with the works council about the ranking"
 #: de/Projektorganisation/Inhaltliche_Aenderungen/Give_the_project_lead_of_the_demo_her_AI_and_GitHub_accounts_2019.md
 msgid "Give the project lead of the demo her AI and GitHub accounts (D311)"
 msgstr ""
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kundenkonto/Gleiche_Antwort_auf_jede_E_Mail_Adresse_2168.md
+msgid "Gleiche Antwort auf jede E-Mail-Adresse"
+msgstr "The same answer to every e-mail address"
 
 #: de/Ueberblick/Meilensteine/Go_live_des_Kundenportals_2044.md
 msgid "Go-live des Kundenportals"
@@ -1314,6 +1375,10 @@ msgstr "Every trip has a name"
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Jede_Position_einer_Fahrt_zuordnen_2120.md
 msgid "Jede Position einer Fahrt zuordnen"
 msgstr "Match every item to a trip"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Jede_Sammelrechnung_nur_einmal_uebergeben_2169.md
+msgid "Jede Sammelrechnung nur einmal übergeben"
+msgstr "Hand over every collective invoice only once"
 
 #: de/Kommunikationsstrategie/Kernbotschaften/Jede_Zeile_Ihrer_Rechnung_erklaert_sich_selbst_2147.md
 msgid "Jede Zeile Ihrer Rechnung erklärt sich selbst"
@@ -1482,6 +1547,10 @@ msgstr "Load test: 30 bookings in the morning peak"
 #: de/Ueberblick/Personen/Lena_Hofmann_1108.md
 msgid "Lena Hofmann"
 msgstr "Lena Hofmann"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kundenkonto/Letzten_Zugang_mit_Verwaltung_behalten_2167.md
+msgid "Letzten Zugang mit Verwaltung behalten"
+msgstr "Keep the last account with administration"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Lieferung_des_Konzepts_1944.md
 msgid "Lieferung des Konzepts"
@@ -1685,6 +1754,14 @@ msgstr "Opt-in"
 msgid "Passt die Löschfrist für Fotos zur Aufbewahrung von Belegen?"
 msgstr "Does the deletion period for photos fit the retention of receipts?"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kundenkonto/Passwort_mit_mindestens_12_Zeichen_2164.md
+msgid "Passwort mit mindestens 12 Zeichen"
+msgstr "Password with at least 12 characters"
+
+#: de/User_Journeys/Supporting_Use_Cases/Passwort_vergessen_2155.md
+msgid "Passwort vergessen"
+msgstr "Password forgotten"
+
 #: de/Anhang/AI_Rules/Personen_in_Anforderungen_nur_mit_ihrer_Rolle_1811.md
 msgid "Personen in Anforderungen nur mit ihrer Rolle"
 msgstr "People in requirements only by their role"
@@ -1768,6 +1845,10 @@ msgstr "An invoice to look at during the customer visit"
 #: de/Projektorganisation/Risiken/Rechte_in_der_Pipeline_erlauben_signierte_Versionen_1707.md
 msgid "Rechte in der Pipeline erlauben signierte Versionen"
 msgstr "Rights in the pipeline allow signed versions"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kundenkonto/Rechte_je_Zugang_waehlen_2162.md
+msgid "Rechte je Zugang wählen"
+msgstr "Choose the permissions of each account"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Relationale_Datenbank_ab_Version_16_1946.md
 msgid "Relationale Datenbank ab Version 16"
@@ -2431,9 +2512,21 @@ msgstr "Show points in time in German local time"
 msgid "Zu jedem Verstoß gehört ein Beleg"
 msgstr "Every violation has a receipt"
 
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kundenkonto/Zugang_sofort_sperren_2166.md
+msgid "Zugang sofort sperren"
+msgstr "Block an account at once"
+
+#: de/Qualitaetssicherung/Testfaelle/Zugang_sperren_und_Verwaltung_behalten_2173.md
+msgid "Zugang sperren und Verwaltung behalten"
+msgstr "Block an account and keep the administration"
+
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Zugriffe_auf_Strafzettel_protokollieren_1639.md
 msgid "Zugriffe auf Strafzettel protokollieren"
 msgstr "Log access to tickets"
+
+#: de/User_Journeys/Supporting_Use_Cases/Zugaenge_der_eigenen_Firma_verwalten_2152.md
+msgid "Zugänge der eigenen Firma verwalten"
+msgstr "Manage the accounts of the own company"
 
 #: de/Qualitaetssicherung/Testfaelle/Zuschlag_erst_ab_der_elften_Minute_2131.md
 msgid "Zuschlag erst ab der elften Minute"
