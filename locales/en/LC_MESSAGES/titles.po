@@ -2182,8 +2182,8 @@ msgid "Strafzettel hochladen"
 msgstr "Upload a ticket"
 
 #: de/User_Journeys/Use_Cases/Strafzettel_hochladen_Realisierung_1591.md
-msgid "Strafzettel hochladen: Realisierung"
-msgstr "Upload tickets: realization"
+msgid "Strafzettel speichern und auslesen"
+msgstr "Store a ticket and read its details"
 
 #: de/User_Journeys/Use_Cases/Strafzettel_kommt_von_der_Fahrerin_1353.md
 msgid "Strafzettel kommt von der Fahrerin"
@@ -2966,8 +2966,14 @@ msgstr "Block a vehicle for the garage"
 msgid "Auskunft zu den eigenen Daten ansehen"
 msgstr "See what data is stored about you"
 
-msgid "Foto eines Strafzettels verarbeiten"
-msgstr "Process the photo of a ticket"
+msgid "Angaben automatisch auslesen"
+msgstr "Read the details automatically"
 
 msgid "Texterkennung antwortet nicht"
 msgstr "The text recognition does not answer"
+
+msgid "Buchung prüfen und speichern"
+msgstr "Check and store a booking"
+
+msgid "Buchung zur Tatzeit finden"
+msgstr "Find the booking at the time of the offence"
