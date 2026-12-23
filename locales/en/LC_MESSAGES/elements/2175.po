@@ -1,0 +1,174 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 00:28+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2175.md:3
+msgid "TC#2175 Übergabe an die Finanzbuchhaltung bricht ab"
+msgstr ""
+
+#: ../../source/elements/2175.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2175.md:11
+msgid ""
+"Drei Sammelrechnungen für Mai 2027 sind erstellt. Der Mock der "
+"Finanzbuchhaltung nimmt die ersten beiden an und lehnt die dritte ab, "
+"weil die Kundennummer fehlt."
+msgstr ""
+"Three collective invoices for May 2027 are created. The mock of the "
+"financial accounting accepts the first two and refuses the third because "
+"the customer number is missing."
+
+#: ../../source/elements/2175.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2175.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2175.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2175.md:21
+msgid "Testkonto „buchhaltung-01“; Rechnungen „R-501“, „R-502“ und „R-503“."
+msgstr ""
+"Test account \"buchhaltung-01\"; invoices \"R-501\", \"R-502\" and "
+"\"R-503\"."
+
+#: ../../source/elements/2175.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2175.md:26
+msgid ""
+"In Schritt 1 zeigt das Kundenportal „R-503“ mit dem Grund „Kundennummer "
+"fehlt“. Nach Schritt 3 hat der Mock jede der drei Rechnungen genau "
+"einmal."
+msgstr ""
+"In step 1, the customer portal shows \"R-503\" with the reason \"customer"
+" number missing\". After step 3, the mock has each of the three invoices "
+"exactly once."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Uebergabe_an_die_Finanzbuchhaltung_bricht_ab_2175.md:16
+msgid "„buchhaltung-01“ verschickt alle drei Sammelrechnungen."
+msgstr "\"buchhaltung-01\" sends all three collective invoices."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Uebergabe_an_die_Finanzbuchhaltung_bricht_ab_2175.md:17
+msgid "„buchhaltung-01“ ergänzt die Kundennummer."
+msgstr "\"buchhaltung-01\" adds the customer number."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Uebergabe_an_die_Finanzbuchhaltung_bricht_ab_2175.md:18
+msgid "„buchhaltung-01“ wiederholt die Übergabe."
+msgstr "\"buchhaltung-01\" repeats the transfer."
+
+#: ../../source/elements/2175.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2175.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2169\" data-"
+"id=\"2169\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2175.md:44 ../../source/elements/2175.md:53
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2110)\" data-k=\"pr:1:i2110\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2175.md:45
+msgid ""
+"[Wenn eine Übergabe wiederholt wird, darf das Kundenportal keine "
+"Sammelrechnung ein zweites Mal an die Finanzbuchhaltung "
+"übergeben.](2169.md)"
+msgstr ""
+"[When a transfer is repeated, the customer portal must not hand over any "
+"collective invoice to the financial accounting a second time.](2169.md)"
+
+#: ../../source/elements/2175.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2169</span></span>"
+msgstr ""
+
+#: ../../source/elements/2175.md:48 ../../source/elements/2175.md:57
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2175.md:49 ../../source/elements/2175.md:58
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2175.md:50 ../../source/elements/2175.md:59
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2175.md:51 ../../source/elements/2175.md:60
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2175.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2170\" data-"
+"id=\"2170\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2175.md:54
+msgid ""
+"[Wenn die Finanzbuchhaltung eine Sammelrechnung nicht annimmt, muss das "
+"Kundenportal der Buchhaltung die Rechnungsnummer und den Grund "
+"zeigen.](2170.md)"
+msgstr ""
+"[When the financial accounting does not accept a collective invoice, the "
+"customer portal must show accounting the invoice number and the "
+"reason.](2170.md)"
+
+#: ../../source/elements/2175.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2170</span></span>"
+msgstr ""
+
+#: ../../source/elements/2175.md:67
+msgid "Verknüpfungen"
+msgstr ""
+
