@@ -64,17 +64,17 @@ msgstr ""
 #: ../../source/elements/1463.md:27
 msgid ""
 "[CS#1144 Will nicht an den Pranger gestellt "
-"werden](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"werden](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
 "Dennis wird nicht vor dem ganzen Team vorgeführt., [CS#1147 Will jede "
 "Verarbeitung von Fahrerdaten belegen "
-"können](../../Kommunikationsstrategie/Motive/Will_jede_Verarbeitung_von_Fahrerdaten_belegen_koennen_1147.md): "
+"können](../../../../../Kommunikationsstrategie/Motive/Will_jede_Verarbeitung_von_Fahrerdaten_belegen_koennen_1147.md): "
 "Der Datenschutz kann zeigen, dass nur eine Rolle die Namen sieht."
 msgstr ""
 "[CS#1144 Does not want to be put in the "
-"pillory](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
+"pillory](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md): "
 "Dennis is not shown up in front of the whole team., [CS#1147 Wants to be "
 "able to prove every processing of driver "
-"data](../../Kommunikationsstrategie/Motive/Will_jede_Verarbeitung_von_Fahrerdaten_belegen_koennen_1147.md): "
+"data](../../../../../Kommunikationsstrategie/Motive/Will_jede_Verarbeitung_von_Fahrerdaten_belegen_koennen_1147.md): "
 "Data protection can show that only one role sees the names."
 
 #: ../../source/elements/1463.md:30
@@ -92,13 +92,13 @@ msgstr ""
 #: ../../source/elements/1463.md:46
 msgid ""
 "[Will nicht an den Pranger gestellt werden<sup "
-"class=\"proreq-id\">CS#1144</sup>](../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
+"class=\"proreq-id\">CS#1144</sup>](../../../../../Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md)"
 msgstr ""
 
 #: ../../source/elements/1463.md:47
 msgid ""
 "[Will jede Verarbeitung von Fahrerdaten belegen können<sup "
-"class=\"proreq-id\">CS#1147</sup>](../../Kommunikationsstrategie/Motive/Will_jede_Verarbeitung_von_Fahrerdaten_belegen_koennen_1147.md)"
+"class=\"proreq-id\">CS#1147</sup>](../../../../../Kommunikationsstrategie/Motive/Will_jede_Verarbeitung_von_Fahrerdaten_belegen_koennen_1147.md)"
 msgstr ""
 
 #: ../../source/elements/1463.md:48
@@ -108,7 +108,7 @@ msgstr ""
 #: ../../source/elements/1463.md:49
 msgid ""
 "[Monatsauswertung mit Namen nur für die Fuhrparkleitung<sup "
-"class=\"proreq-id\">TC#1522</sup>](../../Qualitaetssicherung/Testfaelle/Monatsauswertung_mit_Namen_nur_fuer_die_Fuhrparkleitung_1522.md)"
+"class=\"proreq-id\">TC#1522</sup>](../../../../../Qualitaetssicherung/Testfaelle/Monatsauswertung_mit_Namen_nur_fuer_die_Fuhrparkleitung_1522.md)"
 msgstr ""
 
 #: ../../source/elements/1463.md:50
@@ -118,6 +118,6 @@ msgstr ""
 #: ../../source/elements/1463.md:51
 msgid ""
 "[Auswertungsdienst<sup "
-"class=\"proreq-id\">ARC5#1654</sup>](../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
+"class=\"proreq-id\">ARC5#1654</sup>](../../../../../Architektur/Building_Blocks/Auswertungsdienst_1654.md)"
 msgstr ""
 

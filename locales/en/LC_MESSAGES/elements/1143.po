@@ -81,18 +81,18 @@ msgstr ""
 #: ../../source/elements/1143.md:35
 msgid ""
 "[Bußgeld einer Privatfahrt für die Lohnbuchhaltung<sup "
-"class=\"proreq-id\">RQ#1459</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Bussgeld_einer_Privatfahrt_fuer_die_Lohnbuchhaltung_1459.md)"
+"class=\"proreq-id\">RQ#1459</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Bussgeld_abrechnen/Bussgeld_einer_Privatfahrt_fuer_die_Lohnbuchhaltung_1459.md)"
 msgstr ""
 
 #: ../../source/elements/1143.md:36
 msgid ""
 "[Vor dem Fristende warnen<sup "
-"class=\"proreq-id\">RQ#1460</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Vor_dem_Fristende_warnen_1460.md)"
+"class=\"proreq-id\">RQ#1460</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_benennen_und_Frist/Vor_dem_Fristende_warnen_1460.md)"
 msgstr ""
 
 #: ../../source/elements/1143.md:37
 msgid ""
 "[Tempoverstöße eines Monats auswerten<sup "
-"class=\"proreq-id\">RQ#1462</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Tempoverstoesse_eines_Monats_auswerten_1462.md)"
+"class=\"proreq-id\">RQ#1462</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Monatsauswertung/Tempoverstoesse_eines_Monats_auswerten_1462.md)"
 msgstr ""
 

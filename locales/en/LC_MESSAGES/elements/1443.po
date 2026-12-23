@@ -62,12 +62,12 @@ msgstr ""
 #: ../../source/elements/1443.md:24
 msgid ""
 "[CS#1142 Will keinen Ärger mit der "
-"Bußgeldstelle](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
+"Bußgeldstelle](../../../../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
 "Ein Verwarnungsgeld vom Scheibenwischer erreicht Petra am selben Tag statt "
 "beim nächsten Putzen."
 msgstr ""
 "[CS#1142 Wants no trouble with the fine "
-"office](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
+"office](../../../../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md): "
 "A warning fine from the windscreen wiper reaches Petra on the same day "
 "instead of at the next car wash."
 
@@ -86,7 +86,7 @@ msgstr ""
 #: ../../source/elements/1443.md:43
 msgid ""
 "[Will keinen Ärger mit der Bußgeldstelle<sup "
-"class=\"proreq-id\">CS#1142</sup>](../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md)"
+"class=\"proreq-id\">CS#1142</sup>](../../../../../Kommunikationsstrategie/Motive/Will_keinen_Aerger_mit_der_Bussgeldstelle_1142.md)"
 msgstr ""
 
 #: ../../source/elements/1443.md:44
@@ -96,7 +96,7 @@ msgstr ""
 #: ../../source/elements/1443.md:45
 msgid ""
 "[Strafzettel von der Fahrerin<sup "
-"class=\"proreq-id\">TC#1515</sup>](../../Qualitaetssicherung/Testfaelle/Strafzettel_von_der_Fahrerin_1515.md)"
+"class=\"proreq-id\">TC#1515</sup>](../../../../../Qualitaetssicherung/Testfaelle/Strafzettel_von_der_Fahrerin_1515.md)"
 msgstr ""
 
 #: ../../source/elements/1443.md:46
@@ -106,8 +106,8 @@ msgstr ""
 #: ../../source/elements/1443.md:47
 msgid ""
 "[Fuhrpark-App (mobil)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+"class=\"proreq-id\">ARC5#1650</sup>](../../../../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 msgstr ""
 "[Fleet App (mobile)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+"class=\"proreq-id\">ARC5#1650</sup>](../../../../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 

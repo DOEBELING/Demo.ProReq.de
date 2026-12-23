@@ -80,7 +80,7 @@ msgstr ""
 #: ../../source/elements/1404.md:46
 msgid ""
 "[Freies Fahrzeug sofort buchen<sup "
-"class=\"proreq-id\">TC#1500</sup>](../../Qualitaetssicherung/Testfaelle/Freies_Fahrzeug_sofort_buchen_1500.md)"
+"class=\"proreq-id\">TC#1500</sup>](../../../../../Qualitaetssicherung/Testfaelle/Freies_Fahrzeug_sofort_buchen_1500.md)"
 msgstr ""
 
 #: ../../source/elements/1404.md:47
@@ -90,6 +90,6 @@ msgstr ""
 #: ../../source/elements/1404.md:48
 msgid ""
 "[Buchungsdienst<sup "
-"class=\"proreq-id\">ARC5#1652</sup>](../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
+"class=\"proreq-id\">ARC5#1652</sup>](../../../../../Architektur/Building_Blocks/Buchungsdienst_1652.md)"
 msgstr ""
 

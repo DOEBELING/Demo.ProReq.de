@@ -38,17 +38,17 @@ msgstr ""
 
 #: ../../source/elements/2070.md:18
 msgid ""
-"[CS#2036 Will eine Abholung zusagen, ohne zu telefonieren](2036.md): "
+"[CS#2036 Will eine Abholung zusagen, ohne zu telefonieren](../../2036.md): "
 "Aylin kennt den Preis sofort und muss dafür niemanden anrufen."
 msgstr ""
-"[CS#2036 Wants to promise a pickup without a phone call](2036.md): Aylin "
-"knows the price at once and does not have to call anybody for it."
+"[CS#2036 Wants to promise a pickup without a phone call](../../2036.md): "
+"Aylin knows the price at once and does not have to call anybody for it."
 
 #: ../../source/elements/2070.md:19
 msgid ""
-"[CS#2037 Will dem Kunden mehr bieten als einen Rabatt](2037.md): Ines "
+"[CS#2037 Will dem Kunden mehr bieten als einen Rabatt](../../2037.md): Ines "
 "zeigt im Gespräch einen festen Preis statt eines Rabatts."
 msgstr ""
-"[CS#2037 Wants to offer the customer more than a discount](2037.md): In a"
-" conversation, Ines shows a fixed price instead of a discount."
+"[CS#2037 Wants to offer the customer more than a discount](../../2037.md): "
+"In a conversation, Ines shows a fixed price instead of a discount."
 

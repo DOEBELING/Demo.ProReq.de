@@ -38,9 +38,9 @@ msgstr ""
 
 #: ../../source/elements/2071.md:18
 msgid ""
-"[CS#2036 Will eine Abholung zusagen, ohne zu telefonieren](2036.md): "
+"[CS#2036 Will eine Abholung zusagen, ohne zu telefonieren](../../2036.md): "
 "Aylin sagt der Praxis die Abholung sofort zu."
 msgstr ""
-"[CS#2036 Wants to promise a pickup without a phone call](2036.md): Aylin "
-"promises the pickup to the practice at once."
+"[CS#2036 Wants to promise a pickup without a phone call](../../2036.md): "
+"Aylin promises the pickup to the practice at once."
 

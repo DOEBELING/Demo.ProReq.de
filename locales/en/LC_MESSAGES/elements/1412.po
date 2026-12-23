@@ -70,7 +70,7 @@ msgstr ""
 #: ../../source/elements/1412.md:41
 msgid ""
 "[Fehlenden Schlüssel melden<sup "
-"class=\"proreq-id\">TC#1504</sup>](../../Qualitaetssicherung/Testfaelle/Fehlenden_Schluessel_melden_1504.md)"
+"class=\"proreq-id\">TC#1504</sup>](../../../../../Qualitaetssicherung/Testfaelle/Fehlenden_Schluessel_melden_1504.md)"
 msgstr ""
 
 #: ../../source/elements/1412.md:42
@@ -80,8 +80,8 @@ msgstr ""
 #: ../../source/elements/1412.md:43
 msgid ""
 "[Fuhrpark-App (mobil)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+"class=\"proreq-id\">ARC5#1650</sup>](../../../../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 msgstr ""
 "[Fleet App (mobile)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+"class=\"proreq-id\">ARC5#1650</sup>](../../../../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 

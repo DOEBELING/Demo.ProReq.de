@@ -39,9 +39,9 @@ msgstr ""
 
 #: ../../source/elements/2119.md:18
 msgid ""
-"[CS#1145 Will Belege vollständig haben](1145.md): Sandra bucht die "
+"[CS#1145 Will Belege vollständig haben](../../../1145.md): Sandra bucht die "
 "Rechnungen, ohne sie abzutippen."
 msgstr ""
-"[CS#1145 Wants complete receipts](1145.md): Sandra posts the invoices "
-"without typing them in."
+"[CS#1145 Wants complete receipts](../../../1145.md): Sandra posts the "
+"invoices without typing them in."
 

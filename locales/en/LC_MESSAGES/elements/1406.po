@@ -84,8 +84,8 @@ msgstr ""
 #: ../../source/elements/1406.md:46
 msgid ""
 "[Fuhrpark-App (mobil)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+"class=\"proreq-id\">ARC5#1650</sup>](../../../../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 msgstr ""
 "[Fleet App (mobile)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+"class=\"proreq-id\">ARC5#1650</sup>](../../../../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 

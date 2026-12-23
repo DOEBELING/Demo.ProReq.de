@@ -70,7 +70,7 @@ msgstr ""
 #: ../../source/elements/1430.md:41
 msgid ""
 "[Schaden mit Fotos melden<sup "
-"class=\"proreq-id\">TC#1510</sup>](../../Qualitaetssicherung/Testfaelle/Schaden_mit_Fotos_melden_1510.md)"
+"class=\"proreq-id\">TC#1510</sup>](../../../../../Qualitaetssicherung/Testfaelle/Schaden_mit_Fotos_melden_1510.md)"
 msgstr ""
 
 #: ../../source/elements/1430.md:42
@@ -80,8 +80,8 @@ msgstr ""
 #: ../../source/elements/1430.md:43
 msgid ""
 "[Fuhrpark-App (mobil)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+"class=\"proreq-id\">ARC5#1650</sup>](../../../../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 msgstr ""
 "[Fleet App (mobile)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+"class=\"proreq-id\">ARC5#1650</sup>](../../../../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
 

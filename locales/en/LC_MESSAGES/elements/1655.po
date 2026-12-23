@@ -63,13 +63,13 @@ msgstr ""
 #: ../../source/elements/1655.md:26
 msgid ""
 "[Rolle aus dem Firmenkonto übernehmen<sup "
-"class=\"proreq-id\">RQ#1476</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rolle_aus_dem_Firmenkonto_uebernehmen_1476.md)"
+"class=\"proreq-id\">RQ#1476</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Rolle_aus_dem_Firmenkonto_uebernehmen_1476.md)"
 msgstr ""
 
 #: ../../source/elements/1655.md:27
 msgid ""
 "[Gesperrtes Konto abweisen<sup "
-"class=\"proreq-id\">RQ#1478</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Gesperrtes_Konto_abweisen_1478.md)"
+"class=\"proreq-id\">RQ#1478</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Gesperrtes_Konto_abweisen_1478.md)"
 msgstr ""
 
 #: ../../source/elements/1655.md:28

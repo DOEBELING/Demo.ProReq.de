@@ -70,7 +70,7 @@ msgstr ""
 #: ../../source/elements/1437.md:41
 msgid ""
 "[Anhörungsbogen erfassen<sup "
-"class=\"proreq-id\">TC#1512</sup>](../../Qualitaetssicherung/Testfaelle/Anhoerungsbogen_erfassen_1512.md)"
+"class=\"proreq-id\">TC#1512</sup>](../../../../../Qualitaetssicherung/Testfaelle/Anhoerungsbogen_erfassen_1512.md)"
 msgstr ""
 
 #: ../../source/elements/1437.md:42
@@ -80,6 +80,6 @@ msgstr ""
 #: ../../source/elements/1437.md:43
 msgid ""
 "[Belegdienst<sup "
-"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
+"class=\"proreq-id\">ARC5#1653</sup>](../../../../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 

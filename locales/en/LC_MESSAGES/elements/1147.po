@@ -63,12 +63,12 @@ msgstr ""
 #: ../../source/elements/1147.md:32
 msgid ""
 "[Namen nur für Disposition und Fuhrparkleitung<sup "
-"class=\"proreq-id\">RQ#1422</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Namen_nur_fuer_Disposition_und_Fuhrparkleitung_1422.md)"
+"class=\"proreq-id\">RQ#1422</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Namen_nur_fuer_Disposition_und_Fuhrparkleitung_1422.md)"
 msgstr ""
 
 #: ../../source/elements/1147.md:33
 msgid ""
 "[Rangliste nur für die Fuhrparkleitung<sup "
-"class=\"proreq-id\">RQ#1463</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Rangliste_nur_fuer_die_Fuhrparkleitung_1463.md)"
+"class=\"proreq-id\">RQ#1463</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Monatsauswertung/Rangliste_nur_fuer_die_Fuhrparkleitung_1463.md)"
 msgstr ""
 

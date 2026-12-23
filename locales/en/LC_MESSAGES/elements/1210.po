@@ -97,7 +97,7 @@ msgstr ""
 #: ../../source/elements/1210.md:41
 msgid ""
 "[Vor dem Fristende warnen<sup "
-"class=\"proreq-id\">RQ#1460</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Vor_dem_Fristende_warnen_1460.md)"
+"class=\"proreq-id\">RQ#1460</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_benennen_und_Frist/Vor_dem_Fristende_warnen_1460.md)"
 msgstr ""
 
 #: ../../source/elements/1210.md

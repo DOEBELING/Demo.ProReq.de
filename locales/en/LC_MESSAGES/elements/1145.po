@@ -63,18 +63,18 @@ msgstr ""
 #: ../../source/elements/1145.md:32
 msgid ""
 "[Foto als Beleg speichern<sup "
-"class=\"proreq-id\">RQ#1439</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Foto_als_Beleg_speichern_1439.md)"
+"class=\"proreq-id\">RQ#1439</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Foto_als_Beleg_speichern_1439.md)"
 msgstr ""
 
 #: ../../source/elements/1145.md:33
 msgid ""
 "[Folgebrief dem Fall zuordnen<sup "
-"class=\"proreq-id\">RQ#1442</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Folgebrief_dem_Fall_zuordnen_1442.md)"
+"class=\"proreq-id\">RQ#1442</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Folgebrief_dem_Fall_zuordnen_1442.md)"
 msgstr ""
 
 #: ../../source/elements/1145.md:34
 msgid ""
 "[Fall an die Buchhaltung geben<sup "
-"class=\"proreq-id\">RQ#1457</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fall_an_die_Buchhaltung_geben_1457.md)"
+"class=\"proreq-id\">RQ#1457</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Bussgeld_abrechnen/Fall_an_die_Buchhaltung_geben_1457.md)"
 msgstr ""
 

@@ -68,7 +68,7 @@ msgstr ""
 #: ../../source/elements/1450.md:41
 msgid ""
 "[Keine Buchung zur Tatzeit<sup "
-"class=\"proreq-id\">TC#1517</sup>](../../Qualitaetssicherung/Testfaelle/Keine_Buchung_zur_Tatzeit_1517.md)"
+"class=\"proreq-id\">TC#1517</sup>](../../../../../Qualitaetssicherung/Testfaelle/Keine_Buchung_zur_Tatzeit_1517.md)"
 msgstr ""
 
 #: ../../source/elements/1450.md:42
@@ -78,6 +78,6 @@ msgstr ""
 #: ../../source/elements/1450.md:43
 msgid ""
 "[Belegdienst<sup "
-"class=\"proreq-id\">ARC5#1653</sup>](../../Architektur/Building_Blocks/Belegdienst_1653.md)"
+"class=\"proreq-id\">ARC5#1653</sup>](../../../../../Architektur/Building_Blocks/Belegdienst_1653.md)"
 msgstr ""
 

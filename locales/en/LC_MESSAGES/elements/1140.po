@@ -79,42 +79,42 @@ msgstr ""
 #: ../../source/elements/1140.md:35
 msgid ""
 "[Freie Fahrzeuge sofort sehen<sup "
-"class=\"proreq-id\">RQ#1400</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Freie_Fahrzeuge_sofort_sehen_1400.md)"
+"class=\"proreq-id\">RQ#1400</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Freie_Fahrzeuge_sofort_sehen_1400.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:36
 msgid ""
 "[Freies Fahrzeug für einen Zeitraum buchen<sup "
-"class=\"proreq-id\">RQ#1402</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Freies_Fahrzeug_fuer_einen_Zeitraum_buchen_1402.md)"
+"class=\"proreq-id\">RQ#1402</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Freies_Fahrzeug_fuer_einen_Zeitraum_buchen_1402.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:37
 msgid ""
 "[Haken des Schlüssels zeigen<sup "
-"class=\"proreq-id\">RQ#1403</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Haken_des_Schluessels_zeigen_1403.md)"
+"class=\"proreq-id\">RQ#1403</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Haken_des_Schluessels_zeigen_1403.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:38
 msgid ""
 "[Reservierung übernehmen<sup "
-"class=\"proreq-id\">RQ#1409</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Reservierung_uebernehmen_1409.md)"
+"class=\"proreq-id\">RQ#1409</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Reservierung_uebernehmen_1409.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:39
 msgid ""
 "[Nächstes freies Fahrzeug nennen<sup "
-"class=\"proreq-id\">RQ#1410</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Naechstes_freies_Fahrzeug_nennen_1410.md)"
+"class=\"proreq-id\">RQ#1410</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Naechstes_freies_Fahrzeug_nennen_1410.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:40
 msgid ""
 "[Reservierung melden<sup "
-"class=\"proreq-id\">RQ#1418</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Reservierung_melden_1418.md)"
+"class=\"proreq-id\">RQ#1418</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Reservieren/Reservierung_melden_1418.md)"
 msgstr ""
 
 #: ../../source/elements/1140.md:41
 msgid ""
 "[Fahrzeug nach der Rückgabe freigeben<sup "
-"class=\"proreq-id\">RQ#1429</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fahrzeug_nach_der_Rueckgabe_freigeben_1429.md)"
+"class=\"proreq-id\">RQ#1429</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Rueckgabe_und_Schaden/Fahrzeug_nach_der_Rueckgabe_freigeben_1429.md)"
 msgstr ""
 
