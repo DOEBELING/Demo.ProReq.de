@@ -295,3 +295,5 @@ msgstr ""
 #~ "implemented</span></span>"
 #~ msgstr ""
 
+msgid "Übergreifende Anforderungen: RQ#1612."
+msgstr "Overarching requirements: RQ#1612."

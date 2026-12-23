@@ -38,12 +38,12 @@ msgstr "**Choose the month.** Sandra chooses May 2027."
 
 #: ../../../../../de/User_Journeys/Use_Cases/Die_Sammelrechnungen_eines_Monats_verschicken_2110.md:17
 msgid ""
-"**Rechnungen erstellen.** Das Kundenportal erstellt je Geschäftskunde "
-"eine Sammelrechnung aus den zugestellten Kurieraufträgen (RQ#2115, "
+"**Rechnungen erstellen.** Das Kundenportal erstellt je Geschäftskunde eine "
+"Sammelrechnung aus den zugestellten Kurieraufträgen (RQ#2115, RQ#2129, "
 "RQ#2130)."
 msgstr ""
-"**Create the invoices.** The customer portal creates one collective "
-"invoice per business customer from the delivered courier orders (RQ#2115,"
+"**Create the invoices.** The customer portal creates one collective invoice"
+" per business customer from the delivered courier orders (RQ#2115, RQ#2129,"
 " RQ#2130)."
 
 #: ../../../../../de/User_Journeys/Use_Cases/Die_Sammelrechnungen_eines_Monats_verschicken_2110.md:18
@@ -65,10 +65,10 @@ msgstr ""
 #: ../../../../../de/User_Journeys/Use_Cases/Die_Sammelrechnungen_eines_Monats_verschicken_2110.md:20
 msgid ""
 "**Kunden benachrichtigen.** Das Kundenportal benachrichtigt jeden "
-"Geschäftskunden per E-Mail über seine Sammelrechnung (RQ#2118, RQ#2129)."
+"Geschäftskunden per E-Mail über seine Sammelrechnung (RQ#2118)."
 msgstr ""
 "**Inform the customers.** The customer portal informs every business "
-"customer about their collective invoice by email (RQ#2118, RQ#2129)."
+"customer about their collective invoice by email (RQ#2118)."
 
 #: ../../../../../de/User_Journeys/Use_Cases/Die_Sammelrechnungen_eines_Monats_verschicken_2110.md:21
 msgid ""

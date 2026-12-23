@@ -55,10 +55,11 @@ msgstr ""
 "question."
 
 msgid ""
-"**Rechnungen erstellen.** Sandra erstellt die Sammelrechnungen des Monats."
+"**Rechnungen erstellen.** Sandra erstellt die Sammelrechnungen des Monats "
+"(RQ#2129)."
 msgstr ""
 "**Create the invoices.** Sandra creates the collective invoices of the "
-"month."
+"month (RQ#2129)."
 
 msgid "**Auffälligkeiten prüfen.** Sandra prüft die Auffälligkeiten."
 msgstr "**Check what stands out.** Sandra checks what stands out."
