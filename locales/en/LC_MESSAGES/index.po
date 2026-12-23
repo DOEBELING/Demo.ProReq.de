@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 11:07+0000\n"
+"POT-Creation-Date: 2026-12-23 02:57+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -23,4 +23,14 @@ msgstr ""
 #: ../../source/index.md:3
 msgid "Demo: Fuhrpark-App für den Kurierdienst Bleifuß"
 msgstr "Demo: Fleet App for Kurierdienst Bleifuß"
+
+#: ../../source/index.md:5
+msgid ""
+"**Dies ist die Demo von ProReq:** das vollständige Buch eines erfundenen "
+"Projekts. Neu hier? Die [Rundgänge](context/in-brief.md) führen Dich in "
+"wenigen Minuten durch eine Geschichte aus dem Projekt."
+msgstr ""
+"**This is the demo of ProReq:** the complete book of an invented project."
+" New here? The [tours](context/in-brief.md) take you through a story from"
+" the project in a few minutes."
 
