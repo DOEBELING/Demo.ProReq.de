@@ -56,30 +56,6 @@ msgstr "Test accounts \"kunde-01\" and \"kunde-03\"."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2173.md:26
-msgid ""
-"Erwartet: Spätestens eine Minute nach Schritt 1 ist die Sitzung von "
-"„kunde-03“ beendet. In Schritt 2 lehnt das Kundenportal die Anmeldung ab."
-" In Schritt 3 lehnt es das Sperren ab und nennt den Grund (RQ#2166, "
-"RQ#2167)."
-msgstr ""
-"Expected: At the latest one minute after step 1, the session of "
-"\"kunde-03\" is ended. In step 2, the customer portal refuses the sign-"
-"in. In step 3, it refuses the blocking and names the reason (RQ#2166, "
-"RQ#2167)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zugang_sperren_und_Verwaltung_behalten_2173.md:16
-msgid "„kunde-01“ sperrt den Zugang „kunde-03“."
-msgstr "\"kunde-01\" blocks the account \"kunde-03\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zugang_sperren_und_Verwaltung_behalten_2173.md:17
-msgid "„kunde-03“ versucht, sich neu anzumelden."
-msgstr "\"kunde-03\" tries to sign in again."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zugang_sperren_und_Verwaltung_behalten_2173.md:18
-msgid "„kunde-01“ versucht, den eigenen Zugang zu sperren."
-msgstr "\"kunde-01\" tries to block their own account."
-
 #: ../../source/elements/2173.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -167,3 +143,28 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid "Erwartet: Das Kundenportal lehnt die Anmeldung ab."
+msgstr "Expected: The customer portal refuses the sign-in."
+
+msgid "**Zugang sperren.** „kunde-01“ sperrt den Zugang „kunde-03“ (RQ#2166)."
+msgstr "**Block an account.** “kunde-01” blocks the account “kunde-03” (RQ#2166)."
+
+msgid ""
+"Erwartet: Spätestens nach einer Minute ist die Sitzung von „kunde-03“ "
+"beendet."
+msgstr ""
+"Expected: After one minute at the latest, the session of “kunde-03” is "
+"ended."
+
+msgid "**Gesperrt anmelden.** „kunde-03“ versucht, sich neu anzumelden."
+msgstr "**Sign in while blocked.** “kunde-03” tries to sign in again."
+
+msgid ""
+"**Eigenen Zugang sperren.** „kunde-01“ versucht, den eigenen Zugang zu "
+"sperren (RQ#2167)."
+msgstr ""
+"**Block the own account.** “kunde-01” tries to block their own account "
+"(RQ#2167)."
+
+msgid "Erwartet: Das Kundenportal lehnt das Sperren ab und nennt den Grund."
+msgstr "Expected: The customer portal refuses the blocking and names the reason."

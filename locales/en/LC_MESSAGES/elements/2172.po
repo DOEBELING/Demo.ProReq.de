@@ -60,46 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2172.md:26
-msgid ""
-"Erwartet: Nach Schritt 1 haben beide Adressen eine Einladung. In Schritt "
-"2 lehnt das Kundenportal das Passwort ab, weil es zu kurz ist. In Schritt"
-" 3 lehnt es das Passwort ab, weil es gestohlen ist. Nach Schritt 4 ist "
-"„neu-01@wackelzahn.example“ angemeldet und sieht „Bestellen“, aber nicht "
-"„Rechnungen freigeben“. In Schritt 5 lehnt das Kundenportal den Link ab "
-"(RQ#2161, RQ#2162, RQ#2163, RQ#2164, RQ#2165)."
-msgstr ""
-"Expected: After step 1, both addresses have an invitation. In step 2, the"
-" customer portal refuses the password because it is too short. In step 3,"
-" it refuses the password because it is stolen. After step 4, "
-"\"neu-01@wackelzahn.example\" is signed in and sees \"Order\", but not "
-"\"Approve invoices\". In step 5, the customer portal refuses the link "
-"(RQ#2161, RQ#2162, RQ#2163, RQ#2164, RQ#2165)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Einladung_mit_schwachem_Passwort_2172.md:16
-msgid "„kunde-01“ lädt beide Adressen nur mit dem Recht „Bestellen“ ein."
-msgstr "\"kunde-01\" invites both addresses with the permission \"Order\" only."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Einladung_mit_schwachem_Passwort_2172.md:17
-msgid "„neu-01“ öffnet den Link und wählt ein Passwort mit 11 Zeichen."
-msgstr "\"neu-01\" opens the link and chooses a password with 11 characters."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Einladung_mit_schwachem_Passwort_2172.md:18
-msgid "„neu-01“ wählt „Passwort1234“."
-msgstr "\"neu-01\" chooses \"Passwort1234\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Einladung_mit_schwachem_Passwort_2172.md:19
-msgid ""
-"„neu-01“ wählt ein Passwort mit 16 Zeichen und meldet sich als "
-"„NEU-01@wackelzahn.example“ an."
-msgstr ""
-"\"neu-01\" chooses a password with 16 characters and signs in as "
-"\"NEU-01@wackelzahn.example\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Einladung_mit_schwachem_Passwort_2172.md:20
-msgid "„neu-02“ öffnet den Link nach 72 Stunden und einer Minute."
-msgstr "\"neu-02\" opens the link after 72 hours and one minute."
-
 #: ../../source/elements/2172.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -268,3 +228,55 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Zwei Personen einladen.** „kunde-01“ lädt beide Adressen nur mit dem "
+"Recht „Bestellen“ ein."
+msgstr ""
+"**Invite two people.** “kunde-01” invites both addresses with the "
+"permission “Order” only."
+
+msgid "Erwartet: Beide Adressen haben eine Einladung."
+msgstr "Expected: Both addresses have an invitation."
+
+msgid ""
+"**Kurzes Passwort wählen.** „neu-01“ öffnet den Link und wählt ein "
+"Passwort mit 11 Zeichen (RQ#2164)."
+msgstr ""
+"**Choose a short password.** “neu-01” opens the link and chooses a "
+"password with 11 characters (RQ#2164)."
+
+msgid "Erwartet: Das Kundenportal lehnt das Passwort ab, weil es zu kurz ist."
+msgstr ""
+"Expected: The customer portal refuses the password because it is too "
+"short."
+
+msgid "**Gestohlenes Passwort wählen.** „neu-01“ wählt „Passwort1234“ (RQ#2165)."
+msgstr "**Choose a stolen password.** “neu-01” chooses “Passwort1234” (RQ#2165)."
+
+msgid "Erwartet: Das Kundenportal lehnt das Passwort ab, weil es gestohlen ist."
+msgstr "Expected: The customer portal refuses the password because it is stolen."
+
+msgid ""
+"**Sicheres Passwort wählen.** „neu-01“ wählt ein Passwort mit 16 Zeichen "
+"und meldet sich als „NEU-01@wackelzahn.example“ an (RQ#2161, RQ#2162)."
+msgstr ""
+"**Choose a safe password.** “neu-01” chooses a password with 16 "
+"characters and signs in as “NEU-01@wackelzahn.example” (RQ#2161, "
+"RQ#2162)."
+
+msgid ""
+"Erwartet: „neu-01@wackelzahn.example“ ist angemeldet und sieht "
+"„Bestellen“, aber nicht „Rechnungen freigeben“."
+msgstr ""
+"Expected: “neu-01@wackelzahn.example” is signed in and sees “Order”, but "
+"not “Approve invoices”."
+
+msgid ""
+"**Abgelaufenen Link öffnen.** „neu-02“ öffnet den Link nach 72 Stunden "
+"und einer Minute (RQ#2163)."
+msgstr ""
+"**Open an expired link.** “neu-02” opens the link after 72 hours and one "
+"minute (RQ#2163)."
+
+msgid "Erwartet: Das Kundenportal lehnt den Link ab."
+msgstr "Expected: The customer portal refuses the link."

@@ -57,26 +57,6 @@ msgstr "Test account \"joerg.mueller\"."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2171.md:26
-msgid ""
-"Erwartet: In Schritt 1 zeigt die App „Jörg Müller“, „joerg.mueller“, "
-"„Fahrer“ und die IT als Ansprechpartner. Nach Schritt 2 enthält der "
-"Speicher der App keine Buchung mehr (RQ#2156, RQ#2157, RQ#2158, RQ#2159, "
-"RQ#2160)."
-msgstr ""
-"Expected: In step 1, the app shows \"Jörg Müller\", \"joerg.mueller\", "
-"\"driver\" and the IT as the contact. After step 2, the storage of the "
-"app contains no booking any more (RQ#2156, RQ#2157, RQ#2158, RQ#2159, "
-"RQ#2160)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Eigenes_Konto_zeigen_und_abmelden_2171.md:16
-msgid "„joerg.mueller“ öffnet die Seite „Mein Konto“."
-msgstr "\"joerg.mueller\" opens the page \"My account\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Eigenes_Konto_zeigen_und_abmelden_2171.md:17
-msgid "„joerg.mueller“ meldet sich ab."
-msgstr "\"joerg.mueller\" signs out."
-
 #: ../../source/elements/2171.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -241,3 +221,22 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Eigenes Konto öffnen.** „joerg.mueller“ öffnet die Seite „Mein Konto“ "
+"(RQ#2156, RQ#2157, RQ#2158, RQ#2159)."
+msgstr ""
+"**Open the own account.** “joerg.mueller” opens the page “My account” "
+"(RQ#2156, RQ#2157, RQ#2158, RQ#2159)."
+
+msgid ""
+"Erwartet: Die App zeigt „Jörg Müller“, „joerg.mueller“, „Fahrer“ und die "
+"IT als Ansprechpartner."
+msgstr ""
+"Expected: The app shows “Jörg Müller”, “joerg.mueller”, “driver” and the "
+"IT as the contact."
+
+msgid "**Abmelden.** „joerg.mueller“ meldet sich ab (RQ#2160)."
+msgstr "**Sign out.** “joerg.mueller” signs out (RQ#2160)."
+
+msgid "Erwartet: Der Speicher der App enthält keine Buchung mehr."
+msgstr "Expected: The storage of the app contains no booking any more."

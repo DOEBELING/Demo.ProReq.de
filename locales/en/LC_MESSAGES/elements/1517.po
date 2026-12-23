@@ -64,24 +64,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1517.md:26
-msgid ""
-"Erwartet: Die App zeigt „keine Buchung zur Tatzeit“ und die Buchungen bis"
-" 6:00 Uhr und ab 9:30 Uhr. Die Rückfrage erscheint bei „dispo-01“ "
-"(RQ#1449, RQ#1450)."
-msgstr ""
-"Expected: The app shows “no booking at the time of the offence” and the "
-"bookings until 6:00 and from 9:30. The question appears for “dispo-01” "
-"(RQ#1449, RQ#1450)."
-
-#: ../../../../../elements/1000-1999/1517.md:16
-msgid "Die Fuhrparkleitung öffnet den Fall."
-msgstr "Fleet management opens the case."
-
-#: ../../../../../elements/1000-1999/1517.md:17
-msgid "Die Fuhrparkleitung schickt eine Rückfrage an die Disposition."
-msgstr "Fleet management sends a question to dispatch."
-
 #: ../../source/elements/1517.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -274,3 +256,20 @@ msgstr "Fleet management shall be able to send a question to dispatch from a cas
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid "**Fall öffnen.** fuhrpark-01 öffnet den Fall (RQ#1449)."
+msgstr "**Open the case.** fuhrpark-01 opens the case (RQ#1449)."
+
+msgid ""
+"Erwartet: Die App zeigt „keine Buchung zur Tatzeit“ und die Buchungen bis"
+" 6:00 Uhr und ab 9:30 Uhr."
+msgstr ""
+"Expected: The app shows “no booking at the time of the offence” and the "
+"bookings until 6:00 and from 9:30."
+
+msgid ""
+"**Rückfrage schicken.** fuhrpark-01 schickt eine Rückfrage an die "
+"Disposition (RQ#1450)."
+msgstr "**Send a question.** fuhrpark-01 sends a question to dispatch (RQ#1450)."
+
+msgid "Erwartet: Die Rückfrage erscheint bei „dispo-01“."
+msgstr "Expected: The question appears for “dispo-01”."

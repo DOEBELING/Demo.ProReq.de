@@ -6,12 +6,12 @@ preconditions: Es gibt einen Fall mit dem Aktenzeichen „TEST-2026-0412“ und 
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „fuhrpark-01“ mit der Rolle Fuhrparkleitung; Testfoto „bescheid-01.jpg“ mit dem Aktenzeichen „TEST-2026-0412“.
 effectivity: "<=v1"
-status: approved
+status: specified
 links:
   belongs_to: [1352]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/76
 ---
-1. Die Fuhrparkleitung lädt „bescheid-01.jpg“ hoch.
-2. Die Fuhrparkleitung bestätigt die Zuordnung.
-
-- Erwartet: Die App legt keinen neuen Fall an. Der bestehende Fall hat zwei Belege (RQ#1442).
+1. **Folgebrief hochladen.** fuhrpark-01 lädt „bescheid-01.jpg“ hoch (RQ#1442).
+   - Erwartet: Die App legt keinen neuen Fall an.
+2. **Zuordnung bestätigen.** fuhrpark-01 bestätigt die Zuordnung.
+   - Erwartet: Der bestehende Fall hat zwei Belege.

@@ -60,28 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2175.md:26
-msgid ""
-"Erwartet: In Schritt 1 zeigt das Kundenportal „R-503“ mit dem Grund "
-"„Kundennummer fehlt“. Nach Schritt 3 hat der Mock jede der drei "
-"Rechnungen genau einmal (RQ#2169, RQ#2170)."
-msgstr ""
-"Expected: In step 1, the customer portal shows \"R-503\" with the reason "
-"\"customer number missing\". After step 3, the mock has each of the three"
-" invoices exactly once (RQ#2169, RQ#2170)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Uebergabe_an_die_Finanzbuchhaltung_bricht_ab_2175.md:16
-msgid "„buchhaltung-01“ verschickt alle drei Sammelrechnungen."
-msgstr "\"buchhaltung-01\" sends all three collective invoices."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Uebergabe_an_die_Finanzbuchhaltung_bricht_ab_2175.md:17
-msgid "„buchhaltung-01“ ergänzt die Kundennummer."
-msgstr "\"buchhaltung-01\" adds the customer number."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Uebergabe_an_die_Finanzbuchhaltung_bricht_ab_2175.md:18
-msgid "„buchhaltung-01“ wiederholt die Übergabe."
-msgstr "\"buchhaltung-01\" repeats the transfer."
-
 #: ../../source/elements/2175.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -172,3 +150,27 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Sammelrechnungen verschicken.** „buchhaltung-01“ verschickt alle drei "
+"Sammelrechnungen (RQ#2170)."
+msgstr ""
+"**Send the collective invoices.** “buchhaltung-01” sends all three "
+"collective invoices (RQ#2170)."
+
+msgid ""
+"Erwartet: Das Kundenportal zeigt „R-503“ mit dem Grund „Kundennummer "
+"fehlt“."
+msgstr ""
+"Expected: The customer portal shows “R-503” with the reason “customer "
+"number missing”."
+
+msgid "**Kundennummer ergänzen.** „buchhaltung-01“ ergänzt die Kundennummer."
+msgstr "**Add the customer number.** “buchhaltung-01” adds the customer number."
+
+msgid ""
+"**Übergabe wiederholen.** „buchhaltung-01“ wiederholt die Übergabe "
+"(RQ#2169)."
+msgstr "**Repeat the transfer.** “buchhaltung-01” repeats the transfer (RQ#2169)."
+
+msgid "Erwartet: Der Mock hat jede der drei Rechnungen genau einmal."
+msgstr "Expected: The mock has each of the three invoices exactly once."

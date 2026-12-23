@@ -60,26 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1518.md:26
-msgid ""
-"Erwartet: Die App lehnt „nein“ ab und nimmt „Übergabe 14 Uhr“ an. Die "
-"Fuhrparkleitung sieht die Begründung neben der Buchung (RQ#1451)."
-msgstr ""
-"Expected: The app rejects “no” and accepts “handover at 2 pm”. Fleet "
-"management sees the reason next to the booking (RQ#1451)."
-
-#: ../../../../../elements/1000-1999/1518.md:16
-msgid "Der Fahrer wählt „Ich bin nicht gefahren“ und gibt „nein“ ein."
-msgstr "The driver chooses “I did not drive” and enters “no”."
-
-#: ../../../../../elements/1000-1999/1518.md:17
-msgid "Der Fahrer gibt „Übergabe 14 Uhr“ ein."
-msgstr "The driver enters “Handover 2 pm”."
-
-#: ../../../../../elements/1000-1999/1518.md:18
-msgid "Die Fuhrparkleitung öffnet den Fall."
-msgstr "Fleet management opens the case."
-
 #: ../../source/elements/1518.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -259,3 +239,24 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Zu kurz begründen.** fahrer-02 wählt „Ich bin nicht gefahren“ und gibt "
+"„nein“ ein (RQ#1451)."
+msgstr ""
+"**Give too short a reason.** fahrer-02 chooses “I did not drive” and "
+"enters “no” (RQ#1451)."
+
+msgid "Erwartet: Die App lehnt „nein“ ab."
+msgstr "Expected: The app rejects “no”."
+
+msgid "**Ausreichend begründen.** fahrer-02 gibt „Übergabe 14 Uhr“ ein."
+msgstr "**Give a sufficient reason.** fahrer-02 enters “Handover 2 pm”."
+
+msgid "Erwartet: Die App nimmt „Übergabe 14 Uhr“ an."
+msgstr "Expected: The app accepts “Handover 2 pm”."
+
+msgid "**Fall öffnen.** Die Fuhrparkleitung öffnet den Fall."
+msgstr "**Open the case.** Fleet management opens the case."
+
+msgid "Erwartet: Die Fuhrparkleitung sieht die Begründung neben der Buchung."
+msgstr "Expected: Fleet management sees the reason next to the booking."

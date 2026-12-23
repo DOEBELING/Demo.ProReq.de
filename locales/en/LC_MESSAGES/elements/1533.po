@@ -52,24 +52,6 @@ msgstr "Test account “fahrerin-05”, free vehicle “N-TE 112”."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1533.md:26
-msgid ""
-"Erwartet: Der Bildschirmleser liest Kennzeichen, Haken und Ende der Fahrt"
-" vor. Jede Schaltfläche hat einen Namen. Die Buchung gelingt ohne Blick "
-"auf den Bildschirm (RQ#1635)."
-msgstr ""
-"Expected: The screen reader reads out the licence plate, hook and end of "
-"the trip. Every button has a name. Booking works without looking at the "
-"screen (RQ#1635)."
-
-#: ../../../../../elements/1000-1999/1533.md:16
-msgid "Die Testperson öffnet die Liste der freien Fahrzeuge mit Bildschirmleser."
-msgstr "The test person opens the list of free vehicles with a screen reader."
-
-#: ../../../../../elements/1000-1999/1533.md:17
-msgid "Die Testperson bucht „N-TE 112“ nur mit Gesten des Bildschirmlesers."
-msgstr "The test person books \"N-TE 112\" using only screen reader gestures."
-
 #: ../../source/elements/1533.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -274,3 +256,26 @@ msgstr ""
 #~ "implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Liste vorlesen lassen.** fahrerin-05 öffnet die Liste der freien "
+"Fahrzeuge mit Bildschirmleser (RQ#1635)."
+msgstr ""
+"**Have the list read out.** fahrerin-05 opens the list of free vehicles "
+"with a screen reader (RQ#1635)."
+
+msgid ""
+"Erwartet: Der Bildschirmleser liest Kennzeichen, Haken und Ende der Fahrt"
+" vor. Jede Schaltfläche hat einen Namen."
+msgstr ""
+"Expected: The screen reader reads out the licence plate, hook and end of "
+"the trip. Every button has a name."
+
+msgid ""
+"**Mit Gesten buchen.** fahrerin-05 bucht „N-TE 112“ nur mit Gesten des "
+"Bildschirmlesers (RQ#1635)."
+msgstr ""
+"**Book with gestures.** fahrerin-05 books “N-TE 112” using only screen "
+"reader gestures (RQ#1635)."
+
+msgid "Erwartet: Die Buchung gelingt ohne Blick auf den Bildschirm."
+msgstr "Expected: Booking works without looking at the screen."

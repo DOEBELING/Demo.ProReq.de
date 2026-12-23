@@ -56,28 +56,6 @@ msgstr "Test accounts “fahrerin-03” and “fahrer-04”."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1532.md:26
-msgid ""
-"Erwartet: „fahrerin-03“ sieht nur die eigenen zwei Verstöße und den "
-"Teamwert. Ein Aufruf der Verstöße von „fahrer-04“ über die Schnittstelle "
-"gibt „keine Berechtigung“ zurück (RQ#1644)."
-msgstr ""
-"Expected: “fahrerin-03” only sees her own two violations and the team "
-"value. A call through the interface for the violations of “fahrer-04” "
-"returns “no permission” (RQ#1644)."
-
-#: ../../../../../elements/1000-1999/1532.md:16
-msgid "„fahrerin-03“ öffnet die eigenen Verstöße."
-msgstr "\"fahrerin-03\" opens her own violations."
-
-#: ../../../../../elements/1000-1999/1532.md:17
-msgid ""
-"Das Testwerkzeug ruft mit dem Token von „fahrerin-03“ die Verstöße von "
-"„fahrer-04“ ab."
-msgstr ""
-"The test tool uses the token of \"fahrerin-03\" to fetch the violations "
-"of \"fahrer-04\"."
-
 #: ../../source/elements/1532.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -273,3 +251,22 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid "**Eigene Verstöße öffnen.** fahrerin-03 öffnet die eigenen Verstöße."
+msgstr "**Open own violations.** fahrerin-03 opens her own violations."
+
+msgid ""
+"Erwartet: fahrerin-03 sieht nur die eigenen zwei Verstöße und den "
+"Teamwert."
+msgstr "Expected: fahrerin-03 only sees her own two violations and the team value."
+
+msgid ""
+"**Fremde Verstöße abrufen.** Das Testwerkzeug ruft mit dem Token von "
+"„fahrerin-03“ die Verstöße von „fahrer-04“ über die Schnittstelle ab "
+"(RQ#1644)."
+msgstr ""
+"**Fetch violations of others.** The test tool uses the token of "
+"“fahrerin-03” to fetch the violations of “fahrer-04” through the "
+"interface (RQ#1644)."
+
+msgid "Erwartet: Die Schnittstelle gibt „keine Berechtigung“ zurück."
+msgstr "Expected: The interface returns “no permission”."

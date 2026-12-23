@@ -64,22 +64,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1526.md:26
-msgid ""
-"Erwartet: Die Fahrerin sieht die Buchung, aber keine Übersicht mit Namen."
-" Die Disponentin sieht die Übersicht mit Namen (RQ#1476)."
-msgstr ""
-"Expected: The driver sees the booking, but no overview with names. The "
-"dispatcher sees the overview with names (RQ#1476)."
-
-#: ../../../../../elements/1000-1999/1526.md:16
-msgid "Die Fahrerin meldet sich an."
-msgstr "The driver signs in."
-
-#: ../../../../../elements/1000-1999/1526.md:17
-msgid "Die Disponentin meldet sich an."
-msgstr "The dispatcher signs in."
-
 #: ../../source/elements/1526.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -264,3 +248,14 @@ msgstr ""
 #~ "visually-hidden\">verified</span></span>"
 #~ msgstr ""
 
+msgid "**Als Fahrerin anmelden.** fahrerin-01 meldet sich an (RQ#1476)."
+msgstr "**Sign in as a driver.** fahrerin-01 signs in (RQ#1476)."
+
+msgid "Erwartet: fahrerin-01 sieht die Buchung, aber keine Übersicht mit Namen."
+msgstr "Expected: fahrerin-01 sees the booking, but no overview with names."
+
+msgid "**Als Disponentin anmelden.** dispo-01 meldet sich an (RQ#1476)."
+msgstr "**Sign in as a dispatcher.** dispo-01 signs in (RQ#1476)."
+
+msgid "Erwartet: dispo-01 sieht die Übersicht mit Namen."
+msgstr "Expected: dispo-01 sees the overview with names."

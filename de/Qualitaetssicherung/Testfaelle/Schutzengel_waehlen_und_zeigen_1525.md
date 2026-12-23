@@ -11,8 +11,8 @@ links:
   belongs_to: [1375]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/80
 ---
-1. Die Fuhrparkleitung öffnet die Kandidaten.
-2. Die Fuhrparkleitung wählt „fahrerin-01“.
-3. Ein zweites Testkonto öffnet die App.
-
-- Erwartet: Die Kandidatenliste nennt nur „fahrerin-01“. Nach der Wahl sehen alle Testkonten sie als Schutzengel des Monats (RQ#1471, RQ#1472).
+1. **Kandidaten öffnen.** fuhrpark-01 öffnet die Kandidaten (RQ#1471).
+   - Erwartet: Die Kandidatenliste nennt nur „fahrerin-01“.
+2. **Schutzengel wählen.** fuhrpark-01 wählt „fahrerin-01“.
+3. **App öffnen.** Ein zweites Testkonto öffnet die App (RQ#1472).
+   - Erwartet: Alle Testkonten sehen „fahrerin-01“ als Schutzengel des Monats.

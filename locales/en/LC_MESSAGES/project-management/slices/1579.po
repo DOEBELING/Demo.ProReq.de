@@ -459,17 +459,6 @@ msgstr ""
 "trip”. The mock of payroll accounting receives exactly one deduction of "
 "€70 for “fahrer-02”."
 
-#: ../../source/project-management/slices/1579.md:130
-#, python-brace-format
-msgid ""
-"{need}`TC#1521 [[title]] <1521>`. Erwartet: Am 18.03. kommt keine "
-"Warnung. Am 19.03. kommt genau eine Nachricht für „fuhrpark-01“ beim Mock"
-" des Push-Dienstes an."
-msgstr ""
-"{need}`TC#1521 [[title]] <1521>`. Expected: on 18.03. no warning arrives."
-" On 19.03. exactly one message for “fuhrpark-01” arrives at the mock of "
-"the push service."
-
 #: ../../source/project-management/slices/1579.md:132
 msgid ""
 "Zum Teilen, Zusammenlegen oder neu Schätzen dieses Slices den Auftrag in "
@@ -522,3 +511,10 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"{need}`TC#1521 [[title]] <1521>`. Erwartet: Es kommt keine Warnung an. "
+"Beim Mock des Push-Dienstes kommt genau eine Nachricht für „fuhrpark-01“ "
+"an."
+msgstr ""
+"{need}`TC#1521 [[title]] <1521>`. Expected: No warning arrives. Exactly "
+"one message for “fuhrpark-01” arrives at the mock of the push service."

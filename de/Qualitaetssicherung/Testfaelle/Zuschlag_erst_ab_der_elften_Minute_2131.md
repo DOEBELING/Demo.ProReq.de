@@ -11,7 +11,7 @@ links:
   belongs_to: [2109]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/164
 ---
-1. „fahrerin-01“ erfasst an „A-1006“ 9 Minuten Wartezeit.
-2. „fahrerin-01“ erfasst an „A-1007“ 14 Minuten Wartezeit.
-
-- Erwartet: Nach Schritt 1 steht an „A-1006“ eine Wartezeit von 9 Minuten ohne Zuschlag. Nach Schritt 2 stehen an „A-1007“ 14 Minuten und ein Zuschlag (RQ#2113, RQ#2114).
+1. **Kurze Wartezeit erfassen.** „fahrerin-01“ erfasst an „A-1006“ 9 Minuten Wartezeit (RQ#2113).
+   - Erwartet: An „A-1006“ steht eine Wartezeit von 9 Minuten ohne Zuschlag.
+2. **Lange Wartezeit erfassen.** „fahrerin-01“ erfasst an „A-1007“ 14 Minuten Wartezeit (RQ#2114).
+   - Erwartet: An „A-1007“ stehen 14 Minuten und ein Zuschlag.

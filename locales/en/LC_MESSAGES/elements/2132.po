@@ -58,28 +58,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2132.md:26
-msgid ""
-"Erwartet: Nach Schritt 1 hat die Rechnung von „kunde-01“ 3 Positionen. "
-"Die Rechnung von „kunde-02“ ist als auffällig markiert. Nach Schritt 2 "
-"haben beide Konten eine E-Mail, und die Finanzbuchhaltung hat zwei "
-"Rechnungen mit Kundennummer, Betrag und Fälligkeit (RQ#2115, RQ#2116, "
-"RQ#2117, RQ#2118, RQ#2119)."
-msgstr ""
-"Expected: After step 1, the invoice of \"kunde-01\" has 3 items. The "
-"invoice of \"kunde-02\" is marked as standing out. After step 2, both "
-"accounts have an email, and Financial accounting has two invoices with "
-"the customer number, the amount and the due date (RQ#2115, RQ#2116, "
-"RQ#2117, RQ#2118, RQ#2119)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Sammelrechnungen_fuer_Mai_verschicken_2132.md:16
-msgid "„buchhaltung-01“ erstellt die Sammelrechnungen für Mai 2027."
-msgstr "\"buchhaltung-01\" creates the collective invoices for May 2027."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Sammelrechnungen_fuer_Mai_verschicken_2132.md:17
-msgid "„buchhaltung-01“ verschickt alle Sammelrechnungen."
-msgstr "\"buchhaltung-01\" sends all collective invoices."
-
 #: ../../source/elements/2132.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -247,3 +225,30 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Sammelrechnungen erstellen.** „buchhaltung-01“ erstellt die "
+"Sammelrechnungen für Mai 2027 (RQ#2115, RQ#2116)."
+msgstr ""
+"**Create the collective invoices.** “buchhaltung-01” creates the "
+"collective invoices for May 2027 (RQ#2115, RQ#2116)."
+
+msgid ""
+"Erwartet: Die Rechnung von „kunde-01“ hat 3 Positionen. Die Rechnung von "
+"„kunde-02“ ist als auffällig markiert."
+msgstr ""
+"Expected: The invoice of “kunde-01” has 3 items. The invoice of "
+"“kunde-02” is marked as standing out."
+
+msgid ""
+"**Sammelrechnungen verschicken.** „buchhaltung-01“ verschickt alle "
+"Sammelrechnungen (RQ#2117, RQ#2118, RQ#2119)."
+msgstr ""
+"**Send the collective invoices.** “buchhaltung-01” sends all collective "
+"invoices (RQ#2117, RQ#2118, RQ#2119)."
+
+msgid ""
+"Erwartet: Beide Konten haben eine E-Mail, und die Finanzbuchhaltung hat "
+"zwei Rechnungen mit Kundennummer, Betrag und Fälligkeit."
+msgstr ""
+"Expected: Both accounts have an email, and Financial accounting has two "
+"invoices with the customer number, the amount and the due date."

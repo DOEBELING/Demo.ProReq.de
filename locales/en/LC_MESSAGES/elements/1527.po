@@ -60,22 +60,6 @@ msgstr "Test account “aushilfe-01”."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1527.md:26
-msgid ""
-"Erwartet: Spätestens um 12:05 Uhr ist die Sitzung beendet, und eine neue "
-"Anmeldung wird mit Hinweis auf die Disposition abgelehnt (RQ#1478)."
-msgstr ""
-"Expected: By 12:05 at the latest the session has ended, and a new login "
-"is rejected with a note to contact dispatch (RQ#1478)."
-
-#: ../../../../../elements/1000-1999/1527.md:16
-msgid "Der Mock sperrt das Konto."
-msgstr "The mock blocks the account."
-
-#: ../../../../../elements/1000-1999/1527.md:17
-msgid "Die Aushilfe versucht um 12:05 Uhr, sich anzumelden."
-msgstr "The temporary worker tries to log in at 12:05."
-
 #: ../../source/elements/1527.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -267,3 +251,16 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid "**Konto sperren.** Der Mock sperrt das Konto um 12:00 Uhr."
+msgstr "**Block the account.** The mock blocks the account at 12:00."
+
+msgid "Erwartet: Spätestens um 12:05 Uhr ist die Sitzung beendet."
+msgstr "Expected: By 12:05 at the latest, the session has ended."
+
+msgid ""
+"**Neu anmelden.** aushilfe-01 versucht um 12:05 Uhr, sich anzumelden "
+"(RQ#1478)."
+msgstr "**Sign in again.** aushilfe-01 tries to sign in at 12:05 (RQ#1478)."
+
+msgid "Erwartet: Die App lehnt die Anmeldung mit Hinweis auf die Disposition ab."
+msgstr "Expected: The app rejects the sign-in with a note to contact dispatch."

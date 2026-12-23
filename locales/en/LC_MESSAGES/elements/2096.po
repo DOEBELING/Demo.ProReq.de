@@ -52,28 +52,6 @@ msgstr "Test account \"kunde-01\"."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2096.md:26
-msgid ""
-"Erwartet: Nach Schritt 1 ist „A-1001“ storniert, und das Kundenportal "
-"nennt 0 €. In Schritt 2 lässt sich „A-1002“ nicht stornieren. In Schritt "
-"3 steht „A-1001“ als entfallen in der Liste (RQ#2077, RQ#2078, RQ#2079)."
-msgstr ""
-"Expected: After step 1, \"A-1001\" is cancelled, and the customer portal "
-"names €0. In step 2, \"A-1002\" cannot be cancelled. In step 3, "
-"\"A-1001\" is marked as off in the list (RQ#2077, RQ#2078, RQ#2079)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stornierung_nur_bis_zur_Abholung_2096.md:16
-msgid "„kunde-01“ storniert „A-1001“."
-msgstr "\"kunde-01\" cancels \"A-1001\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stornierung_nur_bis_zur_Abholung_2096.md:17
-msgid "„kunde-01“ versucht, „A-1002“ zu stornieren."
-msgstr "\"kunde-01\" tries to cancel \"A-1002\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stornierung_nur_bis_zur_Abholung_2096.md:18
-msgid "„dispo-01“ öffnet die Liste der Kurieraufträge."
-msgstr "\"dispo-01\" opens the list of the courier orders."
-
 #: ../../source/elements/2096.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -189,3 +167,32 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Vor Abholung stornieren.** „kunde-01“ storniert „A-1001“ (RQ#2077, "
+"RQ#2078)."
+msgstr ""
+"**Cancel before the pickup.** “kunde-01” cancels “A-1001” (RQ#2077, "
+"RQ#2078)."
+
+msgid "Erwartet: „A-1001“ ist storniert, und das Kundenportal nennt 0 €."
+msgstr "Expected: “A-1001” is cancelled, and the customer portal names €0."
+
+msgid ""
+"**Nach Abholung stornieren.** „kunde-01“ versucht, „A-1002“ zu stornieren"
+" (RQ#2077)."
+msgstr ""
+"**Cancel after the pickup.** “kunde-01” tries to cancel “A-1002” "
+"(RQ#2077)."
+
+msgid "Erwartet: „A-1002“ lässt sich nicht stornieren."
+msgstr "Expected: “A-1002” cannot be cancelled."
+
+msgid ""
+"**Liste öffnen.** „dispo-01“ öffnet die Liste der Kurieraufträge "
+"(RQ#2079)."
+msgstr ""
+"**Open the list.** “dispo-01” opens the list of the courier orders "
+"(RQ#2079)."
+
+msgid "Erwartet: „A-1001“ steht als entfallen in der Liste."
+msgstr "Expected: “A-1001” is marked as off in the list."

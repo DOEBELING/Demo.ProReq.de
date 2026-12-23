@@ -11,10 +11,13 @@ links:
   belongs_to: [2153]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/167
 ---
-1. „kunde-01“ lädt beide Adressen nur mit dem Recht „Bestellen“ ein.
-2. „neu-01“ öffnet den Link und wählt ein Passwort mit 11 Zeichen.
-3. „neu-01“ wählt „Passwort1234“.
-4. „neu-01“ wählt ein Passwort mit 16 Zeichen und meldet sich als „NEU-01@wackelzahn.example“ an.
-5. „neu-02“ öffnet den Link nach 72 Stunden und einer Minute.
-
-- Erwartet: Nach Schritt 1 haben beide Adressen eine Einladung. In Schritt 2 lehnt das Kundenportal das Passwort ab, weil es zu kurz ist. In Schritt 3 lehnt es das Passwort ab, weil es gestohlen ist. Nach Schritt 4 ist „neu-01@wackelzahn.example“ angemeldet und sieht „Bestellen“, aber nicht „Rechnungen freigeben“. In Schritt 5 lehnt das Kundenportal den Link ab (RQ#2161, RQ#2162, RQ#2163, RQ#2164, RQ#2165).
+1. **Zwei Personen einladen.** „kunde-01“ lädt beide Adressen nur mit dem Recht „Bestellen“ ein.
+   - Erwartet: Beide Adressen haben eine Einladung.
+2. **Kurzes Passwort wählen.** „neu-01“ öffnet den Link und wählt ein Passwort mit 11 Zeichen (RQ#2164).
+   - Erwartet: Das Kundenportal lehnt das Passwort ab, weil es zu kurz ist.
+3. **Gestohlenes Passwort wählen.** „neu-01“ wählt „Passwort1234“ (RQ#2165).
+   - Erwartet: Das Kundenportal lehnt das Passwort ab, weil es gestohlen ist.
+4. **Sicheres Passwort wählen.** „neu-01“ wählt ein Passwort mit 16 Zeichen und meldet sich als „NEU-01@wackelzahn.example“ an (RQ#2161, RQ#2162).
+   - Erwartet: „neu-01@wackelzahn.example“ ist angemeldet und sieht „Bestellen“, aber nicht „Rechnungen freigeben“.
+5. **Abgelaufenen Link öffnen.** „neu-02“ öffnet den Link nach 72 Stunden und einer Minute (RQ#2163).
+   - Erwartet: Das Kundenportal lehnt den Link ab.

@@ -56,28 +56,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2099.md:26
-msgid ""
-"Erwartet: In Schritt 1 steht „abgeholt, 11:12 Uhr“ da. Nach Schritt 2 "
-"kommt eine E-Mail zur Zustellung an. In Schritt 3 stehen „Dr. Muster“ und"
-" die Uhrzeit der Zustellung da (RQ#2088, RQ#2089, RQ#2090)."
-msgstr ""
-"Expected: In step 1, \"picked up, 11:12\" is shown. After step 2, an "
-"email about the delivery arrives. In step 3, \"Dr. Muster\" and the time "
-"of the delivery are shown (RQ#2088, RQ#2089, RQ#2090)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stand_und_Empfaenger_einer_Sendung_sehen_2099.md:16
-msgid "„kunde-01“ öffnet „A-1005“."
-msgstr "\"kunde-01\" opens \"A-1005\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stand_und_Empfaenger_einer_Sendung_sehen_2099.md:17
-msgid "„fahrerin-01“ meldet die Zustellung mit der Unterschrift von „Dr. Muster“."
-msgstr "\"fahrerin-01\" reports the delivery with the signature of \"Dr. Muster\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Stand_und_Empfaenger_einer_Sendung_sehen_2099.md:18
-msgid "„kunde-01“ öffnet „A-1005“ noch einmal."
-msgstr "\"kunde-01\" opens \"A-1005\" again."
-
 #: ../../source/elements/2099.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -193,3 +171,26 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid "**Sendung öffnen.** „kunde-01“ öffnet „A-1005“ (RQ#2088)."
+msgstr "**Open the shipment.** “kunde-01” opens “A-1005” (RQ#2088)."
+
+msgid "Erwartet: „abgeholt, 11:12 Uhr“ steht da."
+msgstr "Expected: “picked up, 11:12” is shown."
+
+msgid ""
+"**Zustellung melden.** „fahrerin-01“ meldet die Zustellung mit der "
+"Unterschrift von „Dr. Muster“ (RQ#2089)."
+msgstr ""
+"**Report the delivery.** “fahrerin-01” reports the delivery with the "
+"signature of “Dr. Muster” (RQ#2089)."
+
+msgid "Erwartet: Eine E-Mail zur Zustellung kommt an."
+msgstr "Expected: An email about the delivery arrives."
+
+msgid ""
+"**Sendung erneut öffnen.** „kunde-01“ öffnet „A-1005“ noch einmal "
+"(RQ#2090)."
+msgstr "**Open the shipment again.** “kunde-01” opens “A-1005” again (RQ#2090)."
+
+msgid "Erwartet: „Dr. Muster“ und die Uhrzeit der Zustellung stehen da."
+msgstr "Expected: “Dr. Muster” and the time of the delivery are shown."

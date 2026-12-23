@@ -28,14 +28,6 @@ msgstr ""
 msgid "Vorbedingungen"
 msgstr ""
 
-#: ../../source/elements/1500.md:11
-msgid ""
-"Testtag 10.11.2026, 6:40 Uhr. Von 38 Fahrzeugen sind 5 frei, darunter "
-"„N-TE 107“ (interne Nummer Sprinter 7, Haken 12)."
-msgstr ""
-"Test day 10.11.2026, 6:40. Of 38 vehicles, 5 are free, among them “N-TE "
-"107” (internal number Sprinter 7, hook 12)."
-
 #: ../../source/elements/1500.md:13
 msgid "Umgebung"
 msgstr ""
@@ -52,49 +44,9 @@ msgstr ""
 msgid "Testdaten"
 msgstr ""
 
-#: ../../source/elements/1500.md:21
-msgid ""
-"Testkonto „fahrerin-01“ mit der Rolle Fahrerin, Führerscheinkontrolle vom"
-" 01.09.2026; Ende der Fahrt 17:00 Uhr; Zweck Dienstfahrt."
-msgstr ""
-"Test account “fahrerin-01” with the role driver, driving licence check of"
-" 01.09.2026; end of the trip 17:00; purpose business trip."
-
 #: ../../source/elements/1500.md:23
 msgid "Erwartetes Ergebnis"
 msgstr ""
-
-#: ../../source/elements/1500.md:26
-msgid ""
-"Erwartet: Die Liste zeigt genau 5 freie Fahrzeuge. Nach dem Speichern "
-"zeigt die App Haken 12. Die Übersicht der Disposition zeigt „N-TE 107“ "
-"als gebucht bis 17:00 Uhr, Zweck Dienstfahrt, und nach der Übernahme als "
-"laufend (RQ#1400, RQ#1401, RQ#1402, RQ#1403, RQ#1404, RQ#1407)."
-msgstr ""
-"Expected: The list shows exactly 5 free vehicles. After saving, the app "
-"shows hook 12. Dispatch's overview shows “N-TE 107” as booked until "
-"17:00, purpose business trip, and after the takeover as in use (RQ#1400, "
-"RQ#1401, RQ#1402, RQ#1403, RQ#1404, RQ#1407)."
-
-#: ../../../../../elements/1000-1999/1500.md:16
-msgid "Die Fahrerin öffnet die Liste der freien Fahrzeuge."
-msgstr "The driver opens the list of free vehicles."
-
-#: ../../../../../elements/1000-1999/1500.md:17
-msgid "Die Fahrerin wählt „N-TE 107“ und gibt 17:00 Uhr als Ende an."
-msgstr "The driver chooses “N-TE 107” and enters 17:00 as the end."
-
-#: ../../../../../elements/1000-1999/1500.md:18
-msgid "Die Fahrerin speichert die Buchung."
-msgstr "The driver saves the booking."
-
-#: ../../../../../elements/1000-1999/1500.md:19
-msgid "Die Fahrerin übernimmt das Fahrzeug."
-msgstr "The driver takes over the vehicle."
-
-#: ../../../../../elements/1000-1999/1500.md:20
-msgid "Die Disponentin öffnet die Übersicht."
-msgstr "The dispatcher opens the overview."
 
 #: ../../source/elements/1500.md:29
 msgid "Verknüpfungen"
@@ -371,3 +323,64 @@ msgstr "Only with the takeover is the booking running (CX#1251)."
 #~ "visually-hidden\">verified</span></span>"
 #~ msgstr ""
 
+msgid ""
+"Es ist der 10.11.2026, 6:40 Uhr. Von 38 Fahrzeugen sind 5 frei, darunter "
+"„N-TE 107“ (Sprinter 7, Haken 12)."
+msgstr ""
+"It is 10.11.2026, 6:40. Of 38 vehicles, 5 are free, among them “N-TE 107”"
+" (Sprinter 7, hook 12)."
+
+msgid ""
+"Testkonto „fahrerin-01“ mit der Rolle Fahrer:in, Führerscheinkontrolle "
+"vom 01.09.2026. Testkonto „dispo-01“ mit der Rolle Disponent:in."
+msgstr ""
+"Test account “fahrerin-01” with the role driver, driving licence check of"
+" 01.09.2026. Test account “dispo-01” with the role dispatcher."
+
+msgid ""
+"**Freie Fahrzeuge öffnen.** fahrerin-01 öffnet die Liste der freien "
+"Fahrzeuge (RQ#1400)."
+msgstr ""
+"**Open the free vehicles.** fahrerin-01 opens the list of free vehicles "
+"(RQ#1400)."
+
+msgid "Erwartet: Die Liste zeigt genau 5 freie Fahrzeuge."
+msgstr "Expected: The list shows exactly 5 free vehicles."
+
+msgid ""
+"**Fahrzeug und Ende wählen.** fahrerin-01 wählt „N-TE 107“ und gibt 17:00"
+" Uhr als Ende an (RQ#1401, RQ#1404)."
+msgstr ""
+"**Choose vehicle and end.** fahrerin-01 chooses “N-TE 107” and enters "
+"17:00 as the end (RQ#1401, RQ#1404)."
+
+msgid ""
+"Erwartet: Die App zeigt „N-TE 107“ bis 17:00 Uhr mit dem Zweck "
+"Dienstfahrt."
+msgstr ""
+"Expected: The app shows “N-TE 107” until 17:00 with the purpose business "
+"trip."
+
+msgid ""
+"**Buchung speichern.** fahrerin-01 speichert die Buchung (RQ#1402, "
+"RQ#1403)."
+msgstr "**Save the booking.** fahrerin-01 saves the booking (RQ#1402, RQ#1403)."
+
+msgid "Erwartet: Die App zeigt Haken 12."
+msgstr "Expected: The app shows hook 12."
+
+msgid "**Fahrzeug übernehmen.** fahrerin-01 übernimmt das Fahrzeug (RQ#1407)."
+msgstr "**Take over the vehicle.** fahrerin-01 takes over the vehicle (RQ#1407)."
+
+msgid "Erwartet: Die App zeigt die Buchung als laufend."
+msgstr "Expected: The app shows the booking as in use."
+
+msgid "**Übersicht prüfen.** dispo-01 öffnet die Übersicht."
+msgstr "**Check the overview.** dispo-01 opens the overview."
+
+msgid ""
+"Erwartet: Die Übersicht zeigt „N-TE 107“ als laufend, gebucht bis 17:00 "
+"Uhr, Zweck Dienstfahrt."
+msgstr ""
+"Expected: The overview shows “N-TE 107” as in use, booked until 17:00, "
+"purpose business trip."

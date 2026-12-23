@@ -11,8 +11,8 @@ links:
   belongs_to: [2155]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/167
 ---
-1. Der Tester fordert für „kunde-01@wackelzahn.example“ ein neues Passwort an.
-2. Der Tester fordert für „fremd-01@wackelzahn.example“ ein neues Passwort an.
-3. Der Tester öffnet beide Postfächer.
-
-- Erwartet: In Schritt 1 und in Schritt 2 zeigt das Kundenportal denselben Text. In Schritt 3 liegt nur bei „kunde-01@wackelzahn.example“ eine E-Mail mit einem Link (RQ#2168).
+1. **Bekannte Adresse eingeben.** Der Tester fordert für „kunde-01@wackelzahn.example“ ein neues Passwort an.
+2. **Unbekannte Adresse eingeben.** Der Tester fordert für „fremd-01@wackelzahn.example“ ein neues Passwort an (RQ#2168).
+   - Erwartet: Das Kundenportal zeigt denselben Text wie in Schritt 1.
+3. **Postfächer öffnen.** Der Tester öffnet beide Postfächer.
+   - Erwartet: Nur bei „kunde-01@wackelzahn.example“ liegt eine E-Mail mit einem Link.

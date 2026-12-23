@@ -62,22 +62,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1515.md:26
-msgid ""
-"Erwartet: Im Eingang der Fuhrparkleitung liegt ein Foto mit „fahrerin-01“"
-" als Absenderin (RQ#1443, RQ#1444)."
-msgstr ""
-"Expected: In fleet management's inbox there is a photo with “fahrerin-01”"
-" as the sender (RQ#1443, RQ#1444)."
-
-#: ../../../../../elements/1000-1999/1515.md:16
-msgid "Die Fahrerin fotografiert „verwarnung-01.jpg“ und schickt es."
-msgstr "The driver photographs “verwarnung-01.jpg” and sends it."
-
-#: ../../../../../elements/1000-1999/1515.md:17
-msgid "Die Fuhrparkleitung öffnet ihren Eingang."
-msgstr "Fleet management opens its inbox."
-
 #: ../../source/elements/1515.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -273,3 +257,15 @@ msgstr "For every photo sent in, the Fleet App shall name the person who sent it
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Strafzettel schicken.** fahrerin-01 fotografiert „verwarnung-01.jpg“ "
+"und schickt es (RQ#1443)."
+msgstr ""
+"**Send the ticket.** fahrerin-01 photographs “verwarnung-01.jpg” and "
+"sends it (RQ#1443)."
+
+msgid "**Eingang öffnen.** fuhrpark-01 öffnet den Eingang (RQ#1444)."
+msgstr "**Open the inbox.** fuhrpark-01 opens the inbox (RQ#1444)."
+
+msgid "Erwartet: Im Eingang liegt ein Foto mit „fahrerin-01“ als Absenderin."
+msgstr "Expected: In the inbox there is a photo with “fahrerin-01” as the sender."

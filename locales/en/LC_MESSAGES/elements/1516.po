@@ -64,30 +64,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1516.md:26
-msgid ""
-"Erwartet: Die App nennt die Buchung von „fahrer-02“. Nach der Zuordnung "
-"kommt innerhalb von 5 Minuten eine Nachricht für „fahrer-02“ an. Nach "
-"seiner Antwort steht der Fall auf „Fahrer ermittelt“ (RQ#1445, RQ#1446, "
-"RQ#1447, RQ#1448)."
-msgstr ""
-"Expected: The app names the booking of “fahrer-02”. After the assignment,"
-" a message for “fahrer-02” arrives within 5 minutes. After his answer, "
-"the case has the status “Driver found” (RQ#1445, RQ#1446, RQ#1447, "
-"RQ#1448)."
-
-#: ../../../../../elements/1000-1999/1516.md:16
-msgid "Die Fuhrparkleitung öffnet den Fall."
-msgstr "Fleet management opens the case."
-
-#: ../../../../../elements/1000-1999/1516.md:17
-msgid "Die Fuhrparkleitung ordnet den Fall „fahrer-02“ zu."
-msgstr "Fleet management assigns the case to “fahrer-02”."
-
-#: ../../../../../elements/1000-1999/1516.md:18
-msgid "Der Fahrer antwortet „Ich bin gefahren“."
-msgstr "The driver answers “I drove”."
-
 #: ../../source/elements/1516.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -320,3 +296,24 @@ msgstr ""
 #~ "visually-hidden\">verified</span></span>"
 #~ msgstr ""
 
+msgid "**Fall öffnen.** fuhrpark-01 öffnet den Fall (RQ#1445)."
+msgstr "**Open the case.** fuhrpark-01 opens the case (RQ#1445)."
+
+msgid "Erwartet: Die App nennt die Buchung von „fahrer-02“."
+msgstr "Expected: The app names the booking of “fahrer-02”."
+
+msgid ""
+"**Fall zuordnen.** fuhrpark-01 ordnet den Fall „fahrer-02“ zu (RQ#1446, "
+"RQ#1447)."
+msgstr ""
+"**Assign the case.** fuhrpark-01 assigns the case to “fahrer-02” "
+"(RQ#1446, RQ#1447)."
+
+msgid "Erwartet: Innerhalb von 5 Minuten kommt eine Nachricht für „fahrer-02“ an."
+msgstr "Expected: Within 5 minutes, a message for “fahrer-02” arrives."
+
+msgid "**Fahrt bestätigen.** fahrer-02 antwortet „Ich bin gefahren“ (RQ#1448)."
+msgstr "**Confirm the trip.** fahrer-02 answers “I drove” (RQ#1448)."
+
+msgid "Erwartet: Der Fall steht auf „Fahrer ermittelt“."
+msgstr "Expected: The case has the status “Driver found”."

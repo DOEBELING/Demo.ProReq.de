@@ -11,8 +11,8 @@ links:
   belongs_to: [2110]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/167
 ---
-1. „buchhaltung-01“ verschickt alle drei Sammelrechnungen.
-2. „buchhaltung-01“ ergänzt die Kundennummer.
-3. „buchhaltung-01“ wiederholt die Übergabe.
-
-- Erwartet: In Schritt 1 zeigt das Kundenportal „R-503“ mit dem Grund „Kundennummer fehlt“. Nach Schritt 3 hat der Mock jede der drei Rechnungen genau einmal (RQ#2169, RQ#2170).
+1. **Sammelrechnungen verschicken.** „buchhaltung-01“ verschickt alle drei Sammelrechnungen (RQ#2170).
+   - Erwartet: Das Kundenportal zeigt „R-503“ mit dem Grund „Kundennummer fehlt“.
+2. **Kundennummer ergänzen.** „buchhaltung-01“ ergänzt die Kundennummer.
+3. **Übergabe wiederholen.** „buchhaltung-01“ wiederholt die Übergabe (RQ#2169).
+   - Erwartet: Der Mock hat jede der drei Rechnungen genau einmal.

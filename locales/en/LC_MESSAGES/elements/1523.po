@@ -60,24 +60,6 @@ msgstr "Test account “fahrer-02”."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1523.md:26
-msgid ""
-"Erwartet: Der Fahrer sieht seine 4 Verstöße mit Tatzeit, Tatort und "
-"Betrag und den Teamwert 0,6, aber keinen fremden Verstoß (RQ#1467, "
-"RQ#1465)."
-msgstr ""
-"Expected: The driver sees his 4 violations with time of the offence, "
-"place of the offence and amount, and the team value 0.6, but no violation"
-" of anyone else (RQ#1467, RQ#1465)."
-
-#: ../../../../../elements/1000-1999/1523.md:16
-msgid "Der Fahrer öffnet seine Verstöße."
-msgstr "The driver opens his violations."
-
-#: ../../../../../elements/1000-1999/1523.md:17
-msgid "Der Fahrer wählt März 2027."
-msgstr "The driver chooses March 2027."
-
 #: ../../source/elements/1523.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -279,3 +261,16 @@ msgstr ""
 #~ "implemented</span></span>"
 #~ msgstr ""
 
+msgid "**Eigene Verstöße öffnen.** fahrer-02 öffnet seine Verstöße."
+msgstr "**Open own violations.** fahrer-02 opens his violations."
+
+msgid "**Monat wählen.** fahrer-02 wählt März 2027 (RQ#1467, RQ#1465)."
+msgstr "**Choose the month.** fahrer-02 chooses March 2027 (RQ#1467, RQ#1465)."
+
+msgid ""
+"Erwartet: fahrer-02 sieht seine 4 Verstöße mit Tatzeit, Tatort und Betrag"
+" und den Teamwert 0,6, aber keinen fremden Verstoß."
+msgstr ""
+"Expected: fahrer-02 sees his 4 violations with time of the offence, place"
+" of the offence and amount, and the team value 0.6, but no violation of "
+"anyone else."

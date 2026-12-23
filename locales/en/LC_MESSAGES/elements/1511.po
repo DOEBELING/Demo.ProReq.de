@@ -60,22 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1511.md:26
-msgid ""
-"Erwartet: Um 17:14 Uhr kommt keine Nachricht, um 17:15 Uhr genau eine "
-"Nachricht für „fahrerin-01“ beim Mock des Push-Dienstes an (RQ#1432)."
-msgstr ""
-"Expected: At 17:14 no message arrives; at 17:15 exactly one message for "
-"“fahrerin-01” arrives at the mock of the push service (RQ#1432)."
-
-#: ../../../../../elements/1000-1999/1511.md:16
-msgid "Die Uhr der Testumgebung springt auf 17:14 Uhr."
-msgstr "The clock of the test environment jumps to 17:14."
-
-#: ../../../../../elements/1000-1999/1511.md:17
-msgid "Die Uhr springt auf 17:15 Uhr."
-msgstr "The clock jumps to 17:15."
-
 #: ../../source/elements/1511.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -255,3 +239,22 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Kurz vor der Erinnerung.** Die Uhr der Testumgebung springt auf 17:14 "
+"Uhr."
+msgstr ""
+"**Just before the reminder.** The clock of the test environment jumps to "
+"17:14."
+
+msgid "Erwartet: Es kommt keine Nachricht an."
+msgstr "Expected: No message arrives."
+
+msgid "**Erinnerung auslösen.** Die Uhr springt auf 17:15 Uhr (RQ#1432)."
+msgstr "**Trigger the reminder.** The clock jumps to 17:15 (RQ#1432)."
+
+msgid ""
+"Erwartet: Beim Mock des Push-Dienstes kommt genau eine Nachricht für "
+"„fahrerin-01“ an."
+msgstr ""
+"Expected: Exactly one message for “fahrerin-01” arrives at the mock of "
+"the push service."

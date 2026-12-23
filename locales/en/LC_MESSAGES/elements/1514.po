@@ -60,22 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1514.md:26
-msgid ""
-"Erwartet: Die App legt keinen neuen Fall an. Der bestehende Fall hat zwei"
-" Belege (RQ#1442)."
-msgstr ""
-"Expected: The app does not create a new case. The existing case has two "
-"receipts (RQ#1442)."
-
-#: ../../../../../elements/1000-1999/1514.md:16
-msgid "Die Fuhrparkleitung lädt „bescheid-01.jpg“ hoch."
-msgstr "Fleet management uploads “bescheid-01.jpg”."
-
-#: ../../../../../elements/1000-1999/1514.md:17
-msgid "Die Fuhrparkleitung bestätigt die Zuordnung."
-msgstr "Fleet management confirms the assignment."
-
 #: ../../source/elements/1514.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -255,3 +239,18 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Folgebrief hochladen.** fuhrpark-01 lädt „bescheid-01.jpg“ hoch "
+"(RQ#1442)."
+msgstr ""
+"**Upload the follow-up letter.** fuhrpark-01 uploads “bescheid-01.jpg” "
+"(RQ#1442)."
+
+msgid "Erwartet: Die App legt keinen neuen Fall an."
+msgstr "Expected: The app does not create a new case."
+
+msgid "**Zuordnung bestätigen.** fuhrpark-01 bestätigt die Zuordnung."
+msgstr "**Confirm the assignment.** fuhrpark-01 confirms the assignment."
+
+msgid "Erwartet: Der bestehende Fall hat zwei Belege."
+msgstr "Expected: The existing case has two receipts."

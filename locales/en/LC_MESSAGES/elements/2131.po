@@ -56,24 +56,6 @@ msgstr "Test account \"fahrerin-01\"; waiting time 9 minutes and 14 minutes."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2131.md:26
-msgid ""
-"Erwartet: Nach Schritt 1 steht an „A-1006“ eine Wartezeit von 9 Minuten "
-"ohne Zuschlag. Nach Schritt 2 stehen an „A-1007“ 14 Minuten und ein "
-"Zuschlag (RQ#2113, RQ#2114)."
-msgstr ""
-"Expected: After step 1, \"A-1006\" has a waiting time of 9 minutes "
-"without a surcharge. After step 2, \"A-1007\" has 14 minutes and a "
-"surcharge (RQ#2113, RQ#2114)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zuschlag_erst_ab_der_elften_Minute_2131.md:16
-msgid "„fahrerin-01“ erfasst an „A-1006“ 9 Minuten Wartezeit."
-msgstr "\"fahrerin-01\" records 9 minutes of waiting time at \"A-1006\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zuschlag_erst_ab_der_elften_Minute_2131.md:17
-msgid "„fahrerin-01“ erfasst an „A-1007“ 14 Minuten Wartezeit."
-msgstr "\"fahrerin-01\" records 14 minutes of waiting time at \"A-1007\"."
-
 #: ../../source/elements/2131.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -161,3 +143,22 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Kurze Wartezeit erfassen.** „fahrerin-01“ erfasst an „A-1006“ 9 Minuten"
+" Wartezeit (RQ#2113)."
+msgstr ""
+"**Record a short wait.** “fahrerin-01” records 9 minutes of waiting time "
+"at “A-1006” (RQ#2113)."
+
+msgid "Erwartet: An „A-1006“ steht eine Wartezeit von 9 Minuten ohne Zuschlag."
+msgstr "Expected: “A-1006” has a waiting time of 9 minutes without a surcharge."
+
+msgid ""
+"**Lange Wartezeit erfassen.** „fahrerin-01“ erfasst an „A-1007“ 14 "
+"Minuten Wartezeit (RQ#2114)."
+msgstr ""
+"**Record a long wait.** “fahrerin-01” records 14 minutes of waiting time "
+"at “A-1007” (RQ#2114)."
+
+msgid "Erwartet: An „A-1007“ stehen 14 Minuten und ein Zuschlag."
+msgstr "Expected: “A-1007” has 14 minutes and a surcharge."

@@ -11,8 +11,9 @@ links:
   belongs_to: [2066]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/163
 ---
-1. „kunde-01“ öffnet „A-1005“.
-2. „fahrerin-01“ meldet die Zustellung mit der Unterschrift von „Dr. Muster“.
-3. „kunde-01“ öffnet „A-1005“ noch einmal.
-
-- Erwartet: In Schritt 1 steht „abgeholt, 11:12 Uhr“ da. Nach Schritt 2 kommt eine E-Mail zur Zustellung an. In Schritt 3 stehen „Dr. Muster“ und die Uhrzeit der Zustellung da (RQ#2088, RQ#2089, RQ#2090).
+1. **Sendung öffnen.** „kunde-01“ öffnet „A-1005“ (RQ#2088).
+   - Erwartet: „abgeholt, 11:12 Uhr“ steht da.
+2. **Zustellung melden.** „fahrerin-01“ meldet die Zustellung mit der Unterschrift von „Dr. Muster“ (RQ#2089).
+   - Erwartet: Eine E-Mail zur Zustellung kommt an.
+3. **Sendung erneut öffnen.** „kunde-01“ öffnet „A-1005“ noch einmal (RQ#2090).
+   - Erwartet: „Dr. Muster“ und die Uhrzeit der Zustellung stehen da.

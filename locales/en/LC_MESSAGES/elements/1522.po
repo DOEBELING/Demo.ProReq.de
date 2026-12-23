@@ -65,24 +65,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1522.md:26
-msgid ""
-"Erwartet: Die Fuhrparkleitung sieht „fahrer-02“ mit 4 Verstößen oben und "
-"den Teamwert 0,6. Die Fahrerin sieht keine Rangliste (RQ#1462, RQ#1463, "
-"RQ#1465)."
-msgstr ""
-"Expected: Fleet management sees “fahrer-02” with 4 violations at the top "
-"and the team value 0,6. The driver sees no ranking (RQ#1462, RQ#1463, "
-"RQ#1465)."
-
-#: ../../../../../elements/1000-1999/1522.md:16
-msgid "Die Fuhrparkleitung wählt März 2027."
-msgstr "Fleet management chooses March 2027."
-
-#: ../../../../../elements/1000-1999/1522.md:17
-msgid "Die Fahrerin versucht, die Monatsauswertung zu öffnen."
-msgstr "The driver tries to open the monthly evaluation."
-
 #: ../../source/elements/1522.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -331,3 +313,22 @@ msgstr ""
 #~ "implemented</span></span>"
 #~ msgstr ""
 
+msgid "**Monat wählen.** fuhrpark-01 wählt März 2027 (RQ#1462, RQ#1465)."
+msgstr "**Choose the month.** fuhrpark-01 chooses March 2027 (RQ#1462, RQ#1465)."
+
+msgid ""
+"Erwartet: fuhrpark-01 sieht „fahrer-02“ mit 4 Verstößen oben und den "
+"Teamwert 0,6."
+msgstr ""
+"Expected: fuhrpark-01 sees “fahrer-02” with 4 violations at the top and "
+"the team value 0.6."
+
+msgid ""
+"**Als Fahrerin öffnen.** fahrerin-01 versucht, die Monatsauswertung zu "
+"öffnen (RQ#1463)."
+msgstr ""
+"**Open it as a driver.** fahrerin-01 tries to open the monthly evaluation"
+" (RQ#1463)."
+
+msgid "Erwartet: fahrerin-01 sieht keine Rangliste."
+msgstr "Expected: fahrerin-01 sees no ranking."

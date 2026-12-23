@@ -60,24 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1504.md:26
-msgid ""
-"Erwartet: Die Buchung ist beendet, „N-TE 107“ ist gesperrt. Beim Mock des"
-" Push-Dienstes kommt innerhalb einer Minute eine Nachricht für „dispo-01“"
-" an (RQ#1412, RQ#1413, RQ#1414)."
-msgstr ""
-"Expected: The booking has ended, and “N-TE 107” is blocked. In the mock "
-"of the push service, a message for “dispo-01” arrives within one minute "
-"(RQ#1412, RQ#1413, RQ#1414)."
-
-#: ../../../../../elements/1000-1999/1504.md:16
-msgid "Die Fahrerin meldet den fehlenden Schlüssel."
-msgstr "The driver reports the missing key."
-
-#: ../../../../../elements/1000-1999/1504.md:17
-msgid "Die Disponentin wartet eine Minute, ohne die Übersicht neu zu laden."
-msgstr "The dispatcher waits one minute without reloading the overview."
-
 #: ../../source/elements/1504.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -320,3 +302,26 @@ msgstr ""
 #~ "implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Schlüssel melden.** fahrerin-01 meldet den fehlenden Schlüssel "
+"(RQ#1412, RQ#1413)."
+msgstr ""
+"**Report the key.** fahrerin-01 reports the missing key (RQ#1412, "
+"RQ#1413)."
+
+msgid "Erwartet: Die Buchung ist beendet, „N-TE 107“ ist gesperrt."
+msgstr "Expected: The booking has ended, and “N-TE 107” is blocked."
+
+msgid ""
+"**Eine Minute warten.** dispo-01 wartet eine Minute, ohne die Übersicht "
+"neu zu laden (RQ#1414)."
+msgstr ""
+"**Wait one minute.** dispo-01 waits one minute without reloading the "
+"overview (RQ#1414)."
+
+msgid ""
+"Erwartet: Beim Mock des Push-Dienstes kommt innerhalb einer Minute eine "
+"Nachricht für „dispo-01“ an."
+msgstr ""
+"Expected: Within one minute, a message for “dispo-01” arrives at the mock"
+" of the push service."

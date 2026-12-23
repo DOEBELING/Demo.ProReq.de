@@ -60,27 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1510.md:26
-msgid ""
-"Erwartet: Die App nimmt fünf Fotos an und lehnt das sechste ab. Die "
-"Fuhrparkleitung hat am selben Tag eine Nachricht mit fünf Fotos (RQ#1430,"
-" RQ#1431)."
-msgstr ""
-"Expected: The app accepts five photos and rejects the sixth. On the same "
-"day, fleet management has a message with five photos (RQ#1430, RQ#1431)."
-
-#: ../../../../../elements/1000-1999/1510.md:16
-msgid "Die Fahrerin meldet einen Schaden."
-msgstr "The driver reports damage."
-
-#: ../../../../../elements/1000-1999/1510.md:17
-msgid "Die Fahrerin fügt sechs Fotos hinzu."
-msgstr "The driver adds six photos."
-
-#: ../../../../../elements/1000-1999/1510.md:18
-msgid "Die Fahrerin sendet die Meldung."
-msgstr "The driver sends the report."
-
 #: ../../source/elements/1510.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -275,3 +254,21 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid "**Schaden melden.** fahrerin-01 meldet einen Schaden."
+msgstr "**Report the damage.** fahrerin-01 reports damage."
+
+msgid "**Fotos hinzufügen.** fahrerin-01 fügt sechs Fotos hinzu (RQ#1430)."
+msgstr "**Add photos.** fahrerin-01 adds six photos (RQ#1430)."
+
+msgid "Erwartet: Die App nimmt fünf Fotos an und lehnt das sechste ab."
+msgstr "Expected: The app accepts five photos and rejects the sixth."
+
+msgid "**Meldung senden.** fahrerin-01 sendet die Meldung (RQ#1431)."
+msgstr "**Send the report.** fahrerin-01 sends the report (RQ#1431)."
+
+msgid ""
+"Erwartet: Die Fuhrparkleitung hat am selben Tag eine Nachricht mit fünf "
+"Fotos."
+msgstr ""
+"Expected: On the same day, fleet management has a message with five "
+"photos."

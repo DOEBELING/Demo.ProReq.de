@@ -64,24 +64,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1502.md:26
-msgid ""
-"Erwartet: Die Reservierung steht über den freien Fahrzeugen. Nach der "
-"Übernahme ist sie eine laufende Buchung, und die App zeigt Haken 12 "
-"(RQ#1408, RQ#1409)."
-msgstr ""
-"Expected: The reservation is shown above the free vehicles. After the "
-"takeover, it is a running booking, and the app shows hook 12 (RQ#1408, "
-"RQ#1409)."
-
-#: ../../../../../elements/1000-1999/1502.md:16
-msgid "Die Fahrerin öffnet die App."
-msgstr "The driver opens the app."
-
-#: ../../../../../elements/1000-1999/1502.md:17
-msgid "Die Fahrerin übernimmt die Reservierung."
-msgstr "The driver takes over the reservation."
-
 #: ../../source/elements/1502.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -279,3 +261,20 @@ msgstr "The driver shall be able to take over an own open reservation in one ste
 #~ "visually-hidden\">verified</span></span>"
 #~ msgstr ""
 
+msgid "**App öffnen.** fahrerin-01 öffnet die App (RQ#1408)."
+msgstr "**Open the app.** fahrerin-01 opens the app (RQ#1408)."
+
+msgid "Erwartet: Die Reservierung steht über den freien Fahrzeugen."
+msgstr "Expected: The reservation is shown above the free vehicles."
+
+msgid ""
+"**Reservierung übernehmen.** fahrerin-01 übernimmt die Reservierung "
+"(RQ#1409)."
+msgstr ""
+"**Take over the reservation.** fahrerin-01 takes over the reservation "
+"(RQ#1409)."
+
+msgid ""
+"Erwartet: Die Reservierung ist eine laufende Buchung, und die App zeigt "
+"Haken 12."
+msgstr "Expected: The reservation is a running booking, and the app shows hook 12."

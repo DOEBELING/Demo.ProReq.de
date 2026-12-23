@@ -6,12 +6,12 @@ preconditions: Fall von „fahrer-02“ auf einer Buchung mit Zweck Privatfahrt;
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „fuhrpark-01“ mit der Rolle Fuhrparkleitung; Mock der Lohnbuchhaltung.
 effectivity: "<=v1"
-status: approved
+status: specified
 links:
   belongs_to: [1361]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/78
 ---
-1. Die Fuhrparkleitung öffnet den Fall.
-2. Die Fuhrparkleitung hält das Versanddatum fest.
-
-- Erwartet: Der Fall zeigt „Privatfahrt“. Der Mock der Lohnbuchhaltung erhält genau einen Abzug über 70 € für „fahrer-02“ (RQ#1458, RQ#1459).
+1. **Fall öffnen.** fuhrpark-01 öffnet den Fall (RQ#1458).
+   - Erwartet: Der Fall zeigt „Privatfahrt“.
+2. **Versanddatum festhalten.** fuhrpark-01 hält das Versanddatum fest (RQ#1459).
+   - Erwartet: Der Mock der Lohnbuchhaltung erhält genau einen Abzug über 70 € für „fahrer-02“.

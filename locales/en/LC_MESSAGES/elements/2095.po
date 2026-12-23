@@ -56,22 +56,6 @@ msgstr "Test account \"kunde-01\"; route Fürth–Erlangen; envelope."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2095.md:26
-msgid ""
-"Erwartet: Nach Schritt 1 nennt das Kundenportal 11:30 bis 12:00 Uhr. Nach"
-" Schritt 2 steht dieses Zeitfenster im Kurierauftrag (RQ#2076)."
-msgstr ""
-"Expected: After step 1, the customer portal names 11:30 to 12:00. After "
-"step 2, this time slot is in the courier order (RQ#2076)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Volles_Zeitfenster_fuehrt_zum_naechsten_freien_2095.md:16
-msgid "„kunde-01“ wählt das Zeitfenster 11:00 bis 11:30 Uhr."
-msgstr "\"kunde-01\" chooses the time slot from 11:00 to 11:30."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Volles_Zeitfenster_fuehrt_zum_naechsten_freien_2095.md:17
-msgid "„kunde-01“ nimmt das genannte Zeitfenster an."
-msgstr "\"kunde-01\" accepts the named time slot."
-
 #: ../../source/elements/2095.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -136,3 +120,20 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Volles Zeitfenster wählen.** „kunde-01“ wählt das Zeitfenster 11:00 bis"
+" 11:30 Uhr (RQ#2076)."
+msgstr ""
+"**Choose a full slot.** “kunde-01” chooses the time slot from 11:00 to "
+"11:30 (RQ#2076)."
+
+msgid "Erwartet: Das Kundenportal nennt 11:30 bis 12:00 Uhr."
+msgstr "Expected: The customer portal names 11:30 to 12:00."
+
+msgid ""
+"**Freies Zeitfenster annehmen.** „kunde-01“ nimmt das genannte "
+"Zeitfenster an."
+msgstr "**Accept a free slot.** “kunde-01” accepts the named time slot."
+
+msgid "Erwartet: Dieses Zeitfenster steht im Kurierauftrag."
+msgstr "Expected: This time slot is in the courier order."

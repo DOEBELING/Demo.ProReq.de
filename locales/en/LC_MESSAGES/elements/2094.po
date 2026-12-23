@@ -60,45 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2094.md:26
-msgid ""
-"Erwartet: Nach Schritt 1 steht der Festpreis 24,90 € netto da. In Schritt"
-" 3 lehnt das Kundenportal den Auftrag ab und nennt die fehlende "
-"Kostenstelle. Nach Schritt 4 zeigt es Auftragsnummer, Festpreis und "
-"Zeitfenster. In Schritt 5 steht der Auftrag nach höchstens einer Minute "
-"in der Liste (RQ#2068, RQ#2069, RQ#2070, RQ#2071, RQ#2072, RQ#2073, "
-"RQ#2074, RQ#2075)."
-msgstr ""
-"Expected: After step 1, the fixed price of €24.90 net is shown. In step "
-"3, the customer portal refuses the order and names the missing cost "
-"centre. After step 4, it shows the order number, the fixed price and the "
-"time slot. In step 5, the order is in the list after at most one minute "
-"(RQ#2068, RQ#2069, RQ#2070, RQ#2071, RQ#2072, RQ#2073, RQ#2074, RQ#2075)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Kurierfahrt_zum_Festpreis_beauftragen_2094.md:16
-msgid ""
-"„kunde-01“ gibt Fürth als Abholort, Erlangen als Zielort und „Paket bis "
-"10 kg“ an."
-msgstr ""
-"\"kunde-01\" enters Fürth as the pickup place, Erlangen as the "
-"destination and \"parcel up to 10 kg\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Kurierfahrt_zum_Festpreis_beauftragen_2094.md:17
-msgid "„kunde-01“ wählt das Zeitfenster 11:00 bis 11:30 Uhr."
-msgstr "\"kunde-01\" chooses the time slot from 11:00 to 11:30."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Kurierfahrt_zum_Festpreis_beauftragen_2094.md:18
-msgid "„kunde-01“ beauftragt die Fahrt ohne Kostenstelle."
-msgstr "\"kunde-01\" orders the trip without a cost centre."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Kurierfahrt_zum_Festpreis_beauftragen_2094.md:19
-msgid "„kunde-01“ gibt „Zahnersatz“ an und beauftragt die Fahrt noch einmal."
-msgstr "\"kunde-01\" enters \"Zahnersatz\" and orders the trip again."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Kurierfahrt_zum_Festpreis_beauftragen_2094.md:20
-msgid "„dispo-01“ öffnet die Liste der neuen Kurieraufträge."
-msgstr "\"dispo-01\" opens the list of the new courier orders."
-
 #: ../../source/elements/2094.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -340,3 +301,58 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Fahrt beschreiben.** „kunde-01“ gibt Fürth als Abholort, Erlangen als "
+"Zielort und „Paket bis 10 kg“ an (RQ#2068, RQ#2069, RQ#2070)."
+msgstr ""
+"**Describe the trip.** “kunde-01” enters Fürth as the pickup place, "
+"Erlangen as the destination and “parcel up to 10 kg” (RQ#2068, RQ#2069, "
+"RQ#2070)."
+
+msgid "Erwartet: Der Festpreis 24,90 € netto steht da."
+msgstr "Expected: The fixed price of €24.90 net is shown."
+
+msgid ""
+"**Zeitfenster wählen.** „kunde-01“ wählt das Zeitfenster 11:00 bis 11:30 "
+"Uhr (RQ#2071)."
+msgstr ""
+"**Choose a time slot.** “kunde-01” chooses the time slot from 11:00 to "
+"11:30 (RQ#2071)."
+
+msgid ""
+"**Ohne Kostenstelle beauftragen.** „kunde-01“ beauftragt die Fahrt ohne "
+"Kostenstelle (RQ#2072)."
+msgstr ""
+"**Order without cost centre.** “kunde-01” orders the trip without a cost "
+"centre (RQ#2072)."
+
+msgid ""
+"Erwartet: Das Kundenportal lehnt den Auftrag ab und nennt die fehlende "
+"Kostenstelle."
+msgstr ""
+"Expected: The customer portal refuses the order and names the missing "
+"cost centre."
+
+msgid ""
+"**Mit Kostenstelle beauftragen.** „kunde-01“ gibt „Zahnersatz“ an und "
+"beauftragt die Fahrt noch einmal (RQ#2073, RQ#2074)."
+msgstr ""
+"**Order with cost centre.** “kunde-01” enters “Zahnersatz” and orders the"
+" trip again (RQ#2073, RQ#2074)."
+
+msgid ""
+"Erwartet: Das Kundenportal zeigt Auftragsnummer, Festpreis und "
+"Zeitfenster."
+msgstr ""
+"Expected: The customer portal shows the order number, the fixed price and"
+" the time slot."
+
+msgid ""
+"**Neue Aufträge öffnen.** „dispo-01“ öffnet die Liste der neuen "
+"Kurieraufträge (RQ#2075)."
+msgstr ""
+"**Open the new orders.** “dispo-01” opens the list of the new courier "
+"orders (RQ#2075)."
+
+msgid "Erwartet: Der Auftrag steht nach höchstens einer Minute in der Liste."
+msgstr "Expected: The order is in the list after at most one minute."

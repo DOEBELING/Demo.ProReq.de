@@ -357,27 +357,6 @@ msgstr "Implementation of the flows: 1 verified, 1 implemented."
 msgid "Akzeptanzkriterien"
 msgstr "Acceptance criteria"
 
-#: ../../source/project-management/slices/1580.md:105
-#, python-brace-format
-msgid ""
-"{need}`TC#1526 [[title]] <1526>`. Erwartet: Die Fahrerin sieht die "
-"Buchung, aber keine Übersicht mit Namen. Die Disponentin sieht die "
-"Übersicht mit Namen."
-msgstr ""
-"{need}`TC#1526 [[title]] <1526>`. Expected: the driver sees the booking, "
-"but no overview with names. The dispatcher sees the overview with names."
-
-#: ../../source/project-management/slices/1580.md:106
-#, python-brace-format
-msgid ""
-"{need}`TC#1527 [[title]] <1527>`. Erwartet: Spätestens um 12:05 Uhr ist "
-"die Sitzung beendet, und eine neue Anmeldung wird mit Hinweis auf die "
-"Disposition abgelehnt."
-msgstr ""
-"{need}`TC#1527 [[title]] <1527>`. Expected: by 12:05 at the latest the "
-"session has ended, and a new login is refused with a notice to contact "
-"dispatch."
-
 #: ../../source/project-management/slices/1580.md:108
 msgid ""
 "Zum Teilen, Zusammenlegen oder neu Schätzen dieses Slices den Auftrag in "
@@ -430,3 +409,19 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"{need}`TC#1526 [[title]] <1526>`. Erwartet: fahrerin-01 sieht die "
+"Buchung, aber keine Übersicht mit Namen. dispo-01 sieht die Übersicht mit"
+" Namen."
+msgstr ""
+"{need}`TC#1526 [[title]] <1526>`. Expected: fahrerin-01 sees the booking,"
+" but no overview with names. dispo-01 sees the overview with names."
+
+msgid ""
+"{need}`TC#1527 [[title]] <1527>`. Erwartet: Spätestens um 12:05 Uhr ist "
+"die Sitzung beendet. Die App lehnt die Anmeldung mit Hinweis auf die "
+"Disposition ab."
+msgstr ""
+"{need}`TC#1527 [[title]] <1527>`. Expected: By 12:05 at the latest, the "
+"session has ended. The app rejects the sign-in with a note to contact "
+"dispatch."

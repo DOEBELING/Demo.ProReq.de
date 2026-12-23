@@ -11,8 +11,9 @@ links:
   belongs_to: [2154]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/167
 ---
-1. „kunde-01“ sperrt den Zugang „kunde-03“.
-2. „kunde-03“ versucht, sich neu anzumelden.
-3. „kunde-01“ versucht, den eigenen Zugang zu sperren.
-
-- Erwartet: Spätestens eine Minute nach Schritt 1 ist die Sitzung von „kunde-03“ beendet. In Schritt 2 lehnt das Kundenportal die Anmeldung ab. In Schritt 3 lehnt es das Sperren ab und nennt den Grund (RQ#2166, RQ#2167).
+1. **Zugang sperren.** „kunde-01“ sperrt den Zugang „kunde-03“ (RQ#2166).
+   - Erwartet: Spätestens nach einer Minute ist die Sitzung von „kunde-03“ beendet.
+2. **Gesperrt anmelden.** „kunde-03“ versucht, sich neu anzumelden.
+   - Erwartet: Das Kundenportal lehnt die Anmeldung ab.
+3. **Eigenen Zugang sperren.** „kunde-01“ versucht, den eigenen Zugang zu sperren (RQ#2167).
+   - Erwartet: Das Kundenportal lehnt das Sperren ab und nennt den Grund.

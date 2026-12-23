@@ -509,30 +509,6 @@ msgstr "Implementation of the flows: 1 verified, 1 implemented."
 msgid "Akzeptanzkriterien"
 msgstr "Acceptance criteria"
 
-#: ../../source/project-management/slices/1574.md:130
-#, python-brace-format
-msgid ""
-"{need}`TC#1507 [[title]] <1507>`. Erwartet: Die Disponentin sieht 38 "
-"Fahrzeuge mit Zustand, bei „N-TE 107“ die buchende Person und 17:00 Uhr. "
-"Die neue Buchung erscheint in höchstens 10 Sekunden. Die Fahrerin sieht "
-"die Zustände, aber keine Namen."
-msgstr ""
-"{need}`TC#1507 [[title]] <1507>`. Expected: the dispatcher sees 38 "
-"vehicles with their state, and for “N-TE 107” the person who booked it "
-"and 17:00. The new booking appears within at most 10 seconds. The driver "
-"sees the states, but no names."
-
-#: ../../source/project-management/slices/1574.md:131
-#, python-brace-format
-msgid ""
-"{need}`TC#1508 [[title]] <1508>`. Erwartet: Um 17:29 Uhr ist „N-TE 107“ "
-"nicht markiert, ab 17:30 Uhr als überfällig. Nach der Verlängerung endet "
-"die Buchung um 18:30 Uhr, und die Markierung ist weg."
-msgstr ""
-"{need}`TC#1508 [[title]] <1508>`. Expected: at 17:29, “N-TE 107” is not "
-"marked; from 17:30 it is marked as overdue. After the extension, the "
-"booking ends at 18:30, and the mark is gone."
-
 #: ../../source/project-management/slices/1574.md:133
 msgid ""
 "Zum Teilen, Zusammenlegen oder neu Schätzen dieses Slices den Auftrag in "
@@ -599,3 +575,22 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"{need}`TC#1507 [[title]] <1507>`. Erwartet: dispo-01 sieht 38 Fahrzeuge "
+"mit Zustand. dispo-01 sieht die buchende Person und 17:00 Uhr. Die neue "
+"Buchung erscheint in höchstens 10 Sekunden. fahrerin-01 sieht die "
+"Zustände, aber keine Namen."
+msgstr ""
+"{need}`TC#1507 [[title]] <1507>`. Expected: dispo-01 sees 38 vehicles "
+"with their status. dispo-01 sees the person who booked it and 17:00. The "
+"new booking appears within 10 seconds at most. fahrerin-01 sees the "
+"statuses, but no names."
+
+msgid ""
+"{need}`TC#1508 [[title]] <1508>`. Erwartet: „N-TE 107“ ist nicht "
+"markiert. „N-TE 107“ ist als überfällig markiert. Die Buchung endet um "
+"18:30 Uhr, und die Markierung ist weg."
+msgstr ""
+"{need}`TC#1508 [[title]] <1508>`. Expected: “N-TE 107” is not marked. "
+"“N-TE 107” is marked as overdue. The booking ends at 18:30, and the mark "
+"is gone."

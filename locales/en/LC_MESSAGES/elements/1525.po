@@ -66,27 +66,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1525.md:26
-msgid ""
-"Erwartet: Die Kandidatenliste nennt nur „fahrerin-01“. Nach der Wahl "
-"sehen alle Testkonten sie als Schutzengel des Monats (RQ#1471, RQ#1472)."
-msgstr ""
-"Expected: The list of candidates names only “fahrerin-01”. After the "
-"choice, all test accounts see her as the Guardian Angel of the Month "
-"(RQ#1471, RQ#1472)."
-
-#: ../../../../../elements/1000-1999/1525.md:16
-msgid "Die Fuhrparkleitung öffnet die Kandidaten."
-msgstr "Fleet management opens the candidates."
-
-#: ../../../../../elements/1000-1999/1525.md:17
-msgid "Die Fuhrparkleitung wählt „fahrerin-01“."
-msgstr "Fleet management chooses “fahrerin-01”."
-
-#: ../../../../../elements/1000-1999/1525.md:18
-msgid "Ein zweites Testkonto öffnet die App."
-msgstr "A second test account opens the app."
-
 #: ../../source/elements/1525.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -286,3 +265,19 @@ msgstr ""
 #~ "implemented</span></span>"
 #~ msgstr ""
 
+msgid "**Kandidaten öffnen.** fuhrpark-01 öffnet die Kandidaten (RQ#1471)."
+msgstr "**Open the candidates.** fuhrpark-01 opens the candidates (RQ#1471)."
+
+msgid "Erwartet: Die Kandidatenliste nennt nur „fahrerin-01“."
+msgstr "Expected: The list of candidates names only “fahrerin-01”."
+
+msgid "**Schutzengel wählen.** fuhrpark-01 wählt „fahrerin-01“."
+msgstr "**Choose the Guardian Angel.** fuhrpark-01 chooses “fahrerin-01”."
+
+msgid "**App öffnen.** Ein zweites Testkonto öffnet die App (RQ#1472)."
+msgstr "**Open the app.** A second test account opens the app (RQ#1472)."
+
+msgid "Erwartet: Alle Testkonten sehen „fahrerin-01“ als Schutzengel des Monats."
+msgstr ""
+"Expected: All test accounts see “fahrerin-01” as the Guardian Angel of "
+"the Month."
