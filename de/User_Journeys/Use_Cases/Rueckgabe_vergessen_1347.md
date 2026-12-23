@@ -18,7 +18,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/28
 ---
 Zweigt ab vor Schritt 1 des Basic Flows „Fahrzeug nach der Tour zurückgeben“ (FL#1345), wenn Lena um 17:05 Uhr den Schlüssel aufhängt, die Buchung aber nicht beendet.
 
-1. **Erinnerung erhalten.** Um 17:15 Uhr erinnert die Fuhrpark-App Lena mit einer Push-Nachricht an die Rückgabe (RQ#1432).
+1. **Erinnerung erhalten.** Um 17:15 Uhr erinnert die Fuhrpark-App Lena mit einer Push-Nachricht an die Rückgabe (RQ#1432, RQ#1663).
 2. **Rückgabe nachholen.** Lena öffnet die Nachricht und beendet ihre Buchung.
 
 Weiter mit Schritt 2 des Basic Flows.

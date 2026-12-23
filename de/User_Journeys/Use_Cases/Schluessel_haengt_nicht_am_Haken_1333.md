@@ -19,6 +19,6 @@ Zweigt ab in Schritt 9 des Basic Flows „Ein freies Fahrzeug sofort buchen“ (
 
 1. **Fehlen melden.** Lena meldet in der Fuhrpark-App, dass der Schlüssel des gebuchten Fahrzeugs fehlt (RQ#1412).
 2. **Fahrzeug sperren.** Die Fuhrpark-App beendet Lenas Buchung und sperrt das Fahrzeug, bis der Schlüssel wieder da ist (RQ#1413).
-3. **Disposition informieren.** Die Fuhrpark-App schickt Gökhan sofort über den Push-Dienst der Mobilplattformen eine Nachricht mit Fahrzeug und Uhrzeit (RQ#1414, RQ#1932).
+3. **Disposition informieren.** Die Fuhrpark-App schickt Gökhan sofort über den Push-Dienst der Mobilplattformen eine Nachricht mit Fahrzeug und Uhrzeit (RQ#1414, RQ#1932, RQ#1663).
 
 Weiter mit Schritt 2 des Basic Flows; Lena wählt ein anderes freies Fahrzeug.

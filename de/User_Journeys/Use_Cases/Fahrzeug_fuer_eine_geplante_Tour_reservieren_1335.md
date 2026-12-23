@@ -22,4 +22,4 @@ Auslöser: Um 5:50 Uhr plant Gökhan die Tour nach Erlangen. Sie startet um 6:30
 2. **Beginn wählen.** Gökhan wählt heute, 6:30 Uhr, als Beginn der Reservierung (RQ#1415).
 3. **Fahrzeug wählen.** Die Fuhrpark-App zeigt die Fahrzeuge, die ab 6:30 Uhr frei sind; Gökhan wählt den Sprinter 7 (RQ#1416).
 4. **Person wählen.** Gökhan reserviert den Sprinter 7 für Lena (RQ#1417).
-5. **Reservierung melden.** Die Fuhrpark-App zeigt Lena die Reservierung in ihren Fahrten und schickt ihr eine Push-Nachricht (RQ#1418). Der Sprinter 7 wartet auf Lena.
+5. **Reservierung melden.** Die Fuhrpark-App zeigt Lena die Reservierung in ihren Fahrten und schickt ihr eine Push-Nachricht (RQ#1418, RQ#1663). Der Sprinter 7 wartet auf Lena.

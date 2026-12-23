@@ -19,7 +19,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/28
 ---
 Auslöser: Lena ist um 16:50 Uhr zurück im Depot und parkt den Sprinter 7.
 
-1. **Rückgabe starten.** Lena beendet in der Fuhrpark-App ihre Buchung des Sprinter 7 (RQ#1427).
+1. **Rückgabe starten.** Lena beendet in der Fuhrpark-App ihre Buchung des Sprinter 7 (RQ#1427, RQ#1634, RQ#1672).
 2. **Kilometerstand eingeben.** Lena gibt den Kilometerstand 48.213 ein (RQ#1428).
 3. **Tankstand prüfen.** Lena bestätigt, dass mehr als ein Viertel Diesel im Tank ist (RQ#1239).
 4. **Fahrzeug freigeben.** Die Fuhrpark-App gibt den Sprinter 7 für neue Buchungen frei (RQ#1429).

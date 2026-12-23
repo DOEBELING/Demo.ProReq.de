@@ -18,7 +18,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/37
 ---
 Zweigt ab in Schritt 2 des Basic Flows „Anhörungsbogen fotografieren und erfassen“ (FL#1350), wenn Lena ein Verwarnungsgeld hinter dem Scheibenwischer findet.
 
-1. **Zettel fotografieren.** Lena fotografiert das Verwarnungsgeld und schickt es an die Fuhrparkleitung (RQ#1443).
+1. **Zettel fotografieren.** Lena fotografiert das Verwarnungsgeld und schickt es an die Fuhrparkleitung (RQ#1443, RQ#1662).
 2. **Eingang sehen.** Die Fuhrpark-App legt das Foto in Petras Eingang und nennt Lena als Absenderin (RQ#1444).
 3. **Foto übernehmen.** Petra öffnet das Foto aus ihrem Eingang.
 
