@@ -29,6 +29,6 @@ msgid ""
 "Wenn eine Übergabe wiederholt wird, darf das Kundenportal keine "
 "Sammelrechnung ein zweites Mal an die Finanzbuchhaltung übergeben."
 msgstr ""
-"When a transfer is repeated, the customer portal must not hand over any "
+"When a transfer is repeated, the customer portal shall not hand over any "
 "collective invoice to the financial accounting a second time."
 

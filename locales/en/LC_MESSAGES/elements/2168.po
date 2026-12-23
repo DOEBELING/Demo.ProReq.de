@@ -29,7 +29,7 @@ msgid ""
 "Das Kundenportal muss auf „Passwort vergessen“ bei bekannten und "
 "unbekannten E-Mail-Adressen dieselbe Antwort zeigen."
 msgstr ""
-"The customer portal must show the same answer to \"Password forgotten\" "
+"The customer portal shall show the same answer to \"Password forgotten\" "
 "for known and unknown e-mail addresses."
 
 #: ../../source/elements/2168.md:13

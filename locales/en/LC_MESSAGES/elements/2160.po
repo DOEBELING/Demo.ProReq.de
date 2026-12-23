@@ -29,6 +29,6 @@ msgid ""
 "Wenn sich eine Person abmeldet, muss die Fuhrpark-App alle Daten dieser "
 "Person vom Smartphone löschen."
 msgstr ""
-"When a person signs out, the Fleet App must delete all data of this "
+"When a person signs out, the Fleet App shall delete all data of this "
 "person from the smartphone."
 

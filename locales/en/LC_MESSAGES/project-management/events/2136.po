@@ -42,7 +42,7 @@ msgstr "What comes next?"
 
 #: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:19
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:21
 msgid ""

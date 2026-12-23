@@ -42,7 +42,7 @@ msgstr "Consequences for versions and dates"
 
 #: ../../../../../elements/1000-1999/1028.md:18
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1028.md:20
 msgid ""

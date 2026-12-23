@@ -38,7 +38,7 @@ msgstr "Planning of the beta test of v2 in February"
 
 #: ../../../../../elements/1000-1999/1073.md:16
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1073.md:18
 msgid "Der Termin steht noch aus."

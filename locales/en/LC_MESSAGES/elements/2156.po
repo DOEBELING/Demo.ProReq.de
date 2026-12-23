@@ -29,8 +29,8 @@ msgid ""
 "Die Fuhrpark-App muss die Kennung des Firmenkontos als Benutzernamen "
 "verwenden."
 msgstr ""
-"The Fleet App must use the identifier of the company account as the user "
-"name."
+"The Fleet App shall use the identifier of the company account as the user"
+" name."
 
 #: ../../source/elements/2156.md:13
 msgid "Erläuterung und Abgrenzung"

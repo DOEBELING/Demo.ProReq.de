@@ -38,7 +38,7 @@ msgstr "Which fields does accounting need?"
 
 #: ../../../../../elements/1000-1999/1067.md:16
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1067.md:18
 msgid "Die Buchhaltung braucht Aktenzeichen, Betrag und Fälligkeit; mehr nicht."

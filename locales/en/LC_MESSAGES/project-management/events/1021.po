@@ -46,7 +46,7 @@ msgstr "Risks from the view of all parties"
 
 #: ../../../../../elements/1000-1999/1021.md:19
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1021.md:21
 msgid "Das Product Goal heißt „Jede Fahrt hat einen Namen“ (GO#1001)."

@@ -29,6 +29,6 @@ msgid ""
 "Die Fuhrpark-App muss der angemeldeten Person ihren Vornamen und "
 "Nachnamen zeigen."
 msgstr ""
-"The Fleet App must show the signed-in person their first name and last "
+"The Fleet App shall show the signed-in person their first name and last "
 "name."
 

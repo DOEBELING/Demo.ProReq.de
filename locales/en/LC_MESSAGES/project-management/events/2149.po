@@ -30,7 +30,7 @@ msgstr "**Agenda**"
 
 #: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:15
 msgid "Warum können Frühtouren kein Fahrzeug am Vorabend reservieren?"
-msgstr "Why can early tours not reserve a vehicle the evening before?"
+msgstr "Why can early routes not reserve a vehicle the evening before?"
 
 #: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:16
 msgid "Was steht im freigegebenen Konzept?"
@@ -42,7 +42,7 @@ msgstr "What happens next?"
 
 #: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:19
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:21
 msgid ""
@@ -51,7 +51,7 @@ msgid ""
 " nicht im Preis drin? Das war doch besprochen.“"
 msgstr ""
 "Heiko Bleifuß (PE#1105) calls because Dennis Brandt (PE#1109) again could"
-" not reserve a vehicle for his tour at 5:30. Quote: \"Was that not part "
+" not reserve a vehicle for his route at 5:30. Quote: \"Was that not part "
 "of the price? We talked about it.\""
 
 #: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:22

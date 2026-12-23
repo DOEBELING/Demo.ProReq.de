@@ -29,6 +29,6 @@ msgid ""
 "Wenn ein Geschäftskunde einen Zugang sperrt, muss das Kundenportal alle "
 "Sitzungen dieses Zugangs innerhalb einer Minute beenden."
 msgstr ""
-"When a business customer blocks an account, the customer portal must end "
-"all sessions of this account within one minute."
+"When a business customer blocks an account, the customer portal shall end"
+" all sessions of this account within one minute."
 

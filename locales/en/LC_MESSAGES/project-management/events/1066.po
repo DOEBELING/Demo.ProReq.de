@@ -40,7 +40,7 @@ msgstr "Open points from Sprint Review 1"
 
 #: ../../../../../elements/1000-1999/1066.md:17
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1066.md:19
 msgid ""
