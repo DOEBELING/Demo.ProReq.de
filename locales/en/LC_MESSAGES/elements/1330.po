@@ -85,10 +85,10 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1330.md:27
 msgid ""
 "**Haken zeigen.** Die Fuhrpark-App zeigt Lena den Haken am Schlüsselbrett, "
-"an dem der Schlüssel hängt (RQ#1403)."
+"an dem der Schlüssel hängt (RQ#1403, RQ#1633)."
 msgstr ""
 "**Show the hook.** The Fleet App shows Lena the hook on the key board where"
-" the key hangs (RQ#1403)."
+" the key hangs (RQ#1403, RQ#1633)."
 
 #: ../../../../../elements/1000-1999/1330.md:28
 msgid ""

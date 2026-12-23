@@ -34,9 +34,11 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1360.md:20
 msgid ""
-"**Fall öffnen.** Petra öffnet am 19.03.2026 den bestätigten Fall von "
-"Dennis."
-msgstr "**Open the case.** On 19.03.2026, Petra opens Dennis's confirmed case."
+"**Fall öffnen.** Petra öffnet am 19.03.2026 den bestätigten Fall von Dennis"
+" (RQ#1639)."
+msgstr ""
+"**Open the case.** On 19.03.2026, Petra opens Dennis's confirmed case "
+"(RQ#1639)."
 
 #: ../../../../../elements/1000-1999/1360.md:21
 msgid ""

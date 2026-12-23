@@ -47,10 +47,11 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1332.md:21
 msgid ""
 "**Hinweis erhalten.** Die Fuhrpark-App meldet Lena um 7:12 Uhr über den "
-"Push-Dienst der Mobilplattformen, dass der Caddy 3 frei ist (RQ#1411)."
+"Push-Dienst der Mobilplattformen, dass der Caddy 3 frei ist (RQ#1411, "
+"RQ#1663)."
 msgstr ""
 "**Get a notice.** At 7:12, the Fleet App tells Lena through the Push "
-"service of the mobile platforms that Caddy 3 is free (RQ#1411)."
+"service of the mobile platforms that Caddy 3 is free (RQ#1411, RQ#1663)."
 
 #: ../../../../../elements/1000-1999/1332.md:23
 msgid "Lena wählt den Caddy 3."

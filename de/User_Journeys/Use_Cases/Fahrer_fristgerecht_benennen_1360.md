@@ -19,7 +19,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/31
 ---
 Auslöser: Dennis hat die Fahrt bestätigt. Die Frist des Anhörungsbogens endet am 24.03.2026.
 
-1. **Fall öffnen.** Petra öffnet am 19.03.2026 den bestätigten Fall von Dennis.
+1. **Fall öffnen.** Petra öffnet am 19.03.2026 den bestätigten Fall von Dennis (RQ#1639).
 2. **Antwort vorbereiten.** Die Fuhrpark-App füllt die Angaben zu Dennis für die Antwort aus (RQ#1455).
 3. **Antwort prüfen.** Petra prüft Name und Anschrift von Dennis.
 4. **Antwort senden.** Petra schickt die Antwort an die Bußgeldstelle Fürth (RQ#1236).
