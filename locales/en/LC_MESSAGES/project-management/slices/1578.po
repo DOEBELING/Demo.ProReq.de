@@ -453,19 +453,6 @@ msgstr "Implementation of the flows: 1 verified, 2 implemented."
 msgid "Akzeptanzkriterien"
 msgstr "Acceptance criteria"
 
-#: ../../source/project-management/slices/1578.md:133
-#, python-brace-format
-msgid ""
-"{need}`TC#1516 [[title]] <1516>`. Erwartet: Die App nennt die Buchung von"
-" „fahrer-02“. Nach der Zuordnung kommt innerhalb von 5 Minuten eine "
-"Nachricht für „fahrer-02“ an. Nach seiner Antwort steht der Fall auf "
-"„Fahrer ermittelt“."
-msgstr ""
-"{need}`TC#1516 [[title]] <1516>`. Expected: the app names the booking of "
-"“fahrer-02”. After the assignment, a message for “fahrer-02” arrives "
-"within 5 minutes. After his answer, the case has the status “Driver "
-"found”."
-
 #: ../../source/project-management/slices/1578.md:134
 #, python-brace-format
 msgid ""
@@ -476,17 +463,6 @@ msgstr ""
 "{need}`TC#1517 [[title]] <1517>`. Expected: the app shows “no booking at "
 "the time of the offence” and the bookings until 6:00 and from 9:30. The "
 "query appears for “dispo-01”."
-
-#: ../../source/project-management/slices/1578.md:135
-#, python-brace-format
-msgid ""
-"{need}`TC#1518 [[title]] <1518>`. Erwartet: Die App lehnt „nein“ ab und "
-"nimmt „Übergabe 14 Uhr“ an. Die Fuhrparkleitung sieht die Begründung "
-"neben der Buchung."
-msgstr ""
-"{need}`TC#1518 [[title]] <1518>`. Expected: the app rejects “no” and "
-"accepts “Handover 14:00”. Fleet management sees the reason next to the "
-"booking."
 
 #: ../../source/project-management/slices/1578.md:137
 msgid ""
@@ -540,3 +516,20 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"{need}`TC#1516 [[title]] <1516>`. Erwartet: Die App nennt die Buchung von"
+" „fahrer-02“. Innerhalb von 5 Minuten kommt eine Nachricht für "
+"„fahrer-02“ an. Der Fall steht auf „Fahrer ermittelt“."
+msgstr ""
+"{need}`TC#1516 [[title]] <1516>`. Expected: The app names the booking of "
+"“fahrer-02”. Within 5 minutes, a message for “fahrer-02” arrives. The "
+"case has the status “Driver found”."
+
+msgid ""
+"{need}`TC#1518 [[title]] <1518>`. Erwartet: Die App lehnt „nein“ ab. Die "
+"App nimmt „Übergabe 14 Uhr“ an. Die Fuhrparkleitung sieht die Begründung "
+"neben der Buchung."
+msgstr ""
+"{need}`TC#1518 [[title]] <1518>`. Expected: The app rejects “no”. The app"
+" accepts “Handover 2 pm”. Fleet management sees the reason next to the "
+"booking."

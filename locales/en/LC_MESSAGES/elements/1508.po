@@ -58,28 +58,6 @@ msgstr "Test account “dispo-01” with the dispatcher role; new end 18:30."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1508.md:26
-msgid ""
-"Erwartet: Um 17:29 Uhr ist „N-TE 107“ nicht markiert, ab 17:30 Uhr als "
-"überfällig. Nach der Verlängerung endet die Buchung um 18:30 Uhr, und die"
-" Markierung ist weg (RQ#1425, RQ#1426)."
-msgstr ""
-"Expected: At 17:29, “N-TE 107” is not marked; from 17:30 it is marked as "
-"overdue. After the extension, the booking ends at 18:30, and the mark is "
-"gone (RQ#1425, RQ#1426)."
-
-#: ../../../../../elements/1000-1999/1508.md:16
-msgid "Die Disponentin öffnet die Übersicht um 17:29 Uhr."
-msgstr "The dispatcher opens the overview at 17:29."
-
-#: ../../../../../elements/1000-1999/1508.md:17
-msgid "Die Uhr springt auf 17:30 Uhr."
-msgstr "The clock jumps to 17:30."
-
-#: ../../../../../elements/1000-1999/1508.md:18
-msgid "Die Disponentin verschiebt das Ende auf 18:30 Uhr."
-msgstr "The dispatcher moves the end to 18:30."
-
 #: ../../source/elements/1508.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -273,3 +251,22 @@ msgstr "The dispatcher shall be able to move the end of a running booking."
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid "**Übersicht öffnen.** dispo-01 öffnet die Übersicht um 17:29 Uhr."
+msgstr "**Open the overview.** dispo-01 opens the overview at 17:29."
+
+msgid "Erwartet: „N-TE 107“ ist nicht markiert."
+msgstr "Expected: “N-TE 107” is not marked."
+
+msgid "**Uhr weiterstellen.** Die Uhr springt auf 17:30 Uhr (RQ#1425)."
+msgstr "**Move the clock on.** The clock jumps to 17:30 (RQ#1425)."
+
+msgid "Erwartet: „N-TE 107“ ist als überfällig markiert."
+msgstr "Expected: “N-TE 107” is marked as overdue."
+
+msgid ""
+"**Ende verschieben.** dispo-01 verschiebt das Ende auf 18:30 Uhr "
+"(RQ#1426)."
+msgstr "**Move the end.** dispo-01 moves the end to 18:30 (RQ#1426)."
+
+msgid "Erwartet: Die Buchung endet um 18:30 Uhr, und die Markierung ist weg."
+msgstr "Expected: The booking ends at 18:30, and the mark is gone."

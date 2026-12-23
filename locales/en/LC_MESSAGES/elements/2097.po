@@ -52,38 +52,6 @@ msgstr "Test accounts \"fahrerin-01\" and \"kunde-01\"; recipient \"Dr. Muster\"
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2097.md:26
-msgid ""
-"Erwartet: In Schritt 1 stehen Abholort, Zielort und Zeitfenster da. Nach "
-"Schritt 2 zeigt das Kundenportal in höchstens einer Minute „abgeholt“. In"
-" Schritt 3 verlangt die Fuhrpark-App die Unterschrift. Nach Schritt 4 "
-"zeigt das Kundenportal „zugestellt“ und „Dr. Muster“ (RQ#2080, RQ#2081, "
-"RQ#2082, RQ#2083, RQ#2084)."
-msgstr ""
-"Expected: In step 1, the pickup place, the destination and the time slot "
-"are shown. After step 2, the customer portal shows \"picked up\" within "
-"one minute. In step 3, the Fleet App asks for the signature. After step "
-"4, the customer portal shows \"delivered\" and \"Dr. Muster\" (RQ#2080, "
-"RQ#2081, RQ#2082, RQ#2083, RQ#2084)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Abholung_und_Zustellung_mit_Unterschrift_2097.md:16
-msgid "„fahrerin-01“ öffnet die Kurieraufträge der Tour."
-msgstr "\"fahrerin-01\" opens the courier orders of the route."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Abholung_und_Zustellung_mit_Unterschrift_2097.md:17
-msgid "„fahrerin-01“ meldet die Abholung von „A-1003“."
-msgstr "\"fahrerin-01\" reports the pickup of \"A-1003\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Abholung_und_Zustellung_mit_Unterschrift_2097.md:18
-msgid "„fahrerin-01“ meldet die Zustellung ohne Unterschrift."
-msgstr "\"fahrerin-01\" reports the delivery without a signature."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Abholung_und_Zustellung_mit_Unterschrift_2097.md:19
-msgid ""
-"„Dr. Muster“ unterschreibt, und „fahrerin-01“ meldet die Zustellung noch "
-"einmal."
-msgstr "\"Dr. Muster\" signs, and \"fahrerin-01\" reports the delivery again."
-
 #: ../../source/elements/2097.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -246,3 +214,42 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Kurieraufträge öffnen.** „fahrerin-01“ öffnet die Kurieraufträge der "
+"Tour (RQ#2080)."
+msgstr ""
+"**Open the courier orders.** “fahrerin-01” opens the courier orders of "
+"the route (RQ#2080)."
+
+msgid "Erwartet: Abholort, Zielort und Zeitfenster stehen da."
+msgstr "Expected: The pickup place, the destination and the time slot are shown."
+
+msgid ""
+"**Abholung melden.** „fahrerin-01“ meldet die Abholung von „A-1003“ "
+"(RQ#2081, RQ#2084)."
+msgstr ""
+"**Report the pickup.** “fahrerin-01” reports the pickup of “A-1003” "
+"(RQ#2081, RQ#2084)."
+
+msgid "Erwartet: Das Kundenportal zeigt in höchstens einer Minute „abgeholt“."
+msgstr "Expected: The customer portal shows “picked up” within one minute."
+
+msgid ""
+"**Ohne Unterschrift zustellen.** „fahrerin-01“ meldet die Zustellung ohne"
+" Unterschrift (RQ#2082)."
+msgstr ""
+"**Deliver without a signature.** “fahrerin-01” reports the delivery "
+"without a signature (RQ#2082)."
+
+msgid "Erwartet: Die Fuhrpark-App verlangt die Unterschrift."
+msgstr "Expected: The Fleet App asks for the signature."
+
+msgid ""
+"**Mit Unterschrift zustellen.** „Dr. Muster“ unterschreibt, und "
+"„fahrerin-01“ meldet die Zustellung noch einmal (RQ#2083)."
+msgstr ""
+"**Deliver with a signature.** “Dr. Muster” signs, and “fahrerin-01” "
+"reports the delivery again (RQ#2083)."
+
+msgid "Erwartet: Das Kundenportal zeigt „zugestellt“ und „Dr. Muster“."
+msgstr "Expected: The customer portal shows “delivered” and “Dr. Muster”."

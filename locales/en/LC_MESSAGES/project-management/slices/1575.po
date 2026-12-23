@@ -436,17 +436,6 @@ msgstr "Implementation of the flows: 1 verified, 2 implemented."
 msgid "Akzeptanzkriterien"
 msgstr "Acceptance criteria"
 
-#: ../../source/project-management/slices/1575.md:128
-#, python-brace-format
-msgid ""
-"{need}`TC#1509 [[title]] <1509>`. Erwartet: Die App lehnt 47.999 ab und "
-"nimmt 48.213 an. „N-TE 107“ ist nach höchstens 10 Sekunden in der "
-"Übersicht frei."
-msgstr ""
-"{need}`TC#1509 [[title]] <1509>`. Expected: the app rejects 47,999 and "
-"accepts 48,213. After at most 10 seconds, “N-TE 107” is free in the "
-"overview."
-
 #: ../../source/project-management/slices/1575.md:129
 #, python-brace-format
 msgid ""
@@ -457,17 +446,6 @@ msgstr ""
 "{need}`TC#1510 [[title]] <1510>`. Expected: the app accepts five photos "
 "and rejects the sixth. Fleet management gets a message with five photos "
 "on the same day."
-
-#: ../../source/project-management/slices/1575.md:130
-#, python-brace-format
-msgid ""
-"{need}`TC#1511 [[title]] <1511>`. Erwartet: Um 17:14 Uhr kommt keine "
-"Nachricht, um 17:15 Uhr genau eine Nachricht für „fahrerin-01“ beim Mock "
-"des Push-Dienstes an."
-msgstr ""
-"{need}`TC#1511 [[title]] <1511>`. Expected: at 17:14 no message arrives; "
-"at 17:15 exactly one message for “fahrerin-01” arrives at the mock of the"
-" push service."
 
 #: ../../source/project-management/slices/1575.md:132
 msgid ""
@@ -521,3 +499,19 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"{need}`TC#1509 [[title]] <1509>`. Erwartet: Die App lehnt 47.999 ab. Die "
+"App nimmt 48.213 an. „N-TE 107“ ist nach höchstens 10 Sekunden in der "
+"Übersicht frei."
+msgstr ""
+"{need}`TC#1509 [[title]] <1509>`. Expected: The app rejects 47,999. The "
+"app accepts 48,213. “N-TE 107” is free in the overview after 10 seconds "
+"at most."
+
+msgid ""
+"{need}`TC#1511 [[title]] <1511>`. Erwartet: Es kommt keine Nachricht an. "
+"Beim Mock des Push-Dienstes kommt genau eine Nachricht für „fahrerin-01“ "
+"an."
+msgstr ""
+"{need}`TC#1511 [[title]] <1511>`. Expected: No message arrives. Exactly "
+"one message for “fahrerin-01” arrives at the mock of the push service."

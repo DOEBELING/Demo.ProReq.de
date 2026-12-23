@@ -65,27 +65,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1503.md:26
-msgid ""
-"Erwartet: Die App nennt „N-TE 103“ um 7:15 Uhr. Um 7:12 Uhr kommt beim "
-"Mock des Push-Dienstes genau eine Nachricht für „fahrerin-01“ an "
-"(RQ#1410, RQ#1411)."
-msgstr ""
-"Expected: The app names “N-TE 103” at 7:15. At 7:12 exactly one message "
-"for “fahrerin-01” arrives at the push service mock (RQ#1410, RQ#1411)."
-
-#: ../../../../../elements/1000-1999/1503.md:16
-msgid "Die Fahrerin öffnet die Liste der freien Fahrzeuge."
-msgstr "The driver opens the list of free vehicles."
-
-#: ../../../../../elements/1000-1999/1503.md:17
-msgid "Die Fahrerin bittet um eine Nachricht für „N-TE 103“."
-msgstr "The driver asks for a message for \"N-TE 103\"."
-
-#: ../../../../../elements/1000-1999/1503.md:18
-msgid "Das zweite Testkonto gibt „N-TE 103“ zurück."
-msgstr "The second test account returns “N-TE 103”."
-
 #: ../../source/elements/1503.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -280,3 +259,31 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Freie Fahrzeuge öffnen.** fahrerin-01 öffnet die Liste der freien "
+"Fahrzeuge (RQ#1410)."
+msgstr ""
+"**Open the free vehicles.** fahrerin-01 opens the list of free vehicles "
+"(RQ#1410)."
+
+msgid "Erwartet: Die App nennt „N-TE 103“ um 7:15 Uhr."
+msgstr "Expected: The app names “N-TE 103” at 7:15."
+
+msgid ""
+"**Um Nachricht bitten.** fahrerin-01 bittet um eine Nachricht für „N-TE "
+"103“."
+msgstr "**Ask for a message.** fahrerin-01 asks for a message for “N-TE 103”."
+
+msgid ""
+"**Fahrzeug zurückgeben.** Das zweite Testkonto gibt „N-TE 103“ um 7:12 "
+"Uhr zurück (RQ#1411)."
+msgstr ""
+"**Return the vehicle.** The second test account returns “N-TE 103” at "
+"7:12 (RQ#1411)."
+
+msgid ""
+"Erwartet: Um 7:12 Uhr kommt beim Mock des Push-Dienstes genau eine "
+"Nachricht für „fahrerin-01“ an."
+msgstr ""
+"Expected: At 7:12 exactly one message for “fahrerin-01” arrives at the "
+"mock of the push service."

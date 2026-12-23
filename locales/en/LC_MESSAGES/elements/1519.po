@@ -64,28 +64,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1519.md:26
-msgid ""
-"Erwartet: Die Antwort enthält Name und Anschrift aus den Stammdaten. Der "
-"Fall zeigt das Versanddatum 19.03.2026. „buchhaltung-01“ hat eine "
-"Nachricht mit Beleg (RQ#1455, RQ#1456, RQ#1457)."
-msgstr ""
-"Expected: The response contains the name and address from the master "
-"data. The case shows the sending date 19.03.2026. \"buchhaltung-01\" has "
-"a message with the receipt (RQ#1455, RQ#1456, RQ#1457)."
-
-#: ../../../../../elements/1000-1999/1519.md:16
-msgid "Die Fuhrparkleitung öffnet den Fall."
-msgstr "Fleet management opens the case."
-
-#: ../../../../../elements/1000-1999/1519.md:17
-msgid "Die Fuhrparkleitung erstellt die Antwort."
-msgstr "Fleet management writes the answer."
-
-#: ../../../../../elements/1000-1999/1519.md:18
-msgid "Die Fuhrparkleitung hält das Versanddatum fest."
-msgstr "Fleet management records the date of sending."
-
 #: ../../source/elements/1519.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -303,3 +281,25 @@ msgstr ""
 #~ "visually-hidden\">verified</span></span>"
 #~ msgstr ""
 
+msgid "**Fall öffnen.** fuhrpark-01 öffnet den Fall."
+msgstr "**Open the case.** fuhrpark-01 opens the case."
+
+msgid "**Antwort erstellen.** fuhrpark-01 erstellt die Antwort (RQ#1455)."
+msgstr "**Write the answer.** fuhrpark-01 writes the answer (RQ#1455)."
+
+msgid "Erwartet: Die Antwort enthält Name und Anschrift aus den Stammdaten."
+msgstr "Expected: The answer contains the name and address from the master data."
+
+msgid ""
+"**Versanddatum festhalten.** fuhrpark-01 hält das Versanddatum fest "
+"(RQ#1456, RQ#1457)."
+msgstr ""
+"**Record the sending date.** fuhrpark-01 records the date of sending "
+"(RQ#1456, RQ#1457)."
+
+msgid ""
+"Erwartet: Der Fall zeigt das Versanddatum 19.03.2026. „buchhaltung-01“ "
+"hat eine Nachricht mit Beleg."
+msgstr ""
+"Expected: The case shows the sending date 19.03.2026. “buchhaltung-01” "
+"has a message with the receipt."

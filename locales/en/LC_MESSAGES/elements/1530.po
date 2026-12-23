@@ -64,26 +64,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1530.md:26
-msgid ""
-"Erwartet: Jede der 30 Buchungen ist in höchstens zwei Sekunden bestätigt."
-" Keine Buchung schlägt fehl (RQ#1630)."
-msgstr ""
-"Expected: Each of the 30 bookings is confirmed in at most two seconds. No"
-" booking fails (RQ#1630)."
-
-#: ../../../../../elements/1000-1999/1530.md:16
-msgid "Das Lastwerkzeug meldet 30 Testkonten innerhalb einer Minute an."
-msgstr "The load tool signs in 30 test accounts within one minute."
-
-#: ../../../../../elements/1000-1999/1530.md:17
-msgid "Jedes Testkonto bucht ein anderes freies Fahrzeug."
-msgstr "Each test account books a different free vehicle."
-
-#: ../../../../../elements/1000-1999/1530.md:18
-msgid "Das Lastwerkzeug misst die Zeit vom Tippen bis zur Bestätigung."
-msgstr "The load tool measures the time from the tap to the confirmation."
-
 #: ../../source/elements/1530.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -280,3 +260,29 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Testkonten anmelden.** Das Lastwerkzeug meldet 30 Testkonten innerhalb "
+"einer Minute an."
+msgstr ""
+"**Sign in the test accounts.** The load tool signs in 30 test accounts "
+"within one minute."
+
+msgid ""
+"**Gleichzeitig buchen.** Jedes Testkonto bucht ein anderes freies "
+"Fahrzeug."
+msgstr ""
+"**Book at the same time.** Each test account books a different free "
+"vehicle."
+
+msgid "Erwartet: Keine Buchung schlägt fehl."
+msgstr "Expected: No booking fails."
+
+msgid ""
+"**Zeit messen.** Das Lastwerkzeug misst die Zeit vom Tippen bis zur "
+"Bestätigung (RQ#1630)."
+msgstr ""
+"**Measure the time.** The load tool measures the time from the tap to the"
+" confirmation (RQ#1630)."
+
+msgid "Erwartet: Jede der 30 Buchungen ist in höchstens zwei Sekunden bestätigt."
+msgstr "Expected: Each of the 30 bookings is confirmed in at most two seconds."

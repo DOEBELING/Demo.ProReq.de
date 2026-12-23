@@ -64,27 +64,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1509.md:26
-msgid ""
-"Erwartet: Die App lehnt 47.999 ab und nimmt 48.213 an. „N-TE 107“ ist "
-"nach höchstens 10 Sekunden in der Übersicht frei (RQ#1427, RQ#1428, "
-"RQ#1429)."
-msgstr ""
-"Expected: The app rejects 47,999 and accepts 48,213. \"N-TE 107\" is free"
-" in the overview after 10 seconds at most (RQ#1427, RQ#1428, RQ#1429)."
-
-#: ../../../../../elements/1000-1999/1509.md:16
-msgid "Die Fahrerin beendet die Buchung."
-msgstr "The driver ends the booking."
-
-#: ../../../../../elements/1000-1999/1509.md:17
-msgid "Die Fahrerin gibt 47.999 ein."
-msgstr "The driver enters 47.999."
-
-#: ../../../../../elements/1000-1999/1509.md:18
-msgid "Die Fahrerin gibt 48.213 ein und bestätigt den Tankstand."
-msgstr "The driver enters 48.213 and confirms the fuel level."
-
 #: ../../source/elements/1509.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -301,3 +280,25 @@ msgstr ""
 #~ "visually-hidden\">verified</span></span>"
 #~ msgstr ""
 
+msgid "**Buchung beenden.** fahrerin-01 beendet die Buchung (RQ#1427)."
+msgstr "**End the booking.** fahrerin-01 ends the booking (RQ#1427)."
+
+msgid "**Zu kleinen Stand eingeben.** fahrerin-01 gibt 47.999 ein (RQ#1428)."
+msgstr "**Enter too low a mileage.** fahrerin-01 enters 47,999 (RQ#1428)."
+
+msgid "Erwartet: Die App lehnt 47.999 ab."
+msgstr "Expected: The app rejects 47,999."
+
+msgid ""
+"**Richtigen Stand eingeben.** fahrerin-01 gibt 48.213 ein und bestätigt "
+"den Tankstand (RQ#1429)."
+msgstr ""
+"**Enter the right mileage.** fahrerin-01 enters 48,213 and confirms the "
+"fuel level (RQ#1429)."
+
+msgid ""
+"Erwartet: Die App nimmt 48.213 an. „N-TE 107“ ist nach höchstens 10 "
+"Sekunden in der Übersicht frei."
+msgstr ""
+"Expected: The app accepts 48,213. “N-TE 107” is free in the overview "
+"after 10 seconds at most."

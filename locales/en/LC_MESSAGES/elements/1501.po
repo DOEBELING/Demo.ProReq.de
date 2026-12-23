@@ -61,28 +61,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1501.md:26
-msgid ""
-"Erwartet: Die Buchungen 6:40–8:00 Uhr und 12:00–14:00 Uhr werden "
-"gespeichert. Die Buchung 6:40–8:01 Uhr lehnt die App mit dem Hinweis auf "
-"die Reservierung ab (RQ#1405)."
-msgstr ""
-"Expected: The bookings 6:40–8:00 and 12:00–14:00 are saved. The app "
-"rejects the booking 6:40–8:01 with a note about the reservation "
-"(RQ#1405)."
-
-#: ../../../../../elements/1000-1999/1501.md:16
-msgid "Die Fahrerin bucht „N-TE 107“ von 6:40 bis 8:01 Uhr."
-msgstr "The driver books \"N-TE 107\" from 6:40 to 8:01."
-
-#: ../../../../../elements/1000-1999/1501.md:17
-msgid "Die Fahrerin bucht „N-TE 107“ von 6:40 bis 8:00 Uhr."
-msgstr "The driver books “N-TE 107” from 6:40 to 8:00."
-
-#: ../../../../../elements/1000-1999/1501.md:18
-msgid "Eine zweite Fahrerin bucht „N-TE 107“ von 12:00 bis 14:00 Uhr."
-msgstr "A second driver books “N-TE 107” from 12:00 to 14:00."
-
 #: ../../source/elements/1501.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -267,3 +245,31 @@ msgstr ""
 #~ "visually-hidden\">verified</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Mit Überschneidung buchen.** fahrerin-01 bucht „N-TE 107“ von 6:40 bis "
+"8:01 Uhr (RQ#1405)."
+msgstr ""
+"**Book with an overlap.** fahrerin-01 books “N-TE 107” from 6:40 to 8:01 "
+"(RQ#1405)."
+
+msgid ""
+"Erwartet: Die App lehnt die Buchung mit dem Hinweis auf die Reservierung "
+"ab."
+msgstr "Expected: The app rejects the booking with a note about the reservation."
+
+msgid ""
+"**Bis zur Reservierung buchen.** fahrerin-01 bucht „N-TE 107“ von 6:40 "
+"bis 8:00 Uhr."
+msgstr ""
+"**Book until the reservation.** fahrerin-01 books “N-TE 107” from 6:40 to"
+" 8:00."
+
+msgid "Erwartet: Die App speichert die Buchung."
+msgstr "Expected: The app saves the booking."
+
+msgid ""
+"**Nach der Reservierung buchen.** Eine zweite Fahrerin bucht „N-TE 107“ "
+"von 12:00 bis 14:00 Uhr."
+msgstr ""
+"**Book after the reservation.** A second driver books “N-TE 107” from "
+"12:00 to 14:00."

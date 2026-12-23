@@ -60,30 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2133.md:26
-msgid ""
-"Erwartet: In Schritt 1 stehen zu jeder Position Datum, Strecke, "
-"Kostenstelle und Preis da. Am Zuschlag steht „14 Minuten Wartezeit“. Die "
-"Rechnung zeigt zwei Summen. In Schritt 3 stehen „kunde-01“ und die "
-"Uhrzeit der Freigabe da (RQ#2120, RQ#2121, RQ#2122, RQ#2123, RQ#2124)."
-msgstr ""
-"Expected: In step 1, every item shows the date, the route, the cost "
-"centre and the price. The surcharge says \"14 minutes of waiting time\". "
-"The invoice shows two totals. In step 3, \"kunde-01\" and the time of the"
-" approval are shown (RQ#2120, RQ#2121, RQ#2122, RQ#2123, RQ#2124)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Sammelrechnung_mit_Zuschlag_freigeben_2133.md:16
-msgid "„kunde-01“ öffnet die Sammelrechnung für Mai."
-msgstr "\"kunde-01\" opens the collective invoice for May."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Sammelrechnung_mit_Zuschlag_freigeben_2133.md:17
-msgid "„kunde-01“ gibt die Sammelrechnung frei."
-msgstr "\"kunde-01\" approves the collective invoice."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Sammelrechnung_mit_Zuschlag_freigeben_2133.md:18
-msgid "„buchhaltung-01“ öffnet dieselbe Sammelrechnung."
-msgstr "\"buchhaltung-01\" opens the same collective invoice."
-
 #: ../../source/elements/2133.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -248,3 +224,35 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Sammelrechnung öffnen.** „kunde-01“ öffnet die Sammelrechnung für Mai "
+"(RQ#2120, RQ#2121, RQ#2122)."
+msgstr ""
+"**Open the collective invoice.** “kunde-01” opens the collective invoice "
+"for May (RQ#2120, RQ#2121, RQ#2122)."
+
+msgid ""
+"Erwartet: Zu jeder Position stehen Datum, Strecke, Kostenstelle und Preis"
+" da. Am Zuschlag steht „14 Minuten Wartezeit“. Die Rechnung zeigt zwei "
+"Summen."
+msgstr ""
+"Expected: Every item shows the date, the route, the cost centre and the "
+"price. The surcharge says “14 minutes of waiting time”. The invoice shows"
+" two totals."
+
+msgid ""
+"**Sammelrechnung freigeben.** „kunde-01“ gibt die Sammelrechnung frei "
+"(RQ#2123)."
+msgstr ""
+"**Approve the collective invoice.** “kunde-01” approves the collective "
+"invoice (RQ#2123)."
+
+msgid ""
+"**Freigabe ansehen.** „buchhaltung-01“ öffnet dieselbe Sammelrechnung "
+"(RQ#2124)."
+msgstr ""
+"**Look at the approval.** “buchhaltung-01” opens the same collective "
+"invoice (RQ#2124)."
+
+msgid "Erwartet: „kunde-01“ und die Uhrzeit der Freigabe stehen da."
+msgstr "Expected: “kunde-01” and the time of the approval are shown."

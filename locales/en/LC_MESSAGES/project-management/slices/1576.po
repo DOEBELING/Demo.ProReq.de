@@ -485,15 +485,6 @@ msgstr ""
 "details of the test photo and the deadline 24.03.2026. The case has the "
 "photo as a receipt, byte for byte the same as the test photo."
 
-#: ../../source/project-management/slices/1576.md:131
-#, python-brace-format
-msgid ""
-"{need}`TC#1515 [[title]] <1515>`. Erwartet: Im Eingang der "
-"Fuhrparkleitung liegt ein Foto mit „fahrerin-01“ als Absenderin."
-msgstr ""
-"{need}`TC#1515 [[title]] <1515>`. Expected: fleet management's inbox has "
-"a photo with “fahrerin-01” as the sender."
-
 #: ../../source/project-management/slices/1576.md:133
 msgid ""
 "Zum Teilen, Zusammenlegen oder neu Schätzen dieses Slices den Auftrag in "
@@ -552,3 +543,9 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"{need}`TC#1515 [[title]] <1515>`. Erwartet: Im Eingang liegt ein Foto mit"
+" „fahrerin-01“ als Absenderin."
+msgstr ""
+"{need}`TC#1515 [[title]] <1515>`. Expected: In the inbox there is a photo"
+" with “fahrerin-01” as the sender."

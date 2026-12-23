@@ -62,38 +62,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1507.md:26
-msgid ""
-"Erwartet: Die Disponentin sieht 38 Fahrzeuge mit Zustand, bei „N-TE 107“ "
-"die buchende Person und 17:00 Uhr. Die neue Buchung erscheint in "
-"höchstens 10 Sekunden. Die Fahrerin sieht die Zustände, aber keine Namen "
-"(RQ#1420, RQ#1421, RQ#1422, RQ#1423)."
-msgstr ""
-"Expected: The dispatcher sees 38 vehicles with their status, and for "
-"“N-TE 107” the person who booked it and 17:00 The new booking appears "
-"within 10 seconds at most. The driver sees the statuses, but no names "
-"(RQ#1420, RQ#1421, RQ#1422, RQ#1423)."
-
-#: ../../../../../elements/1000-1999/1507.md:16
-msgid "Die Disponentin öffnet die Übersicht."
-msgstr "The dispatcher opens the overview."
-
-#: ../../../../../elements/1000-1999/1507.md:17
-msgid "Die Disponentin öffnet „N-TE 107“."
-msgstr "The dispatcher opens \"N-TE 107\"."
-
-#: ../../../../../elements/1000-1999/1507.md:18
-msgid ""
-"Ein zweites Testkonto bucht „N-TE 103“; die Disponentin misst die Zeit "
-"bis zur Anzeige."
-msgstr ""
-"A second test account books “N-TE 103”; the dispatcher measures the time "
-"until it is shown."
-
-#: ../../../../../elements/1000-1999/1507.md:19
-msgid "Die Fahrerin öffnet „N-TE 107“."
-msgstr "The driver opens “N-TE 107”."
-
 #: ../../source/elements/1507.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -326,3 +294,30 @@ msgstr ""
 #~ "visually-hidden\">verified</span></span>"
 #~ msgstr ""
 
+msgid "**Übersicht öffnen.** dispo-01 öffnet die Übersicht (RQ#1420)."
+msgstr "**Open the overview.** dispo-01 opens the overview (RQ#1420)."
+
+msgid "Erwartet: dispo-01 sieht 38 Fahrzeuge mit Zustand."
+msgstr "Expected: dispo-01 sees 38 vehicles with their status."
+
+msgid "**Gebuchtes Fahrzeug öffnen.** dispo-01 öffnet „N-TE 107“ (RQ#1421)."
+msgstr "**Open a booked vehicle.** dispo-01 opens “N-TE 107” (RQ#1421)."
+
+msgid "Erwartet: dispo-01 sieht die buchende Person und 17:00 Uhr."
+msgstr "Expected: dispo-01 sees the person who booked it and 17:00."
+
+msgid ""
+"**Neue Buchung abwarten.** Ein zweites Testkonto bucht „N-TE 103“; "
+"dispo-01 misst die Zeit bis zur Anzeige (RQ#1423)."
+msgstr ""
+"**Wait for a new booking.** A second test account books “N-TE 103”; "
+"dispo-01 measures the time until it is shown (RQ#1423)."
+
+msgid "Erwartet: Die neue Buchung erscheint in höchstens 10 Sekunden."
+msgstr "Expected: The new booking appears within 10 seconds at most."
+
+msgid "**Als Fahrerin öffnen.** fahrerin-01 öffnet „N-TE 107“ (RQ#1422)."
+msgstr "**Open it as a driver.** fahrerin-01 opens “N-TE 107” (RQ#1422)."
+
+msgid "Erwartet: fahrerin-01 sieht die Zustände, aber keine Namen."
+msgstr "Expected: fahrerin-01 sees the statuses, but no names."

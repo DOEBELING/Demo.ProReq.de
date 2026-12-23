@@ -60,27 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1524.md:26
-msgid ""
-"Erwartet: Nach der Anmeldung nimmt die Fahrerin teil; nach dem Austritt "
-"ist sie nicht mehr unter den Kandidaten der Fuhrparkleitung (RQ#1469, "
-"RQ#1470)."
-msgstr ""
-"Expected: After signing up, the driver takes part; after leaving, she is "
-"no longer among fleet management's candidates (RQ#1469, RQ#1470)."
-
-#: ../../../../../elements/1000-1999/1524.md:16
-msgid "Die Fahrerin meldet sich an."
-msgstr "The driver signs in."
-
-#: ../../../../../elements/1000-1999/1524.md:17
-msgid "Die Fahrerin beendet die Teilnahme."
-msgstr "The driver ends the participation."
-
-#: ../../../../../elements/1000-1999/1524.md:18
-msgid "Die Fuhrparkleitung öffnet die Kandidaten."
-msgstr "Fleet management opens the candidates."
-
 #: ../../source/elements/1524.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -282,3 +261,17 @@ msgstr ""
 #~ "implemented</span></span>"
 #~ msgstr ""
 
+msgid "**Teilnahme anmelden.** fahrerin-01 meldet sich an (RQ#1469)."
+msgstr "**Join the scheme.** fahrerin-01 signs up (RQ#1469)."
+
+msgid "Erwartet: fahrerin-01 nimmt teil."
+msgstr "Expected: fahrerin-01 takes part."
+
+msgid "**Teilnahme beenden.** fahrerin-01 beendet die Teilnahme (RQ#1470)."
+msgstr "**End the participation.** fahrerin-01 ends the participation (RQ#1470)."
+
+msgid "**Kandidaten öffnen.** Die Fuhrparkleitung öffnet die Kandidaten."
+msgstr "**Open the candidates.** Fleet management opens the candidates."
+
+msgid "Erwartet: fahrerin-01 ist nicht mehr unter den Kandidaten."
+msgstr "Expected: fahrerin-01 is no longer among the candidates."

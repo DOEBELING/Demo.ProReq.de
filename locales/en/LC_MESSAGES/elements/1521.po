@@ -60,22 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1521.md:26
-msgid ""
-"Erwartet: Am 18.03. kommt keine Warnung. Am 19.03. kommt genau eine "
-"Nachricht für „fuhrpark-01“ beim Mock des Push-Dienstes an (RQ#1460)."
-msgstr ""
-"Expected: On 18.03. no warning comes. On 19.03. exactly one message for "
-"“fuhrpark-01” arrives at the mock of the push service (RQ#1460)."
-
-#: ../../../../../elements/1000-1999/1521.md:16
-msgid "Die Uhr springt auf den 18.03.2026, 8:00 Uhr."
-msgstr "The clock jumps to 18.03.2026, 8:00."
-
-#: ../../../../../elements/1000-1999/1521.md:17
-msgid "Die Uhr springt auf den 19.03.2026, 8:00 Uhr."
-msgstr "The clock jumps to 19.03.2026, 8:00."
-
 #: ../../source/elements/1521.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -260,3 +244,22 @@ msgstr ""
 #~ "visually-hidden\">verified</span></span>"
 #~ msgstr ""
 
+msgid "**Vier Arbeitstage vorher.** Die Uhr springt auf den 18.03.2026, 8:00 Uhr."
+msgstr "**Four working days before.** The clock jumps to 18.03.2026, 8:00."
+
+msgid "Erwartet: Es kommt keine Warnung an."
+msgstr "Expected: No warning arrives."
+
+msgid ""
+"**Drei Arbeitstage vorher.** Die Uhr springt auf den 19.03.2026, 8:00 Uhr"
+" (RQ#1460)."
+msgstr ""
+"**Three working days before.** The clock jumps to 19.03.2026, 8:00 "
+"(RQ#1460)."
+
+msgid ""
+"Erwartet: Beim Mock des Push-Dienstes kommt genau eine Nachricht für "
+"„fuhrpark-01“ an."
+msgstr ""
+"Expected: Exactly one message for “fuhrpark-01” arrives at the mock of "
+"the push service."

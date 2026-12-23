@@ -56,30 +56,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2134.md:26
-msgid ""
-"Erwartet: In Schritt 2 stehen die Frage und „A-1007“ zusammen da. Nach "
-"Schritt 3 hat „kunde-01“ eine Nachricht, und die Position zeigt "
-"„Prothetik“ (RQ#2125, RQ#2126, RQ#2127, RQ#2128)."
-msgstr ""
-"Expected: In step 2, the question and \"A-1007\" are shown together. "
-"After step 3, \"kunde-01\" has a message, and the item shows "
-"\"Prothetik\" (RQ#2125, RQ#2126, RQ#2127, RQ#2128)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Falsche_Kostenstelle_berichtigen_2134.md:16
-msgid "„kunde-01“ stellt zur Position „A-1007“ die Frage nach der Kostenstelle."
-msgstr ""
-"\"kunde-01\" asks the question about the cost centre at the item "
-"\"A-1007\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Falsche_Kostenstelle_berichtigen_2134.md:17
-msgid "„buchhaltung-01“ öffnet die Frage."
-msgstr "\"buchhaltung-01\" opens the question."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Falsche_Kostenstelle_berichtigen_2134.md:18
-msgid "„buchhaltung-01“ ändert die Kostenstelle auf „Prothetik“."
-msgstr "\"buchhaltung-01\" changes the cost centre to \"Prothetik\"."
-
 #: ../../source/elements/2134.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -216,3 +192,27 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Frage stellen.** „kunde-01“ stellt zur Position „A-1007“ die Frage nach"
+" der Kostenstelle (RQ#2125)."
+msgstr ""
+"**Ask a question.** “kunde-01” asks the question about the cost centre at"
+" the item “A-1007” (RQ#2125)."
+
+msgid "**Frage öffnen.** „buchhaltung-01“ öffnet die Frage (RQ#2126)."
+msgstr "**Open the question.** “buchhaltung-01” opens the question (RQ#2126)."
+
+msgid "Erwartet: Die Frage und „A-1007“ stehen zusammen da."
+msgstr "Expected: The question and “A-1007” are shown together."
+
+msgid ""
+"**Kostenstelle ändern.** „buchhaltung-01“ ändert die Kostenstelle auf "
+"„Prothetik“ (RQ#2127, RQ#2128)."
+msgstr ""
+"**Change the cost centre.** “buchhaltung-01” changes the cost centre to "
+"“Prothetik” (RQ#2127, RQ#2128)."
+
+msgid ""
+"Erwartet: „kunde-01“ hat eine Nachricht, und die Position zeigt "
+"„Prothetik“."
+msgstr "Expected: “kunde-01” has a message, and the item shows “Prothetik”."

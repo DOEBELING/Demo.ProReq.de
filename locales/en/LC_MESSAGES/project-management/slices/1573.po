@@ -406,19 +406,6 @@ msgstr "Implementation of the flows: 1 verified, 1 implemented."
 msgid "Akzeptanzkriterien"
 msgstr "Acceptance criteria"
 
-#: ../../source/project-management/slices/1573.md:120
-#, python-brace-format
-msgid ""
-"{need}`TC#1505 [[title]] <1505>`. Erwartet: Die Reservierung für den "
-"10.11. wird gespeichert, und beim Mock des Push-Dienstes kommt innerhalb "
-"einer Minute eine Nachricht für „fahrerin-01“ an. Den Beginn am 11.11. "
-"bietet die App nicht an."
-msgstr ""
-"{need}`TC#1505 [[title]] <1505>`. Expected: the reservation for 10.11. is"
-" saved, and the mock of the push service receives a message for "
-"“fahrerin-01” within one minute. The app does not offer the start on "
-"11.11."
-
 #: ../../source/project-management/slices/1573.md:121
 #, python-brace-format
 msgid ""
@@ -480,3 +467,12 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"{need}`TC#1505 [[title]] <1505>`. Erwartet: Die App bietet diesen Beginn "
+"nicht an. Die Reservierung für den 10.11. ist gespeichert, und beim Mock "
+"des Push-Dienstes kommt innerhalb einer Minute eine Nachricht für "
+"„fahrerin-01“ an."
+msgstr ""
+"{need}`TC#1505 [[title]] <1505>`. Expected: The app does not offer this "
+"start. The reservation for 10.11. is saved, and within one minute a "
+"message for “fahrerin-01” arrives at the mock of the push service."

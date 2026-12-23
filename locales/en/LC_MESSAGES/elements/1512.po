@@ -62,28 +62,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1512.md:26
-msgid ""
-"Erwartet: Die App zeigt die vier Angaben des Testfotos und die Frist "
-"24.03.2026. Der Fall hat das Foto als Beleg, Byte für Byte gleich dem "
-"Testfoto (RQ#1435, RQ#1436, RQ#1437, RQ#1438, RQ#1439)."
-msgstr ""
-"Expected: The app shows the four details of the test photo and the "
-"deadline 24.03.2026. The case has the photo as a receipt, byte for byte "
-"equal to the test photo (RQ#1435, RQ#1436, RQ#1437, RQ#1438, RQ#1439)."
-
-#: ../../../../../elements/1000-1999/1512.md:16
-msgid "Die Fuhrparkleitung lädt „anhoerung-01.jpg“ hoch."
-msgstr "Fleet management uploads “anhoerung-01.jpg”."
-
-#: ../../../../../elements/1000-1999/1512.md:17
-msgid "Die Fuhrparkleitung prüft die Angaben und speichert den Fall."
-msgstr "Fleet management checks the details and saves the case."
-
-#: ../../../../../elements/1000-1999/1512.md:18
-msgid "Der Tester lädt den Beleg herunter und vergleicht die Prüfsumme."
-msgstr "The tester downloads the receipt and compares the checksum."
-
 #: ../../source/elements/1512.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -340,3 +318,37 @@ msgstr ""
 #~ "visually-hidden\">verified</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Anhörungsbogen hochladen.** fuhrpark-01 lädt „anhoerung-01.jpg“ hoch "
+"(RQ#1435, RQ#1436, RQ#1438)."
+msgstr ""
+"**Upload the hearing form.** fuhrpark-01 uploads “anhoerung-01.jpg” "
+"(RQ#1435, RQ#1436, RQ#1438)."
+
+msgid ""
+"Erwartet: Die App zeigt die vier Angaben des Testfotos und die Frist "
+"24.03.2026."
+msgstr ""
+"Expected: The app shows the four details of the test photo and the "
+"deadline 24.03.2026."
+
+msgid ""
+"**Fall speichern.** fuhrpark-01 prüft die Angaben und speichert den Fall "
+"(RQ#1437)."
+msgstr ""
+"**Save the case.** fuhrpark-01 checks the details and saves the case "
+"(RQ#1437)."
+
+msgid ""
+"**Beleg vergleichen.** Der Tester lädt den Beleg herunter und vergleicht "
+"die Prüfsumme (RQ#1439)."
+msgstr ""
+"**Compare the receipt.** The tester downloads the receipt and compares "
+"the checksum (RQ#1439)."
+
+msgid ""
+"Erwartet: Der Fall hat das Foto als Beleg, Byte für Byte gleich dem "
+"Testfoto."
+msgstr ""
+"Expected: The case has the photo as a receipt, byte for byte equal to the"
+" test photo."

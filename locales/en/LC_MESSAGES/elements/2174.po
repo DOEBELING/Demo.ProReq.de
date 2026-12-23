@@ -60,32 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2174.md:26
-msgid ""
-"Erwartet: In Schritt 1 und in Schritt 2 zeigt das Kundenportal denselben "
-"Text. In Schritt 3 liegt nur bei „kunde-01@wackelzahn.example“ eine "
-"E-Mail mit einem Link (RQ#2168)."
-msgstr ""
-"Expected: In step 1 and in step 2, the customer portal shows the same "
-"text. In step 3, only \"kunde-01@wackelzahn.example\" has an e-mail with "
-"a link (RQ#2168)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Passwort_vergessen_mit_unbekannter_Adresse_2174.md:16
-msgid ""
-"Der Tester fordert für „kunde-01@wackelzahn.example“ ein neues Passwort "
-"an."
-msgstr "The tester asks for a new password for \"kunde-01@wackelzahn.example\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Passwort_vergessen_mit_unbekannter_Adresse_2174.md:17
-msgid ""
-"Der Tester fordert für „fremd-01@wackelzahn.example“ ein neues Passwort "
-"an."
-msgstr "The tester asks for a new password for \"fremd-01@wackelzahn.example\"."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Passwort_vergessen_mit_unbekannter_Adresse_2174.md:18
-msgid "Der Tester öffnet beide Postfächer."
-msgstr "The tester opens both mailboxes."
-
 #: ../../source/elements/2174.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -150,3 +124,27 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Bekannte Adresse eingeben.** Der Tester fordert für "
+"„kunde-01@wackelzahn.example“ ein neues Passwort an."
+msgstr ""
+"**Enter a known address.** The tester asks for a new password for "
+"“kunde-01@wackelzahn.example”."
+
+msgid ""
+"**Unbekannte Adresse eingeben.** Der Tester fordert für "
+"„fremd-01@wackelzahn.example“ ein neues Passwort an (RQ#2168)."
+msgstr ""
+"**Enter an unknown address.** The tester asks for a new password for "
+"“fremd-01@wackelzahn.example” (RQ#2168)."
+
+msgid "Erwartet: Das Kundenportal zeigt denselben Text wie in Schritt 1."
+msgstr "Expected: The customer portal shows the same text as in step 1."
+
+msgid "**Postfächer öffnen.** Der Tester öffnet beide Postfächer."
+msgstr "**Open the mailboxes.** The tester opens both mailboxes."
+
+msgid ""
+"Erwartet: Nur bei „kunde-01@wackelzahn.example“ liegt eine E-Mail mit "
+"einem Link."
+msgstr "Expected: Only “kunde-01@wackelzahn.example” has an e-mail with a link."

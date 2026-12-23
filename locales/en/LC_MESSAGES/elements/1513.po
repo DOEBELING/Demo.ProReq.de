@@ -66,28 +66,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1513.md:26
-msgid ""
-"Erwartet: Höchstens 10 Sekunden nach dem Hochladen zeigt die App den "
-"Hinweis und die Felder für die Eingabe von Hand. Der Fall wird mit den "
-"eingetippten Angaben gespeichert (RQ#1440, RQ#1441)."
-msgstr ""
-"Expected: At most 10 seconds after the upload, the app shows the notice "
-"and the fields for entering data by hand. The case is saved with the "
-"typed details (RQ#1440, RQ#1441)."
-
-#: ../../../../../elements/1000-1999/1513.md:16
-msgid "Die Fuhrparkleitung lädt „verwackelt-01.jpg“ hoch."
-msgstr "Fleet management uploads “verwackelt-01.jpg”."
-
-#: ../../../../../elements/1000-1999/1513.md:17
-msgid "Der Tester misst die Zeit bis zum Hinweis."
-msgstr "The tester measures the time until the notice."
-
-#: ../../../../../elements/1000-1999/1513.md:18
-msgid "Die Fuhrparkleitung tippt die Angaben ein und speichert."
-msgstr "Fleet management types in the details and saves."
-
 #: ../../source/elements/1513.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -346,3 +324,27 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid "**Foto hochladen.** fuhrpark-01 lädt „verwackelt-01.jpg“ hoch."
+msgstr "**Upload the photo.** fuhrpark-01 uploads “verwackelt-01.jpg”."
+
+msgid "**Zeit messen.** Der Tester misst die Zeit bis zum Hinweis (RQ#1440)."
+msgstr ""
+"**Measure the time.** The tester measures the time until the notice "
+"(RQ#1440)."
+
+msgid ""
+"Erwartet: Höchstens 10 Sekunden nach dem Hochladen zeigt die App den "
+"Hinweis und die Felder für die Eingabe von Hand."
+msgstr ""
+"Expected: At most 10 seconds after the upload, the app shows the notice "
+"and the fields for entering data by hand."
+
+msgid ""
+"**Von Hand eingeben.** fuhrpark-01 tippt die Angaben ein und speichert "
+"(RQ#1441)."
+msgstr ""
+"**Enter it by hand.** fuhrpark-01 types in the details and saves "
+"(RQ#1441)."
+
+msgid "Erwartet: Der Fall ist mit den eingetippten Angaben gespeichert."
+msgstr "Expected: The case is saved with the typed details."

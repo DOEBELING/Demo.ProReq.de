@@ -62,22 +62,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1520.md:26
-msgid ""
-"Erwartet: Der Fall zeigt „Privatfahrt“. Der Mock der Lohnbuchhaltung "
-"erhält genau einen Abzug über 70 € für „fahrer-02“ (RQ#1458, RQ#1459)."
-msgstr ""
-"Expected: The case shows “Private trip”. The payroll mock receives "
-"exactly one deduction of 70 € for “fahrer-02” (RQ#1458, RQ#1459)."
-
-#: ../../../../../elements/1000-1999/1520.md:16
-msgid "Die Fuhrparkleitung öffnet den Fall."
-msgstr "Fleet management opens the case."
-
-#: ../../../../../elements/1000-1999/1520.md:17
-msgid "Die Fuhrparkleitung hält das Versanddatum fest."
-msgstr "Fleet management records the date of sending."
-
 #: ../../source/elements/1520.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -272,3 +256,22 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid "**Fall öffnen.** fuhrpark-01 öffnet den Fall (RQ#1458)."
+msgstr "**Open the case.** fuhrpark-01 opens the case (RQ#1458)."
+
+msgid "Erwartet: Der Fall zeigt „Privatfahrt“."
+msgstr "Expected: The case shows “Private trip”."
+
+msgid ""
+"**Versanddatum festhalten.** fuhrpark-01 hält das Versanddatum fest "
+"(RQ#1459)."
+msgstr ""
+"**Record the sending date.** fuhrpark-01 records the date of sending "
+"(RQ#1459)."
+
+msgid ""
+"Erwartet: Der Mock der Lohnbuchhaltung erhält genau einen Abzug über 70 €"
+" für „fahrer-02“."
+msgstr ""
+"Expected: The payroll mock receives exactly one deduction of €70 for "
+"“fahrer-02”."

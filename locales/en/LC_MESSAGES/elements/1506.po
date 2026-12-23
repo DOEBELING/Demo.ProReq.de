@@ -60,14 +60,6 @@ msgstr "Test account “dispo-01” with the role dispatcher."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1506.md:26
-msgid "Erwartet: Die App schlägt „N-TE 109“ vor und nicht „N-TE 103“ (RQ#1419)."
-msgstr "Expected: The app suggests “N-TE 109” and not “N-TE 103” (RQ#1419)."
-
-#: ../../../../../elements/1000-1999/1506.md:16
-msgid "Die Disponentin wählt „N-TE 107“ für eine Reservierung ab 6:30 Uhr."
-msgstr "The dispatcher chooses “N-TE 107” for a reservation from 6:30."
-
 #: ../../source/elements/1506.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -247,3 +239,12 @@ msgstr ""
 #~ "class=\"proreq-visually-hidden\">implemented</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Gebuchtes Fahrzeug wählen.** dispo-01 wählt „N-TE 107“ für eine "
+"Reservierung ab 6:30 Uhr (RQ#1419)."
+msgstr ""
+"**Choose a booked vehicle.** dispo-01 chooses “N-TE 107” for a "
+"reservation from 6:30 (RQ#1419)."
+
+msgid "Erwartet: Die App schlägt „N-TE 109“ vor und nicht „N-TE 103“."
+msgstr "Expected: The app suggests “N-TE 109” and not “N-TE 103”."

@@ -61,39 +61,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2145.md:26
-#, python-format
-msgid ""
-"Erwartet: Nach Schritt 1 gibt es zwei Sammelrechnungen. In Schritt 2 "
-"steht keine Zeile „Treuebonus“ auf der Rechnung. In Schritt 3 steht eine "
-"Zeile „Treuebonus“ mit 3 % des Monatsbetrags auf der Rechnung. In Schritt"
-" 4 zeigt die Finanzbuchhaltung genau eine Gutschrift, und zwar für "
-"„kunde-02“ (RQ#2142, RQ#2143)."
-msgstr ""
-"Expected: After step 1, there are two collective invoices. In step 2, "
-"there is no line \"Treuebonus\" on the invoice. In step 3, there is a "
-"line \"Treuebonus\" with 3% of the monthly amount on the invoice. In step"
-" 4, Financial accounting shows exactly one credit, for \"kunde-02\" "
-"(RQ#2142, RQ#2143)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Die_20_Sendung_im_Monat_loest_die_Gutschrift_aus_2145.md:16
-msgid ""
-"„buchhaltung-01“ erstellt und verschickt die Sammelrechnungen für Mai "
-"2027."
-msgstr "\"buchhaltung-01\" creates and sends the collective invoices for May 2027."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Die_20_Sendung_im_Monat_loest_die_Gutschrift_aus_2145.md:17
-msgid "„kunde-01“ öffnet die eigene Sammelrechnung."
-msgstr "\"kunde-01\" opens their own collective invoice."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Die_20_Sendung_im_Monat_loest_die_Gutschrift_aus_2145.md:18
-msgid "„kunde-02“ öffnet die eigene Sammelrechnung."
-msgstr "\"kunde-02\" opens their own collective invoice."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Die_20_Sendung_im_Monat_loest_die_Gutschrift_aus_2145.md:19
-msgid "„buchhaltung-01“ öffnet die Gutschriften in der Finanzbuchhaltung."
-msgstr "\"buchhaltung-01\" opens the credits in Financial accounting."
-
 #: ../../source/elements/2145.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -189,3 +156,48 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Rechnungen verschicken.** „buchhaltung-01“ erstellt und verschickt die "
+"Sammelrechnungen für Mai 2027."
+msgstr ""
+"**Send the invoices.** “buchhaltung-01” creates and sends the collective "
+"invoices for May 2027."
+
+msgid "Erwartet: Es gibt zwei Sammelrechnungen."
+msgstr "Expected: There are two collective invoices."
+
+msgid ""
+"**Mit 19 Sendungen öffnen.** „kunde-01“ öffnet die eigene Sammelrechnung "
+"(RQ#2142)."
+msgstr ""
+"**Open with 19 shipments.** “kunde-01” opens their own collective invoice"
+" (RQ#2142)."
+
+msgid "Erwartet: Auf der Rechnung steht keine Zeile „Treuebonus“."
+msgstr "Expected: There is no line “Treuebonus” on the invoice."
+
+msgid ""
+"**Mit 20 Sendungen öffnen.** „kunde-02“ öffnet die eigene Sammelrechnung "
+"(RQ#2142)."
+msgstr ""
+"**Open with 20 shipments.** “kunde-02” opens their own collective invoice"
+" (RQ#2142)."
+
+msgid ""
+"Erwartet: Auf der Rechnung steht eine Zeile „Treuebonus“ mit 3 % des "
+"Monatsbetrags."
+msgstr ""
+"Expected: There is a line “Treuebonus” with 3% of the monthly amount on "
+"the invoice."
+
+msgid ""
+"**Gutschriften öffnen.** „buchhaltung-01“ öffnet die Gutschriften in der "
+"Finanzbuchhaltung (RQ#2143)."
+msgstr ""
+"**Open the credits.** “buchhaltung-01” opens the credits in Financial "
+"accounting (RQ#2143)."
+
+msgid ""
+"Erwartet: Die Finanzbuchhaltung zeigt genau eine Gutschrift, und zwar für"
+" „kunde-02“."
+msgstr "Expected: Financial accounting shows exactly one credit, for “kunde-02”."

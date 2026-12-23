@@ -52,24 +52,6 @@ msgstr "Test accounts \"fahrerin-01\" and \"kunde-01\"; reason \"closed\"."
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/2098.md:26
-msgid ""
-"Erwartet: Nach Schritt 1 zeigt das Kundenportal „nicht zugestellt“ mit "
-"dem Grund und zwei Möglichkeiten. Nach Schritt 2 zeigt die Fuhrpark-App "
-"„zweiter Versuch, 14:00 Uhr“ (RQ#2085, RQ#2086, RQ#2087)."
-msgstr ""
-"Expected: After step 1, the customer portal shows \"not delivered\" with "
-"the reason and two choices. After step 2, the Fleet App shows \"second "
-"attempt, 14:00\" (RQ#2085, RQ#2086, RQ#2087)."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zweiter_Versuch_nach_geschlossener_Tuer_2098.md:16
-msgid "„fahrerin-01“ meldet, dass die Praxis geschlossen ist."
-msgstr "\"fahrerin-01\" reports that the practice is closed."
-
-#: ../../../../../de/Qualitaetssicherung/Testfaelle/Zweiter_Versuch_nach_geschlossener_Tuer_2098.md:17
-msgid "„kunde-01“ wählt den zweiten Versuch um 14:00 Uhr."
-msgstr "\"kunde-01\" chooses the second attempt at 14:00."
-
 #: ../../source/elements/2098.md:29
 msgid "Geprüfte Anforderungen"
 msgstr ""
@@ -185,3 +167,26 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"**Geschlossene Praxis melden.** „fahrerin-01“ meldet, dass die Praxis "
+"geschlossen ist (RQ#2085)."
+msgstr ""
+"**Report the closed practice.** “fahrerin-01” reports that the practice "
+"is closed (RQ#2085)."
+
+msgid ""
+"Erwartet: Das Kundenportal zeigt „nicht zugestellt“ mit dem Grund und "
+"zwei Möglichkeiten."
+msgstr ""
+"Expected: The customer portal shows “not delivered” with the reason and "
+"two choices."
+
+msgid ""
+"**Zweiten Versuch wählen.** „kunde-01“ wählt den zweiten Versuch um 14:00"
+" Uhr (RQ#2086, RQ#2087)."
+msgstr ""
+"**Choose a second attempt.** “kunde-01” chooses the second attempt at "
+"14:00 (RQ#2086, RQ#2087)."
+
+msgid "Erwartet: Die Fuhrpark-App zeigt „zweiter Versuch, 14:00 Uhr“."
+msgstr "Expected: The Fleet App shows “second attempt, 14:00”."

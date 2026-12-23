@@ -60,34 +60,6 @@ msgstr ""
 msgid "Erwartetes Ergebnis"
 msgstr ""
 
-#: ../../source/elements/1505.md:26
-msgid ""
-"Erwartet: Die Reservierung für den 10.11. wird gespeichert, und beim Mock"
-" des Push-Dienstes kommt innerhalb einer Minute eine Nachricht für "
-"„fahrerin-01“ an. Den Beginn am 11.11. bietet die App nicht an (RQ#1415, "
-"RQ#1416, RQ#1417, RQ#1418)."
-msgstr ""
-"Expected: The reservation for 10.11. is saved, and within one minute a "
-"message for “fahrerin-01” arrives at the mock of the push service. The "
-"app does not offer the start on 11.11 (RQ#1415, RQ#1416, RQ#1417, "
-"RQ#1418)."
-
-#: ../../../../../elements/1000-1999/1505.md:16
-msgid "Die Disponentin wählt den Beginn 11.11.2026, 6:30 Uhr."
-msgstr "The dispatcher chooses the start 11.11.2026, 6:30."
-
-#: ../../../../../elements/1000-1999/1505.md:17
-msgid "Die Disponentin wählt den Beginn 10.11.2026, 6:30 Uhr."
-msgstr "The dispatcher chooses the start 10.11.2026, 6:30."
-
-#: ../../../../../elements/1000-1999/1505.md:18
-msgid "Die Disponentin wählt „N-TE 107“ und die Fahrerin."
-msgstr "The dispatcher chooses “N-TE 107” and the driver."
-
-#: ../../../../../elements/1000-1999/1505.md:19
-msgid "Die Disponentin speichert die Reservierung."
-msgstr "The dispatcher saves the reservation."
-
 #: ../../source/elements/1505.md:29
 msgid "Verknüpfungen"
 msgstr ""
@@ -327,3 +299,37 @@ msgstr ""
 #~ "visually-hidden\">verified</span></span>"
 #~ msgstr ""
 
+msgid ""
+"**Folgetag wählen.** dispo-01 wählt den Beginn 11.11.2026, 6:30 Uhr "
+"(RQ#1415)."
+msgstr ""
+"**Choose the next day.** dispo-01 chooses the start 11.11.2026, 6:30 "
+"(RQ#1415)."
+
+msgid "Erwartet: Die App bietet diesen Beginn nicht an."
+msgstr "Expected: The app does not offer this start."
+
+msgid ""
+"**Selben Tag wählen.** dispo-01 wählt den Beginn 10.11.2026, 6:30 Uhr "
+"(RQ#1416)."
+msgstr ""
+"**Choose the same day.** dispo-01 chooses the start 10.11.2026, 6:30 "
+"(RQ#1416)."
+
+msgid ""
+"**Fahrzeug und Fahrerin wählen.** dispo-01 wählt „N-TE 107“ und "
+"„fahrerin-01“ (RQ#1417)."
+msgstr ""
+"**Choose vehicle and driver.** dispo-01 chooses “N-TE 107” and "
+"“fahrerin-01” (RQ#1417)."
+
+msgid "**Reservierung speichern.** dispo-01 speichert die Reservierung (RQ#1418)."
+msgstr "**Save the reservation.** dispo-01 saves the reservation (RQ#1418)."
+
+msgid ""
+"Erwartet: Die Reservierung für den 10.11. ist gespeichert, und beim Mock "
+"des Push-Dienstes kommt innerhalb einer Minute eine Nachricht für "
+"„fahrerin-01“ an."
+msgstr ""
+"Expected: The reservation for 10.11. is saved, and within one minute a "
+"message for “fahrerin-01” arrives at the mock of the push service."
