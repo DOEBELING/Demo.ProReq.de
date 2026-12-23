@@ -9,7 +9,7 @@ description: Verhaltensregel. Die Frist von 6 Monaten folgt der Empfehlung der V
 level: system
 status: approved
 process_steps:
-  1205: [2, 3]
+  2206: [2, 3]
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/34
 ---

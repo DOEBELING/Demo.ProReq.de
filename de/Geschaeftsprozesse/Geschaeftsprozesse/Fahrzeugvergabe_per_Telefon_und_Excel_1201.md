@@ -1,25 +1,15 @@
 ---
 id: 1201
 type: use_case
-title: Fahrzeugvergabe heute
+title: Fahrzeugvergabe per Telefon und Excel
 kind: as_is
 trigger: Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug.
 success: Die Fahrerin fährt mit einem Fahrzeug los, und die Excel-Liste nennt sie meistens als Nutzerin.
-status: approved
+status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/18
 ---
 So läuft die Vergabe vor der Fuhrpark-App. Die Fuhrpark-App ändert diesen Ablauf in der Fahrzeugvergabe mit der App (UC#1202).
-
-1. Die Fahrerin ruft die Disposition an und fragt nach einem freien Fahrzeug.
-2. Der Disponent sucht in der Datei `Fuhrpark_FINAL_v7.xlsx` ein freies Fahrzeug.
-3. Der Disponent sagt der Fahrerin ein Fahrzeug zu.
-4. Der Disponent trägt den Namen der Fahrerin in die Excel-Liste ein.
-5. Die Fahrerin holt den Schlüssel am Schlüsselbrett im Depot.
-6. Die Fahrerin sucht das Fahrzeug auf dem Hof.
-7. Die Fahrerin fährt die Tour.
-8. Die Fahrerin hängt den Schlüssel an das Schlüsselbrett zurück.
-9. Der Disponent trägt die Rückgabe in die Excel-Liste ein.
 
 **Schwachstellen**
 

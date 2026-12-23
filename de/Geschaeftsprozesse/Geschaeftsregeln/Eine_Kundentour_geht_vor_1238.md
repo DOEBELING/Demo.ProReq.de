@@ -9,7 +9,7 @@ description: Verhaltensregel. Die Disposition löst den Konflikt und sagt der Fa
 level: system
 status: pre_approved
 process_steps:
-  1202: [2]
+  2203: [2]
 links:
   governs: [1251]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/38

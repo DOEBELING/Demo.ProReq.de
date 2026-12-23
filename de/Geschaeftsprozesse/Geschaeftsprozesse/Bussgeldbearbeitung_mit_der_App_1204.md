@@ -13,14 +13,6 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/61
 ---
 So bearbeitet die Fuhrparkleitung einen Strafzettel mit der Fuhrpark-App. Sie ersetzt die Bußgeldbearbeitung von heute (UC#1203).
 
-1. Die Buchhaltung gibt den Brief am Tag des Eingangs an die Fuhrparkleitung.
-2. Die Fuhrparkleiterin fotografiert das Schreiben und lädt es als Beleg hoch.
-3. Die Fuhrparkleiterin prüft Kennzeichen und Tatzeit des Verstoßes.
-4. Die Fuhrparkleiterin ermittelt den Fahrer zur Tatzeit aus der Buchung.
-5. Die Fuhrparkleiterin informiert den Fahrer über den Verstoß.
-6. Die Fuhrparkleiterin benennt den Fahrer der Bußgeldstelle.
-7. Die Buchhaltung bucht das Verwarnungsgeld oder Bußgeld mit dem Beleg.
-
 Ein Verwarnungsgeld kommt oft ohne Anhörungsbogen. Dann entfällt Schritt 6.
 
 **Regeln der Schritte**

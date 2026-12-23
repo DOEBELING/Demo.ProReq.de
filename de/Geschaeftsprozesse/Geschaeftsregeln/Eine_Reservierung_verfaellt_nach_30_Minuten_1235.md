@@ -9,7 +9,7 @@ description: Verhaltensregel. So bleibt kein reserviertes Fahrzeug ungenutzt auf
 level: system
 status: approved
 process_steps:
-  1202: [4]
+  2203: [4]
 links:
   governs: [1252]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/33

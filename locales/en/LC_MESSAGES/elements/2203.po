@@ -1,0 +1,71 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 06:29+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2203.md
+msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."
+msgstr "A driver needs a vehicle for the next route."
+
+#: ../../source/elements/2203.md
+msgid ""
+"**Freies Fahrzeug suchen.** Lena sucht in der Fuhrpark-App ein freies "
+"Fahrzeug."
+msgstr ""
+"**Look for a free vehicle.** Lena looks for a free vehicle in the Fleet "
+"App."
+
+#: ../../source/elements/2203.md
+msgid "**Fahrzeug buchen.** Lena bucht das Fahrzeug für die Dauer der Tour."
+msgstr "**Book the vehicle.** Lena books the vehicle for the length of the route."
+
+#: ../../source/elements/2203.md
+msgid ""
+"**Schlüssel holen.** Lena holt den Schlüssel vom Haken des Fahrzeugs am "
+"Schlüsselbrett."
+msgstr ""
+"**Get the key.** Lena takes the key from the vehicle's hook on the key "
+"board."
+
+#: ../../source/elements/2203.md
+msgid "**Fahrzeug übernehmen.** Lena übernimmt das Fahrzeug in der Fuhrpark-App."
+msgstr "**Take over the vehicle.** Lena takes over the vehicle in the Fleet App."
+
+#: ../../source/elements/2203.md
+msgid "**Tour fahren.** Lena fährt die Tour."
+msgstr "**Drive the route.** Lena drives the route."
+
+#: ../../source/elements/2203.md
+msgid ""
+"**Fahrzeug zurückgeben.** Lena gibt das Fahrzeug in der Fuhrpark-App "
+"zurück."
+msgstr "**Return the vehicle.** Lena returns the vehicle in the Fleet App."
+
+#: ../../source/elements/2203.md
+msgid ""
+"**Schlüssel zurückhängen.** Lena hängt den Schlüssel an den Haken des "
+"Fahrzeugs."
+msgstr "**Hang the key back.** Lena hangs the key on the vehicle's hook."
+
+#: ../../source/elements/2203.md
+msgid ""
+"Das Fahrzeug steht wieder bereit, und die Buchung zeigt lückenlos, wer es"
+" hatte."
+msgstr "The vehicle is ready again, and the booking shows without gaps who had it."

@@ -9,7 +9,7 @@ description: Verhaltensregel. Noch offen ist, ob die Fahrerin den Stand bei der 
 level: system
 status: draft
 process_steps:
-  1202: [6]
+  2203: [6]
 links:
   governs: [1250]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/97

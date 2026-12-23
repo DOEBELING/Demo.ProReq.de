@@ -9,7 +9,7 @@ description: Verhaltensregel. Fahrer dürfen ein Fahrzeug nach Buchung auch priv
 level: system
 status: approved
 process_steps:
-  1204: [7]
+  2205: [7]
 links:
   governs: [1253]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/38

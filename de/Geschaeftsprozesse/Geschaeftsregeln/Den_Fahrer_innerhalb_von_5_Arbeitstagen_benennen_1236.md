@@ -9,7 +9,7 @@ description: Verhaltensregel. Die Frist des Anhörungsbogens beträgt 2 Wochen. 
 level: system
 status: approved
 process_steps:
-  1204: [6]
+  2205: [6]
 links:
   governs: [1254]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/22

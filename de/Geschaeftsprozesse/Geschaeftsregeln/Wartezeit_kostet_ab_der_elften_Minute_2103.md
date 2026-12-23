@@ -11,6 +11,6 @@ status: draft
 links:
   governs: [2048]
 process_steps:
-  2055: [4]
+  2208: [4]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/164
 ---

@@ -9,7 +9,7 @@ description: Verhaltensregel. Die Buchhaltung braucht den Beleg für den Monatsa
 level: system
 status: approved
 process_steps:
-  1204: [2]
+  2205: [2]
 links:
   governs: [1256, 1253]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/29
