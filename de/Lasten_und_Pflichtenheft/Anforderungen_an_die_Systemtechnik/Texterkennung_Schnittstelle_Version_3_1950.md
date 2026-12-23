@@ -4,6 +4,7 @@ type: requirement
 title: Texterkennung Schnittstelle Version 3
 kind: constraint
 statement: Die App nutzt die Schnittstelle in Version 3 des Texterkennungsdienstes.
+alternative_topics: [loesungstechnik]
 level: system
 classification: stakeholder
 effectivity: <=v1

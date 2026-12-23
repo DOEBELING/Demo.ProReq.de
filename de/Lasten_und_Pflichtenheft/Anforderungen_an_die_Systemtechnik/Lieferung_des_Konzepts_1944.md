@@ -4,6 +4,7 @@ type: requirement
 title: Lieferung des Konzepts
 kind: constraint
 statement: Die Agentur muss zur Konzeptfreigabe im Mai 2026 das Konzept als Buch und als PDF-Export des freigegebenen Stands liefern.
+alternative_topics: [projektabwicklung]
 level: system
 classification: stakeholder
 effectivity: "<=v1"

@@ -4,6 +4,7 @@ type: requirement
 title: Relationale Datenbank ab Version 16
 kind: constraint
 statement: Das Backend speichert seine Daten in einer relationalen Open-Source-Datenbank ab Version 16.
+alternative_topics: [loesungstechnik]
 level: system
 classification: stakeholder
 effectivity: <=v1

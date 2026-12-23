@@ -4,6 +4,7 @@ type: requirement
 title: Eine Ansprechperson je Seite
 kind: constraint
 statement: Beide Seiten müssen für die Dauer des Projekts je eine Ansprechperson benennen.
+alternative_topics: [projektabwicklung]
 level: system
 classification: stakeholder
 effectivity: "<=v1"

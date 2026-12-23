@@ -44,8 +44,9 @@ Die Termine sind Meilensteine des Projektsteckbriefs; hier stehen nur die Verwei
 - Nachtest und endgültige Abnahme von v1 am 19. Januar 2027 (EV#2025)
 - Abnahme von v2 sechs Wochen nach dem Go-live im April 2027 (EV#1017)
 
-- Eine Ansprechperson je Seite (RQ#1941)
-- Review alle zwei Wochen (RQ#1942)
-- Abnahme sechs Wochen nach dem Go-live (RQ#1943)
-- Lieferung des Konzepts (RQ#1944)
-- Beistellungen des Kurierdienstes (RQ#1945)
+## Anforderungen
+
+```{elements}
+:type: requirement:constraint
+:topic: projektabwicklung
+```

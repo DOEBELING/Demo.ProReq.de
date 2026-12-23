@@ -4,6 +4,7 @@ type: requirement
 title: Schulung aller Nutzergruppen
 kind: constraint
 statement: "Jede Fahrerin und jeder Fahrer muss vor dem Go-live an einer Schulung von 20 Minuten teilnehmen; Disposition, Fuhrparkleitung und Buchhaltung an einer Schulung von einer Stunde."
+alternative_topics: [inbetriebnahme]
 level: system
 classification: stakeholder
 effectivity: <=v1

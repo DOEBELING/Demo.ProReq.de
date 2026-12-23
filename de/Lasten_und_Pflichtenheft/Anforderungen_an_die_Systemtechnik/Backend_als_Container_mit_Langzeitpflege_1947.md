@@ -4,6 +4,7 @@ type: requirement
 title: Backend als Container mit Langzeitpflege
 kind: constraint
 statement: Das Backend läuft als Container auf einem schlanken Linux-Image mit einer Java-Laufzeit mit Langzeitpflege.
+alternative_topics: [loesungstechnik]
 level: system
 classification: stakeholder
 effectivity: <=v1

@@ -4,6 +4,7 @@ type: requirement
 title: Review alle zwei Wochen
 kind: constraint
 statement: "Das Projektteam muss alle zwei Wochen den Stand der App in einem Review vorführen, an dem die Fuhrparkleitung teilnimmt."
+alternative_topics: [projektabwicklung]
 level: system
 classification: stakeholder
 effectivity: <=v1

@@ -4,6 +4,7 @@ type: requirement
 title: Kriterien der Abnahme
 kind: constraint
 statement: Der Kurierdienst nimmt eine Version erst endgültig ab, wenn alle Testfälle auf der Abnahmeumgebung bestanden sind und kein Fehler der Stufe „kritisch“ oder „hoch“ offen ist.
+alternative_topics: [inbetriebnahme]
 level: system
 classification: stakeholder
 effectivity: "<=v1"
