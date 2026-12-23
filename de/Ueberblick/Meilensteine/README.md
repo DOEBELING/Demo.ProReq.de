@@ -20,3 +20,5 @@ Dieses Kapitel nennt die Meilensteine des Projekts, die Termine, bis zu denen ei
 | [EV#2024](Entscheidung_ueber_die_geschaetzte_Rueckkehr_2024.md) | Entscheidung über die geschätzte Rückkehr | draft |
 | [EV#2025](Nachtest_und_endgueltige_Abnahme_von_Version_v1_2025.md) | Nachtest und endgültige Abnahme von Version v1 | specified |
 | [EV#2044](Go_live_des_Kundenportals_2044.md) | Go-live des Kundenportals | draft |
+| [EV#2196](Beauftragung_des_Kundenportals_2196.md) | Beauftragung des Kundenportals | reached |
+| [EV#2197](95_Prozent_der_Fahrten_sind_gebucht_2197.md) | 95 Prozent der Fahrten sind gebucht | missed |

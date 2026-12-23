@@ -11,6 +11,7 @@ process_steps:
   1204: [7]
 links:
   includes: [1329]
+  extends: [1326]
   supporting_actor: [1603]
   fulfils: [1135]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/131

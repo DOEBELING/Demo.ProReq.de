@@ -11,6 +11,7 @@ effectivity: ">=v2"
 status: draft
 links:
   belongs_to: [2141]
+  satisfies: [2140]
   motivated_by: [2035, 2037]
 benefits:
   2035: Aylin sieht den Bonus dort, wo ihre Chefin ihn sucht.

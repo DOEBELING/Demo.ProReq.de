@@ -11,6 +11,7 @@ effectivity: ">=v2"
 status: draft
 links:
   belongs_to: [2061]
+  satisfies: [2051]
   assumes: [2050]
   motivated_by: [2036, 2037]
 benefits:
