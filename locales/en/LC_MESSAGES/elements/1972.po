@@ -1,0 +1,50 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1972.md:3
+msgid "CO#1972 public ranking rejected (CO#1054, CO#1060 +3)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/public_ranking_rejected_CO_1054_CO_1060_3_1972.md:13
+msgid ""
+"Nach der Einigung ist die öffentliche Rangliste abgelehnt und das Risiko "
+"beim Betriebsrat gelöst."
+msgstr ""
+"After the agreement, the public ranking is rejected and the risk with the"
+" works council is solved."
+
+#: ../../source-de/elements/1972.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1972.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/1972.md:19
+msgid "33ba7f4219ff3371a15f11404dfafa6b84f8fadc"
+msgstr ""
+
+#: ../../source-de/elements/1972.md:22
+msgid "Verknüpfungen"
+msgstr ""
+

@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/context/in-brief.md:6
 msgid "Überblick"
-msgstr ""
+msgstr "Overview"
 
 #: ../../source/context/in-brief.md:21
 msgid ""

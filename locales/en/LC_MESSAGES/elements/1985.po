@@ -1,0 +1,50 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1985.md:3
+msgid "CO#1985 concept approved (EV#1031, EV#1032)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/concept_approved_EV_1031_EV_1032_1985.md:13
+msgid ""
+"Das Konzept wurde im Workshop am 7. Mai geprüft und am 12. Mai von der "
+"Geschäftsführung freigegeben."
+msgstr ""
+"The concept was reviewed in the workshop on 7 May and approved by the "
+"management on 12 May."
+
+#: ../../source-de/elements/1985.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1985.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/1985.md:19
+msgid "7d438ce0ad98136e1060c268f4590fb5f21e71b5"
+msgstr ""
+
+#: ../../source-de/elements/1985.md:22
+msgid "Verknüpfungen"
+msgstr ""
+

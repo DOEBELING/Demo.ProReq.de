@@ -1,0 +1,44 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1953.md:3
+msgid "RQ#1953 Neue Bibliotheken nur mit passender Lizenz"
+msgstr ""
+
+#: ../../source-de/elements/1953.md:11
+msgid ""
+"Jede neue Bibliothek braucht eine Lizenz, die den Einsatz im Kurierdienst"
+" erlaubt, und steht danach in der Lock-Datei."
+msgstr ""
+"Every new library needs a licence that allows its use in the courier "
+"service, and is then listed in the lock file."
+
+#: ../../../../../de/Architektur/Randbedingungen/Abhaengigkeiten/Neue_Bibliotheken_nur_mit_passender_Lizenz_1953.md:15
+msgid ""
+"Grund: Der Kurierdienst haftet für die Lizenzen der Software, die in "
+"seinem Betrieb läuft (RQ#1615). Die Pipeline prüft die Lizenzen bei jedem"
+" Merge."
+msgstr ""
+"Reason: the courier service is liable for the licences of the software "
+"that runs in its operation (RQ#1615). The pipeline checks the licences "
+"with every merge."
+

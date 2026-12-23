@@ -1,0 +1,78 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1920.md:3
+msgid "CS#1920 Alle Unterlagen liegen vor der Freigabe bereit"
+msgstr ""
+
+#: ../../source-de/elements/1920.md:8
+msgid ""
+"Zu jeder Version liegen Betriebshandbuch, Verzeichnis der Verarbeitungen "
+"und Testbericht vor, bevor die Abnahme beginnt."
+msgstr ""
+"For every version, the operations manual, the record of processing "
+"activities and the test report are ready before the acceptance begins."
+
+#: ../../../../../de/Kommunikationsstrategie/Kernbotschaften/Alle_Unterlagen_liegen_vor_der_Freigabe_bereit_1920.md:16
+msgid ""
+"Argumentationslinie: überzeugend und vollständig. Die Prüfstellen lesen "
+"alles, was dasteht, und fragen nach, was fehlt."
+msgstr ""
+"Line of argument: convincing and complete. The checking offices read "
+"everything that is there and ask for what is missing."
+
+#: ../../source-de/elements/1920.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1920.md:19
+msgid "Argumente"
+msgstr ""
+
+#: ../../source-de/elements/1920.md:20
+msgid ""
+"Das Betriebshandbuch nennt Ports, Konten, Sicherung und Wiederanlauf., "
+"Das Verzeichnis der Verarbeitungen nennt zu jeder Verarbeitung "
+"Rechtsgrund und Löschfrist (RQ#1618)., Der Testbericht stammt aus der "
+"Pipeline des Kurierdienstes."
+msgstr ""
+"The operations manual names ports, accounts, backup and restart., The "
+"record of processing activities names the legal basis and the deletion "
+"period of every processing (RQ#1618)., The test report comes from the "
+"pipeline of the courier service."
+
+#: ../../source-de/elements/1920.md:21
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source-de/elements/1920.md:22
+msgid "Vorauswahlphase"
+msgstr ""
+
+#: ../../source-de/elements/1920.md:25
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source-de/elements/1920.md:29
+msgid "Verknüpfungen"
+msgstr ""
+

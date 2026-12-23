@@ -37,4 +37,6 @@ msgid ""
 "Die Wartung ist die zweite Stufe hinter dem Servicedesk der IT (EV#1018)."
 " Eine neue Hauptversion von iOS oder Android regelt RQ#1642."
 msgstr ""
+"Maintenance is the second level behind the service desk of IT (EV#1018). "
+"RQ#1642 governs a new major version of iOS or Android."
 

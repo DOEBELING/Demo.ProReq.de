@@ -1,0 +1,50 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1960.md:3
+msgid "CO#1960 use cases and basic flows (UC#1318, UC#1319 +18)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/use_cases_and_basic_flows_UC_1318_UC_1319_18_1960.md:13
+msgid ""
+"Clara hat die Use Cases entlang der User Journeys geschnitten und den "
+"Basic Flow jedes Use Cases von v1 geschrieben."
+msgstr ""
+"Clara cut the use cases along the user journeys and wrote the basic flow "
+"of every use case of v1."
+
+#: ../../source-de/elements/1960.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1960.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/1960.md:19
+msgid "a99287501a6d15e7eb77f8ad0b836a6070168472"
+msgstr ""
+
+#: ../../source-de/elements/1960.md:22
+msgid "Verknüpfungen"
+msgstr ""
+

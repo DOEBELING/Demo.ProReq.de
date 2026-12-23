@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,21 +20,21 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/elements/1635.md:3
+#: ../../source-de/elements/1635.md:3
 msgid "RQ#1635 Barrierefrei nach WCAG 2.1 AA"
 msgstr ""
 
-#: ../../source/elements/1635.md:8
+#: ../../source-de/elements/1635.md:11
 msgid ""
 "Die Fuhrpark-App muss die Erfolgskriterien der WCAG 2.1 auf Stufe AA "
 "erfüllen."
 msgstr "The Fleet App shall meet the success criteria of WCAG 2.1 at level AA."
 
-#: ../../source/elements/1635.md:10
-msgid "Beschreibung"
+#: ../../source-de/elements/1635.md:13
+msgid "Erläuterung und Abgrenzung"
 msgstr ""
 
-#: ../../source/elements/1635.md:13
+#: ../../source-de/elements/1635.md:17
 msgid ""
 "Rechtlich gilt das Barrierefreiheitsstärkungsgesetz (BFSG) nicht: Es "
 "erfasst Produkte und Dienstleistungen für Verbraucher, und die Fuhrpark-"
@@ -53,63 +53,67 @@ msgstr ""
 "the workshop with drivers and dispatch (EV#1023). Evidence: a check with "
 "a screen reader and large text on both platforms before every acceptance."
 
-#: ../../source/elements/1635.md:16
-msgid "Angaben"
+#: ../../source-de/elements/1635.md:26
+msgid "Fehlt"
 msgstr ""
 
-#: ../../source/elements/1635.md:24
-msgid "Art"
-msgstr ""
-
-#: ../../source/elements/1635.md:25
-msgid "Qualität"
-msgstr ""
-
-#: ../../source/elements/1635.md:26
-msgid "Nachweis"
-msgstr ""
-
-#: ../../source/elements/1635.md:27
-msgid "<https://github.com/example-bleifuss/fuhrpark-app/pull/52>"
-msgstr ""
-
-#: ../../source/elements/1635.md:30
-msgid "Verknüpfungen"
-msgstr ""
-
-#: ../../source/elements/1635.md
-msgid "Ableitend"
-msgstr ""
-
-#: ../../source/elements/1635.md:45
-msgid "enthält"
-msgstr ""
-
-#: ../../source/elements/1635.md:46
+#: ../../source-de/elements/1635.md:29
 msgid ""
-"[Bildschirmleser auf dem Buchungsbildschirm<sup "
-"class=\"proreq-id\">TC#1533</sup>](../../Qualitaetssicherung/Testfaelle/Bildschirmleser_auf_dem_Buchungsbildschirm_1533.md)"
+"Unter Android liest der Screenreader die Kacheln der Fuhrpark-Übersicht "
+"ohne den Status des Fahrzeugs vor."
 msgstr ""
+"On Android, the screen reader reads out the tiles of the fleet overview "
+"without the status of the vehicle."
 
-#: ../../source/elements/1635.md:47
-msgid "realisiert durch"
-msgstr ""
+#~ msgid "Beschreibung"
+#~ msgstr ""
 
-#: ../../source/elements/1635.md:48
-msgid ""
-"[Fuhrpark-App (mobil)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
-msgstr ""
-"[Fleet App (mobile)<sup "
-"class=\"proreq-id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+#~ msgid "Angaben"
+#~ msgstr ""
 
-#: ../../source/elements/1635.md:49
-msgid "adressiert durch"
-msgstr ""
+#~ msgid "Art"
+#~ msgstr ""
 
-#: ../../source/elements/1635.md:50
-msgid ""
-"[Kotlin Multiplatform statt zwei nativer Apps<sup "
-"class=\"proreq-id\">ARC9#1680</sup>](../../Architektur/Architecture_Decisions/Kotlin_Multiplatform_statt_zwei_nativer_Apps_1680.md)"
-msgstr ""
+#~ msgid "Qualität"
+#~ msgstr ""
+
+#~ msgid "Nachweis"
+#~ msgstr ""
+
+#~ msgid "<https://github.com/example-bleifuss/fuhrpark-app/pull/52>"
+#~ msgstr ""
+
+#~ msgid "Verknüpfungen"
+#~ msgstr ""
+
+#~ msgid "Ableitend"
+#~ msgstr ""
+
+#~ msgid "enthält"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Bildschirmleser auf dem Buchungsbildschirm<sup "
+#~ "class=\"proreq-"
+#~ "id\">TC#1533</sup>](../../Qualitaetssicherung/Testfaelle/Bildschirmleser_auf_dem_Buchungsbildschirm_1533.md)"
+#~ msgstr ""
+
+#~ msgid "realisiert durch"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Fuhrpark-App (mobil)<sup class=\"proreq-"
+#~ "id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+#~ msgstr ""
+#~ "[Fleet App (mobile)<sup class=\"proreq-"
+#~ "id\">ARC5#1650</sup>](../../Architektur/Building_Blocks/Fuhrpark_App_mobil_1650.md)"
+
+#~ msgid "adressiert durch"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "[Kotlin Multiplatform statt zwei nativer "
+#~ "Apps<sup class=\"proreq-"
+#~ "id\">ARC9#1680</sup>](../../Architektur/Architecture_Decisions/Kotlin_Multiplatform_statt_zwei_nativer_Apps_1680.md)"
+#~ msgstr ""
 

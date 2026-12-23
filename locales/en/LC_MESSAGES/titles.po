@@ -44,7 +44,7 @@ msgstr "Pickup and delivery with a signature"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Abnahme_sechs_Wochen_nach_dem_Go_live_1943.md
 msgid "Abnahme sechs Wochen nach dem Go-live"
-msgstr ""
+msgstr "Acceptance six weeks after the go-live"
 
 #: de/Ueberblick/Meilensteine/Abnahme_von_Version_v1_1015.md
 msgid "Abnahme von Version v1"
@@ -64,7 +64,7 @@ msgstr "Send all collective invoices together"
 
 #: de/Kommunikationsstrategie/Kernbotschaften/Alle_Unterlagen_liegen_vor_der_Freigabe_bereit_1920.md
 msgid "Alle Unterlagen liegen vor der Freigabe bereit"
-msgstr ""
+msgstr "All documents are ready before the approval"
 
 #: de/User_Journeys/Use_Cases/Am_Schutzengel_des_Monats_teilnehmen_1371.md
 msgid "Am Schutzengel des Monats teilnehmen"
@@ -84,7 +84,7 @@ msgstr "Remind to return"
 
 #: de/Kommunikationsstrategie/Bedarfe/Anforderungen_die_man_pruefen_kann_1897.md
 msgid "Anforderungen, die man prüfen kann"
-msgstr ""
+msgstr "Requirements that can be tested"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Angaben_aus_dem_Foto_erkennen_1436.md
 msgid "Angaben aus dem Foto erkennen"
@@ -120,9 +120,8 @@ msgid "Anmeldung"
 msgstr "Login"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Anmeldung_am_Firmenkonto_1931.md
-#, fuzzy
 msgid "Anmeldung am Firmenkonto"
-msgstr "Sign-in only with the company account"
+msgstr "Login at the company account"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Anmeldung_mit_zweitem_Faktor_1636.md
 msgid "Anmeldung mit zweitem Faktor"
@@ -141,9 +140,8 @@ msgid "Anmeldung über OpenID Connect mit dem Firmenkonto"
 msgstr "Sign-in via OpenID Connect with the company account"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Eigene_Verstoesse/Anonymen_Teamwert_anzeigen_1929.md
-#, fuzzy
 msgid "Anonymen Teamwert anzeigen"
-msgstr "Anonymous team value"
+msgstr "Show the anonymous team value"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Monatsauswertung/Anonymer_Teamwert_1465.md
 msgid "Anonymer Teamwert"
@@ -179,7 +177,7 @@ msgstr "Extension of the contract by a customer portal"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Benutzerkonto/Auskunft_zu_den_eigenen_Daten_geben_1930.md
 msgid "Auskunft zu den eigenen Daten geben"
-msgstr ""
+msgstr "Give information about one's own data"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Auslastung_je_Fahrzeugklasse_1424.md
 msgid "Auslastung je Fahrzeugklasse"
@@ -187,7 +185,7 @@ msgstr "Utilisation per vehicle class"
 
 #: de/Architektur/Architecture_Decisions/Auswertung_der_Verstoesse_als_eigener_Dienst_1954.md
 msgid "Auswertung der Verstöße als eigener Dienst"
-msgstr ""
+msgstr "Evaluation of the violations as a service of its own"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Auswertung_nur_nach_der_Betriebsvereinbarung_1612.md
 msgid "Auswertung nur nach der Betriebsvereinbarung"
@@ -211,7 +209,7 @@ msgstr "Backend"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Backend_als_Container_mit_Langzeitpflege_1947.md
 msgid "Backend als Container mit Langzeitpflege"
-msgstr ""
+msgstr "Backend as a container with long-term support"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Backend_nach_Ausfall_in_vier_Stunden_zurueck_1640.md
 msgid "Backend nach Ausfall in vier Stunden zurück"
@@ -238,9 +236,8 @@ msgid "Beim Abmelden Daten vom Gerät löschen"
 msgstr "Delete data from the device when signing out"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Beistellungen_des_Kurierdienstes_1945.md
-#, fuzzy
 msgid "Beistellungen des Kurierdienstes"
-msgstr "IT of the courier service"
+msgstr "Contributions of the courier service"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kundenkonto/Bekanntes_gestohlenes_Passwort_ablehnen_2165.md
 msgid "Bekanntes gestohlenes Passwort ablehnen"
@@ -277,7 +274,7 @@ msgstr "Works council"
 
 #: de/User_Journeys/Actors/Betriebsrat_Rolle_im_Einsatz_1908.md
 msgid "Betriebsrat (Rolle im Einsatz)"
-msgstr ""
+msgstr "Works council (role in operation)"
 
 #: de/Anhang/Begriffe/Betriebsvereinbarung_1772.md
 msgid "Betriebsvereinbarung"
@@ -415,11 +412,11 @@ msgstr "The logo is never tilted"
 
 #: de/Kommunikationsstrategie/Kommunikationsziele/Das_Team_prueft_jede_neue_Anforderung_vor_dem_Review_1901.md
 msgid "Das Team prüft jede neue Anforderung vor dem Review"
-msgstr ""
+msgstr "The team checks every new requirement before the review"
 
 #: de/Kommunikationsstrategie/Zielgruppen/Das_Team_das_die_Qualitaet_traegt_1900.md
 msgid "Das Team, das die Qualität trägt"
-msgstr ""
+msgstr "The Team That Carries the Quality"
 
 #: de/User_Journeys/Supporting_Use_Cases/Das_eigene_Konto_ansehen_2150.md
 #: de/User_Journeys/Supporting_Use_Cases/Das_eigene_Konto_ansehen_2151.md
@@ -443,14 +440,12 @@ msgid "Datenschutz"
 msgstr "Data protection"
 
 #: de/User_Journeys/Actors/Datenschutz_Rolle_im_Einsatz_1910.md
-#, fuzzy
 msgid "Datenschutz (Rolle im Einsatz)"
-msgstr "Data protection impact assessment"
+msgstr "Data protection (role in operation)"
 
 #: de/Geschaeftsprozesse/Organisation_und_Rollen/Datenschutz_extern_1894.md
-#, fuzzy
 msgid "Datenschutz (extern)"
-msgstr "Data protection"
+msgstr "Data protection (external)"
 
 #: de/Anhang/Begriffe/Datenschutz_Folgenabschaetzung_1771.md
 msgid "Datenschutz-Folgenabschätzung"
@@ -502,7 +497,7 @@ msgstr "The letter from the fine office"
 
 #: de/Corporate_Identity/Grundelemente/Der_Claim_bleibt_unveraendert_1885.md
 msgid "Der Claim bleibt unverändert"
-msgstr ""
+msgstr "The claim stays unchanged"
 
 #: de/Geschaeftsprozesse/Geschaeftsziele_und_Zielzustand/Der_Fahrer_ist_innerhalb_von_5_Arbeitstagen_benannt_1220.md
 msgid "Der Fahrer ist innerhalb von 5 Arbeitstagen benannt"
@@ -550,11 +545,11 @@ msgstr "The evaluation knows only pseudonyms"
 
 #: de/Kommunikationsstrategie/Zielgruppen/Die_Belegsammler_1914.md
 msgid "Die Belegsammler"
-msgstr ""
+msgstr "The Receipt Collectors"
 
 #: de/Kommunikationsstrategie/Kommunikationsziele/Die_Belegsammler_buchen_jeden_Monat_ohne_Rueckfrage_1915.md
 msgid "Die Belegsammler buchen jeden Monat ohne Rückfrage"
-msgstr ""
+msgstr "The Receipt Collectors post every month without a question"
 
 #: de/Kommunikationsstrategie/Zielgruppen/Die_Fristenwahrer_1152.md
 msgid "Die Fristenwahrer"
@@ -565,9 +560,8 @@ msgid "Die Fristenwahrer sind sicher, dass die App jede Frist hält"
 msgstr "The Deadline Keepers are sure that the app meets every deadline"
 
 #: de/Corporate_Identity/Grundelemente/Die_Fuhrpark_App_traegt_keine_eigene_Marke_1884.md
-#, fuzzy
 msgid "Die Fuhrpark-App trägt keine eigene Marke"
-msgstr "The fleet has the right size"
+msgstr "The Fleet App carries no brand of its own"
 
 #: de/Kommunikationsstrategie/Verkaufspositionierungen/Die_Fuhrpark_App_verbindet_Buchung_und_Strafzettel_fuer_1155.md
 msgid ""
@@ -603,11 +597,11 @@ msgstr "The customer's Product Owner is away in the summer"
 
 #: de/Kommunikationsstrategie/Zielgruppen/Die_Pruefstellen_1918.md
 msgid "Die Prüfstellen"
-msgstr ""
+msgstr "The Checking Offices"
 
 #: de/Kommunikationsstrategie/Kommunikationsziele/Die_Pruefstellen_haben_vor_jeder_Version_alle_Unterlagen_1919.md
 msgid "Die Prüfstellen haben vor jeder Version alle Unterlagen"
-msgstr ""
+msgstr "The Checking Offices have all documents before every version"
 
 #: de/Projektorganisation/Risiken/Die_Pruefung_in_den_App_Stores_kann_den_Go_live_verzoegern_1051.md
 msgid "Die Prüfung in den App-Stores kann den Go-live verzögern"
@@ -687,9 +681,8 @@ msgid "Eigene Buchung ohne Netz anzeigen"
 msgstr "Show own booking without a network"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Buchen/Eigene_Buchung_stornieren_1922.md
-#, fuzzy
 msgid "Eigene Buchung stornieren"
-msgstr "Show own booking without a network"
+msgstr "Cancel one's own booking"
 
 #: de/Projektorganisation/Inhaltliche_Aenderungen/Eigene_Rechnungsadresse_fuer_jeden_Geschaeftskunden_2191.md
 msgid "Eigene Rechnungsadresse für jeden Geschäftskunden"
@@ -730,7 +723,7 @@ msgstr "A third fewer speeding violations"
 
 #: de/Kommunikationsstrategie/Kernbotschaften/Ein_Testfall_vor_dem_Review_spart_die_Nacht_danach_1902.md
 msgid "Ein Testfall vor dem Review spart die Nacht danach"
-msgstr ""
+msgstr "A test case before the review saves the night after it"
 
 #: de/Geschaeftsprozesse/Geschaeftsregeln/Ein_bestaetigter_Festpreis_steigt_nicht_2052.md
 msgid "Ein bestätigter Festpreis steigt nicht"
@@ -750,11 +743,11 @@ msgstr "A lost smartphone shows bookings and tickets"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Eine_Ansprechperson_je_Seite_1941.md
 msgid "Eine Ansprechperson je Seite"
-msgstr ""
+msgstr "One contact person per side"
 
 #: de/Kommunikationsstrategie/Bedarfe/Eine_App_ohne_Sonderbetrieb_1912.md
 msgid "Eine App ohne Sonderbetrieb"
-msgstr ""
+msgstr "An app without special operation"
 
 #: de/Geschaeftsprozesse/Geschaeftsregeln/Eine_Buchung_dauert_hoechstens_12_Stunden_1230.md
 msgid "Eine Buchung dauert höchstens 12 Stunden"
@@ -794,11 +787,11 @@ msgstr "Pick up and deliver a shipment"
 
 #: de/User_Journeys/User_Journeys/Eine_neue_Version_in_den_Einsatz_bringen_1904.md
 msgid "Eine neue Version in den Einsatz bringen"
-msgstr ""
+msgstr "Bring a new version into use"
 
 #: de/Kommunikationsstrategie/Bedarfe/Einen_Rechtsgrund_fuer_jede_Verarbeitung_1913.md
 msgid "Einen Rechtsgrund für jede Verarbeitung"
-msgstr ""
+msgstr "A legal basis for every processing"
 
 #: de/User_Journeys/Supporting_Use_Cases/Einen_Zugang_fuer_eine_Kollegin_anlegen_2153.md
 msgid "Einen Zugang für eine Kollegin anlegen"
@@ -822,7 +815,7 @@ msgstr "Invitation with a weak password"
 
 #: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Einweisung_zur_Monatsliste_1917.md
 msgid "Einweisung zur Monatsliste"
-msgstr ""
+msgstr "Briefing on the monthly list"
 
 #: de/Kommunikationsstrategie/Sonstige_Relevante/Empfaenger_von_Sendungen_2200.md
 msgid "Empfänger von Sendungen"
@@ -862,7 +855,7 @@ msgstr "Escalation path in the project"
 
 #: de/Geschaeftsprozesse/Organisation_und_Rollen/Fahrdienst_1890.md
 msgid "Fahrdienst"
-msgstr ""
+msgstr "Driving service"
 
 #: de/User_Journeys/Use_Cases/Fahrer_aus_der_Buchung_ermitteln_1355.md
 msgid "Fahrer aus der Buchung ermitteln"
@@ -992,9 +985,8 @@ msgid "Fahrzeug reservieren"
 msgstr "Reserve a vehicle"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Fahrzeug_sperren_1923.md
-#, fuzzy
 msgid "Fahrzeug sperren"
-msgstr "Reserve a vehicle"
+msgstr "Block a vehicle"
 
 #: de/Projektorganisation/Slices/Fahrzeug_zurueckgeben_1575.md
 #: de/Qualitaetssicherung/Testfaelle/Fahrzeug_zurueckgeben_1509.md
@@ -1003,9 +995,8 @@ msgid "Fahrzeug zurückgeben"
 msgstr "Return the vehicle"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Fahrzeugdaten_einmalig_uebernehmen_1935.md
-#, fuzzy
 msgid "Fahrzeugdaten einmalig übernehmen"
-msgstr "Take over the vehicle in the app"
+msgstr "Take over the vehicle data once"
 
 #: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md
 msgid "Fahrzeuge stehen, während andere suchen"
@@ -1025,7 +1016,7 @@ msgstr "Be treated fairly and transparently"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_benennen_und_Frist/Fall_abschliessen_1926.md
 msgid "Fall abschließen"
-msgstr ""
+msgstr "Close a case"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Bussgeld_abrechnen/Fall_an_die_Buchhaltung_geben_1457.md
 msgid "Fall an die Buchhaltung geben"
@@ -1051,7 +1042,7 @@ msgstr "Report a missing key"
 
 #: de/Architektur/Randbedingungen/Fehlerbehandlung/Fehler_ohne_personenbezogene_Daten_melden_1951.md
 msgid "Fehler ohne personenbezogene Daten melden"
-msgstr ""
+msgstr "Report errors without personal data"
 
 #: de/Ueberblick/Personen/Felix_Rademacher_1111.md
 msgid "Felix Rademacher"
@@ -1259,9 +1250,8 @@ msgid "Geschäftsführung"
 msgstr "Management"
 
 #: de/User_Journeys/Actors/Geschaeftsfuehrung_Rolle_im_Einsatz_1907.md
-#, fuzzy
 msgid "Geschäftsführung (Rolle im Einsatz)"
-msgstr "Management"
+msgstr "Management (role in operation)"
 
 #: de/User_Journeys/Actors/Geschaeftskunde_2047.md
 msgid "Geschäftskunde"
@@ -1332,9 +1322,8 @@ msgid "Haken des Schlüssels zeigen"
 msgstr "Show the key's hook"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Uebersicht_des_Fuhrparks/Haken_in_der_Uebersicht_zeigen_1924.md
-#, fuzzy
 msgid "Haken in der Übersicht zeigen"
-msgstr "Show the key's hook"
+msgstr "Show the hook in the overview"
 
 #: de/Anhang/Begriffe/Halter_1752.md
 msgid "Halter"
@@ -1374,7 +1363,7 @@ msgstr ""
 
 #: de/User_Journeys/Actors/IT_Rolle_im_Einsatz_1909.md
 msgid "IT (Rolle im Einsatz)"
-msgstr ""
+msgstr "IT (role in operation)"
 
 #: de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/IT_des_Kurierdienstes_1126.md
 msgid "IT des Kurierdienstes"
@@ -1418,7 +1407,7 @@ msgstr "Every fifth collective invoice leads to a question"
 
 #: de/Kommunikationsstrategie/Kernbotschaften/Jeder_Beleg_kommt_mit_Namen_und_Aktenzeichen_1916.md
 msgid "Jeder Beleg kommt mit Namen und Aktenzeichen"
-msgstr ""
+msgstr "Every receipt comes with a name and a file number"
 
 #: de/Kommunikationsstrategie/Kernbotschaften/Jeder_Brief_findet_seinen_Fahrer_1172.md
 msgid "Jeder Brief findet seinen Fahrer"
@@ -1566,7 +1555,7 @@ msgstr "Order a courier trip at a fixed price"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Kurzanleitung_und_Betriebshandbuch_1938.md
 msgid "Kurzanleitung und Betriebshandbuch"
-msgstr ""
+msgstr "Quick guide and operations manual"
 
 #: de/Qualitaetssicherung/Testfaelle/Lasttest_30_Buchungen_im_Morgenpeak_1530.md
 msgid "Lasttest: 30 Buchungen im Morgenpeak"
@@ -1661,9 +1650,8 @@ msgid "Monatsauswertung mit Namen nur für die Fuhrparkleitung"
 msgstr "Monthly evaluation with names only for fleet management"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Bussgeld_abrechnen/Monatsliste_an_die_Lohnbuchhaltung_uebergeben_1933.md
-#, fuzzy
 msgid "Monatsliste an die Lohnbuchhaltung übergeben"
-msgstr "Pass the case to accounting"
+msgstr "Hand over the monthly list to the payroll"
 
 #: de/Architektur/Randbedingungen/Test/Nachbarsysteme_in_der_Testumgebung_als_Mock_1668.md
 msgid "Nachbarsysteme in der Testumgebung als Mock"
@@ -1698,13 +1686,12 @@ msgid "Namen nur für Disposition und Fuhrparkleitung"
 msgstr "Names only for dispatch and fleet management"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Neue_Aufnahme_sofort_anbieten_1927.md
-#, fuzzy
 msgid "Neue Aufnahme sofort anbieten"
-msgstr "See free vehicles at once"
+msgstr "Offer a new photo at once"
 
 #: de/Architektur/Randbedingungen/Abhaengigkeiten/Neue_Bibliotheken_nur_mit_passender_Lizenz_1953.md
 msgid "Neue Bibliotheken nur mit passender Lizenz"
-msgstr ""
+msgstr "New libraries only with a suitable licence"
 
 #: de/Architektur/Randbedingungen/Barrierefreiheit/Neue_Bildschirme_mit_Screenreader_pruefen_1671.md
 msgid "Neue Bildschirme mit Screenreader prüfen"
@@ -1720,7 +1707,7 @@ msgstr "Show the new courier order to dispatch"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Hinweise_auf_dem_Smartphone/Nicht_zugestellten_Push_Hinweis_wiederholen_1932.md
 msgid "Nicht zugestellten Push-Hinweis wiederholen"
-msgstr ""
+msgstr "Send an undelivered push notice again"
 
 #: de/User_Journeys/Use_Cases/Niemand_nimmt_die_Sendung_an_2065.md
 msgid "Niemand nimmt die Sendung an"
@@ -1764,7 +1751,7 @@ msgstr "Name the next free time slot"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_benennen_und_Frist/Offenen_Fall_am_Vortag_des_Fristendes_eskalieren_1925.md
 msgid "Offenen Fall am Vortag des Fristendes eskalieren"
-msgstr ""
+msgstr "Escalate an open case on the day before the deadline"
 
 #: de/Architektur/Randbedingungen/Offline/Offline_Aktionen_in_Reihenfolge_nachreichen_1672.md
 msgid "Offline-Aktionen in Reihenfolge nachreichen"
@@ -1832,15 +1819,15 @@ msgstr "Mark a private trip"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Probebetrieb_vor_dem_Go_live_1936.md
 msgid "Probebetrieb vor dem Go-live"
-msgstr ""
+msgstr "Trial operation before the go-live"
 
 #: de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Projektteam_1896.md
 msgid "Projektteam"
-msgstr ""
+msgstr "Project team"
 
 #: de/User_Journeys/Actors/Projektteam_Rolle_im_Einsatz_1899.md
 msgid "Projektteam (Rolle im Einsatz)"
-msgstr ""
+msgstr "Project team (role in operation)"
 
 #: de/Architektur/Architecture_Decisions/Pseudonyme_Auswertung_der_Tempoverstoesse_1683.md
 msgid "Pseudonyme Auswertung der Tempoverstöße"
@@ -1888,7 +1875,7 @@ msgstr "Choose the permissions of each account"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Relationale_Datenbank_ab_Version_16_1946.md
 msgid "Relationale Datenbank ab Version 16"
-msgstr ""
+msgstr "Relational database from version 16 on"
 
 #: de/User_Journeys/Use_Cases/Reserviertes_Fahrzeug_uebernehmen_1331.md
 msgid "Reserviertes Fahrzeug übernehmen"
@@ -1927,9 +1914,8 @@ msgid "Retrospektive vor dem Beta-Test"
 msgstr "Retrospective before the beta test"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Review_alle_zwei_Wochen_1942.md
-#, fuzzy
 msgid "Review alle zwei Wochen"
-msgstr "Sprints of two weeks"
+msgstr "Review every two weeks"
 
 #: de/Projektorganisation/Termine/Review_der_Marktrecherche_1024.md
 msgid "Review der Marktrecherche"
@@ -2047,16 +2033,15 @@ msgstr "Key board"
 
 #: de/Architektur/Randbedingungen/Schnittstellen/Schnittstellen_tragen_eine_Versionsnummer_1952.md
 msgid "Schnittstellen tragen eine Versionsnummer"
-msgstr ""
+msgstr "Interfaces carry a version number"
 
 #: de/Corporate_Identity/Grundelemente/Schreibweise_des_Namens_1798.md
 msgid "Schreibweise des Namens"
 msgstr "Spelling of the name"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Schulung_aller_Nutzergruppen_1937.md
-#, fuzzy
 msgid "Schulung aller Nutzergruppen"
-msgstr "Show the Guardian Angel to everyone"
+msgstr "Training of all user groups"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Schutzengel_des_Monats/Schutzengel_allen_zeigen_1472.md
 msgid "Schutzengel allen zeigen"
@@ -2218,11 +2203,11 @@ msgstr "Ticket from the driver"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Strafzettel_Foto_an_die_Texterkennung_uebergeben_1934.md
 msgid "Strafzettel-Foto an die Texterkennung übergeben"
-msgstr ""
+msgstr "Hand over the photo of a ticket to the text recognition"
 
 #: de/User_Journeys/Use_Cases/Stoerung_der_Stufe_kritisch_beheben_1906.md
 msgid "Störung der Stufe „kritisch“ beheben"
-msgstr ""
+msgstr "Fix an incident of the level “critical”"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Sammelrechnung/Pruefen_und_freigeben/Summe_je_Kostenstelle_sehen_2122.md
 msgid "Summe je Kostenstelle sehen"
@@ -2245,9 +2230,8 @@ msgid "Teilnahme am Schutzengel nur nach Zustimmung"
 msgstr "Taking part in the guardian angel only after consent"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Schutzengel_des_Monats/Teilnahme_am_Schutzengel_widerrufen_1928.md
-#, fuzzy
 msgid "Teilnahme am Schutzengel widerrufen"
-msgstr "Taking part in the guardian angel only after consent"
+msgstr "Withdraw from the Guardian Angel of the Month"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Schutzengel_des_Monats/Teilnahme_jederzeit_beenden_1470.md
 msgid "Teilnahme jederzeit beenden"
@@ -2267,13 +2251,12 @@ msgid "Tempoverstöße sind ein Kostentreiber"
 msgstr "Speeding violations drive costs"
 
 #: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Testluecken_in_der_Retrospektive_1903.md
-#, fuzzy
 msgid "Testlücken in der Retrospektive"
-msgstr "Sprint Retrospective"
+msgstr "Test gaps in the retrospective"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Texterkennung_Schnittstelle_Version_3_1950.md
 msgid "Texterkennung Schnittstelle Version 3"
-msgstr ""
+msgstr "Text recognition interface version 3"
 
 #: de/Architektur/Architecture_Decisions/Texterkennung_auf_dem_Smartphone_2189.md
 msgid "Texterkennung auf dem Smartphone"
@@ -2329,7 +2312,7 @@ msgstr "Report an unreadable photo"
 
 #: de/Kommunikationsstrategie/Kommunikationsmassnahmen/Unterlagenpaket_zur_Abnahme_1921.md
 msgid "Unterlagenpaket zur Abnahme"
-msgstr ""
+msgstr "Document package for the acceptance"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Kurierauftraege_der_Tour/Unterschrift_des_Empfaengers_erfassen_2082.md
 msgid "Unterschrift des Empfängers erfassen"
@@ -2357,7 +2340,7 @@ msgstr "Record the sending date of the reply"
 
 #: de/User_Journeys/Use_Cases/Version_bauen_und_ausliefern_1905.md
 msgid "Version bauen und ausliefern"
-msgstr ""
+msgstr "Build and deliver a version"
 
 #: de/Projektorganisation/Projektziele/Version_v1_ist_vor_dem_Weihnachtsgeschaeft_2026_im_Einsatz_1003.md
 msgid "Version v1 ist vor dem Weihnachtsgeschäft 2026 im Einsatz"
@@ -2389,7 +2372,7 @@ msgstr "Describe violations in a factual way"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Verteilung_ueber_die_App_Stores_fuer_Firmen_1949.md
 msgid "Verteilung über die App-Stores für Firmen"
-msgstr ""
+msgstr "Distribution through the app stores for companies"
 
 #: de/Geschaeftsprozesse/Organisation_und_Rollen/Vertrieb_und_Marketing_2031.md
 #: de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Vertrieb_und_Marketing_2030.md
@@ -2446,7 +2429,7 @@ msgstr "Waiting time costs from the eleventh minute"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Wartung_bis_Ende_2029_1940.md
 msgid "Wartung bis Ende 2029"
-msgstr ""
+msgstr "Maintenance until the end of 2029"
 
 #: de/Projektorganisation/Offene_Punkte/Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md
 msgid "Wem gehört ein Bonus: der Firma oder der Person, die bestellt?"
@@ -2514,7 +2497,7 @@ msgstr "Wants no trouble with the fine office"
 
 #: de/Kommunikationsstrategie/Motive/Will_nach_dem_Go_live_ruhig_schlafen_1898.md
 msgid "Will nach dem Go-live ruhig schlafen"
-msgstr ""
+msgstr "Wants to sleep well after the go-live"
 
 #: de/Kommunikationsstrategie/Motive/Will_nicht_an_den_Pranger_gestellt_werden_1144.md
 msgid "Will nicht an den Pranger gestellt werden"
@@ -2526,7 +2509,7 @@ msgstr "Wants to start the route on time without searching for keys"
 
 #: de/Kommunikationsstrategie/Bedarfe/Wissen_was_die_App_ueber_Personen_speichert_1911.md
 msgid "Wissen, was die App über Personen speichert"
-msgstr ""
+msgstr "Know what the app stores about people"
 
 #: de/Kommunikationsstrategie/Bedarfe/Wissen_wer_welches_Fahrzeug_hat_1131.md
 msgid "Wissen, wer welches Fahrzeug hat"
@@ -2598,7 +2581,7 @@ msgstr "Report the delivery"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Zwei_Server_fuer_den_Betrieb_ein_dritter_fuer_Test_1948.md
 msgid "Zwei Server für den Betrieb, ein dritter für Test"
-msgstr ""
+msgstr "Two servers for operation, a third one for testing"
 
 #: de/Qualitaetssicherung/Testfaelle/Zweiter_Faktor_bei_der_Anmeldung_1531.md
 msgid "Zweiter Faktor bei der Anmeldung"

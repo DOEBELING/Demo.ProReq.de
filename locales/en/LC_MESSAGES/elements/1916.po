@@ -1,0 +1,77 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1916.md:3
+msgid "CS#1916 Jeder Beleg kommt mit Namen und Aktenzeichen"
+msgstr ""
+
+#: ../../source-de/elements/1916.md:8
+msgid ""
+"Die Monatsliste der Fuhrpark-App nennt zu jedem bezahlten Bußgeld "
+"Aktenzeichen, Fahrzeug, Betrag und Kostenstelle. Ein Fall ohne Beleg "
+"steht nicht darin."
+msgstr ""
+"The monthly list of the Fleet App names the file number, vehicle, amount "
+"and cost centre of every paid fine. A case without a receipt is not in "
+"it."
+
+#: ../../../../../de/Kommunikationsstrategie/Kernbotschaften/Jeder_Beleg_kommt_mit_Namen_und_Aktenzeichen_1916.md:15
+msgid ""
+"Argumentationslinie: sachlich, mit einem Beispiel aus der Liste. Die "
+"Buchhaltung will die Spalten sehen, nicht hören."
+msgstr ""
+"Line of argument: factual, with an example from the list. Accounting "
+"wants to see the columns, not hear about them."
+
+#: ../../source-de/elements/1916.md:11
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1916.md:19
+msgid "Argumente"
+msgstr ""
+
+#: ../../source-de/elements/1916.md:20
+msgid ""
+"Die Liste kommt als CSV-Datei einmal im Monat und passt in den Import der"
+" Lohnbuchhaltung., Ein Fall ohne Namen der Fahrerin oder des Fahrers wird"
+" nicht abgeschlossen."
+msgstr ""
+"The list comes once a month as a CSV file and fits the import of the "
+"payroll., A case without the name of the driver is not closed."
+
+#: ../../source-de/elements/1916.md:21
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source-de/elements/1916.md:22
+msgid "Erfahrungsphase"
+msgstr ""
+
+#: ../../source-de/elements/1916.md:25
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source-de/elements/1916.md:29
+msgid "Verknüpfungen"
+msgstr ""
+

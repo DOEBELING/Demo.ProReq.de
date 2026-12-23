@@ -1,0 +1,62 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1904.md:3
+msgid "UJ#1904 Eine neue Version in den Einsatz bringen"
+msgstr ""
+
+#: ../../source-de/elements/1904.md
+msgid "Ziel"
+msgstr ""
+
+#: ../../source-de/elements/1904.md:16
+msgid ""
+"Mira liefert die Version über die Pipeline aus, und ein Fehler der Stufe "
+"„kritisch“ wird in 30 Minuten angenommen."
+msgstr ""
+"Mira delivers the version through the pipeline, and an error of the level"
+" “critical” is accepted within 30 minutes."
+
+#: ../../source-de/elements/1904.md
+msgid "Auslöser"
+msgstr ""
+
+#: ../../source-de/elements/1904.md:21
+msgid ""
+"Mira hat am Ende eines Sprints eine Version fertig, die der Kurierdienst "
+"abnehmen soll."
+msgstr ""
+"At the end of a sprint, Mira has finished a version that the courier "
+"service is to accept."
+
+#: ../../source-de/elements/1904.md
+msgid "Erfolg"
+msgstr ""
+
+#: ../../source-de/elements/1904.md:26
+msgid ""
+"Die Version läuft im Einsatz, und der Servicedesk der IT kann jede "
+"Störung dem Team in einem Schritt übergeben."
+msgstr ""
+"The version is in use, and the service desk of IT can hand over every "
+"incident to the team in one step."
+

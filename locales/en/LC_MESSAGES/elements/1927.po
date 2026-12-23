@@ -1,0 +1,42 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1927.md:3
+msgid "RQ#1927 Neue Aufnahme sofort anbieten"
+msgstr ""
+
+#: ../../source-de/elements/1927.md:11
+msgid ""
+"Die App muss nach dem Hinweis auf ein unlesbares Foto sofort eine neue "
+"Aufnahme anbieten, ohne dass die Person den Fall verlässt."
+msgstr ""
+"After the notice about an unreadable photo, the app shall offer a new "
+"photo at once, without the person leaving the case."
+
+#: ../../../../../de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Neue_Aufnahme_sofort_anbieten_1927.md:15
+msgid ""
+"Der Hinweis nennt den Grund, z. B. zu dunkel oder unscharf. Das erste "
+"Foto bleibt am Fall, bis eine bessere Aufnahme es ersetzt (CO#1313)."
+msgstr ""
+"The notice names the reason, e.g. too dark or blurred. The first photo "
+"stays with the case until a better one replaces it (CO#1313)."
+

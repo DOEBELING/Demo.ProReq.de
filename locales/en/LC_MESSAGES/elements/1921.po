@@ -1,0 +1,87 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1921.md:3
+msgid "CS#1921 Unterlagenpaket zur Abnahme"
+msgstr ""
+
+#: ../../../../../de/Kommunikationsstrategie/Kommunikationsmassnahmen/Unterlagenpaket_zur_Abnahme_1921.md:17
+msgid ""
+"Clara Neumeier (PE#1101) stellt das Paket zusammen. Felix Rademacher "
+"(PE#1111) und Dr. Miriam Sauer (PE#1112) bestätigen den Eingang."
+msgstr ""
+"Clara Neumeier (PE#1101) puts the package together. Felix Rademacher "
+"(PE#1111) and Dr. Miriam Sauer (PE#1112) confirm that they have received "
+"it."
+
+#: ../../source-de/elements/1921.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1921.md:18
+msgid "Kommunikationsinstrument"
+msgstr ""
+
+#: ../../source-de/elements/1921.md:19
+msgid "interne Kommunikation"
+msgstr ""
+
+#: ../../source-de/elements/1921.md:20
+msgid "Kommunikationsmittel"
+msgstr ""
+
+#: ../../source-de/elements/1921.md:21
+msgid ""
+"Ein Ordner mit drei Dokumenten und einer Inhaltsliste, eine Woche vor "
+"jeder Abnahme per Mail an IT und Datenschutz"
+msgstr ""
+"A folder with three documents and a list of contents, by mail to IT and "
+"data protection one week before every acceptance"
+
+#: ../../source-de/elements/1921.md:22
+msgid "Kommunikationsträger"
+msgstr ""
+
+#: ../../source-de/elements/1921.md:23
+msgid "E-Mail mit Ordner"
+msgstr "E-mail with a folder"
+
+#: ../../source-de/elements/1921.md:24
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source-de/elements/1921.md:25
+msgid "Vorauswahlphase"
+msgstr ""
+
+#: ../../source-de/elements/1921.md:26
+msgid "Zeitpunkt"
+msgstr ""
+
+#: ../../source-de/elements/1921.md:27
+msgid "eine Woche vor jeder Abnahme, erstmals vor v2"
+msgstr "one week before every acceptance, for the first time before v2"
+
+#: ../../source-de/elements/1921.md:30
+msgid "Verknüpfungen"
+msgstr ""
+

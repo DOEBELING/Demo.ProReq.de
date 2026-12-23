@@ -1,0 +1,52 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/2005.md:3
+msgid ""
+"CO#2005 workshop on the monthly evaluation and next dates (EV#1071, "
+"EV#1072 +1)"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/workshop_on_the_monthly_evaluation_and_next_dates_EV_1071_EV_2005.md:13
+msgid ""
+"Ergebnisse des Workshops zur Monatsauswertung mit dem Betriebsrat und die"
+" nächsten Termine."
+msgstr ""
+"Results of the workshop on the monthly evaluation with the works council,"
+" and the next dates."
+
+#: ../../source-de/elements/2005.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/2005.md:18
+msgid "Commits"
+msgstr ""
+
+#: ../../source-de/elements/2005.md:19
+msgid "2f4d35199f585c4879ce68018970eb82b141bec0"
+msgstr ""
+
+#: ../../source-de/elements/2005.md:22
+msgid "Verknüpfungen"
+msgstr ""
+

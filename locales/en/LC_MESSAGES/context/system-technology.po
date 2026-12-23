@@ -1,0 +1,244 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/context/system-technology.md:7
+msgid "10. Systemtechnik (Ausprägung)"
+msgstr "10. System technology (instance)"
+
+#: ../../source-de/context/system-technology.md:11
+msgid ""
+"Die Seite nennt die konkrete Technik der Lösung. Vorgaben des Kunden "
+"stehen in Kapitel 5 und werden hier nur verlinkt; die genauen Versionen "
+"der Bibliotheken stehen in den Lock-Dateien des Repositorys."
+msgstr ""
+"This page names the concrete technology of the solution. The customer's "
+"requirements are in chapter 5 and are only linked here; the exact "
+"versions of the libraries are in the lock files of the repository."
+
+#: ../../source-de/context/system-technology.md:13
+msgid "Teil"
+msgstr ""
+
+#: ../../source-de/context/system-technology.md:13
+msgid "Technik"
+msgstr "Technology"
+
+#: ../../source-de/context/system-technology.md:13
+msgid "Version"
+msgstr "Version"
+
+#: ../../source-de/context/system-technology.md:13
+msgid "Lizenz und Vertrag"
+msgstr "Licence and contract"
+
+#: ../../source-de/context/system-technology.md:15
+msgid "App (ARC5#1650)"
+msgstr "App (ARC5#1650)"
+
+#: ../../source-de/context/system-technology.md:15
+msgid ""
+"Kotlin Multiplatform mit gemeinsamer Logik; Oberfläche je Plattform "
+"(ARC9#1680)"
+msgstr ""
+"Kotlin Multiplatform with shared logic; user interface per platform "
+"(ARC9#1680)"
+
+#: ../../source-de/context/system-technology.md:15
+msgid "stabile Version, festgelegt in der Lock-Datei"
+msgstr "stable version, fixed in the lock file"
+
+#: ../../source-de/context/system-technology.md:15
+#: ../../source-de/context/system-technology.md:17
+#: ../../source-de/context/system-technology.md:18
+msgid "Open Source"
+msgstr "Open source"
+
+#: ../../source-de/context/system-technology.md:16
+msgid "Mobile Betriebssysteme"
+msgstr "Mobile operating systems"
+
+#: ../../source-de/context/system-technology.md:16
+msgid "iOS und Android"
+msgstr "iOS and Android"
+
+#: ../../source-de/context/system-technology.md:16
+msgid "ab 17 und ab 12 (RQ#1613, RQ#1614)"
+msgstr "from 17 and from 12 (RQ#1613, RQ#1614)"
+
+#: ../../source-de/context/system-technology.md:16
+msgid "Geräte des Kurierdienstes"
+msgstr "Devices of the courier service"
+
+#: ../../source-de/context/system-technology.md:17
+msgid "Backend (ARC5#1651)"
+msgstr "Backend (ARC5#1651)"
+
+#: ../../source-de/context/system-technology.md:17
+msgid ""
+"Kotlin auf der Java-Laufzeit mit Langzeitpflege, als Container auf Basis "
+"eines schlanken Linux-Images"
+msgstr ""
+"Kotlin on the Java runtime with long-term support, as a container based "
+"on a slim Linux image"
+
+#: ../../source-de/context/system-technology.md:17
+msgid "jede Version mit Sicherheitsupdates"
+msgstr "every version with security updates"
+
+#: ../../source-de/context/system-technology.md:18
+msgid "Datenbank"
+msgstr "Database"
+
+#: ../../source-de/context/system-technology.md:18
+msgid "relationale Open-Source-Datenbank"
+msgstr "relational open-source database"
+
+#: ../../source-de/context/system-technology.md:18
+msgid "16"
+msgstr ""
+
+#: ../../source-de/context/system-technology.md:19
+msgid "Dateiablage"
+msgstr "File storage"
+
+#: ../../source-de/context/system-technology.md:19
+msgid "verschlüsselte Ablage der Container-Plattform"
+msgstr "encrypted storage of the container platform"
+
+#: ../../source-de/context/system-technology.md:19
+msgid "Stand der Plattform"
+msgstr "State of the platform"
+
+#: ../../source-de/context/system-technology.md:19
+msgid "Plattform des Kurierdienstes"
+msgstr "Platform of the courier service"
+
+#: ../../source-de/context/system-technology.md:20
+msgid "Anmeldung"
+msgstr "Login"
+
+#: ../../source-de/context/system-technology.md:20
+msgid "Verzeichnisdienst des Kurierdienstes mit OpenID Connect (ARC9#1684)"
+msgstr "The courier service's directory service with OpenID Connect (ARC9#1684)"
+
+#: ../../source-de/context/system-technology.md:20
+#: ../../source-de/context/system-technology.md:22
+msgid "Stand der IT"
+msgstr "Status of IT"
+
+#: ../../source-de/context/system-technology.md:20
+#: ../../source-de/context/system-technology.md:22
+msgid "Lizenz des Kurierdienstes"
+msgstr "Licence of the courier service"
+
+#: ../../source-de/context/system-technology.md:21
+msgid "Texterkennung"
+msgstr "Text recognition"
+
+#: ../../source-de/context/system-technology.md:21
+msgid "Dienst eines Anbieters mit Rechenzentrum in der EU (ARC9#1681)"
+msgstr "Service of a provider with a data centre in the EU (ARC9#1681)"
+
+#: ../../source-de/context/system-technology.md:21
+msgid "Schnittstelle Version 3"
+msgstr "Interface version 3"
+
+#: ../../source-de/context/system-technology.md:21
+msgid ""
+"Abrechnung je Seite, etwa 40 Seiten im Monat; Vertrag zur "
+"Auftragsverarbeitung des Kurierdienstes"
+msgstr ""
+"Billing per page, about 40 pages a month; the courier service's data "
+"processing agreement"
+
+#: ../../source-de/context/system-technology.md:22
+msgid "Pipeline"
+msgstr "Pipeline"
+
+#: ../../source-de/context/system-technology.md:22
+msgid "GitLab des Kurierdienstes (RQ#1615)"
+msgstr "The courier service's GitLab (RQ#1615)"
+
+#: ../../source-de/context/system-technology.md:23
+msgid "Verteilung der App"
+msgstr "Distribution of the app"
+
+#: ../../source-de/context/system-technology.md:23
+msgid "Verteilung der App-Stores für Firmen"
+msgstr "Business distribution of the app stores"
+
+#: ../../source-de/context/system-technology.md:23
+msgid "–"
+msgstr ""
+
+#: ../../source-de/context/system-technology.md:23
+msgid "Konten des Kurierdienstes"
+msgstr "Accounts of the courier service"
+
+#: ../../source-de/context/system-technology.md:25
+msgid "Mengen"
+msgstr "Quantities"
+
+#: ../../source-de/context/system-technology.md:27
+msgid ""
+"38 Fahrzeuge, 52 Fahrerinnen und Fahrer, drei Personen in der "
+"Disposition, dazu Fuhrparkleitung und Buchhaltung."
+msgstr ""
+"38 vehicles, 52 drivers, three people in dispatch, plus fleet management "
+"and accounting."
+
+#: ../../source-de/context/system-technology.md:28
+msgid ""
+"Etwa 40 Strafzettel im Monat und bis zu 30 Buchungen in der halben Stunde"
+" vor 7 Uhr."
+msgstr ""
+"About 40 tickets a month and up to 30 bookings in the half hour before "
+"7:00."
+
+#: ../../source-de/context/system-technology.md:29
+msgid ""
+"Zwei Server der Container-Plattform für das Backend; Test und Abnahme "
+"teilen sich einen dritten."
+msgstr ""
+"Two servers of the container platform for the backend; test and "
+"acceptance share a third one."
+
+#: ../../source-de/context/system-technology.md:31
+msgid "Relationale Datenbank ab Version 16 (RQ#1946)"
+msgstr "Relational database from version 16 on (RQ#1946)"
+
+#: ../../source-de/context/system-technology.md:32
+msgid "Backend als Container mit Langzeitpflege (RQ#1947)"
+msgstr "Backend as a container with long-term support (RQ#1947)"
+
+#: ../../source-de/context/system-technology.md:33
+msgid "Zwei Server für den Betrieb, ein dritter für Test (RQ#1948)"
+msgstr "Two servers for operation, a third one for testing (RQ#1948)"
+
+#: ../../source-de/context/system-technology.md:34
+msgid "Verteilung über die App-Stores für Firmen (RQ#1949)"
+msgstr "Distribution through the app stores for companies (RQ#1949)"
+
+#: ../../source-de/context/system-technology.md:35
+msgid "Texterkennung Schnittstelle Version 3 (RQ#1950)"
+msgstr "Text recognition interface version 3 (RQ#1950)"
+

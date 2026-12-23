@@ -22,7 +22,7 @@ msgstr ""
 
 #: ../../source/elements/1911.md:3
 msgid "CS#1911 Wissen, was die App über Personen speichert"
-msgstr ""
+msgstr "CS#1911 Know what the app stores about people"
 
 #: ../../../../../elements/1000-1999/1911.md:11
 msgid ""

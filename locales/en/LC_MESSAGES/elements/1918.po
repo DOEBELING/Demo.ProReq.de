@@ -1,0 +1,84 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1918.md:3
+msgid "PE#1918 Die Prüfstellen"
+msgstr ""
+
+#: ../../source-de/elements/1918.md:8
+msgid "Psychologische Positionierung"
+msgstr ""
+
+#: ../../source-de/elements/1918.md:11
+msgid ""
+"Die Fuhrpark-App läuft auf unserer Plattform und hat für jede "
+"Verarbeitung einen Rechtsgrund. Ich muss keine Ausnahme verantworten."
+msgstr ""
+"The Fleet App runs on our platform and has a legal basis for every "
+"processing. I do not have to answer for any exception."
+
+#: ../../../../../de/Kommunikationsstrategie/Zielgruppen/Die_Pruefstellen_1918.md:16
+msgid ""
+"Die IT des Kurierdienstes und die externe Datenschutzbeauftragte. Beide "
+"prüfen, ob die App in den Betrieb und in das Recht passt, und können sie "
+"bremsen. Sie wollen Unterlagen, keine Vorführung."
+msgstr ""
+"The IT of the courier service and the external data protection officer. "
+"Both check whether the app fits the operation and the law, and they can "
+"slow it down. They want documents, not a demonstration."
+
+#: ../../../../../de/Kommunikationsstrategie/Zielgruppen/Die_Pruefstellen_1918.md:18
+msgid ""
+"Ihr Kernmotiv: ein Rechtsgrund für jede Verarbeitung (CS#1147). An "
+"zweiter Stelle steht eine App ohne Sonderbetrieb (CS#1146)."
+msgstr ""
+"Their core motive: a legal basis for every processing (CS#1147). An app "
+"without special operation comes second (CS#1146)."
+
+#: ../../source-de/elements/1918.md:14
+msgid "Angaben"
+msgstr ""
+
+#: ../../source-de/elements/1918.md:22
+msgid "Positionierungsstrategie"
+msgstr ""
+
+#: ../../source-de/elements/1918.md:23
+msgid "Performancevorteil"
+msgstr ""
+
+#: ../../source-de/elements/1918.md:24
+msgid "Phase im Kaufentscheidungsprozess"
+msgstr ""
+
+#: ../../source-de/elements/1918.md:25
+msgid "Vorauswahlphase"
+msgstr ""
+
+#: ../../source-de/elements/1918.md:28
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source-de/elements/1918.md:32
+msgid "Verknüpfungen"
+msgstr ""
+

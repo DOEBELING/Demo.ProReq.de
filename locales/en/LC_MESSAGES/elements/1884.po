@@ -1,0 +1,113 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1884.md:3
+msgid "RQ#1884 Die Fuhrpark-App trägt keine eigene Marke"
+msgstr ""
+
+#: ../../source-de/elements/1884.md:8
+msgid ""
+"Die Fuhrpark-App erscheint immer als Werkzeug der Marke Bleifuß; sie hat "
+"kein eigenes Logo und keinen eigenen Claim."
+msgstr ""
+"The Fleet App always appears as a tool of the brand Bleifuß; it has no "
+"logo and no claim of its own."
+
+#: ../../../../../de/Corporate_Identity/Grundelemente/Die_Fuhrpark_App_traegt_keine_eigene_Marke_1884.md:11
+msgid ""
+"Fahrerinnen und Fahrer sollen die App als Teil des Kurierdienstes "
+"erleben, nicht als Produkt eines Dritten. Deshalb zeigt die Startseite "
+"der App das Logo des Kurierdienstes und keinen eigenen Schriftzug. Das "
+"Symbol der App auf dem Smartphone ist das App-Icon der Marke (Seite "
+"„Logo, Farben und Schrift“)."
+msgstr ""
+"Drivers should experience the app as a part of the courier service, not "
+"as a product of a third party. That is why the start page of the app "
+"shows the logo of the courier service and no lettering of its own. The "
+"symbol of the app on the smartphone is the app icon of the brand (page "
+"“Logo, colours and typeface”)."
+
+#: ../../../../../de/Corporate_Identity/Grundelemente/Die_Fuhrpark_App_traegt_keine_eigene_Marke_1884.md:13
+msgid ""
+"Die Regel gilt auch für Texte: In Mails, Aushängen und Schulungen heißt "
+"das Werkzeug „die Fuhrpark-App von Bleifuß“, wenn jemand von außerhalb "
+"des Betriebs mitliest."
+msgstr ""
+"The rule also holds for texts: in mails, notices and trainings, the tool "
+"is called “the Fleet App of Bleifuß” when somebody from outside the "
+"company reads along."
+
+#: ../../source-de/elements/1884.md:11
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source-de/elements/1884.md:25
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"implemented\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/2016\" data-"
+"id=\"2016\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1884.md:26
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1884.md:27
+msgid "[Fill the gaps of the corporate identity area](2016.md)"
+msgstr ""
+
+#: ../../source-de/elements/1884.md:29
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">#2016</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1884.md:30
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source-de/elements/1884.md:31
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source-de/elements/1884.md:32
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source-de/elements/1884.md:33
+msgid ""
+"<span class=\"c-co\" title=\"Implemented change request\" "
+"data-k=\"cs:change_request:implemented:0\"><span class=\"cs\" "
+"data-c=\"ok\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">Implemented "
+"change request</span></span>"
+msgstr ""
+

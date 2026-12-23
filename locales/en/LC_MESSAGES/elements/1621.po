@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,45 +20,49 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/elements/1621.md:3
+#: ../../source-de/elements/1621.md:3
 msgid "RQ#1621 Fahrerinnen und Fahrer haben ein verwaltetes Smartphone"
 msgstr ""
 
-#: ../../source/elements/1621.md:8
+#: ../../source-de/elements/1621.md:8
 msgid ""
 "Jede Fahrerin und jeder Fahrer nutzt ein Smartphone, das die IT des "
 "Kurierdienstes verwaltet: ein Android-Firmenhandy oder das eigene iPhone "
 "mit Arbeitsprofil."
 msgstr ""
+"Every driver uses a smartphone that the IT of the courier service "
+"manages: an Android company phone or their own iPhone with a work "
+"profile."
 
-#: ../../../../../elements/1000-1999/1621.md:10
+#: ../../../../../de/Lasten_und_Pflichtenheft/Beschreibung_der_Ausgangssituation_Ist_Zustand/Fahrerinnen_und_Fahrer_haben_ein_verwaltetes_Smartphone_1621.md:10
 msgid ""
 "Etwa ein Drittel nutzt das eigene iPhone (CO#1056). Die Annahme ist "
 "falsch für Aushilfen im Weihnachtsgeschäft, die bisher kein Firmen-"
 "Smartphone bekommen. Sie könnten dann kein Fahrzeug buchen."
 msgstr ""
+"About a third use their own iPhone (CO#1056). The assumption is wrong for"
+" temporary staff in the Christmas business, who do not get a company "
+"smartphone so far. They could then not book a vehicle."
 
-#: ../../source/elements/1621.md:11
+#: ../../source-de/elements/1621.md:11
 msgid "Verknüpfungen"
 msgstr ""
 
-#: ../../source/elements/1621.md
-msgid "Betreffend"
-msgstr ""
+#~ msgid "Betreffend"
+#~ msgstr ""
 
-#: ../../source/elements/1621.md:26
-msgid "vorausgesetzt von"
-msgstr ""
+#~ msgid "vorausgesetzt von"
+#~ msgstr ""
 
-#: ../../source/elements/1621.md:27
-msgid ""
-"[Läuft unter iOS ab Version 17<sup "
-"class=\"proreq-id\">RQ#1613</sup>](../Anforderungen_an_die_Systemtechnik/Laeuft_unter_iOS_ab_Version_17_1613.md)"
-msgstr ""
+#~ msgid ""
+#~ "[Läuft unter iOS ab Version 17<sup "
+#~ "class=\"proreq-"
+#~ "id\">RQ#1613</sup>](../Anforderungen_an_die_Systemtechnik/Laeuft_unter_iOS_ab_Version_17_1613.md)"
+#~ msgstr ""
 
-#: ../../source/elements/1621.md:28
-msgid ""
-"[Läuft unter Android ab Version 12<sup "
-"class=\"proreq-id\">RQ#1614</sup>](../Anforderungen_an_die_Systemtechnik/Laeuft_unter_Android_ab_Version_12_1614.md)"
-msgstr ""
+#~ msgid ""
+#~ "[Läuft unter Android ab Version 12<sup"
+#~ " class=\"proreq-"
+#~ "id\">RQ#1614</sup>](../Anforderungen_an_die_Systemtechnik/Laeuft_unter_Android_ab_Version_12_1614.md)"
+#~ msgstr ""
 

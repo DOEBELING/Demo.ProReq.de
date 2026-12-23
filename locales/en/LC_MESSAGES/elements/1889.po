@@ -1,0 +1,693 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1889.md:3
+msgid "PE#1889 Disposition"
+msgstr ""
+
+#: ../../../../../de/Geschaeftsprozesse/Organisation_und_Rollen/Disposition_1889.md:12
+msgid ""
+"Die Disposition verteilt die Touren und weist Fahrzeuge zu. Sie hat drei "
+"Personen, darunter Gökhan Yılmaz (PE#1107)."
+msgstr ""
+"Dispatch distributes the routes and assigns vehicles. It has three "
+"people, among them Gökhan Yılmaz (PE#1107)."
+
+#: ../../source-de/elements/1889.md:23
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1121\" data-id=\"1121\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:24 ../../source-de/elements/1889.md:133
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:25
+msgid "[Disposition](1121.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:27
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1121</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:28 ../../source-de/elements/1889.md:49
+#: ../../source-de/elements/1889.md:56 ../../source-de/elements/1889.md:105
+#: ../../source-de/elements/1889.md:112 ../../source-de/elements/1889.md:137
+#: ../../source-de/elements/1889.md:158 ../../source-de/elements/1889.md:180
+#: ../../source-de/elements/1889.md:187 ../../source-de/elements/1889.md:212
+#: ../../source-de/elements/1889.md:221 ../../source-de/elements/1889.md:264
+#: ../../source-de/elements/1889.md:273 ../../source-de/elements/1889.md:282
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:29 ../../source-de/elements/1889.md:50
+#: ../../source-de/elements/1889.md:57 ../../source-de/elements/1889.md:106
+#: ../../source-de/elements/1889.md:113 ../../source-de/elements/1889.md:138
+#: ../../source-de/elements/1889.md:159 ../../source-de/elements/1889.md:181
+#: ../../source-de/elements/1889.md:188 ../../source-de/elements/1889.md:215
+#: ../../source-de/elements/1889.md:224 ../../source-de/elements/1889.md:233
+#: ../../source-de/elements/1889.md:285 ../../source-de/elements/1889.md:303
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:44
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1130\" data-id=\"1130\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:45 ../../source-de/elements/1889.md:52
+#: ../../source-de/elements/1889.md:59 ../../source-de/elements/1889.md:66
+#: ../../source-de/elements/1889.md:73 ../../source-de/elements/1889.md:80
+#: ../../source-de/elements/1889.md:101 ../../source-de/elements/1889.md:108
+#: ../../source-de/elements/1889.md:154 ../../source-de/elements/1889.md:176
+#: ../../source-de/elements/1889.md:183
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:46
+msgid "[Sofort ein freies Fahrzeug finden](1130.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:48
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1130</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:51
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1131\" data-id=\"1131\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:53
+msgid "[Wissen, wer welches Fahrzeug hat](1131.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:55
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1131</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:58
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-pr=\"none\" data-"
+"doc=\"elements/1210\" data-id=\"1210\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:60
+msgid "[Strafzettel erreichen den Fahrer zu spät](1210.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:62
+msgid ""
+"<span class=\"tb-sl\">Geschäftsproblem <span class=\"tb-"
+"no\">#1210</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:63 ../../source-de/elements/1889.md:70
+#: ../../source-de/elements/1889.md:77 ../../source-de/elements/1889.md:84
+#: ../../source-de/elements/1889.md:345
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:64 ../../source-de/elements/1889.md:71
+msgid ""
+"<span class=\"c-co\" title=\"Open business problem\" "
+"data-k=\"st:occurred\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M12 1.2 13.9 6.3 17.5 3.2 17 7.6 22.1 6.4 18.7 10.4 22.4 12 18.7 13.6"
+" 22.1 17.6 17 16.4 17.5 20.8 13.9 17.7 12 22.8 10.1 17.7 6.5 20.8 7 16.4 "
+"1.9 17.6 5.3 13.6 1.6 12 5.3 10.4 1.9 6.4 7 7.6 6.5 3.2 10.1 "
+"6.3z\"/></svg></span><span class=\"proreq-visually-hidden\">Open business"
+" problem</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:65
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-pr=\"none\" data-"
+"doc=\"elements/1211\" data-id=\"1211\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:67
+msgid "[Fahrzeuge stehen, während andere suchen](1211.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:69
+msgid ""
+"<span class=\"tb-sl\">Geschäftsproblem <span class=\"tb-"
+"no\">#1211</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:72
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-pr=\"none\" data-"
+"doc=\"elements/1213\" data-id=\"1213\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:74
+msgid "[Daten der Buchungen zeigen den wahren Bedarf an Fahrzeugen](1213.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:76
+msgid ""
+"<span class=\"tb-sl\">Geschäftschance <span class=\"tb-"
+"no\">#1213</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:78 ../../source-de/elements/1889.md:85
+msgid ""
+"<span class=\"c-co\" title=\"Open business opportunity\" "
+"data-k=\"st:occurred\"><span class=\"cs\" data-c=\"chance\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 3.8-10.2 "
+"10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span><span class=\"proreq-visually-hidden\">Open business"
+" opportunity</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:79
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-pr=\"none\" data-"
+"doc=\"elements/2040\" data-id=\"2040\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:81
+msgid "[Große Kunden wollen ohne Telefon bestellen](2040.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:83
+msgid ""
+"<span class=\"tb-sl\">Geschäftschance <span class=\"tb-"
+"no\">#2040</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:100
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1140\" data-id=\"1140\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:102
+msgid "[Will pünktlich zur Tour, ohne Schlüssel zu suchen](1140.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:104
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1140</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:107
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1141\" data-id=\"1141\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:109
+msgid "[Will den Überblick, ohne herumzutelefonieren](1141.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:111
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1141</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:132
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1150\" data-id=\"1150\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:134
+msgid "[Die Pünktlichstarter](1150.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:136
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1150</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:153
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1170\" data-id=\"1170\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"key_message\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:155
+msgid "[Freier Wagen auf einen Blick](1170.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:157
+msgid ""
+"<span class=\"tb-sl\">Kernbotschaft <span class=\"tb-"
+"no\">#1170</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:175
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1180\" data-id=\"1180\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:177
+msgid "[Vorführung in der Frühbesprechung zum Go-live](1180.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:179
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1180</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:182
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1181\" data-id=\"1181\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:184
+msgid "[Plakat „Das Schlüsselbrett zieht in die App“](1181.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:186
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1181</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:207
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"partly_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1310\" data-id=\"1310\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"user_journey\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:208
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Use Case "
+"#1320)\" data-k=\"pr:1:i1320\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:209
+msgid "[Vom Schlüsselbrett zur Tour](1310.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:211
+msgid ""
+"<span class=\"tb-sl\">User Journey <span class=\"tb-"
+"no\">#1310</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:213 ../../source-de/elements/1889.md:222
+#: ../../source-de/elements/1889.md:256 ../../source-de/elements/1889.md:265
+#: ../../source-de/elements/1889.md:274 ../../source-de/elements/1889.md:283
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:214 ../../source-de/elements/1889.md:223
+#: ../../source-de/elements/1889.md:257 ../../source-de/elements/1889.md:266
+#: ../../source-de/elements/1889.md:275 ../../source-de/elements/1889.md:284
+msgid ""
+"<span class=\"c-im\" title=\"partly implemented\" "
+"data-k=\"im:partly_implemented\"><span class=\"impl\" "
+"data-v=\"partly_implemented\"><i></i></span><span class=\"proreq-"
+"visually-hidden\">partly implemented</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:216
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"partly_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1311\" data-id=\"1311\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"user_journey\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:217
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Use Case "
+"#1324)\" data-k=\"pr:1:i1324\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:218
+msgid "[Der Brief von der Bußgeldstelle](1311.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:220
+msgid ""
+"<span class=\"tb-sl\">User Journey <span class=\"tb-"
+"no\">#1311</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:225
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2056\" data-"
+"id=\"2056\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"user_journey\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:226
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Use Case "
+"#2057)\" data-k=\"pr:1:i2057\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:227
+msgid "[Von der Bestellung bis zur Übergabe](2056.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:229
+msgid ""
+"<span class=\"tb-sl\">User Journey <span class=\"tb-"
+"no\">#2056</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:230 ../../source-de/elements/1889.md:291
+#: ../../source-de/elements/1889.md:300
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:231 ../../source-de/elements/1889.md:292
+#: ../../source-de/elements/1889.md:301
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:232 ../../source-de/elements/1889.md:293
+#: ../../source-de/elements/1889.md:302
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:250
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"partly_implemented\" data-va=\"now\" data-co=\"o\" data-pr=\"1\" "
+"data-doc=\"elements/1320\" data-id=\"1320\" data-go=\"\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:251
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1330)\" data-k=\"pr:1:i1330\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:252
+msgid "[Fahrzeug buchen](1320.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:254
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1320</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:255
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:258
+msgid ""
+"<a class=\"c-co\" href=\"1052.html\" title=\"1 Risiko\"><span "
+"class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 13.6h7l-1.6 "
+"8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:259
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"partly_implemented\" data-va=\"now\" data-co=\"o\" data-pr=\"1\" "
+"data-doc=\"elements/1321\" data-id=\"1321\" data-go=\"\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:260
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1335)\" data-k=\"pr:1:i1335\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:261
+msgid "[Fahrzeug reservieren](1321.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:263
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1321</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:267
+msgid ""
+"<a class=\"c-co\" href=\"1062.html\" title=\"1 Änderungsantrag\"><span "
+"class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 "
+"5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">1 "
+"Änderungsantrag</span></a>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:268
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"partly_implemented\" data-va=\"now\" data-co=\"o\" data-pr=\"1\" "
+"data-doc=\"elements/1322\" data-id=\"1322\" data-go=\"\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:269
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1340)\" data-k=\"pr:1:i1340\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:270
+msgid "[Fuhrpark-Übersicht ansehen](1322.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:272
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1322</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:276
+msgid ""
+"<a class=\"c-co\" href=\"2023.html\" title=\"1 Offener Punkt\"><span "
+"class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 "
+"5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">1 Offener "
+"Punkt</span></a>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:277
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"partly_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1325\" data-id=\"1325\" data-go=\"\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:278
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1355)\" data-k=\"pr:1:i1355\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:279
+msgid "[Fahrer zur Tatzeit ermitteln](1325.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:281
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1325</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:286
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-co=\"o\" data-pr=\"1\" data-doc=\"elements/2057\" "
+"data-id=\"2057\" data-go=\"\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:287
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2061)\" data-k=\"pr:1:i2061\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:288
+msgid "[Kurierfahrt beauftragen](2057.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:290
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#2057</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:294
+msgid ""
+"<a class=\"c-co\" href=\"2135.html\" title=\"1 Änderungsantrag\"><span "
+"class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 "
+"5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">1 "
+"Änderungsantrag</span></a>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:295
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"1\" data-doc=\"elements/2059\" data-"
+"id=\"2059\" data-go=\"\"></span><span class=\"tb-ty\"><svg class=\"ty\" "
+"aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:296
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #2066)\" data-k=\"pr:1:i2066\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:297
+msgid "[Sendung verfolgen](2059.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:299
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#2059</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:326
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:340
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"implemented\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/2017\" data-"
+"id=\"2017\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:341
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:342
+msgid "[Fill the gaps of people, needs and communication](2017.md)"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:344
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">#2017</span></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:346
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:347
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source-de/elements/1889.md:348
+msgid ""
+"<span class=\"c-co\" title=\"Implemented change request\" "
+"data-k=\"cs:change_request:implemented:0\"><span class=\"cs\" "
+"data-c=\"ok\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">Implemented "
+"change request</span></span>"
+msgstr ""
+

@@ -1,0 +1,44 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 03:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source-de/elements/1937.md:3
+msgid "RQ#1937 Schulung aller Nutzergruppen"
+msgstr ""
+
+#: ../../source-de/elements/1937.md:11
+msgid ""
+"Jede Fahrerin und jeder Fahrer muss vor dem Go-live an einer Schulung von"
+" 20 Minuten teilnehmen; Disposition, Fuhrparkleitung und Buchhaltung an "
+"einer Schulung von einer Stunde."
+msgstr ""
+"Every driver must take part in a training of 20 minutes before the go-"
+"live; dispatch, fleet management and accounting in a training of one "
+"hour."
+
+#: ../../../../../de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Schulung_aller_Nutzergruppen_1937.md:14
+msgid ""
+"Die Schulungen finden auf Deutsch in der Frühbesprechung im Depot statt. "
+"Wer fehlt, holt sie in der ersten Woche nach."
+msgstr ""
+"The trainings are held in German in the morning meeting in the depot. "
+"Whoever is absent catches up in the first week."
+

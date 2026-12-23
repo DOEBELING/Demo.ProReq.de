@@ -80,7 +80,7 @@ msgstr "Scope in detail"
 
 #: ../../source/context/introduction.md:25
 msgid "Bereich"
-msgstr ""
+msgstr "Area"
 
 #: ../../source/context/introduction.md:25
 msgid "Enthalten"
@@ -136,7 +136,7 @@ msgstr "User groups"
 msgid ""
 "Kurierfahrerinnen und Kurierfahrer, Disposition, Fuhrparkleitung, "
 "Buchhaltung"
-msgstr ""
+msgstr "courier drivers, dispatch, fleet management, accounting"
 
 #: ../../source/context/introduction.md:29
 msgid "Kunden des Kurierdienstes: Sie sehen die App nie"
