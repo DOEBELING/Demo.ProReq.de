@@ -140,10 +140,10 @@ msgstr ""
 #: ../../source/elements/1320.md:89
 msgid ""
 "[Fahrzeug buchen: Realisierung<sup "
-"class=\"proreq-id\">ARC6#1590</sup>](Fahrzeug_buchen_Realisierung_1590.md)"
+"class=\"proreq-id\">ARC6#1590</sup>](../../Architektur/Realizations/Fahrzeug_buchen_Realisierung_1590.md)"
 msgstr ""
 "[Book a vehicle: realisation<sup "
-"class=\"proreq-id\">ARC6#1590</sup>](Fahrzeug_buchen_Realisierung_1590.md)"
+"class=\"proreq-id\">ARC6#1590</sup>](../../Architektur/Realizations/Fahrzeug_buchen_Realisierung_1590.md)"
 
 #: ../../source/elements/1320.md
 msgid "Verweise"

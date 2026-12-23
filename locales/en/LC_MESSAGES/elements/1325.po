@@ -138,10 +138,10 @@ msgstr ""
 #: ../../source/elements/1325.md:82
 msgid ""
 "[Fahrer zur Tatzeit ermitteln: Realisierung<sup "
-"class=\"proreq-id\">ARC6#1592</sup>](Fahrer_zur_Tatzeit_ermitteln_Realisierung_1592.md)"
+"class=\"proreq-id\">ARC6#1592</sup>](../../Architektur/Realizations/Fahrer_zur_Tatzeit_ermitteln_Realisierung_1592.md)"
 msgstr ""
 "[Find the driver at the time of the offence: realisation<sup "
-"class=\"proreq-id\">ARC6#1592</sup>](Fahrer_zur_Tatzeit_ermitteln_Realisierung_1592.md)"
+"class=\"proreq-id\">ARC6#1592</sup>](../../Architektur/Realizations/Fahrer_zur_Tatzeit_ermitteln_Realisierung_1592.md)"
 
 #: ../../source/elements/1325.md
 msgid "Verweise"
