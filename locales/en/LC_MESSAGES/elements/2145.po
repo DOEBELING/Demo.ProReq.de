@@ -1,0 +1,190 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:58+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2145.md:3
+msgid "TC#2145 Die 20. Sendung im Monat löst die Gutschrift aus"
+msgstr ""
+
+#: ../../source/elements/2145.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2145.md:11
+msgid ""
+"„kunde-01“ hat im Mai 2027 genau 19 zugestellte Sendungen, „kunde-02“ "
+"genau 20."
+msgstr ""
+"In May 2027, \"kunde-01\" has exactly 19 delivered shipments, "
+"\"kunde-02\" exactly 20."
+
+#: ../../source/elements/2145.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2145.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2145.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2145.md:21
+#, python-format
+msgid ""
+"Testkonten „kunde-01“, „kunde-02“ und „buchhaltung-01“; Treuebonus nach "
+"Rahmenvertrag 3 % des Monatsbetrags."
+msgstr ""
+"Test accounts \"kunde-01\", \"kunde-02\" and \"buchhaltung-01\"; loyalty "
+"bonus of 3% of the monthly amount according to the framework contract."
+
+#: ../../source/elements/2145.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2145.md:26
+#, python-format
+msgid ""
+"Nach Schritt 1 gibt es zwei Sammelrechnungen. In Schritt 2 steht keine "
+"Zeile „Treuebonus“ auf der Rechnung. In Schritt 3 steht eine Zeile "
+"„Treuebonus“ mit 3 % des Monatsbetrags auf der Rechnung. In Schritt 4 "
+"zeigt die Finanzbuchhaltung genau eine Gutschrift, und zwar für "
+"„kunde-02“."
+msgstr ""
+"After step 1, there are two collective invoices. In step 2, there is no "
+"line \"Treuebonus\" on the invoice. In step 3, there is a line "
+"\"Treuebonus\" with 3% of the monthly amount on the invoice. In step 4, "
+"Financial accounting shows exactly one credit, for \"kunde-02\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Die_20_Sendung_im_Monat_loest_die_Gutschrift_aus_2145.md:16
+msgid ""
+"„buchhaltung-01“ erstellt und verschickt die Sammelrechnungen für Mai "
+"2027."
+msgstr "\"buchhaltung-01\" creates and sends the collective invoices for May 2027."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Die_20_Sendung_im_Monat_loest_die_Gutschrift_aus_2145.md:17
+msgid "„kunde-01“ öffnet die eigene Sammelrechnung."
+msgstr "\"kunde-01\" opens their own collective invoice."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Die_20_Sendung_im_Monat_loest_die_Gutschrift_aus_2145.md:18
+msgid "„kunde-02“ öffnet die eigene Sammelrechnung."
+msgstr "\"kunde-02\" opens their own collective invoice."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Die_20_Sendung_im_Monat_loest_die_Gutschrift_aus_2145.md:19
+msgid "„buchhaltung-01“ öffnet die Gutschriften in der Finanzbuchhaltung."
+msgstr "\"buchhaltung-01\" opens the credits in Financial accounting."
+
+#: ../../source/elements/2145.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2145.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-co=\"b o\" data-pr=\"3\" data-"
+"doc=\"elements/2142\" data-id=\"2142\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2145.md:44 ../../source/elements/2145.md:53
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3 (geerbt von Alternate"
+" Flow #2141)\" data-k=\"pr:3:i2141\"><span class=\"proreq-visually-"
+"hidden\">Priorität 3 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2145.md:45
+msgid ""
+"[Wenn ein Geschäftskunde den Treuebonus für einen Monat bekommt, muss das"
+" Kundenportal ihn als eigene Zeile auf der Sammelrechnung "
+"zeigen.](2142.md)"
+msgstr ""
+"[If a business customer gets the loyalty bonus for a month, the customer "
+"portal shall show it as a line of its own on the collective "
+"invoice.](2142.md)"
+
+#: ../../source/elements/2145.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2142</span></span>"
+msgstr ""
+
+#: ../../source/elements/2145.md:48 ../../source/elements/2145.md:57
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2145.md:49 ../../source/elements/2145.md:58
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2145.md:50 ../../source/elements/2145.md:59
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2145.md:51 ../../source/elements/2145.md:60
+msgid ""
+"<a class=\"c-co is-blocked\" href=\"2137.html\" title=\"1 Offener Punkt "
+"(davon 1 blockiert)\"><span class=\"cs\" data-c=\"crit\"><svg viewBox=\"0"
+" 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2"
+" 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 "
+"13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">1 Offener Punkt (davon 1 blockiert)</span></a>"
+msgstr ""
+
+#: ../../source/elements/2145.md:52
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-co=\"b o\" data-pr=\"3\" data-"
+"doc=\"elements/2143\" data-id=\"2143\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2145.md:54
+msgid ""
+"[Das Kundenportal muss den Treuebonus als Gutschrift an die "
+"Finanzbuchhaltung übergeben.](2143.md)"
+msgstr ""
+"[The customer portal shall hand the loyalty bonus over to Financial "
+"accounting as a credit.](2143.md)"
+
+#: ../../source/elements/2145.md:56
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2143</span></span>"
+msgstr ""
+
+#: ../../source/elements/2145.md:67
+msgid "Verknüpfungen"
+msgstr ""
+

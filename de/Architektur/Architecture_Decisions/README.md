@@ -13,3 +13,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [ARC9#1684](Anmeldung_ueber_OpenID_Connect_mit_dem_Firmenkonto_1684.md) | Anmeldung über OpenID Connect mit dem Firmenkonto | approved |
 | [ARC9#1685](Schluessel_und_Rueckgabe_ohne_Netz_mit_lokaler_Warteschlange_1685.md) | Schlüssel und Rückgabe ohne Netz mit lokaler Warteschlange | approved |
 | [ARC9#1954](Auswertung_der_Verstoesse_als_eigener_Dienst_1954.md) | Auswertung der Verstöße als eigener Dienst | specified |
+| [ARC9#2144](Der_Treuebonus_entsteht_in_der_Abrechnung_2144.md) | Der Treuebonus entsteht in der Abrechnung | draft |

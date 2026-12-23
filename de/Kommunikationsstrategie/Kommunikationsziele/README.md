@@ -13,3 +13,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [GO#1901](Das_Team_prueft_jede_neue_Anforderung_vor_dem_Review_1901.md) | Das Team prüft jede neue Anforderung vor dem Review | specified |
 | [GO#1915](Die_Belegsammler_buchen_jeden_Monat_ohne_Rueckfrage_1915.md) | Die Belegsammler buchen jeden Monat ohne Rückfrage | specified |
 | [GO#1919](Die_Pruefstellen_haben_vor_jeder_Version_alle_Unterlagen_1919.md) | Die Prüfstellen haben vor jeder Version alle Unterlagen | specified |
+| [GO#2146](Die_Schnellfreigeber_wissen_dass_jede_Zeile_der_Rechnung_2146.md) | Die Schnellfreigeber wissen, dass jede Zeile der Rechnung erklärt ist | draft |

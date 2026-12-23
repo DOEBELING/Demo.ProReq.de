@@ -134,3 +134,5 @@ Dieses Kapitel beschreibt, was das System tun soll, geordnet nach Themen: Jedes 
 | [RQ#2126](Frage_mit_dem_Kurierauftrag_zeigen_2126.md) | Frage mit dem Kurierauftrag zeigen | draft |
 | [RQ#2127](Position_berichtigen_2127.md) | Position berichtigen | draft |
 | [RQ#2128](Ueber_die_berichtigte_Rechnung_benachrichtigen_2128.md) | Über die berichtigte Rechnung benachrichtigen | draft |
+| [RQ#2142](Treuebonus_auf_der_Sammelrechnung_2142.md) | Treuebonus auf der Sammelrechnung | draft |
+| [RQ#2143](Treuebonus_als_Gutschrift_uebergeben_2143.md) | Treuebonus als Gutschrift übergeben | draft |

@@ -19,3 +19,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [CO#1881](Bleifuss_Orange_auf_Weiss_hat_zu_wenig_Kontrast_fuer_Text_1881.md) | Bleifuß-Orange auf Weiß hat zu wenig Kontrast für Text | resolved |
 | [CO#2023](Gehoert_die_geschaetzte_Rueckkehr_in_Version_v2_2023.md) | Gehört die geschätzte Rückkehr in Version v2? | open |
 | [CO#2026](Fuer_welchen_Use_Case_gilt_jedes_Ziel_der_bisherigen_User_2026.md) | Für welchen Use Case gilt jedes Ziel der bisherigen User Journeys? | open |
+| [CO#2137](Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md) | Wem gehört ein Bonus: der Firma oder der Person, die bestellt? | open |

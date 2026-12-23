@@ -1,0 +1,100 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:58+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/events/2136.md:3
+msgid "EV#2136 Ines zeigt ihren Prototyp"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:13
+msgid "**Agenda**"
+msgstr "**Agenda**"
+
+#: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:15
+msgid "Ines führt den Prototyp mit den Bonuspunkten vor"
+msgstr "Ines demonstrates the prototype with the bonus points"
+
+#: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:16
+msgid "Was sagen Buchhaltung und Kunden dazu?"
+msgstr "What do accounting and the customers say?"
+
+#: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:17
+msgid "Wie geht es weiter?"
+msgstr "What comes next?"
+
+#: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:19
+msgid "**Ergebnis**"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:21
+msgid ""
+"Ines Hartwig (PE#2027) zeigt den Prototyp: Wer bestellt, sammelt Punkte "
+"und wählt eine Prämie (CO#2135)."
+msgstr ""
+"Ines Hartwig (PE#2027) shows the prototype: whoever orders collects "
+"points and chooses a reward (CO#2135)."
+
+#: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:22
+msgid ""
+"Aylin Kaya (PE#2028) gefällt die Idee. Annehmen dürfte sie nichts: Ihre "
+"Firma verbietet Geschenke von Lieferanten. Zitat: „Den Kaffeebecher "
+"müsste ich meiner Chefin beichten.“"
+msgstr ""
+"Aylin Kaya (PE#2028) likes the idea. But she could not accept anything: "
+"her company forbids gifts from suppliers. Quote: \"I would have to "
+"confess the coffee mug to my boss.\""
+
+#: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:23
+msgid ""
+"Sandra Okafor (PE#1113) kann Punkte nicht buchen, die am Jahresende noch "
+"offen sind."
+msgstr ""
+"Sandra Okafor (PE#1113) cannot post points that are still open at the end"
+" of the year."
+
+#: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:24
+msgid ""
+"Clara Neumeier (PE#1101) fragt nach dem Zweck. Ines will Kunden halten, "
+"nicht Punkte verteilen."
+msgstr ""
+"Clara Neumeier (PE#1101) asks about the purpose. Ines wants to keep "
+"customers, not hand out points."
+
+#: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:25
+msgid ""
+"Daraus entstehen ein offener Punkt (CO#2137), ein Risiko (CO#2138) und "
+"zwei Anforderungen (RQ#2142, RQ#2143)."
+msgstr ""
+"The results are an open point (CO#2137), a risk (CO#2138) and two "
+"requirements (RQ#2142, RQ#2143)."
+
+#: ../../../../../de/Projektorganisation/Termine/Ines_zeigt_ihren_Prototyp_2136.md:26
+msgid "Heiko Bleifuß (PE#1105) entscheidet bis 15. Januar 2027."
+msgstr "Heiko Bleifuß (PE#1105) decides by 15 January 2027."
+
+#: ../../source/project-management/events/2136.md:12
+msgid "Ergebnisse"
+msgstr ""
+
+#: ../../source/project-management/events/2136.md:16
+msgid "Verknüpfungen"
+msgstr ""
+

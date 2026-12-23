@@ -1,0 +1,81 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:58+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2137.md:3
+msgid "CO#2137 Wem gehört ein Bonus: der Firma oder der Person, die bestellt?"
+msgstr "CO#2137 Who owns a bonus: the company or the person who orders?"
+
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md:13
+msgid ""
+"Im Prototyp sammelt die Person, die bestellt. Zwei der zehn größten "
+"Geschäftskunden verbieten ihren Beschäftigten persönliche Vorteile von "
+"Lieferanten. Die Buchhaltung hat kein Verfahren für Punkte, die am "
+"Jahresende noch offen sind."
+msgstr ""
+"In the prototype, the person who orders collects the points. Two of the "
+"ten largest business customers forbid their employees personal benefits "
+"from suppliers. Accounting has no procedure for points that are still "
+"open at the end of the year."
+
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md:15
+msgid "**Frage:** Wer bekommt den Bonus für eine Bestellung?"
+msgstr "**Question:** Who gets the bonus for an order?"
+
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md:17
+msgid ""
+"**A (empfohlen):** Die Firma bekommt eine Gutschrift auf der "
+"Sammelrechnung. Grund: Das passt zu den Regeln der Großkunden, und die "
+"Buchhaltung kann es buchen. Folge: Das Portal braucht kein Punktekonto "
+"und keine Prämien."
+msgstr ""
+"**A (recommended):** The company gets a credit on the collective invoice."
+" Reason: this fits the rules of the large customers, and accounting can "
+"post it. Consequence: the portal needs no points account and no rewards."
+
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md:18
+msgid ""
+"**B:** Die Person sammelt Punkte. Folge: Großkunden müssen zustimmen, und"
+" das Portal braucht ein Punktekonto je Person."
+msgstr ""
+"**B:** The person collects points. Consequence: large customers have to "
+"agree, and the portal needs a points account per person."
+
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md:19
+msgid ""
+"**C:** Es gibt keinen Bonus. Folge: Der Vertrieb verliert ein Argument "
+"für die Gespräche im Frühjahr."
+msgstr ""
+"**C:** There is no bonus. Consequence: sales loses an argument for the "
+"talks in spring."
+
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md:21
+msgid "**Vorläufige Annahme:** Option A, gültig bis zur Antwort."
+msgstr "**Provisional assumption:** Option A, valid until the answer."
+
+#: ../../../../../de/Projektorganisation/Offene_Punkte/Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md:23
+msgid "**Wer entscheidet:** Heiko Bleifuß (PE#1105) bis 15. Januar 2027."
+msgstr "**Who decides:** Heiko Bleifuß (PE#1105) by 15 January 2027."
+
+#: ../../source/elements/2137.md:12
+msgid "Verknüpfungen"
+msgstr ""
+

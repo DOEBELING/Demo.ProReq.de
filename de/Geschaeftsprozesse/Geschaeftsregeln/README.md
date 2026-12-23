@@ -25,3 +25,4 @@ Dieses Kapitel enthält die Regeln des Geschäfts, die gelten, gleich welches Sy
 | [RQ#2054](Jeder_Kurierauftrag_nennt_eine_Kostenstelle_2054.md) | Jeder Kurierauftrag nennt eine Kostenstelle | draft |
 | [RQ#2103](Wartezeit_kostet_ab_der_elften_Minute_2103.md) | Wartezeit kostet ab der elften Minute | draft |
 | [RQ#2104](Jeder_Zuschlag_nennt_seinen_Grund_2104.md) | Jeder Zuschlag nennt seinen Grund | draft |
+| [RQ#2140](Treuebonus_ab_20_Sendungen_im_Monat_2140.md) | Treuebonus ab 20 Sendungen im Monat | draft |

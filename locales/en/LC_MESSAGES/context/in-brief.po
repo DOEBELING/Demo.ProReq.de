@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-22 23:34+0000\n"
+"POT-Creation-Date: 2026-12-22 23:58+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -41,10 +41,93 @@ msgid "Rundgänge"
 msgstr "Tours"
 
 #: ../../source/context/in-brief.md:25
+msgid "Bonuspunkte für jede Bestellung"
+msgstr "Bonus points for every order"
+
+#: ../../source/context/in-brief.md:27
+msgid ""
+"Die Vertriebsleiterin hat am Wochenende mit einer KI einen Prototyp "
+"gebaut: Wer bestellt, sammelt Punkte. Alle finden ihn toll. Acht Seiten "
+"zeigen, was der Prototyp nicht fragt und wie aus der Idee eine Lösung "
+"wird, die Kunden annehmen dürfen."
+msgstr ""
+"At the weekend, the head of sales built a prototype with an AI: whoever "
+"orders collects points. Everybody loves it. Eight pages show what the "
+"prototype does not ask, and how the idea becomes a solution that "
+"customers may accept."
+
+#: ../../source/context/in-brief.md:29
+#, python-brace-format
+msgid ""
+"**Die Idee:** {need}`Bonuspunkte für jede Bestellung <2135>`. Der "
+"Änderungsantrag hält den Wunsch in den Worten der Vertriebsleiterin fest,"
+" mit einer Skizze des Prototyps."
+msgstr ""
+"**The idea:** {need}`Bonus points for every order <2135>`. The change "
+"request records the wish in the words of the head of sales, with a sketch"
+" of the prototype."
+
+#: ../../source/context/in-brief.md:30
+#, python-brace-format
+msgid ""
+"**Die Vorführung:** {need}`Ines zeigt ihren Prototyp <2136>`. Eine Kundin"
+" und die Buchhaltung stellen zwei Fragen, und das Protokoll führt zu "
+"allem, was daraus entstanden ist."
+msgstr ""
+"**The demonstration:** {need}`Ines shows her prototype <2136>`. A "
+"customer and accounting ask two questions, and the minutes lead to "
+"everything that came out of them."
+
+#: ../../source/context/in-brief.md:32
+#, python-brace-format
+msgid ""
+"**Die Zielgruppe:** {need}`Die Schnellfreigeber <2046>`. Ihr Motiv ist "
+"eine Rechnung ohne Rückfrage, keine Prämie."
+msgstr ""
+"**The target group:** {need}`The quick approvers <2046>`. Their motive is"
+" an invoice without a question, not a reward."
+
+#: ../../source/context/in-brief.md:33
+#, python-brace-format
+msgid ""
+"**Die Marke:** {need}`Keine Spielerei im Arbeitsablauf <2139>`. Ein "
+"springender Punktezähler passt nicht zu „Schnell. Aber nicht zu schnell.“"
+msgstr ""
+"**The brand:** {need}`No gimmicks in the workflow <2139>`. A jumping "
+"points counter does not fit „Schnell. Aber nicht zu schnell.“"
+
+#: ../../source/context/in-brief.md:34
+#, python-brace-format
+msgid ""
+"**Die Anforderung:** {need}`Treuebonus auf der Sammelrechnung <2142>`. "
+"Aus Punkten für die Person wird eine Gutschrift für die Firma."
+msgstr ""
+"**The requirement:** {need}`Loyalty bonus on the collective invoice "
+"<2142>`. Points for the person become a credit for the company."
+
+#: ../../source/context/in-brief.md:35
+#, python-brace-format
+msgid ""
+"**Die Architektur:** {need}`Der Treuebonus entsteht in der Abrechnung "
+"<2144>`. Warum das Kundenportal kein Punktekonto braucht."
+msgstr ""
+"**The architecture:** {need}`The loyalty bonus arises in the settlement "
+"<2144>`. Why the customer portal needs no points account."
+
+#: ../../source/context/in-brief.md:36
+#, python-brace-format
+msgid ""
+"**Der Testfall:** {need}`Die 20. Sendung im Monat <2145>`. Zwei Konten "
+"zeigen, ob die Gutschrift genau dann kommt, wenn sie soll."
+msgstr ""
+"**The test case:** {need}`The 20th shipment of the month <2145>`. Two "
+"accounts show whether the credit comes exactly when it should."
+
+#: ../../source/context/in-brief.md:38
 msgid "Rangliste der Raser"
 msgstr "The ranking of the speeders"
 
-#: ../../source/context/in-brief.md:27
+#: ../../source/context/in-brief.md:40
 msgid ""
 "Der Geschäftsführer will jeden Monat öffentlich zeigen, wer am häufigsten"
 " zu schnell gefahren ist. Der Betriebsrat sagt nein. Sieben Seiten "
@@ -57,7 +140,7 @@ msgstr ""
 " dispute turns into a requirement that can be tested. The requirement in "
 "step 3 is the hub: motive, test case and constraint are linked there."
 
-#: ../../source/context/in-brief.md:29
+#: ../../source/context/in-brief.md:42
 #, python-brace-format
 msgid ""
 "**Der Wunsch:** {need}`Rangliste „Bleifuß des Monats“ öffentlich zeigen "
@@ -68,7 +151,7 @@ msgstr ""
 "<1060>`. The change request records who wanted the ranking, who was "
 "against it and why it was rejected."
 
-#: ../../source/context/in-brief.md:30
+#: ../../source/context/in-brief.md:43
 #, python-brace-format
 msgid ""
 "**Die Einigung:** {need}`Einigung mit Betriebsrat und Geschäftsführung "
@@ -79,7 +162,7 @@ msgstr ""
 "management <1028>`. The minutes name the compromise and lead to "
 "everything that came out of it."
 
-#: ../../source/context/in-brief.md:31
+#: ../../source/context/in-brief.md:44
 #, python-brace-format
 msgid ""
 "**Die Anforderung:** {need}`Rangliste nur für die Fuhrparkleitung "
@@ -90,7 +173,7 @@ msgstr ""
 "The compromise becomes one single sentence, with the customer benefit "
 "right next to it."
 
-#: ../../source/context/in-brief.md:32
+#: ../../source/context/in-brief.md:45
 #, python-brace-format
 msgid ""
 "**Das Motiv:** {need}`Will nicht an den Pranger gestellt werden <1144>`. "
@@ -99,7 +182,7 @@ msgstr ""
 "**The motive:** {need}`Does not want to be put in the pillory <1144>`. "
 "This page says why the requirement reads this way and no other."
 
-#: ../../source/context/in-brief.md:33
+#: ../../source/context/in-brief.md:46
 #, python-brace-format
 msgid ""
 "**Der Testfall:** {need}`Monatsauswertung mit Namen nur für die "
@@ -110,7 +193,7 @@ msgstr ""
 "management <1522>`. Two accounts and two steps show whether the app keeps"
 " to the agreement."
 
-#: ../../source/context/in-brief.md:34
+#: ../../source/context/in-brief.md:47
 #, python-brace-format
 msgid ""
 "**Die Vorgabe:** {need}`Auswertung nur nach der Betriebsvereinbarung "
@@ -120,7 +203,7 @@ msgstr ""
 "**The constraint:** {need}`Evaluation only under the works agreement "
 "<1612>`. The works agreement sets the limit, also for every later idea."
 
-#: ../../source/context/in-brief.md:35
+#: ../../source/context/in-brief.md:48
 #, python-brace-format
 msgid ""
 "**Die Architektur:** {need}`Pseudonyme Auswertung der Tempoverstöße "
@@ -131,11 +214,11 @@ msgstr ""
 "violations <1683>`. The service calculates without names, so an error in "
 "the permissions cannot reveal any."
 
-#: ../../source/context/in-brief.md:37
+#: ../../source/context/in-brief.md:50
 msgid "Das Projekt"
 msgstr "The project"
 
-#: ../../source/context/in-brief.md:39
+#: ../../source/context/in-brief.md:52
 msgid ""
 "Der Kurierdienst Bleifuß GmbH in Nürnberg fährt mit 52 Kurierfahrerinnen "
 "und -fahrern, drei Personen in der Disposition und 38 Fahrzeugen: 30 "
@@ -150,7 +233,7 @@ msgstr ""
 "listed in the Excel file `Fuhrpark_FINAL_v7.xlsx`, and everything else "
 "went through the dispatch phone."
 
-#: ../../source/context/in-brief.md:41
+#: ../../source/context/in-brief.md:54
 msgid ""
 "Die Agentur Rautenfink Digital in Fürth entwickelt dafür die Fuhrpark-App"
 " für iOS und Android. Sie zeigt, wer welches Fahrzeug gerade gebucht oder"
@@ -164,7 +247,7 @@ msgstr ""
 "the driver at the time of the offence through the booking. From version "
 "v2, it evaluates the speeding violations of each month."
 
-#: ../../source/context/in-brief.md:43
+#: ../../source/context/in-brief.md:56
 msgid ""
 "Der Anlass ist handfest: 2025 hat der Kurierdienst zweimal die Frist "
 "eines Anhörungsbogens verpasst und stand kurz vor einer "
@@ -177,7 +260,7 @@ msgstr ""
 "The goals of the organisation are with the business goals, for example "
 "“The courier service gets no logbook order” (GO#1221)."
 
-#: ../../source/context/in-brief.md:45
+#: ../../source/context/in-brief.md:58
 msgid ""
 "Das Projekt begann im Februar 2026 mit dem Kick-off (EV#1010). Das "
 "Konzept ist seit Mai 2026 freigegeben (GO#1002), Version v1 ist seit dem "
@@ -196,7 +279,7 @@ msgstr ""
 "\"Bleifuß\" (lead foot) of all things is the family name of the founder "
 "and not a programme."
 
-#: ../../source/context/in-brief.md:47
+#: ../../source/context/in-brief.md:60
 msgid ""
 "Alle Personen, Firmen, Produkte, Tickets und Links in diesem Buch sind "
 "erfunden. Echt ist nur der Betreiber der Demo: Das DÖBELING Projektbüro "
@@ -205,6 +288,15 @@ msgstr ""
 "All people, companies, products, tickets and links in this book are "
 "invented. Only the operator of the demo is real: DÖBELING Projektbüro "
 "develops ProReq and maintains this book."
+
+#: ../../source/context/in-brief.md:31
+#, python-brace-format
+msgid ""
+"**Der Konflikt:** {need}`Wem gehört ein Bonus? <2137>` Drei Möglichkeiten"
+" mit ihren Folgen, eine Empfehlung und ein Termin für die Entscheidung."
+msgstr ""
+"**The conflict:** {need}`Who owns a bonus? <2137>` Three options with "
+"their consequences, a recommendation and a date for the decision."
 
 #~ msgid "Projekt in Kürze"
 #~ msgstr "Project in brief"

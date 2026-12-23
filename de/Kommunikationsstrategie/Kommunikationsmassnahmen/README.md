@@ -16,3 +16,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [CS#1903](Testluecken_in_der_Retrospektive_1903.md) | Testlücken in der Retrospektive | specified |
 | [CS#1917](Einweisung_zur_Monatsliste_1917.md) | Einweisung zur Monatsliste | specified |
 | [CS#1921](Unterlagenpaket_zur_Abnahme_1921.md) | Unterlagenpaket zur Abnahme | specified |
+| [CS#2148](Rechnung_zum_Anfassen_beim_Kundenbesuch_2148.md) | Rechnung zum Anfassen beim Kundenbesuch | draft |

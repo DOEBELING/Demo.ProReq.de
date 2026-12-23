@@ -64,3 +64,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [UC#2108](Sammelrechnung_pruefen_und_freigeben_2108.md) | Sammelrechnung prüfen und freigeben | draft |
 | [FL#2111](Eine_Sammelrechnung_ohne_Rueckfrage_freigeben_2111.md) | ↳ Eine Sammelrechnung ohne Rückfrage freigeben | draft |
 | [FL#2112](Eine_Position_beanstanden_2112.md) | ↳ Eine Position beanstanden | draft |
+| [FL#2141](Der_Treuebonus_steht_auf_der_Rechnung_2141.md) | ↳ Der Treuebonus steht auf der Rechnung | draft |
