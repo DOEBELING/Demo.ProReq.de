@@ -28,8 +28,8 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1346](Schaden_bei_der_Rueckgabe_melden_1346.md) | ↳ Schaden bei der Rückgabe melden | approved |
 | [FL#1347](Rueckgabe_vergessen_1347.md) | ↳ Rückgabe vergessen | approved |
 | [UC#1324](Strafzettel_hochladen_1324.md) | Strafzettel hochladen | approved |
-| [FL#1350](Anhoerungsbogen_fotografieren_und_erfassen_1350.md) | ↳ Anhörungsbogen fotografieren und erfassen | specified |
-| [FL#1351](Foto_ist_nicht_lesbar_1351.md) | ↳ Foto ist nicht lesbar | specified |
+| [FL#1350](Anhoerungsbogen_fotografieren_und_erfassen_1350.md) | ↳ Anhörungsbogen fotografieren und erfassen | approved |
+| [FL#1351](Foto_ist_nicht_lesbar_1351.md) | ↳ Foto ist nicht lesbar | approved |
 | [FL#1352](Folgebrief_zu_einem_bestehenden_Fall_1352.md) | ↳ Folgebrief zu einem bestehenden Fall | approved |
 | [FL#1353](Strafzettel_kommt_von_der_Fahrerin_1353.md) | ↳ Strafzettel kommt von der Fahrerin | pre-approved |
 | [UC#1325](Fahrer_zur_Tatzeit_ermitteln_1325.md) | Fahrer zur Tatzeit ermitteln | approved |

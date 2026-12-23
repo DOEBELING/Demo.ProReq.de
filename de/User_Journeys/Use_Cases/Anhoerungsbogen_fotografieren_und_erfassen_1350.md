@@ -5,7 +5,7 @@ title: Anhörungsbogen fotografieren und erfassen
 kind: basic
 priority: 1
 effectivity: "<=v1"
-status: specified
+status: approved
 implementation:
   status: verified
   missing: null

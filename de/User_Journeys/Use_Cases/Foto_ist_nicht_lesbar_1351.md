@@ -5,7 +5,7 @@ title: Foto ist nicht lesbar
 kind: alternate
 priority: 1
 effectivity: "<=v1"
-status: specified
+status: approved
 implementation:
   status: failed
   missing: null
