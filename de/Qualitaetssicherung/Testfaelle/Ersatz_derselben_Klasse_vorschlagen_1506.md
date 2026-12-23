@@ -6,7 +6,7 @@ preconditions: „N-TE 107“ (Sprinter) ist gebucht. „N-TE 109“ (Sprinter) 
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „dispo-01“ mit der Rolle Disponentin.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1336]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/72

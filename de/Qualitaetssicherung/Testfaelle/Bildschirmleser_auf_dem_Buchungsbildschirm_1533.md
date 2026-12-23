@@ -6,7 +6,7 @@ preconditions: VoiceOver (iOS) und TalkBack (Android) sind eingeschaltet.
 environment: Testgeräte mit iOS 17 und Android 12, Testumgebung.
 test_data: Testkonto „fahrerin-05“, freies Fahrzeug „N-TE 112“.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1635]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/33

@@ -5,7 +5,7 @@ title: Am Schutzengel des Monats teilnehmen
 kind: alternate
 priority: 2
 effectivity: "<=v2"
-status: pre_approved
+status: approved
 implementation:
   status: not_implemented
   missing: null

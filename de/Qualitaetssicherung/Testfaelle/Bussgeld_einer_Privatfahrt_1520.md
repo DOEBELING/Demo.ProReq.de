@@ -6,7 +6,7 @@ preconditions: Fall von „fahrer-02“ auf einer Buchung mit Zweck Privatfahrt;
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „fuhrpark-01“ mit der Rolle Fuhrparkleitung; Mock der Lohnbuchhaltung.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1361]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/78

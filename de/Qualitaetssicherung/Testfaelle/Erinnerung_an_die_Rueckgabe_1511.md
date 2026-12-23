@@ -6,7 +6,7 @@ preconditions: Die Buchung von „N-TE 107“ endete um 17:00 Uhr und ist noch l
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „fahrerin-01“ mit der Rolle Fahrerin, Führerscheinkontrolle vom 01.09.2026.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1347]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/74

@@ -6,7 +6,7 @@ preconditions: Das Testkonto „fahrerin-02“ hat einen zweiten Faktor eingeric
 environment: Testumgebung mit dem Test-Mandanten des Firmenkontos.
 test_data: Testkonto „fahrerin-02“, richtiges Passwort, falscher und richtiger Code.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1636]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/33

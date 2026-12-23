@@ -5,7 +5,7 @@ title: Datum, Uhrzeit und Beträge schreiben
 kind: brand_rule
 subkind: language
 statement: Texte der Marke schreiben das Datum als „14.03.2026“, die Uhrzeit als „9:42 Uhr“ und Beträge als „50 €“.
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/52
 ---

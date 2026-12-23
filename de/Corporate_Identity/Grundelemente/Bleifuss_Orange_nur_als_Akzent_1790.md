@@ -5,7 +5,7 @@ title: Bleifuß-Orange nur als Akzent
 kind: brand_rule
 subkind: colour
 statement: Bleifuß-Orange füllt höchstens ein Zehntel einer Fläche und färbt nie Fließtext auf hellem Grund.
-status: specified
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/52
 ---

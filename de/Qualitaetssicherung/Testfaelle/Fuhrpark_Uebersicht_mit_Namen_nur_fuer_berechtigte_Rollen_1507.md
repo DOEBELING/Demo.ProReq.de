@@ -6,7 +6,7 @@ preconditions: Von 38 Fahrzeugen sind 20 gebucht, 5 reserviert, 1 gesperrt und 1
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „dispo-01“ mit der Rolle Disponentin; Testkonto „fahrerin-01“ mit der Rolle Fahrerin, Führerscheinkontrolle vom 01.09.2026; eine neue Buchung um 7:05 Uhr.
 effectivity: "<=v1"
-status: specified
+status: approved
 links:
   belongs_to: [1340]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/73

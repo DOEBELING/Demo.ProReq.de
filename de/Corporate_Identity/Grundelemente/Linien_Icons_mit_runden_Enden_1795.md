@@ -5,7 +5,7 @@ title: Linien-Icons mit runden Enden
 kind: brand_rule
 subkind: icons
 statement: Icons der Fuhrpark-App sind Linien-Icons in 24 px mit 2 px Strich, runden Enden und ohne Füllung.
-status: pre_approved
+status: approved
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/52
 ---
