@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-22 23:58+0000\n"
+"POT-Creation-Date: 2026-12-23 00:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -1423,9 +1423,8 @@ msgid "Kotlin Multiplatform statt zwei nativer Apps"
 msgstr "Kotlin Multiplatform instead of two native apps"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Kriterien_der_Abnahme_1939.md
-#, fuzzy
 msgid "Kriterien der Abnahme"
-msgstr "Driver"
+msgstr "Acceptance criteria"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Kritische_Stoerung_in_30_Minuten_angenommen_1643.md
 msgid "Kritische Störung in 30 Minuten angenommen"
@@ -1486,7 +1485,7 @@ msgstr "Lena Hofmann"
 
 #: de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Systemtechnik/Lieferung_des_Konzepts_1944.md
 msgid "Lieferung des Konzepts"
-msgstr ""
+msgstr "Delivery of the concept"
 
 #: de/Corporate_Identity/Grundelemente/Linien_Icons_mit_runden_Enden_1795.md
 msgid "Linien-Icons mit runden Enden"
@@ -2721,6 +2720,10 @@ msgstr "An overlapping booking is rejected"
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Uebersicht_ohne_Neuladen_aktuell_1423.md
 msgid "Übersicht ohne Neuladen aktuell"
 msgstr "Overview up to date without reloading"
+
+#: de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md
+msgid "„War das nicht im Preis drin?“"
+msgstr "\"Was that not part of the price?\""
 
 #~ msgid "Marktrecherche und rechtlicher Rahmen der Fuhrpark-App."
 #~ msgstr "Market research and legal framework of the Fleet App."

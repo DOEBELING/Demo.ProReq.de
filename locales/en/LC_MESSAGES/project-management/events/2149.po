@@ -1,0 +1,108 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 00:10+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/events/2149.md:3
+msgid "EV#2149 „War das nicht im Preis drin?“"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:13
+msgid "**Agenda**"
+msgstr "**Agenda**"
+
+#: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:15
+msgid "Warum können Frühtouren kein Fahrzeug am Vorabend reservieren?"
+msgstr "Why can early tours not reserve a vehicle the evening before?"
+
+#: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:16
+msgid "Was steht im freigegebenen Konzept?"
+msgstr "What does the approved concept say?"
+
+#: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:17
+msgid "Wie geht es weiter?"
+msgstr "What happens next?"
+
+#: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:19
+msgid "**Ergebnis**"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:21
+msgid ""
+"Heiko Bleifuß (PE#1105) ruft an, weil Dennis Brandt (PE#1109) für seine "
+"Tour um 5:30 Uhr wieder kein Fahrzeug reservieren konnte. Zitat: „War das"
+" nicht im Preis drin? Das war doch besprochen.“"
+msgstr ""
+"Heiko Bleifuß (PE#1105) calls because Dennis Brandt (PE#1109) again could"
+" not reserve a vehicle for his tour at 5:30. Quote: \"Was that not part "
+"of the price? We talked about it.\""
+
+#: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:22
+msgid ""
+"Clara Neumeier (PE#1101) öffnet den Stand, den Heiko am 12. Mai 2026 "
+"freigegeben hat (EV#1032). Dort steht die Reservierung „für einen Beginn "
+"am selben Tag“ (RQ#1415)."
+msgstr ""
+"Clara Neumeier (PE#1101) opens the state that Heiko approved on 12 May "
+"2026 (EV#1032). It says that a reservation is \"for a start on the same "
+"day\" (RQ#1415)."
+
+#: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:23
+msgid ""
+"Im selben Stand steht auch der Wunsch von Dennis: als offener Antrag, mit"
+" einer Schätzung von zwei Personentagen (CO#1062)."
+msgstr ""
+"The same state also contains the wish of Dennis: as an open request, with"
+" an estimate of two person-days (CO#1062)."
+
+#: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:24
+msgid ""
+"Die App hat also keinen Fehler. Der Testfall verlangt sogar, dass sie den"
+" nächsten Tag nicht anbietet (TC#1505)."
+msgstr ""
+"So the app has no defect. The test case even requires that it does not "
+"offer the next day (TC#1505)."
+
+#: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:25
+msgid ""
+"Besprochen war der Wunsch, beauftragt nicht. Heiko: „Stimmt. Genickt habe"
+" ich, unterschrieben nicht.“"
+msgstr ""
+"The wish was talked about, but not ordered. Heiko: \"True. I nodded, but "
+"I did not sign.\""
+
+#: ../../../../../de/Projektorganisation/Termine/War_das_nicht_im_Preis_drin_2149.md:26
+msgid ""
+"Der Änderungsstopp gilt bis Jahresende (EV#1016). Petra Wendel (PE#1106) "
+"entscheidet im Januar 2027 schriftlich über den Antrag. Vorher baut das "
+"Team nichts."
+msgstr ""
+"The change freeze lasts until the end of the year (EV#1016). Petra Wendel"
+" (PE#1106) decides on the request in writing in January 2027. The team "
+"builds nothing before that."
+
+#: ../../source/project-management/events/2149.md:12
+msgid "Ergebnisse"
+msgstr ""
+
+#: ../../source/project-management/events/2149.md:16
+msgid "Verknüpfungen"
+msgstr ""
+

@@ -34,6 +34,18 @@ Der Geschäftsführer will jeden Monat öffentlich zeigen, wer am häufigsten zu
 6. **Die Vorgabe:** {need}`Auswertung nur nach der Betriebsvereinbarung <1612>`. Die Betriebsvereinbarung setzt die Grenze, auch für jede spätere Idee.
 7. **Die Architektur:** {need}`Pseudonyme Auswertung der Tempoverstöße <1683>`. Der Dienst rechnet ohne Namen, deshalb kann ein Fehler in den Rechten keine verraten.
 
+### War das nicht im Preis drin?
+
+Kurz vor Weihnachten ruft der Geschäftsführer an: Eine Funktion fehlt, und er hält sie für bezahlt. Sieben Seiten zeigen, wie das freigegebene Konzept die Frage in einem Telefonat klärt, ohne Streit und ohne alte E-Mails.
+
+1. **Der Anruf:** {need}`„War das nicht im Preis drin?“ <2149>`. Das Protokoll hält fest, was besprochen war und was beauftragt.
+2. **Der Vertrag:** {need}`Lieferung des Konzepts <1944>`. Der freigegebene Stand vom Mai ist Teil des Vertrags. Er gilt, nicht die Erinnerung.
+3. **Die Zusage:** {need}`Reservierung für denselben Tag <1415>`. Ein Satz sagt, was die App können muss. Die Nacht steht nicht darin.
+4. **Der Testfall:** {need}`Fahrzeug für eine Fahrerin reservieren <1505>`. Er prüft auch die Grenze: Den nächsten Tag bietet die App nicht an.
+5. **Der Antrag:** {need}`Reservierung über Nacht für Frühtouren <1062>`. Zwei Personentage, die Folgen und eine Person, die entscheidet.
+6. **Der Termin:** {need}`Änderungsstopp im Weihnachtsgeschäft <1016>`. Fehler behebt das Team sofort, neue Funktionen kommen erst danach.
+7. **Die Abnahme:** {need}`Kriterien der Abnahme <1939>`. Die Abnahme von v1 hängt an Testfällen und Fehlern, nicht an neuen Wünschen.
+
 ## Das Projekt
 
 Der Kurierdienst Bleifuß GmbH in Nürnberg fährt mit 52 Kurierfahrerinnen und -fahrern, drei Personen in der Disposition und 38 Fahrzeugen: 30 Transportern und 8 elektrischen Kleinwagen. Bis 2026 hingen die Schlüssel am Brett im Depot, die Fahrzeuge standen in der Excel-Datei `Fuhrpark_FINAL_v7.xlsx`, und der Rest lief über das Telefon der Disposition.
