@@ -1,15 +1,15 @@
 ---
 id: 2209
 type: flow
-title: "Sammelrechnung mit dem Kundenportal"
+title: Sammelrechnung mit dem Kundenportal
 kind: basic
 status: draft
 links:
   belongs_to: [2105]
-source: "https://github.com/example-bleifuss/fuhrpark-konzept/issues/164"
+source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/164
 ---
-1. Die Buchhaltung erstellt die Sammelrechnungen des Monats.
-2. Die Buchhaltung prüft die Auffälligkeiten.
-3. Die Buchhaltung verschickt die Sammelrechnungen.
-4. Der Geschäftskunde prüft seine Sammelrechnung.
-5. Der Geschäftskunde gibt die Sammelrechnung frei.
+1. **Rechnungen erstellen.** Sandra erstellt die Sammelrechnungen des Monats.
+2. **Auffälligkeiten prüfen.** Sandra prüft die Auffälligkeiten.
+3. **Rechnungen verschicken.** Sandra verschickt die Sammelrechnungen.
+4. **Rechnung prüfen.** Aylin prüft ihre Sammelrechnung.
+5. **Rechnung freigeben.** Aylin gibt die Sammelrechnung frei.
