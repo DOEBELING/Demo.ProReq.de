@@ -54,14 +54,14 @@ msgstr ""
 #: ../../../../../explorations/E2.md:11
 msgid ""
 "Wir probieren die Schätzung mit alten Buchungen aus, ohne das Konzept von"
-" v2 zu ändern. Zwei Anforderungen tragen den Namen der Erkundung in ihrer"
-" Effektivität: Die Übersicht zeigt die voraussichtliche Rückkehr "
+" v2 zu ändern. Zwei Anforderungen tragen den Namen der Erkundung in ihrem"
+" Feld „Version“: Die Übersicht zeigt die voraussichtliche Rückkehr "
 "(RQ#2020), und die Disposition bekommt einen Hinweis, wenn die nächste "
 "Reservierung in Gefahr ist (RQ#2021)."
 msgstr ""
 "We try the estimate with old bookings, without changing the concept of "
-"v2. Two requirements carry the name of the exploration in their "
-"effectivity: the overview shows the expected return (RQ#2020), and "
+"v2. Two requirements carry the name of the exploration in their field "
+"\"Version\": the overview shows the expected return (RQ#2020), and "
 "dispatch gets a notice when the next reservation is at risk (RQ#2021)."
 
 #: ../../../../../explorations/E2.md:13

@@ -5,7 +5,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/33
 ---
 # Versionen und Releases
 
-Das Projekt kennt zwei Versionen und eine Erkundung. Welche Anforderung zu welcher Version gehört, sagt ihr Feld „Gültigkeit“. Petra Wendel stimmt den geplanten Inhalt jeder Version ab; Heiko Bleifuß gibt jedes Release frei.
+Das Projekt kennt zwei Versionen und eine Erkundung. Welche Anforderung zu welcher Version gehört, sagt ihr Feld „Version“. Petra Wendel stimmt den geplanten Inhalt jeder Version ab; Heiko Bleifuß gibt jedes Release frei.
 
 ## Version v1: Buchen und Strafzettel
 
