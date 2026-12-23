@@ -29,7 +29,7 @@ msgid ""
 "Das Kundenportal muss die geschäftliche E-Mail-Adresse einer Person als "
 "Benutzernamen verwenden."
 msgstr ""
-"The customer portal must use the business e-mail address of a person as "
+"The customer portal shall use the business e-mail address of a person as "
 "the user name."
 
 #: ../../source/elements/2161.md:13

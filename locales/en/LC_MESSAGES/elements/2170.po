@@ -30,5 +30,5 @@ msgid ""
 "Kundenportal der Buchhaltung die Rechnungsnummer und den Grund zeigen."
 msgstr ""
 "When the financial accounting does not accept a collective invoice, the "
-"customer portal must show accounting the invoice number and the reason."
+"customer portal shall show accounting the invoice number and the reason."
 

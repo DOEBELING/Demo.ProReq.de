@@ -42,7 +42,7 @@ msgstr "Feedback from fleet management"
 
 #: ../../../../../elements/1000-1999/1065.md:16
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1065.md:18
 msgid ""

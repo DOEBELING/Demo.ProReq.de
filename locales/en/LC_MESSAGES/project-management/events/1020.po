@@ -42,7 +42,7 @@ msgstr "Next steps"
 
 #: ../../../../../elements/1000-1999/1020.md:17
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1020.md:19
 msgid ""

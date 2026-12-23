@@ -1,0 +1,151 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 00:28+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2174.md:3
+msgid "TC#2174 Passwort vergessen mit unbekannter Adresse"
+msgstr ""
+
+#: ../../source/elements/2174.md:8
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2174.md:11
+msgid ""
+"„kunde-01@wackelzahn.example“ hat einen Zugang, "
+"„fremd-01@wackelzahn.example“ nicht."
+msgstr ""
+"\"kunde-01@wackelzahn.example\" has an account, "
+"\"fremd-01@wackelzahn.example\" has none."
+
+#: ../../source/elements/2174.md:13
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2174.md:16
+msgid "Testumgebung mit erfundenen Testdaten (RQ#1667)."
+msgstr "Test environment with invented test data (RQ#1667)."
+
+#: ../../source/elements/2174.md:18
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2174.md:21
+msgid ""
+"E-Mail-Adressen „kunde-01@wackelzahn.example“ und "
+"„fremd-01@wackelzahn.example“."
+msgstr ""
+"E-mail addresses \"kunde-01@wackelzahn.example\" and "
+"\"fremd-01@wackelzahn.example\"."
+
+#: ../../source/elements/2174.md:23
+msgid "Erwartetes Ergebnis"
+msgstr ""
+
+#: ../../source/elements/2174.md:26
+msgid ""
+"In Schritt 1 und in Schritt 2 zeigt das Kundenportal denselben Text. In "
+"Schritt 3 liegt nur bei „kunde-01@wackelzahn.example“ eine E-Mail mit "
+"einem Link."
+msgstr ""
+"In step 1 and in step 2, the customer portal shows the same text. In step"
+" 3, only \"kunde-01@wackelzahn.example\" has an e-mail with a link."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Passwort_vergessen_mit_unbekannter_Adresse_2174.md:16
+msgid ""
+"Der Tester fordert für „kunde-01@wackelzahn.example“ ein neues Passwort "
+"an."
+msgstr "The tester asks for a new password for \"kunde-01@wackelzahn.example\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Passwort_vergessen_mit_unbekannter_Adresse_2174.md:17
+msgid ""
+"Der Tester fordert für „fremd-01@wackelzahn.example“ ein neues Passwort "
+"an."
+msgstr "The tester asks for a new password for \"fremd-01@wackelzahn.example\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Passwort_vergessen_mit_unbekannter_Adresse_2174.md:18
+msgid "Der Tester öffnet beide Postfächer."
+msgstr "The tester opens both mailboxes."
+
+#: ../../source/elements/2174.md:29
+msgid "Geprüfte Anforderungen"
+msgstr ""
+
+#: ../../source/elements/2174.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/2168\" data-"
+"id=\"2168\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/2174.md:44
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #2155)\" data-k=\"pr:2:i2155\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/2174.md:45
+msgid ""
+"[Das Kundenportal muss auf „Passwort vergessen“ bei bekannten und "
+"unbekannten E-Mail-Adressen dieselbe Antwort zeigen.](2168.md)"
+msgstr ""
+"[The customer portal must show the same answer to \"Password forgotten\" "
+"for known and unknown e-mail addresses.](2168.md)"
+
+#: ../../source/elements/2174.md:47
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#2168</span></span>"
+msgstr ""
+
+#: ../../source/elements/2174.md:48
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/elements/2174.md:49
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/elements/2174.md:50
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/2174.md:51
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/2174.md:58
+msgid "Verknüpfungen"
+msgstr ""
+

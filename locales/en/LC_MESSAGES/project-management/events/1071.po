@@ -38,7 +38,7 @@ msgstr "What does fleet management see, and what does the driver see?"
 
 #: ../../../../../elements/1000-1999/1071.md:16
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1071.md:18
 msgid ""

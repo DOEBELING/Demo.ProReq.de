@@ -38,7 +38,7 @@ msgstr "Decision on the beta test"
 
 #: ../../../../../elements/1000-1999/1070.md:17
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1070.md:19
 msgid ""

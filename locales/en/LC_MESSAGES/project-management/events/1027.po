@@ -42,7 +42,7 @@ msgstr "Who may see which evaluation?"
 
 #: ../../../../../elements/1000-1999/1027.md:18
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1027.md:20
 msgid ""

@@ -38,7 +38,7 @@ msgstr "Keeping the monthly values"
 
 #: ../../../../../elements/1000-1999/1072.md:17
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1072.md:19
 msgid "Der Termin steht noch aus."

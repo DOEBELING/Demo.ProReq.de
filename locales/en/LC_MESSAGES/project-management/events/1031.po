@@ -42,7 +42,7 @@ msgstr "Recommendation to the management"
 
 #: ../../../../../elements/1000-1999/1031.md:17
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1031.md:19
 msgid ""

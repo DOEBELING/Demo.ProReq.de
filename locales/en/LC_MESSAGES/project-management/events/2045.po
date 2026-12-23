@@ -42,7 +42,7 @@ msgstr "Date and next steps"
 
 #: ../../../../../de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:18
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../de/Projektorganisation/Termine/Auftragserweiterung_um_ein_Kundenportal_2045.md:20
 msgid ""

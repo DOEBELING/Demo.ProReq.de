@@ -38,7 +38,7 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1068.md:16
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1068.md:18
 msgid ""

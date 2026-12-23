@@ -34,7 +34,7 @@ msgstr "What went well, what did not, what do we change before the beta test?"
 
 #: ../../../../../elements/1000-1999/1069.md:15
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1069.md:17
 msgid ""
@@ -49,9 +49,7 @@ msgid "Schlecht: Testdaten mussten zweimal neu erfunden werden."
 msgstr "Bad: test data had to be invented again twice."
 
 #: ../../../../../elements/1000-1999/1069.md:19
-msgid ""
-"Maßnahme: ein fester Satz erfundener Testdaten für alle Sprints "
-"(RQ#1667)."
+msgid "Maßnahme: ein fester Satz erfundener Testdaten für alle Sprints (RQ#1667)."
 msgstr "Measure: a fixed set of invented test data for all sprints (RQ#1667)."
 
 #: ../../source/project-management/events/1069.md:12

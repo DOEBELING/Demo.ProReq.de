@@ -29,7 +29,7 @@ msgid ""
 "Die Fuhrpark-App muss auf der Seite „Mein Konto“ die IT des "
 "Kurierdienstes als Ansprechpartner für falsche Angaben nennen."
 msgstr ""
-"The Fleet App must name the IT of the courier service on the page \"My "
+"The Fleet App shall name the IT of the courier service on the page \"My "
 "account\" as the contact for wrong details."
 
 #: ../../source/elements/2159.md:13

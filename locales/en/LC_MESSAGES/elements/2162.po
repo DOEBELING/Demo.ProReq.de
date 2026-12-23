@@ -30,7 +30,7 @@ msgid ""
 "„Bestellen“, „Rechnungen freigeben“ und „Zugänge verwalten“ einzeln "
 "wählen können."
 msgstr ""
-"A business customer must be able to choose the permissions \"Order\", "
+"A business customer shall be able to choose the permissions \"Order\", "
 "\"Approve invoices\" and \"Manage accounts\" separately for each account "
 "of its own company."
 

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-23 00:22+0000\n"
+"POT-Creation-Date: 2026-12-23 00:29+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -1762,6 +1762,10 @@ msgstr "Password with at least 12 characters"
 msgid "Passwort vergessen"
 msgstr "Password forgotten"
 
+#: de/Qualitaetssicherung/Testfaelle/Passwort_vergessen_mit_unbekannter_Adresse_2174.md
+msgid "Passwort vergessen mit unbekannter Adresse"
+msgstr "Password forgotten with an unknown address"
+
 #: de/Anhang/AI_Rules/Personen_in_Anforderungen_nur_mit_ihrer_Rolle_1811.md
 msgid "Personen in Anforderungen nur mit ihrer Rolle"
 msgstr "People in requirements only by their role"
@@ -2801,6 +2805,10 @@ msgstr "Mark an overdue vehicle"
 #: de/Qualitaetssicherung/Testfaelle/Ueberfaelliges_Fahrzeug_verlaengern_1508.md
 msgid "Überfälliges Fahrzeug verlängern"
 msgstr "Extend an overdue vehicle"
+
+#: de/Qualitaetssicherung/Testfaelle/Uebergabe_an_die_Finanzbuchhaltung_bricht_ab_2175.md
+msgid "Übergabe an die Finanzbuchhaltung bricht ab"
+msgstr "The transfer to the financial accounting breaks off"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Ueberschneidende_Buchung_ablehnen_1405.md
 msgid "Überschneidende Buchung ablehnen"

@@ -29,6 +29,6 @@ msgid ""
 "Das Kundenportal muss ein Passwort ablehnen, das auf einer Liste "
 "gestohlener Passwörter steht."
 msgstr ""
-"The customer portal must refuse a password that is on a list of stolen "
+"The customer portal shall refuse a password that is on a list of stolen "
 "passwords."
 

@@ -42,7 +42,7 @@ msgstr "Who helps with questions?"
 
 #: ../../../../../elements/1000-1999/1033.md:17
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1033.md:19
 msgid ""

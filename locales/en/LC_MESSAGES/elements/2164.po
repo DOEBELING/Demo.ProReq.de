@@ -26,7 +26,7 @@ msgstr ""
 
 #: ../../source/elements/2164.md:11
 msgid "Das Kundenportal muss ein Passwort mit weniger als 12 Zeichen ablehnen."
-msgstr "The customer portal must refuse a password with fewer than 12 characters."
+msgstr "The customer portal shall refuse a password with fewer than 12 characters."
 
 #: ../../source/elements/2164.md:13
 msgid "Erläuterung und Abgrenzung"

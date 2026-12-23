@@ -29,8 +29,8 @@ msgid ""
 "Das Kundenportal muss einen Link zur Einladung 72 Stunden nach dem "
 "Versand ablehnen."
 msgstr ""
-"The customer portal must refuse an invitation link 72 hours after it was "
-"sent."
+"The customer portal shall refuse an invitation link 72 hours after it was"
+" sent."
 
 #: ../../source/elements/2163.md:13
 msgid "Erläuterung und Abgrenzung"

@@ -42,7 +42,7 @@ msgstr "Wishes for the next sprints"
 
 #: ../../../../../de/Projektorganisation/Termine/Rueckblick_nach_sechs_Wochen_Betrieb_1034.md:19
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../de/Projektorganisation/Termine/Rueckblick_nach_sechs_Wochen_Betrieb_1034.md:21
 msgid ""
@@ -70,7 +70,7 @@ msgid ""
 "Brandt dazu ist seit dem Frühjahr offen (CO#1062). Heiko Bleifuß "
 "(PE#1105): „Das war doch besprochen.“"
 msgstr ""
-"Early tours need an overnight reservation. The request of Dennis Brandt "
+"Early routes need an overnight reservation. The request of Dennis Brandt "
 "for it has been open since spring (CO#1062). Heiko Bleifuß (PE#1105): "
 "\"We talked about it.\""
 

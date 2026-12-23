@@ -42,7 +42,7 @@ msgstr "Co-determination and works agreement"
 
 #: ../../../../../elements/1000-1999/1025.md:17
 msgid "**Ergebnis**"
-msgstr ""
+msgstr "**Result**"
 
 #: ../../../../../elements/1000-1999/1025.md:19
 msgid ""

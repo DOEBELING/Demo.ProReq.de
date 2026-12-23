@@ -29,6 +29,6 @@ msgid ""
 "Das Kundenportal muss das Sperren des letzten Zugangs einer Firma mit dem"
 " Recht „Zugänge verwalten“ ablehnen."
 msgstr ""
-"The customer portal must refuse to block the last account of a company "
+"The customer portal shall refuse to block the last account of a company "
 "with the permission \"Manage accounts\"."
 
