@@ -1,6 +1,10 @@
-# Spezifikation
+# Startseite
 
 _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Ordners. Bitte nicht bearbeiten: ändere die Kapitelseite oder die Elemente._
+
+**Dies ist die Demo von ProReq:** das vollständige Buch eines erfundenen Projekts. Neu hier? Die [Rundgänge](Ueberblick/Projekt_in_Kuerze/index.md) führen Dich in wenigen Minuten durch eine Geschichte aus dem Projekt.
+
+[Kapitelseite](index.md)
 
 ## In diesem Kapitel
 
