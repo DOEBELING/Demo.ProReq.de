@@ -76,14 +76,14 @@ msgstr "Support of the app until the end of 2029 (EV#1018)."
 
 #: ../../source/context/scope.md:19
 msgid ""
-"Ab April 2027 ein Kundenportal im Browser: Geschäftskunden sehen den "
-"Preis, beauftragen eine Kurierfahrt, verfolgen die Sendung und prüfen "
-"ihre Sammelrechnung (GO#2043). Diese Erweiterung ist seit Dezember 2026 "
+"Ab April 2027 ein Kundenportal im Browser: Geschäftskunden sehen den Preis,"
+" beauftragen eine Kurierfahrt, verfolgen die Sendung und prüfen ihre "
+"Sammelrechnung (EV#2044). Diese Erweiterung ist seit Dezember 2026 "
 "beauftragt (EV#2045)."
 msgstr ""
 "From April 2027 a customer portal in the browser: business customers see "
 "the price, order a courier trip, follow the shipment and check their "
-"collective invoice (GO#2043). This extension has been commissioned since "
+"collective invoice (EV#2044). This extension has been commissioned since "
 "December 2026 (EV#2045)."
 
 #: ../../source/context/scope.md:21

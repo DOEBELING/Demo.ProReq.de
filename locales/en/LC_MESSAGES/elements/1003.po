@@ -60,3 +60,27 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"Anteil der Fahrten mit Firmenfahrzeugen, die in der App gebucht sind"
+msgstr ""
+"Share of the trips with company vehicles that are booked in the app"
+
+msgid "0 % (September 2026)"
+msgstr "0 % (September 2026)"
+
+msgid "mehr als 95 %"
+msgstr "more than 95 %"
+
+msgid ""
+"Alle Fahrer:innen buchen ihre Fahrzeuge in der App, und die Fuhrparkleitung"
+" bearbeitet jeden Strafzettel darin. Erst dann ist zu jeder Fahrt klar, wer"
+" gefahren ist."
+msgstr ""
+"All drivers book their vehicles in the app, and fleet management handles "
+"every ticket in it. Only then is it clear for every trip who was driving."
+
+msgid ""
+"Der Go-live am 5. Oktober 2026 war ein Meilenstein auf dem Weg dahin "
+"(EV#1014)."
+msgstr ""
+"The go-live on 5 October 2026 was a milestone on the way there (EV#1014)."

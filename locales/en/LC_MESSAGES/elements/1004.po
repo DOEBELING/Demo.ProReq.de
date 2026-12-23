@@ -40,3 +40,28 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"Anteil der Monate, deren Auswertung am ersten Arbeitstag des Folgemonats "
+"vorliegt"
+msgstr ""
+"Share of the months whose evaluation is ready on the first working day of "
+"the next month"
+
+msgid "0 % (2026: Es gibt keine Auswertung)"
+msgstr "0 % (2026: there is no evaluation)"
+
+msgid "100 %"
+msgstr "100 %"
+
+msgid ""
+"Die Fuhrparkleitung wertet jeden Monat die Tempoverstöße in der App aus, "
+"und alle Fahrer:innen sehen ihre eigenen Verstöße. Die Einigung mit "
+"Betriebsrat und Geschäftsführung (EV#1028) hat diese Auswertung in die "
+"Version v2 verschoben."
+msgstr ""
+"Every month fleet management evaluates the speeding violations in the app, "
+"and all drivers see their own violations. The agreement with the works "
+"council and the management (EV#1028) moved this evaluation to version v2."
+
+msgid "Version v2 kommt im April 2027 (EV#1017)."
+msgstr "Version v2 comes in April 2027 (EV#1017)."
