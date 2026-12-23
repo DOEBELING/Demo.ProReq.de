@@ -10,6 +10,7 @@ effectivity: ">=v2"
 status: draft
 links:
   ordered_children: [2107, 2108]
+  ordered_in: [2196]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/164
 ---
 Der Kurierdienst fasst alle Kurierfahrten eines Monats in einer Rechnung zusammen. Der Geschäftskunde erkennt jede Fahrt wieder und gibt die Rechnung frei.

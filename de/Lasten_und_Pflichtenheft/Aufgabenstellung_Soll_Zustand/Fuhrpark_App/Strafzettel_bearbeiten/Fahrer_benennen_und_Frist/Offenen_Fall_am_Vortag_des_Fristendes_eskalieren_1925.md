@@ -10,6 +10,7 @@ effectivity: "<=v1"
 status: specified
 links:
   belongs_to: [1362]
+  satisfies: [2193]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/149
 ---
 Die Meldung nennt nur die interne Nummer des Falls, nie Namen oder Kennzeichen (RQ#1663). Hinter der Regel steht das Risiko einer Fahrtenbuchauflage (CO#1211).

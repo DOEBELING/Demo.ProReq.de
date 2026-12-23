@@ -11,5 +11,6 @@ effectivity: ">=v2"
 status: draft
 links:
   belongs_to: [2109]
+  satisfies: [2103]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/164
 ---

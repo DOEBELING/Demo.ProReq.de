@@ -1,0 +1,52 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 02:19+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2194.md:3
+msgid "RQ#2194 Mitbestimmung bei Überwachung (§ 87 BetrVG)"
+msgstr ""
+
+#: ../../source/elements/2194.md:8
+msgid ""
+"Bei einer technischen Einrichtung, die Verhalten oder Leistung der "
+"Beschäftigten überwachen kann, muss der Betriebsrat mitbestimmen."
+msgstr ""
+"The works council must have a say when a technical system can monitor the"
+" behaviour or performance of employees."
+
+#: ../../source/elements/2194.md:10
+msgid "Beschreibung"
+msgstr ""
+
+#: ../../source/elements/2194.md:13
+msgid ""
+"Absatz 1 Nummer 6. Es reicht, dass die Einrichtung überwachen kann. Für "
+"die Fuhrpark-App regelt die Betriebsvereinbarung das Nähere (RQ#1612). "
+"Keine Rechtsberatung."
+msgstr ""
+"Paragraph 1 number 6. It is enough that the system can monitor. For the "
+"Fleet App, the works agreement says the details (RQ#1612). No legal "
+"advice."
+
+#: ../../source/elements/2194.md:16
+msgid "Verknüpfungen"
+msgstr ""
+

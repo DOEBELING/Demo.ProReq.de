@@ -3,7 +3,7 @@ id: 2138
 type: occurrence
 title: Persönliche Prämien verstoßen gegen Regeln der Kunden
 kind: risk
-status: identified
+status: owned
 probability: 4
 impact: 4
 category: legal
@@ -16,3 +16,5 @@ Viele Firmen verbieten ihren Beschäftigten Geschenke von Lieferanten. Nimmt jem
 **Wenn nichts geschieht:** Ein Großkunde sperrt das Kundenportal für seine Beschäftigten oder kündigt den Rahmenvertrag.
 
 **Vorgeschlagene Maßnahme:** Der Bonus geht an die Firma (CO#2137). Ines Hartwig (PE#2027) fragt die zehn größten Kunden vorher nach ihren Regeln.
+
+**Verantwortlich:** Ines Hartwig trägt das Risiko, bis Heiko Bleifuß über den Bonus entschieden hat.

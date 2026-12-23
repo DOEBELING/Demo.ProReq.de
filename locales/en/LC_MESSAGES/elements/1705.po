@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"POT-Creation-Date: 2026-12-23 02:14+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -24,7 +24,7 @@ msgstr ""
 msgid "CO#1705 Ohne Verzeichnisdienst meldet sich am Morgen niemand an"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1705.md:14
+#: ../../../../../de/Projektorganisation/Risiken/Ohne_Verzeichnisdienst_meldet_sich_am_Morgen_niemand_an_1705.md:14
 msgid ""
 "Die Anmeldung hängt am Verzeichnisdienst des Kurierdienstes (CX#1601). "
 "Fällt er zwischen 6 und 7 Uhr aus, kann sich niemand neu anmelden und "
@@ -33,7 +33,7 @@ msgstr ""
 "Sign-in depends on the courier service's directory service (CX#1601). If "
 "it fails between 6 and 7 am, nobody can sign in again and book."
 
-#: ../../../../../elements/1000-1999/1705.md:16
+#: ../../../../../de/Projektorganisation/Risiken/Ohne_Verzeichnisdienst_meldet_sich_am_Morgen_niemand_an_1705.md:16
 msgid ""
 "**Wenn nichts geschieht:** Die Touren starten zu spät, wie früher bei der"
 " Suche nach Schlüsseln."
@@ -41,7 +41,7 @@ msgstr ""
 "**If nothing happens:** The routes start late, as they used to when "
 "people searched for keys."
 
-#: ../../../../../elements/1000-1999/1705.md:18
+#: ../../../../../de/Projektorganisation/Risiken/Ohne_Verzeichnisdienst_meldet_sich_am_Morgen_niemand_an_1705.md:18
 msgid ""
 "**Vorgeschlagene Maßnahmen:** Eine Sitzung hält 14 Stunden (RQ#1637), "
 "also meldet sich am Morgen nur an, wer am Vortag nicht gefahren ist. Für "
@@ -55,39 +55,44 @@ msgstr ""
 "and enters the bookings afterwards. The courier service's IT monitors the"
 " directory service from 5 a.m."
 
-#: ../../source/elements/1705.md:12
+#: ../../../../../de/Projektorganisation/Risiken/Ohne_Verzeichnisdienst_meldet_sich_am_Morgen_niemand_an_1705.md:20
+msgid ""
+"**Stand:** behandelt. Alle drei Maßnahmen gelten seit dem Go-live am 5. "
+"Oktober 2026."
+msgstr ""
+"**State:** treated. All three measures have been in force since the go-"
+"live on 5 October 2026."
+
+#: ../../source/elements/1705.md:10
 msgid "Angaben"
 msgstr ""
 
-#: ../../source/elements/1705.md:20
+#: ../../source/elements/1705.md:18
 msgid "Kategorie"
 msgstr ""
 
-#: ../../source/elements/1705.md:21
+#: ../../source/elements/1705.md:19
 msgid "technisch"
 msgstr ""
 
-#: ../../source/elements/1705.md:24
+#: ../../source/elements/1705.md:22
 msgid "Verknüpfungen"
 msgstr ""
 
-#: ../../source/elements/1705.md
-msgid "Betreffend"
-msgstr ""
+#~ msgid "Betreffend"
+#~ msgstr ""
 
-#: ../../source/elements/1705.md:39
-msgid "betrifft"
-msgstr ""
+#~ msgid "betrifft"
+#~ msgstr ""
 
-#: ../../source/elements/1705.md:40
-msgid ""
-"[Firmenkonto<sup "
-"class=\"proreq-id\">CX#1601</sup>](../../Architektur/External_Systems/Firmenkonto_1601.md)"
-msgstr ""
+#~ msgid ""
+#~ "[Firmenkonto<sup class=\"proreq-"
+#~ "id\">CX#1601</sup>](../../Architektur/External_Systems/Firmenkonto_1601.md)"
+#~ msgstr ""
 
-#: ../../source/elements/1705.md:41
-msgid ""
-"[Anmeldung über OpenID Connect mit dem Firmenkonto<sup "
-"class=\"proreq-id\">ARC9#1684</sup>](../../Architektur/Architecture_Decisions/Anmeldung_ueber_OpenID_Connect_mit_dem_Firmenkonto_1684.md)"
-msgstr ""
+#~ msgid ""
+#~ "[Anmeldung über OpenID Connect mit dem"
+#~ " Firmenkonto<sup class=\"proreq-"
+#~ "id\">ARC9#1684</sup>](../../Architektur/Architecture_Decisions/Anmeldung_ueber_OpenID_Connect_mit_dem_Firmenkonto_1684.md)"
+#~ msgstr ""
 

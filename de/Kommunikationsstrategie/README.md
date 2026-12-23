@@ -8,11 +8,13 @@ Wen das Produkt anspricht, mit welchen Zielen und welchen Botschaften, aufgebaut
 
 - [Bedarfe](Bedarfe/README.md)
 - [Direkte Bedarfsträger](Direkte_Bedarfstraeger/README.md)
+- [Gesetze und Normen](Gesetze_und_Normen/README.md)
 - [Indirekte Bedarfsträger](Indirekte_Bedarfstraeger/README.md)
 - [Kernbotschaften](Kernbotschaften/README.md)
 - [Kommunikationsmaßnahmen](Kommunikationsmassnahmen/README.md)
 - [Communication strategy](Kommunikationsstrategie/README.md)
 - [Kommunikationsziele](Kommunikationsziele/README.md)
 - [Motive](Motive/README.md)
+- [Sonstige Relevante](Sonstige_Relevante/README.md)
 - [Verkaufspositionierungen](Verkaufspositionierungen/README.md)
 - [Zielgruppen](Zielgruppen/README.md)
