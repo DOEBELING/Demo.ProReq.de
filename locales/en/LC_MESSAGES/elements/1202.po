@@ -183,13 +183,24 @@ msgstr ""
 
 #: ../../source/elements/1202.md
 msgid ""
-"Fahrer:innen suchen und buchen ihr Fahrzeug selbst in der Fuhrpark-App. "
+"Fahrerinnen und Fahrer suchen und buchen ihr Fahrzeug selbst in der "
+"Fuhrpark-App. "
 "Die Disposition sieht jederzeit, wer welches Fahrzeug gebucht oder "
 "reserviert hat, und muss dafür niemanden anrufen."
 msgstr ""
 "Drivers look for and book their vehicle themselves in the Fleet App. "
 "Dispatch sees at any time who has booked or reserved which vehicle and "
 "does not have to call anybody."
+
+#: ../../source/elements/1202.md
+msgid ""
+"Heute lässt die Fuhrpark-App eine Reservierung nur für denselben Tag zu. "
+"Über die Reservierung am Vortag entscheidet Petra Wendel im Januar 2027 "
+"(CO#1062)."
+msgstr ""
+"Today the Fleet App allows a reservation only for the same day. Petra "
+"Wendel decides in January 2027 about the reservation on the day before "
+"(CO#1062)."
 
 #: ../../source/elements/1202.md
 msgid ""
