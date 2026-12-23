@@ -20,58 +20,56 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/elements/1201.md:3
-msgid "FL#2202 Fahrzeugvergabe heute"
-msgstr ""
+#: ../../source/elements/2202.md
+msgid "Für die nächste Tour wird ein Fahrzeug gebraucht."
+msgstr "A vehicle is needed for the next route."
 
-#: ../../source/elements/1201.md:12
-msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."
-msgstr "A driver needs a vehicle for the next route."
-
-#: ../../../../../elements/1000-1999/1201.md:14
-msgid "Die Fahrerin ruft die Disposition an und fragt nach einem freien Fahrzeug."
-msgstr "The driver calls dispatch and asks for a free vehicle."
-
-#: ../../../../../elements/1000-1999/1201.md:15
+#: ../../source/elements/2202.md
 msgid ""
-"Der Disponent sucht in der Datei `Fuhrpark_FINAL_v7.xlsx` ein freies "
-"Fahrzeug."
-msgstr ""
-"The dispatcher searches the file `Fuhrpark_FINAL_v7.xlsx` for a free "
-"vehicle."
+"**Disposition anrufen.** Lena ruft die Disposition an und fragt nach "
+"einem freien Fahrzeug."
+msgstr "**Call dispatch.** Lena calls dispatch and asks for a free vehicle."
 
-#: ../../../../../elements/1000-1999/1201.md:16
-msgid "Der Disponent sagt der Fahrerin ein Fahrzeug zu."
-msgstr "The dispatcher promises the driver a vehicle."
-
-#: ../../../../../elements/1000-1999/1201.md:17
-msgid "Der Disponent trägt den Namen der Fahrerin in die Excel-Liste ein."
-msgstr "The dispatcher enters the driver's name in the Excel list."
-
-#: ../../../../../elements/1000-1999/1201.md:18
-msgid "Die Fahrerin holt den Schlüssel am Schlüsselbrett im Depot."
-msgstr "The driver gets the key from the key board at the depot."
-
-#: ../../../../../elements/1000-1999/1201.md:19
-msgid "Die Fahrerin sucht das Fahrzeug auf dem Hof."
-msgstr "The driver looks for the vehicle in the yard."
-
-#: ../../../../../elements/1000-1999/1201.md:20
-msgid "Die Fahrerin fährt die Tour."
-msgstr "The driver drives the route."
-
-#: ../../../../../elements/1000-1999/1201.md:21
-msgid "Die Fahrerin hängt den Schlüssel an das Schlüsselbrett zurück."
-msgstr "The driver hangs the key back on the key board."
-
-#: ../../../../../elements/1000-1999/1201.md:22
-msgid "Der Disponent trägt die Rückgabe in die Excel-Liste ein."
-msgstr "The dispatcher enters the return in the Excel list."
-
-#: ../../source/elements/1201.md:19
+#: ../../source/elements/2202.md
 msgid ""
-"Die Fahrerin fährt mit einem Fahrzeug los, und die Excel-Liste nennt sie "
-"meistens als Nutzerin."
+"**Freies Fahrzeug suchen.** Gökhan sucht in der Datei "
+"`Fuhrpark_FINAL_v7.xlsx` ein freies Fahrzeug."
 msgstr ""
-"The driver drives off with a vehicle, and the Excel list mostly names her"
-" as the user."
+"**Look for a free vehicle.** Gökhan searches the file "
+"`Fuhrpark_FINAL_v7.xlsx` for a free vehicle."
+
+#: ../../source/elements/2202.md
+msgid "**Fahrzeug zusagen.** Gökhan sagt Lena ein Fahrzeug zu."
+msgstr "**Promise a vehicle.** Gökhan promises Lena a vehicle."
+
+#: ../../source/elements/2202.md
+msgid "**Namen eintragen.** Gökhan trägt Lenas Namen in die Excel-Liste ein."
+msgstr "**Enter the name.** Gökhan enters Lena's name in the Excel list."
+
+#: ../../source/elements/2202.md
+msgid "**Schlüssel holen.** Lena holt den Schlüssel am Schlüsselbrett im Depot."
+msgstr "**Get the key.** Lena gets the key from the key board at the depot."
+
+#: ../../source/elements/2202.md
+msgid "**Fahrzeug suchen.** Lena sucht das Fahrzeug auf dem Hof."
+msgstr "**Look for the vehicle.** Lena looks for the vehicle in the yard."
+
+#: ../../source/elements/2202.md
+msgid "**Tour fahren.** Lena fährt die Tour."
+msgstr "**Drive the route.** Lena drives the route."
+
+#: ../../source/elements/2202.md
+msgid ""
+"**Schlüssel zurückhängen.** Lena hängt den Schlüssel an das "
+"Schlüsselbrett zurück."
+msgstr "**Hang the key back.** Lena hangs the key back on the key board."
+
+#: ../../source/elements/2202.md
+msgid "**Rückgabe eintragen.** Gökhan trägt die Rückgabe in die Excel-Liste ein."
+msgstr "**Enter the return.** Gökhan enters the return in the Excel list."
+
+#: ../../source/elements/2202.md
+msgid ""
+"Die Tour ist gefahren, und die Excel-Liste nennt meistens, wer das "
+"Fahrzeug hatte."
+msgstr "The route is done, and the Excel list mostly names who had the vehicle."

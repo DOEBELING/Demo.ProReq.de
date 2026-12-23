@@ -153,8 +153,11 @@ not allowed to deploy to proreq"). The key of the App "ProReq Read" (Contents re
 secret of the organisation, because every run reads it.
 
 An administrator sets this up once per project (Settings → Environments): create `proreq`, allow "Selected branches
-and tags" with exactly those three branch names, move the secrets there and delete them from the repository and the
-organisation, and check it with a branch that is not allowed (its job must not start). A run on a ref outside the rule,
+and tags" with exactly those three branch names, add the secrets there, and check it with a branch that is not allowed
+(its job must not start). Delete the secrets of the repository only after a run in `proreq` was green, and those of the
+organisation only when all its projects are moved (until then the protection is not complete). Keep the credential of a
+delivery to an own server as an ordinary secret too, because a release needs it (see the migration
+`2026-12-maintenance-secrets-environment`). A run on a ref outside the rule,
 for a pull request of a person or a release, uses the environment `proreq-open` (no rule): it sees the ordinary secrets
 only, queues the input, and a run on an allowed ref does the work with the AI. A pull request against the
 book, also from a fork, is checked through the API in a run with `proreq-open` and the key of the read App only;

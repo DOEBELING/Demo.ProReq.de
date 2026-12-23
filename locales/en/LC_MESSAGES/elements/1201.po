@@ -170,3 +170,28 @@ msgstr ""
 #~ msgid "Ergebnis"
 #~ msgstr ""
 
+#: ../../source/elements/1201.md
+msgid ""
+"Wer ein Fahrzeug braucht, ruft die Disposition an. Sie sucht in einer "
+"Excel-Liste ein freies Fahrzeug und trägt Ausgabe und Rückgabe von Hand "
+"ein. Die Fuhrpark-App ändert diesen Ablauf in der Fahrzeugvergabe mit der"
+" App (UC#1202)."
+msgstr ""
+"Whoever needs a vehicle calls dispatch. Dispatch looks for a free vehicle"
+" in an Excel list and enters each vehicle that goes out or comes back by "
+"hand. The Fleet App changes this process in the vehicle allocation with "
+"the app (UC#1202)."
+
+#: ../../source/elements/1201.md
+msgid "Für die nächste Tour wird ein Fahrzeug gebraucht."
+msgstr "A vehicle is needed for the next route."
+
+#: ../../source/elements/1201.md
+msgid ""
+"Die Tour ist gefahren, und die Excel-Liste nennt meistens, wer das "
+"Fahrzeug hatte."
+msgstr "The route is done, and the Excel list mostly names who had the vehicle."
+
+#: ../../source/elements/1201.md
+msgid "Jede Tour bekommt ein Fahrzeug, und die Disposition weiß, wer es hat."
+msgstr "Every route gets a vehicle, and dispatch knows who has it."
