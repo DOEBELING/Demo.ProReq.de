@@ -26,8 +26,8 @@ people:
 - name: Clara Neumeier
   element: 1101
   profile: https://github.com/example-cneumeier
-  email: clara.neumeier@doebeling-projektbuero.example
-  accounts: {github: example-cneumeier}
+  email: clara.neumeier@rautenfink.example
+  accounts: {github: example-cneumeier, git_email: clara.neumeier@doebeling-projektbuero.example}
   roles: [project_lead]
   description: Projektleiterin und Requirements Engineer, Rautenfink Digital
 - name: Admin
@@ -40,22 +40,22 @@ people:
   description: Betreiber dieser Demo mit seinem eigenen und seinem KI-Konto. Er nimmt sie ab und darf den Wartungsmodus setzen, gehört aber nicht zum erfundenen Projektteam. Das KI-Konto pflegt die Demo in seinem Auftrag und gibt keine Inhalte frei; Freigaben entstehen nur in der Rolle der erfundenen Personen.
 - name: Jonas Ebert
   profile: https://github.com/example-jebert
-  email: jonas.ebert@doebeling-projektbuero.example
-  accounts: {github: example-jebert}
+  email: jonas.ebert@rautenfink.example
+  accounts: {github: example-jebert, git_email: jonas.ebert@doebeling-projektbuero.example}
   roles: [architect]
   element: 1102
   description: Software-Architekt, Rautenfink Digital
 - name: Mira Haas
   profile: https://github.com/example-mhaas
-  email: mira.haas@doebeling-projektbuero.example
-  accounts: {github: example-mhaas}
+  email: mira.haas@rautenfink.example
+  accounts: {github: example-mhaas, git_email: mira.haas@doebeling-projektbuero.example}
   roles: [developer]
   element: 1103
   description: App-Entwicklerin, Rautenfink Digital
 - name: Timo Brandl
   profile: https://github.com/example-tbrandl
-  email: timo.brandl@doebeling-projektbuero.example
-  accounts: {github: example-tbrandl}
+  email: timo.brandl@rautenfink.example
+  accounts: {github: example-tbrandl, git_email: timo.brandl@doebeling-projektbuero.example}
   roles: [developer]
   element: 1104
   description: Tester und Entwickler, Rautenfink Digital

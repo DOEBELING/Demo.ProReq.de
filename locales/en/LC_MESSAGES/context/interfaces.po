@@ -27,12 +27,14 @@ msgstr ""
 #: ../../source-de/context/interfaces.md:11
 msgid ""
 "Die Fuhrpark-App tauscht mit vier Systemen außerhalb des Produkts Daten "
-"aus. Die Systeme selbst stehen in der Architektur (Kapitel 3 und 5 von "
-"arc42); hier steht für jede Schnittstelle, was sie leisten muss."
+"aus, das Kundenportal mit einem. Die Systeme selbst stehen in der "
+"Architektur (Kapitel 3 und 5 von arc42); hier steht für jede Schnittstelle,"
+" was sie leisten muss."
 msgstr ""
-"The Fleet App exchanges data with four systems outside the product. The "
-"systems themselves are described in the architecture (chapters 3 and 5 of"
-" arc42); here you find what each interface has to do."
+"The Fleet App exchanges data with four systems outside the product, the "
+"customer portal with one. The systems themselves are described in the "
+"architecture (chapters 3 and 5 of arc42); here you find what each interface"
+" has to do."
 
 #: ../../source-de/context/interfaces.md:13
 msgid "System"
@@ -109,3 +111,25 @@ msgstr "Hand over the monthly list to the payroll (RQ#1933)"
 msgid "Strafzettel-Foto an die Texterkennung übergeben (RQ#1934)"
 msgstr "Hand over the photo of a ticket to the text recognition (RQ#1934)"
 
+msgid "Finanzbuchhaltung (CX#2102)"
+msgstr "Financial accounting (CX#2102)"
+
+msgid "Kundenportal sendet"
+msgstr "the customer portal sends"
+
+msgid ""
+"jede versendete Sammelrechnung mit Kundennummer, Betrag und Fälligkeit"
+msgstr ""
+"every sent collective invoice with customer number, amount and due date"
+
+msgid "Sammelrechnungen an die Finanzbuchhaltung übergeben (RQ#2119)"
+msgstr "Hand collective invoices over to Financial accounting (RQ#2119)"
+
+msgid "Jede Sammelrechnung nur einmal übergeben (RQ#2169)"
+msgstr "Hand over every collective invoice only once (RQ#2169)"
+
+msgid "Gescheiterte Übergabe melden (RQ#2170)"
+msgstr "Report a failed transfer (RQ#2170)"
+
+msgid "Treuebonus als Gutschrift übergeben (RQ#2143)"
+msgstr "Hand over the loyalty bonus as a credit (RQ#2143)"
