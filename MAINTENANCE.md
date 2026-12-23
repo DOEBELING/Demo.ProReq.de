@@ -65,6 +65,12 @@ soon as the work is done.
 - **Commit format and trailers:** every content commit names the author of the decision, the
   ticket or the source, `Element:` lines for every element, `AI-Model:` for every model that
   wrote or corrected content, and `Framework-Version:`. The writer builds them; keep them.
+- **The author of a source** (D17, D1140, D1142): before you write content from a source, read the full history (no
+  shallow clone) and run `proreq source-authors show <source>`. The author of the content is the author of the source,
+  never the person who runs the session. Always follow the history of the place, also when the command names one
+  person: it names only who last wrote the lines of today. One commit per change of its content, oldest first, each
+  with its own author and date. What you derive or judge yourself goes into a commit of its own, with the person who
+  ordered it. If the author is not clear, ask.
 - **The human decides, the AI records** (D57). You never approve anything. `pre_approved` and
   `approved` come only from a person whose role approves the type, or who has `admin` or `maintain`
   on the GitHub repository (write access alone is not enough, D1030), said in their own words, with
