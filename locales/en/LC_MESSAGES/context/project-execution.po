@@ -86,7 +86,7 @@ msgstr ""
 
 #: ../../source/context/project-execution.md:22
 msgid "Termin"
-msgstr ""
+msgstr "Date"
 
 #: ../../source/context/project-execution.md:24
 msgid "Konzept mit Lasten- und Pflichtenheft"

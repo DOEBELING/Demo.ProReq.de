@@ -200,7 +200,7 @@ msgstr ""
 
 #: ../../source/context/commissioning-and-operation.md:36
 msgid "Annahme"
-msgstr ""
+msgstr "Accepted"
 
 #: ../../source/context/commissioning-and-operation.md:38
 msgid "kritisch"
@@ -216,7 +216,7 @@ msgstr "within 30 minutes (RQ#1643)"
 
 #: ../../source/context/commissioning-and-operation.md:39
 msgid "hoch"
-msgstr ""
+msgstr "high"
 
 #: ../../source/context/commissioning-and-operation.md:39
 msgid "Strafzettel lassen sich nicht hochladen."
@@ -228,7 +228,7 @@ msgstr ""
 
 #: ../../source/context/commissioning-and-operation.md:40
 msgid "normal"
-msgstr ""
+msgstr "normal"
 
 #: ../../source/context/commissioning-and-operation.md:40
 msgid "Ein Text ist falsch, eine Liste sortiert falsch."
