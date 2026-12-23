@@ -16,3 +16,4 @@ Die Projektorganisation zeigt das Projekt aus Sicht seiner Rollen: die Seite Pro
 - [Risiken](Risiken/README.md)
 - [Slices](Slices/README.md)
 - [Termine](Termine/README.md)
+- [Übersetzungen](Uebersetzungen/README.md)
