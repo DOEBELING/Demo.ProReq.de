@@ -2918,3 +2918,14 @@ msgstr "About twice a week a key is missing"
 #: de/Geschaeftsprozesse/Bedarf_und_Ausgangslage/Jede_fuenfte_Rueckgabe_fehlt_in_der_Liste_2220.md
 msgid "Jede fünfte Rückgabe fehlt in der Liste"
 msgstr "Every fifth return is missing from the list"
+
+msgid "Alle Fahrten und Strafzettel laufen über die App"
+msgstr "All trips and tickets go through the app"
+
+msgid ""
+"Fuhrparkleitung und Fahrer:innen kennen die Tempoverstöße jedes Monats"
+msgstr ""
+"Fleet management and drivers know the speeding violations of every month"
+
+msgid "Geschäftskunden beauftragen und prüfen ihre Kurierfahrten selbst"
+msgstr "Business customers order and check their courier trips themselves"

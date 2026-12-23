@@ -3,7 +3,10 @@ id: 1001
 type: goal
 title: Jede Fahrt hat einen Namen
 kind: product_goal
-status: approved
+measure: Zeit, in der die Fuhrparkleitung zu einem Strafzettel den Fahrer zur Tatzeit findet
+start_value: bis zu zwei Wochen, wenn die Excel-Liste eine Lücke hat (2025)
+target_value: unter fünf Minuten
+status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/3
 ---

@@ -41,3 +41,15 @@ msgstr ""
 msgid "Verknüpfungen"
 msgstr ""
 
+msgid ""
+"Zeit, in der die Fuhrparkleitung zu einem Strafzettel den Fahrer zur "
+"Tatzeit findet"
+msgstr ""
+"Time that fleet management needs to find the driver at the time of the "
+"offence for a ticket"
+
+msgid "bis zu zwei Wochen, wenn die Excel-Liste eine Lücke hat (2025)"
+msgstr "up to two weeks if the Excel list has a gap (2025)"
+
+msgid "unter fünf Minuten"
+msgstr "under five minutes"
