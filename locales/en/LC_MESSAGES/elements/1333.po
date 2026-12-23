@@ -25,24 +25,24 @@ msgid "FL#1333 Schlüssel hängt nicht am Haken"
 msgstr ""
 
 #: ../../../../../de/User_Journeys/Use_Cases/Schluessel_haengt_nicht_am_Haken_1333.md:18
-msgid "wenn am Haken 12 kein Schlüssel hängt."
-msgstr "If no key hangs on hook 12."
+msgid "wenn am genannten Haken kein Schlüssel hängt."
+msgstr "If no key hangs on the hook that the app names."
 
 #: ../../../../../de/User_Journeys/Use_Cases/Schluessel_haengt_nicht_am_Haken_1333.md:20
 msgid ""
-"**Fehlen melden.** Lena meldet in der Fuhrpark-App, dass der Schlüssel "
-"des Sprinter 7 fehlt (RQ#1412)."
+"**Fehlen melden.** Lena meldet in der Fuhrpark-App, dass der Schlüssel des "
+"gebuchten Fahrzeugs fehlt (RQ#1412)."
 msgstr ""
-"**Report the missing key.** Lena reports in the Fleet App that the key of"
-" Sprinter 7 is missing (RQ#1412)."
+"**Report the missing key.** Lena reports in the Fleet App that the key of "
+"the booked vehicle is missing (RQ#1412)."
 
 #: ../../../../../de/User_Journeys/Use_Cases/Schluessel_haengt_nicht_am_Haken_1333.md:21
 msgid ""
-"**Fahrzeug sperren.** Die Fuhrpark-App beendet Lenas Buchung und sperrt "
-"den Sprinter 7, bis der Schlüssel wieder da ist (RQ#1413)."
+"**Fahrzeug sperren.** Die Fuhrpark-App beendet Lenas Buchung und sperrt das"
+" Fahrzeug, bis der Schlüssel wieder da ist (RQ#1413)."
 msgstr ""
-"**Block the vehicle.** The Fleet App ends Lena's booking and blocks "
-"Sprinter 7 until the key is back (RQ#1413)."
+"**Block the vehicle.** The Fleet App ends Lena's booking and blocks the "
+"vehicle until the key is back (RQ#1413)."
 
 #: ../../../../../de/User_Journeys/Use_Cases/Schluessel_haengt_nicht_am_Haken_1333.md:22
 msgid ""

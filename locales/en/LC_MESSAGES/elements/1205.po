@@ -27,10 +27,12 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1205.md:12
 msgid ""
 "Der Halter muss prüfen, ob die Fahrer seiner Fahrzeuge eine gültige "
-"Fahrerlaubnis haben. Beim Kurierdienst Bleifuß läuft das so:"
+"Fahrerlaubnis haben. Die Kontrolle findet spätestens alle 6 Monate statt "
+"(RQ#1232). Ohne gültige Kontrolle bucht niemand ein Fahrzeug (RQ#1231)."
 msgstr ""
 "The keeper must check whether the drivers of their vehicles hold a valid "
-"driving licence. At Kurierdienst Bleifuß it works like this:"
+"driving licence. The check takes place at least every 6 months (RQ#1232). "
+"Without a valid check, nobody can book a vehicle (RQ#1231)."
 
 #: ../../source/elements/1205.md:12
 msgid ""

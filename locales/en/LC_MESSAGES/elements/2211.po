@@ -1,0 +1,47 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid ""
+"Anteil der Touren, die höchstens 5 Minuten nach der geplanten Zeit vom Hof "
+"fahren"
+msgstr ""
+"Share of the routes that leave the yard at most 5 minutes after the planned"
+" time"
+
+msgid "etwa 80 % (Februar 2026)"
+msgstr "about 80 % (February 2026)"
+
+msgid "mindestens 95 %"
+msgstr "at least 95 %"
+
+msgid ""
+"Wer morgens ins Depot kommt, hat in wenigen Minuten ein Fahrzeug und seinen"
+" Schlüssel. Die Kundschaft bekommt ihre Sendungen zur zugesagten Zeit."
+msgstr ""
+"Anyone who comes to the depot in the morning has a vehicle and its key "
+"within a few minutes. The customers get their deliveries at the promised "
+"time."
+
+msgid ""
+"Die Disposition zählt eine Woche im Monat, wann die Touren vom Hof fahren."
+msgstr ""
+"For one week a month, dispatch counts when the routes leave the yard."
