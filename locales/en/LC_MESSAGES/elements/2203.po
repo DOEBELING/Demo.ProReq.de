@@ -20,46 +20,52 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/elements/1202.md:3
-msgid "FL#2203 Fahrzeugvergabe mit der App"
-msgstr ""
-
-#: ../../source/elements/1202.md:12
+#: ../../source/elements/2203.md
 msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."
 msgstr "A driver needs a vehicle for the next route."
 
-#: ../../../../../elements/1000-1999/1202.md:14
-msgid "Die Fahrerin sucht in der Fuhrpark-App ein freies Fahrzeug."
-msgstr "The driver looks for a free vehicle in the Fleet App."
-
-#: ../../../../../elements/1000-1999/1202.md:15
-msgid "Die Fahrerin bucht das Fahrzeug für die Dauer ihrer Tour."
-msgstr "The driver books the vehicle for the length of her route."
-
-#: ../../../../../elements/1000-1999/1202.md:16
-msgid "Die Fahrerin holt den Schlüssel vom Haken des Fahrzeugs am Schlüsselbrett."
-msgstr "The driver takes the key from the vehicle's hook on the key board."
-
-#: ../../../../../elements/1000-1999/1202.md:17
-msgid "Die Fahrerin übernimmt das Fahrzeug in der Fuhrpark-App."
-msgstr "The driver takes over the vehicle in the Fleet App."
-
-#: ../../../../../elements/1000-1999/1202.md:18
-msgid "Die Fahrerin fährt die Tour."
-msgstr "The driver drives the route."
-
-#: ../../../../../elements/1000-1999/1202.md:19
-msgid "Die Fahrerin gibt das Fahrzeug in der Fuhrpark-App zurück."
-msgstr "The driver returns the vehicle in the Fleet App."
-
-#: ../../../../../elements/1000-1999/1202.md:20
-msgid "Die Fahrerin hängt den Schlüssel an den Haken des Fahrzeugs."
-msgstr "The driver hangs the key on the vehicle's hook."
-
-#: ../../source/elements/1202.md:19
+#: ../../source/elements/2203.md
 msgid ""
-"Die Fahrerin fährt mit einem gebuchten Fahrzeug los, und die Buchung "
-"zeigt jederzeit, wer es hat."
+"**Freies Fahrzeug suchen.** Lena sucht in der Fuhrpark-App ein freies "
+"Fahrzeug."
 msgstr ""
-"The driver leaves with a booked vehicle, and the booking shows at any "
-"time who has it."
+"**Look for a free vehicle.** Lena looks for a free vehicle in the Fleet "
+"App."
+
+#: ../../source/elements/2203.md
+msgid "**Fahrzeug buchen.** Lena bucht das Fahrzeug für die Dauer der Tour."
+msgstr "**Book the vehicle.** Lena books the vehicle for the length of the route."
+
+#: ../../source/elements/2203.md
+msgid ""
+"**Schlüssel holen.** Lena holt den Schlüssel vom Haken des Fahrzeugs am "
+"Schlüsselbrett."
+msgstr ""
+"**Get the key.** Lena takes the key from the vehicle's hook on the key "
+"board."
+
+#: ../../source/elements/2203.md
+msgid "**Fahrzeug übernehmen.** Lena übernimmt das Fahrzeug in der Fuhrpark-App."
+msgstr "**Take over the vehicle.** Lena takes over the vehicle in the Fleet App."
+
+#: ../../source/elements/2203.md
+msgid "**Tour fahren.** Lena fährt die Tour."
+msgstr "**Drive the route.** Lena drives the route."
+
+#: ../../source/elements/2203.md
+msgid ""
+"**Fahrzeug zurückgeben.** Lena gibt das Fahrzeug in der Fuhrpark-App "
+"zurück."
+msgstr "**Return the vehicle.** Lena returns the vehicle in the Fleet App."
+
+#: ../../source/elements/2203.md
+msgid ""
+"**Schlüssel zurückhängen.** Lena hängt den Schlüssel an den Haken des "
+"Fahrzeugs."
+msgstr "**Hang the key back.** Lena hangs the key on the vehicle's hook."
+
+#: ../../source/elements/2203.md
+msgid ""
+"Das Fahrzeug steht wieder bereit, und die Buchung zeigt lückenlos, wer es"
+" hatte."
+msgstr "The vehicle is ready again, and the booking shows without gaps who had it."
