@@ -1,11 +1,11 @@
 ---
 id: 1201
 type: use_case
-title: Fahrzeugvergabe heute
+title: Fahrzeugvergabe per Telefon und Excel
 kind: as_is
 trigger: Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug.
 success: Die Fahrerin fährt mit einem Fahrzeug los, und die Excel-Liste nennt sie meistens als Nutzerin.
-status: approved
+status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/18
 ---

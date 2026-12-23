@@ -3,23 +3,19 @@ id: 1202
 type: use_case
 title: Fahrzeugvergabe mit der App
 kind: to_be
+primary_actor: 1301
+goal: Jede Tour startet mit einem gebuchten Fahrzeug, und niemand sucht mehr nach Schlüsseln.
 trigger: Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug.
-success: Die Fahrerin fährt mit einem gebuchten Fahrzeug los, und die Buchung zeigt jederzeit, wer es hat.
-status: approved
+success: Das Fahrzeug steht wieder bereit, und die Buchung zeigt lückenlos, wer es hatte.
+status: specified
 links:
+  supporting_actor: [1302]
+  assumes: [1620]
   ordered_children: [1320, 1322, 1321, 1323]
   replaces: [1201]
   supports_goal: [1224]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/24
 ---
-So läuft die Vergabe mit der Fuhrpark-App. Sie ersetzt die Fahrzeugvergabe von heute (UC#1201).
+Fahrer:innen suchen und buchen ihr Fahrzeug selbst in der Fuhrpark-App. Die Disposition sieht jederzeit, wer welches Fahrzeug gebucht oder reserviert hat, und muss dafür niemanden anrufen.
 
-Für geplante Touren reserviert die Disposition das Fahrzeug schon am Vortag. Die Fahrerin beginnt dann bei Schritt 3. Die Disposition sieht in der Fuhrpark-Übersicht jederzeit, wer welches Fahrzeug gebucht oder reserviert hat. Sie muss dafür niemanden anrufen.
-
-**Regeln der Schritte**
-
-- **Schritt 2:** Nur wer einen kontrollierten Führerschein hat, bucht ein Fahrzeug (RQ#1231). Eine Buchung dauert höchstens 12 Stunden (RQ#1230). Bei zwei Wünschen für dasselbe Fahrzeug geht eine Kundentour vor (RQ#1238).
-- **Schritt 4:** Eine Reservierung verfällt 30 Minuten nach ihrem Beginn, wenn niemand das Fahrzeug übernimmt (RQ#1235).
-- **Schritt 6:** Wer zurückgibt, lässt genug Kraftstoff oder Akkuladung für die nächste Tour im Fahrzeug (RQ#1239).
-
-Jeder Schlüssel hat einen festen, nummerierten Haken. Die Suche nach einem Schlüssel fällt damit weg. Das alte Schlüsselbrett mit Zettel bleibt nach dem Start drei Monate als Rückfallebene (siehe Veränderung und Übergang).
+Jeder Schlüssel hat einen festen, nummerierten Haken. Das alte Schlüsselbrett mit Zettel bleibt nach dem Start drei Monate als Rückfallebene (siehe Veränderung und Übergang).
