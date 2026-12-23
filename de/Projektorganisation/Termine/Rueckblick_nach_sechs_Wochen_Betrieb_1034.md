@@ -21,7 +21,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/131
 - 87 Prozent der Fahrten sind in der App gebucht. Vier Fahrer in Teilzeit nutzen noch das Schlüsselbrett (CO#1052).
 - Die Disposition bekommt statt rund 40 nur noch etwa 8 Anrufe am Tag.
 - 23 Strafzettel sind hochgeladen. Für jeden war der Fahrer zur Tatzeit in Minuten gefunden; keine Frist ist verstrichen.
-- Frühtouren brauchen eine Reservierung über Nacht. Dennis Brandt stellt dazu einen Änderungsantrag (CO#1062).
+- Frühtouren brauchen eine Reservierung über Nacht. Der Antrag von Dennis Brandt dazu ist seit dem Frühjahr offen (CO#1062). Heiko Bleifuß (PE#1105): „Das war doch besprochen.“
 - Bis Jahresende gilt der Änderungsstopp im Weihnachtsgeschäft (EV#1016). Fehler darf das Team trotzdem beheben.
 - Petra Wendel nimmt Version v1 unter Vorbehalt ab (EV#1015). Zwei Testfälle sind noch nicht bestanden: das unlesbare Foto (TC#1513) und der Bildschirmleser beim Buchen (TC#1533). Der Nachtest ist am 19. Januar 2027 (EV#2025).
 - Petra Wendel: „Unterschreiben ja. Aber die zwei roten Tests schreibe ich mit drauf.“
