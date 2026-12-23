@@ -40,7 +40,7 @@ msgstr ""
 
 #: ../../source/context/introduction.md:13
 msgid "Ziel"
-msgstr ""
+msgstr "Goal"
 
 #: ../../source/context/introduction.md:15
 msgid "Die Fuhrpark-App übernimmt drei Aufgaben:"
@@ -67,12 +67,8 @@ msgstr ""
 "agreement allows (RQ#1612)."
 
 #: ../../source/context/introduction.md:21
-msgid ""
-"Wofür das gut ist, sagen das Produktziel „Jede Fahrt hat einen Namen“ "
-"(GO#1001) und die Geschäftsziele in Bereich 5."
-msgstr ""
-"The product goal “Every trip has a name” (GO#1001) and the business goals"
-" in area 5 say what this is good for."
+msgid "Wofür das gut ist, sagen das Produktziel und die Geschäftsziele:"
+msgstr "The product goal and the business goals say what this is good for:"
 
 #: ../../source/context/introduction.md:23
 msgid "Umfang im Detail"
