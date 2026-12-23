@@ -55,3 +55,5 @@ Dieses Kapitel enthält die Testfälle des Projekts, den Wohnort jedes Testfalls
 | [TC#2171](Eigenes_Konto_zeigen_und_abmelden_2171.md) | Eigenes Konto zeigen und abmelden | draft |
 | [TC#2172](Einladung_mit_schwachem_Passwort_2172.md) | Einladung mit schwachem Passwort | draft |
 | [TC#2173](Zugang_sperren_und_Verwaltung_behalten_2173.md) | Zugang sperren und Verwaltung behalten | draft |
+| [TC#2174](Passwort_vergessen_mit_unbekannter_Adresse_2174.md) | Passwort vergessen mit unbekannter Adresse | draft |
+| [TC#2175](Uebergabe_an_die_Finanzbuchhaltung_bricht_ab_2175.md) | Übergabe an die Finanzbuchhaltung bricht ab | draft |
