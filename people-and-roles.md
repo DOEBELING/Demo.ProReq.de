@@ -24,12 +24,14 @@ roles:
     may_add_ideas: true
 people:
 - name: Clara Neumeier
+  element: 1101
   profile: https://github.com/example-cneumeier
   email: clara.neumeier@doebeling-projektbuero.example
   accounts: {github: example-cneumeier}
   roles: [project_lead]
   description: Projektleiterin und Requirements Engineer, Rautenfink Digital
 - name: Admin
+  element: 2213
   profile: https://github.com/ADoebeling
   accounts:
     github: [ADoebeling, {name: ADoebeling-AI, ai: true}]
@@ -58,30 +60,35 @@ people:
   element: 1104
   description: Tester und Entwickler, Rautenfink Digital
 - name: Petra Wendel
+  element: 1106
   profile: https://github.com/example-pwendel
   email: petra.wendel@kurierdienst-bleifuss.example
   accounts: {github: example-pwendel}
   roles: [customer_product_owner]
   description: Fuhrparkleiterin des Kurierdienstes Bleifuß, Product Owner auf Kundenseite
 - name: Heiko Bleifuß
+  element: 1105
   profile: https://github.com/example-hbleifuss
   email: heiko.bleifuss@kurierdienst-bleifuss.example
   accounts: {github: example-hbleifuss}
   roles: [stakeholder]
   description: Geschäftsführer des Kurierdienstes Bleifuß, Auftraggeber
 - name: Felix Rademacher
+  element: 1111
   profile: https://github.com/example-frademacher
   email: felix.rademacher@kurierdienst-bleifuss.example
   accounts: {github: example-frademacher}
   roles: [stakeholder]
   description: IT und DevOps des Kurierdienstes, betreibt die CI/CD-Pipeline
 - name: Uwe Kessler
+  element: 1110
   profile: https://github.com/example-ukessler
   email: uwe.kessler@kurierdienst-bleifuss.example
   accounts: {github: example-ukessler}
   roles: [stakeholder]
   description: Vorsitzender des Betriebsrats des Kurierdienstes
 - name: Miriam Sauer
+  element: 1112
   profile: https://github.com/example-msauer
   email: miriam.sauer@datenschutz-sauer.example
   accounts: {github: example-msauer}
