@@ -1,0 +1,59 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 22:40+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Jemand will ein freies Fahrzeug buchen."
+msgstr "Somebody wants to book a free vehicle."
+
+msgid ""
+"**Freie Fahrzeuge abfragen.** Die Fuhrpark-App (mobil) fragt die freien "
+"Fahrzeuge beim Buchungsdienst ab (FL#1330 Schritt 2)."
+msgstr ""
+"**Ask for free vehicles.** The Fleet App (mobile) asks the booking service "
+"for the free vehicles (FL#1330 step 2)."
+
+msgid ""
+"**Buchung prüfen.** Der Buchungsdienst prüft Führerscheinkontrolle und "
+"Überschneidungen (FL#1330 Schritt 6)."
+msgstr ""
+"**Check the booking.** The booking service checks the driving licence check"
+" and overlaps (FL#1330 step 6)."
+
+msgid ""
+"**Buchung speichern.** Der Buchungsdienst speichert die Buchung in einer "
+"Transaktion (FL#1330 Schritt 7)."
+msgstr ""
+"**Store the booking.** The booking service stores the booking in one "
+"transaction (FL#1330 step 7)."
+
+msgid ""
+"**Haken liefern.** Der Buchungsdienst liefert der Fuhrpark-App (mobil) die "
+"Nummer des Hakens (FL#1330 Schritt 8)."
+msgstr ""
+"**Deliver the hook.** The booking service gives the Fleet App (mobile) the "
+"number of the hook (FL#1330 step 8)."
+
+msgid ""
+"**Übersichten aktualisieren.** Das Backend schickt den neuen Zustand des "
+"Fahrzeugs an alle offenen Übersichten (FL#1340 Schritt 4)."
+msgstr ""
+"**Update the overviews.** The backend sends the new state of the vehicle to"
+" all open overviews (FL#1340 step 4)."

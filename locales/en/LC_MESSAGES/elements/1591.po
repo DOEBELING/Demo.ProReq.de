@@ -20,35 +20,25 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.19.0\n"
 
-#: ../../source/elements/1591.md:3
-msgid "ARC6#1591 Strafzettel hochladen: Realisierung"
-msgstr "ARC6#1591 Upload tickets: realisation"
-
-#: ../../../../../elements/1000-1999/1591.md:10
 msgid ""
-"Die mobile App (ARC5#1650) entfernt die EXIF-Daten des Fotos und lädt es "
-"zum Belegdienst (ARC5#1653). Der Belegdienst speichert das Foto "
-"verschlüsselt und schickt eine Kopie an den Texterkennungsdienst "
-"(CX#1604)."
-msgstr ""
-"The mobile app (ARC5#1650) removes the EXIF data of the photo and uploads"
-" it to the receipt service (ARC5#1653). The receipt service stores the "
-"photo encrypted and sends a copy to the text recognition service "
-"(CX#1604)."
+"Die Fuhrparkleitung hat einen Strafzettel fotografiert (FL#1350 Schritt 2)."
+msgstr "Fleet management has photographed a ticket (FL#1350 step 2)."
 
-#: ../../../../../elements/1000-1999/1591.md:12
 msgid ""
-"Die erkannten Angaben gehen an die App zurück. Erst nach der Prüfung "
-"durch die Fuhrparkleitung legt der Belegdienst den Fall an und berechnet "
-"die Frist. Bleibt die Antwort der Texterkennung aus, zeigt die App die "
-"Felder für die Eingabe von Hand."
+"Das Foto verlässt das Smartphone nur ohne EXIF-Daten, und der Fall lässt "
+"sich auch dann anlegen, wenn die Texterkennung ausfällt."
 msgstr ""
-"The recognised details go back to the app. Only after fleet management "
-"has checked them does the receipt service create the case and calculate "
-"the deadline. If the text recognition gives no answer, the app shows the "
-"fields for manual entry."
+"The photo leaves the smartphone only without EXIF data, and the case can be"
+" created even when the text recognition fails."
 
-#: ../../source/elements/1591.md:10
-msgid "Verknüpfungen"
+msgid "Der Fall ist mit Foto, Angaben und Frist gespeichert."
+msgstr "The case is stored with its photo, details and deadline."
+
+msgid ""
+"So arbeiten die Bausteine der Software zusammen, nachdem jemand einen "
+"Strafzettel fotografiert hat. Ein Dienst außerhalb der App liest die "
+"Angaben aus dem Foto."
 msgstr ""
-
+"This is how the building blocks of the software work together after "
+"somebody has photographed a ticket. A service outside the app reads the "
+"details from the photo."
