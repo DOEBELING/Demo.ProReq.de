@@ -4,8 +4,8 @@ type: rule
 title: Bleifuß-Orange nur als Akzent
 kind: brand_rule
 subkind: colour
-statement: Bleifuß-Orange (#F26A1B) füllt höchstens ein Zehntel einer Fläche und färbt nie Fließtext auf hellem Grund.
-status: approved
+statement: Bleifuß-Orange füllt höchstens ein Zehntel einer Fläche und färbt nie Fließtext auf hellem Grund.
+status: specified
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/52
 ---
