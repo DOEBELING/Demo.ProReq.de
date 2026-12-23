@@ -15,3 +15,5 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/61
 5. **Fahrer informieren.** Petra informiert den Fahrer zur Tatzeit über den Verstoß.
 6. **Fahrer benennen.** Petra benennt der Bußgeldstelle den Fahrer zur Tatzeit.
 7. **Bußgeld buchen.** Sandra bucht das Verwarnungsgeld oder Bußgeld mit dem Beleg.
+
+Übergreifende Anforderungen: RQ#1639.

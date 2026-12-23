@@ -22,3 +22,5 @@ Auslöser: Am Dienstag um 10:20 Uhr ist im Dentallabor Wackelzahn eine Krone fer
 7. **Beauftragen.** Aylin beauftragt die Kurierfahrt (RQ#2073).
 8. **Bestätigung erhalten.** Das Kundenportal bestätigt Aylin den Kurierauftrag mit Festpreis und Zeitfenster (RQ#2074, RQ#2052).
 9. **Disposition informieren.** Das Kundenportal zeigt den neuen Kurierauftrag der Disposition (RQ#2075). Aylin packt die Krone ein und arbeitet weiter.
+
+Übergreifende Anforderungen: RQ#2093, RQ#2139.

@@ -21,3 +21,5 @@ Auslöser: Am 01.04. ist der März ausgewertet.
 2. **Kandidaten sehen.** Die Fuhrpark-App zeigt Petra, wer teilnimmt und im März keinen Tempoverstoß hatte: Lena (RQ#1471).
 3. **Schutzengel wählen.** Petra wählt Lena als Schutzengel des Monats.
 4. **Schutzengel zeigen.** Die Fuhrpark-App zeigt Lena allen Beschäftigten als Schutzengel des Monats (RQ#1472). Lena ist geehrt.
+
+Übergreifende Anforderungen: RQ#1612.
