@@ -11,8 +11,9 @@ links:
   belongs_to: [1350]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/75
 ---
-1. **Anhörungsbogen hochladen.** fuhrpark-01 lädt „anhoerung-01.jpg“ hoch (RQ#1435, RQ#1436, RQ#1438).
-   - Erwartet: Die App zeigt die vier Angaben des Testfotos und die Frist 24.03.2026.
-2. **Fall speichern.** fuhrpark-01 prüft die Angaben und speichert den Fall (RQ#1437).
-3. **Beleg vergleichen.** Der Tester lädt den Beleg herunter und vergleicht die Prüfsumme (RQ#1439).
-   - Erwartet: Der Fall hat das Foto als Beleg, Byte für Byte gleich dem Testfoto.
+1. **Anhörungsbogen hochladen.** fuhrpark-01 lädt „anhoerung-01.jpg“ hoch (RQ#1435, RQ#1436).
+   - Erwartet: Die App zeigt die vier Angaben des Testfotos.
+2. **Fall speichern.** fuhrpark-01 prüft die Angaben und speichert den Fall (RQ#1437, RQ#1438).
+   - Erwartet: Die App legt den Fall an und zeigt die Frist 24.03.2026.
+3. **Beleg vergleichen.** Der Tester lädt den Beleg herunter und vergleicht ihn mit dem Testfoto (RQ#1439, RQ#1662).
+   - Erwartet: Der Fall hat das Foto als Beleg. Das Bild ist Pixel für Pixel gleich dem Testfoto, und der Beleg enthält keine EXIF-Daten.

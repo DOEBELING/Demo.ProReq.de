@@ -23,5 +23,5 @@ Auslöser: Am 17.03.2026 gibt Sandra Petra einen Anhörungsbogen der Stadt Fürt
 2. **Brief fotografieren.** Petra fotografiert den Anhörungsbogen mit ihrem Smartphone (RQ#1435, RQ#1662).
 3. **Angaben erkennen.** Die Fuhrpark-App liest Kennzeichen, Tatzeit, Tatort und Art des Verstoßes aus dem Foto (RQ#1436, RQ#1934).
 4. **Angaben prüfen.** Petra prüft die Angaben: „N-BF 412“, 03.03.2026, 14:37 Uhr, Fürth, 23 km/h zu schnell innerorts (RQ#1437).
-5. **Frist zeigen.** Die Fuhrpark-App zeigt die Frist für die Antwort: fünf Arbeitstage ab Eingang, also bis 24.03.2026 (RQ#1438, RQ#1236).
-6. **Fall anlegen.** Die Fuhrpark-App legt den Fall mit dem Foto als Beleg an (RQ#1439, RQ#1237, RQ#1638). Der Brief ist erfasst, und die Frist läuft sichtbar mit.
+5. **Fall anlegen.** Die Fuhrpark-App legt den Fall mit dem Foto als Beleg an (RQ#1439, RQ#1237, RQ#1638).
+6. **Frist zeigen.** Die Fuhrpark-App zeigt die Frist für die Antwort: fünf Arbeitstage ab Eingang, also bis 24.03.2026 (RQ#1438, RQ#1236). Der Brief ist erfasst, und die Frist läuft sichtbar mit.

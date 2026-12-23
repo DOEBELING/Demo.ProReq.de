@@ -25,18 +25,20 @@ msgid "FL#1351 Foto ist nicht lesbar"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1351.md:17
-msgid "wenn das Foto verwackelt ist und die Texterkennung keine Tatzeit findet."
+msgid ""
+"wenn die Texterkennung im Foto keine Tatzeit findet oder nicht antwortet."
 msgstr ""
-"When the photo is blurred and text recognition finds no time of the "
-"offence."
+"When the text recognition finds no time of the offence in the photo or does"
+" not answer."
 
 #: ../../../../../elements/1000-1999/1351.md:19
 msgid ""
-"**Fehler melden.** Die Fuhrpark-App sagt Petra, dass sie das Foto nicht "
-"lesen kann (RQ#1440, RQ#1927)."
+"**Fehler melden.** Die Fuhrpark-App sagt Petra nach höchstens 10 Sekunden, "
+"dass sie das Foto nicht lesen kann, und zeigt leere Felder (RQ#1440, "
+"RQ#1927)."
 msgstr ""
-"**Report the error.** The Fleet App tells Petra that it cannot read the "
-"photo (RQ#1440, RQ#1927)."
+"**Report the error.** After 10 seconds at most, the Fleet App tells Petra "
+"that it cannot read the photo, and shows empty fields (RQ#1440, RQ#1927)."
 
 #: ../../../../../elements/1000-1999/1351.md:20
 msgid ""
@@ -219,11 +221,12 @@ msgstr ""
 
 #: ../../source/elements/1351.md:59
 msgid ""
-"Wenn die Texterkennung keine Tatzeit findet, muss die Fuhrpark-App die "
-"Fuhrparkleitung innerhalb von 10 Sekunden darauf hinweisen."
+"Wenn die Texterkennung keine Tatzeit findet oder nicht antwortet, muss die "
+"Fuhrpark-App die Fuhrparkleitung innerhalb von 10 Sekunden darauf "
+"hinweisen."
 msgstr ""
-"When the text recognition finds no time of the offence, the Fleet App "
-"shall point this out to fleet management within 10 seconds."
+"When the text recognition finds no time of the offence or does not answer, "
+"the Fleet App shall point this out to fleet management within 10 seconds."
 
 #: ../../source/elements/1351.md:61
 msgid "<span class=\"tt-dm\"></span>"

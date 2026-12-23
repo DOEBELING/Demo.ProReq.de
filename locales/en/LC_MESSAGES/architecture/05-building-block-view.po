@@ -444,19 +444,20 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:198
 msgid ""
-"Die Fuhrpark-App muss das Foto eines Strafzettels unverändert als Beleg "
-"zum Fall speichern."
+"Die Fuhrpark-App muss das Foto eines Strafzettels mit unverändertem "
+"Bildinhalt und ohne EXIF-Daten als Beleg zum Fall speichern."
 msgstr ""
-"The Fleet App shall store the photo of a ticket unchanged as a receipt "
-"for the case."
+"The Fleet App shall store the photo of a ticket as a receipt for the case, "
+"with unchanged image content and without EXIF data."
 
 #: ../../source/architecture/05-building-block-view.md:201
 msgid ""
-"Wenn die Texterkennung keine Tatzeit findet, muss die Fuhrpark-App die "
-"Fuhrparkleitung innerhalb von 10 Sekunden darauf hinweisen."
+"Wenn die Texterkennung keine Tatzeit findet oder nicht antwortet, muss die "
+"Fuhrpark-App die Fuhrparkleitung innerhalb von 10 Sekunden darauf "
+"hinweisen."
 msgstr ""
-"When the text recognition finds no time of the offence, the Fleet App "
-"shall point this out to fleet management within 10 seconds."
+"When the text recognition finds no time of the offence or does not answer, "
+"the Fleet App shall point this out to fleet management within 10 seconds."
 
 #: ../../source/architecture/05-building-block-view.md:204
 msgid ""

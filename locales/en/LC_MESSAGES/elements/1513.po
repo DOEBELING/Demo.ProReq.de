@@ -196,11 +196,12 @@ msgstr ""
 
 #: ../../source/elements/1513.md:50
 msgid ""
-"Wenn die Texterkennung keine Tatzeit findet, muss die Fuhrpark-App die "
-"Fuhrparkleitung innerhalb von 10 Sekunden darauf hinweisen."
+"Wenn die Texterkennung keine Tatzeit findet oder nicht antwortet, muss die "
+"Fuhrpark-App die Fuhrparkleitung innerhalb von 10 Sekunden darauf "
+"hinweisen."
 msgstr ""
-"When the text recognition finds no time of the offence, the Fleet App "
-"shall point this out to fleet management within 10 seconds."
+"When the text recognition finds no time of the offence or does not answer, "
+"the Fleet App shall point this out to fleet management within 10 seconds."
 
 #: ../../source/elements/1513.md:52
 msgid "<span class=\"tt-dm\"></span>"
