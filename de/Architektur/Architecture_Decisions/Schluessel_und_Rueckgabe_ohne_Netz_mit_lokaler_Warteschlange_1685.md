@@ -2,14 +2,14 @@
 id: 1685
 type: architecture_decision
 title: Schlüssel und Rückgabe ohne Netz mit lokaler Warteschlange
-status: approved
+status: specified
 links:
   addresses: [1633, 1634]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/38
 ---
 ## Context
 
-In der Tiefgarage des Depots gibt es kein Mobilnetz. Dort holen die Fahrerinnen und Fahrer am Morgen die Fahrzeuge und geben sie am Abend zurück.
+In der Tiefgarage des Depots gibt es kein Mobilnetz. Dort holen die Fahrer:innen am Morgen die Fahrzeuge und geben sie am Abend zurück.
 
 ## Decision Drivers
 
@@ -30,6 +30,6 @@ A verliert, weil der Kurierdienst die Tiefgarage nicht verkabeln darf; sie gehö
 
 ## Consequences
 
-- Gut: Fahrerinnen und Fahrer finden auch ohne Netz Fahrzeug und Haken.
+- Gut: Fahrer:innen finden auch ohne Netz Fahrzeug und Haken.
 - Schlecht: Eine neue Buchung ohne Netz ist nicht möglich; die App sagt das klar.
 - Schlecht: Für Konflikte gibt es in v1 nur eine einfache Regel (CO#1700).

@@ -2,7 +2,7 @@
 id: 1683
 type: architecture_decision
 title: Pseudonyme Auswertung der Tempoverstöße
-status: approved
+status: specified
 links:
   addresses: [1611, 1612, 1644]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/52
@@ -15,7 +15,7 @@ In v2 zählt die Fuhrpark-App die Tempoverstöße je Monat. Die Geschäftsführu
 
 - Die Auswertung folgt der Betriebsvereinbarung (RQ#1612).
 - Buchungsdaten dienen nur festgelegten Zwecken (RQ#1611).
-- Fremde Verstöße bleiben Fahrerinnen und Fahrern verborgen (RQ#1644).
+- Fremde Verstöße bleiben Fahrer:innen verborgen (RQ#1644).
 
 ## Options
 

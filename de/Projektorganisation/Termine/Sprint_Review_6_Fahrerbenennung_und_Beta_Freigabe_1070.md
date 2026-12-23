@@ -1,11 +1,11 @@
 ---
 id: 1070
 type: event
-title: "Sprint Review 6: Fahrerbenennung und Beta-Freigabe"
+title: 'Sprint Review 6: Fahrerbenennung und Beta-Freigabe'
 kind: event
 subkind: meeting
-date: '2026-09-04'
-status: pre_approved
+date: 2026-09-04
+status: specified
 links:
   follows_up: [1068]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/137
@@ -18,4 +18,4 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/137
 **Ergebnis**
 
 - Die Fahrerbenennung funktioniert im Durchlauf in vier Minuten statt bisher vier Wochen.
-- Der Beta-Test mit zwölf Fahrerinnen und Fahrern startet am 7. September.
+- Der Beta-Test mit zwölf Fahrer:innen startet am 7. September.

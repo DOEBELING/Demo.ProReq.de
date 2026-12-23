@@ -5,9 +5,9 @@ title: Eigene Verstöße einsehen
 size_days: 3
 rank: 2
 ticket: null
-status: pre_approved
+status: specified
 links:
   covers: [1370]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/46
 ---
-Fahrerinnen und Fahrer sehen ihre eigenen Verstöße neben dem Teamwert.
+Fahrer:innen sehen ihre eigenen Verstöße neben dem Teamwert.
