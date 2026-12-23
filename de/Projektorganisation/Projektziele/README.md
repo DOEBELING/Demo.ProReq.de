@@ -2,7 +2,7 @@
 
 _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Ordners. Bitte nicht bearbeiten: ändere die Kapitelseite oder die Elemente._
 
-Dieses Kapitel nennt, was das Projekt selbst erreichen muss: Termin, Budget und Umfang, und den Nutzen, den es bringen soll. Sie sind der Maßstab für Entscheidungen in allen anderen Bereichen.
+Dieses Kapitel nennt, was das Projekt selbst erreichen muss: Ergebnis, Umfang und Budget, und den Nutzen, den es bringen soll. Ein Termin ist ein Meilenstein, außer das ganze Projekt verliert ohne ihn seinen Sinn. Die Projektziele sind der Maßstab für Entscheidungen in allen anderen Bereichen.
 
 ## In diesem Kapitel
 
