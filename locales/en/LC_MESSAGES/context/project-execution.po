@@ -218,23 +218,6 @@ msgstr "Second test and final acceptance of v1 on 19 January 2027 (EV#2025)"
 msgid "Abnahme von v2 sechs Wochen nach dem Go-live im April 2027 (EV#1017)"
 msgstr "Acceptance of v2 six weeks after the go-live in April 2027 (EV#1017)"
 
-#: ../../source/context/project-execution.md:50
-msgid "Eine Ansprechperson je Seite (RQ#1941)"
-msgstr "One contact person per side (RQ#1941)"
-
-#: ../../source/context/project-execution.md:51
-msgid "Review alle zwei Wochen (RQ#1942)"
-msgstr "Review every two weeks (RQ#1942)"
-
-#: ../../source/context/project-execution.md:52
-msgid "Abnahme sechs Wochen nach dem Go-live (RQ#1943)"
-msgstr "Acceptance six weeks after the go-live (RQ#1943)"
-
-#: ../../source/context/project-execution.md:53
-msgid "Lieferung des Konzepts (RQ#1944)"
-msgstr "Delivery of the concept (RQ#1944)"
-
-#: ../../source/context/project-execution.md:54
-msgid "Beistellungen des Kurierdienstes (RQ#1945)"
-msgstr "Contributions of the courier service (RQ#1945)"
-
+#: ../../source/context/project-execution.md
+msgid "Anforderungen"
+msgstr "Requirements"

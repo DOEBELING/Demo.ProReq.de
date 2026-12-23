@@ -322,27 +322,6 @@ msgstr ""
 "level “normal”. The second test is on 19 January 2027 (EV#2025). The five"
 " test cases without a result belong to v2."
 
-#: ../../source/context/commissioning-and-operation.md:59
-msgid "Fahrzeugdaten einmalig übernehmen (RQ#1935)"
-msgstr "Take over the vehicle data once (RQ#1935)"
-
-#: ../../source/context/commissioning-and-operation.md:60
-msgid "Probebetrieb vor dem Go-live (RQ#1936)"
-msgstr "Trial operation before the go-live (RQ#1936)"
-
-#: ../../source/context/commissioning-and-operation.md:61
-msgid "Schulung aller Nutzergruppen (RQ#1937)"
-msgstr "Training of all user groups (RQ#1937)"
-
-#: ../../source/context/commissioning-and-operation.md:62
-msgid "Kurzanleitung und Betriebshandbuch (RQ#1938)"
-msgstr "Quick guide and operations manual (RQ#1938)"
-
-#: ../../source/context/commissioning-and-operation.md:63
-msgid "Kriterien der Abnahme (RQ#1939)"
-msgstr "Acceptance criteria (RQ#1939)"
-
-#: ../../source/context/commissioning-and-operation.md:64
-msgid "Wartung bis Ende 2029 (RQ#1940)"
-msgstr "Maintenance until the end of 2029 (RQ#1940)"
-
+#: ../../source/context/commissioning-and-operation.md
+msgid "Anforderungen"
+msgstr "Requirements"
