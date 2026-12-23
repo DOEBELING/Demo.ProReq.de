@@ -41,18 +41,21 @@ people:
   email: jonas.ebert@doebeling-projektbuero.example
   accounts: {github: example-jebert}
   roles: [architect]
+  element: 1102
   description: Software-Architekt, Rautenfink Digital
 - name: Mira Haas
   profile: https://github.com/example-mhaas
   email: mira.haas@doebeling-projektbuero.example
   accounts: {github: example-mhaas}
   roles: [developer]
+  element: 1103
   description: App-Entwicklerin, Rautenfink Digital
 - name: Timo Brandl
   profile: https://github.com/example-tbrandl
   email: timo.brandl@doebeling-projektbuero.example
   accounts: {github: example-tbrandl}
   roles: [developer]
+  element: 1104
   description: Tester und Entwickler, Rautenfink Digital
 - name: Petra Wendel
   profile: https://github.com/example-pwendel
