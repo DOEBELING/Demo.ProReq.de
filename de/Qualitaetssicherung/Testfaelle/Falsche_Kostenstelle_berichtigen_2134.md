@@ -11,8 +11,8 @@ links:
   belongs_to: [2112]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/164
 ---
-1. „kunde-01“ stellt zur Position „A-1007“ die Frage nach der Kostenstelle.
-2. „buchhaltung-01“ öffnet die Frage.
-3. „buchhaltung-01“ ändert die Kostenstelle auf „Prothetik“.
-
-- Erwartet: In Schritt 2 stehen die Frage und „A-1007“ zusammen da. Nach Schritt 3 hat „kunde-01“ eine Nachricht, und die Position zeigt „Prothetik“ (RQ#2125, RQ#2126, RQ#2127, RQ#2128).
+1. **Frage stellen.** „kunde-01“ stellt zur Position „A-1007“ die Frage nach der Kostenstelle (RQ#2125).
+2. **Frage öffnen.** „buchhaltung-01“ öffnet die Frage (RQ#2126).
+   - Erwartet: Die Frage und „A-1007“ stehen zusammen da.
+3. **Kostenstelle ändern.** „buchhaltung-01“ ändert die Kostenstelle auf „Prothetik“ (RQ#2127, RQ#2128).
+   - Erwartet: „kunde-01“ hat eine Nachricht, und die Position zeigt „Prothetik“.

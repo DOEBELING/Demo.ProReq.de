@@ -11,8 +11,9 @@ links:
   belongs_to: [2063]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/163
 ---
-1. „kunde-01“ storniert „A-1001“.
-2. „kunde-01“ versucht, „A-1002“ zu stornieren.
-3. „dispo-01“ öffnet die Liste der Kurieraufträge.
-
-- Erwartet: Nach Schritt 1 ist „A-1001“ storniert, und das Kundenportal nennt 0 €. In Schritt 2 lässt sich „A-1002“ nicht stornieren. In Schritt 3 steht „A-1001“ als entfallen in der Liste (RQ#2077, RQ#2078, RQ#2079).
+1. **Vor Abholung stornieren.** „kunde-01“ storniert „A-1001“ (RQ#2077, RQ#2078).
+   - Erwartet: „A-1001“ ist storniert, und das Kundenportal nennt 0 €.
+2. **Nach Abholung stornieren.** „kunde-01“ versucht, „A-1002“ zu stornieren (RQ#2077).
+   - Erwartet: „A-1002“ lässt sich nicht stornieren.
+3. **Liste öffnen.** „dispo-01“ öffnet die Liste der Kurieraufträge (RQ#2079).
+   - Erwartet: „A-1001“ steht als entfallen in der Liste.

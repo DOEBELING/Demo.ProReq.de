@@ -6,11 +6,10 @@ preconditions: „N-TE 107“ (Sprinter) ist gebucht. „N-TE 109“ (Sprinter) 
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „dispo-01“ mit der Rolle Disponentin.
 effectivity: "<=v1"
-status: approved
+status: specified
 links:
   belongs_to: [1336]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/72
 ---
-1. Die Disponentin wählt „N-TE 107“ für eine Reservierung ab 6:30 Uhr.
-
-- Erwartet: Die App schlägt „N-TE 109“ vor und nicht „N-TE 103“ (RQ#1419).
+1. **Gebuchtes Fahrzeug wählen.** dispo-01 wählt „N-TE 107“ für eine Reservierung ab 6:30 Uhr (RQ#1419).
+   - Erwartet: Die App schlägt „N-TE 109“ vor und nicht „N-TE 103“.

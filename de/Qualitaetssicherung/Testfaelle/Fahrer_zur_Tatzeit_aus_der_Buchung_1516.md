@@ -6,13 +6,14 @@ preconditions: Fall „N-TE 107, 03.03.2026, 14:37 Uhr“. Buchung von „fahrer
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „fuhrpark-01“ mit der Rolle Fuhrparkleitung; Testkonto „fahrer-02“ mit der Rolle Fahrer.
 effectivity: "<=v1"
-status: approved
+status: specified
 links:
   belongs_to: [1355]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/77
 ---
-1. Die Fuhrparkleitung öffnet den Fall.
-2. Die Fuhrparkleitung ordnet den Fall „fahrer-02“ zu.
-3. Der Fahrer antwortet „Ich bin gefahren“.
-
-- Erwartet: Die App nennt die Buchung von „fahrer-02“. Nach der Zuordnung kommt innerhalb von 5 Minuten eine Nachricht für „fahrer-02“ an. Nach seiner Antwort steht der Fall auf „Fahrer ermittelt“ (RQ#1445, RQ#1446, RQ#1447, RQ#1448).
+1. **Fall öffnen.** fuhrpark-01 öffnet den Fall (RQ#1445).
+   - Erwartet: Die App nennt die Buchung von „fahrer-02“.
+2. **Fall zuordnen.** fuhrpark-01 ordnet den Fall „fahrer-02“ zu (RQ#1446, RQ#1447).
+   - Erwartet: Innerhalb von 5 Minuten kommt eine Nachricht für „fahrer-02“ an.
+3. **Fahrt bestätigen.** fahrer-02 antwortet „Ich bin gefahren“ (RQ#1448).
+   - Erwartet: Der Fall steht auf „Fahrer ermittelt“.

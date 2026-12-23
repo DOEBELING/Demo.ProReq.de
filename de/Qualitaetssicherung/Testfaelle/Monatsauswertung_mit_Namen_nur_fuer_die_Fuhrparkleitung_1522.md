@@ -11,7 +11,7 @@ links:
   belongs_to: [1365]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/79
 ---
-1. Die Fuhrparkleitung wählt März 2027.
-2. Die Fahrerin versucht, die Monatsauswertung zu öffnen.
-
-- Erwartet: Die Fuhrparkleitung sieht „fahrer-02“ mit 4 Verstößen oben und den Teamwert 0,6. Die Fahrerin sieht keine Rangliste (RQ#1462, RQ#1463, RQ#1465).
+1. **Monat wählen.** fuhrpark-01 wählt März 2027 (RQ#1462, RQ#1465).
+   - Erwartet: fuhrpark-01 sieht „fahrer-02“ mit 4 Verstößen oben und den Teamwert 0,6.
+2. **Als Fahrerin öffnen.** fahrerin-01 versucht, die Monatsauswertung zu öffnen (RQ#1463).
+   - Erwartet: fahrerin-01 sieht keine Rangliste.

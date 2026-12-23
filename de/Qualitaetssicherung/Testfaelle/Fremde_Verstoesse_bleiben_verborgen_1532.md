@@ -11,7 +11,7 @@ links:
   belongs_to: [1644]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/33
 ---
-1. „fahrerin-03“ öffnet die eigenen Verstöße.
-2. Das Testwerkzeug ruft mit dem Token von „fahrerin-03“ die Verstöße von „fahrer-04“ ab.
-
-- Erwartet: „fahrerin-03“ sieht nur die eigenen zwei Verstöße und den Teamwert. Ein Aufruf der Verstöße von „fahrer-04“ über die Schnittstelle gibt „keine Berechtigung“ zurück (RQ#1644).
+1. **Eigene Verstöße öffnen.** fahrerin-03 öffnet die eigenen Verstöße.
+   - Erwartet: fahrerin-03 sieht nur die eigenen zwei Verstöße und den Teamwert.
+2. **Fremde Verstöße abrufen.** Das Testwerkzeug ruft mit dem Token von „fahrerin-03“ die Verstöße von „fahrer-04“ über die Schnittstelle ab (RQ#1644).
+   - Erwartet: Die Schnittstelle gibt „keine Berechtigung“ zurück.

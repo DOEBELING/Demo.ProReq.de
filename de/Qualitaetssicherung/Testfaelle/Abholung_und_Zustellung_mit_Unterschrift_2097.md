@@ -11,9 +11,11 @@ links:
   belongs_to: [2064]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/163
 ---
-1. „fahrerin-01“ öffnet die Kurieraufträge der Tour.
-2. „fahrerin-01“ meldet die Abholung von „A-1003“.
-3. „fahrerin-01“ meldet die Zustellung ohne Unterschrift.
-4. „Dr. Muster“ unterschreibt, und „fahrerin-01“ meldet die Zustellung noch einmal.
-
-- Erwartet: In Schritt 1 stehen Abholort, Zielort und Zeitfenster da. Nach Schritt 2 zeigt das Kundenportal in höchstens einer Minute „abgeholt“. In Schritt 3 verlangt die Fuhrpark-App die Unterschrift. Nach Schritt 4 zeigt das Kundenportal „zugestellt“ und „Dr. Muster“ (RQ#2080, RQ#2081, RQ#2082, RQ#2083, RQ#2084).
+1. **Kurieraufträge öffnen.** „fahrerin-01“ öffnet die Kurieraufträge der Tour (RQ#2080).
+   - Erwartet: Abholort, Zielort und Zeitfenster stehen da.
+2. **Abholung melden.** „fahrerin-01“ meldet die Abholung von „A-1003“ (RQ#2081, RQ#2084).
+   - Erwartet: Das Kundenportal zeigt in höchstens einer Minute „abgeholt“.
+3. **Ohne Unterschrift zustellen.** „fahrerin-01“ meldet die Zustellung ohne Unterschrift (RQ#2082).
+   - Erwartet: Die Fuhrpark-App verlangt die Unterschrift.
+4. **Mit Unterschrift zustellen.** „Dr. Muster“ unterschreibt, und „fahrerin-01“ meldet die Zustellung noch einmal (RQ#2083).
+   - Erwartet: Das Kundenportal zeigt „zugestellt“ und „Dr. Muster“.

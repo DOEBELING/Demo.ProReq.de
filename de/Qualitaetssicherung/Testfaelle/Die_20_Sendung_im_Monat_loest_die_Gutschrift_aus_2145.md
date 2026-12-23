@@ -11,9 +11,11 @@ links:
   belongs_to: [2141]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/165
 ---
-1. „buchhaltung-01“ erstellt und verschickt die Sammelrechnungen für Mai 2027.
-2. „kunde-01“ öffnet die eigene Sammelrechnung.
-3. „kunde-02“ öffnet die eigene Sammelrechnung.
-4. „buchhaltung-01“ öffnet die Gutschriften in der Finanzbuchhaltung.
-
-- Erwartet: Nach Schritt 1 gibt es zwei Sammelrechnungen. In Schritt 2 steht keine Zeile „Treuebonus“ auf der Rechnung. In Schritt 3 steht eine Zeile „Treuebonus“ mit 3 % des Monatsbetrags auf der Rechnung. In Schritt 4 zeigt die Finanzbuchhaltung genau eine Gutschrift, und zwar für „kunde-02“ (RQ#2142, RQ#2143).
+1. **Rechnungen verschicken.** „buchhaltung-01“ erstellt und verschickt die Sammelrechnungen für Mai 2027.
+   - Erwartet: Es gibt zwei Sammelrechnungen.
+2. **Mit 19 Sendungen öffnen.** „kunde-01“ öffnet die eigene Sammelrechnung (RQ#2142).
+   - Erwartet: Auf der Rechnung steht keine Zeile „Treuebonus“.
+3. **Mit 20 Sendungen öffnen.** „kunde-02“ öffnet die eigene Sammelrechnung (RQ#2142).
+   - Erwartet: Auf der Rechnung steht eine Zeile „Treuebonus“ mit 3 % des Monatsbetrags.
+4. **Gutschriften öffnen.** „buchhaltung-01“ öffnet die Gutschriften in der Finanzbuchhaltung (RQ#2143).
+   - Erwartet: Die Finanzbuchhaltung zeigt genau eine Gutschrift, und zwar für „kunde-02“.

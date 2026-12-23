@@ -11,8 +11,8 @@ links:
   belongs_to: [2111]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/164
 ---
-1. „kunde-01“ öffnet die Sammelrechnung für Mai.
-2. „kunde-01“ gibt die Sammelrechnung frei.
-3. „buchhaltung-01“ öffnet dieselbe Sammelrechnung.
-
-- Erwartet: In Schritt 1 stehen zu jeder Position Datum, Strecke, Kostenstelle und Preis da. Am Zuschlag steht „14 Minuten Wartezeit“. Die Rechnung zeigt zwei Summen. In Schritt 3 stehen „kunde-01“ und die Uhrzeit der Freigabe da (RQ#2120, RQ#2121, RQ#2122, RQ#2123, RQ#2124).
+1. **Sammelrechnung öffnen.** „kunde-01“ öffnet die Sammelrechnung für Mai (RQ#2120, RQ#2121, RQ#2122).
+   - Erwartet: Zu jeder Position stehen Datum, Strecke, Kostenstelle und Preis da. Am Zuschlag steht „14 Minuten Wartezeit“. Die Rechnung zeigt zwei Summen.
+2. **Sammelrechnung freigeben.** „kunde-01“ gibt die Sammelrechnung frei (RQ#2123).
+3. **Freigabe ansehen.** „buchhaltung-01“ öffnet dieselbe Sammelrechnung (RQ#2124).
+   - Erwartet: „kunde-01“ und die Uhrzeit der Freigabe stehen da.

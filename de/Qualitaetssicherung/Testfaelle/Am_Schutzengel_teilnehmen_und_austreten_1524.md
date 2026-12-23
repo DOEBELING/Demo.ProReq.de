@@ -11,8 +11,8 @@ links:
   belongs_to: [1371]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/80
 ---
-1. Die Fahrerin meldet sich an.
-2. Die Fahrerin beendet die Teilnahme.
-3. Die Fuhrparkleitung öffnet die Kandidaten.
-
-- Erwartet: Nach der Anmeldung nimmt die Fahrerin teil; nach dem Austritt ist sie nicht mehr unter den Kandidaten der Fuhrparkleitung (RQ#1469, RQ#1470).
+1. **Teilnahme anmelden.** fahrerin-01 meldet sich an (RQ#1469).
+   - Erwartet: fahrerin-01 nimmt teil.
+2. **Teilnahme beenden.** fahrerin-01 beendet die Teilnahme (RQ#1470).
+3. **Kandidaten öffnen.** Die Fuhrparkleitung öffnet die Kandidaten.
+   - Erwartet: fahrerin-01 ist nicht mehr unter den Kandidaten.

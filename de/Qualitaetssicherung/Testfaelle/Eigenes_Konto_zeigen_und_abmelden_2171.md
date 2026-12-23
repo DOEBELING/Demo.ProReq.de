@@ -11,7 +11,7 @@ links:
   belongs_to: [2151]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/167
 ---
-1. „joerg.mueller“ öffnet die Seite „Mein Konto“.
-2. „joerg.mueller“ meldet sich ab.
-
-- Erwartet: In Schritt 1 zeigt die App „Jörg Müller“, „joerg.mueller“, „Fahrer“ und die IT als Ansprechpartner. Nach Schritt 2 enthält der Speicher der App keine Buchung mehr (RQ#2156, RQ#2157, RQ#2158, RQ#2159, RQ#2160).
+1. **Eigenes Konto öffnen.** „joerg.mueller“ öffnet die Seite „Mein Konto“ (RQ#2156, RQ#2157, RQ#2158, RQ#2159).
+   - Erwartet: Die App zeigt „Jörg Müller“, „joerg.mueller“, „Fahrer“ und die IT als Ansprechpartner.
+2. **Abmelden.** „joerg.mueller“ meldet sich ab (RQ#2160).
+   - Erwartet: Der Speicher der App enthält keine Buchung mehr.
