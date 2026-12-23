@@ -14,7 +14,7 @@ Diese Seite sagt, was das Projekt liefert, was ausdrücklich nicht, und wer wof�
 - Ab Version v2: die Tempoverstöße des Monats auswerten, die eigenen Verstöße einsehen und den „Schutzengel des Monats“ küren (UJ#1312).
 - Die App für iOS und Android und ihr Backend, mit Anmeldung über das Firmenkonto.
 - Die Betreuung der App bis Ende 2029 (EV#1018).
-- Ab April 2027 ein Kundenportal im Browser: Geschäftskunden sehen den Preis, beauftragen eine Kurierfahrt, verfolgen die Sendung und prüfen ihre Sammelrechnung (GO#2043). Diese Erweiterung ist seit Dezember 2026 beauftragt (EV#2045).
+- Ab April 2027 ein Kundenportal im Browser: Geschäftskunden sehen den Preis, beauftragen eine Kurierfahrt, verfolgen die Sendung und prüfen ihre Sammelrechnung (EV#2044). Diese Erweiterung ist seit Dezember 2026 beauftragt (EV#2045).
 
 ## Was nicht dazugehört
 

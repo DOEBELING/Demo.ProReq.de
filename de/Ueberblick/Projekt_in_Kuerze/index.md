@@ -54,6 +54,6 @@ Die Agentur Rautenfink Digital in Fürth entwickelt dafür die Fuhrpark-App für
 
 Der Anlass ist handfest: 2025 hat der Kurierdienst zweimal die Frist eines Anhörungsbogens verpasst und stand kurz vor einer Fahrtenbuchauflage nach § 31a StVZO. Die Ziele der Organisation stehen bei den Geschäftszielen, etwa „Der Kurierdienst bekommt keine Fahrtenbuchauflage“ (GO#1221).
 
-Das Projekt begann im Februar 2026 mit dem Kick-off (EV#1010). Das Konzept ist seit Mai 2026 freigegeben (GO#1002), Version v1 ist seit dem 5. Oktober 2026 im Einsatz (GO#1003). Version v2 folgt im April 2027 (GO#1004). Zur selben Zeit startet ein Kundenportal, in dem rund 600 Geschäftskunden ihre Kurierfahrten selbst beauftragen und ihre Sammelrechnung prüfen (GO#2043). Dass das Unternehmen ausgerechnet „Bleifuß“ heißt, ist der Familienname des Gründers und kein Programm.
+Das Projekt begann im Februar 2026 mit dem Kick-off (EV#1010). Das Konzept ist seit Mai 2026 freigegeben (EV#1011), Version v1 ist seit dem 5. Oktober 2026 im Einsatz (EV#1014). Version v2 folgt im April 2027 (EV#1017). Zur selben Zeit startet ein Kundenportal, in dem rund 600 Geschäftskunden ihre Kurierfahrten selbst beauftragen und ihre Sammelrechnung prüfen (GO#2043). Dass das Unternehmen ausgerechnet „Bleifuß“ heißt, ist der Familienname des Gründers und kein Programm.
 
 Alle Personen, Firmen, Produkte, Tickets und Links in diesem Buch sind erfunden. Echt ist nur der Betreiber der Demo: Das DÖBELING Projektbüro entwickelt ProReq und pflegt dieses Buch.
