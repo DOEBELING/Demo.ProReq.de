@@ -2965,3 +2965,9 @@ msgstr "Block a vehicle for the garage"
 
 msgid "Auskunft zu den eigenen Daten ansehen"
 msgstr "See what data is stored about you"
+
+msgid "Foto eines Strafzettels verarbeiten"
+msgstr "Process the photo of a ticket"
+
+msgid "Texterkennung antwortet nicht"
+msgstr "The text recognition does not answer"
