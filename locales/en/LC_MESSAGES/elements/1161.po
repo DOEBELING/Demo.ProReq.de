@@ -68,8 +68,8 @@ msgstr ""
 
 #: ../../source/elements/1161.md:25
 msgid ""
-"Anteil der Fahrerinnen und Fahrer, die in der anonymen Umfrage des "
-"Betriebsrats der Aussage zustimmen: Die App dient der Überwachung"
+"Anteil der Fahrer:innen, die in der anonymen Umfrage des Betriebsrats der "
+"Aussage zustimmen: Die App dient der Überwachung"
 msgstr ""
 "Share of drivers who agree with this statement in the works council's "
 "anonymous survey: The app is used for surveillance"
@@ -289,16 +289,16 @@ msgstr ""
 
 #: ../../source/elements/1161.md:95
 msgid ""
-"[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
-"Schlüsselbrett](../../Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_buchen_aus_Misstrauen_weiter_am_1190.md)"
+"[Fahrer:innen buchen aus Misstrauen weiter am "
+"Schlüsselbrett](../../Projektorganisation/Risiken/Fahrer_innen_buchen_aus_Misstrauen_weiter_am_Schluesselbrett_1190.md)"
 msgstr ""
 
 #: ../../source/elements/1161.md:99
 msgid ""
-"Viele Fahrerinnen und Fahrer haben vom Ranking „Bleifuß des Monats“ "
-"gehört, bevor die Einigung vom 9. April 2026 bekannt war. Wer der App "
-"misstraut, bucht weiter am Schlüsselbrett. Dann fehlt die Buchung, und "
-"die App findet den Fahrer zur Tatzeit nicht."
+"Viele Fahrer:innen haben vom Ranking „Bleifuß des Monats“ gehört, bevor die"
+" Einigung vom 9. April 2026 bekannt war. Wer der App misstraut, bucht "
+"weiter am Schlüsselbrett. Dann fehlt die Buchung, und die App findet den "
+"Fahrer zur Tatzeit nicht."
 msgstr ""
 "Many drivers heard about the “Lead Foot of the Month” ranking before the "
 "agreement of 9 April 2026 was known. Whoever distrusts the app keeps "

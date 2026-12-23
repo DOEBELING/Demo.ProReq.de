@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1469.md:8
 msgid ""
-"Die Fuhrpark-App muss eine Fahrerin oder einen Fahrer nur nach eigener "
-"Zustimmung am Schutzengel des Monats teilnehmen lassen."
+"Die Fuhrpark-App muss Fahrer:innen nur nach eigener Zustimmung am "
+"Schutzengel des Monats teilnehmen lassen."
 msgstr ""
 "The Fleet App shall let a driver take part in Guardian Angel of the Month"
 " only with their own consent."

@@ -2,7 +2,7 @@
 id: 1415
 type: requirement
 title: Reservierung für denselben Tag
-statement: Die Disponentin oder der Disponent muss ein Fahrzeug für einen Beginn am selben Tag reservieren können.
+statement: Disponent:innen müssen ein Fahrzeug für einen Beginn am selben Tag reservieren können.
 description: Eine Reservierung über Nacht ist offen (CO#1062).
 home_topic: app-reservieren
 level: system

@@ -2,7 +2,7 @@
 id: 1407
 type: requirement
 title: Fahrzeug in der App übernehmen
-statement: Die Fahrerin oder der Fahrer muss ein gebuchtes Fahrzeug bei der Abfahrt in der Fuhrpark-App übernehmen können.
+statement: Fahrer:innen müssen ein gebuchtes Fahrzeug bei der Abfahrt in der Fuhrpark-App übernehmen können.
 description: Erst mit der Übernahme ist die Buchung laufend (CX#1251).
 home_topic: app-buchen
 level: system

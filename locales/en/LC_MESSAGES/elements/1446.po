@@ -26,8 +26,7 @@ msgstr ""
 
 #: ../../source/elements/1446.md:8
 msgid ""
-"Die Fuhrparkleitung muss einen Fall der Fahrerin oder dem Fahrer zur "
-"Tatzeit zuordnen können."
+"Die Fuhrparkleitung muss einen Fall dem Fahrer zur Tatzeit zuordnen können."
 msgstr ""
 "Fleet management shall be able to assign a case to the driver at the time"
 " of the offence."

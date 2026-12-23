@@ -1,10 +1,10 @@
 ---
 id: 1644
 type: requirement
-title: "Fremde Verstöße bleiben verborgen"
+title: Fremde Verstöße bleiben verborgen
 kind: quality
-statement: "Wenn eine Fahrerin oder ein Fahrer die Schnittstelle des Backends direkt aufruft, muss das Backend die Verstöße anderer Personen verweigern."
-description: "Schutzziel Vertraulichkeit; das wichtigste Qualitätsziel der Architektur. Die Betriebsvereinbarung erlaubt die namentliche Sicht nur der Fuhrparkleitung (RQ#1612). Nachweis: Sicherheitstest der Schnittstelle vor der Abnahme jeder Version."
+statement: Wenn Fahrer:innen die Schnittstelle des Backends direkt aufrufen, muss das Backend die Verstöße anderer Personen verweigern.
+description: 'Schutzziel Vertraulichkeit; das wichtigste Qualitätsziel der Architektur. Die Betriebsvereinbarung erlaubt die namentliche Sicht nur der Fuhrparkleitung (RQ#1612). Nachweis: Sicherheitstest der Schnittstelle vor der Abnahme jeder Version.'
 level: system
 classification: stakeholder
 effectivity: "<=v1"

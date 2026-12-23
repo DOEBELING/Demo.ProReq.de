@@ -15,8 +15,8 @@ Die Seite sagt, wie die Fuhrpark-App in den Einsatz kommt, wer sie danach betrei
 | Installation | Die Geräteverwaltung der IT installiert die App auf allen Firmen-Smartphones. |
 | Übernahme der Daten | Die 38 Fahrzeuge kommen einmal aus der Datei „Fuhrpark_FINAL_v7.xlsx“ in die App. Die Fuhrparkleitung prüft die Liste vor dem Go-live. Alte Buchungen werden nicht übernommen. |
 | Ablösung | Ab dem Go-live wird nur noch in der App gebucht; das Schlüsselbrett bleibt. Die Excel-Datei wird nur noch gelesen und nach vier Wochen archiviert. |
-| Probebetrieb | Zehn Fahrerinnen und Fahrer nutzen die App vier Wochen vor dem Go-live (EV#1013). Er soll zeigen, dass Buchen am Morgen ohne Anruf klappt. |
-| Schulung | Zwei Termine von 20 Minuten in der Frühbesprechung im Depot für alle Fahrerinnen und Fahrer, auf Deutsch; ein Termin von einer Stunde für Disposition, Fuhrparkleitung und Buchhaltung. |
+| Probebetrieb | Zehn Fahrer:innen nutzen die App vier Wochen vor dem Go-live (EV#1013). Er soll zeigen, dass Buchen am Morgen ohne Anruf klappt. |
+| Schulung | Zwei Termine von 20 Minuten in der Frühbesprechung im Depot für alle Fahrer:innen, auf Deutsch; ein Termin von einer Stunde für Disposition, Fuhrparkleitung und Buchhaltung. |
 | Dokumentation | Eine Kurzanleitung als PDF und in der App; ein Betriebshandbuch für die IT. |
 | Wartung | Rautenfink Digital pflegt die App bis Ende 2029 (EV#1018). |
 

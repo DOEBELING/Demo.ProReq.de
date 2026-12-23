@@ -36,9 +36,9 @@ msgstr ""
 
 #: ../../source/elements/1637.md:13
 msgid ""
-"Schutzziel Vertraulichkeit. 14 Stunden decken eine lange Schicht von 5 "
-"bis 19 Uhr ab; so melden sich Fahrerinnen und Fahrer nur einmal am Tag "
-"an. Nachweis: Test mit verstellter Uhr auf der Testumgebung."
+"Schutzziel Vertraulichkeit. 14 Stunden decken eine lange Schicht von 5 bis "
+"19 Uhr ab; so melden sich Fahrer:innen nur einmal am Tag an. Nachweis: Test"
+" mit verstellter Uhr auf der Testumgebung."
 msgstr ""
 "Protection goal confidentiality. 14 hours cover a long shift from 5:00 to"
 " 19:00; this way, drivers log in only once a day. Evidence: a test with a"

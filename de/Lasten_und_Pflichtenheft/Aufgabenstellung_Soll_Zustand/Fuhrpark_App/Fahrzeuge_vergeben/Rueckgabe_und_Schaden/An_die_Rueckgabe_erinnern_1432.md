@@ -2,7 +2,7 @@
 id: 1432
 type: requirement
 title: An die Rückgabe erinnern
-statement: Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App die Fahrerin oder den Fahrer per Push-Nachricht an die Rückgabe erinnern.
+statement: Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App die buchende Person per Push-Nachricht an die Rückgabe erinnern.
 home_topic: app-rueckgabe
 alternative_topics: [app-hinweise]
 level: system

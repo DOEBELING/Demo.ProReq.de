@@ -2,7 +2,7 @@
 id: 1446
 type: requirement
 title: Fall einer Person zuordnen
-statement: Die Fuhrparkleitung muss einen Fall der Fahrerin oder dem Fahrer zur Tatzeit zuordnen können.
+statement: Die Fuhrparkleitung muss einen Fall dem Fahrer zur Tatzeit zuordnen können.
 home_topic: app-fahrer
 level: system
 classification: stakeholder

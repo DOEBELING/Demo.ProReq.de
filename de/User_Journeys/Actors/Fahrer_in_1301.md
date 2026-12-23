@@ -1,7 +1,7 @@
 ---
 id: 1301
 type: person_group
-title: Fahrerin oder Fahrer
+title: Fahrer:in
 kind: actor
 status: pre_approved
 links: {}

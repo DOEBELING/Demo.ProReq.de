@@ -212,8 +212,8 @@ msgstr ""
 
 #: ../../source/elements/1357.md:60
 msgid ""
-"Wenn die Fahrerin oder der Fahrer einen Fall bestreitet, muss die "
-"Fuhrpark-App eine Begründung von mindestens 10 Zeichen verlangen."
+"Wenn Fahrer:innen einen Fall bestreiten, muss die Fuhrpark-App eine "
+"Begründung von mindestens 10 Zeichen verlangen."
 msgstr ""
 "If the driver disputes a case, the Fleet App shall require a reason of at"
 " least 10 characters."

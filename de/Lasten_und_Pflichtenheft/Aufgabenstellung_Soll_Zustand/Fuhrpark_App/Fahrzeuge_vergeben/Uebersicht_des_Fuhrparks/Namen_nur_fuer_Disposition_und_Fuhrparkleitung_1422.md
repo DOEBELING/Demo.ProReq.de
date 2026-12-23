@@ -19,7 +19,7 @@ links:
   belongs_to: [1340]
   motivated_by: [1144, 1147]
 benefits:
-  1144: Lenas Kolleginnen und Kollegen sehen nicht, wer wann wohin fährt.
+  1144: Lenas Kolleg:innen sehen nicht, wer wann wohin fährt.
   1147: Der Datenschutz kann belegen, dass nur zwei Rollen Namen sehen.
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/27
 ---

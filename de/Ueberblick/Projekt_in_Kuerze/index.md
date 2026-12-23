@@ -48,7 +48,7 @@ Kurz vor Weihnachten ruft der Geschäftsführer an: Eine Funktion fehlt, und er 
 
 ## Das Projekt
 
-Der Kurierdienst Bleifuß GmbH in Nürnberg fährt mit 52 Kurierfahrerinnen und -fahrern, drei Personen in der Disposition und 38 Fahrzeugen: 30 Transportern und 8 elektrischen Kleinwagen. Bis 2026 hingen die Schlüssel am Brett im Depot, die Fahrzeuge standen in der Excel-Datei `Fuhrpark_FINAL_v7.xlsx`, und der Rest lief über das Telefon der Disposition.
+Der Kurierdienst Bleifuß GmbH in Nürnberg fährt mit 52 Kurierfahrer:innen, drei Personen in der Disposition und 38 Fahrzeugen: 30 Transportern und 8 elektrischen Kleinwagen. Bis 2026 hingen die Schlüssel am Brett im Depot, die Fahrzeuge standen in der Excel-Datei `Fuhrpark_FINAL_v7.xlsx`, und der Rest lief über das Telefon der Disposition.
 
 Die Agentur Rautenfink Digital in Fürth entwickelt dafür die Fuhrpark-App für iOS und Android. Sie zeigt, wer welches Fahrzeug gerade gebucht oder reserviert hat. Die Fuhrparkleitung lädt Strafzettel als Foto hoch, und die App findet über die Buchung den Fahrer zur Tatzeit. Ab Version v2 wertet sie die Tempoverstöße jedes Monats aus.
 

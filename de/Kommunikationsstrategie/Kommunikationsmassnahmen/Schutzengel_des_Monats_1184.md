@@ -3,10 +3,13 @@ id: 1184
 type: communication_action
 title: Schutzengel des Monats
 instrument: sales_promotion
-means: "Monatliche Würdigung der Fahrerinnen und Fahrer mit den wenigsten Tempoverstößen, nur mit Zustimmung (Opt-in)"
-media: [Frühbesprechung im Depot, Aushang im Aufenthaltsraum, Startseite der App]
+means: Monatliche Würdigung der Fahrer:innen mit den wenigsten Tempoverstößen, nur mit Zustimmung (Opt-in)
+media:
+- Frühbesprechung im Depot
+- Aushang im Aufenthaltsraum
+- Startseite der App
 purchase_phase: experience
-timing: "monatlich ab Mai 2027, mit v2"
+timing: monatlich ab Mai 2027, mit v2
 status: specified
 links:
   carries: [1171]

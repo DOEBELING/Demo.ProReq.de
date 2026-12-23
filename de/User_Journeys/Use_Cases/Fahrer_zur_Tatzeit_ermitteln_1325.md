@@ -15,4 +15,4 @@ links:
   fulfils: [1132, 1134, 1210]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/30
 ---
-Die Fuhrparkleitung findet zur Tatzeit die Buchung des Fahrzeugs und damit den Fahrer zur Tatzeit. Die Fahrerin oder der Fahrer bestätigt die Fahrt oder widerspricht mit einer Begründung.
+Die Fuhrparkleitung findet zur Tatzeit die Buchung des Fahrzeugs und damit den Fahrer zur Tatzeit. Die zugeordnete Person bestätigt die Fahrt oder widerspricht mit einer Begründung.

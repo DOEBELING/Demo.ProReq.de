@@ -2,7 +2,7 @@
 id: 1402
 type: requirement
 title: Freies Fahrzeug für einen Zeitraum buchen
-statement: Die Fahrerin oder der Fahrer muss ein freies Fahrzeug für einen Zeitraum buchen können.
+statement: Fahrer:innen müssen ein freies Fahrzeug für einen Zeitraum buchen können.
 home_topic: app-buchen
 level: system
 classification: stakeholder

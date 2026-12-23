@@ -26,7 +26,7 @@ Eine Fahrerin versteht das Plakat im Vorbeigehen und scannt den QR-Code, bevor s
 
 ## Tests vor dem Einsatz
 
-- Plakat und Merkblatt zeigt Petra Wendel (PE#1106) zwei Wochen vorher fünf Fahrerinnen und Fahrern. Sie fragt, was hängen bleibt.
+- Plakat und Merkblatt zeigt Petra Wendel (PE#1106) zwei Wochen vorher fünf Fahrer:innen. Sie fragt, was hängen bleibt.
 - Das Merkblatt prüfen Uwe Kessler (PE#1110) und Dr. Miriam Sauer (PE#1112) auf Richtigkeit, bevor es gedruckt wird.
 
 ## Absprachen

@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1470.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer muss die Teilnahme am Schutzengel des Monats"
-" jederzeit beenden können."
+"Fahrer:innen müssen die Teilnahme am Schutzengel des Monats jederzeit "
+"beenden können."
 msgstr ""
 "The driver shall be able to end taking part in the Guardian Angel of the "
 "Month at any time."

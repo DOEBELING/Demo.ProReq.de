@@ -55,8 +55,8 @@ msgstr ""
 
 #: ../../source/elements/1184.md:21
 msgid ""
-"Monatliche Würdigung der Fahrerinnen und Fahrer mit den wenigsten "
-"Tempoverstößen, nur mit Zustimmung (Opt-in)"
+"Monatliche Würdigung der Fahrer:innen mit den wenigsten Tempoverstößen, nur"
+" mit Zustimmung (Opt-in)"
 msgstr ""
 "Monthly recognition of the drivers with the fewest speeding violations, "
 "only with consent (opt-in)"

@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1468.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer sollte den Verlauf der eigenen Tempoverstöße"
-" der letzten zwölf Monate sehen können."
+"Fahrer:innen sollten den Verlauf der eigenen Tempoverstöße der letzten "
+"zwölf Monate sehen können."
 msgstr ""
 "The driver should be able to see the history of their own speeding "
 "violations of the last twelve months."

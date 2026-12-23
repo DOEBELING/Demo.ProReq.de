@@ -2,7 +2,7 @@
 id: 1448
 type: requirement
 title: Fahrt bestätigen oder bestreiten
-statement: Die Fahrerin oder der Fahrer muss auf einen zugeordneten Fall mit „Ich bin gefahren“ oder „Ich bin nicht gefahren“ antworten können.
+statement: Fahrer:innen müssen auf einen zugeordneten Fall mit „Ich bin gefahren“ oder „Ich bin nicht gefahren“ antworten können.
 home_topic: app-fahrer
 level: system
 classification: stakeholder

@@ -2,7 +2,7 @@
 id: 1930
 type: requirement
 title: Auskunft zu den eigenen Daten geben
-statement: Die App muss einer Fahrerin oder einem Fahrer auf Anfrage eine Liste aller zu ihr oder ihm gespeicherten Daten zeigen.
+statement: Die App muss Fahrer:innen auf Anfrage eine Liste aller Daten zeigen, die zu ihnen gespeichert sind.
 home_topic: app-konto
 level: system
 classification: stakeholder

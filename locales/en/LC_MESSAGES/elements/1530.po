@@ -171,9 +171,8 @@ msgstr ""
 
 #: ../../source/elements/1530.md:49
 msgid ""
-"Wenn 30 Fahrerinnen und Fahrer zwischen 6:30 und 7:00 Uhr gleichzeitig "
-"buchen, muss die Fuhrpark-App jede Buchung in höchstens zwei Sekunden "
-"bestätigen."
+"Wenn 30 Fahrer:innen zwischen 6:30 und 7:00 Uhr gleichzeitig buchen, muss "
+"die Fuhrpark-App jede Buchung in höchstens zwei Sekunden bestätigen."
 msgstr ""
 "If 30 drivers book at the same time between 6:30 and 7:00, the Fleet App "
 "shall confirm every booking in at most two seconds."

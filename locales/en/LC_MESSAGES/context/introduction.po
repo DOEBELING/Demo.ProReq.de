@@ -129,9 +129,7 @@ msgid "Nutzergruppen"
 msgstr "User groups"
 
 #: ../../source/context/introduction.md:29
-msgid ""
-"Kurierfahrerinnen und Kurierfahrer, Disposition, Fuhrparkleitung, "
-"Buchhaltung"
+msgid "Kurierfahrer:innen, Disposition, Fuhrparkleitung, Buchhaltung"
 msgstr "courier drivers, dispatch, fleet management, accounting"
 
 #: ../../source/context/introduction.md:29

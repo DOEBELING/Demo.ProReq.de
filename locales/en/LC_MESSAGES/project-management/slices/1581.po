@@ -268,8 +268,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1581.md:64
 msgid ""
-"Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je "
-"Fahrerin und Fahrer auswerten können."
+"Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je Person "
+"auswerten können."
 msgstr ""
 "Fleet management shall be able to evaluate the speeding violations of a "
 "calendar month per driver."
@@ -364,8 +364,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1581.md:78
 msgid ""
-"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Fahrerin"
-" und Fahrer im Monat ohne Namen zeigen."
+"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Person im "
+"Monat ohne Namen zeigen."
 msgstr ""
 "The Fleet App shall show the team value as the number of speeding "
 "violations per driver per month, without names."

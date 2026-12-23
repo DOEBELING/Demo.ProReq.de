@@ -2,7 +2,7 @@
 id: 1469
 type: requirement
 title: Teilnahme am Schutzengel nur nach Zustimmung
-statement: Die Fuhrpark-App muss eine Fahrerin oder einen Fahrer nur nach eigener Zustimmung am Schutzengel des Monats teilnehmen lassen.
+statement: Die Fuhrpark-App muss Fahrer:innen nur nach eigener Zustimmung am Schutzengel des Monats teilnehmen lassen.
 home_topic: app-schutzengel
 level: system
 classification: stakeholder

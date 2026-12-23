@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../../../../de/Geschaeftsprozesse/Organisation_und_Rollen/Fahrdienst_1890.md:12
 msgid ""
-"Der Fahrdienst sind die Fahrerinnen und Fahrer, die die Touren fahren, z."
-" B. Lena Hofmann (PE#1108) und Dennis Brandt (PE#1109)."
+"Der Fahrdienst sind die Fahrer:innen, die die Touren fahren, z. B. Lena "
+"Hofmann (PE#1108) und Dennis Brandt (PE#1109)."
 msgstr ""
 "The driving service are the drivers who drive the routes, e.g. Lena "
 "Hofmann (PE#1108) and Dennis Brandt (PE#1109)."
@@ -49,7 +49,7 @@ msgid ""
 msgstr ""
 
 #: ../../source-de/elements/1890.md:25
-msgid "[Kurierfahrerinnen und Kurierfahrer](1120.md)"
+msgid "[Kurierfahrer:innen](1120.md)"
 msgstr ""
 
 #: ../../source-de/elements/1890.md:27

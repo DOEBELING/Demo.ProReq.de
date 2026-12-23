@@ -38,9 +38,9 @@ msgstr ""
 
 #: ../../source/elements/1640.md:13
 msgid ""
-"Szenario des Ausfalls. Bis dahin sehen Fahrerinnen und Fahrer ihre "
-"eigenen Buchungen ohne Netz (RQ#1633). Nachweis: Test der "
-"Wiederherstellung durch die IT des Kurierdienstes einmal im Jahr."
+"Szenario des Ausfalls. Bis dahin sehen Fahrer:innen ihre eigenen Buchungen "
+"ohne Netz (RQ#1633). Nachweis: Test der Wiederherstellung durch die IT des "
+"Kurierdienstes einmal im Jahr."
 msgstr ""
 "Failure scenario. Until then, drivers see their own bookings without a "
 "network (RQ#1633). Evidence: a restore test by the courier service's IT "

@@ -39,11 +39,11 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1151.md:15
 msgid ""
-"Fahrerinnen und Fahrer, die vom geplanten Ranking „Bleifuß des Monats“ "
-"gehört haben, und die Mitglieder des Betriebsrats, die für sie sprechen. "
-"Sie halten eine Fuhrpark-App zuerst für ein Werkzeug der Überwachung. Sie"
-" glauben dem Betriebsrat und der Datenschutzbeauftragten mehr als einem "
-"Aushang der Geschäftsführung."
+"Fahrer:innen, die vom geplanten Ranking „Bleifuß des Monats“ gehört haben, "
+"und die Mitglieder des Betriebsrats, die für sie sprechen. Sie halten eine "
+"Fuhrpark-App zuerst für ein Werkzeug der Überwachung. Sie glauben dem "
+"Betriebsrat und der Datenschutzbeauftragten mehr als einem Aushang der "
+"Geschäftsführung."
 msgstr ""
 "Drivers who have heard of the planned \"Lead Foot of the Month\" ranking,"
 " and the members of the works council who speak for them. At first, they "
@@ -108,8 +108,8 @@ msgstr ""
 
 #: ../../source/elements/1151.md:50
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup "
-"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
+"[Kurierfahrer:innen<sup "
+"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrer_innen_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1151.md:51
@@ -191,8 +191,8 @@ msgstr ""
 
 #: ../../source/elements/1151.md:75
 msgid ""
-"[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
-"Schlüsselbrett](../../Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_buchen_aus_Misstrauen_weiter_am_1190.md)"
+"[Fahrer:innen buchen aus Misstrauen weiter am "
+"Schlüsselbrett](../../Projektorganisation/Risiken/Fahrer_innen_buchen_aus_Misstrauen_weiter_am_Schluesselbrett_1190.md)"
 msgstr ""
 
 #: ../../source/elements/1151.md:77
@@ -201,10 +201,10 @@ msgstr ""
 
 #: ../../source/elements/1151.md:79
 msgid ""
-"Viele Fahrerinnen und Fahrer haben vom Ranking „Bleifuß des Monats“ "
-"gehört, bevor die Einigung vom 9. April 2026 bekannt war. Wer der App "
-"misstraut, bucht weiter am Schlüsselbrett. Dann fehlt die Buchung, und "
-"die App findet den Fahrer zur Tatzeit nicht."
+"Viele Fahrer:innen haben vom Ranking „Bleifuß des Monats“ gehört, bevor die"
+" Einigung vom 9. April 2026 bekannt war. Wer der App misstraut, bucht "
+"weiter am Schlüsselbrett. Dann fehlt die Buchung, und die App findet den "
+"Fahrer zur Tatzeit nicht."
 msgstr ""
 "Many drivers heard about the “Lead Foot of the Month” ranking before the "
 "agreement of 9 April 2026 was known. Whoever distrusts the app keeps "

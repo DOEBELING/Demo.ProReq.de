@@ -2,7 +2,7 @@
 id: 1468
 type: requirement
 title: Verlauf der eigenen Verstöße
-statement: Die Fahrerin oder der Fahrer sollte den Verlauf der eigenen Tempoverstöße der letzten zwölf Monate sehen können.
+statement: Fahrer:innen sollten den Verlauf der eigenen Tempoverstöße der letzten zwölf Monate sehen können.
 home_topic: app-eigene
 level: system
 classification: stakeholder

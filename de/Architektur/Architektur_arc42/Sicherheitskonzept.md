@@ -18,7 +18,7 @@ Die Seite zeigt, wie sich die Fuhrpark-App gegen Angriffe und Fehler schützt. W
 
 ## Die Rechte liegen im Backend
 
-Die App zeigt nur, was das Backend ihr liefert. Fragt eine Fahrerin oder ein Fahrer fremde Verstöße direkt an der Schnittstelle ab, weist das Backend die Anfrage ab (RQ#1644). Ein Test der Schnittstelle prüft das vor jeder Abnahme.
+Die App zeigt nur, was das Backend ihr liefert. Fragen Fahrer:innen fremde Verstöße direkt an der Schnittstelle ab, weist das Backend die Anfrage ab (RQ#1644). Ein Test der Schnittstelle prüft das vor jeder Abnahme.
 
 ## Sichere Entwicklung
 

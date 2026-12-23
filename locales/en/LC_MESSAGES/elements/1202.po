@@ -33,7 +33,7 @@ msgstr ""
 " vehicle assignment (UC#1201)."
 
 #: ../../source/elements/1202.md:12
-msgid "Eine Fahrerin oder ein Fahrer braucht für die nächste Tour ein Fahrzeug."
+msgid "Fahrer:innen brauchen für die nächste Tour ein Fahrzeug."
 msgstr "A driver needs a vehicle for the next route."
 
 #: ../../../../../elements/1000-1999/1202.md:14
@@ -183,10 +183,9 @@ msgstr ""
 
 #: ../../source/elements/1202.md
 msgid ""
-"Fahrerinnen und Fahrer suchen und buchen ihr Fahrzeug selbst in der "
-"Fuhrpark-App. "
-"Die Disposition sieht jederzeit, wer welches Fahrzeug gebucht oder "
-"reserviert hat, und muss dafür niemanden anrufen."
+"Fahrer:innen suchen und buchen ihr Fahrzeug selbst in der Fuhrpark-App. Die"
+" Disposition sieht jederzeit, wer welches Fahrzeug gebucht oder reserviert "
+"hat, und muss dafür niemanden anrufen."
 msgstr ""
 "Drivers look for and book their vehicle themselves in the Fleet App. "
 "Dispatch sees at any time who has booked or reserved which vehicle and "

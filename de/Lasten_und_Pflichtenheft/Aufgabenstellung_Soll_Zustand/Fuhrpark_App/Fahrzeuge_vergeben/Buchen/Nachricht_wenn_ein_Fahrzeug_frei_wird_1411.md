@@ -2,7 +2,7 @@
 id: 1411
 type: requirement
 title: Nachricht, wenn ein Fahrzeug frei wird
-statement: Die Fuhrpark-App muss die Fahrerin oder den Fahrer auf Wunsch per Push-Nachricht benachrichtigen, sobald ein bestimmtes Fahrzeug frei ist.
+statement: Die Fuhrpark-App muss Fahrer:innen auf Wunsch per Push-Nachricht benachrichtigen, sobald ein bestimmtes Fahrzeug frei ist.
 home_topic: app-buchen
 alternative_topics: [app-hinweise]
 level: system

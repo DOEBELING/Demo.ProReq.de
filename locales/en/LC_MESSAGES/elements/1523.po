@@ -172,8 +172,8 @@ msgstr ""
 
 #: ../../source/elements/1523.md:49
 msgid ""
-"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Fahrerin"
-" und Fahrer im Monat ohne Namen zeigen."
+"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Person im "
+"Monat ohne Namen zeigen."
 msgstr ""
 "The Fleet App shall show the team value as the number of speeding "
 "violations per driver per month, without names."
@@ -220,8 +220,8 @@ msgstr ""
 
 #: ../../source/elements/1523.md:54
 msgid ""
-"Die Fahrerin oder der Fahrer muss die eigenen Tempoverstöße mit Tatzeit, "
-"Tatort und Betrag sehen können."
+"Fahrer:innen müssen die eigenen Tempoverstöße mit Tatzeit, Tatort und "
+"Betrag sehen können."
 msgstr ""
 "The driver shall be able to see their own speeding violations with time "
 "of the offence, place of the offence and amount."

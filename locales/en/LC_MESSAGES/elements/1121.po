@@ -26,10 +26,9 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1121.md:15
 msgid ""
-"Drei Disponentinnen und Disponenten verteilen die Touren. Sie müssen "
-"wissen, welches Fahrzeug frei ist und wer es gerade fährt. Heute fragen "
-"sie das am Telefon ab. Vor sieben Uhr klingelt es bei ihnen am "
-"häufigsten."
+"Drei Disponent:innen verteilen die Touren. Sie müssen wissen, welches "
+"Fahrzeug frei ist und wer es gerade fährt. Heute fragen sie das am Telefon "
+"ab. Vor sieben Uhr klingelt es bei ihnen am häufigsten."
 msgstr ""
 "Three dispatchers assign the routes. They need to know which vehicle is "
 "free and who is driving it right now. Today they ask about this by phone."
@@ -117,8 +116,8 @@ msgstr ""
 
 #: ../../source/elements/1121.md:56
 msgid ""
-"[Disponentin oder Disponent<sup "
-"class=\"proreq-id\">PE#1302</sup>](../../User_Journeys/Actors/Disponentin_oder_Disponent_1302.md)"
+"[Disponent:in<sup "
+"class=\"proreq-id\">PE#1302</sup>](../../User_Journeys/Actors/Disponent_in_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1121.md:57

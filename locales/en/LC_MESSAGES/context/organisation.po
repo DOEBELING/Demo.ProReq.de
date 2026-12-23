@@ -26,11 +26,10 @@ msgstr "Who decides what in the fleet"
 
 #: ../../source/context/organisation.md:8
 msgid ""
-"Der Kurierdienst Bleifuß GmbH in Nürnberg hat 52 Kurierfahrerinnen und "
-"Kurierfahrer, drei Personen in der Disposition und 38 Fahrzeuge. Diese "
-"Seite zeigt, welche Einheit was verantwortet und wer welche Regel ändern "
-"darf. Die Personen und Gruppen selbst stehen auf der Seite der "
-"Beteiligten."
+"Der Kurierdienst Bleifuß GmbH in Nürnberg hat 52 Kurierfahrer:innen, drei "
+"Personen in der Disposition und 38 Fahrzeuge. Diese Seite zeigt, welche "
+"Einheit was verantwortet und wer welche Regel ändern darf. Die Personen und"
+" Gruppen selbst stehen auf der Seite der Beteiligten."
 msgstr ""
 "Kurierdienst Bleifuß GmbH in Nuremberg has 52 courier drivers, three "
 "people in dispatch and 38 vehicles. This page shows which unit is "
@@ -92,7 +91,7 @@ msgid "welches Fahrzeug eine Tour bekommt, wenn zwei es brauchen"
 msgstr "which vehicle a route gets when two need it"
 
 #: ../../source/context/organisation.md:17
-msgid "Kurierfahrerinnen und Kurierfahrer (PE#1120)"
+msgid "Kurierfahrer:innen (PE#1120)"
 msgstr "Courier drivers (PE#1120)"
 
 #: ../../source/context/organisation.md:17

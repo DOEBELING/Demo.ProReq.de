@@ -33,7 +33,7 @@ msgid "Entwurf der Monatsauswertung für v2 (UC#1327) zeigen"
 msgstr "Show the draft of the monthly evaluation for v2 (UC#1327)"
 
 #: ../../../../../elements/1000-1999/1071.md:14
-msgid "Was sieht die Fuhrparkleitung, was sieht die Fahrerin oder der Fahrer?"
+msgid "Was sieht die Fuhrparkleitung, was sehen Fahrer:innen?"
 msgstr "What does fleet management see, and what does the driver see?"
 
 #: ../../../../../elements/1000-1999/1071.md:16

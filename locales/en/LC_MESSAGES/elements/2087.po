@@ -26,7 +26,7 @@ msgstr ""
 
 #: ../../source/elements/2087.md:11
 msgid ""
-"Die Fuhrpark-App muss der Fahrerin oder dem Fahrer die Entscheidung des "
-"Geschäftskunden zeigen."
+"Die Fuhrpark-App muss Fahrer:innen die Entscheidung des Geschäftskunden "
+"zeigen."
 msgstr "The Fleet App shall show the driver the decision of the business customer."
 

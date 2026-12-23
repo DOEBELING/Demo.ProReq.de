@@ -3,7 +3,7 @@ id: 1769
 type: glossary_term
 title: Monatsauswertung
 kind: term
-definition: Auswertung der Tempoverstöße eines Kalendermonats mit der Rangliste, den eigenen Werten jeder Fahrerin und jedes Fahrers und dem Teamwert.
+definition: Auswertung der Tempoverstöße eines Kalendermonats mit der Rangliste, den eigenen Werten aller Fahrer:innen und dem Teamwert.
 synonyms: [Monatsabschluss im Fuhrpark]
 status: specified
 links: {}

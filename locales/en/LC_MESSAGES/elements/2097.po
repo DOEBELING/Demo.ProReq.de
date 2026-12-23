@@ -76,8 +76,8 @@ msgstr ""
 
 #: ../../source/elements/2097.md:45
 msgid ""
-"[Die Fahrerin oder der Fahrer muss alle Kurieraufträge der eigenen Tour "
-"mit Abholort, Zielort und Zeitfenster sehen können.](2080.md)"
+"[Fahrer:innen müssen alle Kurieraufträge der eigenen Tour mit Abholort, "
+"Zielort und Zeitfenster sehen können.](2080.md)"
 msgstr ""
 "[The driver shall be able to see all courier orders of their own route "
 "with the pickup place, the destination and the time slot.](2080.md)"
@@ -133,8 +133,7 @@ msgstr ""
 
 #: ../../source/elements/2097.md:54
 msgid ""
-"[Die Fahrerin oder der Fahrer muss die Abholung einer Sendung melden "
-"können.](2081.md)"
+"[Fahrer:innen müssen die Abholung einer Sendung melden können.](2081.md)"
 msgstr "[The driver shall be able to report the pickup of a shipment.](2081.md)"
 
 #: ../../source/elements/2097.md:56
@@ -177,8 +176,7 @@ msgstr ""
 
 #: ../../source/elements/2097.md:72
 msgid ""
-"[Die Fahrerin oder der Fahrer muss die Zustellung einer Sendung melden "
-"können.](2083.md)"
+"[Fahrer:innen müssen die Zustellung einer Sendung melden können.](2083.md)"
 msgstr "[The driver shall be able to report the delivery of a shipment.](2083.md)"
 
 #: ../../source/elements/2097.md:74

@@ -19,7 +19,7 @@ Die Schwäche hat die Geschäftsführung gleich mitgenannt: Bei so einem Namen g
 
 **Schnell. Aber nicht zu schnell.**
 
-Der Claim fasst den Markenkern in fünf Wörtern. Bleifuß verspricht Kundinnen und Kunden Tempo bei der Zustellung. Den eigenen Leuten verspricht Bleifuß, dass niemand für dieses Tempo seinen Führerschein riskieren muss.
+Der Claim fasst den Markenkern in fünf Wörtern. Bleifuß verspricht Kund:innen Tempo bei der Zustellung. Den eigenen Leuten verspricht Bleifuß, dass niemand für dieses Tempo seinen Führerschein riskieren muss.
 
 Das Logo erzählt dasselbe: ein Fuß mit kleinen Flügeln. Er ist leicht und flink, aber er tritt nicht aufs Gas. Und er steht immer gerade (RQ#1791).
 
@@ -36,7 +36,7 @@ Das Logo erzählt dasselbe: ein Fuß mit kleinen Flügeln. Er ist leicht und fli
 
 Das Verhalten des Kurierdienstes zeigt die Marke stärker als jedes Logo. Für die Fuhrpark-App heißt das:
 
-- Ein Strafzettel ist kein Urteil über eine Person. Die Fuhrparkleitung spricht zuerst mit der Fahrerin oder dem Fahrer, bevor sie ihren Namen der Bußgeldstelle nennt.
+- Ein Strafzettel ist kein Urteil über eine Person. Die Fuhrparkleitung spricht zuerst mit der betroffenen Person, bevor sie deren Namen der Bußgeldstelle nennt.
 - Niemand wird öffentlich mit seinen Verstößen gezeigt. Gewürdigt wird, wer gut fährt: der Schutzengel des Monats (CX#1767).
 - Ein Witz trifft nie eine Person (RQ#1796).
 

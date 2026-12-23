@@ -178,8 +178,8 @@ msgstr ""
 
 #: ../../source/elements/1504.md:49
 msgid ""
-"Die Fahrerin oder der Fahrer muss melden können, dass der Schlüssel eines"
-" gebuchten Fahrzeugs fehlt."
+"Fahrer:innen müssen melden können, dass der Schlüssel eines gebuchten "
+"Fahrzeugs fehlt."
 msgstr ""
 "The driver shall be able to report that the key of a booked vehicle is "
 "missing."

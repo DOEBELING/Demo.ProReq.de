@@ -2,7 +2,7 @@
 id: 2085
 type: requirement
 title: Gescheiterte Zustellung mit Grund melden
-statement: Die Fahrerin oder der Fahrer muss eine gescheiterte Zustellung mit ihrem Grund melden können.
+statement: Fahrer:innen müssen eine gescheiterte Zustellung mit ihrem Grund melden können.
 home_topic: app-touren
 level: software
 classification: stakeholder

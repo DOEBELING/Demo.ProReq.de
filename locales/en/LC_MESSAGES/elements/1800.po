@@ -26,11 +26,12 @@ msgstr ""
 
 #: ../../source/elements/1800.md:8
 msgid ""
-"Texte der Marke nennen Gruppen in der Paarform oder einer neutralen Form "
-"und verwenden kein Gendersternchen und keinen Doppelpunkt im Wort."
+"Texte der Marke nennen Gruppen in einer neutralen Form oder mit "
+"Doppelpunkt, z. B. „Fahrer:innen“, und verwenden weder die Paarform noch "
+"ein Gendersternchen."
 msgstr ""
-"Brand texts name groups in the pair form or a neutral form and use no "
-"gender star and no colon inside the word."
+"Brand texts name groups in a neutral form or with a colon, e.g. "
+"“Fahrer:innen” (drivers), and use neither the pair form nor a gender star."
 
 #: ../../../../../elements/1000-1999/1800.md:10
 msgid ""
@@ -43,12 +44,19 @@ msgstr ""
 " reader directly:"
 
 #: ../../../../../elements/1000-1999/1800.md:12
-msgid "Passt: „Alle, die heute fahren“, „Dein Fahrzeug“, „Fuhrparkleitung“."
-msgstr "Fits: “Everyone driving today”, “Your vehicle”, “Fleet management”."
+msgid ""
+"Passt: „Alle, die heute fahren“, „Dein Fahrzeug“, „Fuhrparkleitung“, "
+"„Fahrer:innen“."
+msgstr ""
+"Fits: “Alle, die heute fahren” (everyone who drives today), “Dein Fahrzeug”"
+" (your vehicle), “Fuhrparkleitung” (fleet management), “Fahrer:innen” "
+"(drivers)."
 
 #: ../../../../../elements/1000-1999/1800.md:13
-msgid "Passt nicht: „Fahrer*innen“, „Fahrer:innen“, „FahrerInnen“."
-msgstr "Does not fit: “Fahrer*innen”, “Fahrer:innen”, “FahrerInnen”."
+msgid ""
+"Passt nicht: „Fahrerinnen und Fahrer“, „Fahrer*innen“, „FahrerInnen“."
+msgstr ""
+"Does not fit: “Fahrerinnen und Fahrer”, “Fahrer*innen”, “FahrerInnen”."
 
 #: ../../source/elements/1800.md:11
 msgid "Verknüpfungen"

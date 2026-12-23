@@ -3,7 +3,7 @@ type: context_page
 title: Wer im Fuhrpark was entscheidet
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/8
 ---
-Der Kurierdienst Bleifuß GmbH in Nürnberg hat 52 Kurierfahrerinnen und Kurierfahrer, drei Personen in der Disposition und 38 Fahrzeuge. Diese Seite zeigt, welche Einheit was verantwortet und wer welche Regel ändern darf. Die Personen und Gruppen selbst stehen auf der Seite der Beteiligten.
+Der Kurierdienst Bleifuß GmbH in Nürnberg hat 52 Kurierfahrer:innen, drei Personen in der Disposition und 38 Fahrzeuge. Diese Seite zeigt, welche Einheit was verantwortet und wer welche Regel ändern darf. Die Personen und Gruppen selbst stehen auf der Seite der Beteiligten.
 
 ## Einheiten und ihre Aufgaben
 
@@ -12,7 +12,7 @@ Der Kurierdienst Bleifuß GmbH in Nürnberg hat 52 Kurierfahrerinnen und Kurierf
 | Geschäftsführung (PE#1123) | vertritt den Halter der Fahrzeuge gegenüber Behörden und Versicherung | über Zahl und Art der Fahrzeuge und über Regeln mit Haftungsfolgen |
 | Fuhrparkleitung (PE#1122) | bearbeitet Strafzettel, kontrolliert Führerscheine, betreut die Fahrzeuge | wer zur Tatzeit fuhr und wer der Bußgeldstelle genannt wird |
 | Disposition (PE#1121) | plant die Touren und reserviert Fahrzeuge für geplante Touren | welches Fahrzeug eine Tour bekommt, wenn zwei es brauchen |
-| Kurierfahrerinnen und Kurierfahrer (PE#1120) | buchen, fahren und geben Fahrzeuge zurück | über die eigene Privatfahrt, im Rahmen der Regeln |
+| Kurierfahrer:innen (PE#1120) | buchen, fahren und geben Fahrzeuge zurück | über die eigene Privatfahrt, im Rahmen der Regeln |
 | Vertrieb und Marketing (PE#2030) | betreut die Geschäftskunden, verhandelt Rahmenverträge | über Preise und Zuschläge für Geschäftskunden |
 | Buchhaltung (PE#1125) | öffnet die Post, bucht Verwarnungs- und Bußgelder | ob ein Beleg für den Monatsabschluss reicht |
 | IT des Kurierdienstes (PE#1126) | betreibt Firmenkonto, GitLab und Rechenzentrum | über Zugänge und Betrieb |

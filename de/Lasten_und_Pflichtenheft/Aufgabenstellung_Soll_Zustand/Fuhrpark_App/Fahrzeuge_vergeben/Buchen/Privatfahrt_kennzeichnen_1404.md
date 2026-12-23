@@ -2,7 +2,7 @@
 id: 1404
 type: requirement
 title: Privatfahrt kennzeichnen
-statement: Die Fahrerin oder der Fahrer muss eine Buchung als Privatfahrt kennzeichnen können.
+statement: Fahrer:innen müssen eine Buchung als Privatfahrt kennzeichnen können.
 description: Der Zweck steht beim Buchen auf „Dienstfahrt“. Die Kennzeichnung entscheidet später, wer ein Bußgeld zahlt (RQ#1234).
 home_topic: app-buchen
 level: software

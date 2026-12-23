@@ -110,8 +110,8 @@ msgstr ""
 
 #: ../../source/elements/1650.md:31
 msgid ""
-"[Strafzettel von der Fahrerin oder vom Fahrer<sup "
-"class=\"proreq-id\">RQ#1443</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Strafzettel_von_der_Fahrerin_oder_vom_Fahrer_1443.md)"
+"[Strafzettel von Fahrer:innen<sup "
+"class=\"proreq-id\">RQ#1443</sup>](../../Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Strafzettel_von_Fahrer_innen_1443.md)"
 msgstr ""
 
 #: ../../source/elements/1650.md:32
@@ -219,9 +219,9 @@ msgstr ""
 
 #: ../../source/elements/1650.md:62
 msgid ""
-"Die Firmenhandys sind Android-Geräte. Etwa ein Drittel der Fahrerinnen "
-"und Fahrer nutzt aber ein eigenes iPhone. Braucht Version v1 beide "
-"Plattformen (ARC5#1650)?"
+"Die Firmenhandys sind Android-Geräte. Etwa ein Drittel der Fahrer:innen "
+"nutzt aber ein eigenes iPhone. Braucht Version v1 beide Plattformen "
+"(ARC5#1650)?"
 msgstr ""
 
 #: ../../source/elements/1650.md:64
@@ -238,8 +238,8 @@ msgstr ""
 
 #: ../../source/elements/1650.md:67
 msgid ""
-"**B:** nur Android in v1, iOS in v2. Ein Drittel der Fahrerinnen und "
-"Fahrer bliebe beim Schlüsselbrett."
+"**B:** nur Android in v1, iOS in v2. Ein Drittel der Fahrer:innen bliebe "
+"beim Schlüsselbrett."
 msgstr ""
 "**B:** only Android in v1, iOS in v2. A third of the drivers would stay "
 "with the key board."

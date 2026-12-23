@@ -36,8 +36,8 @@ msgstr "Lena has ended her trip, and the vehicle is free for the next route."
 
 #: ../../../../../elements/1000-1999/1323.md:23
 msgid ""
-"Die Fahrerin oder der Fahrer beendet nach der Tour die Buchung und meldet"
-" den Kilometerstand. Einen Schaden meldet sie gleich mit."
+"Fahrer:innen beenden nach der Tour die Buchung und melden den "
+"Kilometerstand. Einen Schaden melden sie gleich mit."
 msgstr ""
 "After the route, the driver ends the booking and reports the mileage. "
 "They report any damage at the same time."
@@ -155,7 +155,7 @@ msgstr ""
 
 #: ../../source/elements/1323.md:92
 msgid ""
-"[Fahrerin oder Fahrer<sup "
-"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrerin_oder_Fahrer_1301.md)"
+"[Fahrer:in<sup "
+"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrer_in_1301.md)"
 msgstr ""
 

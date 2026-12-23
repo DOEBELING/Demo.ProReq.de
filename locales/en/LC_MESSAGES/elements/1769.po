@@ -27,7 +27,7 @@ msgstr ""
 #: ../../source/elements/1769.md:8
 msgid ""
 "Auswertung der Tempoverstöße eines Kalendermonats mit der Rangliste, den "
-"eigenen Werten jeder Fahrerin und jedes Fahrers und dem Teamwert."
+"eigenen Werten aller Fahrer:innen und dem Teamwert."
 msgstr ""
 "Evaluation of the speeding violations of a calendar month with the "
 "ranking, each driver's own values and the team value."

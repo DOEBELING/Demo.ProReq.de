@@ -35,7 +35,7 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1752.md:12
 msgid ""
 "Halter ist im Projekt immer der Kurierdienst Bleifuß GmbH als Firma, nie "
-"eine Fahrerin oder ein Fahrer. Die Bußgeldstelle schreibt deshalb zuerst "
+"eine Person aus dem Fahrdienst. Die Bußgeldstelle schreibt deshalb zuerst "
 "an die Firma."
 msgstr ""
 "In the project the keeper is always Kurierdienst Bleifuß GmbH as a "

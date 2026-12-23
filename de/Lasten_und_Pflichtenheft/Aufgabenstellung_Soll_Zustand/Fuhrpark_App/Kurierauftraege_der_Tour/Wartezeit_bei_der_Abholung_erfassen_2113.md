@@ -2,7 +2,7 @@
 id: 2113
 type: requirement
 title: Wartezeit bei der Abholung erfassen
-statement: Die Fahrerin oder der Fahrer muss die Wartezeit bei einer Abholung erfassen können.
+statement: Fahrer:innen müssen die Wartezeit bei einer Abholung erfassen können.
 home_topic: app-touren
 level: software
 classification: stakeholder

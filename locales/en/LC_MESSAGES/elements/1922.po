@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source-de/elements/1922.md:11
 msgid ""
-"Die Fahrerin oder der Fahrer muss eine eigene Buchung bis zum Beginn der "
-"Tour stornieren können."
+"Fahrer:innen müssen eine eigene Buchung bis zum Beginn der Tour stornieren "
+"können."
 msgstr ""
 "The driver shall be able to cancel their own booking until the start of "
 "the route."

@@ -2,7 +2,7 @@
 id: 1429
 type: requirement
 title: Fahrzeug nach der Rückgabe freigeben
-statement: Wenn die Fahrerin oder der Fahrer eine Buchung beendet, muss die Fuhrpark-App das Fahrzeug innerhalb von 10 Sekunden für neue Buchungen freigeben.
+statement: Wenn Fahrer:innen eine Buchung beenden, muss die Fuhrpark-App das Fahrzeug innerhalb von 10 Sekunden für neue Buchungen freigeben.
 home_topic: app-rueckgabe
 level: system
 classification: stakeholder

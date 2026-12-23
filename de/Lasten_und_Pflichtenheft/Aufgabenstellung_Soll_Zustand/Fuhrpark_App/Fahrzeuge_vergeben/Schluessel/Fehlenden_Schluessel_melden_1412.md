@@ -2,7 +2,7 @@
 id: 1412
 type: requirement
 title: Fehlenden Schlüssel melden
-statement: Die Fahrerin oder der Fahrer muss melden können, dass der Schlüssel eines gebuchten Fahrzeugs fehlt.
+statement: Fahrer:innen müssen melden können, dass der Schlüssel eines gebuchten Fahrzeugs fehlt.
 home_topic: app-schluessel
 level: system
 classification: stakeholder

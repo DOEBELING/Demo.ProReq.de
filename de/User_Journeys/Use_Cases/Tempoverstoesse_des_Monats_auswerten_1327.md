@@ -3,7 +3,7 @@ id: 1327
 type: use_case
 title: Tempoverstöße des Monats auswerten
 primary_actor: 1303
-goal: Petra kennt die Tempoverstöße des Vormonats je Fahrerin und Fahrer und weiß, mit wem sie sprechen will.
+goal: Petra kennt die Tempoverstöße des Vormonats je Person und weiß, mit wem sie sprechen will.
 narrative_level: bulleted_outline
 effectivity: ">=v2"
 status: pre_approved

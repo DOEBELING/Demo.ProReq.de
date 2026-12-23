@@ -12,4 +12,4 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/131
 ---
 Nach dem Weihnachtsgeschäft hat das Depot im Januar wenig Touren. Fahrer und Fuhrparkleitung hätten Zeit, die Monatsauswertung (UC#1327) früh zu testen. Dann könnte Version v2 schon im März live gehen.
 
-**Nutzen:** Clara Neumeier plant einen Slice der Auswertung so, dass er Mitte Januar auf der Testumgebung läuft. Petra Wendel lädt dafür sechs Fahrerinnen und Fahrer ein.
+**Nutzen:** Clara Neumeier plant einen Slice der Auswertung so, dass er Mitte Januar auf der Testumgebung läuft. Petra Wendel lädt dafür sechs Fahrer:innen ein.

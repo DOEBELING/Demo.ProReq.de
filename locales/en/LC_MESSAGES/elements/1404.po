@@ -26,8 +26,7 @@ msgstr ""
 
 #: ../../source/elements/1404.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer muss eine Buchung als Privatfahrt "
-"kennzeichnen können."
+"Fahrer:innen müssen eine Buchung als Privatfahrt kennzeichnen können."
 msgstr "The driver shall be able to mark a booking as a private trip."
 
 #: ../../source/elements/1404.md:10

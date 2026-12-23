@@ -256,7 +256,7 @@ msgid "Benutzername aus dem Firmenkonto"
 msgstr "User name from the company account"
 
 #: de/Ueberblick/Meilensteine/Beta_Test_mit_zehn_Fahrerinnen_und_Fahrern_1013.md
-msgid "Beta-Test mit zehn Fahrerinnen und Fahrern"
+msgid "Beta-Test mit zehn Fahrer:innen"
 msgstr "Beta test with ten drivers"
 
 #: de/Ueberblick/Meilensteine/Betreuung_und_Wartung_der_Fuhrpark_App_1018.md
@@ -644,7 +644,7 @@ msgid "Die meisten Aufträge kommen über das Kundenportal"
 msgstr "Most orders come through the customer portal"
 
 #: de/User_Journeys/Actors/Disponentin_oder_Disponent_1302.md
-msgid "Disponentin oder Disponent"
+msgid "Disponent:in"
 msgstr "Dispatcher"
 
 #: de/Geschaeftsprozesse/Organisation_und_Rollen/Disposition_1889.md
@@ -904,19 +904,19 @@ msgid "Fahrerermittlung"
 msgstr "Finding the driver"
 
 #: de/User_Journeys/Actors/Fahrerin_oder_Fahrer_1301.md
-msgid "Fahrerin oder Fahrer"
+msgid "Fahrer:in"
 msgstr "Driver"
 
 #: de/Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_buchen_aus_Misstrauen_weiter_am_1190.md
-msgid "Fahrerinnen und Fahrer buchen aus Misstrauen weiter am Schlüsselbrett"
+msgid "Fahrer:innen buchen aus Misstrauen weiter am Schlüsselbrett"
 msgstr "Drivers keep booking at the key board out of mistrust"
 
 #: de/Lasten_und_Pflichtenheft/Beschreibung_der_Ausgangssituation_Ist_Zustand/Fahrerinnen_und_Fahrer_haben_ein_verwaltetes_Smartphone_1621.md
-msgid "Fahrerinnen und Fahrer haben ein verwaltetes Smartphone"
+msgid "Fahrer:innen haben ein verwaltetes Smartphone"
 msgstr "Drivers have a managed smartphone"
 
 #: de/Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_nutzen_die_App_nicht_1052.md
-msgid "Fahrerinnen und Fahrer nutzen die App nicht"
+msgid "Fahrer:innen nutzen die App nicht"
 msgstr "Drivers do not use the app"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Fahrer_ermitteln/Fahrt_bestaetigen_oder_bestreiten_1448.md
@@ -1213,7 +1213,7 @@ msgid "Führerscheinkontrolle alle 6 Monate"
 msgstr "Driving licence check every 6 months"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Reservieren/Fuer_eine_Fahrerin_oder_einen_Fahrer_reservieren_1417.md
-msgid "Für eine Fahrerin oder einen Fahrer reservieren"
+msgid "Für bestimmte Fahrer:innen reservieren"
 msgstr "Reserve for a driver"
 
 #: de/Projektorganisation/Offene_Punkte/Fuer_welchen_Use_Case_gilt_jedes_Ziel_der_bisherigen_User_2026.md
@@ -1237,8 +1237,8 @@ msgid "Gescheiterte Übergabe melden"
 msgstr "Report a failed transfer"
 
 #: de/Anhang/AI_Rules/Geschlechtergerechte_Sprache_mit_Paarform_1812.md
-msgid "Geschlechtergerechte Sprache mit Paarform"
-msgstr "Gender-fair language with pair forms"
+msgid "Geschlechtergerechte Sprache mit Doppelpunkt"
+msgstr "Gender-fair language with a colon"
 
 #: de/Corporate_Identity/Grundelemente/Geschlechtergerechte_Texte_in_der_App_1800.md
 msgid "Geschlechtergerechte Texte in der App"
@@ -1541,7 +1541,7 @@ msgid "Kurieraufträge der eigenen Tour sehen"
 msgstr "See the courier orders of the own route"
 
 #: de/Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md
-msgid "Kurierfahrerinnen und Kurierfahrer"
+msgid "Kurierfahrer:innen"
 msgstr "Courier drivers"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Kundenportal/Kurierfahrt_beauftragen/Kurierfahrt_beauftragen_2073.md
@@ -2198,7 +2198,7 @@ msgid "Strafzettel von der Fahrerin"
 msgstr "Ticket from the driver"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Strafzettel_von_der_Fahrerin_oder_vom_Fahrer_1443.md
-msgid "Strafzettel von der Fahrerin oder vom Fahrer"
+msgid "Strafzettel von Fahrer:innen"
 msgstr "Ticket from the driver"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Strafzettel_bearbeiten/Erfassen/Strafzettel_Foto_an_die_Texterkennung_uebergeben_1934.md

@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1052.md:3
-msgid "CO#1052 Fahrerinnen und Fahrer nutzen die App nicht"
+msgid "CO#1052 Fahrer:innen nutzen die App nicht"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1052.md:14
@@ -82,8 +82,8 @@ msgstr ""
 
 #: ../../source/elements/1052.md:40
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup "
-"class=\"proreq-id\">PE#1120</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
+"[Kurierfahrer:innen<sup "
+"class=\"proreq-id\">PE#1120</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrer_innen_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1052.md:41

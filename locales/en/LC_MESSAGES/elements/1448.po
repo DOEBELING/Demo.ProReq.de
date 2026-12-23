@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1448.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer muss auf einen zugeordneten Fall mit „Ich "
-"bin gefahren“ oder „Ich bin nicht gefahren“ antworten können."
+"Fahrer:innen müssen auf einen zugeordneten Fall mit „Ich bin gefahren“ oder"
+" „Ich bin nicht gefahren“ antworten können."
 msgstr ""
 "The driver shall be able to answer a case assigned to them with “I drove”"
 " or “I did not drive”."

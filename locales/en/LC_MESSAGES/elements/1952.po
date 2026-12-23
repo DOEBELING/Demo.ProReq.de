@@ -34,8 +34,8 @@ msgstr ""
 
 #: ../../../../../de/Architektur/Randbedingungen/Schnittstellen/Schnittstellen_tragen_eine_Versionsnummer_1952.md:15
 msgid ""
-"Grund: Nicht jede Fahrerin und jeder Fahrer aktualisiert die App am "
-"selben Tag. Die App kann deshalb ältere Schnittstellen noch ansprechen."
+"Grund: Nicht alle Fahrer:innen aktualisieren die App am selben Tag. Die App"
+" kann deshalb ältere Schnittstellen noch ansprechen."
 msgstr ""
 "Reason: not every driver updates the app on the same day. So the app can "
 "still call older interfaces."

@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1301.md:3
-msgid "PE#1301 Fahrerin oder Fahrer"
+msgid "PE#1301 Fahrer:in"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1301.md:9
@@ -82,8 +82,8 @@ msgstr ""
 
 #: ../../source/elements/1301.md:32
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup "
-"class=\"proreq-id\">PE#1120</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
+"[Kurierfahrer:innen<sup "
+"class=\"proreq-id\">PE#1120</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrer_innen_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1301.md:33

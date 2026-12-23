@@ -50,32 +50,32 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:18
 msgid ""
-"Die Fahrerin oder der Fahrer muss ein gebuchtes Fahrzeug bei der Abfahrt "
-"in der Fuhrpark-App übernehmen können."
+"Fahrer:innen müssen ein gebuchtes Fahrzeug bei der Abfahrt in der "
+"Fuhrpark-App übernehmen können."
 msgstr ""
 "The driver shall be able to take over a booked vehicle in the Fleet App "
 "when leaving."
 
 #: ../../source/architecture/05-building-block-view.md:21
 msgid ""
-"Die Fahrerin oder der Fahrer muss melden können, dass der Schlüssel eines"
-" gebuchten Fahrzeugs fehlt."
+"Fahrer:innen müssen melden können, dass der Schlüssel eines gebuchten "
+"Fahrzeugs fehlt."
 msgstr ""
 "The driver shall be able to report that the key of a booked vehicle is "
 "missing."
 
 #: ../../source/architecture/05-building-block-view.md:24
 msgid ""
-"Die Fahrerin oder der Fahrer muss bei der Rückgabe einen Schaden mit bis "
-"zu fünf Fotos melden können."
+"Fahrer:innen müssen bei der Rückgabe einen Schaden mit bis zu fünf Fotos "
+"melden können."
 msgstr ""
 "On return, the driver shall be able to report damage with up to five "
 "photos."
 
 #: ../../source/architecture/05-building-block-view.md:27
 msgid ""
-"Die Fahrerin oder der Fahrer muss das Foto eines Strafzettels an die "
-"Fuhrparkleitung schicken können."
+"Fahrer:innen müssen das Foto eines Strafzettels an die Fuhrparkleitung "
+"schicken können."
 msgstr ""
 "The driver shall be able to send the photo of a ticket to fleet "
 "management."
@@ -163,28 +163,25 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:77
 msgid ""
-"Die Fahrerin oder der Fahrer muss alle Fahrzeuge sehen können, die zum "
-"aktuellen Zeitpunkt frei sind."
+"Fahrer:innen müssen alle Fahrzeuge sehen können, die zum aktuellen "
+"Zeitpunkt frei sind."
 msgstr ""
 "The driver shall be able to see all vehicles that are free at the current"
 " time."
 
 #: ../../source/architecture/05-building-block-view.md:80
 msgid ""
-"Die Fahrerin oder der Fahrer muss beim Buchen das geplante Ende der Fahrt"
-" angeben."
+"Fahrer:innen müssen beim Buchen das geplante Ende der Fahrt angeben."
 msgstr "When booking, the driver shall enter the planned end of the trip."
 
 #: ../../source/architecture/05-building-block-view.md:83
 msgid ""
-"Die Fahrerin oder der Fahrer muss ein freies Fahrzeug für einen Zeitraum "
-"buchen können."
+"Fahrer:innen müssen ein freies Fahrzeug für einen Zeitraum buchen können."
 msgstr "The driver shall be able to book a free vehicle for a period of time."
 
 #: ../../source/architecture/05-building-block-view.md:86
 msgid ""
-"Die Fahrerin oder der Fahrer muss eine Buchung als Privatfahrt "
-"kennzeichnen können."
+"Fahrer:innen müssen eine Buchung als Privatfahrt kennzeichnen können."
 msgstr "The driver shall be able to mark a booking as a private trip."
 
 #: ../../source/architecture/05-building-block-view.md:89
@@ -197,16 +194,16 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:92
 msgid ""
-"Wenn die Fahrerin oder der Fahrer für heute eine Reservierung hat, muss "
-"die Fuhrpark-App diese Reservierung vor den freien Fahrzeugen zeigen."
+"Wenn Fahrer:innen für heute eine Reservierung haben, muss die Fuhrpark-App "
+"diese Reservierung vor den freien Fahrzeugen zeigen."
 msgstr ""
 "If the driver has a reservation for today, the Fleet App shall show this "
 "reservation before the free vehicles."
 
 #: ../../source/architecture/05-building-block-view.md:95
 msgid ""
-"Die Fahrerin oder der Fahrer muss eine eigene offene Reservierung mit "
-"einem Schritt übernehmen können."
+"Fahrer:innen müssen eine eigene offene Reservierung mit einem Schritt "
+"übernehmen können."
 msgstr "The driver shall be able to take over an own open reservation in one step."
 
 #: ../../source/architecture/05-building-block-view.md:98
@@ -219,8 +216,8 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:101
 msgid ""
-"Die Fuhrpark-App muss die Fahrerin oder den Fahrer auf Wunsch per Push-"
-"Nachricht benachrichtigen, sobald ein bestimmtes Fahrzeug frei ist."
+"Die Fuhrpark-App muss Fahrer:innen auf Wunsch per Push-Nachricht "
+"benachrichtigen, sobald ein bestimmtes Fahrzeug frei ist."
 msgstr ""
 "On request, the Fleet App shall notify the driver by push message as soon"
 " as a specific vehicle is free."
@@ -243,8 +240,8 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:110
 msgid ""
-"Die Disponentin oder der Disponent muss ein Fahrzeug für einen Beginn am "
-"selben Tag reservieren können."
+"Disponent:innen müssen ein Fahrzeug für einen Beginn am selben Tag "
+"reservieren können."
 msgstr ""
 "The dispatcher shall be able to reserve a vehicle for a start on the same"
 " day."
@@ -259,15 +256,15 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:116
 msgid ""
-"Die Disponentin oder der Disponent muss eine Reservierung einer "
-"bestimmten Fahrerin oder einem bestimmten Fahrer zuordnen können."
+"Disponent:innen müssen eine Reservierung einer bestimmten Person zuordnen "
+"können."
 msgstr "The dispatcher shall be able to assign a reservation to a specific driver."
 
 #: ../../source/architecture/05-building-block-view.md:119
 msgid ""
-"Wenn die Disposition eine Reservierung speichert, muss die Fuhrpark-App "
-"die Fahrerin oder den Fahrer innerhalb von einer Minute per Push-"
-"Nachricht informieren."
+"Wenn die Disposition eine Reservierung speichert, muss die Fuhrpark-App die"
+" reservierte Person innerhalb von einer Minute per Push-Nachricht "
+"informieren."
 msgstr ""
 "When dispatch saves a reservation, the Fleet App shall inform the driver "
 "by push message within one minute."
@@ -282,16 +279,16 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:125
 msgid ""
-"Die Disponentin oder der Disponent muss für jedes Fahrzeug sehen können, "
-"ob es frei, gebucht, reserviert oder gesperrt ist."
+"Disponent:innen müssen für jedes Fahrzeug sehen können, ob es frei, "
+"gebucht, reserviert oder gesperrt ist."
 msgstr ""
 "The dispatcher shall be able to see for each vehicle whether it is free, "
 "booked, reserved or blocked."
 
 #: ../../source/architecture/05-building-block-view.md:128
 msgid ""
-"Die Disponentin oder der Disponent muss zu jedem gebuchten Fahrzeug die "
-"buchende Person und das Ende der Buchung sehen können."
+"Disponent:innen müssen zu jedem gebuchten Fahrzeug die buchende Person und "
+"das Ende der Buchung sehen können."
 msgstr ""
 "The dispatcher shall be able to see, for each booked vehicle, the person "
 "who booked it and the end of the booking."
@@ -314,8 +311,8 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:137
 msgid ""
-"Die Disponentin oder der Disponent sollte sehen können, wie viele Stunden"
-" jede Fahrzeugklasse in den letzten 30 Tagen gebucht war."
+"Disponent:innen sollten sehen können, wie viele Stunden jede Fahrzeugklasse"
+" in den letzten 30 Tagen gebucht war."
 msgstr ""
 "The dispatcher should be able to see how many hours each vehicle class "
 "was booked in the last 30 days."
@@ -331,14 +328,12 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:143
 msgid ""
-"Die Disponentin oder der Disponent muss das Ende einer laufenden Buchung "
-"verschieben können."
+"Disponent:innen müssen das Ende einer laufenden Buchung verschieben können."
 msgstr "The dispatcher shall be able to move the end of a running booking."
 
 #: ../../source/architecture/05-building-block-view.md:146
 msgid ""
-"Die Fahrerin oder der Fahrer muss die eigene laufende Buchung jederzeit "
-"beenden können."
+"Fahrer:innen müssen die eigene laufende Buchung jederzeit beenden können."
 msgstr "The driver shall be able to end their own current booking at any time."
 
 #: ../../source/architecture/05-building-block-view.md:149
@@ -351,9 +346,8 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:152
 msgid ""
-"Wenn die Fahrerin oder der Fahrer eine Buchung beendet, muss die "
-"Fuhrpark-App das Fahrzeug innerhalb von 10 Sekunden für neue Buchungen "
-"freigeben."
+"Wenn Fahrer:innen eine Buchung beenden, muss die Fuhrpark-App das Fahrzeug "
+"innerhalb von 10 Sekunden für neue Buchungen freigeben."
 msgstr ""
 "When the driver ends a booking, the Fleet App shall release the vehicle "
 "for new bookings within 10 seconds."
@@ -368,8 +362,8 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:158
 msgid ""
-"Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App "
-"die Fahrerin oder den Fahrer per Push-Nachricht an die Rückgabe erinnern."
+"Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App die"
+" buchende Person per Push-Nachricht an die Rückgabe erinnern."
 msgstr ""
 "If a booking has been over for 15 minutes, the Fleet App shall remind the"
 " driver to return the vehicle by push message."
@@ -400,9 +394,8 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:170
 msgid ""
-"Wenn 30 Fahrerinnen und Fahrer zwischen 6:30 und 7:00 Uhr gleichzeitig "
-"buchen, muss die Fuhrpark-App jede Buchung in höchstens zwei Sekunden "
-"bestätigen."
+"Wenn 30 Fahrer:innen zwischen 6:30 und 7:00 Uhr gleichzeitig buchen, muss "
+"die Fuhrpark-App jede Buchung in höchstens zwei Sekunden bestätigen."
 msgstr ""
 "If 30 drivers book at the same time between 6:30 and 7:00, the Fleet App "
 "shall confirm every booking in at most two seconds."
@@ -489,8 +482,7 @@ msgstr "For every photo sent in, the Fleet App shall name the person who sent it
 
 #: ../../source/architecture/05-building-block-view.md:213
 msgid ""
-"Die Fuhrparkleitung muss einen Fall der Fahrerin oder dem Fahrer zur "
-"Tatzeit zuordnen können."
+"Die Fuhrparkleitung muss einen Fall dem Fahrer zur Tatzeit zuordnen können."
 msgstr ""
 "Fleet management shall be able to assign a case to the driver at the time"
 " of the offence."
@@ -498,15 +490,15 @@ msgstr ""
 #: ../../source/architecture/05-building-block-view.md:216
 msgid ""
 "Wenn die Fuhrparkleitung einen Fall zuordnet, muss die Fuhrpark-App die "
-"Fahrerin oder den Fahrer innerhalb von 5 Minuten benachrichtigen."
+"zugeordnete Person innerhalb von 5 Minuten benachrichtigen."
 msgstr ""
 "When fleet management assigns a case, the Fleet App shall notify the "
 "driver within 5 minutes."
 
 #: ../../source/architecture/05-building-block-view.md:219
 msgid ""
-"Die Fahrerin oder der Fahrer muss auf einen zugeordneten Fall mit „Ich "
-"bin gefahren“ oder „Ich bin nicht gefahren“ antworten können."
+"Fahrer:innen müssen auf einen zugeordneten Fall mit „Ich bin gefahren“ oder"
+" „Ich bin nicht gefahren“ antworten können."
 msgstr ""
 "The driver shall be able to answer a case assigned to them with “I drove”"
 " or “I did not drive”."
@@ -519,16 +511,16 @@ msgstr "Fleet management shall be able to send a question to dispatch from a cas
 
 #: ../../source/architecture/05-building-block-view.md:225
 msgid ""
-"Wenn die Fahrerin oder der Fahrer einen Fall bestreitet, muss die "
-"Fuhrpark-App eine Begründung von mindestens 10 Zeichen verlangen."
+"Wenn Fahrer:innen einen Fall bestreiten, muss die Fuhrpark-App eine "
+"Begründung von mindestens 10 Zeichen verlangen."
 msgstr ""
 "If the driver disputes a case, the Fleet App shall require a reason of at"
 " least 10 characters."
 
 #: ../../source/architecture/05-building-block-view.md:228
 msgid ""
-"Die Fuhrpark-App muss die Angaben zur Fahrerin oder zum Fahrer für die "
-"Antwort an die Bußgeldstelle aus den Stammdaten vorausfüllen."
+"Die Fuhrpark-App muss die Angaben zum Fahrer zur Tatzeit für die Antwort an"
+" die Bußgeldstelle aus den Stammdaten vorausfüllen."
 msgstr ""
 "The Fleet App shall fill in the details of the driver for the answer to "
 "the fine office in advance from the master data."
@@ -597,8 +589,8 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:262
 msgid ""
-"Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je "
-"Fahrerin und Fahrer auswerten können."
+"Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je Person "
+"auswerten können."
 msgstr ""
 "Fleet management shall be able to evaluate the speeding violations of a "
 "calendar month per driver."
@@ -613,8 +605,8 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:268
 msgid ""
-"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Fahrerin"
-" und Fahrer im Monat ohne Namen zeigen."
+"Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je Person im "
+"Monat ohne Namen zeigen."
 msgstr ""
 "The Fleet App shall show the team value as the number of speeding "
 "violations per driver per month, without names."
@@ -629,32 +621,32 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:274
 msgid ""
-"Die Fahrerin oder der Fahrer muss die eigenen Tempoverstöße mit Tatzeit, "
-"Tatort und Betrag sehen können."
+"Fahrer:innen müssen die eigenen Tempoverstöße mit Tatzeit, Tatort und "
+"Betrag sehen können."
 msgstr ""
 "The driver shall be able to see their own speeding violations with time "
 "of the offence, place of the offence and amount."
 
 #: ../../source/architecture/05-building-block-view.md:277
 msgid ""
-"Die Fahrerin oder der Fahrer sollte den Verlauf der eigenen Tempoverstöße"
-" der letzten zwölf Monate sehen können."
+"Fahrer:innen sollten den Verlauf der eigenen Tempoverstöße der letzten "
+"zwölf Monate sehen können."
 msgstr ""
 "The driver should be able to see the history of their own speeding "
 "violations of the last twelve months."
 
 #: ../../source/architecture/05-building-block-view.md:280
 msgid ""
-"Die Fuhrpark-App muss eine Fahrerin oder einen Fahrer nur nach eigener "
-"Zustimmung am Schutzengel des Monats teilnehmen lassen."
+"Die Fuhrpark-App muss Fahrer:innen nur nach eigener Zustimmung am "
+"Schutzengel des Monats teilnehmen lassen."
 msgstr ""
 "The Fleet App shall let a driver take part in Guardian Angel of the Month"
 " only with their own consent."
 
 #: ../../source/architecture/05-building-block-view.md:283
 msgid ""
-"Die Fahrerin oder der Fahrer muss die Teilnahme am Schutzengel des Monats"
-" jederzeit beenden können."
+"Fahrer:innen müssen die Teilnahme am Schutzengel des Monats jederzeit "
+"beenden können."
 msgstr ""
 "The driver shall be able to end taking part in the Guardian Angel of the "
 "Month at any time."
@@ -695,8 +687,8 @@ msgstr ""
 
 #: ../../source/architecture/05-building-block-view.md:298
 msgid ""
-"Wenn eine Fahrerin oder ein Fahrer die Schnittstelle des Backends direkt "
-"aufruft, muss das Backend die Verstöße anderer Personen verweigern."
+"Wenn Fahrer:innen die Schnittstelle des Backends direkt aufrufen, muss das "
+"Backend die Verstöße anderer Personen verweigern."
 msgstr ""
 "When a driver calls the backend interface directly, the backend shall "
 "refuse the violations of other people."

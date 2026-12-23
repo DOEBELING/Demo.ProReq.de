@@ -26,7 +26,6 @@ msgstr ""
 
 #: ../../source/elements/2113.md:11
 msgid ""
-"Die Fahrerin oder der Fahrer muss die Wartezeit bei einer Abholung "
-"erfassen können."
+"Fahrer:innen müssen die Wartezeit bei einer Abholung erfassen können."
 msgstr "The driver shall be able to record the waiting time at a pickup."
 

@@ -21,14 +21,14 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source-de/elements/1621.md:3
-msgid "RQ#1621 Fahrerinnen und Fahrer haben ein verwaltetes Smartphone"
+msgid "RQ#1621 Fahrer:innen haben ein verwaltetes Smartphone"
 msgstr ""
 
 #: ../../source-de/elements/1621.md:8
 msgid ""
-"Jede Fahrerin und jeder Fahrer nutzt ein Smartphone, das die IT des "
-"Kurierdienstes verwaltet: ein Android-Firmenhandy oder das eigene iPhone "
-"mit Arbeitsprofil."
+"Alle Fahrer:innen nutzen ein Smartphone, das die IT des Kurierdienstes "
+"verwaltet: ein Android-Firmenhandy oder das eigene iPhone mit "
+"Arbeitsprofil."
 msgstr ""
 "Every driver uses a smartphone that the IT of the courier service "
 "manages: an Android company phone or their own iPhone with a work "

@@ -2,7 +2,7 @@
 id: 1401
 type: requirement
 title: Ende der Fahrt beim Buchen angeben
-statement: Die Fahrerin oder der Fahrer muss beim Buchen das geplante Ende der Fahrt angeben.
+statement: Fahrer:innen müssen beim Buchen das geplante Ende der Fahrt angeben.
 home_topic: app-buchen
 level: software
 classification: stakeholder

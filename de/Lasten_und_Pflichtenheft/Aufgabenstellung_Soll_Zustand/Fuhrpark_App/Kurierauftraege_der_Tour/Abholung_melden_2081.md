@@ -2,7 +2,7 @@
 id: 2081
 type: requirement
 title: Abholung melden
-statement: Die Fahrerin oder der Fahrer muss die Abholung einer Sendung melden können.
+statement: Fahrer:innen müssen die Abholung einer Sendung melden können.
 home_topic: app-touren
 level: software
 classification: stakeholder

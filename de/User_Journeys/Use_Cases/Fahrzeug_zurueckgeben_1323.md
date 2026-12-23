@@ -15,4 +15,4 @@ links:
   fulfils: [1130, 1131]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/28
 ---
-Die Fahrerin oder der Fahrer beendet nach der Tour die Buchung und meldet den Kilometerstand. Einen Schaden meldet sie gleich mit.
+Fahrer:innen beenden nach der Tour die Buchung und melden den Kilometerstand. Einen Schaden melden sie gleich mit.

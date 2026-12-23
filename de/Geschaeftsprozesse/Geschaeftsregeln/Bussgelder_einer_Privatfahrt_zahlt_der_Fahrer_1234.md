@@ -4,7 +4,7 @@ type: rule
 title: Bußgelder einer Privatfahrt zahlt der Fahrer
 kind: business_rule
 subkind: behavioral
-statement: Wenn ein Verstoß auf einer Privatfahrt geschieht, muss die Fahrerin oder der Fahrer das Bußgeld selbst zahlen.
+statement: Wenn ein Verstoß auf einer Privatfahrt geschieht, müssen Fahrer:innen das Bußgeld selbst zahlen.
 description: Verhaltensregel. Fahrer dürfen ein Fahrzeug nach Buchung auch privat nutzen, etwa für einen Umzug am Wochenende. Für Dienstfahrten gilt die Betriebsvereinbarung zur Fuhrpark-App. Ändern darf die Regel die Geschäftsführung.
 level: system
 status: approved

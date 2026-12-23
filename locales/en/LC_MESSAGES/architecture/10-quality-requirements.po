@@ -26,9 +26,8 @@ msgstr ""
 
 #: ../../source/architecture/10-quality-requirements.md:6
 msgid ""
-"Wenn 30 Fahrerinnen und Fahrer zwischen 6:30 und 7:00 Uhr gleichzeitig "
-"buchen, muss die Fuhrpark-App jede Buchung in höchstens zwei Sekunden "
-"bestätigen."
+"Wenn 30 Fahrer:innen zwischen 6:30 und 7:00 Uhr gleichzeitig buchen, muss "
+"die Fuhrpark-App jede Buchung in höchstens zwei Sekunden bestätigen."
 msgstr ""
 "If 30 drivers book at the same time between 6:30 and 7:00, the Fleet App "
 "shall confirm every booking in at most two seconds."
@@ -138,8 +137,8 @@ msgstr ""
 
 #: ../../source/architecture/10-quality-requirements.md:48
 msgid ""
-"Wenn eine Fahrerin oder ein Fahrer die Schnittstelle des Backends direkt "
-"aufruft, muss das Backend die Verstöße anderer Personen verweigern."
+"Wenn Fahrer:innen die Schnittstelle des Backends direkt aufrufen, muss das "
+"Backend die Verstöße anderer Personen verweigern."
 msgstr ""
 "When a driver calls the backend interface directly, the backend shall "
 "refuse the violations of other people."

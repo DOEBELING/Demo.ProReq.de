@@ -2,7 +2,7 @@
 id: 1408
 type: requirement
 title: Eigene Reservierung zuerst zeigen
-statement: Wenn die Fahrerin oder der Fahrer für heute eine Reservierung hat, muss die Fuhrpark-App diese Reservierung vor den freien Fahrzeugen zeigen.
+statement: Wenn Fahrer:innen für heute eine Reservierung haben, muss die Fuhrpark-App diese Reservierung vor den freien Fahrzeugen zeigen.
 home_topic: app-buchen
 level: software
 classification: stakeholder

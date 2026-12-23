@@ -1,10 +1,10 @@
 ---
 id: 1637
 type: requirement
-title: "Sitzung endet nach 14 Stunden"
+title: Sitzung endet nach 14 Stunden
 kind: quality
-statement: "Die Fuhrpark-App muss eine Sitzung spätestens 14 Stunden nach der Anmeldung beenden."
-description: "Schutzziel Vertraulichkeit. 14 Stunden decken eine lange Schicht von 5 bis 19 Uhr ab; so melden sich Fahrerinnen und Fahrer nur einmal am Tag an. Nachweis: Test mit verstellter Uhr auf der Testumgebung."
+statement: Die Fuhrpark-App muss eine Sitzung spätestens 14 Stunden nach der Anmeldung beenden.
+description: 'Schutzziel Vertraulichkeit. 14 Stunden decken eine lange Schicht von 5 bis 19 Uhr ab; so melden sich Fahrer:innen nur einmal am Tag an. Nachweis: Test mit verstellter Uhr auf der Testumgebung.'
 level: system
 classification: stakeholder
 effectivity: "<=v1"

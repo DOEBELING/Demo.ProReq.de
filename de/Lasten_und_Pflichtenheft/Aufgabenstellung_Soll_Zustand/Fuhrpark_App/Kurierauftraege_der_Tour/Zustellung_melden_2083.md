@@ -2,7 +2,7 @@
 id: 2083
 type: requirement
 title: Zustellung melden
-statement: Die Fahrerin oder der Fahrer muss die Zustellung einer Sendung melden können.
+statement: Fahrer:innen müssen die Zustellung einer Sendung melden können.
 home_topic: app-touren
 level: software
 classification: stakeholder

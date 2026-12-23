@@ -2,7 +2,7 @@
 id: 1455
 type: requirement
 title: Angaben zur Person vorausfüllen
-statement: Die Fuhrpark-App muss die Angaben zur Fahrerin oder zum Fahrer für die Antwort an die Bußgeldstelle aus den Stammdaten vorausfüllen.
+statement: Die Fuhrpark-App muss die Angaben zum Fahrer zur Tatzeit für die Antwort an die Bußgeldstelle aus den Stammdaten vorausfüllen.
 home_topic: app-benennen
 level: system
 classification: stakeholder

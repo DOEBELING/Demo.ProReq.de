@@ -26,8 +26,7 @@ msgstr ""
 
 #: ../../source/elements/1402.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer muss ein freies Fahrzeug für einen Zeitraum "
-"buchen können."
+"Fahrer:innen müssen ein freies Fahrzeug für einen Zeitraum buchen können."
 msgstr "The driver shall be able to book a free vehicle for a period of time."
 
 #: ../../source/elements/1402.md:11

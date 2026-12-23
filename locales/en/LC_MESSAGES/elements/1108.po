@@ -26,9 +26,8 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1108.md:13
 msgid ""
-"Lena fährt seit 2019 unfallfrei. Im Workshop zu den User Journeys hat sie"
-" die Sicht der Fahrerinnen und Fahrer eingebracht, die pünktlich starten "
-"wollen."
+"Lena fährt seit 2019 unfallfrei. Im Workshop zu den User Journeys hat sie "
+"die Sicht der Fahrer:innen eingebracht, die pünktlich starten wollen."
 msgstr ""
 "Lena has been driving without an accident since 2019. In the workshop on "
 "the user journeys, she brought in the view of the drivers who want to "
@@ -88,7 +87,7 @@ msgstr ""
 
 #: ../../source/elements/1108.md:44
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup "
-"class=\"proreq-id\">PE#1120</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
+"[Kurierfahrer:innen<sup "
+"class=\"proreq-id\">PE#1120</sup>](../../Kommunikationsstrategie/Direkte_Bedarfstraeger/Kurierfahrer_innen_1120.md)"
 msgstr ""
 

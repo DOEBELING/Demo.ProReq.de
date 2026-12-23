@@ -2,7 +2,7 @@
 id: 1409
 type: requirement
 title: Reservierung übernehmen
-statement: Die Fahrerin oder der Fahrer muss eine eigene offene Reservierung mit einem Schritt übernehmen können.
+statement: Fahrer:innen müssen eine eigene offene Reservierung mit einem Schritt übernehmen können.
 home_topic: app-buchen
 level: system
 classification: stakeholder

@@ -26,7 +26,7 @@ msgstr ""
 
 #: ../../source/elements/2085.md:11
 msgid ""
-"Die Fahrerin oder der Fahrer muss eine gescheiterte Zustellung mit ihrem "
-"Grund melden können."
+"Fahrer:innen müssen eine gescheiterte Zustellung mit ihrem Grund melden "
+"können."
 msgstr "The driver shall be able to report a failed delivery with its reason."
 

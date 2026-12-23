@@ -25,9 +25,7 @@ msgid "RQ#1240 Höchstens eine Privatfahrt pro Woche"
 msgstr ""
 
 #: ../../source/elements/1240.md:8
-msgid ""
-"Eine Fahrerin oder ein Fahrer sollte höchstens eine Privatfahrt pro Woche"
-" buchen."
+msgid "Fahrer:innen sollten höchstens eine Privatfahrt pro Woche buchen."
 msgstr "A driver should book at most one private trip per week."
 
 #: ../../source/elements/1240.md:10

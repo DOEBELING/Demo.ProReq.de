@@ -140,9 +140,7 @@ msgid "Use-Case-Diagramm"
 msgstr ""
 
 #: ../../source/elements/1310.md:128 ../../source/elements/1310.md:151
-msgid ""
-"[PE#1302 Disponentin oder "
-"Disponent](../Actors/Disponentin_oder_Disponent_1302.md)"
+msgid "[PE#1302 Disponent:in](../Actors/Disponent_in_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:129 ../../source/elements/1310.md:133
@@ -163,7 +161,7 @@ msgstr ""
 
 #: ../../source/elements/1310.md:132 ../../source/elements/1310.md:138
 #: ../../source/elements/1310.md:144
-msgid "[PE#1301 Fahrerin oder Fahrer](../Actors/Fahrerin_oder_Fahrer_1301.md)"
+msgid "[PE#1301 Fahrer:in](../Actors/Fahrer_in_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:134 ../../source/elements/1310.md:149
@@ -258,7 +256,7 @@ msgstr ""
 
 #: ../../source/elements/1310.md:196
 msgid ""
-"[Fahrerin oder Fahrer<sup "
-"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrerin_oder_Fahrer_1301.md)"
+"[Fahrer:in<sup "
+"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrer_in_1301.md)"
 msgstr ""
 

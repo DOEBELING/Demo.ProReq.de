@@ -21,7 +21,7 @@ Die Seite nennt die konkrete Technik der Lösung. Vorgaben des Kunden stehen in 
 
 ## Mengen
 
-- 38 Fahrzeuge, 52 Fahrerinnen und Fahrer, drei Personen in der Disposition, dazu Fuhrparkleitung und Buchhaltung.
+- 38 Fahrzeuge, 52 Fahrer:innen, drei Personen in der Disposition, dazu Fuhrparkleitung und Buchhaltung.
 - Etwa 40 Strafzettel im Monat und bis zu 30 Buchungen in der halben Stunde vor 7 Uhr.
 - Zwei Server der Container-Plattform für das Backend; Test und Abnahme teilen sich einen dritten.
 

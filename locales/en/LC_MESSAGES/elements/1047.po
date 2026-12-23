@@ -27,7 +27,7 @@ msgstr ""
 #: ../../../../../elements/1000-1999/1047.md:10
 msgid ""
 "Die Fuhrparkliste und Strafzettel des Kurierdienstes enthalten Namen von "
-"Fahrerinnen und Fahrern. Für diese Daten gilt im Projekt:"
+"Fahrer:innen. Für diese Daten gilt im Projekt:"
 msgstr ""
 "The courier service's fleet list and tickets contain the names of "
 "drivers. For this data, the following applies in the project:"

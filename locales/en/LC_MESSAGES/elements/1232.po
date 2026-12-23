@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1232.md:8
 msgid ""
-"Die Fuhrparkleitung muss den Führerschein jeder Fahrerin und jedes "
-"Fahrers spätestens alle 6 Monate kontrollieren."
+"Die Fuhrparkleitung muss den Führerschein aller Fahrer:innen spätestens "
+"alle 6 Monate kontrollieren."
 msgstr ""
 "Fleet management shall check the driving licence of every driver at least"
 " every 6 months."

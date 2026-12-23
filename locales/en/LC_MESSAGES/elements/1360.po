@@ -248,8 +248,8 @@ msgstr ""
 
 #: ../../source/elements/1360.md:61
 msgid ""
-"Die Fuhrpark-App muss die Angaben zur Fahrerin oder zum Fahrer für die "
-"Antwort an die Bußgeldstelle aus den Stammdaten vorausfüllen."
+"Die Fuhrpark-App muss die Angaben zum Fahrer zur Tatzeit für die Antwort an"
+" die Bußgeldstelle aus den Stammdaten vorausfüllen."
 msgstr ""
 "The Fleet App shall fill in the details of the driver for the answer to "
 "the fine office in advance from the master data."

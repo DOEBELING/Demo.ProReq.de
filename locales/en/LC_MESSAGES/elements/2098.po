@@ -75,8 +75,8 @@ msgstr ""
 
 #: ../../source/elements/2098.md:45
 msgid ""
-"[Die Fahrerin oder der Fahrer muss eine gescheiterte Zustellung mit ihrem"
-" Grund melden können.](2085.md)"
+"[Fahrer:innen müssen eine gescheiterte Zustellung mit ihrem Grund melden "
+"können.](2085.md)"
 msgstr ""
 "[The driver shall be able to report a failed delivery with its "
 "reason.](2085.md)"
@@ -151,8 +151,8 @@ msgstr ""
 
 #: ../../source/elements/2098.md:63
 msgid ""
-"[Die Fuhrpark-App muss der Fahrerin oder dem Fahrer die Entscheidung des "
-"Geschäftskunden zeigen.](2087.md)"
+"[Die Fuhrpark-App muss Fahrer:innen die Entscheidung des Geschäftskunden "
+"zeigen.](2087.md)"
 msgstr ""
 "[The Fleet App shall show the driver the decision of the business "
 "customer.](2087.md)"

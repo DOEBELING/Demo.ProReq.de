@@ -16,12 +16,12 @@ ProReq schreibt die Verbindlichkeit über das Modalverb, nicht über ein Feld (D
 | sollte | should | gewünscht, aber nicht verbindlich |
 | kann | may | erlaubt, aber nicht gefordert |
 
-Die Satzschablone lautet: `[Wenn <Bedingung>,] <Subjekt> muss|sollte|kann [<Objekt>] <Verb> [<Maß>].`
+Die Satzschablone lautet: `[Wenn <Bedingung>,] <Subjekt> muss|sollte|kann [<Objekt>] <Verb> [<Maß>].` Steht das Subjekt im Plural, heißt es „müssen“, „sollten“ und „können“.
 
 Beispiele:
 
-- „Die Fahrerin oder der Fahrer muss ein freies Fahrzeug für einen Zeitraum buchen können.“
+- „Fahrer:innen müssen ein freies Fahrzeug für einen Zeitraum buchen können.“
 - „Wenn ein Strafzettel hochgeladen ist, muss die Fuhrpark-App die Buchung zur Tatzeit innerhalb von zwei Sekunden anzeigen.“
-- „Die Disponentin oder der Disponent sollte eine Reservierung bis zu vier Wochen im Voraus anlegen können.“
+- „Disponent:innen sollten eine Reservierung bis zu vier Wochen im Voraus anlegen können.“
 
 Nicht verwendet werden „soll“, „wird“, „darf“ und „hat zu“, weil sie zwischen Pflicht und Absicht schwanken. Ein Verbot heißt „darf nicht“ und ist eine Pflicht: „Die Fuhrpark-App darf die Rangliste nur der Fuhrparkleitung zeigen.“ Besser ist meist der positive Satz mit „muss“ (DPR#112).

@@ -26,17 +26,17 @@ msgstr ""
 
 #: ../../source-de/elements/1929.md:11
 msgid ""
-"Die App muss in der Auswertung den Teamwert aller Fahrerinnen und Fahrer "
-"ohne Namen zeigen."
+"Die App muss in der Auswertung den Teamwert aller Fahrer:innen ohne Namen "
+"zeigen."
 msgstr ""
 "In the evaluation, the app shall show the team value of all drivers "
 "without names."
 
 #: ../../../../../de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Tempoverstoesse_auswerten/Eigene_Verstoesse/Anonymen_Teamwert_anzeigen_1929.md:16
 msgid ""
-"Der Teamwert ist die Zahl der Tempoverstöße des Vormonats je 100 Fahrten."
-" Er erscheint erst ab fünf Fahrerinnen und Fahrern, damit niemand "
-"zurückzurechnen ist (CX#1766)."
+"Der Teamwert ist die Zahl der Tempoverstöße des Vormonats je 100 Fahrten. "
+"Er erscheint erst ab fünf Fahrer:innen, damit niemand zurückzurechnen ist "
+"(CX#1766)."
 msgstr ""
 "The team value is the number of speeding violations of the previous month"
 " per 100 trips. It appears only from five drivers on, so that nobody can "

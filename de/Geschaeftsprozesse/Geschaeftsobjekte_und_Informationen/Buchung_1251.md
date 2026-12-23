@@ -3,7 +3,7 @@ id: 1251
 type: glossary_term
 title: Buchung
 kind: business_object
-definition: Die Zusage eines Fahrzeugs an eine Fahrerin oder einen Fahrer für einen Zeitraum, als Dienstfahrt oder als Privatfahrt.
+definition: Die Zusage eines Fahrzeugs an eine Person aus dem Fahrdienst für einen Zeitraum, als Dienstfahrt oder als Privatfahrt.
 states: [angelegt, laufend, beendet, storniert]
 status: approved
 links: {}

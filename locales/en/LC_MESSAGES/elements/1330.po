@@ -304,8 +304,8 @@ msgstr ""
 
 #: ../../source/elements/1330.md:61
 msgid ""
-"Die Fahrerin oder der Fahrer muss alle Fahrzeuge sehen können, die zum "
-"aktuellen Zeitpunkt frei sind."
+"Fahrer:innen müssen alle Fahrzeuge sehen können, die zum aktuellen "
+"Zeitpunkt frei sind."
 msgstr ""
 "The driver shall be able to see all vehicles that are free at the current"
 " time."
@@ -359,8 +359,7 @@ msgstr ""
 
 #: ../../source/elements/1330.md:66
 msgid ""
-"Die Fahrerin oder der Fahrer muss beim Buchen das geplante Ende der Fahrt"
-" angeben."
+"Fahrer:innen müssen beim Buchen das geplante Ende der Fahrt angeben."
 msgstr "When booking, the driver shall enter the planned end of the trip."
 
 #: ../../source/elements/1330.md:70
@@ -372,8 +371,7 @@ msgstr ""
 
 #: ../../source/elements/1330.md:71
 msgid ""
-"Die Fahrerin oder der Fahrer muss ein freies Fahrzeug für einen Zeitraum "
-"buchen können."
+"Fahrer:innen müssen ein freies Fahrzeug für einen Zeitraum buchen können."
 msgstr "The driver shall be able to book a free vehicle for a period of time."
 
 #: ../../source/elements/1330.md:75
@@ -400,8 +398,7 @@ msgstr ""
 
 #: ../../source/elements/1330.md:81
 msgid ""
-"Die Fahrerin oder der Fahrer muss eine Buchung als Privatfahrt "
-"kennzeichnen können."
+"Fahrer:innen müssen eine Buchung als Privatfahrt kennzeichnen können."
 msgstr "The driver shall be able to mark a booking as a private trip."
 
 #: ../../source/elements/1330.md:83 ../../source/elements/1330.md:97
@@ -489,8 +486,8 @@ msgstr ""
 
 #: ../../source/elements/1330.md:104
 msgid ""
-"Die Fahrerin oder der Fahrer muss ein gebuchtes Fahrzeug bei der Abfahrt "
-"in der Fuhrpark-App übernehmen können."
+"Fahrer:innen müssen ein gebuchtes Fahrzeug bei der Abfahrt in der "
+"Fuhrpark-App übernehmen können."
 msgstr ""
 "The driver shall be able to take over a booked vehicle in the Fleet App "
 "when leaving."

@@ -207,8 +207,7 @@ msgstr ""
 
 #: ../../source/project-management/slices/1575.md:65
 msgid ""
-"Die Fahrerin oder der Fahrer muss die eigene laufende Buchung jederzeit "
-"beenden können."
+"Fahrer:innen müssen die eigene laufende Buchung jederzeit beenden können."
 msgstr "The driver shall be able to end their own current booking at any time."
 
 #: ../../source/project-management/slices/1575.md:66
@@ -278,9 +277,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1575.md:75
 msgid ""
-"Wenn die Fahrerin oder der Fahrer eine Buchung beendet, muss die "
-"Fuhrpark-App das Fahrzeug innerhalb von 10 Sekunden für neue Buchungen "
-"freigeben."
+"Wenn Fahrer:innen eine Buchung beenden, muss die Fuhrpark-App das Fahrzeug "
+"innerhalb von 10 Sekunden für neue Buchungen freigeben."
 msgstr ""
 "When the driver ends a booking, the Fleet App shall release the vehicle "
 "for new bookings within 10 seconds."
@@ -298,8 +296,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1575.md:85
 msgid ""
-"Die Fahrerin oder der Fahrer muss bei der Rückgabe einen Schaden mit bis "
-"zu fünf Fotos melden können."
+"Fahrer:innen müssen bei der Rückgabe einen Schaden mit bis zu fünf Fotos "
+"melden können."
 msgstr ""
 "On return, the driver shall be able to report damage with up to five "
 "photos."
@@ -346,8 +344,8 @@ msgstr ""
 
 #: ../../source/project-management/slices/1575.md:100
 msgid ""
-"Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App "
-"die Fahrerin oder den Fahrer per Push-Nachricht an die Rückgabe erinnern."
+"Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App die"
+" buchende Person per Push-Nachricht an die Rückgabe erinnern."
 msgstr ""
 "If a booking has been over for 15 minutes, the Fleet App shall remind the"
 " driver to return the vehicle by push message."

@@ -13,4 +13,4 @@ links:
   supports_goal: [1222]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/46
 ---
-Die Fahrerin oder der Fahrer sieht nur die eigenen Verstöße und den Teamwert. Hier meldet sie sich auch für den Schutzengel des Monats an.
+Fahrer:innen sehen nur die eigenen Verstöße und den Teamwert. Hier melden sie sich auch für den Schutzengel des Monats an.

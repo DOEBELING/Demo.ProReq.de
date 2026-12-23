@@ -52,9 +52,9 @@ msgstr ""
 
 #: ../../source-de/elements/1916.md:20
 msgid ""
-"Die Liste kommt als CSV-Datei einmal im Monat und passt in den Import der"
-" Lohnbuchhaltung., Ein Fall ohne Namen der Fahrerin oder des Fahrers wird"
-" nicht abgeschlossen."
+"Die Liste kommt als CSV-Datei einmal im Monat und passt in den Import der "
+"Lohnbuchhaltung., Ein Fall ohne Namen des Fahrers zur Tatzeit wird nicht "
+"abgeschlossen."
 msgstr ""
 "The list comes once a month as a CSV file and fits the import of the "
 "payroll., A case without the name of the driver is not closed."

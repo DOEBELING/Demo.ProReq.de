@@ -251,8 +251,7 @@ msgstr ""
 
 #: ../../source/elements/1341.md:63
 msgid ""
-"Die Disponentin oder der Disponent muss das Ende einer laufenden Buchung "
-"verschieben können."
+"Disponent:innen müssen das Ende einer laufenden Buchung verschieben können."
 msgstr "The dispatcher shall be able to move the end of a running booking."
 
 #~ msgid ""

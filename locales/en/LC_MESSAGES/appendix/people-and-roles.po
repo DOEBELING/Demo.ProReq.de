@@ -361,7 +361,7 @@ msgstr ""
 
 #: ../../source/appendix/people-and-roles.md:101
 #: ../../source/appendix/people-and-roles.md:108
-msgid "[PE#1120 Kurierfahrerinnen und Kurierfahrer](../elements/1120.md)"
+msgid "[PE#1120 Kurierfahrer:innen](../elements/1120.md)"
 msgstr ""
 
 #: ../../source/appendix/people-and-roles.md:102

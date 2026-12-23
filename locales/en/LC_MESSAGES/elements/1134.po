@@ -26,9 +26,9 @@ msgstr ""
 
 #: ../../../../../elements/1000-1999/1134.md:10
 msgid ""
-"Die Fahrerinnen und Fahrer fürchten, dass eine App sie überwacht und vor "
-"allen bloßstellt. Sie wollen sehen, was über sie gespeichert ist und wer "
-"es sieht. Wer sicher fährt, will dafür auch einmal gelobt werden."
+"Die Fahrer:innen fürchten, dass eine App sie überwacht und vor allen "
+"bloßstellt. Sie wollen sehen, was über sie gespeichert ist und wer es "
+"sieht. Wer sicher fährt, will dafür auch einmal gelobt werden."
 msgstr ""
 "The drivers fear that an app watches them and exposes them in front of "
 "everyone. They want to see what is stored about them and who sees it. "
@@ -64,8 +64,8 @@ msgstr ""
 
 #: ../../source/elements/1134.md:42
 msgid ""
-"[Kurierfahrerinnen und Kurierfahrer<sup "
-"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrerinnen_und_Kurierfahrer_1120.md)"
+"[Kurierfahrer:innen<sup "
+"class=\"proreq-id\">PE#1120</sup>](../Direkte_Bedarfstraeger/Kurierfahrer_innen_1120.md)"
 msgstr ""
 
 #: ../../source/elements/1134.md:43

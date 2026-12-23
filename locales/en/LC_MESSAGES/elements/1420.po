@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1420.md:8
 msgid ""
-"Die Disponentin oder der Disponent muss für jedes Fahrzeug sehen können, "
-"ob es frei, gebucht, reserviert oder gesperrt ist."
+"Disponent:innen müssen für jedes Fahrzeug sehen können, ob es frei, "
+"gebucht, reserviert oder gesperrt ist."
 msgstr ""
 "The dispatcher shall be able to see for each vehicle whether it is free, "
 "booked, reserved or blocked."

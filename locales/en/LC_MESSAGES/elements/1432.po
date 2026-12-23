@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1432.md:8
 msgid ""
-"Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App "
-"die Fahrerin oder den Fahrer per Push-Nachricht an die Rückgabe erinnern."
+"Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App die"
+" buchende Person per Push-Nachricht an die Rückgabe erinnern."
 msgstr ""
 "If a booking has been over for 15 minutes, the Fleet App shall remind the"
 " driver to return the vehicle by push message."

@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1462.md:8
 msgid ""
-"Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je "
-"Fahrerin und Fahrer auswerten können."
+"Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je Person "
+"auswerten können."
 msgstr ""
 "Fleet management shall be able to evaluate the speeding violations of a "
 "calendar month per driver."

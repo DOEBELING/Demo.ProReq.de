@@ -2,7 +2,7 @@
 id: 1928
 type: requirement
 title: Teilnahme am Schutzengel widerrufen
-statement: Die Fahrerin oder der Fahrer muss die Teilnahme am „Schutzengel des Monats“ jederzeit mit einem Tipp widerrufen können.
+statement: Fahrer:innen müssen die Teilnahme am „Schutzengel des Monats“ jederzeit mit einem Tipp widerrufen können.
 home_topic: app-schutzengel
 level: system
 classification: stakeholder

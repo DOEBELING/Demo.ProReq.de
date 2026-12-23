@@ -10,7 +10,7 @@ Diese Seite beschreibt, wie die Marke Bleifuß spricht und schreibt: Anrede, Ton
 | Kanal | Anrede |
 |---|---|
 | Fuhrpark-App, Push-Nachrichten, Aushänge im Depot | „du“ (RQ#1793) |
-| Briefe und Mails an Kundinnen und Kunden | „Sie“ |
+| Briefe und Mails an Kund:innen | „Sie“ |
 | Schreiben an Behörden, z. B. die Fahrerbenennung | „Sie“, sachlich, ohne Witz |
 
 ## Ton
@@ -26,7 +26,7 @@ Der Humor gilt der Marke, nie einer Person (RQ#1796). Ein Verstoß heißt „Ver
 
 ## Geschlechtergerechte Sprache
 
-Die Marke schreibt Paarformen oder neutrale Formen, nie ein Gendersternchen (RQ#1800). In der App ist die direkte Anrede oft der kürzeste Weg: „Dein Fahrzeug“ statt „Fahrzeug der Fahrerin oder des Fahrers“.
+Die Marke schreibt neutrale Formen oder den Doppelpunkt, nie Paarformen oder ein Gendersternchen (RQ#1800). In der App ist die direkte Anrede oft der kürzeste Weg: „Dein Fahrzeug“ statt „Fahrzeug der Fahrer:innen“.
 
 ## Schreibweisen
 

@@ -1,8 +1,8 @@
 ---
 id: 1417
 type: requirement
-title: Für eine Fahrerin oder einen Fahrer reservieren
-statement: Die Disponentin oder der Disponent muss eine Reservierung einer bestimmten Fahrerin oder einem bestimmten Fahrer zuordnen können.
+title: Für bestimmte Fahrer:innen reservieren
+statement: Disponent:innen müssen eine Reservierung einer bestimmten Person zuordnen können.
 home_topic: app-reservieren
 level: system
 classification: stakeholder

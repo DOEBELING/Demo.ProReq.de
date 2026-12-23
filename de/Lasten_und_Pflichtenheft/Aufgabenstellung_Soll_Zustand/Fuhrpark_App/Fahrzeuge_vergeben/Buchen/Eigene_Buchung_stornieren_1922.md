@@ -2,7 +2,7 @@
 id: 1922
 type: requirement
 title: Eigene Buchung stornieren
-statement: Die Fahrerin oder der Fahrer muss eine eigene Buchung bis zum Beginn der Tour stornieren können.
+statement: Fahrer:innen müssen eine eigene Buchung bis zum Beginn der Tour stornieren können.
 home_topic: app-buchen
 level: system
 classification: stakeholder

@@ -26,8 +26,8 @@ msgstr ""
 
 #: ../../source/elements/1400.md:8
 msgid ""
-"Die Fahrerin oder der Fahrer muss alle Fahrzeuge sehen können, die zum "
-"aktuellen Zeitpunkt frei sind."
+"Fahrer:innen müssen alle Fahrzeuge sehen können, die zum aktuellen "
+"Zeitpunkt frei sind."
 msgstr ""
 "The driver shall be able to see all vehicles that are free at the current"
 " time."

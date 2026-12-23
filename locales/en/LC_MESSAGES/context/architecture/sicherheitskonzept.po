@@ -103,10 +103,9 @@ msgstr "The rights are in the backend"
 
 #: ../../source/context/architecture/08-sicherheitskonzept.md:20
 msgid ""
-"Die App zeigt nur, was das Backend ihr liefert. Fragt eine Fahrerin oder "
-"ein Fahrer fremde Verstöße direkt an der Schnittstelle ab, weist das "
-"Backend die Anfrage ab (RQ#1644). Ein Test der Schnittstelle prüft das "
-"vor jeder Abnahme."
+"Die App zeigt nur, was das Backend ihr liefert. Fragen Fahrer:innen fremde "
+"Verstöße direkt an der Schnittstelle ab, weist das Backend die Anfrage ab "
+"(RQ#1644). Ein Test der Schnittstelle prüft das vor jeder Abnahme."
 msgstr ""
 "The app shows only what the backend delivers to it. If a driver asks the "
 "interface directly for other people's violations, the backend rejects the"

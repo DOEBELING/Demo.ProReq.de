@@ -108,7 +108,7 @@ msgstr ""
 msgid ""
 "[RQ#1796 Witze nie auf Kosten einer Person](../elements/1796.md): Ein "
 "Wortspiel mit „Bleifuß“ meint immer die Marke oder den Kurierdienst, nie "
-"eine einzelne Fahrerin oder einen einzelnen Fahrer."
+"einzelne Fahrer:innen."
 msgstr ""
 "[RQ#1796 Never joke at a person's expense](../elements/1796.md): A pun on"
 " “Bleifuß” always means the brand or the courier service, never a single "
@@ -144,13 +144,14 @@ msgstr ""
 
 #: ../../source-de/communication-strategy/briefing.md:23
 msgid ""
-"[RQ#1800 Geschlechtergerechte Texte in der App](../elements/1800.md): "
-"Texte der Marke nennen Gruppen in der Paarform oder einer neutralen Form "
-"und verwenden kein Gendersternchen und keinen Doppelpunkt im Wort."
+"[RQ#1800 Geschlechtergerechte Texte in der App](../elements/1800.md): Texte"
+" der Marke nennen Gruppen in einer neutralen Form oder mit Doppelpunkt, z. "
+"B. „Fahrer:innen“, und verwenden weder die Paarform noch ein "
+"Gendersternchen."
 msgstr ""
 "[RQ#1800 Gender-fair texts in the app](../elements/1800.md): Brand texts "
-"name groups with the pair form or a neutral form and use no gender star "
-"and no colon inside the word."
+"name groups in a neutral form or with a colon, e.g. “Fahrer:innen” "
+"(drivers), and use neither the pair form nor a gender star."
 
 #: ../../source-de/communication-strategy/briefing.md:24
 msgid ""
@@ -231,7 +232,7 @@ msgstr ""
 "strategy/situation_analysis.md)"
 
 #: ../../source-de/communication-strategy/briefing.md:35
-msgid "[PE#1120 Kurierfahrerinnen und Kurierfahrer](../elements/1120.md)"
+msgid "[PE#1120 Kurierfahrer:innen](../elements/1120.md)"
 msgstr ""
 
 #: ../../source-de/communication-strategy/briefing.md:36
@@ -699,8 +700,7 @@ msgstr ""
 
 #: ../../source-de/communication-strategy/briefing.md:132
 msgid ""
-"Ein Fall ohne Namen der Fahrerin oder des Fahrers wird nicht "
-"abgeschlossen."
+"Ein Fall ohne Namen des Fahrers zur Tatzeit wird nicht abgeschlossen."
 msgstr "A case without the name of the driver is not closed."
 
 #: ../../source-de/communication-strategy/briefing.md:133

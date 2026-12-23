@@ -21,7 +21,7 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1302.md:3
-msgid "PE#1302 Disponentin oder Disponent"
+msgid "PE#1302 Disponent:in"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1302.md:9

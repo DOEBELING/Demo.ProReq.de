@@ -2,7 +2,7 @@
 id: 1427
 type: requirement
 title: Buchung beenden
-statement: Die Fahrerin oder der Fahrer muss die eigene laufende Buchung jederzeit beenden können.
+statement: Fahrer:innen müssen die eigene laufende Buchung jederzeit beenden können.
 home_topic: app-rueckgabe
 level: system
 classification: stakeholder

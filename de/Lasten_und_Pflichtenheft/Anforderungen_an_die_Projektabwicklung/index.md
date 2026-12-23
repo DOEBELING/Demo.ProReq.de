@@ -30,7 +30,7 @@ Die Seite sagt, was der Kurierdienst von der Projektabwicklung verlangt und was 
 | Zugang zum GitLab und zur Container-Plattform für das Team | April 2026 |
 | 40 alte Bescheide zur Erprobung der Texterkennung | April 2026 |
 | Testmandant des Firmenkontos | Mai 2026 |
-| Firmenkonto mit zweitem Faktor für alle Fahrerinnen und Fahrer (RQ#1622) | August 2026 |
+| Firmenkonto mit zweitem Faktor für alle Fahrer:innen (RQ#1622) | August 2026 |
 | Schlüsselbrett mit nummerierten Haken, je Fahrzeug einer (RQ#1620) | vor dem Probebetrieb im September 2026 |
 
 Fehlt eine Beistellung, verschiebt sich der Termin, der von ihr abhängt.

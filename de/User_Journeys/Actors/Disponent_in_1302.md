@@ -1,7 +1,7 @@
 ---
 id: 1302
 type: person_group
-title: Disponentin oder Disponent
+title: Disponent:in
 kind: actor
 status: pre_approved
 links: {}

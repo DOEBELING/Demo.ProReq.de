@@ -125,7 +125,7 @@ msgstr "Courier driver, Kurierdienst Bleifuß GmbH"
 
 #: ../../source/architecture/01-introduction-and-goals.md:35
 #: ../../source/architecture/01-introduction-and-goals.md:40
-msgid "[PE#1120 Kurierfahrerinnen und Kurierfahrer](../elements/1120.md)"
+msgid "[PE#1120 Kurierfahrer:innen](../elements/1120.md)"
 msgstr ""
 
 #: ../../source/architecture/01-introduction-and-goals.md:36

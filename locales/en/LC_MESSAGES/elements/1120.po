@@ -21,17 +21,17 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/elements/1120.md:3
-msgid "PE#1120 Kurierfahrerinnen und Kurierfahrer"
+msgid "PE#1120 Kurierfahrer:innen"
 msgstr ""
 
 #: ../../../../../elements/1000-1999/1120.md:15
 msgid ""
-"Die 52 Fahrerinnen und Fahrer holen morgens ein Fahrzeug im Depot und "
-"bringen es abends zurück. Viele kommen kurz vor dem Start der Tour und "
-"wollen ohne Umweg losfahren. Ein Smartphone hat jede und jeder; Apps "
-"nutzen sie zum Navigieren und für die Lieferscheine. Einige haben schon "
-"Anhörungsbögen bekommen. Das Gerücht vom Ranking „Bleifuß des Monats“ hat"
-" viele misstrauisch gemacht."
+"Die 52 Fahrer:innen holen morgens ein Fahrzeug im Depot und bringen es "
+"abends zurück. Viele kommen kurz vor dem Start der Tour und wollen ohne "
+"Umweg losfahren. Ein Smartphone hat jede und jeder; Apps nutzen sie zum "
+"Navigieren und für die Lieferscheine. Einige haben schon Anhörungsbögen "
+"bekommen. Das Gerücht vom Ranking „Bleifuß des Monats“ hat viele "
+"misstrauisch gemacht."
 msgstr ""
 "The 52 drivers pick up a vehicle at the depot in the morning and bring it"
 " back in the evening. Many arrive shortly before the route starts and "
@@ -124,8 +124,8 @@ msgstr ""
 
 #: ../../source/elements/1120.md:57
 msgid ""
-"[Fahrerin oder Fahrer<sup "
-"class=\"proreq-id\">PE#1301</sup>](../../User_Journeys/Actors/Fahrerin_oder_Fahrer_1301.md)"
+"[Fahrer:in<sup "
+"class=\"proreq-id\">PE#1301</sup>](../../User_Journeys/Actors/Fahrer_in_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:58
@@ -207,8 +207,8 @@ msgstr ""
 
 #: ../../source/elements/1120.md:82
 msgid ""
-"[Fahrerinnen und Fahrer nutzen die App "
-"nicht](../../Projektorganisation/Risiken/Fahrerinnen_und_Fahrer_nutzen_die_App_nicht_1052.md)"
+"[Fahrer:innen nutzen die App "
+"nicht](../../Projektorganisation/Risiken/Fahrer_innen_nutzen_die_App_nicht_1052.md)"
 msgstr ""
 
 #: ../../source/elements/1120.md:84
