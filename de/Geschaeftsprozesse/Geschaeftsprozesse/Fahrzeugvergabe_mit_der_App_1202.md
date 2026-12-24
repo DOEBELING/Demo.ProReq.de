@@ -7,7 +7,7 @@ primary_actor: 1301
 trigger: Fahrer:innen brauchen für die nächste Tour ein Fahrzeug.
 goal: Jede Tour startet mit einem gebuchten Fahrzeug, und niemand sucht mehr nach Schlüsseln.
 success: Das Fahrzeug steht wieder bereit, und die Buchung zeigt lückenlos, wer es hatte.
-status: approved
+status: specified
 links:
   ordered_children: [1320, 1322, 1321, 1323]
   supporting_actor: [1302]
@@ -18,6 +18,6 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/24
 ---
 Fahrer:innen suchen und buchen ihr Fahrzeug selbst in der Fuhrpark-App. Die Disposition sieht jederzeit, wer welches Fahrzeug gebucht oder reserviert hat, und muss dafür niemanden anrufen.
 
-Heute lässt die Fuhrpark-App eine Reservierung nur für denselben Tag zu. Über die Reservierung am Vortag entscheidet Petra Wendel im Januar 2027 (CO#1062).
+Heute lässt die Fuhrpark-App eine Reservierung nur für denselben Tag zu. Die Reservierung am Vortag kommt mit Version v2 (CO#1062).
 
 Jeder Schlüssel hat einen festen, nummerierten Haken. Das alte Schlüsselbrett mit Zettel bleibt nach dem Start drei Monate als Rückfallebene (siehe Veränderung und Übergang).

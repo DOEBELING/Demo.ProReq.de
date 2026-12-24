@@ -3,13 +3,13 @@ id: 1415
 type: requirement
 title: Reservierung für denselben Tag
 statement: Disponent:innen müssen ein Fahrzeug für einen Beginn am selben Tag reservieren können.
-description: Eine Reservierung über Nacht ist offen (CO#1062).
+description: Ab Version v2 kommt die Reservierung für den nächsten Tag dazu (RQ#2238).
 home_topic: app-reservieren
 level: system
 classification: stakeholder
 kano: basic
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: verified
   missing: null

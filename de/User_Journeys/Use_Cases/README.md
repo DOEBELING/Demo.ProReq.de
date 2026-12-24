@@ -16,9 +16,10 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1332](Kein_Fahrzeug_frei_1332.md) | ↳ Kein Fahrzeug frei | specified |
 | [FL#1333](Schluessel_haengt_nicht_am_Haken_1333.md) | ↳ Schlüssel hängt nicht am Haken | specified |
 | [FL#2230](Buchung_vor_der_Tour_stornieren_2230.md) | ↳ Buchung vor der Tour stornieren | draft |
-| [UC#1321](Fahrzeug_reservieren_1321.md) | Fahrzeug reservieren | approved |
+| [UC#1321](Fahrzeug_reservieren_1321.md) | Fahrzeug reservieren | specified |
 | [FL#1335](Fahrzeug_fuer_eine_geplante_Tour_reservieren_1335.md) | ↳ Fahrzeug für eine geplante Tour reservieren | approved |
 | [FL#1336](Wunschfahrzeug_ist_schon_vergeben_1336.md) | ↳ Wunschfahrzeug ist schon vergeben | approved |
+| [FL#2239](Fahrzeug_fuer_den_naechsten_Morgen_reservieren_2239.md) | ↳ Fahrzeug für den nächsten Morgen reservieren | draft |
 | [UC#1322](Fuhrpark_Uebersicht_ansehen_1322.md) | Fuhrpark-Übersicht ansehen | approved |
 | [FL#1340](Den_Fuhrpark_auf_einen_Blick_sehen_1340.md) | ↳ Den Fuhrpark auf einen Blick sehen | approved |
 | [FL#1341](Fahrzeug_ist_ueberfaellig_1341.md) | ↳ Fahrzeug ist überfällig | approved |

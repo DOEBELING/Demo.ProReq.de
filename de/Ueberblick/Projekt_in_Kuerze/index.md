@@ -11,16 +11,17 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/3
 
 ### Bonuspunkte für jede Bestellung
 
-Die Vertriebsleiterin hat am Wochenende mit einer KI einen Prototyp gebaut: Wer bestellt, sammelt Punkte. Alle finden ihn toll. Acht Seiten zeigen, was der Prototyp nicht fragt und wie aus der Idee eine Lösung wird, die Kunden annehmen dürfen.
+Die Vertriebsleiterin hat am Wochenende mit einer KI einen Prototyp gebaut: Wer bestellt, sammelt Punkte. Alle finden ihn toll. Neun Seiten zeigen, was der Prototyp nicht fragt und wie aus der Idee eine Lösung wird, die Kunden annehmen dürfen.
 
 1. **Die Idee:** {need}`Bonuspunkte für jede Bestellung <2135>`. Der Änderungsantrag hält den Wunsch in den Worten der Vertriebsleiterin fest, mit einer Skizze des Prototyps.
 2. **Die Vorführung:** {need}`Ines zeigt ihren Prototyp <2136>`. Eine Kundin und die Buchhaltung stellen zwei Fragen, und das Protokoll führt zu allem, was daraus entstanden ist.
-3. **Der Konflikt:** {need}`Wem gehört ein Bonus? <2137>` Drei Möglichkeiten mit ihren Folgen, eine Empfehlung und ein Termin für die Entscheidung.
+3. **Der Konflikt:** {need}`Wem gehört ein Bonus? <2137>` Drei Möglichkeiten mit ihren Folgen, eine Empfehlung und am Ende eine Entscheidung.
 4. **Die Zielgruppe:** {need}`Die Schnellfreigeber <2046>`. Ihr Motiv ist eine Rechnung ohne Rückfrage, keine Prämie.
 5. **Die Marke:** {need}`Keine Spielerei im Arbeitsablauf <2139>`. Ein springender Punktezähler passt nicht zu „Schnell. Aber nicht zu schnell.“
 6. **Die Anforderung:** {need}`Treuebonus auf der Sammelrechnung <2142>`. Aus Punkten für die Person wird eine Gutschrift für die Firma.
 7. **Die Architektur:** {need}`Der Treuebonus entsteht in der Abrechnung <2144>`. Warum das Kundenportal kein Punktekonto braucht.
 8. **Der Testfall:** {need}`Die 20. Sendung im Monat <2145>`. Zwei Konten zeigen, ob die Gutschrift genau dann kommt, wenn sie soll.
+9. **Das Ende:** {need}`Heiko entscheidet vor Weihnachten <2237>`. Der Geschäftsführer wählt die Gutschrift für die Firma, drei Wochen vor dem Termin.
 
 ### Rangliste der Raser
 
@@ -36,15 +37,17 @@ Der Geschäftsführer will jeden Monat öffentlich zeigen, wer am häufigsten zu
 
 ### War das nicht im Preis drin?
 
-Kurz vor Weihnachten ruft der Geschäftsführer an: Eine Funktion fehlt, und er hält sie für bezahlt. Sieben Seiten zeigen, wie das freigegebene Konzept die Frage in einem Telefonat klärt, ohne Streit und ohne alte E-Mails.
+Kurz vor Weihnachten ruft der Geschäftsführer an: Eine Funktion fehlt, und er hält sie für bezahlt. Neun Seiten zeigen, wie das freigegebene Konzept die Frage in einem Telefonat klärt und wie aus dem Wunsch ein Auftrag wird. Beide Stände des Vertrags sind Baselines. Du öffnest sie oben im Menü „Stand“: den vom 12. Mai und den vom 23. Dezember 2026.
 
 1. **Der Anruf:** {need}`„War das nicht im Preis drin?“ <2149>`. Das Protokoll hält fest, was besprochen war und was beauftragt.
-2. **Der Vertrag:** {need}`Lieferung des Konzepts <1944>`. Der freigegebene Stand vom Mai ist Teil des Vertrags. Er gilt, nicht die Erinnerung.
+2. **Der Vertrag:** {need}`Lieferung des Konzepts <1944>`. Der freigegebene Stand vom Mai ist Teil des Vertrags. Er gilt, nicht die Erinnerung. Du findest ihn als Baseline 2026-05-12.
 3. **Die Zusage:** {need}`Reservierung für denselben Tag <1415>`. Ein Satz sagt, was die App können muss. Die Nacht steht nicht darin.
 4. **Der Testfall:** {need}`Fahrzeug für eine Fahrerin reservieren <1505>`. Er prüft auch die Grenze: Den nächsten Tag bietet die App nicht an.
-5. **Der Antrag:** {need}`Reservierung über Nacht für Frühtouren <1062>`. Zwei Personentage, die Folgen und eine Person, die entscheidet.
-6. **Der Termin:** {need}`Änderungsstopp im Weihnachtsgeschäft <1016>`. Fehler behebt das Team sofort, neue Funktionen kommen erst danach.
-7. **Die Abnahme:** {need}`Kriterien der Abnahme <1939>`. Die Abnahme von v1 hängt an Testfällen und Fehlern, nicht an neuen Wünschen.
+5. **Der Antrag:** {need}`Reservierung über Nacht für Frühtouren <1062>`. Zwei Personentage, die Folgen und die Entscheidung.
+6. **Der Auftrag:** {need}`Heiko entscheidet vor Weihnachten <2237>`. Diesmal steht es in einer Mail und nicht nur im Raum.
+7. **Die neue Zusage:** {need}`Reservierung für den nächsten Tag <2238>`. Sie steht nur im neuen Stand des Vertrags, der Baseline 2026-12-23.
+8. **Der Termin:** {need}`Änderungsstopp im Weihnachtsgeschäft <1016>`. Fehler behebt das Team sofort, neue Funktionen kommen erst danach.
+9. **Die Abnahme:** {need}`Kriterien der Abnahme <1939>`. Die Abnahme von v1 hängt an Testfällen und Fehlern, nicht an neuen Wünschen.
 
 ## Das Projekt
 

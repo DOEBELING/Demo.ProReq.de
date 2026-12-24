@@ -35,3 +35,4 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [EV#2149](War_das_nicht_im_Preis_drin_2149.md) | „War das nicht im Preis drin?“ | draft |
 | [EV#2198](Tag_der_offenen_Rampe_fuer_Geschaeftskunden_2198.md) | Tag der offenen Rampe für Geschäftskunden | idea |
 | [EV#2199](Siegerehrung_Bleifuss_des_Monats_2199.md) | Siegerehrung „Bleifuß des Monats“ | rejected |
+| [EV#2237](Heiko_entscheidet_vor_Weihnachten_2237.md) | Heiko entscheidet vor Weihnachten | draft |

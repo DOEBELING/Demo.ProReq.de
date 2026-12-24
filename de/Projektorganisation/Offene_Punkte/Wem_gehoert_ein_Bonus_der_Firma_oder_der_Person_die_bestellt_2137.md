@@ -2,7 +2,7 @@
 id: 2137
 type: open_point
 title: 'Wem gehört ein Bonus: der Firma oder der Person, die bestellt?'
-status: open
+status: resolved
 priority: 2
 category: business
 links:
@@ -18,6 +18,4 @@ Im Prototyp sammelt die Person, die bestellt. Zwei der zehn größten Geschäfts
 - **B:** Die Person sammelt Punkte. Folge: Großkunden müssen zustimmen, und das Portal braucht ein Punktekonto je Person.
 - **C:** Es gibt keinen Bonus. Folge: Der Vertrieb verliert ein Argument für die Gespräche im Frühjahr.
 
-**Vorläufige Annahme:** Option A, gültig bis zur Antwort.
-
-**Wer entscheidet:** Heiko Bleifuß (PE#1105) bis 15. Januar 2027.
+**Entscheidung:** Option A. Heiko Bleifuß (PE#1105) hat sie am 23. Dezember 2026 per Mail gewählt (EV#2237), drei Wochen vor dem Termin.
