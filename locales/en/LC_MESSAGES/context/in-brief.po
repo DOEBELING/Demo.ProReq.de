@@ -47,12 +47,12 @@ msgstr "Bonus points for every order"
 #: ../../source/context/in-brief.md:27
 msgid ""
 "Die Vertriebsleiterin hat am Wochenende mit einer KI einen Prototyp "
-"gebaut: Wer bestellt, sammelt Punkte. Alle finden ihn toll. Acht Seiten "
+"gebaut: Wer bestellt, sammelt Punkte. Alle finden ihn toll. Neun Seiten "
 "zeigen, was der Prototyp nicht fragt und wie aus der Idee eine Lösung "
 "wird, die Kunden annehmen dürfen."
 msgstr ""
 "At the weekend, the head of sales built a prototype with an AI: whoever "
-"orders collects points. Everybody loves it. Eight pages show what the "
+"orders collects points. Everybody loves it. Nine pages show what the "
 "prototype does not ask, and how the idea becomes a solution that "
 "customers may accept."
 
@@ -82,10 +82,10 @@ msgstr ""
 #, python-brace-format
 msgid ""
 "**Der Konflikt:** {need}`Wem gehört ein Bonus? <2137>` Drei Möglichkeiten"
-" mit ihren Folgen, eine Empfehlung und ein Termin für die Entscheidung."
+" mit ihren Folgen, eine Empfehlung und am Ende eine Entscheidung."
 msgstr ""
 "**The conflict:** {need}`Who owns a bonus? <2137>` Three options with "
-"their consequences, a recommendation and a date for the decision."
+"their consequences, a recommendation and, in the end, a decision."
 
 #: ../../source/context/in-brief.md:32
 #, python-brace-format
@@ -131,6 +131,17 @@ msgid ""
 msgstr ""
 "**The test case:** {need}`The 20th shipment of the month <2145>`. Two "
 "accounts show whether the credit comes exactly when it should."
+
+#: ../../source/context/in-brief.md:37
+#, python-brace-format
+msgid ""
+"**Das Ende:** {need}`Heiko entscheidet vor Weihnachten <2237>`. Der "
+"Geschäftsführer wählt die Gutschrift für die Firma, drei Wochen vor dem "
+"Termin."
+msgstr ""
+"**The end:** {need}`Heiko decides before Christmas <2237>`. The managing "
+"director chooses the credit note for the company, three weeks before the "
+"date."
 
 #: ../../source/context/in-brief.md:38
 msgid "Rangliste der Raser"
@@ -227,17 +238,20 @@ msgstr ""
 msgid "War das nicht im Preis drin?"
 msgstr "Was that not part of the price?"
 
-#: ../../source/context/in-brief.md:52
+#: ../../source/context/in-brief.md:53
 msgid ""
 "Kurz vor Weihnachten ruft der Geschäftsführer an: Eine Funktion fehlt, "
-"und er hält sie für bezahlt. Sieben Seiten zeigen, wie das freigegebene "
-"Konzept die Frage in einem Telefonat klärt, ohne Streit und ohne alte "
-"E-Mails."
+"und er hält sie für bezahlt. Neun Seiten zeigen, wie das freigegebene "
+"Konzept die Frage in einem Telefonat klärt und wie aus dem Wunsch ein "
+"Auftrag wird. Beide Stände des Vertrags sind Baselines. Du öffnest sie "
+"oben im Menü „Stand“: den vom 12. Mai und den vom 23. Dezember 2026."
 msgstr ""
 "Shortly before Christmas the managing director calls: a function is "
-"missing, and he thinks he has paid for it. Seven pages show how the "
-"approved concept settles the question in one phone call, without a "
-"dispute and without old e-mails."
+"missing, and he thinks he has paid for it. Nine pages show how the "
+"approved concept settles the question in one phone call and how the wish "
+"becomes an order. Both states of the contract are baselines. You open "
+"them at the top in the menu “Edition”: the one of 12 May and the one of "
+"23 December 2026."
 
 #: ../../source/context/in-brief.md:54
 #, python-brace-format
@@ -248,14 +262,16 @@ msgstr ""
 "**The call:** {need}`\"Was that not part of the price?\" <2149>`. The "
 "minutes record what was talked about and what was ordered."
 
-#: ../../source/context/in-brief.md:55
+#: ../../source/context/in-brief.md:56
 #, python-brace-format
 msgid ""
 "**Der Vertrag:** {need}`Lieferung des Konzepts <1944>`. Der freigegebene "
-"Stand vom Mai ist Teil des Vertrags. Er gilt, nicht die Erinnerung."
+"Stand vom Mai ist Teil des Vertrags. Er gilt, nicht die Erinnerung. Du "
+"findest ihn als Baseline 2026-05-12."
 msgstr ""
 "**The contract:** {need}`Delivery of the concept <1944>`. The approved "
-"state of May is part of the contract. It counts, not the memory."
+"state of May is part of the contract. It counts, not the memory. You find"
+" it as the baseline 2026-05-12."
 
 #: ../../source/context/in-brief.md:56
 #, python-brace-format
@@ -275,14 +291,32 @@ msgstr ""
 "**The test case:** {need}`Reserve a vehicle for a driver <1505>`. It also"
 " checks the limit: the app does not offer the next day."
 
-#: ../../source/context/in-brief.md:58
+#: ../../source/context/in-brief.md:59
 #, python-brace-format
 msgid ""
 "**Der Antrag:** {need}`Reservierung über Nacht für Frühtouren <1062>`. "
-"Zwei Personentage, die Folgen und eine Person, die entscheidet."
+"Zwei Personentage, die Folgen und die Entscheidung."
 msgstr ""
 "**The request:** {need}`Reservation overnight for early routes <1062>`. "
-"Two person-days, the consequences and one person who decides."
+"Two person-days, the consequences and the decision."
+
+#: ../../source/context/in-brief.md:60
+#, python-brace-format
+msgid ""
+"**Der Auftrag:** {need}`Heiko entscheidet vor Weihnachten <2237>`. "
+"Diesmal steht es in einer Mail und nicht nur im Raum."
+msgstr ""
+"**The order:** {need}`Heiko decides before Christmas <2237>`. This time "
+"it is written in a mail and not only said in a room."
+
+#: ../../source/context/in-brief.md:61
+#, python-brace-format
+msgid ""
+"**Die neue Zusage:** {need}`Reservierung für den nächsten Tag <2238>`. "
+"Sie steht nur im neuen Stand des Vertrags, der Baseline 2026-12-23."
+msgstr ""
+"**The new promise:** {need}`Reservation for the next day <2238>`. It is "
+"only in the new state of the contract, the baseline 2026-12-23."
 
 #: ../../source/context/in-brief.md:59
 #, python-brace-format
@@ -308,11 +342,12 @@ msgstr "The project"
 
 #: ../../source/context/in-brief.md:64
 msgid ""
-"Der Kurierdienst Bleifuß GmbH in Nürnberg fährt mit 52 Kurierfahrer:innen, "
-"drei Personen in der Disposition und 38 Fahrzeugen: 30 Transportern und 8 "
-"elektrischen Kleinwagen. Bis 2026 hingen die Schlüssel am Brett im Depot, "
-"die Fahrzeuge standen in der Excel-Datei `Fuhrpark_FINAL_v7.xlsx`, und der "
-"Rest lief über das Telefon der Disposition."
+"Der Kurierdienst Bleifuß GmbH in Nürnberg fährt mit 52 "
+"Kurierfahrer:innen, drei Personen in der Disposition und 38 Fahrzeugen: "
+"30 Transportern und 8 elektrischen Kleinwagen. Bis 2026 hingen die "
+"Schlüssel am Brett im Depot, die Fahrzeuge standen in der Excel-Datei "
+"`Fuhrpark_FINAL_v7.xlsx`, und der Rest lief über das Telefon der "
+"Disposition."
 msgstr ""
 "Kurierdienst Bleifuß GmbH in Nuremberg runs 52 courier drivers, three "
 "people in dispatch and 38 vehicles: 30 vans and 8 small electric cars. "
@@ -349,21 +384,22 @@ msgstr ""
 
 #: ../../source/context/in-brief.md:70
 msgid ""
-"Das Projekt begann im Februar 2026 mit dem Kick-off (EV#1010). Das Konzept "
-"ist seit Mai 2026 freigegeben (EV#1011), Version v1 ist seit dem 5. Oktober"
-" 2026 im Einsatz (EV#1014). Version v2 folgt im April 2027 (EV#1017). Zur "
-"selben Zeit startet ein Kundenportal, in dem rund 600 Geschäftskunden ihre "
-"Kurierfahrten selbst beauftragen und ihre Sammelrechnung prüfen (GO#2043). "
-"Dass das Unternehmen ausgerechnet „Bleifuß“ heißt, ist der Familienname des"
-" Gründers und kein Programm."
+"Das Projekt begann im Februar 2026 mit dem Kick-off (EV#1010). Das "
+"Konzept ist seit Mai 2026 freigegeben (EV#1011), Version v1 ist seit dem "
+"5. Oktober 2026 im Einsatz (EV#1014). Version v2 folgt im April 2027 "
+"(EV#1017). Zur selben Zeit startet ein Kundenportal, in dem rund 600 "
+"Geschäftskunden ihre Kurierfahrten selbst beauftragen und ihre "
+"Sammelrechnung prüfen (GO#2043). Dass das Unternehmen ausgerechnet "
+"„Bleifuß“ heißt, ist der Familienname des Gründers und kein Programm."
 msgstr ""
-"The project began in February 2026 with the kick-off (EV#1010). The concept"
-" has been approved since May 2026 (EV#1011), and version v1 has been in use"
-" since 5 October 2026 (EV#1014). Version v2 follows in April 2027 "
-"(EV#1017). At the same time a customer portal starts, where around 600 "
-"business customers order their courier trips themselves and check their "
-"collective invoice (GO#2043). That the company is called \"Bleifuß\" (lead "
-"foot) of all things is the family name of the founder and not a programme."
+"The project began in February 2026 with the kick-off (EV#1010). The "
+"concept has been approved since May 2026 (EV#1011), and version v1 has "
+"been in use since 5 October 2026 (EV#1014). Version v2 follows in April "
+"2027 (EV#1017). At the same time a customer portal starts, where around "
+"600 business customers order their courier trips themselves and check "
+"their collective invoice (GO#2043). That the company is called "
+"\"Bleifuß\" (lead foot) of all things is the family name of the founder "
+"and not a programme."
 
 #: ../../source/context/in-brief.md:72
 msgid ""

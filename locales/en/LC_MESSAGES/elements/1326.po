@@ -28,10 +28,10 @@ msgstr ""
 msgid "Ziel"
 msgstr ""
 
-#: ../../source/elements/1326.md:11
+#: ../../source/elements/1326.md:16
 msgid ""
-"Petra hat der Bußgeldstelle den Fahrer zur Tatzeit fristgerecht benannt, "
-"und die Buchhaltung hat den Fall."
+"Petra hat der Bußgeldstelle die Fahrer:in zur Tatzeit fristgerecht "
+"benannt, und die Buchhaltung hat den Fall."
 msgstr ""
 "Petra has named the driver at the time of the offence to the fine office "
 "on time, and accounting has the case."
@@ -57,8 +57,8 @@ msgstr ""
 #: ../../source/elements/1326.md:23
 msgid ""
 "[UC#1204 Bußgeldbearbeitung mit der "
-"App](../../Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md): "
-"6"
+"App](../../Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md):"
+" 6"
 msgstr ""
 
 #: ../../source/elements/1326.md:28
@@ -105,8 +105,8 @@ msgstr ""
 
 #: ../../source/elements/1326.md:76
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup "
-"class=\"proreq-id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
+"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
+"id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:77
@@ -115,20 +115,21 @@ msgstr ""
 
 #: ../../source/elements/1326.md:78
 msgid ""
-"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup "
-"class=\"proreq-id\">CS#1132</sup>](../../Kommunikationsstrategie/Bedarfe/Strafzettel_fristgerecht_dem_richtigen_Fahrer_zuordnen_1132.md)"
+"[Strafzettel fristgerecht dem richtigen Fahrer zuordnen<sup class"
+"=\"proreq-"
+"id\">CS#1132</sup>](../../Kommunikationsstrategie/Bedarfe/Strafzettel_fristgerecht_dem_richtigen_Fahrer_zuordnen_1132.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:79
 msgid ""
-"[Bußgelder sauber verbuchen<sup "
-"class=\"proreq-id\">CS#1135</sup>](../../Kommunikationsstrategie/Bedarfe/Bussgelder_sauber_verbuchen_1135.md)"
+"[Bußgelder sauber verbuchen<sup class=\"proreq-"
+"id\">CS#1135</sup>](../../Kommunikationsstrategie/Bedarfe/Bussgelder_sauber_verbuchen_1135.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:80
 msgid ""
-"[Strafzettel erreichen den Fahrer zu spät<sup "
-"class=\"proreq-id\">CO#1210</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Strafzettel_erreichen_den_Fahrer_zu_spaet_1210.md)"
+"[Strafzettel erreichen den Fahrer zu spät<sup class=\"proreq-"
+"id\">CO#1210</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Strafzettel_erreichen_den_Fahrer_zu_spaet_1210.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md
@@ -141,14 +142,14 @@ msgstr ""
 
 #: ../../source/elements/1326.md:88
 msgid ""
-"[Buchhaltung<sup "
-"class=\"proreq-id\">PE#1304</sup>](../Actors/Buchhaltung_1304.md)"
+"[Buchhaltung<sup class=\"proreq-"
+"id\">PE#1304</sup>](../Actors/Buchhaltung_1304.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:89
 msgid ""
-"[Lohnbuchhaltung<sup "
-"class=\"proreq-id\">CX#1603</sup>](../../Architektur/External_Systems/Lohnbuchhaltung_1603.md)"
+"[Lohnbuchhaltung<sup class=\"proreq-"
+"id\">CX#1603</sup>](../../Architektur/External_Systems/Lohnbuchhaltung_1603.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:90
@@ -157,8 +158,8 @@ msgstr ""
 
 #: ../../source/elements/1326.md:91
 msgid ""
-"[Bußgeldbearbeitung mit der App<sup "
-"class=\"proreq-id\">UC#1204</sup>](../../Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md)"
+"[Bußgeldbearbeitung mit der App<sup class=\"proreq-"
+"id\">UC#1204</sup>](../../Geschaeftsprozesse/Geschaeftsprozesse/Bussgeldbearbeitung_mit_der_App_1204.md)"
 msgstr ""
 
 #: ../../source/elements/1326.md:92
@@ -167,7 +168,7 @@ msgstr ""
 
 #: ../../source/elements/1326.md:93
 msgid ""
-"[Fuhrparkleitung<sup "
-"class=\"proreq-id\">PE#1303</sup>](../Actors/Fuhrparkleitung_1303.md)"
+"[Fuhrparkleitung<sup class=\"proreq-"
+"id\">PE#1303</sup>](../Actors/Fuhrparkleitung_1303.md)"
 msgstr ""
 
