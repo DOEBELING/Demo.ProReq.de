@@ -20,11 +20,11 @@ Andere Zwecke sind ausgeschlossen (RQ#1611). Die App kann deshalb nicht beantwor
 
 ## Wie die Architektur schützt
 
-- **Pseudonyme in der Auswertung.** Der Auswertungsdienst kennt keine Namen (ARC9#1683); nur der Buchungsdienst löst sie auf (ARC8#1669).
+- **Pseudonyme in der Auswertung.** Der Auswertungsdienst kennt keine Namen (ARC9#1683); nur der Buchungsdienst löst sie auf (RQ#1669).
 - **Anmeldung mit zweitem Faktor.** Jede Person meldet sich mit ihrem Firmenkonto an (ARC9#1684).
-- **Verschlüsselte Fotos.** Fotos liegen verschlüsselt auf dem Gerät und im Backend (RQ#1638); vor dem Hochladen fallen die EXIF-Daten weg (ARC8#1662).
+- **Verschlüsselte Fotos.** Fotos liegen verschlüsselt auf dem Gerät und im Backend (RQ#1638); vor dem Hochladen fallen die EXIF-Daten weg (RQ#1662).
 - **Protokoll jedes Zugriffs.** Jeder Blick auf einen Strafzettel ist protokolliert (RQ#1639).
-- **Keine Namen in Hinweisen und Protokollen.** Push-Hinweise und technische Protokolle tragen nur Nummern (ARC8#1663).
+- **Keine Namen in Hinweisen und Protokollen.** Push-Hinweise und technische Protokolle tragen nur Nummern (RQ#1663).
 - **Speicherort.** Alle Daten liegen in Nürnberg (RQ#1610); nur die Texterkennung arbeitet für Sekunden in einem EU-Rechenzentrum (ARC9#1681).
 - **Löschen.** Fotos verschwinden drei Jahre nach dem Ende des Verfahrens (RQ#1616). Ob das zur Aufbewahrung von Buchungsbelegen passt, ist offen (CO#1704).
 

@@ -2,18 +2,45 @@
   "$defs": {
     "status": {
       "type": "string",
-      "enum": ["idea", "draft", "specified", "pre_approved", "approved", "tolerated", "rejected"]
+      "enum": ["idea", "draft", "specified", "pre_approved", "approved", "retired", "tolerated", "rejected"]
     },
-    "concern_status": {"type": "string", "enum": ["open", "accepted", "rejected", "resolved", "occurred", "overcome"]},
+    "event_status": {
+      "type": "string",
+      "enum": [
+        "idea",
+        "draft",
+        "specified",
+        "pre_approved",
+        "approved",
+        "retired",
+        "tolerated",
+        "rejected",
+        "reached",
+        "missed"
+      ]
+    },
+    "occurrence_status": {
+      "type": "string",
+      "enum": ["identified", "owned", "treated", "occurred", "overcome", "not_occurred", "accepted", "rejected"]
+    },
+    "open_point_status": {"type": "string", "enum": ["open", "resolved", "rejected"]},
+    "change_request_status": {"type": "string", "enum": ["requested", "accepted", "implemented", "rejected"]},
     "implementation_status": {"type": "string", "enum": ["not_implemented", "partly_implemented", "implemented", "verified", "failed"]},
     "level": {"type": "string", "enum": ["system", "software"]},
+    "classification": {"type": "string", "enum": ["stakeholder", "solution", "transition"]},
+    "trait_strength": {"type": "integer", "enum": [-3, -2, -1, 1, 2, 3]},
+    "trait_importance": {"type": "integer", "minimum": 1, "maximum": 5},
+    "trait_scope": {"type": "string", "enum": ["project", "company"]},
     "narrative_level": {
       "type": "string",
       "enum": ["briefly_described", "bulleted_outline", "essential_outline", "fully_described"]
     },
-    "priority": {"type": "string", "enum": ["must", "should", "could", "wont"]},
-    "system_requirement_kind": {"type": "string", "enum": ["constraint", "quality"]},
-    "concern_kind": {"type": "string", "enum": ["open_point", "risk", "change_request", "opportunity"]},
+    "priority": {"type": "integer", "minimum": 1, "maximum": 5},
+    "occurrence_kind": {
+      "type": "string",
+      "enum": ["risk", "opportunity", "weakness", "business_problem", "business_opportunity"]
+    },
+    "change_request_kind": {"type": "string", "enum": ["content_change", "editorial_change", "translation"]},
     "concern_category": {"type": "string", "enum": ["business", "commercial", "legal", "technical", "security"]},
     "concern_priority": {"type": "integer", "minimum": 1, "maximum": 5},
     "risk_value": {"type": "integer", "minimum": 1, "maximum": 5},
@@ -25,18 +52,55 @@
     "version_name": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$"},
     "size_days": {"type": "number", "exclusiveMinimum": 0, "maximum": 6},
     "rank": {"type": "integer", "minimum": 1},
+    "event_type_kind": {"type": "string", "enum": ["milestone", "program_increment", "event"]},
     "event_kind": {"type": "string", "enum": ["workshop", "meeting", "remote_meeting", "call", "mail", "ticket"]},
     "milestone_date": {"type": "string", "pattern": "^[0-9]{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01]))?)?$"},
     "event_date": {"type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"},
-    "goal_kind": {"type": "string", "enum": ["project_goal", "product_goal", "business_goal"]},
+    "goal_kind": {"type": "string", "enum": ["project_goal", "product_goal", "business_goal", "communication_goal"]},
     "goal_outcome": {"type": "string", "enum": ["achieved", "abandoned"]},
-    "process_kind": {"type": "string", "enum": ["as_is", "to_be"]},
+    "rule_kind": {"type": "string", "enum": ["business_rule", "legal", "brand_rule", "working_agreement"]},
     "glossary_kind": {"type": "string", "enum": ["term", "business_object"]},
-    "project_role": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+    "project_role": {
+      "type": "string",
+      "enum": [
+        "project_lead",
+        "project_member",
+        "stakeholder",
+        "product_owner",
+        "scrum_master",
+        "developer",
+        "architect",
+        "project_manager",
+        "program_manager",
+        "safe_product_owner",
+        "safe_team_coach",
+        "release_train_engineer",
+        "safe_product_management",
+        "safe_system_architect",
+        "kanban_service_delivery_manager",
+        "kanban_service_request_manager",
+        "requirements_engineer",
+        "business_analyst",
+        "software_architect",
+        "test_manager",
+        "tester",
+        "client",
+        "contractor",
+        "marketing_manager",
+        "conceptioner",
+        "compliance_manager",
+        "ux_designer",
+        "information_security_officer",
+        "customer_product_owner"
+      ]
+    },
     "email": {"type": "string", "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"},
     "phone": {"type": "string", "pattern": "^[-+ ()/]*([0-9][-+ ()/]*){5,}$"},
-    "person_group_kind": {"type": "string", "enum": ["direct_need_owner", "indirect_need_owner", "other_relevant"]},
-    "purchase_role": {"type": "string", "enum": ["user", "decision_preparer", "decider", "influencer", "buyer"]},
+    "person_group_kind": {
+      "type": "string",
+      "enum": ["direct_need_owner", "indirect_need_owner", "other_relevant", "actor", "organisation_unit"]
+    },
+    "purchase_role": {"type": "string", "enum": ["user", "decision_preparer", "decider", "buyer", "influencer", "gatekeeper"]},
     "purchase_phase": {
       "type": "string",
       "enum": ["recognition", "search", "pre_selection", "deepening", "decision", "dissonance", "experience"]
@@ -52,11 +116,10 @@
         "replacement",
         "reserve",
         "well_being",
-        "latent",
-        "problem",
-        "opportunity"
+        "latent"
       ]
     },
+    "need_type_kind": {"type": "string", "enum": ["requirement_need", "motive"]},
     "positioning_strategy": {
       "type": "string",
       "enum": ["strength", "staging", "free_riding", "communication_gap", "performance_advantage", "relativizing"]
@@ -90,7 +153,72 @@
       ]
     },
     "kano": {"type": "string", "enum": ["basic", "performance", "excitement", "indifferent"]},
-    "goal_date": {"type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01]))?$"}
+    "goal_date": {"type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01]))?$"},
+    "rule_subkind": {
+      "type": "string",
+      "enum": [
+        "definitional",
+        "behavioral",
+        "logo",
+        "colour",
+        "typeface",
+        "icons",
+        "language",
+        "application",
+        "definition_of_done",
+        "definition_of_ready"
+      ]
+    },
+    "requirement_kind": {"type": "string", "enum": ["functional", "quality", "constraint"]},
+    "requirement_subkind": {
+      "type": "string",
+      "enum": [
+        "functional_suitability",
+        "performance_efficiency",
+        "compatibility",
+        "interaction_capability",
+        "reliability",
+        "security",
+        "maintainability",
+        "flexibility",
+        "safety"
+      ]
+    },
+    "flow_kind": {"type": "string", "enum": ["basic", "alternate"]},
+    "use_case_kind": {"type": "string", "enum": ["use_case", "supporting", "as_is", "to_be"]},
+    "account_system": {"type": "string", "enum": ["git_email", "github", "jira", "polarion"]},
+    "account": {
+      "type": "object",
+      "properties": {
+        "system": {"$ref": "#/$defs/account_system"},
+        "name": {"type": "string", "minLength": 1},
+        "ai": {"type": "boolean"}
+      },
+      "required": ["system", "name"],
+      "additionalProperties": false
+    },
+    "element_file": {
+      "type": "object",
+      "description": "One file of an element in the folder beside its file (D595).",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The file name in the folder of the element, e.g. `calendar-sketch.png`: lower case English letters, digits and hyphens with one dot, no version in the name (Git keeps the versions)."
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The alternative text of a picture: what it shows, in one sentence, in the primary language of the project (WCAG 1.1.1); required for a picture."
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1,
+          "description": "What the file is for, e.g. \"Sketch of the calendar of the reservation dialog\" or \"Original of the brand manual of the customer\"."
+        }
+      },
+      "required": ["name", "purpose"]
+    }
   },
   "schemas": [
     {
@@ -102,22 +230,42 @@
         "local": {
           "properties": {
             "status": {"$ref": "#/$defs/status"},
-            "trigger": {"type": "string"},
+            "trigger": {"type": "string", "minLength": 1},
             "goal": {"type": "string"},
-            "success": {"type": "string"},
-            "stages": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "priority": {"$ref": "#/$defs/priority"},
+            "success": {"type": "string", "minLength": 1},
+            "narrative_level": {"$ref": "#/$defs/narrative_level"},
             "effectivity": {"$ref": "#/$defs/effectivity"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "source": {"type": "string", "minLength": 1},
-            "actor": {"type": "array", "maxItems": 1}
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}},
+            "primary_actor": {"type": "array", "maxItems": 1}
           },
-          "required": ["status", "stages", "source"]
+          "required": ["status", "source"]
         },
         "network": {
-          "actor": {
+          "ordered_children": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["actor"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["use_case"]}}, "required": ["type"]}}
+          },
+          "supporting_actor": {
+            "type": "array",
+            "items": {
+              "local": {"properties": {"type": {"enum": ["person_group", "external_system"]}}, "required": ["type"]}
+            }
+          },
+          "fulfils": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["need", "occurrence"]}}, "required": ["type"]}}
+          },
+          "ordered_in": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["event"]}}, "required": ["type"]}}
+          },
+          "primary_actor": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["person_group"]}}, "required": ["type"]}}
           }
         }
       }
@@ -131,164 +279,109 @@
         "local": {
           "properties": {
             "status": {"$ref": "#/$defs/status"},
+            "kind": {"$ref": "#/$defs/use_case_kind"},
+            "trigger": {"type": "string", "minLength": 1},
             "goal": {"type": "string"},
-            "narrative_level": {"$ref": "#/$defs/narrative_level"},
-            "priority": {"$ref": "#/$defs/priority"},
-            "effectivity": {"$ref": "#/$defs/effectivity"},
-            "journey_stages": {"type": "array", "items": {"type": "string"}},
-            "process_steps": {"type": "array", "items": {"type": "string"}},
-            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1},
-            "primary_actor": {"type": "array", "maxItems": 1}
-          },
-          "required": ["status", "source"]
-        },
-        "network": {
-          "serves": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["user_journey"]}}, "required": ["type"]}}
-          },
-          "includes": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["supporting_use_case"]}}, "required": ["type"]}}
-          },
-          "extends": {
-            "type": "array",
-            "items": {
-              "local": {"properties": {"type": {"enum": ["use_case", "supporting_use_case"]}}, "required": ["type"]}
-            }
-          },
-          "supporting_actor": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["actor", "external_system"]}}, "required": ["type"]}}
-          },
-          "fulfils": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["need"]}}, "required": ["type"]}}
-          },
-          "supports": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["business_process"]}}, "required": ["type"]}}
-          },
-          "primary_actor": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["actor"]}}, "required": ["type"]}}
-          }
-        }
-      }
-    },
-    {
-      "id": "proreq-supporting_use_case",
-      "severity": "violation",
-      "message": "The header of a supporting use case (supporting_use_case) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "supporting_use_case"}}, "required": ["type"]},
-      "validate": {
-        "local": {
-          "properties": {
-            "status": {"$ref": "#/$defs/status"},
-            "goal": {"type": "string"},
+            "success": {"type": "string", "minLength": 1},
             "narrative_level": {"$ref": "#/$defs/narrative_level"},
             "priority": {"$ref": "#/$defs/priority"},
             "effectivity": {"$ref": "#/$defs/effectivity"},
             "process_steps": {"type": "array", "items": {"type": "string"}},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "primary_actor": {"type": "array", "maxItems": 1}
           },
           "required": ["status", "source"]
         },
         "network": {
+          "ordered_children": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["use_case"]}}, "required": ["type"]}}
+          },
           "includes": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["supporting_use_case"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["use_case"]}}, "required": ["type"]}}
           },
           "extends": {
             "type": "array",
-            "items": {
-              "local": {"properties": {"type": {"enum": ["use_case", "supporting_use_case"]}}, "required": ["type"]}
-            }
+            "items": {"local": {"properties": {"type": {"enum": ["use_case"]}}, "required": ["type"]}}
           },
           "supporting_actor": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["actor", "external_system"]}}, "required": ["type"]}}
+            "items": {
+              "local": {"properties": {"type": {"enum": ["person_group", "external_system"]}}, "required": ["type"]}
+            }
           },
           "fulfils": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["need"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["need", "occurrence"]}}, "required": ["type"]}}
           },
-          "supports": {
+          "supports_goal": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["business_process"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["goal"]}}, "required": ["type"]}}
+          },
+          "assumes": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["assumption"]}}, "required": ["type"]}}
+          },
+          "belongs_to": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["use_case"]}}, "required": ["type"]}}
+          },
+          "replaces": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["use_case"]}}, "required": ["type"]}}
+          },
+          "ordered_in": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["event"]}}, "required": ["type"]}}
           },
           "primary_actor": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["actor"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["person_group"]}}, "required": ["type"]}}
           }
         }
       }
     },
     {
-      "id": "proreq-basic_flow",
+      "id": "proreq-flow",
       "severity": "violation",
-      "message": "The header of a basic flow (basic_flow) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "basic_flow"}}, "required": ["type"]},
+      "message": "The header of a flow (flow) does not match the ProReq schema.",
+      "select": {"properties": {"type": {"const": "flow"}}, "required": ["type"]},
       "validate": {
         "local": {
           "properties": {
             "status": {"$ref": "#/$defs/status"},
+            "kind": {"$ref": "#/$defs/flow_kind"},
+            "priority": {"$ref": "#/$defs/priority"},
             "effectivity": {"$ref": "#/$defs/effectivity"},
             "implementation_status": {"$ref": "#/$defs/implementation_status"},
             "implementation_missing": {"type": "string"},
             "implementation_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "belongs_to": {"type": "array", "minItems": 1, "maxItems": 1}
           },
-          "required": ["status", "source"]
+          "required": ["status", "kind", "source"]
         },
         "network": {
           "belongs_to": {
             "type": "array",
-            "items": {
-              "local": {"properties": {"type": {"enum": ["use_case", "supporting_use_case"]}}, "required": ["type"]}
-            }
+            "items": {"local": {"properties": {"type": {"enum": ["use_case", "realization"]}}, "required": ["type"]}}
           },
           "fulfils": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["need"]}}, "required": ["type"]}}
-          }
-        }
-      }
-    },
-    {
-      "id": "proreq-alternate_flow",
-      "severity": "violation",
-      "message": "The header of a alternate flow (alternate_flow) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "alternate_flow"}}, "required": ["type"]},
-      "validate": {
-        "local": {
-          "properties": {
-            "status": {"$ref": "#/$defs/status"},
-            "effectivity": {"$ref": "#/$defs/effectivity"},
-            "implementation_status": {"$ref": "#/$defs/implementation_status"},
-            "implementation_missing": {"type": "string"},
-            "implementation_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1},
-            "belongs_to": {"type": "array", "minItems": 1, "maxItems": 1}
+            "items": {"local": {"properties": {"type": {"enum": ["need", "occurrence"]}}, "required": ["type"]}}
           },
-          "required": ["status", "source"]
-        },
-        "network": {
-          "belongs_to": {
+          "ordered_in": {
             "type": "array",
-            "items": {
-              "local": {"properties": {"type": {"enum": ["use_case", "supporting_use_case"]}}, "required": ["type"]}
-            }
-          },
-          "fulfils": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["need"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["event"]}}, "required": ["type"]}}
           }
         }
       }
@@ -302,27 +395,36 @@
         "local": {
           "properties": {
             "status": {"$ref": "#/$defs/status"},
+            "kind": {"$ref": "#/$defs/requirement_kind"},
+            "subkind": {"$ref": "#/$defs/requirement_subkind"},
             "statement": {"type": "string", "minLength": 1},
             "description": {"type": "string"},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "level": {"$ref": "#/$defs/level"},
+            "classification": {"$ref": "#/$defs/classification"},
             "kano": {"$ref": "#/$defs/kano"},
             "effectivity": {"$ref": "#/$defs/effectivity"},
+            "priority": {"$ref": "#/$defs/priority"},
             "implementation_status": {"$ref": "#/$defs/implementation_status"},
             "implementation_missing": {"type": "string"},
             "implementation_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "benefits": {"type": "array", "items": {"type": "string"}},
             "exceptions": {"type": "array", "items": {"type": "string"}},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}}
           },
-          "required": ["status", "statement", "level", "source"]
+          "required": ["status", "statement", "level", "classification", "source"]
         },
         "network": {
           "belongs_to": {
             "type": "array",
-            "items": {
-              "local": {"properties": {"type": {"enum": ["basic_flow", "alternate_flow"]}}, "required": ["type"]}
-            }
+            "items": {"local": {"properties": {"type": {"enum": ["flow"]}}, "required": ["type"]}}
+          },
+          "satisfies": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["rule"]}}, "required": ["type"]}}
           },
           "assumes": {
             "type": "array",
@@ -330,7 +432,7 @@
           },
           "motivated_by": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["motive"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["need"]}}, "required": ["type"]}}
           },
           "enables": {
             "type": "array",
@@ -338,104 +440,68 @@
           },
           "fulfils": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["need"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["need", "occurrence"]}}, "required": ["type"]}}
+          },
+          "follows_from": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["architecture_decision"]}}, "required": ["type"]}}
+          },
+          "ordered_in": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["event"]}}, "required": ["type"]}}
+          },
+          "interfaces_with": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["external_system"]}}, "required": ["type"]}}
+          },
+          "governs": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["glossary_term"]}}, "required": ["type"]}}
           }
         }
       }
     },
     {
-      "id": "proreq-system_requirement",
+      "id": "proreq-rule",
       "severity": "violation",
-      "message": "The header of a system requirement (system_requirement) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "system_requirement"}}, "required": ["type"]},
+      "message": "The header of a rule (rule) does not match the ProReq schema.",
+      "select": {"properties": {"type": {"const": "rule"}}, "required": ["type"]},
       "validate": {
         "local": {
           "properties": {
             "status": {"$ref": "#/$defs/status"},
-            "statement": {"type": "string", "minLength": 1},
-            "description": {"type": "string"},
-            "kind": {"$ref": "#/$defs/system_requirement_kind"},
-            "level": {"$ref": "#/$defs/level"},
-            "effectivity": {"$ref": "#/$defs/effectivity"},
-            "implementation_status": {"$ref": "#/$defs/implementation_status"},
-            "implementation_missing": {"type": "string"},
-            "implementation_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "exceptions": {"type": "array", "items": {"type": "string"}},
-            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
-          },
-          "required": ["status", "statement", "kind", "level", "source"]
-        },
-        "network": {
-          "belongs_to": {
-            "type": "array",
-            "items": {
-              "local": {"properties": {"type": {"enum": ["basic_flow", "alternate_flow"]}}, "required": ["type"]}
-            }
-          },
-          "assumes": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["assumption"]}}, "required": ["type"]}}
-          },
-          "fulfils": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["need"]}}, "required": ["type"]}}
-          }
-        }
-      }
-    },
-    {
-      "id": "proreq-business_rule",
-      "severity": "violation",
-      "message": "The header of a business rule (business_rule) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "business_rule"}}, "required": ["type"]},
-      "validate": {
-        "local": {
-          "properties": {
-            "status": {"$ref": "#/$defs/status"},
+            "kind": {"$ref": "#/$defs/rule_kind"},
+            "subkind": {"$ref": "#/$defs/rule_subkind"},
             "statement": {"type": "string", "minLength": 1},
             "description": {"type": "string"},
             "level": {"$ref": "#/$defs/level"},
-            "effectivity": {"$ref": "#/$defs/effectivity"},
-            "implementation_status": {"$ref": "#/$defs/implementation_status"},
-            "implementation_missing": {"type": "string"},
-            "implementation_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
+            "process_steps": {"type": "array", "items": {"type": "string"}},
             "exceptions": {"type": "array", "items": {"type": "string"}},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
-          },
-          "required": ["status", "statement", "level", "source"]
-        },
-        "network": {
-          "belongs_to": {
-            "type": "array",
-            "items": {
-              "local": {"properties": {"type": {"enum": ["basic_flow", "alternate_flow"]}}, "required": ["type"]}
-            }
-          },
-          "assumes": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["assumption"]}}, "required": ["type"]}}
-          }
-        }
-      }
-    },
-    {
-      "id": "proreq-business_process",
-      "severity": "violation",
-      "message": "The header of a business process (business_process) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "business_process"}}, "required": ["type"]},
-      "validate": {
-        "local": {
-          "properties": {
-            "status": {"$ref": "#/$defs/status"},
-            "kind": {"$ref": "#/$defs/process_kind"},
-            "trigger": {"type": "string", "minLength": 1},
-            "result": {"type": "string", "minLength": 1},
-            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "kind", "source"]
+        },
+        "network": {
+          "belongs_to": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["flow"]}}, "required": ["type"]}}
+          },
+          "assumes": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["assumption"]}}, "required": ["type"]}}
+          },
+          "governs": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["glossary_term"]}}, "required": ["type"]}}
+          },
+          "ordered_in": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["event"]}}, "required": ["type"]}}
+          }
         }
       }
     },
@@ -453,7 +519,10 @@
             "synonyms": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "states": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "definition", "source"]
         }
@@ -470,7 +539,10 @@
             "status": {"$ref": "#/$defs/status"},
             "statement": {"type": "string", "minLength": 1},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "statement", "source"]
         }
@@ -488,46 +560,26 @@
             "preconditions": {"type": "string"},
             "environment": {"type": "string"},
             "test_data": {"type": "string"},
-            "expected_result": {"type": "string", "minLength": 1},
+            "expected_result": {"type": "string"},
             "effectivity": {"$ref": "#/$defs/effectivity"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "belongs_to": {"type": "array", "minItems": 1, "maxItems": 1}
           },
-          "required": ["status", "expected_result", "source"]
+          "required": ["status", "source"]
         },
         "network": {
           "belongs_to": {
             "type": "array",
-            "items": {
-              "local": {
-                "properties": {"type": {"enum": ["basic_flow", "alternate_flow", "system_requirement"]}},
-                "required": ["type"]
-              }
-            }
+            "items": {"local": {"properties": {"type": {"enum": ["flow", "requirement"]}}, "required": ["type"]}}
           },
           "verifies": {
             "type": "array",
-            "items": {
-              "local": {"properties": {"type": {"enum": ["requirement", "system_requirement"]}}, "required": ["type"]}
-            }
+            "items": {"local": {"properties": {"type": {"enum": ["requirement"]}}, "required": ["type"]}}
           }
-        }
-      }
-    },
-    {
-      "id": "proreq-actor",
-      "severity": "violation",
-      "message": "The header of a actor (actor) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "actor"}}, "required": ["type"]},
-      "validate": {
-        "local": {
-          "properties": {
-            "status": {"$ref": "#/$defs/status"},
-            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
-          },
-          "required": ["status", "source"]
         }
       }
     },
@@ -541,7 +593,10 @@
           "properties": {
             "status": {"$ref": "#/$defs/status"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "source"]
         }
@@ -556,8 +611,14 @@
         "local": {
           "properties": {
             "status": {"$ref": "#/$defs/status"},
+            "trigger": {"type": "string", "minLength": 1},
+            "goal": {"type": "string"},
+            "success": {"type": "string", "minLength": 1},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "belongs_to": {"type": "array", "minItems": 1, "maxItems": 1}
           },
           "required": ["status", "source"]
@@ -565,9 +626,7 @@
         "network": {
           "belongs_to": {
             "type": "array",
-            "items": {
-              "local": {"properties": {"type": {"enum": ["use_case", "supporting_use_case"]}}, "required": ["type"]}
-            }
+            "items": {"local": {"properties": {"type": {"enum": ["use_case"]}}, "required": ["type"]}}
           }
         }
       }
@@ -583,6 +642,9 @@
             "status": {"$ref": "#/$defs/status"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "belongs_to": {"type": "array", "maxItems": 1}
           },
           "required": ["status", "source"]
@@ -594,34 +656,7 @@
           },
           "realizes": {
             "type": "array",
-            "items": {
-              "local": {"properties": {"type": {"enum": ["requirement", "system_requirement"]}}, "required": ["type"]}
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "proreq-technical_rule",
-      "severity": "violation",
-      "message": "The header of a technical rule (technical_rule) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "technical_rule"}}, "required": ["type"]},
-      "validate": {
-        "local": {
-          "properties": {
-            "status": {"$ref": "#/$defs/status"},
-            "topic": {"type": "string", "minLength": 1},
-            "statement": {"type": "string", "minLength": 1},
-            "effectivity": {"$ref": "#/$defs/effectivity"},
-            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
-          },
-          "required": ["status", "topic", "statement", "source"]
-        },
-        "network": {
-          "follows_from": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["architecture_decision"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["requirement"]}}, "required": ["type"]}}
           }
         }
       }
@@ -636,7 +671,10 @@
           "properties": {
             "status": {"$ref": "#/$defs/status"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "source"]
         },
@@ -647,33 +685,32 @@
           },
           "addresses": {
             "type": "array",
-            "items": {
-              "local": {
-                "properties": {"type": {"enum": ["requirement", "system_requirement", "business_rule"]}},
-                "required": ["type"]
-              }
-            }
+            "items": {"local": {"properties": {"type": {"enum": ["requirement", "rule"]}}, "required": ["type"]}}
           }
         }
       }
     },
     {
-      "id": "proreq-concern",
+      "id": "proreq-occurrence",
       "severity": "violation",
-      "message": "The header of a concern (concern) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "concern"}}, "required": ["type"]},
+      "message": "The header of a occurrence (occurrence) does not match the ProReq schema.",
+      "select": {"properties": {"type": {"const": "occurrence"}}, "required": ["type"]},
       "validate": {
         "local": {
           "properties": {
-            "status": {"$ref": "#/$defs/concern_status"},
-            "kind": {"$ref": "#/$defs/concern_kind"},
+            "status": {"$ref": "#/$defs/occurrence_status"},
+            "kind": {"$ref": "#/$defs/occurrence_kind"},
             "concern_priority": {"$ref": "#/$defs/concern_priority"},
             "probability": {"$ref": "#/$defs/risk_value"},
             "impact": {"$ref": "#/$defs/risk_value"},
             "category": {"$ref": "#/$defs/concern_category"},
             "technical_debt": {"type": "boolean"},
+            "process_steps": {"type": "array", "items": {"type": "string"}},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "kind", "source"]
         },
@@ -687,34 +724,29 @@
                     "enum": [
                       "user_journey",
                       "use_case",
-                      "supporting_use_case",
-                      "basic_flow",
-                      "alternate_flow",
+                      "flow",
                       "requirement",
-                      "system_requirement",
-                      "business_rule",
+                      "rule",
                       "glossary_term",
                       "assumption",
                       "test_case",
-                      "actor",
+                      "person_group",
                       "external_system",
                       "realization",
                       "building_block",
-                      "technical_rule",
                       "architecture_decision",
-                      "concern",
+                      "occurrence",
+                      "open_point",
+                      "change_request",
                       "ai_rule",
                       "slice",
                       "person",
-                      "person_group",
                       "need",
-                      "motive",
                       "target_group",
                       "sales_positioning",
-                      "communication_goal",
+                      "goal",
                       "key_message",
-                      "communication_action",
-                      "brand_rule"
+                      "communication_action"
                     ]
                   }
                 },
@@ -731,34 +763,400 @@
                     "enum": [
                       "user_journey",
                       "use_case",
-                      "supporting_use_case",
-                      "basic_flow",
-                      "alternate_flow",
+                      "flow",
                       "requirement",
-                      "system_requirement",
-                      "business_rule",
+                      "rule",
                       "glossary_term",
                       "assumption",
                       "test_case",
-                      "actor",
+                      "person_group",
                       "external_system",
                       "realization",
                       "building_block",
-                      "technical_rule",
                       "architecture_decision",
-                      "concern",
+                      "occurrence",
+                      "open_point",
+                      "change_request",
+                      "ai_rule",
+                      "slice",
+                      "person",
+                      "need",
+                      "target_group",
+                      "sales_positioning",
+                      "goal",
+                      "key_message",
+                      "communication_action"
+                    ]
+                  }
+                },
+                "required": ["type"]
+              }
+            }
+          },
+          "arises_in": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["use_case"]}}, "required": ["type"]}}
+          },
+          "contributes_to": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["occurrence"]}}, "required": ["type"]}}
+          }
+        }
+      }
+    },
+    {
+      "id": "proreq-open_point",
+      "severity": "violation",
+      "message": "The header of a open point (open_point) does not match the ProReq schema.",
+      "select": {"properties": {"type": {"const": "open_point"}}, "required": ["type"]},
+      "validate": {
+        "local": {
+          "properties": {
+            "status": {"$ref": "#/$defs/open_point_status"},
+            "concern_priority": {"$ref": "#/$defs/concern_priority"},
+            "category": {"$ref": "#/$defs/concern_category"},
+            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
+          },
+          "required": ["status", "source"]
+        },
+        "network": {
+          "affects": {
+            "type": "array",
+            "items": {
+              "local": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "user_journey",
+                      "use_case",
+                      "flow",
+                      "requirement",
+                      "rule",
+                      "glossary_term",
+                      "assumption",
+                      "test_case",
+                      "person_group",
+                      "external_system",
+                      "realization",
+                      "building_block",
+                      "architecture_decision",
+                      "occurrence",
+                      "open_point",
+                      "change_request",
+                      "ai_rule",
+                      "slice",
+                      "person",
+                      "need",
+                      "target_group",
+                      "sales_positioning",
+                      "goal",
+                      "key_message",
+                      "communication_action"
+                    ]
+                  }
+                },
+                "required": ["type"]
+              }
+            }
+          },
+          "blocks": {
+            "type": "array",
+            "items": {
+              "local": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "user_journey",
+                      "use_case",
+                      "flow",
+                      "requirement",
+                      "rule",
+                      "glossary_term",
+                      "assumption",
+                      "test_case",
+                      "person_group",
+                      "external_system",
+                      "realization",
+                      "building_block",
+                      "architecture_decision",
+                      "occurrence",
+                      "open_point",
+                      "change_request",
+                      "ai_rule",
+                      "slice",
+                      "person",
+                      "need",
+                      "target_group",
+                      "sales_positioning",
+                      "goal",
+                      "key_message",
+                      "communication_action"
+                    ]
+                  }
+                },
+                "required": ["type"]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "proreq-change_request",
+      "severity": "violation",
+      "message": "The header of a change request (change_request) does not match the ProReq schema.",
+      "select": {"properties": {"type": {"const": "change_request"}}, "required": ["type"]},
+      "validate": {
+        "local": {
+          "properties": {
+            "status": {"$ref": "#/$defs/change_request_status"},
+            "kind": {"$ref": "#/$defs/change_request_kind"},
+            "concern_priority": {"$ref": "#/$defs/concern_priority"},
+            "commits": {"type": "array", "items": {"type": "string", "pattern": "^[0-9a-f]{7,40}$"}},
+            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
+          },
+          "required": ["status", "kind", "source"]
+        },
+        "network": {
+          "affects": {
+            "type": "array",
+            "items": {
+              "local": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "user_journey",
+                      "use_case",
+                      "flow",
+                      "requirement",
+                      "rule",
+                      "glossary_term",
+                      "assumption",
+                      "test_case",
+                      "person_group",
+                      "external_system",
+                      "realization",
+                      "building_block",
+                      "architecture_decision",
+                      "occurrence",
+                      "open_point",
+                      "change_request",
+                      "ai_rule",
+                      "slice",
+                      "person",
+                      "need",
+                      "target_group",
+                      "sales_positioning",
+                      "goal",
+                      "key_message",
+                      "communication_action"
+                    ]
+                  }
+                },
+                "required": ["type"]
+              }
+            }
+          },
+          "blocks": {
+            "type": "array",
+            "items": {
+              "local": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "user_journey",
+                      "use_case",
+                      "flow",
+                      "requirement",
+                      "rule",
+                      "glossary_term",
+                      "assumption",
+                      "test_case",
+                      "person_group",
+                      "external_system",
+                      "realization",
+                      "building_block",
+                      "architecture_decision",
+                      "occurrence",
+                      "open_point",
+                      "change_request",
+                      "ai_rule",
+                      "slice",
+                      "person",
+                      "need",
+                      "target_group",
+                      "sales_positioning",
+                      "goal",
+                      "key_message",
+                      "communication_action"
+                    ]
+                  }
+                },
+                "required": ["type"]
+              }
+            }
+          },
+          "adds": {
+            "type": "array",
+            "items": {
+              "local": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "user_journey",
+                      "use_case",
+                      "flow",
+                      "requirement",
+                      "rule",
+                      "glossary_term",
+                      "assumption",
+                      "test_case",
+                      "external_system",
+                      "realization",
+                      "building_block",
+                      "architecture_decision",
+                      "occurrence",
+                      "open_point",
                       "ai_rule",
                       "slice",
                       "person",
                       "person_group",
                       "need",
-                      "motive",
                       "target_group",
                       "sales_positioning",
-                      "communication_goal",
                       "key_message",
                       "communication_action",
-                      "brand_rule"
+                      "exploration",
+                      "goal",
+                      "event"
+                    ]
+                  }
+                },
+                "required": ["type"]
+              }
+            }
+          },
+          "changes": {
+            "type": "array",
+            "items": {
+              "local": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "user_journey",
+                      "use_case",
+                      "flow",
+                      "requirement",
+                      "rule",
+                      "glossary_term",
+                      "assumption",
+                      "test_case",
+                      "external_system",
+                      "realization",
+                      "building_block",
+                      "architecture_decision",
+                      "occurrence",
+                      "open_point",
+                      "ai_rule",
+                      "slice",
+                      "person",
+                      "person_group",
+                      "need",
+                      "target_group",
+                      "sales_positioning",
+                      "key_message",
+                      "communication_action",
+                      "exploration",
+                      "goal",
+                      "event"
+                    ]
+                  }
+                },
+                "required": ["type"]
+              }
+            }
+          },
+          "edits": {
+            "type": "array",
+            "items": {
+              "local": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "user_journey",
+                      "use_case",
+                      "flow",
+                      "requirement",
+                      "rule",
+                      "glossary_term",
+                      "assumption",
+                      "test_case",
+                      "external_system",
+                      "realization",
+                      "building_block",
+                      "architecture_decision",
+                      "occurrence",
+                      "open_point",
+                      "ai_rule",
+                      "slice",
+                      "person",
+                      "person_group",
+                      "need",
+                      "target_group",
+                      "sales_positioning",
+                      "key_message",
+                      "communication_action",
+                      "exploration",
+                      "goal",
+                      "event"
+                    ]
+                  }
+                },
+                "required": ["type"]
+              }
+            }
+          },
+          "retires": {
+            "type": "array",
+            "items": {
+              "local": {
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "user_journey",
+                      "use_case",
+                      "flow",
+                      "requirement",
+                      "rule",
+                      "glossary_term",
+                      "assumption",
+                      "test_case",
+                      "external_system",
+                      "realization",
+                      "building_block",
+                      "architecture_decision",
+                      "occurrence",
+                      "open_point",
+                      "ai_rule",
+                      "slice",
+                      "person",
+                      "person_group",
+                      "need",
+                      "target_group",
+                      "sales_positioning",
+                      "key_message",
+                      "communication_action",
+                      "exploration",
+                      "goal",
+                      "event"
                     ]
                   }
                 },
@@ -782,7 +1180,10 @@
             "effectivity": {"$ref": "#/$defs/effectivity"},
             "questions": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "statement", "source"]
         }
@@ -803,6 +1204,9 @@
             "slice_parts": {"type": "string", "minLength": 1},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "covers": {"type": "array", "minItems": 1}
           },
           "required": ["status", "size_days", "source"]
@@ -810,9 +1214,11 @@
         "network": {
           "covers": {
             "type": "array",
-            "items": {
-              "local": {"properties": {"type": {"enum": ["basic_flow", "alternate_flow"]}}, "required": ["type"]}
-            }
+            "items": {"local": {"properties": {"type": {"enum": ["flow"]}}, "required": ["type"]}}
+          },
+          "planned_in": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["event"]}}, "required": ["type"]}}
           }
         }
       }
@@ -827,13 +1233,53 @@
           "properties": {
             "status": {"$ref": "#/$defs/status"},
             "function": {"type": "string", "minLength": 1},
-            "roles": {"type": "array", "items": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"}, "minItems": 1},
-            "email": {"$ref": "#/$defs/email"},
+            "roles": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "project_lead",
+                  "project_member",
+                  "stakeholder",
+                  "product_owner",
+                  "scrum_master",
+                  "developer",
+                  "architect",
+                  "project_manager",
+                  "program_manager",
+                  "safe_product_owner",
+                  "safe_team_coach",
+                  "release_train_engineer",
+                  "safe_product_management",
+                  "safe_system_architect",
+                  "kanban_service_delivery_manager",
+                  "kanban_service_request_manager",
+                  "requirements_engineer",
+                  "business_analyst",
+                  "software_architect",
+                  "test_manager",
+                  "tester",
+                  "client",
+                  "contractor",
+                  "marketing_manager",
+                  "conceptioner",
+                  "compliance_manager",
+                  "ux_designer",
+                  "information_security_officer",
+                  "customer_product_owner"
+                ]
+              },
+              "minItems": 1
+            },
+            "accounts": {"type": "array", "items": {"type": "string"}},
             "phone": {"$ref": "#/$defs/phone"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
-          "required": ["status", "function", "roles", "source"]
+          "required": ["status", "roles", "source"]
         },
         "network": {
           "member_of": {
@@ -857,25 +1303,33 @@
           "properties": {
             "status": {"$ref": "#/$defs/status"},
             "kind": {"$ref": "#/$defs/person_group_kind"},
-            "purchase_role": {"$ref": "#/$defs/purchase_role"},
+            "subkind": {"$ref": "#/$defs/purchase_role"},
             "priority": {"$ref": "#/$defs/priority"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}},
+            "belongs_to": {"type": "array", "maxItems": 1}
           },
           "required": ["status", "kind", "source"]
         },
         "network": {
           "has_need": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["need"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["need", "occurrence"]}}, "required": ["type"]}}
           },
           "has_motive": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["motive"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["need"]}}, "required": ["type"]}}
           },
-          "plays": {
+          "same_people_as": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["actor"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["person_group"]}}, "required": ["type"]}}
+          },
+          "belongs_to": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["person_group"]}}, "required": ["type"]}}
           }
         }
       }
@@ -889,33 +1343,16 @@
         "local": {
           "properties": {
             "status": {"$ref": "#/$defs/status"},
-            "need_kind": {"$ref": "#/$defs/need_kind"},
+            "kind": {"$ref": "#/$defs/need_type_kind"},
+            "subkind": {"$ref": "#/$defs/need_kind"},
+            "priority": {"$ref": "#/$defs/priority"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
-          "required": ["status", "source"]
-        },
-        "network": {
-          "arises_in": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["business_process"]}}, "required": ["type"]}}
-          }
-        }
-      }
-    },
-    {
-      "id": "proreq-motive",
-      "severity": "violation",
-      "message": "The header of a motive (motive) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "motive"}}, "required": ["type"]},
-      "validate": {
-        "local": {
-          "properties": {
-            "status": {"$ref": "#/$defs/status"},
-            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
-          },
-          "required": ["status", "source"]
+          "required": ["status", "kind", "source"]
         }
       }
     },
@@ -933,18 +1370,21 @@
             "priority": {"$ref": "#/$defs/priority"},
             "purchase_phase": {"$ref": "#/$defs/purchase_phase"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "source"]
         },
         "network": {
           "core_motive": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["motive"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["need"]}}, "required": ["type"]}}
           },
           "secondary_motive": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["motive"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["need"]}}, "required": ["type"]}}
           },
           "drawn_from": {
             "type": "array",
@@ -964,42 +1404,12 @@
             "status": {"$ref": "#/$defs/status"},
             "basis": {"$ref": "#/$defs/positioning_basis"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "source"]
-        }
-      }
-    },
-    {
-      "id": "proreq-communication_goal",
-      "severity": "violation",
-      "message": "The header of a communication goal (communication_goal) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "communication_goal"}}, "required": ["type"]},
-      "validate": {
-        "local": {
-          "properties": {
-            "status": {"$ref": "#/$defs/status"},
-            "task": {"$ref": "#/$defs/communication_task"},
-            "component": {"$ref": "#/$defs/attitude_component"},
-            "change": {"$ref": "#/$defs/attitude_change"},
-            "measure": {"type": "string", "minLength": 1},
-            "start_value": {"type": "string", "minLength": 1},
-            "target_value": {"type": "string", "minLength": 1},
-            "due": {"$ref": "#/$defs/goal_date"},
-            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
-          },
-          "required": ["status", "source"]
-        },
-        "network": {
-          "aims_at": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["target_group"]}}, "required": ["type"]}}
-          },
-          "belongs_to": {
-            "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["communication_goal"]}}, "required": ["type"]}}
-          }
         }
       }
     },
@@ -1016,14 +1426,17 @@
             "arguments": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "purchase_phase": {"$ref": "#/$defs/purchase_phase"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "statement", "source"]
         },
         "network": {
           "pursues": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["communication_goal"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["goal"]}}, "required": ["type"]}}
           }
         }
       }
@@ -1043,7 +1456,10 @@
             "purchase_phase": {"$ref": "#/$defs/purchase_phase"},
             "timing": {"type": "string", "minLength": 1},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "source"]
         },
@@ -1054,29 +1470,12 @@
           },
           "observes": {
             "type": "array",
-            "items": {"local": {"properties": {"type": {"enum": ["brand_rule"]}}, "required": ["type"]}}
+            "items": {"local": {"properties": {"type": {"enum": ["rule"]}}, "required": ["type"]}}
           },
           "belongs_to": {
             "type": "array",
             "items": {"local": {"properties": {"type": {"enum": ["communication_action"]}}, "required": ["type"]}}
           }
-        }
-      }
-    },
-    {
-      "id": "proreq-brand_rule",
-      "severity": "violation",
-      "message": "The header of a brand rule (brand_rule) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "brand_rule"}}, "required": ["type"]},
-      "validate": {
-        "local": {
-          "properties": {
-            "status": {"$ref": "#/$defs/status"},
-            "statement": {"type": "string", "minLength": 1},
-            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
-          },
-          "required": ["status", "statement", "source"]
         }
       }
     },
@@ -1108,46 +1507,45 @@
           "properties": {
             "status": {"$ref": "#/$defs/status"},
             "kind": {"$ref": "#/$defs/goal_kind"},
+            "task": {"$ref": "#/$defs/communication_task"},
+            "component": {"$ref": "#/$defs/attitude_component"},
+            "change": {"$ref": "#/$defs/attitude_change"},
+            "measure": {"type": "string", "minLength": 1},
+            "start_value": {"type": "string", "minLength": 1},
+            "target_value": {"type": "string", "minLength": 1},
+            "due": {"$ref": "#/$defs/goal_date"},
+            "priority": {"$ref": "#/$defs/priority"},
             "outcome": {"$ref": "#/$defs/goal_outcome"},
             "outcome_date": {"$ref": "#/$defs/event_date"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
           },
           "required": ["status", "kind", "source"]
-        }
-      }
-    },
-    {
-      "id": "proreq-working_agreement",
-      "severity": "violation",
-      "message": "The header of a working agreement (working_agreement) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "working_agreement"}}, "required": ["type"]},
-      "validate": {
-        "local": {
-          "properties": {
-            "status": {"$ref": "#/$defs/status"},
-            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+        },
+        "network": {
+          "aims_at": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["target_group"]}}, "required": ["type"]}}
           },
-          "required": ["status", "source"]
-        }
-      }
-    },
-    {
-      "id": "proreq-milestone",
-      "severity": "violation",
-      "message": "The header of a milestone (milestone) does not match the ProReq schema.",
-      "select": {"properties": {"type": {"const": "milestone"}}, "required": ["type"]},
-      "validate": {
-        "local": {
-          "properties": {
-            "status": {"$ref": "#/$defs/status"},
-            "date": {"$ref": "#/$defs/milestone_date"},
-            "end": {"$ref": "#/$defs/milestone_date"},
-            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
-            "source": {"type": "string", "minLength": 1}
+          "planned_in": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["event"]}}, "required": ["type"]}}
           },
-          "required": ["status", "date", "source"]
+          "belongs_to": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["goal"]}}, "required": ["type"]}}
+          },
+          "fulfils": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["occurrence"]}}, "required": ["type"]}}
+          },
+          "ordered_in": {
+            "type": "array",
+            "items": {"local": {"properties": {"type": {"enum": ["event"]}}, "required": ["type"]}}
+          }
         }
       }
     },
@@ -1159,21 +1557,48 @@
       "validate": {
         "local": {
           "properties": {
-            "status": {"$ref": "#/$defs/status"},
-            "event_kind": {"$ref": "#/$defs/event_kind"},
-            "date": {"$ref": "#/$defs/event_date"},
-            "end": {"$ref": "#/$defs/event_date"},
+            "status": {"$ref": "#/$defs/event_status"},
+            "kind": {"$ref": "#/$defs/event_type_kind"},
+            "subkind": {"$ref": "#/$defs/event_kind"},
+            "date": {"$ref": "#/$defs/milestone_date"},
+            "end": {"$ref": "#/$defs/milestone_date"},
+            "fixed_date": {"type": "boolean"},
             "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}},
             "follows_up": {"type": "array", "maxItems": 1}
           },
-          "required": ["status", "event_kind", "date", "source"]
+          "required": ["status", "kind", "date", "source"]
         },
         "network": {
           "follows_up": {
             "type": "array",
             "items": {"local": {"properties": {"type": {"enum": ["event"]}}, "required": ["type"]}}
           }
+        }
+      }
+    },
+    {
+      "id": "proreq-trait",
+      "severity": "violation",
+      "message": "The header of a trait (trait) does not match the ProReq schema.",
+      "select": {"properties": {"type": {"const": "trait"}}, "required": ["type"]},
+      "validate": {
+        "local": {
+          "properties": {
+            "status": {"$ref": "#/$defs/status"},
+            "strength": {"$ref": "#/$defs/trait_strength"},
+            "importance": {"$ref": "#/$defs/trait_importance"},
+            "scope": {"$ref": "#/$defs/trait_scope"},
+            "aliases": {"type": "array", "items": {"type": "string", "minLength": 1}},
+            "source": {"type": "string", "minLength": 1},
+            "files": {"type": "array", "items": {"type": "string"}},
+            "home_topic": {"type": "string", "minLength": 1},
+            "alternative_topics": {"type": "array", "items": {"type": "string", "minLength": 1}}
+          },
+          "required": ["status", "strength", "importance", "scope", "source"]
         }
       }
     }
@@ -1206,6 +1631,22 @@
           "type": "array",
           "items": {"type": "string", "minLength": 1},
           "description": "Old IDs and old codes (D36)."
+        },
+        "files": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/element_file"},
+          "description": "The files of the element in the folder beside its file, e.g. `elements/1000-1999/1060/` (D595): pictures (SVG, PNG, JPEG, WebP, GIF), which the book shows, and any other file, which the book offers as a download. Each with its name, its purpose and, for a picture, its alternative text. A file comes only from a person; the AI never makes or changes one.",
+          "x-need-format": "{name}"
+        },
+        "home_topic": {
+          "anyOf": [{"type": "string", "minLength": 1, "x-sync": "label"}, {"type": "null"}],
+          "description": "The key of the topic in topics.md where the element lives („Heimat“, D453): exactly one path of hierarchical labels, e.g. login under account (Konto › Login). The element is counted there; a constraint with a home topic is a rule of the team for all developers, arc42 chapter 8 groups by it (D75). Without it the element is not sorted."
+        },
+        "alternative_topics": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1},
+          "x-sync": "label",
+          "description": "Keys of further topics in topics.md where the element also appears, in full, with a note on its home (D453); never counted there, and the home topic is never repeated here. A release is no topic: it is planning (effectivity)."
         }
       },
       "required": ["id", "type", "title", "status", "links", "source"],
@@ -1213,7 +1654,11 @@
       "x-ai-exclude": {"status": ["pre_approved", "approved"]}
     },
     "link_types": {
-      "serves": {"outgoing": "serves", "incoming": "served by", "description": "use case -> user journey (D73, D114)"},
+      "ordered_children": {
+        "outgoing": "contains",
+        "incoming": "part of",
+        "description": "parent -> its children in their order, the one exception to D6 (D310): a user journey -> its use cases; a to-be process -> the use cases of its steps, at the position of their step. The list is the link and the order at once."
+      },
       "belongs_to": {
         "outgoing": "belongs to",
         "incoming": "has",
@@ -1223,6 +1668,11 @@
         "outgoing": "verifies",
         "incoming": "verified by",
         "description": "test case -> requirement or system requirement (D93)"
+      },
+      "satisfies": {
+        "outgoing": "satisfies",
+        "incoming": "satisfied by",
+        "description": "requirement -> rule of any kind (business rule, law or norm, brand rule, working agreement): the requirement says what the system does to keep the rule (D330)"
       },
       "realizes": {
         "outgoing": "realizes",
@@ -1237,10 +1687,30 @@
         "incoming": "supporting actor of",
         "description": "use case, supporting use case -> actor or external system the system calls on (D125)"
       },
+      "interfaces_with": {
+        "outgoing": "interfaces with",
+        "incoming": "interface of",
+        "description": "requirement -> the external system at whose interface it applies; the chapter on interfaces of a specification is built from it (D454)"
+      },
       "supersedes": {
         "outgoing": "supersedes",
         "incoming": "superseded by",
         "description": "architecture decision -> older decision (D52)"
+      },
+      "replaces": {
+        "outgoing": "replaces",
+        "incoming": "replaced by",
+        "description": "to-be process -> as-is process that it replaces (D317)"
+      },
+      "planned_in": {
+        "outgoing": "planned in",
+        "incoming": "contains",
+        "description": "slice or project goal -> Program Increment (event of kind program_increment) that plans it; the goal is a PI objective (D331)"
+      },
+      "ordered_in": {
+        "outgoing": "ordered in",
+        "incoming": "orders",
+        "description": "requirement, use case, flow, rule or goal -> the milestone of the order („Beauftragung“) that ordered it: the commit that adds the link marks the ordered state in the history of the element (D452)"
       },
       "follows_up": {
         "outgoing": "follows up",
@@ -1256,6 +1726,26 @@
         "outgoing": "blocks",
         "incoming": "blocked by",
         "description": "concern -> element that waits for it (D46)"
+      },
+      "adds": {
+        "outgoing": "adds",
+        "incoming": "added by",
+        "description": "change request -> element it adds; the element is new (D308, D313)"
+      },
+      "changes": {
+        "outgoing": "changes",
+        "incoming": "changed by",
+        "description": "change request -> element it changes in its content (D308, D313)"
+      },
+      "edits": {
+        "outgoing": "edits",
+        "incoming": "edited by",
+        "description": "change request -> element it edits without changing its meaning: spelling, wording or translation (D308, D313)"
+      },
+      "retires": {
+        "outgoing": "retires",
+        "incoming": "retired by",
+        "description": "change request -> element it retires; the element was in force and is not any more (D308, D313)"
       },
       "assumes": {"outgoing": "assumes", "incoming": "assumed by", "description": "requirement -> assumption (D48)"},
       "addresses": {
@@ -1279,21 +1769,35 @@
         "incoming": "motive of",
         "description": "person group -> motive, the result of the motive analysis (D155)"
       },
-      "plays": {"outgoing": "plays", "incoming": "played by", "description": "person group -> actor (D155)"},
+      "same_people_as": {
+        "outgoing": "same people as",
+        "incoming": "same people as",
+        "description": "person group -> person group of the same people in another model, e.g. the need owner and the actor (D308); it holds both ways, so it is kept in one of the two"
+      },
       "fulfils": {
         "outgoing": "fulfils",
         "incoming": "fulfilled by",
         "description": "use case, supporting use case, flow, requirement or system requirement -> need it fulfils (D155, D209)"
+      },
+      "supports_goal": {
+        "outgoing": "supports",
+        "incoming": "supported by",
+        "description": "use case, supporting use case or to-be process, or slice -> goal of kind business goal, product goal or communication goal that it is built for; requirements and flows reach the goal through their use case and carry no such link (D962)"
       },
       "arises_in": {
         "outgoing": "arises in",
         "incoming": "source of",
         "description": "need -> business process in which it arises; the need has its home in area 5 (D209)"
       },
-      "supports": {
-        "outgoing": "supports",
-        "incoming": "supported by",
-        "description": "use case, supporting use case -> business process whose steps it supports; the step numbers are in `process_steps` (D208)"
+      "contributes_to": {
+        "outgoing": "contributes to",
+        "incoming": "caused by",
+        "description": "occurrence of kind weakness -> business problems that it contributes to, one or more (D1065)"
+      },
+      "governs": {
+        "outgoing": "governs",
+        "incoming": "governed by",
+        "description": "business rule or requirement -> glossary term (usually of kind business_object) that the rule is about or the requirement applies to; the chapter of the business rules groups by the terms of the rules (D275), the page of a requirement shows its terms as the scope of its fulfilment (D947)"
       },
       "core_motive": {
         "outgoing": "core motive",
@@ -1340,12 +1844,6 @@
         "incoming": "enabled by",
         "description": "requirement -> communication action it works towards (D155)"
       },
-      "actor": {
-        "outgoing": "actor",
-        "incoming": "actor of",
-        "description": "user journey -> actor (header field `actor`)",
-        "header_field": true
-      },
       "primary_actor": {
         "outgoing": "primary actor",
         "incoming": "primary actor of",
@@ -1353,43 +1851,112 @@
         "header_field": true
       }
     },
+    "workflows": {
+      "specification": {
+        "description": "The specification status of every type except the concern (D102, D306). retired: was in force, is not any more. No fixed transitions: any status may follow any other in one step (D536).",
+        "statuses": {
+          "idea": {"category": "to_do"},
+          "draft": {"category": "in_progress"},
+          "specified": {"category": "in_progress"},
+          "pre_approved": {"category": "done"},
+          "approved": {"category": "done"},
+          "retired": {"category": "done"},
+          "tolerated": {"category": "done"},
+          "rejected": {"category": "done"}
+        }
+      },
+      "event": {
+        "description": "The states of an event (D332): the specification states, and for a milestone `reached` and `missed` (Done). `planned` is not stored: a milestone that is neither reached, missed nor rejected is planned. `reached` and `missed` are allowed only for the kind milestone (check calendar). Any status may follow any other in one step (D536).",
+        "statuses": {
+          "idea": {"category": "to_do"},
+          "draft": {"category": "in_progress"},
+          "specified": {"category": "in_progress"},
+          "pre_approved": {"category": "done"},
+          "approved": {"category": "done"},
+          "retired": {"category": "done"},
+          "tolerated": {"category": "done"},
+          "rejected": {"category": "done"},
+          "reached": {"category": "done"},
+          "missed": {"category": "done"}
+        }
+      },
+      "occurrence": {
+        "description": "The states of an occurrence (D308, D313): identified → owned or treated (ROAM, D333) → occurred → overcome, not occurred, accepted or rejected. A business problem or a business opportunity starts at `occurred`; which state fits which kind, the check concern says (proreq.risk.KIND_STATES). The arrows are the usual way, not a rule: any state may follow any other in one step (D536).",
+        "statuses": {
+          "identified": {"category": "to_do"},
+          "owned": {"category": "in_progress"},
+          "treated": {"category": "in_progress"},
+          "occurred": {"category": "in_progress"},
+          "overcome": {"category": "done"},
+          "not_occurred": {"category": "done"},
+          "accepted": {"category": "done"},
+          "rejected": {"category": "done"}
+        }
+      },
+      "open_point": {
+        "description": "The states of an open point (D308): open → resolved or rejected. Any state may follow any other in one step (D536).",
+        "statuses": {"open": {"category": "to_do"}, "resolved": {"category": "done"}, "rejected": {"category": "done"}}
+      },
+      "change_request": {
+        "description": "The states of a change request (D308, D313): requested (To Do) → accepted (In Progress) → implemented (Done), or rejected (Done). Any state may follow any other in one step, e.g. requested and implemented in one commit (D536).",
+        "statuses": {
+          "requested": {"category": "to_do"},
+          "accepted": {"category": "in_progress"},
+          "implemented": {"category": "done"},
+          "rejected": {"category": "done"}
+        }
+      }
+    },
     "types": {
       "user_journey": {
-        "title": "User journey",
+        "title": "User Journey",
         "kind": "element",
         "common": true,
         "body": "text",
-        "description": "Top level above the use cases; the summary goal a person comes to the product for (D73, D114).",
+        "description": "A user journey is a bracket around the use cases that belong to one larger goal of a person (D73, D1021); Use-Case 3.0 does not know it. It lists its use cases in `links.ordered_children` in the recommended order, which is no fixed sequence (D310). The body says in one or two sentences what the journey is about and tells one example in four or five sentences below the heading „Example“; it needs no steps. The priority and the implementation status are never stored: a journey computes both from its use cases (D1022, D118). It names no goal of its own; the use cases do (`supports_goal`, D962).",
         "properties": {
-          "actor": {
+          "primary_actor": {
             "anyOf": [
-              {"type": "integer", "minimum": 1, "x-need-link": "actor", "x-targets": ["actor"]},
+              {
+                "type": "integer",
+                "minimum": 1,
+                "x-need-link": "primary_actor",
+                "x-targets": ["person_group:actor"]
+              },
               {"type": "null"}
             ]
           },
-          "trigger": {"anyOf": [{"type": "string"}, {"type": "null"}]},
-          "goal": {"anyOf": [{"type": "string"}, {"type": "null"}]},
-          "success": {"anyOf": [{"type": "string"}, {"type": "null"}]},
-          "stages": {
-            "type": "array",
-            "items": {"type": "string", "minLength": 1},
-            "description": "Order of the stage names (D114)."
+          "trigger": {
+            "anyOf": [{"type": "string", "minLength": 1, "description": "The event that starts it."}, {"type": "null"}]
           },
-          "priority": {"anyOf": [{"$ref": "#/$defs/priority"}, {"type": "null"}]},
+          "goal": {"anyOf": [{"type": "string"}, {"type": "null"}]},
+          "success": {
+            "anyOf": [
+              {"type": "string", "minLength": 1, "description": "What holds at its end when it succeeds."},
+              {"type": "null"}
+            ]
+          },
+          "narrative_level": {"anyOf": [{"$ref": "#/$defs/narrative_level"}, {"type": "null"}]},
           "effectivity": {"anyOf": [{"$ref": "#/$defs/effectivity"}, {"type": "null"}]}
         },
-        "required": ["stages"],
-        "links": {},
+        "required": [],
+        "links": {
+          "ordered_children": {"targets": ["use_case:use_case"]},
+          "supporting_actor": {"targets": ["person_group:actor", "external_system"]},
+          "fulfils": {
+            "targets": ["need:requirement_need", "occurrence:business_problem", "occurrence:business_opportunity"]
+          },
+          "ordered_in": {"targets": ["event:milestone"]}
+        },
         "order": [
           "id",
           "type",
           "title",
-          "actor",
+          "primary_actor",
           "trigger",
           "goal",
           "success",
-          "stages",
-          "priority",
+          "narrative_level",
           "effectivity",
           "status",
           "links",
@@ -1402,28 +1969,52 @@
         "kind": "element",
         "common": true,
         "body": "text",
-        "description": "Use case with a user goal (Use-Case 3.0); the body is the brief description.",
+        "description": "A use case at one of Cockburn's goal levels, named by its kind (D308). The kinds: a use case with a user goal (`use_case`, Use-Case 3.0, the default), a supporting use case (`supporting`, subfunction: included by others, serves no journey) or a business process after BABOK v3 (`as_is` or `to_be`, D208: one trigger, its steps in its flows (D1064), one result). The body is the brief description; a process of before D1064 holds the steps of its basic flow there. A to-be process lists the use cases of its steps in `links.ordered_children` in their order (D310). A process may belong to the process it is part of (`links.belongs_to`, the process map, D281). A to-be process names the as-is processes it replaces in `links.replaces` (D317). The implementation status is never stored: a use case computes it from its flows (D118). So is the priority: a use case has the highest priority of its flows and stores one of its own only while it has no flow (D1022).",
+        "kinds": {
+          "use_case": {"label": {"en": "Use Case", "de": "Use Case"}},
+          "supporting": {
+            "label": {"en": "Supporting Use Case", "de": "Supporting Use Case"},
+            "symbol": "supporting_use_case"
+          },
+          "as_is": {"label": {"en": "As-Is Process", "de": "Ist-Prozess"}, "symbol": "business_process"},
+          "to_be": {"label": {"en": "To-Be Process", "de": "Soll-Prozess"}, "symbol": "business_process"}
+        },
         "properties": {
+          "kind": {
+            "anyOf": [{"$ref": "#/$defs/use_case_kind"}, {"type": "null"}],
+            "description": "The goal level after Cockburn (D308): `use_case` (user goal, the default), `supporting` (subfunction), `as_is` or `to_be` (a business process, the scope of the organisation); a use case without kind is of kind `use_case`."
+          },
           "primary_actor": {
             "anyOf": [
-              {"type": "integer", "minimum": 1, "x-need-link": "primary_actor", "x-targets": ["actor"]},
+              {
+                "type": "integer",
+                "minimum": 1,
+                "x-need-link": "primary_actor",
+                "x-targets": ["person_group:actor"]
+              },
               {"type": "null"}
             ]
           },
+          "trigger": {
+            "anyOf": [{"type": "string", "minLength": 1, "description": "The event that starts it."}, {"type": "null"}]
+          },
           "goal": {"anyOf": [{"type": "string"}, {"type": "null"}]},
+          "success": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "description": "What holds at its end when it succeeds; of a business process its result."
+              },
+              {"type": "null"}
+            ]
+          },
           "narrative_level": {"anyOf": [{"$ref": "#/$defs/narrative_level"}, {"type": "null"}]},
           "priority": {"anyOf": [{"$ref": "#/$defs/priority"}, {"type": "null"}]},
           "effectivity": {"anyOf": [{"$ref": "#/$defs/effectivity"}, {"type": "null"}]},
-          "journey_stages": {
-            "type": "object",
-            "description": "Journey number to stage name (D114).",
-            "x-key-type": "integer",
-            "additionalProperties": {"type": "string", "minLength": 1},
-            "x-need-format": "{key}: {value}"
-          },
           "process_steps": {
             "type": "object",
-            "description": "Process number to the numbers of the steps that the use case supports (D208).",
+            "description": "Number of a flow of a business process to the numbers of the steps that the use case supports (D208, D1064); the process lists the use case in its `ordered_children` (D310). The number of the process itself means its basic flow.",
             "x-key-type": "integer",
             "additionalProperties": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 1},
             "x-need-format": "{key}: {value}"
@@ -1431,69 +2022,51 @@
         },
         "required": [],
         "links": {
-          "serves": {"targets": ["user_journey"]},
-          "includes": {"targets": ["supporting_use_case"]},
-          "extends": {"targets": ["use_case", "supporting_use_case"]},
-          "supporting_actor": {"targets": ["actor", "external_system"]},
-          "fulfils": {"targets": ["need"]},
-          "supports": {"targets": ["business_process"]}
-        },
-        "order": [
-          "id",
-          "type",
-          "title",
-          "primary_actor",
-          "goal",
-          "narrative_level",
-          "priority",
-          "effectivity",
-          "status",
-          "journey_stages",
-          "process_steps",
-          "links",
-          "aliases",
-          "source"
-        ]
-      },
-      "supporting_use_case": {
-        "title": "Supporting use case",
-        "kind": "element",
-        "common": true,
-        "body": "text",
-        "description": "Use case without its own user goal, included by others.",
-        "properties": {
-          "primary_actor": {
-            "anyOf": [
-              {"type": "integer", "minimum": 1, "x-need-link": "primary_actor", "x-targets": ["actor"]},
-              {"type": "null"}
-            ]
+          "ordered_children": {
+            "kinds": {
+              "as_is": ["use_case:use_case", "use_case:supporting"],
+              "to_be": ["use_case:use_case", "use_case:supporting"]
+            }
           },
-          "goal": {"anyOf": [{"type": "string"}, {"type": "null"}]},
-          "narrative_level": {"anyOf": [{"$ref": "#/$defs/narrative_level"}, {"type": "null"}]},
-          "priority": {"anyOf": [{"$ref": "#/$defs/priority"}, {"type": "null"}]},
-          "effectivity": {"anyOf": [{"$ref": "#/$defs/effectivity"}, {"type": "null"}]},
-          "process_steps": {
-            "type": "object",
-            "description": "Process number to the numbers of the steps that the use case supports (D208).",
-            "x-key-type": "integer",
-            "additionalProperties": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 1},
-            "x-need-format": "{key}: {value}"
-          }
-        },
-        "required": [],
-        "links": {
-          "includes": {"targets": ["supporting_use_case"]},
-          "extends": {"targets": ["use_case", "supporting_use_case"]},
-          "supporting_actor": {"targets": ["actor", "external_system"]},
-          "fulfils": {"targets": ["need"]},
-          "supports": {"targets": ["business_process"]}
+          "includes": {"kinds": {"use_case": ["use_case:supporting"], "supporting": ["use_case:supporting"]}},
+          "extends": {
+            "kinds": {
+              "use_case": ["use_case:use_case", "use_case:supporting"],
+              "supporting": ["use_case:use_case", "use_case:supporting"]
+            }
+          },
+          "supporting_actor": {"targets": ["person_group:actor", "external_system"]},
+          "fulfils": {
+            "targets": ["need:requirement_need", "occurrence:business_problem", "occurrence:business_opportunity"]
+          },
+          "supports_goal": {
+            "kinds": {
+              "use_case": ["goal:business_goal", "goal:product_goal", "goal:communication_goal"],
+              "supporting": ["goal:business_goal", "goal:product_goal", "goal:communication_goal"],
+              "to_be": ["goal:business_goal", "goal:product_goal", "goal:communication_goal"]
+            }
+          },
+          "assumes": {
+            "kinds": {
+              "use_case": ["assumption"],
+              "supporting": ["assumption"],
+              "as_is": ["assumption"],
+              "to_be": ["assumption"]
+            }
+          },
+          "belongs_to": {"kinds": {"as_is": ["use_case:as_is"], "to_be": ["use_case:to_be"]}},
+          "replaces": {"kinds": {"to_be": ["use_case:as_is"]}},
+          "ordered_in": {"targets": ["event:milestone"]}
         },
         "order": [
           "id",
           "type",
           "title",
+          "kind",
           "primary_actor",
+          "trigger",
           "goal",
+          "success",
           "narrative_level",
           "priority",
           "effectivity",
@@ -1504,13 +2077,22 @@
           "source"
         ]
       },
-      "basic_flow": {
-        "title": "Basic flow",
+      "flow": {
+        "title": "Flow",
         "kind": "element",
         "common": true,
         "body": "text",
-        "description": "Normal course of a use case (D29).",
+        "description": "A course of a use case after Use-Case 3.0 (D29, D308): the basic flow (`basic`, exactly one per use case) or an alternate flow (`alternate`, an alternative or error course; where it branches off and returns is only in the text). The flow stores its implementation status (D34), `verified` only when its test case passes. A business process has flows too (D1064); they describe the work of people, so they have no implementation status and need no test case. So has a realization (D1076): in each step a building block or an external system acts; the implementation status, the test cases and the slices stay at the flows of the use case.",
+        "kinds": {
+          "basic": {"label": {"en": "Basic Flow", "de": "Basic Flow"}, "symbol": "basic_flow"},
+          "alternate": {"label": {"en": "Alternate Flow", "de": "Alternate Flow"}, "symbol": "alternate_flow"}
+        },
         "properties": {
+          "kind": {"$ref": "#/$defs/flow_kind"},
+          "priority": {
+            "anyOf": [{"$ref": "#/$defs/priority"}, {"type": "null"}],
+            "description": "How urgent this way through the use case is (D1022); the use case has the highest priority of its flows."
+          },
           "effectivity": {"anyOf": [{"$ref": "#/$defs/effectivity"}, {"type": "null"}]},
           "implementation": {
             "type": "object",
@@ -1525,48 +2107,66 @@
             "default": {"status": "not_implemented", "missing": null, "evidence": []}
           }
         },
-        "required": [],
+        "required": ["kind"],
         "links": {
-          "belongs_to": {"targets": ["use_case", "supporting_use_case"], "minItems": 1, "maxItems": 1},
-          "fulfils": {"targets": ["need"]}
+          "belongs_to": {
+            "targets": ["use_case:use_case", "use_case:supporting", "use_case:as_is", "use_case:to_be", "realization"],
+            "minItems": 1,
+            "maxItems": 1
+          },
+          "fulfils": {
+            "targets": ["need:requirement_need", "occurrence:business_problem", "occurrence:business_opportunity"]
+          },
+          "ordered_in": {"targets": ["event:milestone"]}
         },
-        "order": ["id", "type", "title", "effectivity", "status", "implementation", "links", "aliases", "source"]
-      },
-      "alternate_flow": {
-        "title": "Alternate flow",
-        "kind": "element",
-        "common": true,
-        "body": "text",
-        "description": "Alternative or error course; where it branches off and returns is only in the text (D29).",
-        "properties": {
-          "effectivity": {"anyOf": [{"$ref": "#/$defs/effectivity"}, {"type": "null"}]},
-          "implementation": {
-            "type": "object",
-            "description": "Implementation status (D8, D78, D162); `missing` for partly_implemented, `evidence` for implemented and failed.",
-            "properties": {
-              "status": {"$ref": "#/$defs/implementation_status"},
-              "missing": {"anyOf": [{"type": "string"}, {"type": "null"}]},
-              "evidence": {"type": "array", "items": {"type": "string", "minLength": 1}}
-            },
-            "required": ["status"],
-            "x-ai-exclude": {"status": ["verified"]},
-            "default": {"status": "not_implemented", "missing": null, "evidence": []}
-          }
-        },
-        "required": [],
-        "links": {
-          "belongs_to": {"targets": ["use_case", "supporting_use_case"], "minItems": 1, "maxItems": 1},
-          "fulfils": {"targets": ["need"]}
-        },
-        "order": ["id", "type", "title", "effectivity", "status", "implementation", "links", "aliases", "source"]
+        "order": [
+          "id",
+          "type",
+          "title",
+          "kind",
+          "priority",
+          "effectivity",
+          "status",
+          "implementation",
+          "links",
+          "aliases",
+          "source"
+        ]
       },
       "requirement": {
         "title": "Requirement",
         "kind": "element",
         "common": true,
-        "body": "empty",
-        "description": "Atomic requirement below a flow (D45, D86); the body is empty.",
+        "body": "text",
+        "description": "A requirement (D45, D86, D308) of kind `functional` (the default: an atomic requirement below a flow; its body stays empty), `quality` or `constraint` after IREB (D53). A quality or constraint requirement has no `belongs_to`: the text of a flow names it where it holds for a step or the flow, else it stands alone (D1122). It has its home in the chapter of the former system requirement (D55); a former technical rule (D75) is a constraint with its `topic`.",
+        "kinds": {
+          "functional": {"label": {"en": "Functional Requirement", "de": "Funktionale Anforderung"}},
+          "quality": {
+            "label": {"en": "Quality Requirement", "de": "Qualitätsanforderung"},
+            "subkinds": {
+              "functional_suitability": {"label": {"en": "Functional Suitability", "de": "Funktionale Eignung"}},
+              "performance_efficiency": {"label": {"en": "Performance Efficiency", "de": "Performance-Effizienz"}},
+              "compatibility": {"label": {"en": "Compatibility", "de": "Kompatibilität"}},
+              "interaction_capability": {"label": {"en": "Interaction Capability", "de": "Interaktionsfähigkeit"}},
+              "reliability": {"label": {"en": "Reliability", "de": "Zuverlässigkeit"}},
+              "security": {"label": {"en": "Security", "de": "Informationssicherheit"}},
+              "maintainability": {"label": {"en": "Maintainability", "de": "Wartbarkeit"}},
+              "flexibility": {"label": {"en": "Flexibility", "de": "Flexibilität"}},
+              "safety": {"label": {"en": "Safety", "de": "Funktionssicherheit"}}
+            }
+          },
+          "constraint": {"label": {"en": "Constraint", "de": "Randbedingung"}}
+        },
         "properties": {
+          "kind": {
+            "anyOf": [{"$ref": "#/$defs/requirement_kind"}, {"type": "null"}],
+            "description": "The kind after IREB (D308); a requirement without kind is functional."
+          },
+          "subkind": {
+            "anyOf": [{"$ref": "#/$defs/requirement_subkind"}, {"type": "null"}],
+            "description": "The quality characteristic after ISO/IEC 25010 (D366); only a quality requirement has one. In GitHub it is an issue label, not an issue field (the requirement pins 9 of its 10 fields).",
+            "x-sync": "label"
+          },
           "statement": {
             "type": "string",
             "minLength": 1,
@@ -1574,6 +2174,7 @@
           },
           "description": {"anyOf": [{"type": "string"}, {"type": "null"}]},
           "level": {"$ref": "#/$defs/level"},
+          "classification": {"$ref": "#/$defs/classification"},
           "effectivity": {"anyOf": [{"$ref": "#/$defs/effectivity"}, {"type": "null"}]},
           "implementation": {
             "type": "object",
@@ -1604,25 +2205,39 @@
             "x-key-type": "integer",
             "additionalProperties": {"type": "string", "minLength": 1},
             "x-need-format": "{key}: {value}"
-          }
+          },
+          "priority": {"anyOf": [{"$ref": "#/$defs/priority"}, {"type": "null"}]}
         },
-        "required": ["statement", "level"],
+        "required": ["statement", "level", "classification"],
         "links": {
-          "belongs_to": {"targets": ["basic_flow", "alternate_flow"]},
+          "belongs_to": {"kinds": {"functional": ["flow"]}},
+          "satisfies": {"targets": ["rule"]},
           "assumes": {"targets": ["assumption"]},
-          "motivated_by": {"targets": ["motive"]},
+          "motivated_by": {"targets": ["need:motive"]},
           "enables": {"targets": ["communication_action"]},
-          "fulfils": {"targets": ["need"]}
+          "fulfils": {
+            "targets": ["need:requirement_need", "occurrence:business_problem", "occurrence:business_opportunity"]
+          },
+          "follows_from": {"targets": ["architecture_decision"]},
+          "ordered_in": {"targets": ["event:milestone"]},
+          "interfaces_with": {"targets": ["external_system"]},
+          "governs": {"targets": ["glossary_term"]}
         },
         "order": [
           "id",
           "type",
           "title",
+          "kind",
+          "subkind",
           "statement",
           "description",
+          "home_topic",
+          "alternative_topics",
           "level",
+          "classification",
           "kano",
           "effectivity",
+          "priority",
           "status",
           "implementation",
           "links",
@@ -1632,34 +2247,60 @@
           "source"
         ]
       },
-      "system_requirement": {
-        "title": "System requirement",
+      "rule": {
+        "title": "Rule",
         "kind": "element",
         "common": true,
         "body": "text",
-        "description": "System-wide requirement (Supporting Information); kind constraint or quality (D53).",
+        "description": "A rule that holds whatever the solution is (D308): a business rule after BABOK v3 10.9 (`business_rule`, subkind definitional or behavioral, D275), a law or norm (`legal`, e.g. the GDPR), a brand rule of the corporate design (`brand_rule`, D155, subkind by its basic element) or a working agreement of the team after Scrum (`working_agreement`, D207). A rule has no version and no implementation: what the system does to meet it is a requirement that refers to it.",
+        "kinds": {
+          "business_rule": {
+            "label": {"en": "Business Rule", "de": "Geschäftsregel"},
+            "subkinds": {
+              "definitional": {"label": {"en": "Definitional Rule", "de": "Definitionsregel"}},
+              "behavioral": {"label": {"en": "Behavioural Rule", "de": "Verhaltensregel"}}
+            }
+          },
+          "legal": {"label": {"en": "Law or Norm", "de": "Gesetz oder Norm"}},
+          "brand_rule": {
+            "label": {"en": "Brand Rule", "de": "Markenregel"},
+            "symbol": "brand_rule",
+            "subkinds": {
+              "logo": {"label": {"en": "Logo", "de": "Logo"}},
+              "colour": {"label": {"en": "Colour", "de": "Farbe"}},
+              "typeface": {"label": {"en": "Typeface", "de": "Schrift"}},
+              "icons": {"label": {"en": "Icons", "de": "Icons"}},
+              "language": {"label": {"en": "Language", "de": "Sprache"}},
+              "application": {"label": {"en": "Application", "de": "Anwendung"}}
+            }
+          },
+          "working_agreement": {
+            "label": {"en": "Working Agreement", "de": "Arbeitsvereinbarung"},
+            "symbol": "working_agreement",
+            "subkinds": {
+              "definition_of_done": {"label": {"en": "Definition of Done", "de": "Definition of Done"}},
+              "definition_of_ready": {"label": {"en": "Definition of Ready", "de": "Definition of Ready"}}
+            }
+          }
+        },
         "properties": {
+          "kind": {"$ref": "#/$defs/rule_kind"},
+          "subkind": {
+            "anyOf": [{"$ref": "#/$defs/rule_subkind"}, {"type": "null"}],
+            "description": "The subkind of the element; which values are allowed depends on the kind (D305)."
+          },
           "statement": {
-            "type": "string",
-            "minLength": 1,
-            "description": "The requirement; the obligation is only in its grammar (D47)."
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "description": "The rule in one sentence; the obligation is only in its grammar (D47)."
+              },
+              {"type": "null"}
+            ]
           },
           "description": {"anyOf": [{"type": "string"}, {"type": "null"}]},
-          "level": {"$ref": "#/$defs/level"},
-          "kind": {"$ref": "#/$defs/system_requirement_kind"},
-          "effectivity": {"anyOf": [{"$ref": "#/$defs/effectivity"}, {"type": "null"}]},
-          "implementation": {
-            "type": "object",
-            "description": "Implementation status (D8, D78, D162); `missing` for partly_implemented, `evidence` for implemented and failed.",
-            "properties": {
-              "status": {"$ref": "#/$defs/implementation_status"},
-              "missing": {"anyOf": [{"type": "string"}, {"type": "null"}]},
-              "evidence": {"type": "array", "items": {"type": "string", "minLength": 1}}
-            },
-            "required": ["status"],
-            "x-ai-exclude": {"status": ["verified"]},
-            "default": {"status": "not_implemented", "missing": null, "evidence": []}
-          },
+          "level": {"anyOf": [{"$ref": "#/$defs/level"}, {"type": "null"}]},
           "exceptions": {
             "type": "array",
             "description": "One-time exceptions with ticket (D10).",
@@ -1669,107 +2310,38 @@
               "required": ["ticket", "note"]
             },
             "x-need-format": "{ticket} | {note}"
-          }
-        },
-        "required": ["statement", "level", "kind"],
-        "links": {
-          "belongs_to": {"targets": ["basic_flow", "alternate_flow"]},
-          "assumes": {"targets": ["assumption"]},
-          "fulfils": {"targets": ["need"]}
-        },
-        "order": [
-          "id",
-          "type",
-          "title",
-          "statement",
-          "description",
-          "kind",
-          "level",
-          "effectivity",
-          "status",
-          "implementation",
-          "links",
-          "exceptions",
-          "aliases",
-          "source"
-        ]
-      },
-      "business_rule": {
-        "title": "Business rule",
-        "kind": "element",
-        "common": true,
-        "body": "text",
-        "description": "Business rule (Supporting Information).",
-        "properties": {
-          "statement": {
-            "type": "string",
-            "minLength": 1,
-            "description": "The requirement; the obligation is only in its grammar (D47)."
           },
-          "description": {"anyOf": [{"type": "string"}, {"type": "null"}]},
-          "level": {"$ref": "#/$defs/level"},
-          "effectivity": {"anyOf": [{"$ref": "#/$defs/effectivity"}, {"type": "null"}]},
-          "implementation": {
+          "process_steps": {
             "type": "object",
-            "description": "Implementation status (D8, D78, D162); `missing` for partly_implemented, `evidence` for implemented and failed.",
-            "properties": {
-              "status": {"$ref": "#/$defs/implementation_status"},
-              "missing": {"anyOf": [{"type": "string"}, {"type": "null"}]},
-              "evidence": {"type": "array", "items": {"type": "string", "minLength": 1}}
-            },
-            "required": ["status"],
-            "x-ai-exclude": {"status": ["verified"]},
-            "default": {"status": "not_implemented", "missing": null, "evidence": []}
-          },
-          "exceptions": {
-            "type": "array",
-            "description": "One-time exceptions with ticket (D10).",
-            "items": {
-              "type": "object",
-              "properties": {"ticket": {"type": "string", "minLength": 1}, "note": {"type": "string", "minLength": 1}},
-              "required": ["ticket", "note"]
-            },
-            "x-need-format": "{ticket} | {note}"
-          }
-        },
-        "required": ["statement", "level"],
-        "links": {"belongs_to": {"targets": ["basic_flow", "alternate_flow"]}, "assumes": {"targets": ["assumption"]}},
-        "order": [
-          "id",
-          "type",
-          "title",
-          "statement",
-          "description",
-          "level",
-          "effectivity",
-          "status",
-          "implementation",
-          "links",
-          "exceptions",
-          "aliases",
-          "source"
-        ]
-      },
-      "business_process": {
-        "title": "Business process",
-        "kind": "element",
-        "common": true,
-        "body": "text",
-        "description": "A business process after BABOK v3 (D208): one trigger, its steps as the numbered list of the text, one result. `kind` is the current state (`as_is`) or the future state (`to_be`); use cases name the steps they support in `process_steps`.",
-        "properties": {
-          "kind": {"$ref": "#/$defs/process_kind"},
-          "trigger": {
-            "anyOf": [{"type": "string", "minLength": 1}, {"type": "null"}],
-            "description": "The event that starts the process."
-          },
-          "result": {
-            "anyOf": [{"type": "string", "minLength": 1}, {"type": "null"}],
-            "description": "What the process delivers at its end."
+            "description": "Process number to the numbers of the steps in which the rule applies (D275).",
+            "x-key-type": "integer",
+            "additionalProperties": {"type": "array", "items": {"type": "integer", "minimum": 1}, "minItems": 1},
+            "x-need-format": "{key}: {value}"
           }
         },
         "required": ["kind"],
-        "links": {},
-        "order": ["id", "type", "title", "kind", "status", "trigger", "result", "links", "aliases", "source"]
+        "links": {
+          "belongs_to": {"targets": ["flow"]},
+          "assumes": {"targets": ["assumption"]},
+          "governs": {"targets": ["glossary_term"]},
+          "ordered_in": {"targets": ["event:milestone"]}
+        },
+        "order": [
+          "id",
+          "type",
+          "title",
+          "kind",
+          "subkind",
+          "statement",
+          "description",
+          "level",
+          "status",
+          "links",
+          "process_steps",
+          "exceptions",
+          "aliases",
+          "source"
+        ]
       },
       "glossary_term": {
         "title": "Glossary term",
@@ -1777,6 +2349,10 @@
         "common": true,
         "body": "text",
         "description": "Term of the one glossary (D54). A term of kind `business_object` is a thing or document the organisation works with (D208): its home is area 5, chapter \"Business objects\", and the glossary still lists it.",
+        "kinds": {
+          "term": {"label": {"en": "Term", "de": "Begriff"}},
+          "business_object": {"label": {"en": "Business Object", "de": "Geschäftsobjekt"}}
+        },
         "properties": {
           "kind": {
             "anyOf": [{"$ref": "#/$defs/glossary_kind"}, {"type": "null"}],
@@ -1826,18 +2402,19 @@
         "kind": "element",
         "common": true,
         "body": "text",
-        "description": "Acceptance test from the user's view after ISTQB and ISO/IEC/IEEE 29119 (D85, D94); the body holds the steps. It belongs to exactly one flow or exactly one system requirement (D126) and may be run by hand.",
+        "description": "Acceptance test from the user's view after ISTQB and ISO/IEC/IEEE 29119 (D85, D94). The body holds the steps; below each step stands its expected result, and in parentheses the requirements it checks (D1032). It belongs to exactly one flow or exactly one system requirement (D126) and may be run by hand.",
         "properties": {
           "preconditions": {"anyOf": [{"type": "string"}, {"type": "null"}]},
           "environment": {"anyOf": [{"type": "string"}, {"type": "null"}]},
           "test_data": {"anyOf": [{"type": "string"}, {"type": "null"}]},
-          "expected_result": {"type": "string", "minLength": 1},
+          "expected_result": {"anyOf": [{"type": "string"}, {"type": "null"}]},
           "effectivity": {"anyOf": [{"$ref": "#/$defs/effectivity"}, {"type": "null"}]}
         },
-        "required": ["expected_result"],
+        "required": [],
+        "derived": ["expected_result", "links.verifies"],
         "links": {
-          "belongs_to": {"targets": ["basic_flow", "alternate_flow", "system_requirement"], "minItems": 1, "maxItems": 1},
-          "verifies": {"targets": ["requirement", "system_requirement"]}
+          "belongs_to": {"targets": ["flow", "requirement:quality", "requirement:constraint"], "minItems": 1, "maxItems": 1},
+          "verifies": {"targets": ["requirement"]}
         },
         "order": [
           "id",
@@ -1853,17 +2430,6 @@
           "aliases",
           "source"
         ]
-      },
-      "actor": {
-        "title": "Actor",
-        "kind": "element",
-        "common": true,
-        "body": "text",
-        "description": "Actor (D31); the body describes it.",
-        "properties": {},
-        "required": [],
-        "links": {},
-        "order": ["id", "type", "title", "status", "links", "aliases", "source"]
       },
       "external_system": {
         "title": "External system",
@@ -1882,10 +2448,30 @@
         "common": true,
         "body": "text",
         "description": "Use-case realization, the developer view (arc42 chapter 6).",
-        "properties": {},
+        "properties": {
+          "trigger": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "description": "The event that starts it, often a step of a flow of the use case (`FL#8105 step 3`)."
+              },
+              {"type": "null"}
+            ]
+          },
+          "goal": {"anyOf": [{"type": "string"}, {"type": "null"}]},
+          "success": {
+            "anyOf": [
+              {"type": "string", "minLength": 1, "description": "What holds at its end when it succeeds."},
+              {"type": "null"}
+            ]
+          }
+        },
         "required": [],
-        "links": {"belongs_to": {"targets": ["use_case", "supporting_use_case"], "minItems": 1, "maxItems": 1}},
-        "order": ["id", "type", "title", "status", "links", "aliases", "source"]
+        "links": {
+          "belongs_to": {"targets": ["use_case:use_case", "use_case:supporting"], "minItems": 1, "maxItems": 1}
+        },
+        "order": ["id", "type", "title", "trigger", "goal", "success", "status", "links", "aliases", "source"]
       },
       "building_block": {
         "title": "Building block",
@@ -1897,24 +2483,9 @@
         "required": [],
         "links": {
           "belongs_to": {"targets": ["building_block"], "maxItems": 1},
-          "realizes": {"targets": ["requirement", "system_requirement"]}
+          "realizes": {"targets": ["requirement"]}
         },
         "order": ["id", "type", "title", "status", "links", "aliases", "source"]
-      },
-      "technical_rule": {
-        "title": "Technical rule",
-        "kind": "element",
-        "common": true,
-        "body": "text",
-        "description": "Rule decided by the team for all developers (D75), arc42 chapter 8, grouped by topic.",
-        "properties": {
-          "topic": {"type": "string", "minLength": 1},
-          "statement": {"type": "string", "minLength": 1},
-          "effectivity": {"anyOf": [{"$ref": "#/$defs/effectivity"}, {"type": "null"}]}
-        },
-        "required": ["topic", "statement"],
-        "links": {"follows_from": {"targets": ["architecture_decision"]}},
-        "order": ["id", "type", "title", "topic", "statement", "effectivity", "status", "links", "aliases", "source"]
       },
       "architecture_decision": {
         "title": "Architecture decision",
@@ -1926,19 +2497,26 @@
         "required": [],
         "links": {
           "supersedes": {"targets": ["architecture_decision"]},
-          "addresses": {"targets": ["requirement", "system_requirement", "business_rule"]}
+          "addresses": {"targets": ["requirement", "rule"]}
         },
         "order": ["id", "type", "title", "status", "links", "aliases", "source"]
       },
-      "concern": {
-        "title": "Concern",
+      "occurrence": {
+        "title": "Occurrence",
         "kind": "element",
         "common": true,
         "body": "text",
-        "description": "Something to clarify or handle: open point, risk or change request (D45, D57, D65, D103).",
+        "description": "An occurrence („Ereignis“, D308, D313): something that may happen or has happened and changes the project or the organisation, named by its kind: a risk or an opportunity after PMBOK, a weakness of an as-is process (D1065), a business problem or a business opportunity after BABOK v3. An impediment is a risk in the state `occurred`. Weaknesses, business problems and business opportunities start at `occurred`; they are never uncertain. A weakness stands at a step of an as-is process (`process_steps`) and names the business problems it contributes to (`contributes_to`). A risk or an opportunity affects the company, the project or its product, or both, by its link `affects` (D625): there is no field `scope` and no kind `threat`.",
+        "kinds": {
+          "risk": {"label": {"en": "Risk", "de": "Risiko"}},
+          "opportunity": {"label": {"en": "Opportunity", "de": "Chance"}},
+          "weakness": {"label": {"en": "Weakness", "de": "Schwachstelle"}, "symbol": "weakness"},
+          "business_problem": {"label": {"en": "Business Problem", "de": "Geschäftsproblem"}, "symbol": "business_need"},
+          "business_opportunity": {"label": {"en": "Business Opportunity", "de": "Geschäftschance"}, "symbol": "business_need"}
+        },
         "properties": {
-          "kind": {"$ref": "#/$defs/concern_kind"},
-          "status": {"$ref": "#/$defs/concern_status"},
+          "kind": {"$ref": "#/$defs/occurrence_kind"},
+          "status": {"$ref": "#/$defs/occurrence_status"},
           "priority": {"anyOf": [{"$ref": "#/$defs/concern_priority"}, {"type": "null"}]},
           "probability": {"anyOf": [{"$ref": "#/$defs/risk_value"}, {"type": "null"}]},
           "impact": {"anyOf": [{"$ref": "#/$defs/risk_value"}, {"type": "null"}]},
@@ -1946,79 +2524,85 @@
           "technical_debt": {
             "anyOf": [{"type": "boolean"}, {"type": "null"}],
             "description": "Only on a risk: the risk is technical debt; arc42 chapter 11.2 shows it (D212)."
+          },
+          "process_steps": {
+            "type": "object",
+            "description": "Only of a weakness: number of a flow of an as-is process to the numbers of the steps where it shows; 0 is before the first step, the trigger (D1065). The number of the process means its basic flow (D1064).",
+            "x-key-type": "integer",
+            "additionalProperties": {"type": "array", "items": {"type": "integer", "minimum": 0}, "minItems": 1},
+            "x-need-format": "{key}: {value}"
           }
         },
         "required": ["kind"],
+        "kind_fields": {"process_steps": ["weakness"]},
         "links": {
           "affects": {
             "targets": [
               "user_journey",
               "use_case",
-              "supporting_use_case",
-              "basic_flow",
-              "alternate_flow",
+              "flow",
               "requirement",
-              "system_requirement",
-              "business_rule",
+              "rule",
               "glossary_term",
               "assumption",
               "test_case",
-              "actor",
+              "person_group",
               "external_system",
               "realization",
               "building_block",
-              "technical_rule",
               "architecture_decision",
-              "concern",
+              "occurrence",
+              "open_point",
+              "change_request",
               "ai_rule",
               "slice",
               "person",
-              "person_group",
               "need",
-              "motive",
               "target_group",
               "sales_positioning",
-              "communication_goal",
+              "goal",
               "key_message",
-              "communication_action",
-              "brand_rule"
+              "communication_action"
             ]
           },
           "blocks": {
             "targets": [
               "user_journey",
               "use_case",
-              "supporting_use_case",
-              "basic_flow",
-              "alternate_flow",
+              "flow",
               "requirement",
-              "system_requirement",
-              "business_rule",
+              "rule",
               "glossary_term",
               "assumption",
               "test_case",
-              "actor",
+              "person_group",
               "external_system",
               "realization",
               "building_block",
-              "technical_rule",
               "architecture_decision",
-              "concern",
+              "occurrence",
+              "open_point",
+              "change_request",
               "ai_rule",
               "slice",
               "person",
-              "person_group",
               "need",
-              "motive",
               "target_group",
               "sales_positioning",
-              "communication_goal",
+              "goal",
               "key_message",
-              "communication_action",
-              "brand_rule"
+              "communication_action"
             ]
-          }
+          },
+          "arises_in": {
+            "kinds": {
+              "business_problem": ["use_case:as_is", "use_case:to_be"],
+              "business_opportunity": ["use_case:as_is", "use_case:to_be"]
+            }
+          },
+          "contributes_to": {"kinds": {"weakness": ["occurrence:business_problem"]}}
         },
+        "not_only_to": {"risk": ["person"], "opportunity": ["person"]},
         "order": [
           "id",
           "type",
@@ -2031,9 +2615,291 @@
           "category",
           "technical_debt",
           "links",
+          "process_steps",
           "aliases",
           "source"
         ],
+        "x-need-rename": {"priority": "concern_priority"}
+      },
+      "open_point": {
+        "title": "Open Point",
+        "kind": "element",
+        "common": true,
+        "body": "text",
+        "description": "A question that is not answered yet (D45, D65, D308): what the project still has to clarify or decide. Its body holds the question, the answer options and a provisional assumption (D161).",
+        "properties": {
+          "status": {"$ref": "#/$defs/open_point_status"},
+          "priority": {"anyOf": [{"$ref": "#/$defs/concern_priority"}, {"type": "null"}]},
+          "category": {"anyOf": [{"$ref": "#/$defs/concern_category"}, {"type": "null"}]}
+        },
+        "required": [],
+        "links": {
+          "affects": {
+            "targets": [
+              "user_journey",
+              "use_case",
+              "flow",
+              "requirement",
+              "rule",
+              "glossary_term",
+              "assumption",
+              "test_case",
+              "person_group",
+              "external_system",
+              "realization",
+              "building_block",
+              "architecture_decision",
+              "occurrence",
+              "open_point",
+              "change_request",
+              "ai_rule",
+              "slice",
+              "person",
+              "need",
+              "target_group",
+              "sales_positioning",
+              "goal",
+              "key_message",
+              "communication_action"
+            ]
+          },
+          "blocks": {
+            "targets": [
+              "user_journey",
+              "use_case",
+              "flow",
+              "requirement",
+              "rule",
+              "glossary_term",
+              "assumption",
+              "test_case",
+              "person_group",
+              "external_system",
+              "realization",
+              "building_block",
+              "architecture_decision",
+              "occurrence",
+              "open_point",
+              "change_request",
+              "ai_rule",
+              "slice",
+              "person",
+              "need",
+              "target_group",
+              "sales_positioning",
+              "goal",
+              "key_message",
+              "communication_action"
+            ]
+          }
+        },
+        "order": ["id", "type", "title", "status", "priority", "category", "links", "aliases", "source"],
+        "x-need-rename": {"priority": "concern_priority"}
+      },
+      "change_request": {
+        "title": "Change Request",
+        "kind": "element",
+        "common": true,
+        "body": "text",
+        "description": "A change request („Änderungsantrag“, D308, D313) after change request management (ASPICE SUP.10, PMBOK integrated change control, ITIL request for change): who wants which change and why, and who decided it. Its kind says what changes: the content, only the wording, or the translation. It links each element it adds, changes, edits or retires.",
+        "kinds": {
+          "content_change": {"label": {"en": "Content Change", "de": "Inhaltliche Änderung"}},
+          "editorial_change": {"label": {"en": "Editorial Change", "de": "Redaktionelle Änderung"}},
+          "translation": {"label": {"en": "Translation", "de": "Übersetzung"}}
+        },
+        "properties": {
+          "kind": {"$ref": "#/$defs/change_request_kind"},
+          "status": {"$ref": "#/$defs/change_request_status"},
+          "priority": {"anyOf": [{"$ref": "#/$defs/concern_priority"}, {"type": "null"}]},
+          "commits": {
+            "type": "array",
+            "items": {"type": "string", "pattern": "^[0-9a-f]{7,40}$"},
+            "x-sync": "body",
+            "description": "The commits of the change request that carry no trailer `Change-Request:` (D313), as evidence: only the one-off conversion of an old history lists them (the demo). Every newer commit names its change request in its trailer instead."
+          }
+        },
+        "required": ["kind"],
+        "links": {
+          "affects": {
+            "targets": [
+              "user_journey",
+              "use_case",
+              "flow",
+              "requirement",
+              "rule",
+              "glossary_term",
+              "assumption",
+              "test_case",
+              "person_group",
+              "external_system",
+              "realization",
+              "building_block",
+              "architecture_decision",
+              "occurrence",
+              "open_point",
+              "change_request",
+              "ai_rule",
+              "slice",
+              "person",
+              "need",
+              "target_group",
+              "sales_positioning",
+              "goal",
+              "key_message",
+              "communication_action"
+            ]
+          },
+          "blocks": {
+            "targets": [
+              "user_journey",
+              "use_case",
+              "flow",
+              "requirement",
+              "rule",
+              "glossary_term",
+              "assumption",
+              "test_case",
+              "person_group",
+              "external_system",
+              "realization",
+              "building_block",
+              "architecture_decision",
+              "occurrence",
+              "open_point",
+              "change_request",
+              "ai_rule",
+              "slice",
+              "person",
+              "need",
+              "target_group",
+              "sales_positioning",
+              "goal",
+              "key_message",
+              "communication_action"
+            ]
+          },
+          "adds": {
+            "targets": [
+              "user_journey",
+              "use_case",
+              "flow",
+              "requirement",
+              "rule",
+              "glossary_term",
+              "assumption",
+              "test_case",
+              "external_system",
+              "realization",
+              "building_block",
+              "architecture_decision",
+              "occurrence",
+              "open_point",
+              "ai_rule",
+              "slice",
+              "person",
+              "person_group",
+              "need",
+              "target_group",
+              "sales_positioning",
+              "key_message",
+              "communication_action",
+              "exploration",
+              "goal",
+              "event"
+            ]
+          },
+          "changes": {
+            "targets": [
+              "user_journey",
+              "use_case",
+              "flow",
+              "requirement",
+              "rule",
+              "glossary_term",
+              "assumption",
+              "test_case",
+              "external_system",
+              "realization",
+              "building_block",
+              "architecture_decision",
+              "occurrence",
+              "open_point",
+              "ai_rule",
+              "slice",
+              "person",
+              "person_group",
+              "need",
+              "target_group",
+              "sales_positioning",
+              "key_message",
+              "communication_action",
+              "exploration",
+              "goal",
+              "event"
+            ]
+          },
+          "edits": {
+            "targets": [
+              "user_journey",
+              "use_case",
+              "flow",
+              "requirement",
+              "rule",
+              "glossary_term",
+              "assumption",
+              "test_case",
+              "external_system",
+              "realization",
+              "building_block",
+              "architecture_decision",
+              "occurrence",
+              "open_point",
+              "ai_rule",
+              "slice",
+              "person",
+              "person_group",
+              "need",
+              "target_group",
+              "sales_positioning",
+              "key_message",
+              "communication_action",
+              "exploration",
+              "goal",
+              "event"
+            ]
+          },
+          "retires": {
+            "targets": [
+              "user_journey",
+              "use_case",
+              "flow",
+              "requirement",
+              "rule",
+              "glossary_term",
+              "assumption",
+              "test_case",
+              "external_system",
+              "realization",
+              "building_block",
+              "architecture_decision",
+              "occurrence",
+              "open_point",
+              "ai_rule",
+              "slice",
+              "person",
+              "person_group",
+              "need",
+              "target_group",
+              "sales_positioning",
+              "key_message",
+              "communication_action",
+              "exploration",
+              "goal",
+              "event"
+            ]
+          }
+        },
+        "order": ["id", "type", "title", "kind", "status", "priority", "commits", "links", "aliases", "source"],
         "x-need-rename": {"priority": "concern_priority"}
       },
       "ai_rule": {
@@ -2082,7 +2948,10 @@
           }
         },
         "required": ["size_days"],
-        "links": {"covers": {"targets": ["basic_flow", "alternate_flow"], "minItems": 1}},
+        "links": {
+          "covers": {"targets": ["flow"], "minItems": 1},
+          "planned_in": {"targets": ["event:program_increment"]}
+        },
         "order": [
           "id",
           "type",
@@ -2104,72 +2973,154 @@
         "kind": "element",
         "common": true,
         "body": "text",
-        "description": "A concrete person with the function in their organisation, their roles in the project and, optionally, one mail address and one phone number (D156), e.g. stakeholder or project member.",
+        "description": "A concrete person with the function in their organisation, their roles in the project its accounts in Git, GitHub, Jira and Polarion (D311) and, optionally, one phone number (D156), e.g. stakeholder or project member.",
         "properties": {
           "function": {
             "type": "string",
             "minLength": 1,
-            "description": "Function of the person in their organisation, e.g. \"Head of the reading room\"."
+            "description": "Function of the person in their organisation, e.g. \"Head of the reading room\". Leave it out while nobody has named it, never guess it; the person then stays `draft` (D1059)."
           },
           "roles": {
             "type": "array",
             "items": {"$ref": "#/$defs/project_role"},
             "minItems": 1,
-            "description": "Roles in the project, e.g. `stakeholder`, `project_member`; no types (D156)."
+            "description": "Roles in the project, one or more of a fixed list of values, e.g. `product_owner`, `scrum_master`, `developer`, `stakeholder` (D364); no types (D156)."
           },
-          "email": {
-            "anyOf": [{"$ref": "#/$defs/email"}, {"type": "null"}],
-            "description": "One mail address of the person, e.g. \"nora@example.org\" (D156, amended 2026-12-09)."
+          "accounts": {
+            "type": "array",
+            "items": {"$ref": "#/$defs/account"},
+            "description": "The accounts of the person, any number per system (D311): the Git mail address, the GitHub login, the Jira or Polarion user, each marked human or AI, e.g. `{system: github, name: leo-example}` and `{system: github, name: leo-example-ai, ai: true}`. The build matches the author, the committer and every `Co-authored-by` of a commit by them; the first human Git mail address is the contact address of the person.",
+            "x-need-format": "{system}: {name}"
           },
           "phone": {
             "anyOf": [{"$ref": "#/$defs/phone"}, {"type": "null"}],
             "description": "One phone number of the person, free form, e.g. \"+49 30 1234567\" (D156, amended 2026-12-09)."
           }
         },
-        "required": ["function", "roles"],
-        "links": {"member_of": {"targets": ["person_group"]}, "has_need": {"targets": ["need"]}},
-        "order": ["id", "type", "title", "function", "roles", "email", "phone", "status", "links", "aliases", "source"]
+        "required": ["roles"],
+        "links": {"member_of": {"targets": ["person_group"]}, "has_need": {"targets": ["need:requirement_need"]}},
+        "order": [
+          "id",
+          "type",
+          "title",
+          "function",
+          "roles",
+          "accounts",
+          "phone",
+          "status",
+          "links",
+          "aliases",
+          "source"
+        ]
       },
       "person_group": {
         "title": "Person group",
         "kind": "element",
         "common": true,
         "body": "text",
-        "description": "Group of need owners, formed by the offer, or further group relevant for the communication (D155, Hartleben 2.8, 3.2.2); no common core motive.",
+        "description": "A group of people in one model, named by its kind (D308): a need owner after Hartleben (`direct_need_owner`, `indirect_need_owner`, `other_relevant`; D155, Hartleben 2.8, 3.2.2: formed by the offer, no common core motive), an actor after Use-Case 3.0 (`actor`, D31) or an organisation unit after BABOK v3 (`organisation_unit`). Each group has exactly one kind; the same people in two models are two groups joined by `same_people_as`; an organisation unit names the unit above it in `belongs_to` (D318). The subkind of a need owner is its purchase role in the buying centre.",
+        "kinds": {
+          "direct_need_owner": {
+            "label": {"en": "Direct Need Owner", "de": "Direkter Bedarfsträger"},
+            "subkinds": {
+              "user": {"label": {"en": "User", "de": "Anwender"}},
+              "decision_preparer": {"label": {"en": "Decision Preparer", "de": "Entscheidungsvorbereiter"}},
+              "decider": {"label": {"en": "Decider", "de": "Entscheider"}},
+              "buyer": {"label": {"en": "Buyer", "de": "Einkäufer"}},
+              "influencer": {"label": {"en": "Influencer", "de": "Beeinflusser"}},
+              "gatekeeper": {"label": {"en": "Gatekeeper", "de": "Informationsselektierer"}}
+            }
+          },
+          "indirect_need_owner": {
+            "label": {"en": "Indirect Need Owner", "de": "Indirekter Bedarfsträger"},
+            "subkinds": {
+              "user": {"label": {"en": "User", "de": "Anwender"}},
+              "decision_preparer": {"label": {"en": "Decision Preparer", "de": "Entscheidungsvorbereiter"}},
+              "decider": {"label": {"en": "Decider", "de": "Entscheider"}},
+              "buyer": {"label": {"en": "Buyer", "de": "Einkäufer"}},
+              "influencer": {"label": {"en": "Influencer", "de": "Beeinflusser"}},
+              "gatekeeper": {"label": {"en": "Gatekeeper", "de": "Informationsselektierer"}}
+            }
+          },
+          "other_relevant": {
+            "label": {"en": "Other Relevant", "de": "Sonstige Relevante"},
+            "subkinds": {
+              "user": {"label": {"en": "User", "de": "Anwender"}},
+              "decision_preparer": {"label": {"en": "Decision Preparer", "de": "Entscheidungsvorbereiter"}},
+              "decider": {"label": {"en": "Decider", "de": "Entscheider"}},
+              "buyer": {"label": {"en": "Buyer", "de": "Einkäufer"}},
+              "influencer": {"label": {"en": "Influencer", "de": "Beeinflusser"}},
+              "gatekeeper": {"label": {"en": "Gatekeeper", "de": "Informationsselektierer"}}
+            }
+          },
+          "actor": {"label": {"en": "Actor", "de": "Actor"}, "symbol": "actor"},
+          "organisation_unit": {"label": {"en": "Organisation Unit", "de": "Organisationseinheit"}}
+        },
         "properties": {
           "kind": {"$ref": "#/$defs/person_group_kind"},
-          "purchase_role": {"anyOf": [{"$ref": "#/$defs/purchase_role"}, {"type": "null"}]},
+          "subkind": {
+            "anyOf": [{"$ref": "#/$defs/purchase_role"}, {"type": "null"}],
+            "description": "The purchase role of a need owner in the buying centre (D308); empty for the other kinds."
+          },
           "priority": {"anyOf": [{"$ref": "#/$defs/priority"}, {"type": "null"}]}
         },
         "required": ["kind"],
         "links": {
-          "has_need": {"targets": ["need"]},
-          "has_motive": {"targets": ["motive"]},
-          "plays": {"targets": ["actor"]}
+          "has_need": {
+            "kinds": {
+              "direct_need_owner": ["need:requirement_need"],
+              "indirect_need_owner": ["need:requirement_need"],
+              "other_relevant": ["need:requirement_need"],
+              "organisation_unit": ["occurrence:business_problem", "occurrence:business_opportunity"]
+            }
+          },
+          "has_motive": {
+            "kinds": {
+              "direct_need_owner": ["need:motive"],
+              "indirect_need_owner": ["need:motive"],
+              "other_relevant": ["need:motive"]
+            }
+          },
+          "same_people_as": {"targets": ["person_group"]},
+          "belongs_to": {"kinds": {"organisation_unit": ["person_group:organisation_unit"]}, "maxItems": 1}
         },
-        "order": ["id", "type", "title", "kind", "purchase_role", "priority", "status", "links", "aliases", "source"]
+        "order": ["id", "type", "title", "kind", "subkind", "priority", "status", "links", "aliases", "source"]
       },
       "need": {
         "title": "Need",
         "kind": "element",
         "common": true,
         "body": "text",
-        "description": "General level of a solution that need owners need, before any product (D155, Hartleben 3.2.4), or a problem or opportunity of the organisation after BABOK v3 (D209); use cases, flows and requirements that fulfil it link to it. Its kind decides its home: one of the nine kinds of Hartleben in area 3, `problem` or `opportunity` in area 5.",
-        "properties": {"need_kind": {"anyOf": [{"$ref": "#/$defs/need_kind"}, {"type": "null"}]}},
-        "required": [],
-        "links": {"arises_in": {"targets": ["business_process"]}},
-        "order": ["id", "type", "title", "need_kind", "status", "links", "aliases", "source"]
-      },
-      "motive": {
-        "title": "Motive",
-        "kind": "element",
-        "common": true,
-        "body": "text",
-        "description": "The reason behind a behaviour, worded as a concrete striving (D155, Hartleben 3.2.3); no feature and no benefit.",
-        "properties": {},
-        "required": [],
+        "description": "A need („Bedürfnis“) of the communication strategy after Hartleben, named by its kind (D308): a Bedarf (`requirement_need`, factual: the general level of a solution that need owners need, before any product, D155, Hartleben 3.2.4; its subkind the kind of need) or a Motiv (`motive`, emotional: the reason behind a behaviour, worded as a concrete striving, Hartleben 3.2.3; no feature and no benefit). „has need“ and „fulfils“ point to a Bedarf; „has motive“, „core motive“, „secondary motive“ and „motivated by“ to a Motiv.",
+        "kinds": {
+          "requirement_need": {
+            "label": {"en": "Need", "de": "Bedarf"},
+            "symbol": "need",
+            "subkinds": {
+              "first": {"label": {"en": "First Need", "de": "erstmaliger Bedarf"}},
+              "repeated": {"label": {"en": "Repeated Need", "de": "wiederholter Bedarf"}},
+              "modified_rebuy": {"label": {"en": "Modified Rebuy", "de": "modifizierter Wiederkauf"}},
+              "routine": {"label": {"en": "Routine Need", "de": "Routinebedarf"}},
+              "oem": {"label": {"en": "OEM Need", "de": "OEM-Bedarf"}},
+              "replacement": {"label": {"en": "Replacement Need", "de": "Ersatzbedarf"}},
+              "reserve": {"label": {"en": "Reserve Need", "de": "Vorratsbedarf"}},
+              "well_being": {"label": {"en": "Well-being Need", "de": "Wohlfühl- oder Belohnungsbedarf"}},
+              "latent": {"label": {"en": "Latent Need", "de": "latenter Bedarf"}}
+            }
+          },
+          "motive": {"label": {"en": "Motive", "de": "Motiv"}, "symbol": "motive"}
+        },
+        "properties": {
+          "kind": {"$ref": "#/$defs/need_type_kind"},
+          "subkind": {
+            "anyOf": [{"$ref": "#/$defs/need_kind"}, {"type": "null"}],
+            "description": "The kind of a Bedarf after Hartleben (D155)."
+          },
+          "priority": {"anyOf": [{"$ref": "#/$defs/priority"}, {"type": "null"}]}
+        },
+        "required": ["kind"],
         "links": {},
-        "order": ["id", "type", "title", "status", "links", "aliases", "source"]
+        "order": ["id", "type", "title", "kind", "subkind", "priority", "status", "links", "aliases", "source"]
       },
       "target_group": {
         "title": "Target group",
@@ -2195,9 +3146,15 @@
         },
         "required": [],
         "links": {
-          "core_motive": {"targets": ["motive"]},
-          "secondary_motive": {"targets": ["motive"]},
-          "drawn_from": {"targets": ["person_group"]}
+          "core_motive": {"targets": ["need:motive"]},
+          "secondary_motive": {"targets": ["need:motive"]},
+          "drawn_from": {
+            "targets": [
+              "person_group:direct_need_owner",
+              "person_group:indirect_need_owner",
+              "person_group:other_relevant"
+            ]
+          }
         },
         "order": [
           "id",
@@ -2224,60 +3181,6 @@
         "links": {},
         "order": ["id", "type", "title", "basis", "status", "links", "aliases", "source"]
       },
-      "communication_goal": {
-        "title": "Communication goal",
-        "kind": "element",
-        "common": true,
-        "body": "text",
-        "description": "Measurable change of attitude in exactly one target group (D155, Hartleben 3.3): target values only, never actual figures.",
-        "properties": {
-          "task": {"anyOf": [{"$ref": "#/$defs/communication_task"}, {"type": "null"}]},
-          "component": {"anyOf": [{"$ref": "#/$defs/attitude_component"}, {"type": "null"}]},
-          "change": {"anyOf": [{"$ref": "#/$defs/attitude_change"}, {"type": "null"}]},
-          "measure": {
-            "anyOf": [
-              {
-                "type": "string",
-                "minLength": 1,
-                "description": "What is measured, e.g. unaided awareness in a survey."
-              },
-              {"type": "null"}
-            ]
-          },
-          "start_value": {
-            "anyOf": [
-              {
-                "type": "string",
-                "minLength": 1,
-                "description": "Value when the goal is set (zero measurement); never updated."
-              },
-              {"type": "null"}
-            ]
-          },
-          "target_value": {
-            "anyOf": [{"type": "string", "minLength": 1, "description": "Value to reach by `due`."}, {"type": "null"}]
-          },
-          "due": {"anyOf": [{"$ref": "#/$defs/goal_date"}, {"type": "null"}]}
-        },
-        "required": [],
-        "links": {"aims_at": {"targets": ["target_group"]}, "belongs_to": {"targets": ["communication_goal"]}},
-        "order": [
-          "id",
-          "type",
-          "title",
-          "task",
-          "component",
-          "change",
-          "measure",
-          "start_value",
-          "target_value",
-          "due",
-          "status",
-          "links",
-          "aliases",
-          "source"
-        ]
-      },
       "key_message": {
         "title": "Key message",
         "kind": "element",
@@ -2298,7 +3201,7 @@
           "purchase_phase": {"anyOf": [{"$ref": "#/$defs/purchase_phase"}, {"type": "null"}]}
         },
         "required": ["statement"],
-        "links": {"pursues": {"targets": ["communication_goal"]}},
+        "links": {"pursues": {"targets": ["goal:communication_goal"]}},
         "order": [
           "id",
           "type",
@@ -2350,7 +3253,7 @@
         "required": [],
         "links": {
           "carries": {"targets": ["key_message"]},
-          "observes": {"targets": ["brand_rule"]},
+          "observes": {"targets": ["rule:brand_rule"]},
           "belongs_to": {"targets": ["communication_action"]}
         },
         "order": [
@@ -2367,17 +3270,6 @@
           "aliases",
           "source"
         ]
-      },
-      "brand_rule": {
-        "title": "Brand rule",
-        "kind": "element",
-        "common": true,
-        "body": "text",
-        "description": "Rule of the corporate design or identity that communication actions observe (D155, Hartleben 3.1.3), e.g. colours, fonts, the protective zone of the logo.",
-        "properties": {"statement": {"type": "string", "minLength": 1, "description": "The rule."}},
-        "required": ["statement"],
-        "links": {},
-        "order": ["id", "type", "title", "statement", "status", "links", "aliases", "source"]
       },
       "exploration": {
         "title": "Exploration",
@@ -2406,9 +3298,48 @@
         "kind": "element",
         "common": true,
         "body": "text",
-        "description": "A goal (D206): of the project (`project_goal`), the Product Goal of Scrum (`product_goal`, at most one active) or a goal of the organisation after BABOK v3 (`business_goal`). An earlier Product Goal keeps its `outcome` and `outcome_date`.",
+        "description": "A goal (D206, D308): of the project (`project_goal`), the Product Goal of Scrum (`product_goal`, at most one active), a goal of the organisation after BABOK v3 (`business_goal`) or a communication goal after Hartleben (`communication_goal`, D155: a measurable change of attitude in exactly one target group, target values only). Measure, start value, target value and due date apply to every kind; task, attitude component and change are meta fields of the communication goal only (D305). An earlier Product Goal keeps its `outcome` and `outcome_date`.",
+        "kinds": {
+          "project_goal": {"label": {"en": "Project Goal", "de": "Projektziel"}},
+          "product_goal": {"label": {"en": "Product Goal", "de": "Produktziel"}},
+          "business_goal": {"label": {"en": "Business Goal", "de": "Geschäftsziel"}},
+          "communication_goal": {"label": {"en": "Communication Goal", "de": "Kommunikationsziel"}}
+        },
+        "kind_fields": {
+          "task": ["communication_goal"],
+          "component": ["communication_goal"],
+          "change": ["communication_goal"]
+        },
         "properties": {
           "kind": {"$ref": "#/$defs/goal_kind"},
+          "task": {"anyOf": [{"$ref": "#/$defs/communication_task"}, {"type": "null"}]},
+          "component": {"anyOf": [{"$ref": "#/$defs/attitude_component"}, {"type": "null"}]},
+          "change": {"anyOf": [{"$ref": "#/$defs/attitude_change"}, {"type": "null"}]},
+          "measure": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "description": "What is measured, e.g. unaided awareness in a survey."
+              },
+              {"type": "null"}
+            ]
+          },
+          "start_value": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "description": "Value when the goal is set (zero measurement); never updated."
+              },
+              {"type": "null"}
+            ]
+          },
+          "target_value": {
+            "anyOf": [{"type": "string", "minLength": 1, "description": "Value to reach by `due`."}, {"type": "null"}]
+          },
+          "due": {"anyOf": [{"$ref": "#/$defs/goal_date"}, {"type": "null"}]},
+          "priority": {"anyOf": [{"$ref": "#/$defs/priority"}, {"type": "null"}]},
           "outcome": {
             "anyOf": [{"$ref": "#/$defs/goal_outcome"}, {"type": "null"}],
             "description": "How an earlier goal ended: achieved or abandoned; a goal with an outcome is no longer active."
@@ -2419,54 +3350,112 @@
           }
         },
         "required": ["kind"],
-        "links": {},
-        "order": ["id", "type", "title", "kind", "status", "outcome", "outcome_date", "links", "aliases", "source"]
-      },
-      "working_agreement": {
-        "title": "Working agreement",
-        "kind": "element",
-        "common": true,
-        "body": "text",
-        "description": "A rule that the team agrees on for its way of working (D207), e.g. the Definition of Ready, the Definition of Done, a WIP limit or \"a second developer reviews every change before the merge\". Its home is area 2, chapter \"Working agreements\"; the state of single tickets stays on the board (D103, D115).",
-        "properties": {},
-        "required": [],
-        "links": {},
-        "order": ["id", "type", "title", "status", "links", "aliases", "source"]
-      },
-      "milestone": {
-        "title": "Milestone",
-        "kind": "element",
-        "common": true,
-        "body": "text",
-        "description": "Big date that gives the project its structure (D153): no requirement, no appointment of daily business; shown in the calendar of the part \"Project management\". `status: rejected` means dropped.",
-        "properties": {
-          "date": {"$ref": "#/$defs/milestone_date"},
-          "end": {
-            "anyOf": [{"$ref": "#/$defs/milestone_date"}, {"type": "null"}],
-            "description": "End of a period, not before `date`."
-          }
+        "links": {
+          "aims_at": {"kinds": {"communication_goal": ["target_group"]}},
+          "planned_in": {"kinds": {"project_goal": ["event:program_increment"]}},
+          "belongs_to": {
+            "kinds": {
+              "project_goal": ["goal:project_goal"],
+              "product_goal": ["goal:product_goal"],
+              "business_goal": ["goal:business_goal"],
+              "communication_goal": ["goal:communication_goal", "goal:business_goal"]
+            }
+          },
+          "fulfils": {"kinds": {"business_goal": ["occurrence:business_problem", "occurrence:business_opportunity"]}},
+          "ordered_in": {"targets": ["event:milestone"]}
         },
-        "required": ["date"],
-        "links": {},
-        "order": ["id", "type", "title", "date", "end", "status", "links", "aliases", "source"]
+        "order": [
+          "id",
+          "type",
+          "title",
+          "kind",
+          "task",
+          "component",
+          "change",
+          "measure",
+          "start_value",
+          "target_value",
+          "due",
+          "priority",
+          "status",
+          "outcome",
+          "outcome_date",
+          "links",
+          "aliases",
+          "source"
+        ]
       },
       "event": {
         "title": "Event",
         "kind": "element",
         "common": true,
         "body": "text",
-        "description": "Workshop, meeting, remote meeting, call, mail or ticket of the project (D153); the text is agenda and result, of a mail or a ticket a short summary. No requirement; shown in the calendar of the part \"Project management\". `status: rejected` means cancelled; the state is computed.",
-        "properties": {
-          "event_kind": {"$ref": "#/$defs/event_kind"},
-          "date": {"$ref": "#/$defs/event_date"},
-          "end": {
-            "anyOf": [{"$ref": "#/$defs/event_date"}, {"type": "null"}],
-            "description": "Last day of a workshop of several days, not before `date`; only on a workshop."
+        "description": "A dated entry of the project („Termin“, D153, D308), named by its kind: a milestone, a big date that gives the project its structure (`date` a year, a month or a day; `status: rejected` means dropped; `reached` and `missed` are its own states, D332; `fixed_date` for a date that cannot move, D450), a Program Increment (D331: a planning period of the release train, `date` and `end` required; its objectives are project goals and its slices are linked with `planned_in`; dated and computed like a milestone), or an event, a workshop, meeting, remote meeting, call, mail or ticket (its subkind; `date` a day, `end` only on a workshop; the text is agenda and result; `status: rejected` means cancelled). No requirement; shown in the calendar of the part \"Project management\"; the state is computed.",
+        "kinds": {
+          "milestone": {"label": {"en": "Milestone", "de": "Meilenstein"}, "symbol": "milestone"},
+          "program_increment": {"label": {"en": "Program Increment", "de": "Program Increment"}, "symbol": "milestone"},
+          "event": {
+            "label": {"en": "Event", "de": "Termin"},
+            "symbol": "event",
+            "subkinds": {
+              "workshop": {"label": {"en": "Workshop", "de": "Workshop"}},
+              "meeting": {"label": {"en": "Meeting", "de": "Besprechung"}},
+              "remote_meeting": {"label": {"en": "Remote Meeting", "de": "Online-Besprechung"}},
+              "call": {"label": {"en": "Call", "de": "Telefonat"}},
+              "mail": {"label": {"en": "Mail", "de": "Mail"}},
+              "ticket": {"label": {"en": "Ticket", "de": "Ticket"}}
+            }
           }
         },
-        "required": ["event_kind", "date"],
-        "links": {"follows_up": {"targets": ["event"], "maxItems": 1}},
-        "order": ["id", "type", "title", "event_kind", "date", "end", "status", "links", "aliases", "source"]
+        "properties": {
+          "status": {"$ref": "#/$defs/event_status"},
+          "kind": {"$ref": "#/$defs/event_type_kind"},
+          "subkind": {
+            "anyOf": [{"$ref": "#/$defs/event_kind"}, {"type": "null"}],
+            "description": "The kind of an event: workshop, meeting, remote meeting, call, mail or ticket (D153)."
+          },
+          "date": {"$ref": "#/$defs/milestone_date"},
+          "end": {
+            "anyOf": [{"$ref": "#/$defs/milestone_date"}, {"type": "null"}],
+            "description": "End of a period, not before `date`; on an event only for a workshop of several days; a Program Increment needs it (D331)."
+          },
+          "fixed_date": {
+            "anyOf": [{"type": "boolean"}, {"type": "null"}],
+            "x-sync": "label",
+            "description": "Only on a milestone: its date cannot move, e.g. a trade fair (D450). After the date it is reached or missed, never rescheduled; without the field the date may move."
+          }
+        },
+        "required": ["kind", "date"],
+        "links": {"follows_up": {"kinds": {"event": ["event:event"]}, "maxItems": 1}},
+        "order": [
+          "id",
+          "type",
+          "title",
+          "kind",
+          "subkind",
+          "date",
+          "end",
+          "fixed_date",
+          "status",
+          "links",
+          "aliases",
+          "source"
+        ]
+      },
+      "trait": {
+        "title": "Trait",
+        "kind": "element",
+        "common": true,
+        "body": "text",
+        "description": "A lasting property that the company or the project team has today („Merkmal“, D335): a strength or a weakness of the SWOT analysis. It never occurs and is never dealt with, so it is no occurrence. It has no kinds: the sign of `strength` says whether the book shows a strength (above zero) or a weakness (below). The priority is computed from `strength` and `importance`, never stored.",
+        "properties": {
+          "strength": {"$ref": "#/$defs/trait_strength"},
+          "importance": {"$ref": "#/$defs/trait_importance"},
+          "scope": {"$ref": "#/$defs/trait_scope"}
+        },
+        "required": ["strength", "importance", "scope"],
+        "links": {},
+        "order": ["id", "type", "title", "strength", "importance", "scope", "status", "links", "aliases", "source"]
       },
       "context_page": {
         "title": "Context page",

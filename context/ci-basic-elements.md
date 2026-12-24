@@ -17,7 +17,7 @@ Das Logo besteht aus zwei Teilen: dem Bildzeichen, einem Fuß mit zwei kleinen F
 
 Farbvarianten: vollfarbig (Bildzeichen orange, Wortmarke Asphalt), einfarbig Asphalt und negativ in Weiß auf Asphalt oder Orange.
 
-Schutzzone und Mindestgröße regelt eine Markenregel (CS#1792). Das Logo steht immer waagerecht (CS#1791).
+Schutzzone und Mindestgröße regelt eine Markenregel (RQ#1792). Das Logo steht immer waagerecht (RQ#1791).
 
 Falsch sind zum Beispiel:
 
@@ -40,7 +40,7 @@ Falsch sind zum Beispiel:
 | Parkgrün | Erfolg, Fahrzeug frei | #2E7D4F | 46 125 79 | 80 25 80 15 |
 | Signalrot | Fehler, Frist läuft ab | #C62828 | 198 40 40 | 10 100 95 5 |
 
-Bleifuß-Orange ist nur Akzent (CS#1790). Rot und Grün tragen nie allein eine Bedeutung; ein Icon oder ein Wort steht immer dabei, damit Menschen mit Rot-Grün-Schwäche sie unterscheiden.
+Bleifuß-Orange ist nur Akzent (RQ#1790). Rot und Grün tragen nie allein eine Bedeutung; ein Icon oder ein Wort steht immer dabei, damit Menschen mit Rot-Grün-Schwäche sie unterscheiden.
 
 ### Kontrast
 
@@ -64,7 +64,7 @@ Die beiden letzten Paare führten zu einer Klärung (CO#1881): Orange trägt kei
 
 ## Schrift
 
-Die Hausschrift ist „Bleifuß Grotesk“ (CS#1797).
+Die Hausschrift ist „Bleifuß Grotesk“ (RQ#1797).
 
 | Ebene | Druck und Fahrzeug | Fuhrpark-App |
 |---|---|---|
@@ -82,6 +82,6 @@ Ein schräger Streifen in Bleifuß-Orange, der „Tempostreifen“, läuft an Fa
 
 - **Fotos:** echte Fahrzeuge im Depot und auf der Tour, bei Tag, mit Menschen nur, wenn sie zugestimmt haben. Keine Fotos von Blitzern, Unfällen oder Strafzetteln mit lesbaren Daten.
 - **Illustrationen:** flache Flächen in den Hausfarben, ohne Verlauf.
-- **Icons:** Linien-Icons nach eigener Markenregel (CS#1795).
+- **Icons:** Linien-Icons nach eigener Markenregel (RQ#1795).
 
 Die Rechte an den Fotos liegen beim Kurierdienst; sie gelten für alle eigenen Medien ohne Frist.
