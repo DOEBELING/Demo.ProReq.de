@@ -23,13 +23,13 @@ corporate_design: {source: book/theme, lead: develop}
 book_delivery: {method: pages, url: "https://demo.proreq.de/", protection: none, noindex: false, target: GitHub Pages mit eigener Domain}
 first_project_lead: Clara Neumeier
 bot_identity: {kind: github_app, app_id_variable: PROREQ_APP_ID, private_key_secret: PROREQ_APP_PRIVATE_KEY, identity: "Claude Opus 5.5 <noreply@anthropic.com>"}
-translation_identity: "ProReq Übersetzung <translation@doebeling-projektbuero.example>"
+translation_identity: "ProReq Übersetzung <translation@rautenfink.example>"
 concept_branch: main
 four_eyes: true
 ticket_short_forms: {APP: example-bleifuss/fuhrpark-app}
 versions: [v1, v2]
 current_release: v1
-views: [aspice, iso29148]
+views: [iso29148]
 baseline_names: date
 implementation_part: from_code_comments
 slices: {target_days: 3, warning_days: 5, max_days: 6, max_link_length: 6000, ticket_target: example-bleifuss/fuhrpark-app}
@@ -42,6 +42,6 @@ Die Einstellungen des Demo-Projekts „Fuhrpark-App“. ProReq liest den YAML-Ko
 
 - Das Projekt schreibt auf Deutsch und übersetzt das Buch ins Englische.
 - `framework.version` nennt die Hauptlinie `v0` von ProReq. Neue Releases dieser Linie erreichen das Projekt ohne Pull Request (D250, D251).
-- Das Release `v1` ging im Oktober 2026 live; `v2` bringt die Monatsauswertung der Tempoverstöße.
+- Das Release `v1` geht im Oktober 2026 live; `v2` bringt die Monatsauswertung der Tempoverstöße.
 - Mit `four_eyes: true` gibt eine Freigabe eigener Inhalte nur `pre_approved` (D83). Erst die Fachseite des Kunden gibt `approved`.
 - Die Flows nennen das eigene System „Die Fuhrpark-App“ am Anfang eines Schritts.

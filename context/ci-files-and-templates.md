@@ -8,7 +8,7 @@ Diese Seite nennt die Dateien und Vorlagen der Marke Bleifuß, wofür sie da sin
 ## Wo die Dateien liegen
 
 - **Marke allgemein:** im Ordner „Marke“ des Firmenlaufwerks im Depot. Ändern darf ihn nur die Geschäftsführung (PE#1123); alle Beschäftigten dürfen lesen.
-- **Dateien der Fuhrpark-App:** im Repository der App, Ordner `assets/brand`. Die Version, die das Release v1 trägt, liegt bei [Commit 4e1b9c2](https://github.com/example-bleifuss/fuhrpark-app/blob/4e1b9c2/assets/brand/README.md#L1). Änderungen dort gehen über einen Pull Request, den die Fuhrparkleitung freigibt.
+- **Dateien der Fuhrpark-App:** im Repository der App, Ordner `assets/brand`. Änderungen dort gehen über einen Pull Request, den die Fuhrparkleitung freigibt.
 
 ## Dateien
 
@@ -39,4 +39,4 @@ Die geschützten Teile darf nur die Geschäftsführung ändern; den Rest füllen
 - Logo und Bildzeichen gehören dem Kurierdienst.
 - Die Hausschrift ist für Druck, Fahrzeuge und Website lizenziert, nicht für Apps (RQ#1797).
 - Die Fotos gehören dem Kurierdienst; Personen auf Fotos haben schriftlich zugestimmt.
-- Die Icons der App hat das DÖBELING Projektbüro für den Kurierdienst gezeichnet; die Rechte gingen mit der Abnahme an den Kurierdienst über.
+- Die Icons der App hat die Agentur Rautenfink Digital für den Kurierdienst gezeichnet; die Rechte gehen mit der Abnahme an den Kurierdienst über.

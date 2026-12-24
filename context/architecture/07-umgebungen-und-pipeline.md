@@ -29,7 +29,7 @@ Die App kommt über die Verteilung der beiden App-Stores für Firmen auf die Ger
 | Abnahme | Abnahme durch die Fuhrparkleitung, Lasttests | echter Texterkennungsdienst, Testmandant des Firmenkontos | erfundene Daten |
 | Produktion | Betrieb | alle echten Dienste | echte Daten |
 
-Test und Abnahme liegen auf derselben Plattform wie die Produktion, aber in eigenen Bereichen. Der wichtigste Unterschied: Die Testumgebung kennt die echte Texterkennung nicht. Dieses Risiko ist im November 2026 eingetreten (CO#1706); seitdem laufen Muster neuer Formulare auf der Abnahmeumgebung.
+Test und Abnahme liegen auf derselben Plattform wie die Produktion, aber in eigenen Bereichen. Der wichtigste Unterschied: Die Testumgebung kennt die echte Texterkennung nicht. Deshalb laufen Muster neuer Formulare auf der Abnahmeumgebung (CO#1706).
 
 ## Der Weg einer Version
 

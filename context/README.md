@@ -25,8 +25,6 @@ contents:
   - area: business-processes
     contents:
       - {chapter: organisation, contents: [organisation-and-roles.md]}
-      - {chapter: change, contents: [change-and-transition.md]}
-      - {chapter: solution-evaluation, contents: [solution-evaluation.md]}
   - area: architecture
     contents: [architecture/]
   - area: specification
@@ -40,6 +38,6 @@ contents:
     text: Marktrecherche und rechtlicher Rahmen der Fuhrpark-App.
     contents: [further-context/]
 ---
-Der Kurierdienst Bleifuß fährt mit 38 Fahrzeugen durch Nürnberg und Fürth. Bis 2026 wusste nur das Schlüsselbrett, wer gerade welches Auto hatte, und die Strafzettel fanden ihren Fahrer oft erst nach Wochen. Die Fuhrpark-App des DÖBELING Projektbüros ändert das: Sie zeigt, wer welches Fahrzeug gebucht oder reserviert hat, ordnet jeden Strafzettel per Foto dem Fahrer zur Tatzeit zu und wertet die Tempoverstöße des Monats fair aus.
+Der Kurierdienst Bleifuß fährt mit 38 Fahrzeugen durch Nürnberg und Fürth. Bis 2026 wusste nur das Schlüsselbrett, wer gerade welches Auto hatte, und die Strafzettel fanden ihren Fahrer oft erst nach Wochen. Die Fuhrpark-App der Agentur Rautenfink Digital ändert das: Sie zeigt, wer welches Fahrzeug gebucht oder reserviert hat, ordnet jeden Strafzettel per Foto dem Fahrer zur Tatzeit zu und wertet die Tempoverstöße des Monats fair aus.
 
-Dieses Buch ist das vollständige Konzept der App, geschrieben und gepflegt mit ProReq. **Alle Personen, Firmen außer dem DÖBELING Projektbüro, Produkte, Tickets und Links sind erfunden.** Das Projekt ist eine Demo dafür, was ProReq leistet.
+Dieses Buch ist das vollständige Konzept der App, geschrieben und gepflegt mit ProReq. **Alle Personen, Firmen, Produkte, Tickets und Links sind erfunden.** Echt ist nur der Betreiber der Demo: Das DÖBELING Projektbüro entwickelt ProReq und pflegt dieses Buch. Das Projekt ist eine Demo dafür, was ProReq leistet.

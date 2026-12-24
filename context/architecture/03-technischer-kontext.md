@@ -17,6 +17,6 @@ Die Tabelle zeigt, über welchen Kanal die fachlichen Daten die Grenze der Fuhrp
 
 ## Was bei den Schnittstellen schiefgehen kann
 
-- Neue Formulare der Bußgeldstellen liest die Texterkennung schlechter. Das ist im November 2026 schon passiert (CO#1706).
+- Neue Formulare der Bußgeldstellen liest die Texterkennung schlechter (CO#1706).
 - Fällt das Firmenkonto aus, meldet sich niemand neu an (CO#1705).
 - Die Monatsliste für die Lohnbuchhaltung ist eine Datei ohne Rückmeldung. Die Buchhaltung prüft deshalb jeden Monat die Summe gegen die Bescheide.

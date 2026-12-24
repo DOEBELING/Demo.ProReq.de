@@ -25,31 +25,31 @@ people:
 - name: Clara Neumeier
   element: 1101
   profile: https://github.com/example-cneumeier
-  email: clara.neumeier@doebeling-projektbuero.example
-  accounts: {github: example-cneumeier}
+  email: clara.neumeier@rautenfink.example
+  accounts: {github: example-cneumeier, git_email: clara.neumeier@doebeling-projektbuero.example}
   roles: [project_lead]
-  description: Projektleiterin und Requirements Engineer, DÖBELING Projektbüro
+  description: Projektleiterin und Requirements Engineer, Rautenfink Digital
 - name: Jonas Ebert
   element: 1102
   profile: https://github.com/example-jebert
-  email: jonas.ebert@doebeling-projektbuero.example
-  accounts: {github: example-jebert}
+  email: jonas.ebert@rautenfink.example
+  accounts: {github: example-jebert, git_email: jonas.ebert@doebeling-projektbuero.example}
   roles: [architect]
-  description: Software-Architekt, DÖBELING Projektbüro
+  description: Software-Architekt, Rautenfink Digital
 - name: Mira Haas
   element: 1103
   profile: https://github.com/example-mhaas
-  email: mira.haas@doebeling-projektbuero.example
-  accounts: {github: example-mhaas}
+  email: mira.haas@rautenfink.example
+  accounts: {github: example-mhaas, git_email: mira.haas@doebeling-projektbuero.example}
   roles: [developer]
-  description: App-Entwicklerin, DÖBELING Projektbüro
+  description: App-Entwicklerin, Rautenfink Digital
 - name: Timo Brandl
   element: 1104
   profile: https://github.com/example-tbrandl
-  email: timo.brandl@doebeling-projektbuero.example
-  accounts: {github: example-tbrandl}
+  email: timo.brandl@rautenfink.example
+  accounts: {github: example-tbrandl, git_email: timo.brandl@doebeling-projektbuero.example}
   roles: [developer]
-  description: Tester und Entwickler, DÖBELING Projektbüro
+  description: Tester und Entwickler, Rautenfink Digital
 - name: Petra Wendel
   element: 1106
   profile: https://github.com/example-pwendel
@@ -90,7 +90,7 @@ people:
 
 Die Personen des Demo-Projekts und was ihre Rollen dürfen. Alle Namen, Adressen und Konten sind erfunden.
 
-Clara Neumeier leitet das Projekt beim DÖBELING Projektbüro. Jonas Ebert verantwortet die Architektur, Mira Haas und Timo Brandl bauen und testen die App. Petra Wendel ist auf Seite des Kurierdienstes Bleifuß die Product Owner: Sie gibt die fachlichen Inhalte frei. Heiko Bleifuß, Felix Rademacher, Uwe Kessler und Miriam Sauer bringen als Stakeholder ihre Sicht ein.
+Clara Neumeier leitet das Projekt bei der Agentur Rautenfink Digital. Jonas Ebert verantwortet die Architektur, Mira Haas und Timo Brandl bauen und testen die App. Petra Wendel ist auf Seite des Kurierdienstes Bleifuß die Product Owner: Sie gibt die fachlichen Inhalte frei. Heiko Bleifuß, Felix Rademacher, Uwe Kessler und Miriam Sauer bringen als Stakeholder ihre Sicht ein.
 
 - Die Rolle `customer_product_owner` gibt es nur in diesem Projekt. Sie gibt fachliche Inhalte frei und unterstützt die Projektleitung bei Abläufen und Anforderungen.
 - Mit `four_eyes: true` braucht `approved` die Freigabe einer zweiten Person (D83).
