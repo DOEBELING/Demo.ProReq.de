@@ -45,7 +45,7 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1365](Tempoverstoesse_eines_Monats_auswerten_1365.md) | ↳ Tempoverstöße eines Monats auswerten | pre-approved |
 | [FL#1366](Verstoss_wird_nachtraeglich_zugeordnet_1366.md) | ↳ Verstoß wird nachträglich zugeordnet | draft |
 | [UC#1328](Eigene_Verstoesse_einsehen_1328.md) | Eigene Verstöße einsehen | pre-approved |
-| [FL#1370](Eigene_Tempoverstoesse_ansehen_1370.md) | ↳ Eigene Tempoverstöße ansehen | pre-approved |
+| [FL#1370](Eigene_Tempoverstoesse_ansehen_1370.md) | ↳ Eigene Tempoverstöße ansehen | specified |
 | [FL#1371](Am_Schutzengel_des_Monats_teilnehmen_1371.md) | ↳ Am Schutzengel des Monats teilnehmen | approved |
 | [FL#2232](Auskunft_zu_den_eigenen_Daten_ansehen_2232.md) | ↳ Auskunft zu den eigenen Daten ansehen | draft |
 | [UC#1905](Version_bauen_und_ausliefern_1905.md) | Version bauen und ausliefern | specified |
