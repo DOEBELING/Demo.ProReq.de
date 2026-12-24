@@ -19,5 +19,5 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [SL#1580](Mit_dem_Firmenkonto_anmelden_1580.md) | Mit dem Firmenkonto anmelden | approved |
 | [SL#1581](Monatsauswertung_1581.md) | Monatsauswertung | pre-approved |
 | [SL#1582](Eigene_Verstoesse_einsehen_1582.md) | Eigene Verstöße einsehen | pre-approved |
-| [SL#1583](Am_Schutzengel_teilnehmen_1583.md) | Am Schutzengel teilnehmen | pre-approved |
+| [SL#1583](Am_Schutzengel_teilnehmen_1583.md) | Am Schutzengel teilnehmen | specified |
 | [SL#1584](Schutzengel_ehren_1584.md) | Schutzengel ehren | specified |

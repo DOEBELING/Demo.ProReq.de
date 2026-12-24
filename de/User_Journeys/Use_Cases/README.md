@@ -33,11 +33,11 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1351](Foto_ist_nicht_lesbar_1351.md) | ↳ Foto ist nicht lesbar | approved |
 | [FL#1352](Folgebrief_zu_einem_bestehenden_Fall_1352.md) | ↳ Folgebrief zu einem bestehenden Fall | approved |
 | [FL#1353](Strafzettel_kommt_von_der_Fahrerin_1353.md) | ↳ Strafzettel kommt von der Fahrerin | pre-approved |
-| [UC#1325](Fahrer_zur_Tatzeit_ermitteln_1325.md) | Fahrer zur Tatzeit ermitteln | approved |
+| [UC#1325](Fahrer_zur_Tatzeit_ermitteln_1325.md) | Fahrer zur Tatzeit ermitteln | specified |
 | [FL#1355](Fahrer_aus_der_Buchung_ermitteln_1355.md) | ↳ Fahrer aus der Buchung ermitteln | approved |
 | [FL#1356](Keine_Buchung_zur_Tatzeit_1356.md) | ↳ Keine Buchung zur Tatzeit | approved |
 | [FL#1357](Fahrer_bestreitet_den_Verstoss_1357.md) | ↳ Fahrer bestreitet den Verstoß | approved |
-| [UC#1326](Fahrer_der_Bussgeldstelle_benennen_1326.md) | Fahrer der Bußgeldstelle benennen | approved |
+| [UC#1326](Fahrer_der_Bussgeldstelle_benennen_1326.md) | Fahrer der Bußgeldstelle benennen | specified |
 | [FL#1360](Fahrer_fristgerecht_benennen_1360.md) | ↳ Fahrer fristgerecht benennen | approved |
 | [FL#1361](Verstoss_auf_einer_Privatfahrt_1361.md) | ↳ Verstoß auf einer Privatfahrt | approved |
 | [FL#1362](Frist_laeuft_bald_ab_1362.md) | ↳ Frist läuft bald ab | approved |

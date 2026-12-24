@@ -16,7 +16,7 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [EV#1027](Datenschutz_Workshop_mit_Dr_Miriam_Sauer_DSFA_1027.md) | Datenschutz-Workshop mit Dr. Miriam Sauer (DSFA) | pre-approved |
 | [EV#1028](Einigung_mit_Betriebsrat_und_Geschaeftsfuehrung_1028.md) | Einigung mit Betriebsrat und Geschäftsführung | pre-approved |
 | [EV#1029](Strafzettel_per_Foto_aus_dem_Handschuhfach_1029.md) | Strafzettel per Foto aus dem Handschuhfach | pre-approved |
-| [EV#1030](Kommunikationsstrategie_fuer_die_Einfuehrung_1030.md) | Kommunikationsstrategie für die Einführung | pre-approved |
+| [EV#1030](Kommunikationsstrategie_fuer_die_Einfuehrung_1030.md) | Kommunikationsstrategie für die Einführung | specified |
 | [EV#1031](Konzeptabnahme_1031.md) | Konzeptabnahme | pre-approved |
 | [EV#1032](Freigabe_durch_die_Geschaeftsfuehrung_1032.md) | Freigabe durch die Geschäftsführung | pre-approved |
 | [EV#1033](Go_live_v1_Fruehbesprechung_im_Depot_1033.md) | Go-live v1 (Frühbesprechung im Depot) | pre-approved |
