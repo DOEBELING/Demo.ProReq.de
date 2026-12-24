@@ -1,0 +1,1610 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/roles/safe/system-architect.md:3
+msgid "SAFe System Architect"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:21
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1680\" data-id=\"1680\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"architecture_decision\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:22
+#: ../../source/roles/safe/system-architect.md:29
+#: ../../source/roles/safe/system-architect.md:36
+#: ../../source/roles/safe/system-architect.md:43
+#: ../../source/roles/safe/system-architect.md:50
+#: ../../source/roles/safe/system-architect.md:57
+#: ../../source/roles/safe/system-architect.md:83
+#: ../../source/roles/safe/system-architect.md:92
+#: ../../source/roles/safe/system-architect.md:101
+#: ../../source/roles/safe/system-architect.md:110
+#: ../../source/roles/safe/system-architect.md:119
+#: ../../source/roles/safe/system-architect.md:128
+#: ../../source/roles/safe/system-architect.md:137
+#: ../../source/roles/safe/system-architect.md:146
+#: ../../source/roles/safe/system-architect.md:155
+#: ../../source/roles/safe/system-architect.md:164
+#: ../../source/roles/safe/system-architect.md:173
+#: ../../source/roles/safe/system-architect.md:182
+#: ../../source/roles/safe/system-architect.md:191
+#: ../../source/roles/safe/system-architect.md:200
+#: ../../source/roles/safe/system-architect.md:209
+#: ../../source/roles/safe/system-architect.md:232
+#: ../../source/roles/safe/system-architect.md:241
+#: ../../source/roles/safe/system-architect.md:250
+#: ../../source/roles/safe/system-architect.md:259
+#: ../../source/roles/safe/system-architect.md:268
+#: ../../source/roles/safe/system-architect.md:277
+#: ../../source/roles/safe/system-architect.md:286
+#: ../../source/roles/safe/system-architect.md:295
+#: ../../source/roles/safe/system-architect.md:304
+#: ../../source/roles/safe/system-architect.md:313
+#: ../../source/roles/safe/system-architect.md:322
+#: ../../source/roles/safe/system-architect.md:331
+#: ../../source/roles/safe/system-architect.md:340
+#: ../../source/roles/safe/system-architect.md:349
+#: ../../source/roles/safe/system-architect.md:358
+#: ../../source/roles/safe/system-architect.md:367
+#: ../../source/roles/safe/system-architect.md:376
+#: ../../source/roles/safe/system-architect.md:385
+#: ../../source/roles/safe/system-architect.md:394
+#: ../../source/roles/safe/system-architect.md:403
+#: ../../source/roles/safe/system-architect.md:412
+#: ../../source/roles/safe/system-architect.md:421
+#: ../../source/roles/safe/system-architect.md:449
+#: ../../source/roles/safe/system-architect.md:458
+#: ../../source/roles/safe/system-architect.md:467
+#: ../../source/roles/safe/system-architect.md:476
+#: ../../source/roles/safe/system-architect.md:485
+#: ../../source/roles/safe/system-architect.md:494
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:23
+msgid "[Kotlin Multiplatform statt zwei nativer Apps](../../elements/1680.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:25
+msgid ""
+"<span class=\"tb-sl\">Architecture Decision <span class=\"tb-"
+"no\">#1680</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:26
+#: ../../source/roles/safe/system-architect.md:33
+#: ../../source/roles/safe/system-architect.md:40
+#: ../../source/roles/safe/system-architect.md:47
+#: ../../source/roles/safe/system-architect.md:54
+#: ../../source/roles/safe/system-architect.md:61
+#: ../../source/roles/safe/system-architect.md:87
+#: ../../source/roles/safe/system-architect.md:96
+#: ../../source/roles/safe/system-architect.md:105
+#: ../../source/roles/safe/system-architect.md:114
+#: ../../source/roles/safe/system-architect.md:123
+#: ../../source/roles/safe/system-architect.md:132
+#: ../../source/roles/safe/system-architect.md:141
+#: ../../source/roles/safe/system-architect.md:150
+#: ../../source/roles/safe/system-architect.md:159
+#: ../../source/roles/safe/system-architect.md:168
+#: ../../source/roles/safe/system-architect.md:177
+#: ../../source/roles/safe/system-architect.md:186
+#: ../../source/roles/safe/system-architect.md:204
+#: ../../source/roles/safe/system-architect.md:213
+#: ../../source/roles/safe/system-architect.md:236
+#: ../../source/roles/safe/system-architect.md:245
+#: ../../source/roles/safe/system-architect.md:254
+#: ../../source/roles/safe/system-architect.md:263
+#: ../../source/roles/safe/system-architect.md:272
+#: ../../source/roles/safe/system-architect.md:281
+#: ../../source/roles/safe/system-architect.md:299
+#: ../../source/roles/safe/system-architect.md:317
+#: ../../source/roles/safe/system-architect.md:326
+#: ../../source/roles/safe/system-architect.md:335
+#: ../../source/roles/safe/system-architect.md:344
+#: ../../source/roles/safe/system-architect.md:353
+#: ../../source/roles/safe/system-architect.md:362
+#: ../../source/roles/safe/system-architect.md:371
+#: ../../source/roles/safe/system-architect.md:380
+#: ../../source/roles/safe/system-architect.md:389
+#: ../../source/roles/safe/system-architect.md:398
+#: ../../source/roles/safe/system-architect.md:407
+#: ../../source/roles/safe/system-architect.md:425
+#: ../../source/roles/safe/system-architect.md:453
+#: ../../source/roles/safe/system-architect.md:462
+#: ../../source/roles/safe/system-architect.md:471
+#: ../../source/roles/safe/system-architect.md:480
+#: ../../source/roles/safe/system-architect.md:498
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:27
+#: ../../source/roles/safe/system-architect.md:34
+#: ../../source/roles/safe/system-architect.md:41
+#: ../../source/roles/safe/system-architect.md:62
+#: ../../source/roles/safe/system-architect.md:90
+#: ../../source/roles/safe/system-architect.md:99
+#: ../../source/roles/safe/system-architect.md:108
+#: ../../source/roles/safe/system-architect.md:126
+#: ../../source/roles/safe/system-architect.md:135
+#: ../../source/roles/safe/system-architect.md:144
+#: ../../source/roles/safe/system-architect.md:153
+#: ../../source/roles/safe/system-architect.md:162
+#: ../../source/roles/safe/system-architect.md:171
+#: ../../source/roles/safe/system-architect.md:180
+#: ../../source/roles/safe/system-architect.md:189
+#: ../../source/roles/safe/system-architect.md:198
+#: ../../source/roles/safe/system-architect.md:207
+#: ../../source/roles/safe/system-architect.md:216
+#: ../../source/roles/safe/system-architect.md:239
+#: ../../source/roles/safe/system-architect.md:248
+#: ../../source/roles/safe/system-architect.md:257
+#: ../../source/roles/safe/system-architect.md:266
+#: ../../source/roles/safe/system-architect.md:275
+#: ../../source/roles/safe/system-architect.md:302
+#: ../../source/roles/safe/system-architect.md:311
+#: ../../source/roles/safe/system-architect.md:320
+#: ../../source/roles/safe/system-architect.md:329
+#: ../../source/roles/safe/system-architect.md:338
+#: ../../source/roles/safe/system-architect.md:347
+#: ../../source/roles/safe/system-architect.md:356
+#: ../../source/roles/safe/system-architect.md:374
+#: ../../source/roles/safe/system-architect.md:383
+#: ../../source/roles/safe/system-architect.md:401
+#: ../../source/roles/safe/system-architect.md:410
+#: ../../source/roles/safe/system-architect.md:419
+#: ../../source/roles/safe/system-architect.md:428
+#: ../../source/roles/safe/system-architect.md:465
+#: ../../source/roles/safe/system-architect.md:474
+#: ../../source/roles/safe/system-architect.md:483
+#: ../../source/roles/safe/system-architect.md:501
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:28
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1681\" data-id=\"1681\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"architecture_decision\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:30
+msgid ""
+"[Texterkennung über einen EU-Dienst statt auf dem "
+"Gerät](../../elements/1681.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:32
+msgid ""
+"<span class=\"tb-sl\">Architecture Decision <span class=\"tb-"
+"no\">#1681</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:35
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1682\" data-id=\"1682\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"architecture_decision\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:37
+msgid ""
+"[Betrieb im Rechenzentrum des Kurierdienstes statt in einer "
+"Cloud](../../elements/1682.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:39
+msgid ""
+"<span class=\"tb-sl\">Architecture Decision <span class=\"tb-"
+"no\">#1682</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:42
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-co=\"o\" data-"
+"pr=\"none\" data-doc=\"elements/1683\" data-id=\"1683\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"architecture_decision\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:44
+msgid "[Pseudonyme Auswertung der Tempoverstöße](../../elements/1683.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:46
+msgid ""
+"<span class=\"tb-sl\">Architecture Decision <span class=\"tb-"
+"no\">#1683</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:48
+#: ../../source/roles/safe/system-architect.md:492
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1703.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:49
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-co=\"o\" data-"
+"pr=\"none\" data-doc=\"elements/1684\" data-id=\"1684\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"architecture_decision\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:51
+msgid ""
+"[Anmeldung über OpenID Connect mit dem "
+"Firmenkonto](../../elements/1684.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:53
+msgid ""
+"<span class=\"tb-sl\">Architecture Decision <span class=\"tb-"
+"no\">#1684</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:55
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1705.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:56
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1685\" data-id=\"1685\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"architecture_decision\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:58
+msgid ""
+"[Schlüssel und Rückgabe ohne Netz mit lokaler "
+"Warteschlange](../../elements/1685.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:60
+msgid ""
+"<span class=\"tb-sl\">Architecture Decision <span class=\"tb-"
+"no\">#1685</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:82
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1630\" data-id=\"1630\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:84
+msgid ""
+"[Wenn 30 Fahrerinnen und Fahrer zwischen 6:30 und 7:00 Uhr gleichzeitig "
+"buchen, muss die Fuhrpark-App jede Buchung in höchstens zwei Sekunden "
+"bestätigen.](../../elements/1630.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:86
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1630</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:88
+#: ../../source/roles/safe/system-architect.md:97
+#: ../../source/roles/safe/system-architect.md:106
+#: ../../source/roles/safe/system-architect.md:115
+#: ../../source/roles/safe/system-architect.md:124
+#: ../../source/roles/safe/system-architect.md:133
+#: ../../source/roles/safe/system-architect.md:142
+#: ../../source/roles/safe/system-architect.md:151
+#: ../../source/roles/safe/system-architect.md:160
+#: ../../source/roles/safe/system-architect.md:169
+#: ../../source/roles/safe/system-architect.md:178
+#: ../../source/roles/safe/system-architect.md:187
+#: ../../source/roles/safe/system-architect.md:196
+#: ../../source/roles/safe/system-architect.md:205
+#: ../../source/roles/safe/system-architect.md:214
+#: ../../source/roles/safe/system-architect.md:237
+#: ../../source/roles/safe/system-architect.md:246
+#: ../../source/roles/safe/system-architect.md:264
+#: ../../source/roles/safe/system-architect.md:273
+#: ../../source/roles/safe/system-architect.md:282
+#: ../../source/roles/safe/system-architect.md:300
+#: ../../source/roles/safe/system-architect.md:318
+#: ../../source/roles/safe/system-architect.md:327
+#: ../../source/roles/safe/system-architect.md:336
+#: ../../source/roles/safe/system-architect.md:345
+#: ../../source/roles/safe/system-architect.md:354
+#: ../../source/roles/safe/system-architect.md:363
+#: ../../source/roles/safe/system-architect.md:372
+#: ../../source/roles/safe/system-architect.md:381
+#: ../../source/roles/safe/system-architect.md:390
+#: ../../source/roles/safe/system-architect.md:399
+#: ../../source/roles/safe/system-architect.md:408
+#: ../../source/roles/safe/system-architect.md:417
+#: ../../source/roles/safe/system-architect.md:426
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:89
+#: ../../source/roles/safe/system-architect.md:98
+#: ../../source/roles/safe/system-architect.md:107
+#: ../../source/roles/safe/system-architect.md:116
+#: ../../source/roles/safe/system-architect.md:125
+#: ../../source/roles/safe/system-architect.md:134
+#: ../../source/roles/safe/system-architect.md:143
+#: ../../source/roles/safe/system-architect.md:152
+#: ../../source/roles/safe/system-architect.md:161
+#: ../../source/roles/safe/system-architect.md:170
+#: ../../source/roles/safe/system-architect.md:179
+#: ../../source/roles/safe/system-architect.md:188
+#: ../../source/roles/safe/system-architect.md:197
+#: ../../source/roles/safe/system-architect.md:206
+#: ../../source/roles/safe/system-architect.md:215
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:91
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1631\" data-id=\"1631\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:93
+msgid ""
+"[Die Fuhrpark-App muss die Übersicht aller 38 Fahrzeuge im Mobilnetz in "
+"höchstens drei Sekunden anzeigen.](../../elements/1631.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:95
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1631</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:100
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1632\" data-id=\"1632\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:102
+#, python-format
+msgid ""
+"[Das Backend muss von 5 bis 22 Uhr eine Verfügbarkeit von mindestens 99,5"
+" % im Kalendermonat erreichen.](../../elements/1632.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:104
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1632</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:109
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-co=\"o\" data-pr=\"none\" "
+"data-doc=\"elements/1633\" data-id=\"1633\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:111
+msgid ""
+"[Wenn das Smartphone kein Netz hat, muss die Fuhrpark-App eine eigene "
+"Buchung mit Kennzeichen und Nummer des Hakens am Schlüsselbrett "
+"anzeigen.](../../elements/1633.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:113
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1633</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:117
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1702.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:118
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1634\" data-id=\"1634\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:120
+msgid ""
+"[Wenn das Netz nach einer Rückgabe ohne Netz zurückkommt, muss die "
+"Fuhrpark-App die Rückgabe innerhalb einer Minute an das Backend "
+"übertragen.](../../elements/1634.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:122
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1634</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:127
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1635\" data-id=\"1635\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:129
+msgid ""
+"[Die Fuhrpark-App muss die Erfolgskriterien der WCAG 2.1 auf Stufe AA "
+"erfüllen.](../../elements/1635.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:131
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1635</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:136
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1636\" data-id=\"1636\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:138
+msgid ""
+"[Die Fuhrpark-App muss bei jeder Anmeldung einen zweiten Faktor des "
+"Firmenkontos verlangen.](../../elements/1636.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:140
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1636</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:145
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1637\" data-id=\"1637\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:147
+msgid ""
+"[Die Fuhrpark-App muss eine Sitzung spätestens 14 Stunden nach der "
+"Anmeldung beenden.](../../elements/1637.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:149
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1637</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:154
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1638\" data-id=\"1638\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:156
+msgid ""
+"[Die Fuhrpark-App muss jedes Foto eines Strafzettels auf dem Smartphone "
+"und im Backend verschlüsselt speichern.](../../elements/1638.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:158
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1638</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:163
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1639\" data-id=\"1639\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:165
+msgid ""
+"[Die Fuhrpark-App muss jeden Zugriff auf einen Strafzettel mit Person, "
+"Rolle und Zeitpunkt protokollieren.](../../elements/1639.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:167
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1639</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:172
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1640\" data-id=\"1640\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:174
+msgid ""
+"[Nach dem Ausfall eines Servers muss der Betrieb das Backend in höchstens"
+" vier Stunden wieder bereitstellen.](../../elements/1640.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:176
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1640</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:181
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1641\" data-id=\"1641\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:183
+msgid ""
+"[Nach dem Ausfall eines Servers muss der Betrieb die Daten des Backends "
+"mit einem Stand von höchstens einer Stunde vor dem Ausfall "
+"wiederherstellen.](../../elements/1641.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:185
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1641</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:190
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1642\" data-id=\"1642\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:192
+msgid ""
+"[Die Fuhrpark-App muss eine neue Hauptversion von iOS oder Android "
+"spätestens 30 Tage nach deren Erscheinen "
+"unterstützen.](../../elements/1642.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:194
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1642</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:195
+#: ../../source/roles/safe/system-architect.md:416
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:199
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1643\" data-id=\"1643\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:201
+msgid ""
+"[Wenn niemand mehr buchen kann, muss der Servicedesk die Störung in der "
+"Servicezeit innerhalb von 30 Minuten annehmen.](../../elements/1643.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:203
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1643</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:208
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1644\" data-id=\"1644\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:210
+msgid ""
+"[Wenn eine Fahrerin oder ein Fahrer die Schnittstelle des Backends direkt"
+" aufruft, muss das Backend die Verstöße anderer Personen "
+"verweigern.](../../elements/1644.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:212
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1644</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:231
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1610\" data-"
+"id=\"1610\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:233
+msgid ""
+"[Die Fuhrpark-App muss alle personenbezogenen Daten im Rechenzentrum des "
+"Kurierdienstes in Nürnberg speichern.](../../elements/1610.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:235
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1610</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:238
+#: ../../source/roles/safe/system-architect.md:247
+#: ../../source/roles/safe/system-architect.md:256
+#: ../../source/roles/safe/system-architect.md:265
+#: ../../source/roles/safe/system-architect.md:274
+#: ../../source/roles/safe/system-architect.md:283
+#: ../../source/roles/safe/system-architect.md:292
+#: ../../source/roles/safe/system-architect.md:301
+#: ../../source/roles/safe/system-architect.md:310
+#: ../../source/roles/safe/system-architect.md:319
+#: ../../source/roles/safe/system-architect.md:328
+#: ../../source/roles/safe/system-architect.md:337
+#: ../../source/roles/safe/system-architect.md:346
+#: ../../source/roles/safe/system-architect.md:355
+#: ../../source/roles/safe/system-architect.md:364
+#: ../../source/roles/safe/system-architect.md:373
+#: ../../source/roles/safe/system-architect.md:382
+#: ../../source/roles/safe/system-architect.md:391
+#: ../../source/roles/safe/system-architect.md:400
+#: ../../source/roles/safe/system-architect.md:409
+#: ../../source/roles/safe/system-architect.md:418
+#: ../../source/roles/safe/system-architect.md:427
+#: ../../source/roles/safe/system-architect.md:528
+#: ../../source/roles/safe/system-architect.md:537
+#: ../../source/roles/safe/system-architect.md:546
+#: ../../source/roles/safe/system-architect.md:555
+#: ../../source/roles/safe/system-architect.md:564
+#: ../../source/roles/safe/system-architect.md:573
+#: ../../source/roles/safe/system-architect.md:596
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:240
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1611\" data-"
+"id=\"1611\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:242
+msgid ""
+"[Die Fuhrpark-App muss Buchungsdaten nur zur Fahrzeugvergabe, zur "
+"Ermittlung des Fahrers bei einem Verstoß und zur vereinbarten "
+"Monatsauswertung verarbeiten.](../../elements/1611.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:244
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1611</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:249
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"v:v2\" data-pr=\"none\" data-doc=\"elements/1612\" data-"
+"id=\"1612\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:251
+msgid ""
+"[Die Fuhrpark-App muss Tempoverstöße nur so auswerten, wie es die "
+"Betriebsvereinbarung „Fuhrpark-App“ erlaubt.](../../elements/1612.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:253
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1612</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:255
+#: ../../source/roles/safe/system-architect.md:291
+#: ../../source/roles/safe/system-architect.md:309
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:258
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1613\" data-"
+"id=\"1613\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:260
+msgid ""
+"[Die Fuhrpark-App muss auf verwalteten Smartphones mit iOS ab Version 17 "
+"laufen.](../../elements/1613.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:262
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1613</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:267
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1614\" data-"
+"id=\"1614\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:269
+msgid ""
+"[Die Fuhrpark-App muss auf Firmen-Smartphones mit Android ab Version 12 "
+"laufen.](../../elements/1614.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:271
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1614</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:276
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-co=\"o\" data-pr=\"none\" data-doc=\"elements/1615\" "
+"data-id=\"1615\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:278
+msgid ""
+"[Jede Version der Fuhrpark-App muss über die GitLab-Pipeline des "
+"Kurierdienstes gebaut und ausgeliefert werden.](../../elements/1615.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:280
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1615</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:284
+#: ../../source/roles/safe/system-architect.md:365
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1707.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:285
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-im=\"\" data-"
+"va=\"v:v2\" data-co=\"b o\" data-pr=\"none\" data-doc=\"elements/1616\" "
+"data-id=\"1616\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:287
+msgid ""
+"[Die Fuhrpark-App muss das Foto eines Strafzettels drei Jahre nach dem "
+"Ende des Verfahrens löschen.](../../elements/1616.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:289
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1616</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:290
+#: ../../source/roles/safe/system-architect.md:489
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:293
+msgid ""
+"<a class=\"c-co is-blocked\" href=\"../../elements/1704.html\" title=\"1 "
+"Offener Punkt (davon 1 blockiert)\"><span class=\"cs\" "
+"data-c=\"crit\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">1 Offener "
+"Punkt (davon 1 blockiert)</span></a>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:294
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1617\" data-"
+"id=\"1617\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:296
+msgid ""
+"[Die Fuhrpark-App muss jede Person über ihr Firmenkonto "
+"anmelden.](../../elements/1617.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:298
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1617</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:303
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"\" data-"
+"va=\"v:v2\" data-pr=\"none\" data-doc=\"elements/1618\" data-"
+"id=\"1618\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:305
+msgid ""
+"[Die Fuhrpark-App muss eine Buchung zwei Jahre nach ihrem Ende "
+"löschen.](../../elements/1618.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:307
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1618</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:308
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:312
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1660\" data-"
+"id=\"1660\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:314
+msgid ""
+"[Backend und App speichern jeden Zeitpunkt in "
+"UTC.](../../elements/1660.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:316
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1660</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:321
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1661\" data-"
+"id=\"1661\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:323
+msgid ""
+"[Die App zeigt jeden Zeitpunkt in der Zeitzone Europe/Berlin "
+"an.](../../elements/1661.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:325
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1661</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:330
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1662\" data-"
+"id=\"1662\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:332
+msgid ""
+"[Die App entfernt alle EXIF-Daten aus einem Foto, bevor sie es "
+"hochlädt.](../../elements/1662.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:334
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1662</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:339
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1663\" data-"
+"id=\"1663\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:341
+msgid ""
+"[Push-Hinweise und technische Protokolle enthalten weder Namen noch "
+"Kennzeichen, sondern nur interne Nummern.](../../elements/1663.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:343
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1663</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:348
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1664\" data-"
+"id=\"1664\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:350
+msgid ""
+"[Jeder Merge nach main startet die Pipeline des Kurierdienstes mit Tests,"
+" statischer Sicherheitsanalyse (SAST) und "
+"Signatur.](../../elements/1664.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:352
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1664</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:357
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-co=\"o\" data-pr=\"none\" data-doc=\"elements/1665\" "
+"data-id=\"1665\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:359
+msgid ""
+"[Nur die Pipeline des Kurierdienstes signiert App und Backend; kein "
+"Rechner im Team hält einen Signaturschlüssel.](../../elements/1665.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:361
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1665</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:366
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1666\" data-"
+"id=\"1666\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:368
+msgid ""
+"[Code für eine Funktion von v2 liegt hinter einem Feature-Flag, das in "
+"Produktion ausgeschaltet bleibt, bis v2 abgenommen "
+"ist.](../../elements/1666.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:370
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1666</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:375
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1667\" data-"
+"id=\"1667\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:377
+msgid ""
+"[Automatische Tests und Lasttests nutzen nur erfundene Personen, "
+"Kennzeichen und Strafzettel.](../../elements/1667.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:379
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1667</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:384
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-co=\"o\" data-pr=\"none\" data-doc=\"elements/1668\" "
+"data-id=\"1668\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:386
+msgid ""
+"[Auf der Testumgebung ersetzt je ein Mock den Texterkennungsdienst, das "
+"Firmenkonto und den Push-Dienst.](../../elements/1668.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:388
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1668</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:392
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1706.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:393
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1669\" data-"
+"id=\"1669\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:395
+msgid ""
+"[Der Auswertungsdienst liest Verstöße nur mit Pseudonym; einen Namen löst"
+" nur der Buchungsdienst für die Fuhrparkleitung "
+"auf.](../../elements/1669.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:397
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1669</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:402
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1670\" data-"
+"id=\"1670\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:404
+msgid ""
+"[Das Backend prüft bei jeder Anfrage Signatur, Ablauf, Aussteller und "
+"Zielgruppe des Tokens.](../../elements/1670.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:406
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1670</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:411
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1671\" data-"
+"id=\"1671\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:413
+msgid ""
+"[Jeder Pull Request mit einem neuen oder geänderten Bildschirm enthält "
+"eine Prüfung mit dem Screenreader auf iOS und "
+"Android.](../../elements/1671.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:415
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1671</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:420
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1672\" data-"
+"id=\"1672\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:422
+msgid ""
+"[Die App speichert Aktionen ohne Netz in einer lokalen Warteschlange und "
+"überträgt sie in der Reihenfolge ihrer "
+"Entstehung.](../../elements/1672.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:424
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1672</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:448
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-co=\"o\" data-pr=\"none\" data-"
+"doc=\"elements/1650\" data-id=\"1650\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"building_block\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:450
+msgid "[Fuhrpark-App (mobil)](../../elements/1650.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:452
+msgid ""
+"<span class=\"tb-sl\">Building Block <span class=\"tb-"
+"no\">#1650</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:454
+#: ../../source/roles/safe/system-architect.md:463
+#: ../../source/roles/safe/system-architect.md:472
+#: ../../source/roles/safe/system-architect.md:481
+#: ../../source/roles/safe/system-architect.md:490
+#: ../../source/roles/safe/system-architect.md:499
+#: ../../source/roles/safe/system-architect.md:527
+#: ../../source/roles/safe/system-architect.md:536
+#: ../../source/roles/safe/system-architect.md:545
+#: ../../source/roles/safe/system-architect.md:554
+#: ../../source/roles/safe/system-architect.md:563
+#: ../../source/roles/safe/system-architect.md:572
+#: ../../source/roles/safe/system-architect.md:595
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:455
+#: ../../source/roles/safe/system-architect.md:464
+#: ../../source/roles/safe/system-architect.md:473
+#: ../../source/roles/safe/system-architect.md:482
+#: ../../source/roles/safe/system-architect.md:491
+#: ../../source/roles/safe/system-architect.md:500
+msgid ""
+"<span class=\"c-im tb-only\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:456
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1650.html#proreq-concerns\" "
+"title=\"2 Risiken\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0"
+" 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8"
+" 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">2 Risiken</span></a>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:457
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"elements/1651\" data-"
+"id=\"1651\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"building_block\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:459
+msgid "[Backend](../../elements/1651.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:461
+msgid ""
+"<span class=\"tb-sl\">Building Block <span class=\"tb-"
+"no\">#1651</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:466
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"elements/1652\" data-"
+"id=\"1652\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"building_block\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:468
+msgid "[Buchungsdienst](../../elements/1652.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:470
+msgid ""
+"<span class=\"tb-sl\">Building Block <span class=\"tb-"
+"no\">#1652</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:475
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"elements/1653\" data-"
+"id=\"1653\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"building_block\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:477
+msgid "[Belegdienst](../../elements/1653.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:479
+msgid ""
+"<span class=\"tb-sl\">Building Block <span class=\"tb-"
+"no\">#1653</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:484
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-co=\"o\" data-pr=\"none\" data-"
+"doc=\"elements/1654\" data-id=\"1654\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"building_block\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:486
+msgid "[Auswertungsdienst](../../elements/1654.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:488
+msgid ""
+"<span class=\"tb-sl\">Building Block <span class=\"tb-"
+"no\">#1654</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:493
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"elements/1655\" data-"
+"id=\"1655\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"building_block\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:495
+msgid "[Anmeldung](../../elements/1655.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:497
+msgid ""
+"<span class=\"tb-sl\">Building Block <span class=\"tb-"
+"no\">#1655</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:521
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1051\" data-id=\"1051\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:522
+#: ../../source/roles/safe/system-architect.md:531
+#: ../../source/roles/safe/system-architect.md:540
+#: ../../source/roles/safe/system-architect.md:549
+#: ../../source/roles/safe/system-architect.md:558
+#: ../../source/roles/safe/system-architect.md:567
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:523
+msgid ""
+"[Die Prüfung in den App-Stores kann den Go-live "
+"verzögern](../../elements/1051.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:525
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1051</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:526
+#: ../../source/roles/safe/system-architect.md:535
+#: ../../source/roles/safe/system-architect.md:544
+#: ../../source/roles/safe/system-architect.md:553
+#: ../../source/roles/safe/system-architect.md:562
+#: ../../source/roles/safe/system-architect.md:571
+#: ../../source/roles/safe/system-architect.md:594
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:529
+#: ../../source/roles/safe/system-architect.md:538
+#: ../../source/roles/safe/system-architect.md:547
+#: ../../source/roles/safe/system-architect.md:556
+#: ../../source/roles/safe/system-architect.md:565
+#: ../../source/roles/safe/system-architect.md:574
+msgid ""
+"<span class=\"c-co\" title=\"Identified risk\" "
+"data-k=\"cs:risk:identified:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Identified risk</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:530
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1702\" data-id=\"1702\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:532
+msgid ""
+"[Ein verlorenes Smartphone zeigt Buchungen und "
+"Strafzettel](../../elements/1702.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:534
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1702</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:539
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1703\" data-id=\"1703\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:541
+msgid ""
+"[Pseudonyme lassen sich in kleinen Gruppen "
+"erraten](../../elements/1703.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:543
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1703</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:548
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1705\" data-id=\"1705\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:550
+msgid ""
+"[Ohne Verzeichnisdienst meldet sich am Morgen niemand "
+"an](../../elements/1705.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:552
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1705</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:557
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1706\" data-id=\"1706\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:559
+msgid ""
+"[Der Mock der Texterkennung verhält sich anders als der echte "
+"Dienst](../../elements/1706.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:561
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1706</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:566
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1707\" data-id=\"1707\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:568
+msgid ""
+"[Rechte in der Pipeline erlauben signierte "
+"Versionen](../../elements/1707.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:570
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1707</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:589
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/1704\" data-id=\"1704\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:590
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:591
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../../elements/1704.md)"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:593
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1704</span></span>"
+msgstr ""
+
+#: ../../source/roles/safe/system-architect.md:597
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+

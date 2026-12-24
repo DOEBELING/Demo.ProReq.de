@@ -1,0 +1,533 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/appendix/people-and-roles.md:3
+msgid "Menschen und Rollen"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:17
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"project_lead\" data-pr=\"none\" data-doc=\"elements/1101\" data-"
+"id=\"1101\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:18
+#: ../../source/appendix/people-and-roles.md:27
+#: ../../source/appendix/people-and-roles.md:36
+#: ../../source/appendix/people-and-roles.md:45
+#: ../../source/appendix/people-and-roles.md:54
+#: ../../source/appendix/people-and-roles.md:63
+#: ../../source/appendix/people-and-roles.md:72
+#: ../../source/appendix/people-and-roles.md:81
+#: ../../source/appendix/people-and-roles.md:90
+#: ../../source/appendix/people-and-roles.md:99
+#: ../../source/appendix/people-and-roles.md:108
+#: ../../source/appendix/people-and-roles.md:117
+#: ../../source/appendix/people-and-roles.md:126
+#: ../../source/appendix/people-and-roles.md:149
+#: ../../source/appendix/people-and-roles.md:156
+#: ../../source/appendix/people-and-roles.md:163
+#: ../../source/appendix/people-and-roles.md:170
+#: ../../source/appendix/people-and-roles.md:177
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:19
+msgid "[Clara Neumeier](../elements/1101.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:21
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1101</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:22
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische "
+"Funktion</span>Projektleiterin und Requirements Engineer, Rautenfink "
+"Digital</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:23
+msgid ""
+"<span class=\"c-tx c-ro\" title=\"Rolle im Projekt\"><span class"
+"=\"proreq-visually-hidden\">Rolle im "
+"Projekt</span>Projektleiter:in</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:24
+#: ../../source/appendix/people-and-roles.md:33
+#: ../../source/appendix/people-and-roles.md:42
+#: ../../source/appendix/people-and-roles.md:51
+#: ../../source/appendix/people-and-roles.md:60
+#: ../../source/appendix/people-and-roles.md:69
+#: ../../source/appendix/people-and-roles.md:78
+#: ../../source/appendix/people-and-roles.md:87
+#: ../../source/appendix/people-and-roles.md:96
+#: ../../source/appendix/people-and-roles.md:105
+#: ../../source/appendix/people-and-roles.md:114
+#: ../../source/appendix/people-and-roles.md:123
+#: ../../source/appendix/people-and-roles.md:132
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:25
+#: ../../source/appendix/people-and-roles.md:43
+#: ../../source/appendix/people-and-roles.md:52
+#: ../../source/appendix/people-and-roles.md:61
+#: ../../source/appendix/people-and-roles.md:70
+#: ../../source/appendix/people-and-roles.md:79
+#: ../../source/appendix/people-and-roles.md:88
+#: ../../source/appendix/people-and-roles.md:97
+#: ../../source/appendix/people-and-roles.md:106
+#: ../../source/appendix/people-and-roles.md:115
+#: ../../source/appendix/people-and-roles.md:124
+#: ../../source/appendix/people-and-roles.md:133
+#: ../../source/appendix/people-and-roles.md:154
+#: ../../source/appendix/people-and-roles.md:161
+#: ../../source/appendix/people-and-roles.md:168
+#: ../../source/appendix/people-and-roles.md:175
+#: ../../source/appendix/people-and-roles.md:182
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:26
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-co=\"o\" data-"
+"ro=\"customer_product_owner stakeholder\" data-pr=\"none\" data-"
+"doc=\"elements/1106\" data-id=\"1106\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:28
+msgid "[Petra Wendel](../elements/1106.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:30
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1106</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:31
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische "
+"Funktion</span>Fuhrparkleiterin, Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:32
+msgid ""
+"<span class=\"c-tx c-ro\" title=\"Rolle im Projekt\"><span class"
+"=\"proreq-visually-hidden\">Rolle im Projekt</span>customer product "
+"owner, Stakeholder</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:34
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1050.html\" title=\"1 Risiko\"><span"
+" class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 13.6h7l-1.6 "
+"8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:35
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"architect\" data-pr=\"none\" data-doc=\"elements/1102\" data-"
+"id=\"1102\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:37
+msgid "[Jonas Ebert](../elements/1102.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:39
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1102</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:40
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Software-"
+"Architekt, Rautenfink Digital</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:41
+msgid ""
+"<span class=\"c-tx c-ro\" title=\"Rolle im Projekt\"><span class"
+"=\"proreq-visually-hidden\">Rolle im Projekt</span>Architekt:in</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:44
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"developer\" data-pr=\"none\" data-doc=\"elements/1103\" data-"
+"id=\"1103\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:46
+msgid "[Mira Haas](../elements/1103.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:48
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1103</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:49
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>App-"
+"Entwicklerin, Rautenfink Digital</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:50
+#: ../../source/appendix/people-and-roles.md:59
+msgid ""
+"<span class=\"c-tx c-ro\" title=\"Rolle im Projekt\"><span class"
+"=\"proreq-visually-hidden\">Rolle im Projekt</span>Entwickler:in</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:53
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"developer\" data-pr=\"none\" data-doc=\"elements/1104\" data-"
+"id=\"1104\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:55
+msgid "[Timo Brandl](../elements/1104.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:57
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1104</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:58
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Tester, "
+"Rautenfink Digital</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:62
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1109\" data-"
+"id=\"1109\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:64
+msgid "[Dennis Brandt](../elements/1109.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:66
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1109</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:67
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Kurierfahrer,"
+" Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:68
+#: ../../source/appendix/people-and-roles.md:77
+#: ../../source/appendix/people-and-roles.md:86
+#: ../../source/appendix/people-and-roles.md:95
+#: ../../source/appendix/people-and-roles.md:104
+#: ../../source/appendix/people-and-roles.md:113
+#: ../../source/appendix/people-and-roles.md:122
+#: ../../source/appendix/people-and-roles.md:131
+msgid ""
+"<span class=\"c-tx c-ro\" title=\"Rolle im Projekt\"><span class"
+"=\"proreq-visually-hidden\">Rolle im Projekt</span>Stakeholder</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:71
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1112\" data-"
+"id=\"1112\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:73
+msgid "[Dr. Miriam Sauer](../elements/1112.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:75
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1112</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:76
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Externe "
+"Datenschutzbeauftragte des Kurierdienstes</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:80
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1111\" data-"
+"id=\"1111\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:82
+msgid "[Felix Rademacher](../elements/1111.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:84
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1111</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:85
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>IT und "
+"DevOps, Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:89
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1107\" data-"
+"id=\"1107\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:91
+msgid "[Gökhan Yılmaz](../elements/1107.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:93
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1107</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:94
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Disponent, "
+"Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:98
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1105\" data-"
+"id=\"1105\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:100
+msgid "[Heiko Bleifuß](../elements/1105.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:102
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1105</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:103
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische "
+"Funktion</span>Geschäftsführer, Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:107
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1108\" data-"
+"id=\"1108\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:109
+msgid "[Lena Hofmann](../elements/1108.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:111
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1108</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:112
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische "
+"Funktion</span>Kurierfahrerin, Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:116
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1113\" data-"
+"id=\"1113\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:118
+msgid "[Sandra Okafor](../elements/1113.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:120
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1113</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:121
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Buchhalterin,"
+" Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:125
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1110\" data-"
+"id=\"1110\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:127
+msgid "[Uwe Kessler](../elements/1110.md)"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:129
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1110</span></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:130
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Vorsitzender "
+"des Betriebsrats, Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:148
+#: ../../source/appendix/people-and-roles.md:155
+#: ../../source/appendix/people-and-roles.md:162
+#: ../../source/appendix/people-and-roles.md:169
+#: ../../source/appendix/people-and-roles.md:176
+msgid ""
+"<span class=\"tb-r\" hidden data-he=\"yes\" data-pr=\"none\"></span><span"
+" class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-role\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:150
+msgid "Projektleiter:in"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:152
+#: ../../source/appendix/people-and-roles.md:159
+#: ../../source/appendix/people-and-roles.md:166
+msgid "<span class=\"tb-sl\">Rolle · 1 Person</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:153
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Aufgabe der Rolle\"><span class"
+"=\"proreq-visually-hidden\">Aufgabe der Rolle</span>Leitet das Projekt "
+"und hat das letzte Wort, wo Meinungen auseinandergehen.</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:157
+msgid "Customer product owner"
+msgstr "Customer product owner"
+
+#: ../../source/appendix/people-and-roles.md:160
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Aufgabe der Rolle\"><span class"
+"=\"proreq-visually-hidden\">Aufgabe der Rolle</span>Beschreibung fehlt "
+"noch</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:164
+msgid "Architekt:in"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:167
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Aufgabe der Rolle\"><span class"
+"=\"proreq-visually-hidden\">Aufgabe der Rolle</span>Entwirft die Struktur"
+" des Systems und hält sie im Einklang mit seinen "
+"Qualitätsanforderungen.</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:171
+msgid "Entwickler:in"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:173
+msgid "<span class=\"tb-sl\">Rolle · 2 Personen</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:174
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Aufgabe der Rolle\"><span class"
+"=\"proreq-visually-hidden\">Aufgabe der Rolle</span>Baut und testet das "
+"System und sagt, was mit welchem Aufwand möglich ist.</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:178
+msgid "Stakeholder"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:180
+msgid "<span class=\"tb-sl\">Rolle · 9 Personen</span>"
+msgstr ""
+
+#: ../../source/appendix/people-and-roles.md:181
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Aufgabe der Rolle\"><span class"
+"=\"proreq-visually-hidden\">Aufgabe der Rolle</span>Ist vom Ergebnis "
+"betroffen und sagt, was gebraucht wird und welche Regeln gelten.</span>"
+msgstr ""
+

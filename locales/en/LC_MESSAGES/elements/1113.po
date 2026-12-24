@@ -1,0 +1,293 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1113.md:3
+msgid "PE#1113 Sandra Okafor"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1113.md:15
+msgid ""
+"Sandra verbucht die Bußgelder und gibt sie an die Lohnbuchhaltung weiter."
+" Sie braucht zu jedem Bescheid den Beleg und den Namen des Fahrers."
+msgstr ""
+"Sandra books the fines and passes them on to payroll. For every notice, "
+"she needs the receipt and the driver's name."
+
+#: ../../source/elements/1113.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1113.md:18
+msgid "Funktion"
+msgstr ""
+
+#: ../../source/elements/1113.md:19
+msgid "Buchhalterin, Kurierdienst Bleifuß GmbH"
+msgstr "Accountant, Kurierdienst Bleifuß GmbH"
+
+#: ../../source/elements/1113.md:20
+msgid "Rollen"
+msgstr ""
+
+#: ../../source/elements/1113.md:21
+msgid "Stakeholder"
+msgstr ""
+
+#: ../../source/elements/1113.md:22
+msgid "Konten"
+msgstr ""
+
+#: ../../source/elements/1113.md:23
+msgid ""
+"Git [sandra.okafor@kurierdienst-bleifuss.example](<mailto:sandra.okafor"
+"@kurierdienst-bleifuss.example>)"
+msgstr ""
+"Git [sandra.okafor@kurierdienst-bleifuss.example](<mailto:sandra.okafor"
+"@kurierdienst-bleifuss.example>)"
+
+#: ../../source/elements/1113.md:24
+msgid "Telefon"
+msgstr ""
+
+#: ../../source/elements/1113.md:25
+msgid "[+49 911 555 0113](<tel:+499115550113>)"
+msgstr ""
+
+#: ../../source/elements/1113.md:41
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"2\" data-"
+"doc=\"elements/1125\" data-id=\"1125\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:42
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:43
+msgid "[Buchhaltung](1125.md)"
+msgstr ""
+
+#: ../../source/elements/1113.md:45
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1125</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:46 ../../source/elements/1113.md:67
+#: ../../source/elements/1113.md:95 ../../source/elements/1113.md:121
+#: ../../source/elements/1113.md:146
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:47 ../../source/elements/1113.md:68
+#: ../../source/elements/1113.md:96 ../../source/elements/1113.md:124
+#: ../../source/elements/1113.md:149 ../../source/elements/1113.md:158
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:62
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1135\" data-id=\"1135\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:63 ../../source/elements/1113.md:70
+#: ../../source/elements/1113.md:91
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:64
+msgid "[Bußgelder sauber verbuchen](1135.md)"
+msgstr ""
+
+#: ../../source/elements/1113.md:66
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1135</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:69
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"-\" data-pr=\"none\" data-"
+"doc=\"elements/1210\" data-id=\"1210\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:71
+msgid "[Strafzettel erreichen den Fahrer zu spät](1210.md)"
+msgstr ""
+
+#: ../../source/elements/1113.md:73
+msgid ""
+"<span class=\"tb-sl\">Geschäftsproblem <span class=\"tb-"
+"no\">#1210</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:74
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:75
+msgid ""
+"<span class=\"c-co\" title=\"Open business problem\" "
+"data-k=\"st:occurred\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M12 1.2 13.9 6.3 17.5 3.2 17 7.6 22.1 6.4 18.7 10.4 22.4 12 18.7 13.6"
+" 22.1 17.6 17 16.4 17.5 20.8 13.9 17.7 12 22.8 10.1 17.7 6.5 20.8 7 16.4 "
+"1.9 17.6 5.3 13.6 1.6 12 5.3 10.4 1.9 6.4 7 7.6 6.5 3.2 10.1 "
+"6.3z\"/></svg></span><span class=\"proreq-visually-hidden\">Open business"
+" problem</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:90
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1145\" data-id=\"1145\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:92
+msgid "[Will Belege vollständig haben](1145.md)"
+msgstr ""
+
+#: ../../source/elements/1113.md:94
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1145</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:116
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1311\" data-id=\"1311\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"user_journey\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:117
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Use Case "
+"#1324)\" data-k=\"pr:1:i1324\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:118
+msgid "[Der Brief von der Bußgeldstelle](1311.md)"
+msgstr ""
+
+#: ../../source/elements/1113.md:120
+msgid ""
+"<span class=\"tb-sl\">User Journey <span class=\"tb-"
+"no\">#1311</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:122 ../../source/elements/1113.md:147
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:123 ../../source/elements/1113.md:148
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:141
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1326\" data-id=\"1326\" data-go=\"\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:142
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1360)\" data-k=\"pr:1:i1360\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:143
+msgid "[Fahrer der Bußgeldstelle benennen](1326.md)"
+msgstr ""
+
+#: ../../source/elements/1113.md:145
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1326</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:150
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-im=\"\" data-"
+"va=\"none\" data-pr=\"4\" data-doc=\"elements/1318\" data-id=\"1318\" "
+"data-go=\"\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:151
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:152
+msgid "[Bußgeld verbuchen](1318.md)"
+msgstr ""
+
+#: ../../source/elements/1113.md:154
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1318</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:155
+msgid ""
+"<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span class=\"ss\""
+" data-v=\"idea\"></span><span class=\"proreq-visually-"
+"hidden\">idea</span></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:156
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/elements/1113.md:157
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+

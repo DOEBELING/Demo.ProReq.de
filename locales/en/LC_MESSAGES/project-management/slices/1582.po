@@ -1,0 +1,319 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/slices/1582.md:3
+msgid "SL#1582 Eigene Verstöße einsehen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1582.md:13
+#: ../../source/project-management/slices/1582.md:92
+msgid "Fahrerinnen und Fahrer sehen ihre eigenen Verstöße neben dem Teamwert."
+msgstr "Drivers see their own violations next to the team value."
+
+#: ../../source/project-management/slices/1582.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:18
+msgid "Größe (Personentage)"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:19
+msgid "3.0"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:20
+msgid "Rang"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:21
+msgid "2"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:24
+msgid "Anforderungen der abgedeckten Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:38
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1465\" data-id=\"1465\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:39
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Basic "
+"Flow #1365)\" data-k=\"pr:2:i1365\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:40
+msgid ""
+"[Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je "
+"Fahrerin und Fahrer im Monat ohne Namen zeigen.](../../elements/1465.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:42
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1465</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:43
+#: ../../source/project-management/slices/1582.md:52
+#: ../../source/project-management/slices/1582.md:113
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:44
+#: ../../source/project-management/slices/1582.md:53
+#: ../../source/project-management/slices/1582.md:62
+#: ../../source/project-management/slices/1582.md:114
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:45
+#: ../../source/project-management/slices/1582.md:54
+#: ../../source/project-management/slices/1582.md:63
+#: ../../source/project-management/slices/1582.md:72
+#: ../../source/project-management/slices/1582.md:115
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:46
+#: ../../source/project-management/slices/1582.md:55
+#: ../../source/project-management/slices/1582.md:64
+#: ../../source/project-management/slices/1582.md:73
+#: ../../source/project-management/slices/1582.md:116
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:47
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1467\" data-id=\"1467\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:48
+#: ../../source/project-management/slices/1582.md:57
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Basic "
+"Flow #1370)\" data-k=\"pr:2:i1370\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:49
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die eigenen Tempoverstöße mit Tatzeit,"
+" Tatort und Betrag sehen können.](../../elements/1467.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:51
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1467</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:56
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1468\" data-id=\"1468\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:58
+msgid ""
+"[Die Fahrerin oder der Fahrer sollte den Verlauf der eigenen "
+"Tempoverstöße der letzten zwölf Monate sehen "
+"können.](../../elements/1468.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:60
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1468</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:61
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:65
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1644\" data-id=\"1644\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:66
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:67
+msgid ""
+"[Wenn eine Fahrerin oder ein Fahrer die Schnittstelle des Backends direkt"
+" aufruft, muss das Backend die Verstöße anderer Personen "
+"verweigern.](../../elements/1644.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:69
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1644</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:70
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:71
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:80
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:88
+msgid "**Größe:** 3 Personentage · **Rang:** 2"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:90
+msgid "Umfang"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:94
+msgid "Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:106
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1370\" data-id=\"1370\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:107
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:108
+msgid "[Eigene Tempoverstöße ansehen](../../elements/1370.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:110
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1370</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:112
+msgid "ganzer Flow"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:121
+msgid "Implementierung der Flows: 1 not implemented."
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:123
+msgid "Akzeptanzkriterien"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:125
+#, python-brace-format
+msgid ""
+"{need}`TC#1523 [[title]] <1523>`. Erwartet: Der Fahrer sieht seine 4 "
+"Verstöße mit Tatzeit, Tatort und Betrag und den Teamwert 0,6, aber keinen"
+" fremden Verstoß."
+msgstr ""
+"{need}`TC#1523 [[title]] <1523>`. Expected: The driver sees his 4 "
+"violations with time of the offence, place of the offence and amount, and"
+" the team value 0.6, but no violation of anyone else."
+
+#: ../../source/project-management/slices/1582.md:127
+msgid "Ticket anlegen"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:130
+#, python-format
+msgid ""
+"[Ticket anlegen](https://github.com/example-bleifuss/fuhrpark-"
+"app/issues/new?title=Eigene%20Verst%C3%B6%C3%9Fe%20einsehen&body=Specification%3A%20SL%231582%0A%0ASlice%20im%20Buch%3A%20%5BSL%231582%20Eigene%20Verst%C3%B6%C3%9Fe%20einsehen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde"
+"%2Fproject-"
+"management%2Fslices%2F1582.html%29%0A%0AGr%C3%B6%C3%9Fe%3A%203%20Personentage%20%28Entwickler%3Ainnen%20mit"
+"%20KI-"
+"Unterst%C3%BCtzung%29%0A%0A%23%23%20Flows%0A%0A-%20%5BFL%231370%20Eigene%20Tempoverst%C3%B6%C3%9Fe%20ansehen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1370.html%29%20%28Use%20Case%20UC%231328%20Eigene%20Verst%C3%B6%C3%9Fe%20einsehen%29%0A%0A%23%23%20Akzeptanzkriterien%0A%0A-%20%5B%20%5D%20%5BTC%231523%20Eigene%20Verst%C3%B6%C3%9Fe%20und%20Teamwert%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1523.html%29.%20Erwartet%3A%20Der%20Fahrer%20sieht%20seine%204%20Verst%C3%B6%C3%9Fe%20mit%20Tatzeit%2C%20Tatort%20und%20Betrag%20und%20den%20Teamwert%200%2C6%2C%20aber%20keinen%20fremden%20Versto%C3%9F.)"
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:133
+msgid ""
+"Der Link öffnet ein neues Ticket, in dem Titel, Feld „Specification“, "
+"Flows, Akzeptanzkriterien und Größe schon ausgefüllt sind. Eine Person "
+"prüft es und legt es an. ProReq legt das Ticket nur an, wenn eine Person,"
+" die Slices ändern darf, es ausdrücklich beauftragt."
+msgstr ""
+
+#: ../../source/project-management/slices/1582.md:135
+msgid ""
+"Zum Teilen, Zusammenlegen, neu Schätzen oder neu Einreihen dieses Slices "
+"den Auftrag in ein Ticket schreiben, z. B. „Teile SL#1582 in zwei "
+"Slices“."
+msgstr ""
+

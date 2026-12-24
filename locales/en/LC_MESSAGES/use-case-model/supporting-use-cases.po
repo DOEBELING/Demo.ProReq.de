@@ -1,0 +1,145 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/use-case-model/supporting-use-cases.md:3
+msgid "Supporting Use Cases"
+msgstr "Supporting Use Cases"
+
+#: ../../source/use-case-model/supporting-use-cases.md:17
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"now\" data-"
+"pr=\"1\" data-doc=\"elements/1329\" data-id=\"1329\" data-"
+"go=\"\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"supporting_use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/use-case-model/supporting-use-cases.md:18
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1380)\" data-k=\"pr:1:i1380\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/use-case-model/supporting-use-cases.md:19
+msgid "[Mit dem Firmenkonto anmelden](../elements/1329.md)"
+msgstr ""
+
+#: ../../source/use-case-model/supporting-use-cases.md:21
+msgid ""
+"<span class=\"tb-sl\">Supporting Use Case <span class=\"tb-"
+"no\">#1329</span></span>"
+msgstr ""
+
+#: ../../source/use-case-model/supporting-use-cases.md:23
+msgid ""
+"eingebunden von <a class=\"proreq-xref reference internal\" "
+"href=\"../elements/1318.html\" title=\"Bußgeld verbuchen\">UC#1318<span "
+"class=\"proreq-visually-hidden\"> Bußgeld verbuchen</span></a>, <a class"
+"=\"proreq-xref reference internal\" href=\"../elements/1319.html\" "
+"title=\"Schutzengel des Monats ehren\">UC#1319<span class=\"proreq-"
+"visually-hidden\"> Schutzengel des Monats ehren</span></a>, <a class"
+"=\"proreq-xref reference internal\" href=\"../elements/1320.html\" "
+"title=\"Fahrzeug buchen\">UC#1320<span class=\"proreq-visually-hidden\"> "
+"Fahrzeug buchen</span></a>, <a class=\"proreq-xref reference internal\" "
+"href=\"../elements/1321.html\" title=\"Fahrzeug "
+"reservieren\">UC#1321<span class=\"proreq-visually-hidden\"> Fahrzeug "
+"reservieren</span></a>, <a class=\"proreq-xref reference internal\" "
+"href=\"../elements/1322.html\" title=\"Fuhrpark-Übersicht "
+"ansehen\">UC#1322<span class=\"proreq-visually-hidden\"> Fuhrpark-"
+"Übersicht ansehen</span></a>, <a class=\"proreq-xref reference internal\""
+" href=\"../elements/1323.html\" title=\"Fahrzeug "
+"zurückgeben\">UC#1323<span class=\"proreq-visually-hidden\"> Fahrzeug "
+"zurückgeben</span></a>, <a class=\"proreq-xref reference internal\" "
+"href=\"../elements/1324.html\" title=\"Strafzettel "
+"hochladen\">UC#1324<span class=\"proreq-visually-hidden\"> Strafzettel "
+"hochladen</span></a>, <a class=\"proreq-xref reference internal\" "
+"href=\"../elements/1325.html\" title=\"Fahrer zur Tatzeit "
+"ermitteln\">UC#1325<span class=\"proreq-visually-hidden\"> Fahrer zur "
+"Tatzeit ermitteln</span></a>, <a class=\"proreq-xref reference internal\""
+" href=\"../elements/1326.html\" title=\"Fahrer der Bußgeldstelle "
+"benennen\">UC#1326<span class=\"proreq-visually-hidden\"> Fahrer der "
+"Bußgeldstelle benennen</span></a>, <a class=\"proreq-xref reference "
+"internal\" href=\"../elements/1327.html\" title=\"Tempoverstöße des "
+"Monats auswerten\">UC#1327<span class=\"proreq-visually-hidden\"> "
+"Tempoverstöße des Monats auswerten</span></a>, <a class=\"proreq-xref "
+"reference internal\" href=\"../elements/1328.html\" title=\"Eigene "
+"Verstöße einsehen\">UC#1328<span class=\"proreq-visually-hidden\"> Eigene"
+" Verstöße einsehen</span></a>"
+msgstr ""
+"eingebunden von <a class=\"proreq-xref reference internal\" "
+"href=\"../elements/1318.html\" title=\"Bußgeld verbuchen\">UC#1318<span "
+"class=\"proreq-visually-hidden\"> Bußgeld verbuchen</span></a>, <a class"
+"=\"proreq-xref reference internal\" href=\"../elements/1319.html\" "
+"title=\"Schutzengel des Monats ehren\">UC#1319<span class=\"proreq-"
+"visually-hidden\"> Schutzengel des Monats ehren</span></a>, <a class"
+"=\"proreq-xref reference internal\" href=\"../elements/1320.html\" "
+"title=\"Fahrzeug buchen\">UC#1320<span class=\"proreq-visually-hidden\"> "
+"Fahrzeug buchen</span></a>, <a class=\"proreq-xref reference internal\" "
+"href=\"../elements/1321.html\" title=\"Fahrzeug "
+"reservieren\">UC#1321<span class=\"proreq-visually-hidden\"> Fahrzeug "
+"reservieren</span></a>, <a class=\"proreq-xref reference internal\" "
+"href=\"../elements/1322.html\" title=\"Fuhrpark-Übersicht "
+"ansehen\">UC#1322<span class=\"proreq-visually-hidden\"> Fuhrpark-"
+"Übersicht ansehen</span></a>, <a class=\"proreq-xref reference internal\""
+" href=\"../elements/1323.html\" title=\"Fahrzeug "
+"zurückgeben\">UC#1323<span class=\"proreq-visually-hidden\"> Fahrzeug "
+"zurückgeben</span></a>, <a class=\"proreq-xref reference internal\" "
+"href=\"../elements/1324.html\" title=\"Strafzettel "
+"hochladen\">UC#1324<span class=\"proreq-visually-hidden\"> Strafzettel "
+"hochladen</span></a>, <a class=\"proreq-xref reference internal\" "
+"href=\"../elements/1325.html\" title=\"Fahrer zur Tatzeit "
+"ermitteln\">UC#1325<span class=\"proreq-visually-hidden\"> Fahrer zur "
+"Tatzeit ermitteln</span></a>, <a class=\"proreq-xref reference internal\""
+" href=\"../elements/1326.html\" title=\"Fahrer der Bußgeldstelle "
+"benennen\">UC#1326<span class=\"proreq-visually-hidden\"> Fahrer der "
+"Bußgeldstelle benennen</span></a>, <a class=\"proreq-xref reference "
+"internal\" href=\"../elements/1327.html\" title=\"Tempoverstöße des "
+"Monats auswerten\">UC#1327<span class=\"proreq-visually-hidden\"> "
+"Tempoverstöße des Monats auswerten</span></a>, <a class=\"proreq-xref "
+"reference internal\" href=\"../elements/1328.html\" title=\"Eigene "
+"Verstöße einsehen\">UC#1328<span class=\"proreq-visually-hidden\"> Eigene"
+" Verstöße einsehen</span></a>"
+
+#: ../../source/use-case-model/supporting-use-cases.md:24
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/use-case-model/supporting-use-cases.md:25
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/use-case-model/supporting-use-cases.md:26
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/use-case-model/supporting-use-cases.md:27
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+

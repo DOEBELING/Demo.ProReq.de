@@ -1,0 +1,436 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/slices/1574.md:3
+msgid "SL#1574 Fuhrpark-Übersicht"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1574.md:13
+#: ../../source/project-management/slices/1574.md:128
+msgid ""
+"Gökhan sieht alle Fahrzeuge mit Zustand und verlängert überfällige "
+"Buchungen."
+msgstr "Gökhan sees all vehicles with their state and extends overdue bookings."
+
+#: ../../source/project-management/slices/1574.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:18
+msgid "Größe (Personentage)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:19
+msgid "4.0"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:20
+msgid "Ticket"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:21
+msgid "<https://github.com/example-bleifuss/fuhrpark-app/issues/20>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:24
+msgid "Anforderungen der abgedeckten Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:38
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1420\" data-id=\"1420\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:39
+#: ../../source/project-management/slices/1574.md:48
+#: ../../source/project-management/slices/1574.md:57
+#: ../../source/project-management/slices/1574.md:66
+#: ../../source/project-management/slices/1574.md:75
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1340)\" data-k=\"pr:1:i1340\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:40
+msgid ""
+"[Die Disponentin oder der Disponent muss für jedes Fahrzeug sehen können,"
+" ob es frei, gebucht, reserviert oder gesperrt "
+"ist.](../../elements/1420.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:42
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1420</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:43
+#: ../../source/project-management/slices/1574.md:52
+#: ../../source/project-management/slices/1574.md:61
+#: ../../source/project-management/slices/1574.md:70
+#: ../../source/project-management/slices/1574.md:88
+#: ../../source/project-management/slices/1574.md:97
+#: ../../source/project-management/slices/1574.md:106
+#: ../../source/project-management/slices/1574.md:149
+#: ../../source/project-management/slices/1574.md:160
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:44
+#: ../../source/project-management/slices/1574.md:53
+#: ../../source/project-management/slices/1574.md:62
+#: ../../source/project-management/slices/1574.md:71
+#: ../../source/project-management/slices/1574.md:89
+#: ../../source/project-management/slices/1574.md:98
+#: ../../source/project-management/slices/1574.md:107
+#: ../../source/project-management/slices/1574.md:150
+#: ../../source/project-management/slices/1574.md:161
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:45
+#: ../../source/project-management/slices/1574.md:54
+#: ../../source/project-management/slices/1574.md:63
+#: ../../source/project-management/slices/1574.md:72
+#: ../../source/project-management/slices/1574.md:81
+#: ../../source/project-management/slices/1574.md:90
+#: ../../source/project-management/slices/1574.md:99
+#: ../../source/project-management/slices/1574.md:108
+#: ../../source/project-management/slices/1574.md:151
+#: ../../source/project-management/slices/1574.md:162
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:46
+#: ../../source/project-management/slices/1574.md:55
+#: ../../source/project-management/slices/1574.md:64
+#: ../../source/project-management/slices/1574.md:73
+#: ../../source/project-management/slices/1574.md:82
+#: ../../source/project-management/slices/1574.md:91
+#: ../../source/project-management/slices/1574.md:100
+#: ../../source/project-management/slices/1574.md:109
+#: ../../source/project-management/slices/1574.md:152
+#: ../../source/project-management/slices/1574.md:163
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:47
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1421\" data-id=\"1421\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:49
+msgid ""
+"[Die Disponentin oder der Disponent muss zu jedem gebuchten Fahrzeug die "
+"buchende Person und das Ende der Buchung sehen "
+"können.](../../elements/1421.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:51
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1421</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:56
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1422\" data-id=\"1422\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:58
+msgid ""
+"[Die Fuhrpark-App muss den Namen der buchenden Person nur der Disposition"
+" und der Fuhrparkleitung zeigen.](../../elements/1422.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:60
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1422</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:65
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1423\" data-id=\"1423\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:67
+msgid ""
+"[Die Fuhrpark-App muss eine neue Buchung innerhalb von 10 Sekunden in "
+"jeder offenen Übersicht zeigen.](../../elements/1423.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:69
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1423</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:74
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"1\" data-"
+"doc=\"elements/1424\" data-id=\"1424\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:76
+msgid ""
+"[Die Disponentin oder der Disponent sollte sehen können, wie viele "
+"Stunden jede Fahrzeugklasse in den letzten 30 Tagen gebucht "
+"war.](../../elements/1424.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:78
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1424</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:79
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:80
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:83
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1425\" data-id=\"1425\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:84
+#: ../../source/project-management/slices/1574.md:93
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1341)\" data-k=\"pr:1:i1341\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:85
+msgid ""
+"[Wenn ein Fahrzeug 30 Minuten nach dem Ende der Buchung nicht "
+"zurückgegeben ist, muss die Fuhrpark-App es in der Übersicht als "
+"überfällig markieren.](../../elements/1425.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:87
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1425</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:92
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1426\" data-id=\"1426\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:94
+msgid ""
+"[Die Disponentin oder der Disponent muss das Ende einer laufenden Buchung"
+" verschieben können.](../../elements/1426.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:96
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1426</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:101
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1631\" data-id=\"1631\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:102
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:103
+msgid ""
+"[Die Fuhrpark-App muss die Übersicht aller 38 Fahrzeuge im Mobilnetz in "
+"höchstens drei Sekunden anzeigen.](../../elements/1631.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:105
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1631</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:116
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:124
+msgid ""
+"**Größe:** 4 Personentage · **Ticket:** <https://github.com/example-"
+"bleifuss/fuhrpark-app/issues/20>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:126
+msgid "Umfang"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:130
+msgid "Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:142
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1340\" data-id=\"1340\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:143
+#: ../../source/project-management/slices/1574.md:154
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:144
+msgid "[Den Fuhrpark auf einen Blick sehen](../../elements/1340.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:146
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1340</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:148
+#: ../../source/project-management/slices/1574.md:159
+msgid "ganzer Flow"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:153
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1341\" data-id=\"1341\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:155
+msgid "[Fahrzeug ist überfällig](../../elements/1341.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:157
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1341</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:168
+msgid "Implementierung der Flows: 2 not implemented."
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:170
+msgid "Akzeptanzkriterien"
+msgstr ""
+
+#: ../../source/project-management/slices/1574.md:172
+#, python-brace-format
+msgid ""
+"{need}`TC#1507 [[title]] <1507>`. Erwartet: Die Disponentin sieht 38 "
+"Fahrzeuge mit Zustand, bei „N-TE 107“ die buchende Person und 17:00 Uhr. "
+"Die neue Buchung erscheint in höchstens 10 Sekunden. Die Fahrerin sieht "
+"die Zustände, aber keine Namen."
+msgstr ""
+"{need}`TC#1507 [[title]] <1507>`. Expected: The dispatcher sees 38 "
+"vehicles with their status, and for \"N-TE 107\" the person who booked it"
+" and 17:00. The new booking appears within 10 seconds at most. The driver"
+" sees the statuses, but no names."
+
+#: ../../source/project-management/slices/1574.md:173
+#, python-brace-format
+msgid ""
+"{need}`TC#1508 [[title]] <1508>`. Erwartet: Um 17:29 Uhr ist „N-TE 107“ "
+"nicht markiert, ab 17:30 Uhr als überfällig. Nach der Verlängerung endet "
+"die Buchung um 18:30 Uhr, und die Markierung ist weg."
+msgstr ""
+"{need}`TC#1508 [[title]] <1508>`. Expected: At 17:29, \"N-TE 107\" is not"
+" marked; from 17:30 it is marked as overdue. After the extension, the "
+"booking ends at 18:30, and the mark is gone."
+
+#: ../../source/project-management/slices/1574.md:175
+msgid ""
+"Zum Teilen, Zusammenlegen oder neu Schätzen dieses Slices den Auftrag in "
+"ein Ticket schreiben, z. B. „Teile SL#1574 in zwei Slices“."
+msgstr ""
+

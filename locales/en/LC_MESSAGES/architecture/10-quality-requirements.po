@@ -1,0 +1,467 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/architecture/10-quality-requirements.md:3
+msgid "10. Qualitätsanforderungen"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:15
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1630\" data-id=\"1630\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:16
+#: ../../source/architecture/10-quality-requirements.md:25
+#: ../../source/architecture/10-quality-requirements.md:34
+#: ../../source/architecture/10-quality-requirements.md:43
+#: ../../source/architecture/10-quality-requirements.md:52
+#: ../../source/architecture/10-quality-requirements.md:61
+#: ../../source/architecture/10-quality-requirements.md:70
+#: ../../source/architecture/10-quality-requirements.md:79
+#: ../../source/architecture/10-quality-requirements.md:88
+#: ../../source/architecture/10-quality-requirements.md:97
+#: ../../source/architecture/10-quality-requirements.md:106
+#: ../../source/architecture/10-quality-requirements.md:115
+#: ../../source/architecture/10-quality-requirements.md:124
+#: ../../source/architecture/10-quality-requirements.md:133
+#: ../../source/architecture/10-quality-requirements.md:142
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:17
+msgid ""
+"[Wenn 30 Fahrerinnen und Fahrer zwischen 6:30 und 7:00 Uhr gleichzeitig "
+"buchen, muss die Fuhrpark-App jede Buchung in höchstens zwei Sekunden "
+"bestätigen.](../elements/1630.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:19
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1630</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:20
+#: ../../source/architecture/10-quality-requirements.md:29
+#: ../../source/architecture/10-quality-requirements.md:38
+#: ../../source/architecture/10-quality-requirements.md:47
+#: ../../source/architecture/10-quality-requirements.md:56
+#: ../../source/architecture/10-quality-requirements.md:65
+#: ../../source/architecture/10-quality-requirements.md:74
+#: ../../source/architecture/10-quality-requirements.md:83
+#: ../../source/architecture/10-quality-requirements.md:92
+#: ../../source/architecture/10-quality-requirements.md:101
+#: ../../source/architecture/10-quality-requirements.md:110
+#: ../../source/architecture/10-quality-requirements.md:119
+#: ../../source/architecture/10-quality-requirements.md:137
+#: ../../source/architecture/10-quality-requirements.md:146
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:21
+#: ../../source/architecture/10-quality-requirements.md:30
+#: ../../source/architecture/10-quality-requirements.md:39
+#: ../../source/architecture/10-quality-requirements.md:48
+#: ../../source/architecture/10-quality-requirements.md:57
+#: ../../source/architecture/10-quality-requirements.md:66
+#: ../../source/architecture/10-quality-requirements.md:75
+#: ../../source/architecture/10-quality-requirements.md:84
+#: ../../source/architecture/10-quality-requirements.md:93
+#: ../../source/architecture/10-quality-requirements.md:102
+#: ../../source/architecture/10-quality-requirements.md:111
+#: ../../source/architecture/10-quality-requirements.md:120
+#: ../../source/architecture/10-quality-requirements.md:129
+#: ../../source/architecture/10-quality-requirements.md:138
+#: ../../source/architecture/10-quality-requirements.md:147
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:22
+#: ../../source/architecture/10-quality-requirements.md:31
+#: ../../source/architecture/10-quality-requirements.md:40
+#: ../../source/architecture/10-quality-requirements.md:49
+#: ../../source/architecture/10-quality-requirements.md:58
+#: ../../source/architecture/10-quality-requirements.md:67
+#: ../../source/architecture/10-quality-requirements.md:76
+#: ../../source/architecture/10-quality-requirements.md:85
+#: ../../source/architecture/10-quality-requirements.md:94
+#: ../../source/architecture/10-quality-requirements.md:103
+#: ../../source/architecture/10-quality-requirements.md:112
+#: ../../source/architecture/10-quality-requirements.md:121
+#: ../../source/architecture/10-quality-requirements.md:130
+#: ../../source/architecture/10-quality-requirements.md:139
+#: ../../source/architecture/10-quality-requirements.md:148
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:23
+#: ../../source/architecture/10-quality-requirements.md:32
+#: ../../source/architecture/10-quality-requirements.md:41
+#: ../../source/architecture/10-quality-requirements.md:59
+#: ../../source/architecture/10-quality-requirements.md:68
+#: ../../source/architecture/10-quality-requirements.md:77
+#: ../../source/architecture/10-quality-requirements.md:86
+#: ../../source/architecture/10-quality-requirements.md:95
+#: ../../source/architecture/10-quality-requirements.md:104
+#: ../../source/architecture/10-quality-requirements.md:113
+#: ../../source/architecture/10-quality-requirements.md:122
+#: ../../source/architecture/10-quality-requirements.md:131
+#: ../../source/architecture/10-quality-requirements.md:140
+#: ../../source/architecture/10-quality-requirements.md:149
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:24
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1631\" data-id=\"1631\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:26
+msgid ""
+"[Die Fuhrpark-App muss die Übersicht aller 38 Fahrzeuge im Mobilnetz in "
+"höchstens drei Sekunden anzeigen.](../elements/1631.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:28
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1631</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:33
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1632\" data-id=\"1632\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:35
+#, python-format
+msgid ""
+"[Das Backend muss von 5 bis 22 Uhr eine Verfügbarkeit von mindestens 99,5"
+" % im Kalendermonat erreichen.](../elements/1632.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:37
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1632</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:42
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-co=\"o\" data-pr=\"none\" "
+"data-doc=\"elements/1633\" data-id=\"1633\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:44
+msgid ""
+"[Wenn das Smartphone kein Netz hat, muss die Fuhrpark-App eine eigene "
+"Buchung mit Kennzeichen und Nummer des Hakens am Schlüsselbrett "
+"anzeigen.](../elements/1633.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:46
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1633</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:50
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1702.html\" title=\"1 Risiko\"><span"
+" class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 13.6h7l-1.6 "
+"8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:51
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1634\" data-id=\"1634\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:53
+msgid ""
+"[Wenn das Netz nach einer Rückgabe ohne Netz zurückkommt, muss die "
+"Fuhrpark-App die Rückgabe innerhalb einer Minute an das Backend "
+"übertragen.](../elements/1634.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:55
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1634</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:60
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1635\" data-id=\"1635\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:62
+msgid ""
+"[Die Fuhrpark-App muss die Erfolgskriterien der WCAG 2.1 auf Stufe AA "
+"erfüllen.](../elements/1635.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:64
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1635</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:69
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1636\" data-id=\"1636\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:71
+msgid ""
+"[Die Fuhrpark-App muss bei jeder Anmeldung einen zweiten Faktor des "
+"Firmenkontos verlangen.](../elements/1636.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:73
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1636</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:78
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1637\" data-id=\"1637\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:80
+msgid ""
+"[Die Fuhrpark-App muss eine Sitzung spätestens 14 Stunden nach der "
+"Anmeldung beenden.](../elements/1637.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:82
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1637</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:87
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1638\" data-id=\"1638\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:89
+msgid ""
+"[Die Fuhrpark-App muss jedes Foto eines Strafzettels auf dem Smartphone "
+"und im Backend verschlüsselt speichern.](../elements/1638.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:91
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1638</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:96
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1639\" data-id=\"1639\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:98
+msgid ""
+"[Die Fuhrpark-App muss jeden Zugriff auf einen Strafzettel mit Person, "
+"Rolle und Zeitpunkt protokollieren.](../elements/1639.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:100
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1639</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:105
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1640\" data-id=\"1640\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:107
+msgid ""
+"[Nach dem Ausfall eines Servers muss der Betrieb das Backend in höchstens"
+" vier Stunden wieder bereitstellen.](../elements/1640.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:109
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1640</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:114
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1641\" data-id=\"1641\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:116
+msgid ""
+"[Nach dem Ausfall eines Servers muss der Betrieb die Daten des Backends "
+"mit einem Stand von höchstens einer Stunde vor dem Ausfall "
+"wiederherstellen.](../elements/1641.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:118
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1641</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:123
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1642\" data-id=\"1642\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:125
+msgid ""
+"[Die Fuhrpark-App muss eine neue Hauptversion von iOS oder Android "
+"spätestens 30 Tage nach deren Erscheinen "
+"unterstützen.](../elements/1642.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:127
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1642</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:128
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:132
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1643\" data-id=\"1643\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:134
+msgid ""
+"[Wenn niemand mehr buchen kann, muss der Servicedesk die Störung in der "
+"Servicezeit innerhalb von 30 Minuten annehmen.](../elements/1643.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:136
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1643</span></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:141
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1644\" data-id=\"1644\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:143
+msgid ""
+"[Wenn eine Fahrerin oder ein Fahrer die Schnittstelle des Backends direkt"
+" aufruft, muss das Backend die Verstöße anderer Personen "
+"verweigern.](../elements/1644.md)"
+msgstr ""
+
+#: ../../source/architecture/10-quality-requirements.md:145
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1644</span></span>"
+msgstr ""
+

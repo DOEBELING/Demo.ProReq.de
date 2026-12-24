@@ -1,0 +1,1083 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/communication-strategy/index.md:3
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:14
+msgid "Bedarfsträger, Bedarfe und Motive"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:16
+msgid ""
+"Bedarfsträger sind Gruppen von Menschen, die das Angebot betrifft oder "
+"die für die Kommunikation wichtig sind; ein gemeinsames Kernmotiv haben "
+"sie nicht. Ein Bedarf beschreibt auf allgemeiner Ebene, welche Lösung "
+"diese Menschen brauchen, noch bevor es um ein bestimmtes Produkt geht. "
+"Ein Motiv ist der Grund hinter einem Verhalten, formuliert als konkretes "
+"Streben, nie als Produktmerkmal oder Nutzen."
+msgstr ""
+"Need owners are groups of people whom the offer affects or who matter for"
+" the communication; they have no common core motive. A need describes, on"
+" a general level, which solution these people need, even before it is "
+"about a certain product. A motive is the reason behind a behaviour, "
+"worded as a concrete striving, never as a product feature or benefit."
+
+#: ../../source/communication-strategy/index.md:29
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-co=\"o\" data-"
+"pr=\"1\" data-doc=\"elements/1120\" data-id=\"1120\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:30
+#: ../../source/communication-strategy/index.md:37
+#: ../../source/communication-strategy/index.md:44
+#: ../../source/communication-strategy/index.md:51
+#: ../../source/communication-strategy/index.md:58
+#: ../../source/communication-strategy/index.md:232
+#: ../../source/communication-strategy/index.md:239
+#: ../../source/communication-strategy/index.md:246
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:31
+msgid "[Kurierfahrerinnen und Kurierfahrer](../elements/1120.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:33
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1120</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:34
+#: ../../source/communication-strategy/index.md:41
+#: ../../source/communication-strategy/index.md:48
+#: ../../source/communication-strategy/index.md:55
+#: ../../source/communication-strategy/index.md:62
+#: ../../source/communication-strategy/index.md:69
+#: ../../source/communication-strategy/index.md:76
+#: ../../source/communication-strategy/index.md:83
+#: ../../source/communication-strategy/index.md:104
+#: ../../source/communication-strategy/index.md:111
+#: ../../source/communication-strategy/index.md:118
+#: ../../source/communication-strategy/index.md:125
+#: ../../source/communication-strategy/index.md:132
+#: ../../source/communication-strategy/index.md:139
+#: ../../source/communication-strategy/index.md:160
+#: ../../source/communication-strategy/index.md:167
+#: ../../source/communication-strategy/index.md:174
+#: ../../source/communication-strategy/index.md:181
+#: ../../source/communication-strategy/index.md:188
+#: ../../source/communication-strategy/index.md:195
+#: ../../source/communication-strategy/index.md:202
+#: ../../source/communication-strategy/index.md:209
+#: ../../source/communication-strategy/index.md:236
+#: ../../source/communication-strategy/index.md:243
+#: ../../source/communication-strategy/index.md:250
+#: ../../source/communication-strategy/index.md:271
+#: ../../source/communication-strategy/index.md:278
+#: ../../source/communication-strategy/index.md:285
+#: ../../source/communication-strategy/index.md:311
+#: ../../source/communication-strategy/index.md:339
+#: ../../source/communication-strategy/index.md:352
+#: ../../source/communication-strategy/index.md:378
+#: ../../source/communication-strategy/index.md:399
+#: ../../source/communication-strategy/index.md:406
+#: ../../source/communication-strategy/index.md:413
+#: ../../source/communication-strategy/index.md:420
+#: ../../source/communication-strategy/index.md:434
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:35
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1052.html\" title=\"1 Risiko\"><span"
+" class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 13.6h7l-1.6 "
+"8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:36
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1121\" data-id=\"1121\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:38
+msgid "[Disposition](../elements/1121.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:40
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1121</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:42
+#: ../../source/communication-strategy/index.md:56
+#: ../../source/communication-strategy/index.md:63
+#: ../../source/communication-strategy/index.md:70
+#: ../../source/communication-strategy/index.md:77
+#: ../../source/communication-strategy/index.md:84
+#: ../../source/communication-strategy/index.md:105
+#: ../../source/communication-strategy/index.md:112
+#: ../../source/communication-strategy/index.md:119
+#: ../../source/communication-strategy/index.md:126
+#: ../../source/communication-strategy/index.md:133
+#: ../../source/communication-strategy/index.md:140
+#: ../../source/communication-strategy/index.md:161
+#: ../../source/communication-strategy/index.md:168
+#: ../../source/communication-strategy/index.md:175
+#: ../../source/communication-strategy/index.md:182
+#: ../../source/communication-strategy/index.md:189
+#: ../../source/communication-strategy/index.md:196
+#: ../../source/communication-strategy/index.md:203
+#: ../../source/communication-strategy/index.md:210
+#: ../../source/communication-strategy/index.md:237
+#: ../../source/communication-strategy/index.md:251
+#: ../../source/communication-strategy/index.md:272
+#: ../../source/communication-strategy/index.md:279
+#: ../../source/communication-strategy/index.md:286
+#: ../../source/communication-strategy/index.md:312
+#: ../../source/communication-strategy/index.md:340
+#: ../../source/communication-strategy/index.md:366
+#: ../../source/communication-strategy/index.md:379
+#: ../../source/communication-strategy/index.md:400
+#: ../../source/communication-strategy/index.md:407
+#: ../../source/communication-strategy/index.md:414
+#: ../../source/communication-strategy/index.md:421
+#: ../../source/communication-strategy/index.md:428
+#: ../../source/communication-strategy/index.md:435
+#: ../../source/communication-strategy/index.md:442
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:43
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-co=\"o\" data-"
+"pr=\"1\" data-doc=\"elements/1122\" data-id=\"1122\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:45
+msgid "[Fuhrparkleitung](../elements/1122.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:47
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1122</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:49
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1050.html\" title=\"1 Risiko\"><span"
+" class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 13.6h7l-1.6 "
+"8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:50
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1123\" data-id=\"1123\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:52
+msgid "[Geschäftsführung](../elements/1123.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:54
+msgid ""
+"<span class=\"tb-sl\">Indirekter Bedarfsträger <span class=\"tb-"
+"no\">#1123</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:57
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1124\" data-id=\"1124\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:59
+msgid "[Betriebsrat](../elements/1124.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:61
+msgid ""
+"<span class=\"tb-sl\">Sonstige Relevante <span class=\"tb-"
+"no\">#1124</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:64
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"2\" data-"
+"doc=\"elements/1125\" data-id=\"1125\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:65
+#: ../../source/communication-strategy/index.md:72
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:66
+msgid "[Buchhaltung](../elements/1125.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:68
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1125</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:71
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"2\" data-"
+"doc=\"elements/1127\" data-id=\"1127\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:73
+msgid "[Datenschutz](../elements/1127.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:75
+msgid ""
+"<span class=\"tb-sl\">Sonstige Relevante <span class=\"tb-"
+"no\">#1127</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:78
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"4\" data-"
+"doc=\"elements/1126\" data-id=\"1126\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:79
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:80
+msgid "[IT des Kurierdienstes](../elements/1126.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:82
+msgid ""
+"<span class=\"tb-sl\">Sonstige Relevante <span class=\"tb-"
+"no\">#1126</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:99
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1130\" data-id=\"1130\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:100
+#: ../../source/communication-strategy/index.md:107
+#: ../../source/communication-strategy/index.md:114
+#: ../../source/communication-strategy/index.md:121
+#: ../../source/communication-strategy/index.md:128
+#: ../../source/communication-strategy/index.md:135
+#: ../../source/communication-strategy/index.md:156
+#: ../../source/communication-strategy/index.md:163
+#: ../../source/communication-strategy/index.md:170
+#: ../../source/communication-strategy/index.md:177
+#: ../../source/communication-strategy/index.md:184
+#: ../../source/communication-strategy/index.md:191
+#: ../../source/communication-strategy/index.md:198
+#: ../../source/communication-strategy/index.md:205
+#: ../../source/communication-strategy/index.md:267
+#: ../../source/communication-strategy/index.md:274
+#: ../../source/communication-strategy/index.md:281
+#: ../../source/communication-strategy/index.md:307
+#: ../../source/communication-strategy/index.md:329
+#: ../../source/communication-strategy/index.md:342
+#: ../../source/communication-strategy/index.md:355
+#: ../../source/communication-strategy/index.md:368
+#: ../../source/communication-strategy/index.md:395
+#: ../../source/communication-strategy/index.md:402
+#: ../../source/communication-strategy/index.md:409
+#: ../../source/communication-strategy/index.md:416
+#: ../../source/communication-strategy/index.md:423
+#: ../../source/communication-strategy/index.md:430
+#: ../../source/communication-strategy/index.md:437
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:101
+msgid "[Sofort ein freies Fahrzeug finden](../elements/1130.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:103
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1130</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:106
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1131\" data-id=\"1131\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:108
+msgid "[Wissen, wer welches Fahrzeug hat](../elements/1131.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:110
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1131</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:113
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1132\" data-id=\"1132\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:115
+msgid ""
+"[Strafzettel fristgerecht dem richtigen Fahrer "
+"zuordnen](../elements/1132.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:117
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1132</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:120
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1133\" data-id=\"1133\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:122
+msgid "[Weniger Bußgelder zahlen](../elements/1133.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:124
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1133</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:127
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1134\" data-id=\"1134\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:129
+msgid "[Fair und nachvollziehbar behandelt werden](../elements/1134.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:131
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1134</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:134
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1135\" data-id=\"1135\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:136
+msgid "[Bußgelder sauber verbuchen](../elements/1135.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:138
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1135</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:155
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1140\" data-id=\"1140\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:157
+msgid "[Will pünktlich zur Tour, ohne Schlüssel zu suchen](../elements/1140.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:159
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1140</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:162
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1141\" data-id=\"1141\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:164
+msgid "[Will den Überblick, ohne herumzutelefonieren](../elements/1141.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:166
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1141</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:169
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1142\" data-id=\"1142\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:171
+msgid "[Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:173
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1142</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:176
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1143\" data-id=\"1143\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:178
+msgid "[Will Kosten und Haftung senken](../elements/1143.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:180
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1143</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:183
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1144\" data-id=\"1144\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:185
+msgid "[Will nicht an den Pranger gestellt werden](../elements/1144.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:187
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1144</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:190
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1145\" data-id=\"1145\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:192
+msgid "[Will Belege vollständig haben](../elements/1145.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:194
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1145</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:197
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1146\" data-id=\"1146\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:199
+msgid ""
+"[Will die App betreiben, ohne nachts geweckt zu "
+"werden](../elements/1146.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:201
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1146</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:204
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1147\" data-id=\"1147\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:206
+msgid ""
+"[Will jede Verarbeitung von Fahrerdaten belegen "
+"können](../elements/1147.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:208
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1147</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:216
+msgid "Zielgruppen und Kernbotschaften"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:218
+msgid ""
+"Eine Zielgruppe umfasst alle Menschen mit demselben Kernmotiv, gleich aus"
+" welchem Bedarfsträger sie stammen; ihr Name drückt dieses Kernmotiv aus."
+" Die Kernbotschaft ist das zentrale Versprechen an genau diese "
+"Zielgruppe, in höchstens zwei bis drei kurzen Sätzen. Zwei bis drei "
+"Argumente belegen dieses Versprechen."
+msgstr ""
+"A target group covers all people with the same core motive, no matter "
+"which need owner they come from; its name expresses this core motive. The"
+" core message is the central promise to exactly this target group, in at "
+"most two to three short sentences. Two to three arguments support this "
+"promise."
+
+#: ../../source/communication-strategy/index.md:231
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1150\" data-id=\"1150\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:233
+msgid "[Die Pünktlichstarter](../elements/1150.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:235
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1150</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:238
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-co=\"o\" data-"
+"pr=\"1\" data-doc=\"elements/1151\" data-id=\"1151\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:240
+msgid "[Die Pranger-Gegner](../elements/1151.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:242
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1151</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:244
+#: ../../source/communication-strategy/index.md:353
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1190.html\" title=\"1 Risiko\"><span"
+" class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 13.6h7l-1.6 "
+"8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:245
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1152\" data-id=\"1152\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:247
+msgid "[Die Fristenwahrer](../elements/1152.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:249
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1152</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:266
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1170\" data-id=\"1170\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"key_message\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:268
+msgid "[Freier Wagen auf einen Blick](../elements/1170.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:270
+msgid ""
+"<span class=\"tb-sl\">Kernbotschaft <span class=\"tb-"
+"no\">#1170</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:273
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1171\" data-id=\"1171\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"key_message\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:275
+msgid "[Deine Werte siehst nur du](../elements/1171.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:277
+msgid ""
+"<span class=\"tb-sl\">Kernbotschaft <span class=\"tb-"
+"no\">#1171</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:280
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1172\" data-id=\"1172\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"key_message\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:282
+msgid "[Jeder Brief findet seinen Fahrer](../elements/1172.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:284
+msgid ""
+"<span class=\"tb-sl\">Kernbotschaft <span class=\"tb-"
+"no\">#1172</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:292
+msgid "Strategie und Maßnahmen"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:294
+msgid ""
+"Die Verkaufspositionierung beschreibt den Platz des Angebots im Markt; es"
+" gibt sie einmal je Angebot, gleich für alle Zielgruppen. Ein "
+"Kommunikationsziel legt die messbare Veränderung der Einstellung in genau"
+" einer Zielgruppe fest, nur mit Zielwerten. Die Kommunikationsmaßnahmen "
+"planen, mit welchem Instrument, welchen Mitteln und welchen Medien diese "
+"Ziele erreicht werden."
+msgstr ""
+"The sales positioning describes the place of the offer in the market; "
+"there is one per offer, the same for all target groups. A communication "
+"goal sets the measurable change of attitude in exactly one target group, "
+"only with target values. The communication measures plan with which "
+"instrument, which means and which media these goals are reached."
+
+#: ../../source/communication-strategy/index.md:306
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1155\" data-id=\"1155\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"sales_positioning\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:308
+msgid ""
+"[Die Fuhrpark-App verbindet Buchung und Strafzettel für kleine "
+"Kurierflotten im eigenen Rechenzentrum](../elements/1155.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:310
+msgid ""
+"<span class=\"tb-sl\">Verkaufspositionierung <span class=\"tb-"
+"no\">#1155</span> · Differenzierung</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:328
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1160\" data-id=\"1160\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:330
+msgid ""
+"[Die Pünktlichstarter greifen zuerst zur App statt zum "
+"Schlüsselbrett](../elements/1160.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:332
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsziel <span class=\"tb-"
+"no\">#1160</span><span class=\"c-lx\"> · 0 % (Nullmessung im September "
+"2026: Die App gibt es noch nicht) → mindestens 80 % · fällig "
+"30.11.2026</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:333
+msgid "<span class=\"c-gl\">30.11.2026</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:335
+#: ../../source/communication-strategy/index.md:348
+#: ../../source/communication-strategy/index.md:361
+#: ../../source/communication-strategy/index.md:374
+msgid "<span class=\"tb-sl\">Termin</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:336
+msgid ""
+"<span class=\"c-gl\">Anteil der Pünktlichstarter, die in der anonymen "
+"Kurzumfrage auf Papier in der Frühbesprechung sagen: Ich buche mein "
+"Fahrzeug zuerst in der App</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:338
+msgid ""
+"<span class=\"tb-sl\">0 % (Nullmessung im September 2026: Die App gibt es"
+" noch nicht) → mindestens 80 %</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:341
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-co=\"o\" data-"
+"pr=\"none\" data-doc=\"elements/1161\" data-id=\"1161\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:343
+msgid ""
+"[Die Pranger-Gegner sehen die App nicht mehr als "
+"Überwachung](../elements/1161.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:345
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsziel <span class=\"tb-"
+"no\">#1161</span><span class=\"c-lx\"> · 58 % (Umfrage des Betriebsrats, "
+"April 2026) → höchstens 20 % · fällig 31.12.2026</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:346
+msgid "<span class=\"c-gl\">31.12.2026</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:349
+msgid ""
+"<span class=\"c-gl\">Anteil der Fahrerinnen und Fahrer, die in der "
+"anonymen Umfrage des Betriebsrats der Aussage zustimmen: Die App dient "
+"der Überwachung</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:351
+msgid ""
+"<span class=\"tb-sl\">58 % (Umfrage des Betriebsrats, April 2026) → "
+"höchstens 20 %</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:354
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"none\" data-"
+"doc=\"elements/1162\" data-id=\"1162\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:356
+msgid ""
+"[Die Pranger-Gegner erleben den Schutzengel des Monats als "
+"Anerkennung](../elements/1162.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:358
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsziel <span class=\"tb-"
+"no\">#1162</span><span class=\"c-lx\"> · 0 % (der Schutzengel startet "
+"erst mit v2) → mindestens 60 % · fällig 31.07.2027</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:359
+msgid "<span class=\"c-gl\">31.07.2027</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:362
+msgid ""
+"<span class=\"c-gl\">Anteil der Fahrerinnen und Fahrer, die in der "
+"Umfrage des Betriebsrats zustimmen: Der Schutzengel des Monats ist eine "
+"faire Anerkennung</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:364
+msgid ""
+"<span class=\"tb-sl\">0 % (der Schutzengel startet erst mit v2) → "
+"mindestens 60 %</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:365
+#: ../../source/communication-strategy/index.md:427
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:367
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1163\" data-id=\"1163\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:369
+msgid ""
+"[Die Fristenwahrer sind sicher, dass die App jede Frist "
+"hält](../elements/1163.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:371
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsziel <span class=\"tb-"
+"no\">#1163</span><span class=\"c-lx\"> · 3 von 5 (Konzeptabnahme, Mai "
+"2026) → mindestens 4 von 5 · fällig 18.11.2026</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:372
+msgid "<span class=\"c-gl\">18.11.2026</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:375
+msgid ""
+"<span class=\"c-gl\">Zustimmung von Fuhrparkleitung und Geschäftsführung "
+"zur Aussage: Mit der App halten wir jede Frist der Bußgeldstelle (Skala 1"
+" bis 5)</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:377
+msgid ""
+"<span class=\"tb-sl\">3 von 5 (Konzeptabnahme, Mai 2026) → mindestens 4 "
+"von 5</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:394
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1180\" data-id=\"1180\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:396
+msgid "[Vorführung in der Frühbesprechung zum Go-live](../elements/1180.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:398
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1180</span> · Interne Kommunikation</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:401
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1181\" data-id=\"1181\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:403
+msgid "[Plakat „Das Schlüsselbrett zieht in die App“](../elements/1181.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:405
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1181</span> · Interne Kommunikation</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:408
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1182\" data-id=\"1182\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:410
+msgid "[Fragestunde mit Betriebsrat und Datenschutz](../elements/1182.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:412
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1182</span> · Interne Kommunikation</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:415
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1183\" data-id=\"1183\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:417
+msgid "[Merkblatt „Wer sieht was?“](../elements/1183.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:419
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1183</span> · Interne Kommunikation</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:422
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"none\" data-"
+"doc=\"elements/1184\" data-id=\"1184\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:424
+msgid "[Schutzengel des Monats](../elements/1184.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:426
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1184</span> · Verkaufsförderung</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:429
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1185\" data-id=\"1185\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:431
+msgid "[Rückblick nach sechs Wochen Betrieb](../elements/1185.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:433
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1185</span> · Personale Kommunikation</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:436
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-pr=\"none\" data-"
+"doc=\"elements/1186\" data-id=\"1186\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:438
+msgid "[Aufkleber am Armaturenbrett](../elements/1186.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:440
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1186</span> · Interne Kommunikation</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:441
+msgid ""
+"<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span class=\"ss\""
+" data-v=\"idea\"></span><span class=\"proreq-visually-"
+"hidden\">idea</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:464
+msgid "In diesem Bereich"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:469
+msgid "[](../context/communication-strategy/README.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/index.md:471
+msgid ""
+"Die Fuhrpark-App ist nur so gut wie die Buchungen in ihr. Darum plant das"
+" Konzept, wie die App im Kurierdienst ankommt: bei den Fahrerinnen und "
+"Fahrern, beim Betriebsrat und bei denen, die sie bezahlt haben. Die "
+"Seiten dieses Kapitels halten die Ausgangslage und den Auftrag für die "
+"Gestaltung fest. Zielgruppen, Ziele, Kernbotschaften und Maßnahmen stehen"
+" als Elemente auf der Seite der Kommunikationsstrategie."
+msgstr ""
+"The Fleet App is only as good as the bookings in it. So the concept plans"
+" how the app arrives in the courier service: with the drivers, with the "
+"works council and with those who paid for it. The pages of this chapter "
+"record the initial situation and the design brief. Target groups, goals, "
+"core messages and measures are elements on the page of the communication "
+"strategy."
+
+#: ../../source/communication-strategy/index.md:488
+msgid ""
+"Das Ticketsystem war beim Bau des Buchs nicht lesbar, deshalb fehlen hier"
+" die Tickets."
+msgstr ""
+

@@ -1,0 +1,49 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1618.md:3
+msgid "RQ#1618 Buchungen zwei Jahre nach ihrem Ende löschen"
+msgstr ""
+
+#: ../../source/elements/1618.md:11
+msgid "Die Fuhrpark-App muss eine Buchung zwei Jahre nach ihrem Ende löschen."
+msgstr "The Fleet App shall delete a booking two years after it ends."
+
+#: ../../source/elements/1618.md:13
+msgid "Erläuterung und Abgrenzung"
+msgstr ""
+
+#: ../../source/elements/1618.md:17
+msgid ""
+"Vorschlag für das Löschkonzept des Kurierdienstes, noch nicht bestätigt. "
+"Grund für zwei Jahre: Ein Verstoß verjährt im Straßenverkehr nach § 33 "
+"Abs. 3 OWiG spätestens nach zwei Jahren. Bis dahin braucht die "
+"Fuhrparkleitung die Buchung für die Fahrerermittlung. Folge für die "
+"Architektur: Der Buchungsdienst braucht einen nächtlichen Lauf zum "
+"Löschen."
+msgstr ""
+"Proposal for the courier service's deletion concept, not yet confirmed. "
+"Reason for two years: under § 33(3) OWiG, a road traffic violation "
+"becomes time-barred after two years at the latest. Until then, fleet "
+"management needs the booking for finding the driver. Consequence for the "
+"architecture: the booking service needs a nightly deletion run."
+

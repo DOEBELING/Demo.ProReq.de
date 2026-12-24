@@ -1,0 +1,90 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1507.md:3
+msgid "TC#1507 Fuhrpark-Übersicht mit Namen nur für berechtigte Rollen"
+msgstr ""
+
+#: ../../source/elements/1507.md
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/1507.md:15
+msgid "Von 38 Fahrzeugen sind 20 gebucht, 5 reserviert, 1 gesperrt und 12 frei."
+msgstr "Of 38 vehicles, 20 are booked, 5 reserved, 1 blocked and 12 free."
+
+#: ../../source/elements/1507.md
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/1507.md:22
+msgid ""
+"Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst "
+"(RQ#1668), nur erfundene Testdaten (RQ#1667)."
+msgstr ""
+
+#: ../../source/elements/1507.md
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/1507.md:29
+msgid ""
+"Testkonto „dispo-01“ mit der Rolle Disponentin; Testkonto „fahrerin-01“ "
+"mit der Rolle Fahrerin, Führerscheinkontrolle vom 01.09.2026; eine neue "
+"Buchung um 7:05 Uhr."
+msgstr ""
+"Test account \"dispo-01\" with the role dispatcher; test account "
+"\"fahrerin-01\" with the role driver, driving licence check of "
+"01.09.2026; a new booking at 7:05."
+
+#: ../../../../../elements/1000-1999/1507.md:14
+msgid "Die Disponentin öffnet die Übersicht."
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1507.md:15
+msgid "Die Disponentin öffnet „N-TE 107“."
+msgstr "The dispatcher opens \"N-TE 107\"."
+
+#: ../../../../../elements/1000-1999/1507.md:16
+msgid ""
+"Ein zweites Testkonto bucht „N-TE 103“; die Disponentin misst die Zeit "
+"bis zur Anzeige."
+msgstr ""
+"A second test account books “N-TE 103”; the dispatcher measures the time "
+"until it is shown."
+
+#: ../../../../../elements/1000-1999/1507.md:17
+msgid "Die Fahrerin öffnet „N-TE 107“."
+msgstr "The driver opens “N-TE 107”."
+
+#: ../../../../../elements/1000-1999/1507.md:19
+msgid ""
+"Erwartet: Die Disponentin sieht 38 Fahrzeuge mit Zustand, bei „N-TE 107“ "
+"die buchende Person und 17:00 Uhr. Die neue Buchung erscheint in "
+"höchstens 10 Sekunden. Die Fahrerin sieht die Zustände, aber keine Namen "
+"(RQ#1420, RQ#1421, RQ#1422, RQ#1423)."
+msgstr ""
+"Expected: The dispatcher sees 38 vehicles with their status, and for "
+"\"N-TE 107\" the person who booked it and 17:00. The new booking appears "
+"within 10 seconds at most. The driver sees the statuses, but no names "
+"(RQ#1420, RQ#1421, RQ#1422, RQ#1423)."
+

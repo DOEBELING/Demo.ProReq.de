@@ -1,0 +1,2972 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/roles/vdi-2519/client.md:3
+msgid "Auftraggeber"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:21
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1400\" data-id=\"1400\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:22
+#: ../../source/roles/vdi-2519/client.md:31
+#: ../../source/roles/vdi-2519/client.md:40
+#: ../../source/roles/vdi-2519/client.md:49
+#: ../../source/roles/vdi-2519/client.md:58
+#: ../../source/roles/vdi-2519/client.md:67
+#: ../../source/roles/vdi-2519/client.md:76
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1330)\" data-k=\"pr:1:i1330\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:23
+msgid ""
+"[Die Fahrerin oder der Fahrer muss alle Fahrzeuge sehen können, die zum "
+"aktuellen Zeitpunkt frei sind.](../../elements/1400.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:25
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1400</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:26
+#: ../../source/roles/vdi-2519/client.md:35
+#: ../../source/roles/vdi-2519/client.md:44
+#: ../../source/roles/vdi-2519/client.md:53
+#: ../../source/roles/vdi-2519/client.md:62
+#: ../../source/roles/vdi-2519/client.md:71
+#: ../../source/roles/vdi-2519/client.md:80
+#: ../../source/roles/vdi-2519/client.md:89
+#: ../../source/roles/vdi-2519/client.md:98
+#: ../../source/roles/vdi-2519/client.md:107
+#: ../../source/roles/vdi-2519/client.md:116
+#: ../../source/roles/vdi-2519/client.md:125
+#: ../../source/roles/vdi-2519/client.md:134
+#: ../../source/roles/vdi-2519/client.md:143
+#: ../../source/roles/vdi-2519/client.md:152
+#: ../../source/roles/vdi-2519/client.md:161
+#: ../../source/roles/vdi-2519/client.md:170
+#: ../../source/roles/vdi-2519/client.md:179
+#: ../../source/roles/vdi-2519/client.md:188
+#: ../../source/roles/vdi-2519/client.md:197
+#: ../../source/roles/vdi-2519/client.md:206
+#: ../../source/roles/vdi-2519/client.md:215
+#: ../../source/roles/vdi-2519/client.md:224
+#: ../../source/roles/vdi-2519/client.md:242
+#: ../../source/roles/vdi-2519/client.md:251
+#: ../../source/roles/vdi-2519/client.md:260
+#: ../../source/roles/vdi-2519/client.md:269
+#: ../../source/roles/vdi-2519/client.md:278
+#: ../../source/roles/vdi-2519/client.md:287
+#: ../../source/roles/vdi-2519/client.md:296
+#: ../../source/roles/vdi-2519/client.md:305
+#: ../../source/roles/vdi-2519/client.md:314
+#: ../../source/roles/vdi-2519/client.md:323
+#: ../../source/roles/vdi-2519/client.md:332
+#: ../../source/roles/vdi-2519/client.md:341
+#: ../../source/roles/vdi-2519/client.md:350
+#: ../../source/roles/vdi-2519/client.md:359
+#: ../../source/roles/vdi-2519/client.md:368
+#: ../../source/roles/vdi-2519/client.md:377
+#: ../../source/roles/vdi-2519/client.md:404
+#: ../../source/roles/vdi-2519/client.md:413
+#: ../../source/roles/vdi-2519/client.md:422
+#: ../../source/roles/vdi-2519/client.md:431
+#: ../../source/roles/vdi-2519/client.md:440
+#: ../../source/roles/vdi-2519/client.md:449
+#: ../../source/roles/vdi-2519/client.md:458
+#: ../../source/roles/vdi-2519/client.md:467
+#: ../../source/roles/vdi-2519/client.md:476
+#: ../../source/roles/vdi-2519/client.md:485
+#: ../../source/roles/vdi-2519/client.md:494
+#: ../../source/roles/vdi-2519/client.md:503
+#: ../../source/roles/vdi-2519/client.md:512
+#: ../../source/roles/vdi-2519/client.md:521
+#: ../../source/roles/vdi-2519/client.md:530
+#: ../../source/roles/vdi-2519/client.md:611
+#: ../../source/roles/vdi-2519/client.md:620
+#: ../../source/roles/vdi-2519/client.md:629
+#: ../../source/roles/vdi-2519/client.md:638
+#: ../../source/roles/vdi-2519/client.md:647
+#: ../../source/roles/vdi-2519/client.md:656
+#: ../../source/roles/vdi-2519/client.md:674
+#: ../../source/roles/vdi-2519/client.md:692
+#: ../../source/roles/vdi-2519/client.md:701
+#: ../../source/roles/vdi-2519/client.md:710
+#: ../../source/roles/vdi-2519/client.md:719
+#: ../../source/roles/vdi-2519/client.md:728
+#: ../../source/roles/vdi-2519/client.md:737
+#: ../../source/roles/vdi-2519/client.md:746
+#: ../../source/roles/vdi-2519/client.md:755
+#: ../../source/roles/vdi-2519/client.md:764
+#: ../../source/roles/vdi-2519/client.md:773
+#: ../../source/roles/vdi-2519/client.md:782
+#: ../../source/roles/vdi-2519/client.md:791
+#: ../../source/roles/vdi-2519/client.md:809
+#: ../../source/roles/vdi-2519/client.md:818
+#: ../../source/roles/vdi-2519/client.md:827
+#: ../../source/roles/vdi-2519/client.md:836
+#: ../../source/roles/vdi-2519/client.md:845
+#: ../../source/roles/vdi-2519/client.md:854
+#: ../../source/roles/vdi-2519/client.md:863
+#: ../../source/roles/vdi-2519/client.md:872
+#: ../../source/roles/vdi-2519/client.md:881
+#: ../../source/roles/vdi-2519/client.md:890
+#: ../../source/roles/vdi-2519/client.md:899
+#: ../../source/roles/vdi-2519/client.md:908
+#: ../../source/roles/vdi-2519/client.md:917
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:27
+#: ../../source/roles/vdi-2519/client.md:36
+#: ../../source/roles/vdi-2519/client.md:45
+#: ../../source/roles/vdi-2519/client.md:54
+#: ../../source/roles/vdi-2519/client.md:63
+#: ../../source/roles/vdi-2519/client.md:72
+#: ../../source/roles/vdi-2519/client.md:81
+#: ../../source/roles/vdi-2519/client.md:90
+#: ../../source/roles/vdi-2519/client.md:99
+#: ../../source/roles/vdi-2519/client.md:108
+#: ../../source/roles/vdi-2519/client.md:117
+#: ../../source/roles/vdi-2519/client.md:126
+#: ../../source/roles/vdi-2519/client.md:135
+#: ../../source/roles/vdi-2519/client.md:144
+#: ../../source/roles/vdi-2519/client.md:153
+#: ../../source/roles/vdi-2519/client.md:162
+#: ../../source/roles/vdi-2519/client.md:171
+#: ../../source/roles/vdi-2519/client.md:180
+#: ../../source/roles/vdi-2519/client.md:189
+#: ../../source/roles/vdi-2519/client.md:198
+#: ../../source/roles/vdi-2519/client.md:207
+#: ../../source/roles/vdi-2519/client.md:216
+#: ../../source/roles/vdi-2519/client.md:225
+#: ../../source/roles/vdi-2519/client.md:243
+#: ../../source/roles/vdi-2519/client.md:252
+#: ../../source/roles/vdi-2519/client.md:261
+#: ../../source/roles/vdi-2519/client.md:270
+#: ../../source/roles/vdi-2519/client.md:279
+#: ../../source/roles/vdi-2519/client.md:288
+#: ../../source/roles/vdi-2519/client.md:297
+#: ../../source/roles/vdi-2519/client.md:306
+#: ../../source/roles/vdi-2519/client.md:315
+#: ../../source/roles/vdi-2519/client.md:324
+#: ../../source/roles/vdi-2519/client.md:333
+#: ../../source/roles/vdi-2519/client.md:342
+#: ../../source/roles/vdi-2519/client.md:351
+#: ../../source/roles/vdi-2519/client.md:360
+#: ../../source/roles/vdi-2519/client.md:369
+#: ../../source/roles/vdi-2519/client.md:378
+#: ../../source/roles/vdi-2519/client.md:387
+#: ../../source/roles/vdi-2519/client.md:396
+#: ../../source/roles/vdi-2519/client.md:405
+#: ../../source/roles/vdi-2519/client.md:414
+#: ../../source/roles/vdi-2519/client.md:423
+#: ../../source/roles/vdi-2519/client.md:432
+#: ../../source/roles/vdi-2519/client.md:441
+#: ../../source/roles/vdi-2519/client.md:450
+#: ../../source/roles/vdi-2519/client.md:459
+#: ../../source/roles/vdi-2519/client.md:468
+#: ../../source/roles/vdi-2519/client.md:477
+#: ../../source/roles/vdi-2519/client.md:486
+#: ../../source/roles/vdi-2519/client.md:495
+#: ../../source/roles/vdi-2519/client.md:504
+#: ../../source/roles/vdi-2519/client.md:513
+#: ../../source/roles/vdi-2519/client.md:522
+#: ../../source/roles/vdi-2519/client.md:531
+#: ../../source/roles/vdi-2519/client.md:612
+#: ../../source/roles/vdi-2519/client.md:621
+#: ../../source/roles/vdi-2519/client.md:639
+#: ../../source/roles/vdi-2519/client.md:648
+#: ../../source/roles/vdi-2519/client.md:657
+#: ../../source/roles/vdi-2519/client.md:675
+#: ../../source/roles/vdi-2519/client.md:693
+#: ../../source/roles/vdi-2519/client.md:702
+#: ../../source/roles/vdi-2519/client.md:711
+#: ../../source/roles/vdi-2519/client.md:720
+#: ../../source/roles/vdi-2519/client.md:729
+#: ../../source/roles/vdi-2519/client.md:738
+#: ../../source/roles/vdi-2519/client.md:747
+#: ../../source/roles/vdi-2519/client.md:756
+#: ../../source/roles/vdi-2519/client.md:765
+#: ../../source/roles/vdi-2519/client.md:774
+#: ../../source/roles/vdi-2519/client.md:783
+#: ../../source/roles/vdi-2519/client.md:792
+#: ../../source/roles/vdi-2519/client.md:801
+#: ../../source/roles/vdi-2519/client.md:810
+#: ../../source/roles/vdi-2519/client.md:819
+#: ../../source/roles/vdi-2519/client.md:828
+#: ../../source/roles/vdi-2519/client.md:837
+#: ../../source/roles/vdi-2519/client.md:846
+#: ../../source/roles/vdi-2519/client.md:855
+#: ../../source/roles/vdi-2519/client.md:864
+#: ../../source/roles/vdi-2519/client.md:873
+#: ../../source/roles/vdi-2519/client.md:882
+#: ../../source/roles/vdi-2519/client.md:891
+#: ../../source/roles/vdi-2519/client.md:900
+#: ../../source/roles/vdi-2519/client.md:909
+#: ../../source/roles/vdi-2519/client.md:918
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:28
+#: ../../source/roles/vdi-2519/client.md:37
+#: ../../source/roles/vdi-2519/client.md:46
+#: ../../source/roles/vdi-2519/client.md:55
+#: ../../source/roles/vdi-2519/client.md:64
+#: ../../source/roles/vdi-2519/client.md:73
+#: ../../source/roles/vdi-2519/client.md:82
+#: ../../source/roles/vdi-2519/client.md:91
+#: ../../source/roles/vdi-2519/client.md:100
+#: ../../source/roles/vdi-2519/client.md:109
+#: ../../source/roles/vdi-2519/client.md:118
+#: ../../source/roles/vdi-2519/client.md:127
+#: ../../source/roles/vdi-2519/client.md:136
+#: ../../source/roles/vdi-2519/client.md:145
+#: ../../source/roles/vdi-2519/client.md:154
+#: ../../source/roles/vdi-2519/client.md:163
+#: ../../source/roles/vdi-2519/client.md:172
+#: ../../source/roles/vdi-2519/client.md:181
+#: ../../source/roles/vdi-2519/client.md:190
+#: ../../source/roles/vdi-2519/client.md:199
+#: ../../source/roles/vdi-2519/client.md:208
+#: ../../source/roles/vdi-2519/client.md:217
+#: ../../source/roles/vdi-2519/client.md:226
+#: ../../source/roles/vdi-2519/client.md:235
+#: ../../source/roles/vdi-2519/client.md:244
+#: ../../source/roles/vdi-2519/client.md:253
+#: ../../source/roles/vdi-2519/client.md:262
+#: ../../source/roles/vdi-2519/client.md:271
+#: ../../source/roles/vdi-2519/client.md:280
+#: ../../source/roles/vdi-2519/client.md:289
+#: ../../source/roles/vdi-2519/client.md:298
+#: ../../source/roles/vdi-2519/client.md:307
+#: ../../source/roles/vdi-2519/client.md:316
+#: ../../source/roles/vdi-2519/client.md:325
+#: ../../source/roles/vdi-2519/client.md:334
+#: ../../source/roles/vdi-2519/client.md:343
+#: ../../source/roles/vdi-2519/client.md:352
+#: ../../source/roles/vdi-2519/client.md:361
+#: ../../source/roles/vdi-2519/client.md:370
+#: ../../source/roles/vdi-2519/client.md:379
+#: ../../source/roles/vdi-2519/client.md:388
+#: ../../source/roles/vdi-2519/client.md:397
+#: ../../source/roles/vdi-2519/client.md:406
+#: ../../source/roles/vdi-2519/client.md:415
+#: ../../source/roles/vdi-2519/client.md:424
+#: ../../source/roles/vdi-2519/client.md:433
+#: ../../source/roles/vdi-2519/client.md:442
+#: ../../source/roles/vdi-2519/client.md:451
+#: ../../source/roles/vdi-2519/client.md:460
+#: ../../source/roles/vdi-2519/client.md:469
+#: ../../source/roles/vdi-2519/client.md:478
+#: ../../source/roles/vdi-2519/client.md:487
+#: ../../source/roles/vdi-2519/client.md:496
+#: ../../source/roles/vdi-2519/client.md:505
+#: ../../source/roles/vdi-2519/client.md:514
+#: ../../source/roles/vdi-2519/client.md:523
+#: ../../source/roles/vdi-2519/client.md:532
+#: ../../source/roles/vdi-2519/client.md:541
+#: ../../source/roles/vdi-2519/client.md:550
+#: ../../source/roles/vdi-2519/client.md:559
+#: ../../source/roles/vdi-2519/client.md:568
+#: ../../source/roles/vdi-2519/client.md:577
+#: ../../source/roles/vdi-2519/client.md:586
+#: ../../source/roles/vdi-2519/client.md:595
+#: ../../source/roles/vdi-2519/client.md:604
+#: ../../source/roles/vdi-2519/client.md:694
+#: ../../source/roles/vdi-2519/client.md:703
+#: ../../source/roles/vdi-2519/client.md:712
+#: ../../source/roles/vdi-2519/client.md:721
+#: ../../source/roles/vdi-2519/client.md:730
+#: ../../source/roles/vdi-2519/client.md:739
+#: ../../source/roles/vdi-2519/client.md:748
+#: ../../source/roles/vdi-2519/client.md:757
+#: ../../source/roles/vdi-2519/client.md:766
+#: ../../source/roles/vdi-2519/client.md:775
+#: ../../source/roles/vdi-2519/client.md:784
+#: ../../source/roles/vdi-2519/client.md:793
+#: ../../source/roles/vdi-2519/client.md:802
+#: ../../source/roles/vdi-2519/client.md:811
+#: ../../source/roles/vdi-2519/client.md:820
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:29
+#: ../../source/roles/vdi-2519/client.md:38
+#: ../../source/roles/vdi-2519/client.md:47
+#: ../../source/roles/vdi-2519/client.md:56
+#: ../../source/roles/vdi-2519/client.md:65
+#: ../../source/roles/vdi-2519/client.md:74
+#: ../../source/roles/vdi-2519/client.md:83
+#: ../../source/roles/vdi-2519/client.md:92
+#: ../../source/roles/vdi-2519/client.md:101
+#: ../../source/roles/vdi-2519/client.md:110
+#: ../../source/roles/vdi-2519/client.md:119
+#: ../../source/roles/vdi-2519/client.md:128
+#: ../../source/roles/vdi-2519/client.md:137
+#: ../../source/roles/vdi-2519/client.md:146
+#: ../../source/roles/vdi-2519/client.md:155
+#: ../../source/roles/vdi-2519/client.md:164
+#: ../../source/roles/vdi-2519/client.md:173
+#: ../../source/roles/vdi-2519/client.md:182
+#: ../../source/roles/vdi-2519/client.md:191
+#: ../../source/roles/vdi-2519/client.md:200
+#: ../../source/roles/vdi-2519/client.md:209
+#: ../../source/roles/vdi-2519/client.md:218
+#: ../../source/roles/vdi-2519/client.md:227
+#: ../../source/roles/vdi-2519/client.md:236
+#: ../../source/roles/vdi-2519/client.md:245
+#: ../../source/roles/vdi-2519/client.md:254
+#: ../../source/roles/vdi-2519/client.md:263
+#: ../../source/roles/vdi-2519/client.md:272
+#: ../../source/roles/vdi-2519/client.md:281
+#: ../../source/roles/vdi-2519/client.md:290
+#: ../../source/roles/vdi-2519/client.md:299
+#: ../../source/roles/vdi-2519/client.md:308
+#: ../../source/roles/vdi-2519/client.md:317
+#: ../../source/roles/vdi-2519/client.md:326
+#: ../../source/roles/vdi-2519/client.md:335
+#: ../../source/roles/vdi-2519/client.md:344
+#: ../../source/roles/vdi-2519/client.md:353
+#: ../../source/roles/vdi-2519/client.md:362
+#: ../../source/roles/vdi-2519/client.md:371
+#: ../../source/roles/vdi-2519/client.md:380
+#: ../../source/roles/vdi-2519/client.md:389
+#: ../../source/roles/vdi-2519/client.md:398
+#: ../../source/roles/vdi-2519/client.md:407
+#: ../../source/roles/vdi-2519/client.md:416
+#: ../../source/roles/vdi-2519/client.md:425
+#: ../../source/roles/vdi-2519/client.md:434
+#: ../../source/roles/vdi-2519/client.md:443
+#: ../../source/roles/vdi-2519/client.md:452
+#: ../../source/roles/vdi-2519/client.md:461
+#: ../../source/roles/vdi-2519/client.md:470
+#: ../../source/roles/vdi-2519/client.md:479
+#: ../../source/roles/vdi-2519/client.md:488
+#: ../../source/roles/vdi-2519/client.md:497
+#: ../../source/roles/vdi-2519/client.md:506
+#: ../../source/roles/vdi-2519/client.md:515
+#: ../../source/roles/vdi-2519/client.md:524
+#: ../../source/roles/vdi-2519/client.md:533
+#: ../../source/roles/vdi-2519/client.md:542
+#: ../../source/roles/vdi-2519/client.md:551
+#: ../../source/roles/vdi-2519/client.md:560
+#: ../../source/roles/vdi-2519/client.md:569
+#: ../../source/roles/vdi-2519/client.md:578
+#: ../../source/roles/vdi-2519/client.md:587
+#: ../../source/roles/vdi-2519/client.md:596
+#: ../../source/roles/vdi-2519/client.md:605
+#: ../../source/roles/vdi-2519/client.md:614
+#: ../../source/roles/vdi-2519/client.md:623
+#: ../../source/roles/vdi-2519/client.md:632
+#: ../../source/roles/vdi-2519/client.md:641
+#: ../../source/roles/vdi-2519/client.md:650
+#: ../../source/roles/vdi-2519/client.md:677
+#: ../../source/roles/vdi-2519/client.md:686
+#: ../../source/roles/vdi-2519/client.md:695
+#: ../../source/roles/vdi-2519/client.md:704
+#: ../../source/roles/vdi-2519/client.md:713
+#: ../../source/roles/vdi-2519/client.md:731
+#: ../../source/roles/vdi-2519/client.md:740
+#: ../../source/roles/vdi-2519/client.md:749
+#: ../../source/roles/vdi-2519/client.md:758
+#: ../../source/roles/vdi-2519/client.md:767
+#: ../../source/roles/vdi-2519/client.md:776
+#: ../../source/roles/vdi-2519/client.md:785
+#: ../../source/roles/vdi-2519/client.md:794
+#: ../../source/roles/vdi-2519/client.md:803
+#: ../../source/roles/vdi-2519/client.md:812
+#: ../../source/roles/vdi-2519/client.md:821
+#: ../../source/roles/vdi-2519/client.md:830
+#: ../../source/roles/vdi-2519/client.md:839
+#: ../../source/roles/vdi-2519/client.md:848
+#: ../../source/roles/vdi-2519/client.md:857
+#: ../../source/roles/vdi-2519/client.md:866
+#: ../../source/roles/vdi-2519/client.md:884
+#: ../../source/roles/vdi-2519/client.md:893
+#: ../../source/roles/vdi-2519/client.md:911
+#: ../../source/roles/vdi-2519/client.md:920
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:30
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1401\" data-id=\"1401\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:32
+msgid ""
+"[Die Fahrerin oder der Fahrer muss beim Buchen das geplante Ende der "
+"Fahrt angeben.](../../elements/1401.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:34
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1401</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:39
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1402\" data-id=\"1402\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:41
+msgid ""
+"[Die Fahrerin oder der Fahrer muss ein freies Fahrzeug für einen Zeitraum"
+" buchen können.](../../elements/1402.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:43
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1402</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:48
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1403\" data-id=\"1403\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:50
+msgid ""
+"[Wenn eine Buchung gespeichert ist, muss die Fuhrpark-App den Haken am "
+"Schlüsselbrett zeigen, an dem der Schlüssel des Fahrzeugs "
+"hängt.](../../elements/1403.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:52
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1403</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:57
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1404\" data-id=\"1404\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:59
+msgid ""
+"[Die Fahrerin oder der Fahrer muss eine Buchung als Privatfahrt "
+"kennzeichnen können.](../../elements/1404.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:61
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1404</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:66
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1405\" data-id=\"1405\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:68
+msgid ""
+"[Die Fuhrpark-App muss eine Buchung ablehnen, die sich mit einer anderen "
+"Buchung oder Reservierung desselben Fahrzeugs "
+"überschneidet.](../../elements/1405.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:70
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1405</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:75
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1407\" data-id=\"1407\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:77
+msgid ""
+"[Die Fahrerin oder der Fahrer muss ein gebuchtes Fahrzeug bei der Abfahrt"
+" in der Fuhrpark-App übernehmen können.](../../elements/1407.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:79
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1407</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:84
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1408\" data-id=\"1408\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:85
+#: ../../source/roles/vdi-2519/client.md:94
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1331)\" data-k=\"pr:1:i1331\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:86
+msgid ""
+"[Wenn die Fahrerin oder der Fahrer für heute eine Reservierung hat, muss "
+"die Fuhrpark-App diese Reservierung vor den freien Fahrzeugen "
+"zeigen.](../../elements/1408.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:88
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1408</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:93
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1409\" data-id=\"1409\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:95
+msgid ""
+"[Die Fahrerin oder der Fahrer muss eine eigene offene Reservierung mit "
+"einem Schritt übernehmen können.](../../elements/1409.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:97
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1409</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:102
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1410\" data-id=\"1410\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:103
+#: ../../source/roles/vdi-2519/client.md:112
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1332)\" data-k=\"pr:1:i1332\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:104
+msgid ""
+"[Wenn kein Fahrzeug frei ist, muss die Fuhrpark-App das Fahrzeug nennen, "
+"das als nächstes frei wird, mit Uhrzeit.](../../elements/1410.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:106
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1410</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:111
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1411\" data-id=\"1411\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:113
+msgid ""
+"[Die Fuhrpark-App muss die Fahrerin oder den Fahrer auf Wunsch per Push-"
+"Nachricht benachrichtigen, sobald ein bestimmtes Fahrzeug frei "
+"ist.](../../elements/1411.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:115
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1411</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:120
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1412\" data-id=\"1412\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:121
+#: ../../source/roles/vdi-2519/client.md:130
+#: ../../source/roles/vdi-2519/client.md:139
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1333)\" data-k=\"pr:1:i1333\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:122
+msgid ""
+"[Die Fahrerin oder der Fahrer muss melden können, dass der Schlüssel "
+"eines gebuchten Fahrzeugs fehlt.](../../elements/1412.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:124
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1412</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:129
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1413\" data-id=\"1413\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:131
+msgid ""
+"[Wenn ein Schlüssel als fehlend gemeldet ist, muss die Fuhrpark-App das "
+"Fahrzeug für neue Buchungen sperren.](../../elements/1413.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:133
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1413</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:138
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1414\" data-id=\"1414\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:140
+msgid ""
+"[Wenn ein Schlüssel als fehlend gemeldet ist, muss die Fuhrpark-App die "
+"Disposition innerhalb von einer Minute per Push-Nachricht "
+"informieren.](../../elements/1414.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:142
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1414</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:147
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1415\" data-id=\"1415\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:148
+#: ../../source/roles/vdi-2519/client.md:157
+#: ../../source/roles/vdi-2519/client.md:166
+#: ../../source/roles/vdi-2519/client.md:175
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1335)\" data-k=\"pr:1:i1335\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:149
+msgid ""
+"[Die Disponentin oder der Disponent muss ein Fahrzeug für einen Beginn am"
+" selben Tag reservieren können.](../../elements/1415.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:151
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1415</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:156
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1416\" data-id=\"1416\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:158
+msgid ""
+"[Die Fuhrpark-App muss beim Reservieren die Fahrzeuge zeigen, die ab dem "
+"gewählten Beginn frei sind.](../../elements/1416.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:160
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1416</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:165
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1417\" data-id=\"1417\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:167
+msgid ""
+"[Die Disponentin oder der Disponent muss eine Reservierung einer "
+"bestimmten Fahrerin oder einem bestimmten Fahrer zuordnen "
+"können.](../../elements/1417.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:169
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1417</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:174
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1418\" data-id=\"1418\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:176
+msgid ""
+"[Wenn die Disposition eine Reservierung speichert, muss die Fuhrpark-App "
+"die Fahrerin oder den Fahrer innerhalb von einer Minute per Push-"
+"Nachricht informieren.](../../elements/1418.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:178
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1418</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:183
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1419\" data-id=\"1419\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:184
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1336)\" data-k=\"pr:1:i1336\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:185
+msgid ""
+"[Wenn das gewählte Fahrzeug nicht frei ist, sollte die Fuhrpark-App ein "
+"freies Fahrzeug derselben Klasse vorschlagen.](../../elements/1419.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:187
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1419</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:192
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1420\" data-id=\"1420\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:193
+#: ../../source/roles/vdi-2519/client.md:202
+#: ../../source/roles/vdi-2519/client.md:211
+#: ../../source/roles/vdi-2519/client.md:220
+#: ../../source/roles/vdi-2519/client.md:229
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1340)\" data-k=\"pr:1:i1340\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:194
+msgid ""
+"[Die Disponentin oder der Disponent muss für jedes Fahrzeug sehen können,"
+" ob es frei, gebucht, reserviert oder gesperrt "
+"ist.](../../elements/1420.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:196
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1420</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:201
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1421\" data-id=\"1421\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:203
+msgid ""
+"[Die Disponentin oder der Disponent muss zu jedem gebuchten Fahrzeug die "
+"buchende Person und das Ende der Buchung sehen "
+"können.](../../elements/1421.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:205
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1421</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:210
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1422\" data-id=\"1422\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:212
+msgid ""
+"[Die Fuhrpark-App muss den Namen der buchenden Person nur der Disposition"
+" und der Fuhrparkleitung zeigen.](../../elements/1422.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:214
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1422</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:219
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1423\" data-id=\"1423\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:221
+msgid ""
+"[Die Fuhrpark-App muss eine neue Buchung innerhalb von 10 Sekunden in "
+"jeder offenen Übersicht zeigen.](../../elements/1423.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:223
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1423</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:228
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"1\" data-"
+"doc=\"elements/1424\" data-id=\"1424\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:230
+msgid ""
+"[Die Disponentin oder der Disponent sollte sehen können, wie viele "
+"Stunden jede Fahrzeugklasse in den letzten 30 Tagen gebucht "
+"war.](../../elements/1424.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:232
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1424</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:233
+#: ../../source/roles/vdi-2519/client.md:584
+#: ../../source/roles/vdi-2519/client.md:665
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:234
+#: ../../source/roles/vdi-2519/client.md:540
+#: ../../source/roles/vdi-2519/client.md:558
+#: ../../source/roles/vdi-2519/client.md:567
+#: ../../source/roles/vdi-2519/client.md:576
+#: ../../source/roles/vdi-2519/client.md:585
+#: ../../source/roles/vdi-2519/client.md:594
+#: ../../source/roles/vdi-2519/client.md:603
+#: ../../source/roles/vdi-2519/client.md:630
+#: ../../source/roles/vdi-2519/client.md:666
+#: ../../source/roles/vdi-2519/client.md:684
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:237
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1425\" data-id=\"1425\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:238
+#: ../../source/roles/vdi-2519/client.md:247
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1341)\" data-k=\"pr:1:i1341\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:239
+msgid ""
+"[Wenn ein Fahrzeug 30 Minuten nach dem Ende der Buchung nicht "
+"zurückgegeben ist, muss die Fuhrpark-App es in der Übersicht als "
+"überfällig markieren.](../../elements/1425.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:241
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1425</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:246
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1426\" data-id=\"1426\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:248
+msgid ""
+"[Die Disponentin oder der Disponent muss das Ende einer laufenden Buchung"
+" verschieben können.](../../elements/1426.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:250
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1426</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:255
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1427\" data-id=\"1427\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:256
+#: ../../source/roles/vdi-2519/client.md:265
+#: ../../source/roles/vdi-2519/client.md:274
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1345)\" data-k=\"pr:1:i1345\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:257
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die eigene laufende Buchung jederzeit "
+"beenden können.](../../elements/1427.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:259
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1427</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:264
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1428\" data-id=\"1428\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:266
+msgid ""
+"[Die Fuhrpark-App muss bei der Rückgabe einen Kilometerstand verlangen, "
+"der nicht kleiner ist als der letzte.](../../elements/1428.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:268
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1428</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:273
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1429\" data-id=\"1429\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:275
+msgid ""
+"[Wenn die Fahrerin oder der Fahrer eine Buchung beendet, muss die "
+"Fuhrpark-App das Fahrzeug innerhalb von 10 Sekunden für neue Buchungen "
+"freigeben.](../../elements/1429.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:277
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1429</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:282
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1430\" data-id=\"1430\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:283
+#: ../../source/roles/vdi-2519/client.md:292
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1346)\" data-k=\"pr:1:i1346\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:284
+msgid ""
+"[Die Fahrerin oder der Fahrer muss bei der Rückgabe einen Schaden mit bis"
+" zu fünf Fotos melden können.](../../elements/1430.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:286
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1430</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:291
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1431\" data-id=\"1431\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:293
+msgid ""
+"[Wenn ein Schaden gemeldet ist, muss die Fuhrpark-App die Fuhrparkleitung"
+" am selben Tag benachrichtigen.](../../elements/1431.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:295
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1431</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:300
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1432\" data-id=\"1432\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:301
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1347)\" data-k=\"pr:1:i1347\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:302
+msgid ""
+"[Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App "
+"die Fahrerin oder den Fahrer per Push-Nachricht an die Rückgabe "
+"erinnern.](../../elements/1432.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:304
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1432</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:309
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1435\" data-id=\"1435\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:310
+#: ../../source/roles/vdi-2519/client.md:319
+#: ../../source/roles/vdi-2519/client.md:328
+#: ../../source/roles/vdi-2519/client.md:337
+#: ../../source/roles/vdi-2519/client.md:346
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1350)\" data-k=\"pr:1:i1350\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:311
+msgid ""
+"[Die Fuhrparkleitung muss einen Strafzettel als Foto oder PDF hochladen "
+"können.](../../elements/1435.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:313
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1435</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:318
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1436\" data-id=\"1436\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:320
+msgid ""
+"[Die Fuhrpark-App sollte Kennzeichen, Tatzeit, Tatort und Art des "
+"Verstoßes aus dem Foto eines Strafzettels "
+"erkennen.](../../elements/1436.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:322
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1436</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:327
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1437\" data-id=\"1437\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:329
+msgid ""
+"[Die Fuhrparkleitung muss die erkannten Angaben eines Strafzettels vor "
+"dem Speichern ändern können.](../../elements/1437.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:331
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1437</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:336
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1438\" data-id=\"1438\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:338
+msgid ""
+"[Die Fuhrpark-App muss zu jedem offenen Fall das Ende der Frist für die "
+"Antwort an die Bußgeldstelle zeigen.](../../elements/1438.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:340
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1438</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:345
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1439\" data-id=\"1439\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:347
+msgid ""
+"[Die Fuhrpark-App muss das Foto eines Strafzettels unverändert als Beleg "
+"zum Fall speichern.](../../elements/1439.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:349
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1439</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:354
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1440\" data-id=\"1440\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:355
+#: ../../source/roles/vdi-2519/client.md:364
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1351)\" data-k=\"pr:1:i1351\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:356
+msgid ""
+"[Wenn die Texterkennung keine Tatzeit findet, muss die Fuhrpark-App die "
+"Fuhrparkleitung innerhalb von 10 Sekunden darauf "
+"hinweisen.](../../elements/1440.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:358
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1440</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:363
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1441\" data-id=\"1441\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:365
+msgid ""
+"[Die Fuhrparkleitung muss Kennzeichen, Tatzeit, Tatort und Art des "
+"Verstoßes von Hand eingeben können.](../../elements/1441.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:367
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1441</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:372
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1442\" data-id=\"1442\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:373
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1352)\" data-k=\"pr:1:i1352\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:374
+msgid ""
+"[Wenn ein Strafzettel dasselbe Aktenzeichen wie ein bestehender Fall "
+"trägt, muss die Fuhrpark-App ihn diesem Fall "
+"zuordnen.](../../elements/1442.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:376
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1442</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:381
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1443\" data-id=\"1443\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:382
+#: ../../source/roles/vdi-2519/client.md:391
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1353)\" data-k=\"pr:1:i1353\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:383
+msgid ""
+"[Die Fahrerin oder der Fahrer muss das Foto eines Strafzettels an die "
+"Fuhrparkleitung schicken können.](../../elements/1443.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:385
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1443</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:386
+#: ../../source/roles/vdi-2519/client.md:395
+#: ../../source/roles/vdi-2519/client.md:539
+#: ../../source/roles/vdi-2519/client.md:548
+#: ../../source/roles/vdi-2519/client.md:557
+#: ../../source/roles/vdi-2519/client.md:575
+#: ../../source/roles/vdi-2519/client.md:593
+#: ../../source/roles/vdi-2519/client.md:602
+#: ../../source/roles/vdi-2519/client.md:800
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:390
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1444\" data-id=\"1444\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:392
+msgid ""
+"[Die Fuhrpark-App muss zu jedem eingeschickten Foto die Person nennen, "
+"die es geschickt hat.](../../elements/1444.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:394
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1444</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:399
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1445\" data-id=\"1445\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:400
+#: ../../source/roles/vdi-2519/client.md:409
+#: ../../source/roles/vdi-2519/client.md:418
+#: ../../source/roles/vdi-2519/client.md:427
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1355)\" data-k=\"pr:1:i1355\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:401
+msgid ""
+"[Die Fuhrpark-App muss zu Kennzeichen und Tatzeit eines Falls die Buchung"
+" finden, in der die Tatzeit liegt.](../../elements/1445.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:403
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1445</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:408
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1446\" data-id=\"1446\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:410
+msgid ""
+"[Die Fuhrparkleitung muss einen Fall der Fahrerin oder dem Fahrer zur "
+"Tatzeit zuordnen können.](../../elements/1446.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:412
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1446</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:417
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1447\" data-id=\"1447\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:419
+msgid ""
+"[Wenn die Fuhrparkleitung einen Fall zuordnet, muss die Fuhrpark-App die "
+"Fahrerin oder den Fahrer innerhalb von 5 Minuten "
+"benachrichtigen.](../../elements/1447.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:421
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1447</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:426
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1448\" data-id=\"1448\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:428
+msgid ""
+"[Die Fahrerin oder der Fahrer muss auf einen zugeordneten Fall mit „Ich "
+"bin gefahren“ oder „Ich bin nicht gefahren“ antworten "
+"können.](../../elements/1448.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:430
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1448</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:435
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1449\" data-id=\"1449\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:436
+#: ../../source/roles/vdi-2519/client.md:445
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1356)\" data-k=\"pr:1:i1356\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:437
+msgid ""
+"[Wenn zur Tatzeit keine Buchung besteht, muss die Fuhrpark-App die letzte"
+" Buchung davor und die erste danach zeigen.](../../elements/1449.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:439
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1449</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:444
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1450\" data-id=\"1450\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:446
+msgid ""
+"[Die Fuhrparkleitung muss aus einem Fall eine Rückfrage an die "
+"Disposition schicken können.](../../elements/1450.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:448
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1450</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:453
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1451\" data-id=\"1451\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:454
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1357)\" data-k=\"pr:1:i1357\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:455
+msgid ""
+"[Wenn die Fahrerin oder der Fahrer einen Fall bestreitet, muss die "
+"Fuhrpark-App eine Begründung von mindestens 10 Zeichen "
+"verlangen.](../../elements/1451.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:457
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1451</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:462
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1455\" data-id=\"1455\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:463
+#: ../../source/roles/vdi-2519/client.md:472
+#: ../../source/roles/vdi-2519/client.md:481
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1360)\" data-k=\"pr:1:i1360\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:464
+msgid ""
+"[Die Fuhrpark-App muss die Angaben zur Fahrerin oder zum Fahrer für die "
+"Antwort an die Bußgeldstelle aus den Stammdaten "
+"vorausfüllen.](../../elements/1455.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:466
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1455</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:471
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1456\" data-id=\"1456\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:473
+msgid ""
+"[Die Fuhrparkleitung muss das Datum festhalten können, an dem sie die "
+"Antwort an die Bußgeldstelle geschickt hat.](../../elements/1456.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:475
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1456</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:480
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1457\" data-id=\"1457\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:482
+msgid ""
+"[Wenn die Fuhrparkleitung eine Antwort an die Bußgeldstelle festhält, "
+"muss die Fuhrpark-App die Buchhaltung mit dem Beleg "
+"benachrichtigen.](../../elements/1457.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:484
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1457</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:489
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1458\" data-id=\"1458\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:490
+#: ../../source/roles/vdi-2519/client.md:499
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1361)\" data-k=\"pr:1:i1361\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:491
+msgid ""
+"[Die Fuhrpark-App muss bei jedem Fall zeigen, ob die Buchung zur Tatzeit "
+"eine Privatfahrt war.](../../elements/1458.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:493
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1458</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:498
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1459\" data-id=\"1459\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:500
+msgid ""
+"[Wenn ein Verstoß auf einer Privatfahrt geschah, muss die Fuhrpark-App "
+"das Bußgeld als Abzug für die Lohnbuchhaltung "
+"bereitstellen.](../../elements/1459.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:502
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1459</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:507
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1460\" data-id=\"1460\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:508
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1362)\" data-k=\"pr:1:i1362\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:509
+msgid ""
+"[Wenn ein Fall drei Arbeitstage vor dem Ende der Antwortfrist noch offen "
+"ist, muss die Fuhrpark-App die Fuhrparkleitung per Push-Nachricht "
+"warnen.](../../elements/1460.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:511
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1460</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:516
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1476\" data-id=\"1476\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:517
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1380)\" data-k=\"pr:1:i1380\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:518
+msgid ""
+"[Die Fuhrpark-App muss die Rolle einer Person bei jeder Anmeldung aus dem"
+" Firmenkonto übernehmen.](../../elements/1476.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:520
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1476</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:525
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1478\" data-id=\"1478\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:526
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1381)\" data-k=\"pr:1:i1381\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:527
+msgid ""
+"[Wenn ein Firmenkonto gesperrt ist, muss die Fuhrpark-App die Anmeldung "
+"innerhalb von 5 Minuten nach der Sperre "
+"ablehnen.](../../elements/1478.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:529
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1478</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:534
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1462\" data-id=\"1462\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:535
+#: ../../source/roles/vdi-2519/client.md:544
+#: ../../source/roles/vdi-2519/client.md:553
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Basic "
+"Flow #1365)\" data-k=\"pr:2:i1365\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:536
+msgid ""
+"[Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je "
+"Fahrerin und Fahrer auswerten können.](../../elements/1462.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:538
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1462</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:543
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1463\" data-id=\"1463\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:545
+msgid ""
+"[Die Fuhrpark-App muss die Rangliste der Tempoverstöße mit Namen nur der "
+"Fuhrparkleitung zeigen.](../../elements/1463.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:547
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1463</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:549
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:552
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1465\" data-id=\"1465\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:554
+msgid ""
+"[Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je "
+"Fahrerin und Fahrer im Monat ohne Namen zeigen.](../../elements/1465.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:556
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1465</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:561
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/1466\" data-"
+"id=\"1466\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:562
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #1366)\" data-k=\"pr:2:i1366\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:563
+msgid ""
+"[Wenn ein Verstoß nach dem Ende eines Monats diesem Monat zugeordnet "
+"wird, muss die Fuhrpark-App den Monat als nachträglich geändert "
+"kennzeichnen.](../../elements/1466.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:565
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1466</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:566
+#: ../../source/roles/vdi-2519/client.md:683
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:570
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1467\" data-id=\"1467\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:571
+#: ../../source/roles/vdi-2519/client.md:580
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Basic "
+"Flow #1370)\" data-k=\"pr:2:i1370\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:572
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die eigenen Tempoverstöße mit Tatzeit,"
+" Tatort und Betrag sehen können.](../../elements/1467.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:574
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1467</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:579
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1468\" data-id=\"1468\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:581
+msgid ""
+"[Die Fahrerin oder der Fahrer sollte den Verlauf der eigenen "
+"Tempoverstöße der letzten zwölf Monate sehen "
+"können.](../../elements/1468.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:583
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1468</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:588
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1469\" data-id=\"1469\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:589
+#: ../../source/roles/vdi-2519/client.md:598
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #1371)\" data-k=\"pr:2:i1371\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:590
+msgid ""
+"[Die Fuhrpark-App muss eine Fahrerin oder einen Fahrer nur nach eigener "
+"Zustimmung am Schutzengel des Monats teilnehmen "
+"lassen.](../../elements/1469.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:592
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1469</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:597
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1470\" data-id=\"1470\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:599
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die Teilnahme am Schutzengel des "
+"Monats jederzeit beenden können.](../../elements/1470.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:601
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1470</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:606
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1610\" data-"
+"id=\"1610\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:607
+#: ../../source/roles/vdi-2519/client.md:616
+#: ../../source/roles/vdi-2519/client.md:625
+#: ../../source/roles/vdi-2519/client.md:634
+#: ../../source/roles/vdi-2519/client.md:643
+#: ../../source/roles/vdi-2519/client.md:652
+#: ../../source/roles/vdi-2519/client.md:661
+#: ../../source/roles/vdi-2519/client.md:670
+#: ../../source/roles/vdi-2519/client.md:679
+#: ../../source/roles/vdi-2519/client.md:688
+#: ../../source/roles/vdi-2519/client.md:697
+#: ../../source/roles/vdi-2519/client.md:706
+#: ../../source/roles/vdi-2519/client.md:715
+#: ../../source/roles/vdi-2519/client.md:724
+#: ../../source/roles/vdi-2519/client.md:733
+#: ../../source/roles/vdi-2519/client.md:742
+#: ../../source/roles/vdi-2519/client.md:751
+#: ../../source/roles/vdi-2519/client.md:760
+#: ../../source/roles/vdi-2519/client.md:769
+#: ../../source/roles/vdi-2519/client.md:778
+#: ../../source/roles/vdi-2519/client.md:787
+#: ../../source/roles/vdi-2519/client.md:796
+#: ../../source/roles/vdi-2519/client.md:805
+#: ../../source/roles/vdi-2519/client.md:814
+#: ../../source/roles/vdi-2519/client.md:823
+#: ../../source/roles/vdi-2519/client.md:832
+#: ../../source/roles/vdi-2519/client.md:841
+#: ../../source/roles/vdi-2519/client.md:850
+#: ../../source/roles/vdi-2519/client.md:859
+#: ../../source/roles/vdi-2519/client.md:868
+#: ../../source/roles/vdi-2519/client.md:877
+#: ../../source/roles/vdi-2519/client.md:886
+#: ../../source/roles/vdi-2519/client.md:895
+#: ../../source/roles/vdi-2519/client.md:904
+#: ../../source/roles/vdi-2519/client.md:913
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:608
+msgid ""
+"[Die Fuhrpark-App muss alle personenbezogenen Daten im Rechenzentrum des "
+"Kurierdienstes in Nürnberg speichern.](../../elements/1610.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:610
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1610</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:613
+#: ../../source/roles/vdi-2519/client.md:622
+#: ../../source/roles/vdi-2519/client.md:631
+#: ../../source/roles/vdi-2519/client.md:640
+#: ../../source/roles/vdi-2519/client.md:649
+#: ../../source/roles/vdi-2519/client.md:658
+#: ../../source/roles/vdi-2519/client.md:667
+#: ../../source/roles/vdi-2519/client.md:676
+#: ../../source/roles/vdi-2519/client.md:685
+#: ../../source/roles/vdi-2519/client.md:829
+#: ../../source/roles/vdi-2519/client.md:838
+#: ../../source/roles/vdi-2519/client.md:847
+#: ../../source/roles/vdi-2519/client.md:856
+#: ../../source/roles/vdi-2519/client.md:865
+#: ../../source/roles/vdi-2519/client.md:874
+#: ../../source/roles/vdi-2519/client.md:883
+#: ../../source/roles/vdi-2519/client.md:892
+#: ../../source/roles/vdi-2519/client.md:901
+#: ../../source/roles/vdi-2519/client.md:910
+#: ../../source/roles/vdi-2519/client.md:919
+#: ../../source/roles/vdi-2519/client.md:946
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:615
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1611\" data-"
+"id=\"1611\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:617
+msgid ""
+"[Die Fuhrpark-App muss Buchungsdaten nur zur Fahrzeugvergabe, zur "
+"Ermittlung des Fahrers bei einem Verstoß und zur vereinbarten "
+"Monatsauswertung verarbeiten.](../../elements/1611.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:619
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1611</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:624
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"v:v2\" data-pr=\"none\" data-doc=\"elements/1612\" data-"
+"id=\"1612\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:626
+msgid ""
+"[Die Fuhrpark-App muss Tempoverstöße nur so auswerten, wie es die "
+"Betriebsvereinbarung „Fuhrpark-App“ erlaubt.](../../elements/1612.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:628
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1612</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:633
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1613\" data-"
+"id=\"1613\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:635
+msgid ""
+"[Die Fuhrpark-App muss auf verwalteten Smartphones mit iOS ab Version 17 "
+"laufen.](../../elements/1613.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:637
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1613</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:642
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1614\" data-"
+"id=\"1614\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:644
+msgid ""
+"[Die Fuhrpark-App muss auf Firmen-Smartphones mit Android ab Version 12 "
+"laufen.](../../elements/1614.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:646
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1614</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:651
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-co=\"o\" data-pr=\"none\" data-doc=\"elements/1615\" "
+"data-id=\"1615\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:653
+msgid ""
+"[Jede Version der Fuhrpark-App muss über die GitLab-Pipeline des "
+"Kurierdienstes gebaut und ausgeliefert werden.](../../elements/1615.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:655
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1615</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:659
+#: ../../source/roles/vdi-2519/client.md:875
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1707.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:660
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-im=\"\" data-"
+"va=\"v:v2\" data-co=\"b o\" data-pr=\"none\" data-doc=\"elements/1616\" "
+"data-id=\"1616\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:662
+msgid ""
+"[Die Fuhrpark-App muss das Foto eines Strafzettels drei Jahre nach dem "
+"Ende des Verfahrens löschen.](../../elements/1616.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:664
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1616</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:668
+msgid ""
+"<a class=\"c-co is-blocked\" href=\"../../elements/1704.html\" title=\"1 "
+"Offener Punkt (davon 1 blockiert)\"><span class=\"cs\" "
+"data-c=\"crit\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">1 Offener "
+"Punkt (davon 1 blockiert)</span></a>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:669
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1617\" data-"
+"id=\"1617\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:671
+msgid ""
+"[Die Fuhrpark-App muss jede Person über ihr Firmenkonto "
+"anmelden.](../../elements/1617.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:673
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1617</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:678
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"\" data-"
+"va=\"v:v2\" data-pr=\"none\" data-doc=\"elements/1618\" data-"
+"id=\"1618\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:680
+msgid ""
+"[Die Fuhrpark-App muss eine Buchung zwei Jahre nach ihrem Ende "
+"löschen.](../../elements/1618.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:682
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1618</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:687
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1630\" data-id=\"1630\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:689
+msgid ""
+"[Wenn 30 Fahrerinnen und Fahrer zwischen 6:30 und 7:00 Uhr gleichzeitig "
+"buchen, muss die Fuhrpark-App jede Buchung in höchstens zwei Sekunden "
+"bestätigen.](../../elements/1630.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:691
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1630</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:696
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1631\" data-id=\"1631\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:698
+msgid ""
+"[Die Fuhrpark-App muss die Übersicht aller 38 Fahrzeuge im Mobilnetz in "
+"höchstens drei Sekunden anzeigen.](../../elements/1631.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:700
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1631</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:705
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1632\" data-id=\"1632\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:707
+#, python-format
+msgid ""
+"[Das Backend muss von 5 bis 22 Uhr eine Verfügbarkeit von mindestens 99,5"
+" % im Kalendermonat erreichen.](../../elements/1632.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:709
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1632</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:714
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-co=\"o\" data-pr=\"none\" "
+"data-doc=\"elements/1633\" data-id=\"1633\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:716
+msgid ""
+"[Wenn das Smartphone kein Netz hat, muss die Fuhrpark-App eine eigene "
+"Buchung mit Kennzeichen und Nummer des Hakens am Schlüsselbrett "
+"anzeigen.](../../elements/1633.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:718
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1633</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:722
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1702.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:723
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1634\" data-id=\"1634\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:725
+msgid ""
+"[Wenn das Netz nach einer Rückgabe ohne Netz zurückkommt, muss die "
+"Fuhrpark-App die Rückgabe innerhalb einer Minute an das Backend "
+"übertragen.](../../elements/1634.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:727
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1634</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:732
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1635\" data-id=\"1635\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:734
+msgid ""
+"[Die Fuhrpark-App muss die Erfolgskriterien der WCAG 2.1 auf Stufe AA "
+"erfüllen.](../../elements/1635.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:736
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1635</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:741
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1636\" data-id=\"1636\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:743
+msgid ""
+"[Die Fuhrpark-App muss bei jeder Anmeldung einen zweiten Faktor des "
+"Firmenkontos verlangen.](../../elements/1636.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:745
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1636</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:750
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1637\" data-id=\"1637\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:752
+msgid ""
+"[Die Fuhrpark-App muss eine Sitzung spätestens 14 Stunden nach der "
+"Anmeldung beenden.](../../elements/1637.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:754
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1637</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:759
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1638\" data-id=\"1638\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:761
+msgid ""
+"[Die Fuhrpark-App muss jedes Foto eines Strafzettels auf dem Smartphone "
+"und im Backend verschlüsselt speichern.](../../elements/1638.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:763
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1638</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:768
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1639\" data-id=\"1639\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:770
+msgid ""
+"[Die Fuhrpark-App muss jeden Zugriff auf einen Strafzettel mit Person, "
+"Rolle und Zeitpunkt protokollieren.](../../elements/1639.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:772
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1639</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:777
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1640\" data-id=\"1640\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:779
+msgid ""
+"[Nach dem Ausfall eines Servers muss der Betrieb das Backend in höchstens"
+" vier Stunden wieder bereitstellen.](../../elements/1640.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:781
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1640</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:786
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1641\" data-id=\"1641\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:788
+msgid ""
+"[Nach dem Ausfall eines Servers muss der Betrieb die Daten des Backends "
+"mit einem Stand von höchstens einer Stunde vor dem Ausfall "
+"wiederherstellen.](../../elements/1641.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:790
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1641</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:795
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1642\" data-id=\"1642\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:797
+msgid ""
+"[Die Fuhrpark-App muss eine neue Hauptversion von iOS oder Android "
+"spätestens 30 Tage nach deren Erscheinen "
+"unterstützen.](../../elements/1642.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:799
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1642</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:804
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1643\" data-id=\"1643\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:806
+msgid ""
+"[Wenn niemand mehr buchen kann, muss der Servicedesk die Störung in der "
+"Servicezeit innerhalb von 30 Minuten annehmen.](../../elements/1643.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:808
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1643</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:813
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1644\" data-id=\"1644\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:815
+msgid ""
+"[Wenn eine Fahrerin oder ein Fahrer die Schnittstelle des Backends direkt"
+" aufruft, muss das Backend die Verstöße anderer Personen "
+"verweigern.](../../elements/1644.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:817
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1644</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:822
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1660\" data-"
+"id=\"1660\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:824
+msgid ""
+"[Backend und App speichern jeden Zeitpunkt in "
+"UTC.](../../elements/1660.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:826
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1660</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:831
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1661\" data-"
+"id=\"1661\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:833
+msgid ""
+"[Die App zeigt jeden Zeitpunkt in der Zeitzone Europe/Berlin "
+"an.](../../elements/1661.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:835
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1661</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:840
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1662\" data-"
+"id=\"1662\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:842
+msgid ""
+"[Die App entfernt alle EXIF-Daten aus einem Foto, bevor sie es "
+"hochlädt.](../../elements/1662.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:844
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1662</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:849
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1663\" data-"
+"id=\"1663\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:851
+msgid ""
+"[Push-Hinweise und technische Protokolle enthalten weder Namen noch "
+"Kennzeichen, sondern nur interne Nummern.](../../elements/1663.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:853
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1663</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:858
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1664\" data-"
+"id=\"1664\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:860
+msgid ""
+"[Jeder Merge nach main startet die Pipeline des Kurierdienstes mit Tests,"
+" statischer Sicherheitsanalyse (SAST) und "
+"Signatur.](../../elements/1664.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:862
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1664</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:867
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-co=\"o\" data-pr=\"none\" data-doc=\"elements/1665\" "
+"data-id=\"1665\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:869
+msgid ""
+"[Nur die Pipeline des Kurierdienstes signiert App und Backend; kein "
+"Rechner im Team hält einen Signaturschlüssel.](../../elements/1665.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:871
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1665</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:876
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1666\" data-"
+"id=\"1666\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:878
+msgid ""
+"[Code für eine Funktion von v2 liegt hinter einem Feature-Flag, das in "
+"Produktion ausgeschaltet bleibt, bis v2 abgenommen "
+"ist.](../../elements/1666.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:880
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1666</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:885
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1667\" data-"
+"id=\"1667\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:887
+msgid ""
+"[Automatische Tests und Lasttests nutzen nur erfundene Personen, "
+"Kennzeichen und Strafzettel.](../../elements/1667.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:889
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1667</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:894
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-co=\"o\" data-pr=\"none\" data-doc=\"elements/1668\" "
+"data-id=\"1668\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:896
+msgid ""
+"[Auf der Testumgebung ersetzt je ein Mock den Texterkennungsdienst, das "
+"Firmenkonto und den Push-Dienst.](../../elements/1668.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:898
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1668</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:902
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1706.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:903
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1669\" data-"
+"id=\"1669\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:905
+msgid ""
+"[Der Auswertungsdienst liest Verstöße nur mit Pseudonym; einen Namen löst"
+" nur der Buchungsdienst für die Fuhrparkleitung "
+"auf.](../../elements/1669.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:907
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1669</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:912
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1670\" data-"
+"id=\"1670\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:914
+msgid ""
+"[Das Backend prüft bei jeder Anfrage Signatur, Ablauf, Aussteller und "
+"Zielgruppe des Tokens.](../../elements/1670.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:916
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1670</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:939
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/1704\" data-id=\"1704\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:940
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:941
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../../elements/1704.md)"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:943
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1704</span></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:944
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:945
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/roles/vdi-2519/client.md:947
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+

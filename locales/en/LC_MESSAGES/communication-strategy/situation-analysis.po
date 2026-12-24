@@ -1,0 +1,2428 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/communication-strategy/situation-analysis.md:3
+msgid "Situationsanalyse"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:7
+msgid "Merkmal, Kundennutzen und Motiv"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:19
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1400\" data-id=\"1400\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:20
+#: ../../source/communication-strategy/situation-analysis.md:31
+#: ../../source/communication-strategy/situation-analysis.md:40
+#: ../../source/communication-strategy/situation-analysis.md:51
+#: ../../source/communication-strategy/situation-analysis.md:62
+#: ../../source/communication-strategy/situation-analysis.md:71
+#: ../../source/communication-strategy/situation-analysis.md:80
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1330)\" data-k=\"pr:1:i1330\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:21
+msgid ""
+"[Die Fahrerin oder der Fahrer muss alle Fahrzeuge sehen können, die zum "
+"aktuellen Zeitpunkt frei sind.](../elements/1400.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:23
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1400</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:25
+msgid ""
+"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
+"suchen](../elements/1140.md): Lena sieht in Sekunden, welcher Transporter"
+" frei ist, statt am Schlüsselbrett zu suchen."
+msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](../elements/1140.md): Lena sees in seconds which van is free "
+"instead of searching the key board."
+
+#: ../../source/communication-strategy/situation-analysis.md:26
+#: ../../source/communication-strategy/situation-analysis.md:35
+#: ../../source/communication-strategy/situation-analysis.md:46
+#: ../../source/communication-strategy/situation-analysis.md:57
+#: ../../source/communication-strategy/situation-analysis.md:66
+#: ../../source/communication-strategy/situation-analysis.md:75
+#: ../../source/communication-strategy/situation-analysis.md:84
+#: ../../source/communication-strategy/situation-analysis.md:93
+#: ../../source/communication-strategy/situation-analysis.md:104
+#: ../../source/communication-strategy/situation-analysis.md:115
+#: ../../source/communication-strategy/situation-analysis.md:124
+#: ../../source/communication-strategy/situation-analysis.md:133
+#: ../../source/communication-strategy/situation-analysis.md:142
+#: ../../source/communication-strategy/situation-analysis.md:153
+#: ../../source/communication-strategy/situation-analysis.md:162
+#: ../../source/communication-strategy/situation-analysis.md:171
+#: ../../source/communication-strategy/situation-analysis.md:182
+#: ../../source/communication-strategy/situation-analysis.md:193
+#: ../../source/communication-strategy/situation-analysis.md:202
+#: ../../source/communication-strategy/situation-analysis.md:213
+#: ../../source/communication-strategy/situation-analysis.md:224
+#: ../../source/communication-strategy/situation-analysis.md:237
+#: ../../source/communication-strategy/situation-analysis.md:248
+#: ../../source/communication-strategy/situation-analysis.md:266
+#: ../../source/communication-strategy/situation-analysis.md:275
+#: ../../source/communication-strategy/situation-analysis.md:284
+#: ../../source/communication-strategy/situation-analysis.md:293
+#: ../../source/communication-strategy/situation-analysis.md:304
+#: ../../source/communication-strategy/situation-analysis.md:313
+#: ../../source/communication-strategy/situation-analysis.md:322
+#: ../../source/communication-strategy/situation-analysis.md:331
+#: ../../source/communication-strategy/situation-analysis.md:342
+#: ../../source/communication-strategy/situation-analysis.md:351
+#: ../../source/communication-strategy/situation-analysis.md:360
+#: ../../source/communication-strategy/situation-analysis.md:371
+#: ../../source/communication-strategy/situation-analysis.md:382
+#: ../../source/communication-strategy/situation-analysis.md:391
+#: ../../source/communication-strategy/situation-analysis.md:400
+#: ../../source/communication-strategy/situation-analysis.md:411
+#: ../../source/communication-strategy/situation-analysis.md:442
+#: ../../source/communication-strategy/situation-analysis.md:451
+#: ../../source/communication-strategy/situation-analysis.md:462
+#: ../../source/communication-strategy/situation-analysis.md:473
+#: ../../source/communication-strategy/situation-analysis.md:482
+#: ../../source/communication-strategy/situation-analysis.md:491
+#: ../../source/communication-strategy/situation-analysis.md:502
+#: ../../source/communication-strategy/situation-analysis.md:511
+#: ../../source/communication-strategy/situation-analysis.md:522
+#: ../../source/communication-strategy/situation-analysis.md:533
+#: ../../source/communication-strategy/situation-analysis.md:542
+#: ../../source/communication-strategy/situation-analysis.md:553
+#: ../../source/communication-strategy/situation-analysis.md:566
+#: ../../source/communication-strategy/situation-analysis.md:577
+#: ../../source/communication-strategy/situation-analysis.md:586
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:27
+#: ../../source/communication-strategy/situation-analysis.md:36
+#: ../../source/communication-strategy/situation-analysis.md:47
+#: ../../source/communication-strategy/situation-analysis.md:58
+#: ../../source/communication-strategy/situation-analysis.md:67
+#: ../../source/communication-strategy/situation-analysis.md:76
+#: ../../source/communication-strategy/situation-analysis.md:85
+#: ../../source/communication-strategy/situation-analysis.md:94
+#: ../../source/communication-strategy/situation-analysis.md:105
+#: ../../source/communication-strategy/situation-analysis.md:116
+#: ../../source/communication-strategy/situation-analysis.md:125
+#: ../../source/communication-strategy/situation-analysis.md:134
+#: ../../source/communication-strategy/situation-analysis.md:143
+#: ../../source/communication-strategy/situation-analysis.md:154
+#: ../../source/communication-strategy/situation-analysis.md:163
+#: ../../source/communication-strategy/situation-analysis.md:172
+#: ../../source/communication-strategy/situation-analysis.md:183
+#: ../../source/communication-strategy/situation-analysis.md:194
+#: ../../source/communication-strategy/situation-analysis.md:203
+#: ../../source/communication-strategy/situation-analysis.md:214
+#: ../../source/communication-strategy/situation-analysis.md:225
+#: ../../source/communication-strategy/situation-analysis.md:238
+#: ../../source/communication-strategy/situation-analysis.md:249
+#: ../../source/communication-strategy/situation-analysis.md:267
+#: ../../source/communication-strategy/situation-analysis.md:276
+#: ../../source/communication-strategy/situation-analysis.md:285
+#: ../../source/communication-strategy/situation-analysis.md:294
+#: ../../source/communication-strategy/situation-analysis.md:305
+#: ../../source/communication-strategy/situation-analysis.md:314
+#: ../../source/communication-strategy/situation-analysis.md:323
+#: ../../source/communication-strategy/situation-analysis.md:332
+#: ../../source/communication-strategy/situation-analysis.md:343
+#: ../../source/communication-strategy/situation-analysis.md:352
+#: ../../source/communication-strategy/situation-analysis.md:361
+#: ../../source/communication-strategy/situation-analysis.md:372
+#: ../../source/communication-strategy/situation-analysis.md:383
+#: ../../source/communication-strategy/situation-analysis.md:392
+#: ../../source/communication-strategy/situation-analysis.md:401
+#: ../../source/communication-strategy/situation-analysis.md:412
+#: ../../source/communication-strategy/situation-analysis.md:423
+#: ../../source/communication-strategy/situation-analysis.md:432
+#: ../../source/communication-strategy/situation-analysis.md:443
+#: ../../source/communication-strategy/situation-analysis.md:452
+#: ../../source/communication-strategy/situation-analysis.md:463
+#: ../../source/communication-strategy/situation-analysis.md:474
+#: ../../source/communication-strategy/situation-analysis.md:483
+#: ../../source/communication-strategy/situation-analysis.md:492
+#: ../../source/communication-strategy/situation-analysis.md:503
+#: ../../source/communication-strategy/situation-analysis.md:512
+#: ../../source/communication-strategy/situation-analysis.md:523
+#: ../../source/communication-strategy/situation-analysis.md:534
+#: ../../source/communication-strategy/situation-analysis.md:543
+#: ../../source/communication-strategy/situation-analysis.md:554
+#: ../../source/communication-strategy/situation-analysis.md:567
+#: ../../source/communication-strategy/situation-analysis.md:578
+#: ../../source/communication-strategy/situation-analysis.md:587
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:28
+#: ../../source/communication-strategy/situation-analysis.md:37
+#: ../../source/communication-strategy/situation-analysis.md:48
+#: ../../source/communication-strategy/situation-analysis.md:59
+#: ../../source/communication-strategy/situation-analysis.md:68
+#: ../../source/communication-strategy/situation-analysis.md:77
+#: ../../source/communication-strategy/situation-analysis.md:86
+#: ../../source/communication-strategy/situation-analysis.md:95
+#: ../../source/communication-strategy/situation-analysis.md:106
+#: ../../source/communication-strategy/situation-analysis.md:117
+#: ../../source/communication-strategy/situation-analysis.md:126
+#: ../../source/communication-strategy/situation-analysis.md:135
+#: ../../source/communication-strategy/situation-analysis.md:144
+#: ../../source/communication-strategy/situation-analysis.md:155
+#: ../../source/communication-strategy/situation-analysis.md:164
+#: ../../source/communication-strategy/situation-analysis.md:173
+#: ../../source/communication-strategy/situation-analysis.md:184
+#: ../../source/communication-strategy/situation-analysis.md:195
+#: ../../source/communication-strategy/situation-analysis.md:204
+#: ../../source/communication-strategy/situation-analysis.md:215
+#: ../../source/communication-strategy/situation-analysis.md:226
+#: ../../source/communication-strategy/situation-analysis.md:239
+#: ../../source/communication-strategy/situation-analysis.md:250
+#: ../../source/communication-strategy/situation-analysis.md:259
+#: ../../source/communication-strategy/situation-analysis.md:268
+#: ../../source/communication-strategy/situation-analysis.md:277
+#: ../../source/communication-strategy/situation-analysis.md:286
+#: ../../source/communication-strategy/situation-analysis.md:295
+#: ../../source/communication-strategy/situation-analysis.md:306
+#: ../../source/communication-strategy/situation-analysis.md:315
+#: ../../source/communication-strategy/situation-analysis.md:324
+#: ../../source/communication-strategy/situation-analysis.md:333
+#: ../../source/communication-strategy/situation-analysis.md:344
+#: ../../source/communication-strategy/situation-analysis.md:353
+#: ../../source/communication-strategy/situation-analysis.md:362
+#: ../../source/communication-strategy/situation-analysis.md:373
+#: ../../source/communication-strategy/situation-analysis.md:384
+#: ../../source/communication-strategy/situation-analysis.md:393
+#: ../../source/communication-strategy/situation-analysis.md:402
+#: ../../source/communication-strategy/situation-analysis.md:413
+#: ../../source/communication-strategy/situation-analysis.md:424
+#: ../../source/communication-strategy/situation-analysis.md:433
+#: ../../source/communication-strategy/situation-analysis.md:444
+#: ../../source/communication-strategy/situation-analysis.md:453
+#: ../../source/communication-strategy/situation-analysis.md:464
+#: ../../source/communication-strategy/situation-analysis.md:475
+#: ../../source/communication-strategy/situation-analysis.md:484
+#: ../../source/communication-strategy/situation-analysis.md:493
+#: ../../source/communication-strategy/situation-analysis.md:504
+#: ../../source/communication-strategy/situation-analysis.md:513
+#: ../../source/communication-strategy/situation-analysis.md:524
+#: ../../source/communication-strategy/situation-analysis.md:535
+#: ../../source/communication-strategy/situation-analysis.md:544
+#: ../../source/communication-strategy/situation-analysis.md:555
+#: ../../source/communication-strategy/situation-analysis.md:568
+#: ../../source/communication-strategy/situation-analysis.md:579
+#: ../../source/communication-strategy/situation-analysis.md:588
+#: ../../source/communication-strategy/situation-analysis.md:599
+#: ../../source/communication-strategy/situation-analysis.md:612
+#: ../../source/communication-strategy/situation-analysis.md:621
+#: ../../source/communication-strategy/situation-analysis.md:632
+#: ../../source/communication-strategy/situation-analysis.md:641
+#: ../../source/communication-strategy/situation-analysis.md:652
+#: ../../source/communication-strategy/situation-analysis.md:661
+#: ../../source/communication-strategy/situation-analysis.md:672
+#: ../../source/communication-strategy/situation-analysis.md:681
+#: ../../source/communication-strategy/situation-analysis.md:690
+#: ../../source/communication-strategy/situation-analysis.md:701
+#: ../../source/communication-strategy/situation-analysis.md:710
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:29
+#: ../../source/communication-strategy/situation-analysis.md:38
+#: ../../source/communication-strategy/situation-analysis.md:49
+#: ../../source/communication-strategy/situation-analysis.md:60
+#: ../../source/communication-strategy/situation-analysis.md:69
+#: ../../source/communication-strategy/situation-analysis.md:78
+#: ../../source/communication-strategy/situation-analysis.md:87
+#: ../../source/communication-strategy/situation-analysis.md:96
+#: ../../source/communication-strategy/situation-analysis.md:107
+#: ../../source/communication-strategy/situation-analysis.md:118
+#: ../../source/communication-strategy/situation-analysis.md:127
+#: ../../source/communication-strategy/situation-analysis.md:136
+#: ../../source/communication-strategy/situation-analysis.md:145
+#: ../../source/communication-strategy/situation-analysis.md:156
+#: ../../source/communication-strategy/situation-analysis.md:165
+#: ../../source/communication-strategy/situation-analysis.md:174
+#: ../../source/communication-strategy/situation-analysis.md:185
+#: ../../source/communication-strategy/situation-analysis.md:196
+#: ../../source/communication-strategy/situation-analysis.md:205
+#: ../../source/communication-strategy/situation-analysis.md:216
+#: ../../source/communication-strategy/situation-analysis.md:227
+#: ../../source/communication-strategy/situation-analysis.md:240
+#: ../../source/communication-strategy/situation-analysis.md:251
+#: ../../source/communication-strategy/situation-analysis.md:260
+#: ../../source/communication-strategy/situation-analysis.md:269
+#: ../../source/communication-strategy/situation-analysis.md:278
+#: ../../source/communication-strategy/situation-analysis.md:287
+#: ../../source/communication-strategy/situation-analysis.md:296
+#: ../../source/communication-strategy/situation-analysis.md:307
+#: ../../source/communication-strategy/situation-analysis.md:316
+#: ../../source/communication-strategy/situation-analysis.md:325
+#: ../../source/communication-strategy/situation-analysis.md:334
+#: ../../source/communication-strategy/situation-analysis.md:345
+#: ../../source/communication-strategy/situation-analysis.md:354
+#: ../../source/communication-strategy/situation-analysis.md:363
+#: ../../source/communication-strategy/situation-analysis.md:374
+#: ../../source/communication-strategy/situation-analysis.md:385
+#: ../../source/communication-strategy/situation-analysis.md:394
+#: ../../source/communication-strategy/situation-analysis.md:403
+#: ../../source/communication-strategy/situation-analysis.md:414
+#: ../../source/communication-strategy/situation-analysis.md:425
+#: ../../source/communication-strategy/situation-analysis.md:434
+#: ../../source/communication-strategy/situation-analysis.md:445
+#: ../../source/communication-strategy/situation-analysis.md:454
+#: ../../source/communication-strategy/situation-analysis.md:465
+#: ../../source/communication-strategy/situation-analysis.md:476
+#: ../../source/communication-strategy/situation-analysis.md:485
+#: ../../source/communication-strategy/situation-analysis.md:494
+#: ../../source/communication-strategy/situation-analysis.md:505
+#: ../../source/communication-strategy/situation-analysis.md:514
+#: ../../source/communication-strategy/situation-analysis.md:525
+#: ../../source/communication-strategy/situation-analysis.md:536
+#: ../../source/communication-strategy/situation-analysis.md:545
+#: ../../source/communication-strategy/situation-analysis.md:556
+#: ../../source/communication-strategy/situation-analysis.md:569
+#: ../../source/communication-strategy/situation-analysis.md:580
+#: ../../source/communication-strategy/situation-analysis.md:589
+#: ../../source/communication-strategy/situation-analysis.md:600
+#: ../../source/communication-strategy/situation-analysis.md:613
+#: ../../source/communication-strategy/situation-analysis.md:622
+#: ../../source/communication-strategy/situation-analysis.md:633
+#: ../../source/communication-strategy/situation-analysis.md:642
+#: ../../source/communication-strategy/situation-analysis.md:653
+#: ../../source/communication-strategy/situation-analysis.md:662
+#: ../../source/communication-strategy/situation-analysis.md:673
+#: ../../source/communication-strategy/situation-analysis.md:682
+#: ../../source/communication-strategy/situation-analysis.md:691
+#: ../../source/communication-strategy/situation-analysis.md:702
+#: ../../source/communication-strategy/situation-analysis.md:711
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:30
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1401\" data-id=\"1401\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:32
+msgid ""
+"[Die Fahrerin oder der Fahrer muss beim Buchen das geplante Ende der "
+"Fahrt angeben.](../elements/1401.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:34
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1401</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:39
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1402\" data-id=\"1402\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:41
+msgid ""
+"[Die Fahrerin oder der Fahrer muss ein freies Fahrzeug für einen Zeitraum"
+" buchen können.](../elements/1402.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:43
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1402</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:45
+msgid ""
+"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
+"suchen](../elements/1140.md): Lena hat ihr Fahrzeug sicher, bevor jemand "
+"anderes den Schlüssel nimmt."
+msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](../elements/1140.md): Lena has her vehicle for sure before someone "
+"else takes the key."
+
+#: ../../source/communication-strategy/situation-analysis.md:50
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1403\" data-id=\"1403\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:52
+msgid ""
+"[Wenn eine Buchung gespeichert ist, muss die Fuhrpark-App den Haken am "
+"Schlüsselbrett zeigen, an dem der Schlüssel des Fahrzeugs "
+"hängt.](../elements/1403.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:54
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1403</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:56
+msgid ""
+"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
+"suchen](../elements/1140.md): Lena greift direkt zum richtigen Schlüssel "
+"und sucht nicht am ganzen Brett."
+msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](../elements/1140.md): Lena goes straight to the right key and does "
+"not search the whole board."
+
+#: ../../source/communication-strategy/situation-analysis.md:61
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1404\" data-id=\"1404\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:63
+msgid ""
+"[Die Fahrerin oder der Fahrer muss eine Buchung als Privatfahrt "
+"kennzeichnen können.](../elements/1404.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:65
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1404</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:70
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1405\" data-id=\"1405\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:72
+msgid ""
+"[Die Fuhrpark-App muss eine Buchung ablehnen, die sich mit einer anderen "
+"Buchung oder Reservierung desselben Fahrzeugs "
+"überschneidet.](../elements/1405.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:74
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1405</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:79
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1407\" data-id=\"1407\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:81
+msgid ""
+"[Die Fahrerin oder der Fahrer muss ein gebuchtes Fahrzeug bei der Abfahrt"
+" in der Fuhrpark-App übernehmen können.](../elements/1407.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:83
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1407</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:88
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1408\" data-id=\"1408\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:89
+#: ../../source/communication-strategy/situation-analysis.md:98
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1331)\" data-k=\"pr:1:i1331\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:90
+msgid ""
+"[Wenn die Fahrerin oder der Fahrer für heute eine Reservierung hat, muss "
+"die Fuhrpark-App diese Reservierung vor den freien Fahrzeugen "
+"zeigen.](../elements/1408.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:92
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1408</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:97
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1409\" data-id=\"1409\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:99
+msgid ""
+"[Die Fahrerin oder der Fahrer muss eine eigene offene Reservierung mit "
+"einem Schritt übernehmen können.](../elements/1409.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:101
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1409</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:103
+msgid ""
+"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
+"suchen](../elements/1140.md): Lena fährt los, ohne Daten noch einmal "
+"einzugeben."
+msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](../elements/1140.md): Lena drives off without entering data again."
+
+#: ../../source/communication-strategy/situation-analysis.md:108
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1410\" data-id=\"1410\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:109
+#: ../../source/communication-strategy/situation-analysis.md:120
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1332)\" data-k=\"pr:1:i1332\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:110
+msgid ""
+"[Wenn kein Fahrzeug frei ist, muss die Fuhrpark-App das Fahrzeug nennen, "
+"das als nächstes frei wird, mit Uhrzeit.](../elements/1410.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:112
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1410</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:114
+msgid ""
+"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
+"suchen](../elements/1140.md): Lena weiß, wie lange sie wartet, und kann "
+"der Disposition eine Uhrzeit nennen."
+msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](../elements/1140.md): Lena knows how long she has to wait and can "
+"tell dispatch a time."
+
+#: ../../source/communication-strategy/situation-analysis.md:119
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1411\" data-id=\"1411\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:121
+msgid ""
+"[Die Fuhrpark-App muss die Fahrerin oder den Fahrer auf Wunsch per Push-"
+"Nachricht benachrichtigen, sobald ein bestimmtes Fahrzeug frei "
+"ist.](../elements/1411.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:123
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1411</span> · "
+"Kano-Kategorie: Begeisterungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:128
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1412\" data-id=\"1412\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:129
+#: ../../source/communication-strategy/situation-analysis.md:138
+#: ../../source/communication-strategy/situation-analysis.md:147
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1333)\" data-k=\"pr:1:i1333\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:130
+msgid ""
+"[Die Fahrerin oder der Fahrer muss melden können, dass der Schlüssel "
+"eines gebuchten Fahrzeugs fehlt.](../elements/1412.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:132
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1412</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:137
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1413\" data-id=\"1413\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:139
+msgid ""
+"[Wenn ein Schlüssel als fehlend gemeldet ist, muss die Fuhrpark-App das "
+"Fahrzeug für neue Buchungen sperren.](../elements/1413.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:141
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1413</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:146
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1414\" data-id=\"1414\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:148
+msgid ""
+"[Wenn ein Schlüssel als fehlend gemeldet ist, muss die Fuhrpark-App die "
+"Disposition innerhalb von einer Minute per Push-Nachricht "
+"informieren.](../elements/1414.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:150
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1414</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:152
+msgid ""
+"[CS#1141 Will den Überblick, ohne "
+"herumzutelefonieren](../elements/1141.md): Gökhan erfährt vom fehlenden "
+"Schlüssel, ohne dass Lena ihn anrufen muss."
+msgstr ""
+"[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
+" Gökhan learns about the missing key without Lena having to call him."
+
+#: ../../source/communication-strategy/situation-analysis.md:157
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1415\" data-id=\"1415\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:158
+#: ../../source/communication-strategy/situation-analysis.md:167
+#: ../../source/communication-strategy/situation-analysis.md:176
+#: ../../source/communication-strategy/situation-analysis.md:187
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1335)\" data-k=\"pr:1:i1335\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:159
+msgid ""
+"[Die Disponentin oder der Disponent muss ein Fahrzeug für einen Beginn am"
+" selben Tag reservieren können.](../elements/1415.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:161
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1415</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:166
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1416\" data-id=\"1416\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:168
+msgid ""
+"[Die Fuhrpark-App muss beim Reservieren die Fahrzeuge zeigen, die ab dem "
+"gewählten Beginn frei sind.](../elements/1416.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:170
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1416</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:175
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1417\" data-id=\"1417\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:177
+msgid ""
+"[Die Disponentin oder der Disponent muss eine Reservierung einer "
+"bestimmten Fahrerin oder einem bestimmten Fahrer zuordnen "
+"können.](../elements/1417.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:179
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1417</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:181
+msgid ""
+"[CS#1141 Will den Überblick, ohne "
+"herumzutelefonieren](../elements/1141.md): Gökhan sieht sofort, für wen "
+"ein Fahrzeug bereitsteht."
+msgstr ""
+"[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
+" Gökhan sees at once for whom a vehicle is ready."
+
+#: ../../source/communication-strategy/situation-analysis.md:186
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1418\" data-id=\"1418\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:188
+msgid ""
+"[Wenn die Disposition eine Reservierung speichert, muss die Fuhrpark-App "
+"die Fahrerin oder den Fahrer innerhalb von einer Minute per Push-"
+"Nachricht informieren.](../elements/1418.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:190
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1418</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:192
+msgid ""
+"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
+"suchen](../elements/1140.md): Lena weiß schon auf dem Weg ins Depot, "
+"welches Fahrzeug auf sie wartet."
+msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](../elements/1140.md): Lena already knows on the way to the depot "
+"which vehicle is waiting for her."
+
+#: ../../source/communication-strategy/situation-analysis.md:197
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1419\" data-id=\"1419\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:198
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1336)\" data-k=\"pr:1:i1336\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:199
+msgid ""
+"[Wenn das gewählte Fahrzeug nicht frei ist, sollte die Fuhrpark-App ein "
+"freies Fahrzeug derselben Klasse vorschlagen.](../elements/1419.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:201
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1419</span> · "
+"Kano-Kategorie: Begeisterungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:206
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1420\" data-id=\"1420\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:207
+#: ../../source/communication-strategy/situation-analysis.md:218
+#: ../../source/communication-strategy/situation-analysis.md:229
+#: ../../source/communication-strategy/situation-analysis.md:242
+#: ../../source/communication-strategy/situation-analysis.md:253
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1340)\" data-k=\"pr:1:i1340\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:208
+msgid ""
+"[Die Disponentin oder der Disponent muss für jedes Fahrzeug sehen können,"
+" ob es frei, gebucht, reserviert oder gesperrt ist.](../elements/1420.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:210
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1420</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:212
+msgid ""
+"[CS#1141 Will den Überblick, ohne "
+"herumzutelefonieren](../elements/1141.md): Gökhan sieht den ganzen "
+"Fuhrpark auf einen Blick, ohne herumzutelefonieren."
+msgstr ""
+"[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
+" Gökhan sees the whole fleet at a glance, without phoning around."
+
+#: ../../source/communication-strategy/situation-analysis.md:217
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1421\" data-id=\"1421\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:219
+msgid ""
+"[Die Disponentin oder der Disponent muss zu jedem gebuchten Fahrzeug die "
+"buchende Person und das Ende der Buchung sehen "
+"können.](../elements/1421.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:221
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1421</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:223
+msgid ""
+"[CS#1141 Will den Überblick, ohne "
+"herumzutelefonieren](../elements/1141.md): Gökhan weiß, wen er fragen "
+"muss und wann das Fahrzeug zurück ist."
+msgstr ""
+"[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
+" Gökhan knows whom to ask and when the vehicle is back."
+
+#: ../../source/communication-strategy/situation-analysis.md:228
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1422\" data-id=\"1422\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:230
+msgid ""
+"[Die Fuhrpark-App muss den Namen der buchenden Person nur der Disposition"
+" und der Fuhrparkleitung zeigen.](../elements/1422.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:232
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1422</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:234
+msgid ""
+"[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
+" Lenas Kolleginnen und Kollegen sehen nicht, wer wann wohin fährt."
+msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Lena's colleagues do not see who drives where and when."
+
+#: ../../source/communication-strategy/situation-analysis.md:236
+msgid ""
+"[CS#1147 Will jede Verarbeitung von Fahrerdaten belegen "
+"können](../elements/1147.md): Der Datenschutz kann belegen, dass nur zwei"
+" Rollen Namen sehen."
+msgstr ""
+"[CS#1147 Wants to be able to prove every processing of driver "
+"data](../elements/1147.md): Data protection can prove that only two roles"
+" see names."
+
+#: ../../source/communication-strategy/situation-analysis.md:241
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1423\" data-id=\"1423\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:243
+msgid ""
+"[Die Fuhrpark-App muss eine neue Buchung innerhalb von 10 Sekunden in "
+"jeder offenen Übersicht zeigen.](../elements/1423.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:245
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1423</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:247
+msgid ""
+"[CS#1141 Will den Überblick, ohne "
+"herumzutelefonieren](../elements/1141.md): Gökhan plant nie mit einem "
+"Fahrzeug, das gerade weg ist."
+msgstr ""
+"[CS#1141 Wants the overview without phoning around](../elements/1141.md):"
+" Gökhan never plans with a vehicle that is away right now."
+
+#: ../../source/communication-strategy/situation-analysis.md:252
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"1\" data-"
+"doc=\"elements/1424\" data-id=\"1424\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:254
+msgid ""
+"[Die Disponentin oder der Disponent sollte sehen können, wie viele "
+"Stunden jede Fahrzeugklasse in den letzten 30 Tagen gebucht "
+"war.](../elements/1424.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:256
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1424</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:257
+#: ../../source/communication-strategy/situation-analysis.md:659
+#: ../../source/communication-strategy/situation-analysis.md:688
+#: ../../source/communication-strategy/situation-analysis.md:699
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:258
+#: ../../source/communication-strategy/situation-analysis.md:598
+#: ../../source/communication-strategy/situation-analysis.md:631
+#: ../../source/communication-strategy/situation-analysis.md:640
+#: ../../source/communication-strategy/situation-analysis.md:651
+#: ../../source/communication-strategy/situation-analysis.md:660
+#: ../../source/communication-strategy/situation-analysis.md:671
+#: ../../source/communication-strategy/situation-analysis.md:680
+#: ../../source/communication-strategy/situation-analysis.md:689
+#: ../../source/communication-strategy/situation-analysis.md:700
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:261
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1425\" data-id=\"1425\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:262
+#: ../../source/communication-strategy/situation-analysis.md:271
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1341)\" data-k=\"pr:1:i1341\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:263
+msgid ""
+"[Wenn ein Fahrzeug 30 Minuten nach dem Ende der Buchung nicht "
+"zurückgegeben ist, muss die Fuhrpark-App es in der Übersicht als "
+"überfällig markieren.](../elements/1425.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:265
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1425</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:270
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1426\" data-id=\"1426\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:272
+msgid ""
+"[Die Disponentin oder der Disponent muss das Ende einer laufenden Buchung"
+" verschieben können.](../elements/1426.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:274
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1426</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:279
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1427\" data-id=\"1427\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:280
+#: ../../source/communication-strategy/situation-analysis.md:289
+#: ../../source/communication-strategy/situation-analysis.md:298
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1345)\" data-k=\"pr:1:i1345\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:281
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die eigene laufende Buchung jederzeit "
+"beenden können.](../elements/1427.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:283
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1427</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:288
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1428\" data-id=\"1428\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:290
+msgid ""
+"[Die Fuhrpark-App muss bei der Rückgabe einen Kilometerstand verlangen, "
+"der nicht kleiner ist als der letzte.](../elements/1428.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:292
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1428</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:297
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1429\" data-id=\"1429\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:299
+msgid ""
+"[Wenn die Fahrerin oder der Fahrer eine Buchung beendet, muss die "
+"Fuhrpark-App das Fahrzeug innerhalb von 10 Sekunden für neue Buchungen "
+"freigeben.](../elements/1429.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:301
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1429</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:303
+msgid ""
+"[CS#1140 Will pünktlich zur Tour, ohne Schlüssel zu "
+"suchen](../elements/1140.md): Die nächste Fahrerin bekommt das Fahrzeug, "
+"sobald Lena es abgestellt hat."
+msgstr ""
+"[CS#1140 Wants to start the route on time without searching for "
+"keys](../elements/1140.md): The next driver gets the vehicle as soon as "
+"Lena has parked it."
+
+#: ../../source/communication-strategy/situation-analysis.md:308
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1430\" data-id=\"1430\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:309
+#: ../../source/communication-strategy/situation-analysis.md:318
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1346)\" data-k=\"pr:1:i1346\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:310
+msgid ""
+"[Die Fahrerin oder der Fahrer muss bei der Rückgabe einen Schaden mit bis"
+" zu fünf Fotos melden können.](../elements/1430.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:312
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1430</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:317
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1431\" data-id=\"1431\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:319
+msgid ""
+"[Wenn ein Schaden gemeldet ist, muss die Fuhrpark-App die Fuhrparkleitung"
+" am selben Tag benachrichtigen.](../elements/1431.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:321
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1431</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:326
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1432\" data-id=\"1432\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:327
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1347)\" data-k=\"pr:1:i1347\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:328
+msgid ""
+"[Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App "
+"die Fahrerin oder den Fahrer per Push-Nachricht an die Rückgabe "
+"erinnern.](../elements/1432.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:330
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1432</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:335
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1435\" data-id=\"1435\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:336
+#: ../../source/communication-strategy/situation-analysis.md:347
+#: ../../source/communication-strategy/situation-analysis.md:356
+#: ../../source/communication-strategy/situation-analysis.md:365
+#: ../../source/communication-strategy/situation-analysis.md:376
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1350)\" data-k=\"pr:1:i1350\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:337
+msgid ""
+"[Die Fuhrparkleitung muss einen Strafzettel als Foto oder PDF hochladen "
+"können.](../elements/1435.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:339
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1435</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:341
+msgid ""
+"[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
+"Petra erfasst den Brief am Tag des Eingangs, bevor er im Stapel "
+"verschwindet."
+msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
+"Petra records the letter on the day it arrives, before it disappears in "
+"the pile."
+
+#: ../../source/communication-strategy/situation-analysis.md:346
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1436\" data-id=\"1436\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:348
+msgid ""
+"[Die Fuhrpark-App sollte Kennzeichen, Tatzeit, Tatort und Art des "
+"Verstoßes aus dem Foto eines Strafzettels erkennen.](../elements/1436.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:350
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1436</span> · "
+"Kano-Kategorie: Begeisterungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:355
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1437\" data-id=\"1437\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:357
+msgid ""
+"[Die Fuhrparkleitung muss die erkannten Angaben eines Strafzettels vor "
+"dem Speichern ändern können.](../elements/1437.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:359
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1437</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:364
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1438\" data-id=\"1438\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:366
+msgid ""
+"[Die Fuhrpark-App muss zu jedem offenen Fall das Ende der Frist für die "
+"Antwort an die Bußgeldstelle zeigen.](../elements/1438.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:368
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1438</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:370
+msgid ""
+"[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
+"Petra sieht jeden Tag, welcher Brief zuerst dran ist."
+msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
+"Petra sees every day which letter comes first."
+
+#: ../../source/communication-strategy/situation-analysis.md:375
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1439\" data-id=\"1439\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:377
+msgid ""
+"[Die Fuhrpark-App muss das Foto eines Strafzettels unverändert als Beleg "
+"zum Fall speichern.](../elements/1439.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:379
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1439</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:381
+msgid ""
+"[CS#1145 Will Belege vollständig haben](../elements/1145.md): Sandra "
+"findet zu jedem Betrag das Schreiben der Behörde."
+msgstr ""
+"[CS#1145 Wants complete receipts](../elements/1145.md): Sandra finds the "
+"authority's letter for every amount."
+
+#: ../../source/communication-strategy/situation-analysis.md:386
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1440\" data-id=\"1440\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:387
+#: ../../source/communication-strategy/situation-analysis.md:396
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1351)\" data-k=\"pr:1:i1351\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:388
+msgid ""
+"[Wenn die Texterkennung keine Tatzeit findet, muss die Fuhrpark-App die "
+"Fuhrparkleitung innerhalb von 10 Sekunden darauf "
+"hinweisen.](../elements/1440.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:390
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1440</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:395
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1441\" data-id=\"1441\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:397
+msgid ""
+"[Die Fuhrparkleitung muss Kennzeichen, Tatzeit, Tatort und Art des "
+"Verstoßes von Hand eingeben können.](../elements/1441.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:399
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1441</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:404
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1442\" data-id=\"1442\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:405
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1352)\" data-k=\"pr:1:i1352\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:406
+msgid ""
+"[Wenn ein Strafzettel dasselbe Aktenzeichen wie ein bestehender Fall "
+"trägt, muss die Fuhrpark-App ihn diesem Fall "
+"zuordnen.](../elements/1442.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:408
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1442</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:410
+msgid ""
+"[CS#1145 Will Belege vollständig haben](../elements/1145.md): Sandra "
+"findet Anhörungsbogen und Bußgeldbescheid eines Verstoßes an einer "
+"Stelle."
+msgstr ""
+"[CS#1145 Wants complete receipts](../elements/1145.md): Sandra finds the "
+"hearing form and the penalty notice of a violation in one place."
+
+#: ../../source/communication-strategy/situation-analysis.md:415
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1443\" data-id=\"1443\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:416
+#: ../../source/communication-strategy/situation-analysis.md:427
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1353)\" data-k=\"pr:1:i1353\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:417
+msgid ""
+"[Die Fahrerin oder der Fahrer muss das Foto eines Strafzettels an die "
+"Fuhrparkleitung schicken können.](../elements/1443.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:419
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1443</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:421
+msgid ""
+"[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
+"Ein Verwarnungsgeld vom Scheibenwischer erreicht Petra am selben Tag "
+"statt beim nächsten Putzen."
+msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): A "
+"warning fine from under the windscreen wiper reaches Petra on the same "
+"day instead of at the next cleaning."
+
+#: ../../source/communication-strategy/situation-analysis.md:422
+#: ../../source/communication-strategy/situation-analysis.md:431
+#: ../../source/communication-strategy/situation-analysis.md:597
+#: ../../source/communication-strategy/situation-analysis.md:610
+#: ../../source/communication-strategy/situation-analysis.md:630
+#: ../../source/communication-strategy/situation-analysis.md:650
+#: ../../source/communication-strategy/situation-analysis.md:670
+#: ../../source/communication-strategy/situation-analysis.md:679
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:426
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1444\" data-id=\"1444\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:428
+msgid ""
+"[Die Fuhrpark-App muss zu jedem eingeschickten Foto die Person nennen, "
+"die es geschickt hat.](../elements/1444.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:430
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1444</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:435
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1445\" data-id=\"1445\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:436
+#: ../../source/communication-strategy/situation-analysis.md:447
+#: ../../source/communication-strategy/situation-analysis.md:456
+#: ../../source/communication-strategy/situation-analysis.md:467
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1355)\" data-k=\"pr:1:i1355\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:437
+msgid ""
+"[Die Fuhrpark-App muss zu Kennzeichen und Tatzeit eines Falls die Buchung"
+" finden, in der die Tatzeit liegt.](../elements/1445.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:439
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1445</span> · "
+"Kano-Kategorie: Begeisterungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:441
+msgid ""
+"[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
+"Petra findet den Fahrer zur Tatzeit in Sekunden statt nach Tagen mit "
+"Excel und Telefon."
+msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
+"Petra finds the driver at the time of the offence in seconds instead of "
+"after days with Excel and phone."
+
+#: ../../source/communication-strategy/situation-analysis.md:446
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1446\" data-id=\"1446\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:448
+msgid ""
+"[Die Fuhrparkleitung muss einen Fall der Fahrerin oder dem Fahrer zur "
+"Tatzeit zuordnen können.](../elements/1446.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:450
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1446</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:455
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1447\" data-id=\"1447\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:457
+msgid ""
+"[Wenn die Fuhrparkleitung einen Fall zuordnet, muss die Fuhrpark-App die "
+"Fahrerin oder den Fahrer innerhalb von 5 Minuten "
+"benachrichtigen.](../elements/1447.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:459
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1447</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:461
+msgid ""
+"[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
+" Dennis erfährt vom Verstoß zuerst selbst, nicht über den Flurfunk."
+msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Dennis learns about the violation first himself, not through office "
+"gossip."
+
+#: ../../source/communication-strategy/situation-analysis.md:466
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1448\" data-id=\"1448\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:468
+msgid ""
+"[Die Fahrerin oder der Fahrer muss auf einen zugeordneten Fall mit „Ich "
+"bin gefahren“ oder „Ich bin nicht gefahren“ antworten "
+"können.](../elements/1448.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:470
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1448</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:472
+msgid ""
+"[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
+" Dennis kann sich äußern, bevor sein Name an die Behörde geht."
+msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Dennis can comment before his name goes to the authority."
+
+#: ../../source/communication-strategy/situation-analysis.md:477
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1449\" data-id=\"1449\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:478
+#: ../../source/communication-strategy/situation-analysis.md:487
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1356)\" data-k=\"pr:1:i1356\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:479
+msgid ""
+"[Wenn zur Tatzeit keine Buchung besteht, muss die Fuhrpark-App die letzte"
+" Buchung davor und die erste danach zeigen.](../elements/1449.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:481
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1449</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:486
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1450\" data-id=\"1450\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:488
+msgid ""
+"[Die Fuhrparkleitung muss aus einem Fall eine Rückfrage an die "
+"Disposition schicken können.](../elements/1450.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:490
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1450</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:495
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1451\" data-id=\"1451\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:496
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1357)\" data-k=\"pr:1:i1357\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:497
+msgid ""
+"[Wenn die Fahrerin oder der Fahrer einen Fall bestreitet, muss die "
+"Fuhrpark-App eine Begründung von mindestens 10 Zeichen "
+"verlangen.](../elements/1451.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:499
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1451</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:501
+msgid ""
+"[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
+" Dennis' Einwand steht schwarz auf weiß neben der Buchung und geht nicht "
+"verloren."
+msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Dennis' objection is written down in black and white next to the booking "
+"and does not get lost."
+
+#: ../../source/communication-strategy/situation-analysis.md:506
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1455\" data-id=\"1455\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:507
+#: ../../source/communication-strategy/situation-analysis.md:516
+#: ../../source/communication-strategy/situation-analysis.md:527
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1360)\" data-k=\"pr:1:i1360\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:508
+msgid ""
+"[Die Fuhrpark-App muss die Angaben zur Fahrerin oder zum Fahrer für die "
+"Antwort an die Bußgeldstelle aus den Stammdaten "
+"vorausfüllen.](../elements/1455.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:510
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1455</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:515
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1456\" data-id=\"1456\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:517
+msgid ""
+"[Die Fuhrparkleitung muss das Datum festhalten können, an dem sie die "
+"Antwort an die Bußgeldstelle geschickt hat.](../elements/1456.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:519
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1456</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:521
+msgid ""
+"[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
+"Petra kann jederzeit belegen, dass sie fristgerecht geantwortet hat."
+msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
+"Petra can prove at any time that she answered in time."
+
+#: ../../source/communication-strategy/situation-analysis.md:526
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1457\" data-id=\"1457\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:528
+msgid ""
+"[Wenn die Fuhrparkleitung eine Antwort an die Bußgeldstelle festhält, "
+"muss die Fuhrpark-App die Buchhaltung mit dem Beleg "
+"benachrichtigen.](../elements/1457.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:530
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1457</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:532
+msgid ""
+"[CS#1145 Will Belege vollständig haben](../elements/1145.md): Sandra "
+"bekommt Betrag und Beleg zusammen und muss nicht nachfragen."
+msgstr ""
+"[CS#1145 Wants complete receipts](../elements/1145.md): Sandra gets the "
+"amount and the receipt together and does not have to ask."
+
+#: ../../source/communication-strategy/situation-analysis.md:537
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1458\" data-id=\"1458\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:538
+#: ../../source/communication-strategy/situation-analysis.md:547
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1361)\" data-k=\"pr:1:i1361\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:539
+msgid ""
+"[Die Fuhrpark-App muss bei jedem Fall zeigen, ob die Buchung zur Tatzeit "
+"eine Privatfahrt war.](../elements/1458.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:541
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1458</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:546
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1459\" data-id=\"1459\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:548
+msgid ""
+"[Wenn ein Verstoß auf einer Privatfahrt geschah, muss die Fuhrpark-App "
+"das Bußgeld als Abzug für die Lohnbuchhaltung "
+"bereitstellen.](../elements/1459.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:550
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1459</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:552
+msgid ""
+"[CS#1143 Will Kosten und Haftung senken](../elements/1143.md): Der "
+"Kurierdienst zahlt kein Bußgeld, das auf einer Privatfahrt entstand."
+msgstr ""
+"[CS#1143 Wants to lower costs and liability](../elements/1143.md): The "
+"courier service does not pay any fine that was caused on a private trip."
+
+#: ../../source/communication-strategy/situation-analysis.md:557
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1460\" data-id=\"1460\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:558
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1362)\" data-k=\"pr:1:i1362\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:559
+msgid ""
+"[Wenn ein Fall drei Arbeitstage vor dem Ende der Antwortfrist noch offen "
+"ist, muss die Fuhrpark-App die Fuhrparkleitung per Push-Nachricht "
+"warnen.](../elements/1460.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:561
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1460</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:563
+msgid ""
+"[CS#1142 Will keinen Ärger mit der Bußgeldstelle](../elements/1142.md): "
+"Petra verpasst keine Frist mehr, auch nicht im Urlaub der Vertretung."
+msgstr ""
+"[CS#1142 Wants no trouble with the fine office](../elements/1142.md): "
+"Petra does not miss any more deadlines, even when her deputy is on "
+"holiday."
+
+#: ../../source/communication-strategy/situation-analysis.md:565
+msgid ""
+"[CS#1143 Will Kosten und Haftung senken](../elements/1143.md): Der "
+"Kurierdienst entgeht einer Fahrtenbuchauflage und ihren Kosten."
+msgstr ""
+"[CS#1143 Wants to lower costs and liability](../elements/1143.md): The "
+"courier service avoids an order to keep a driver's logbook and its costs."
+
+#: ../../source/communication-strategy/situation-analysis.md:570
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1476\" data-id=\"1476\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:571
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1380)\" data-k=\"pr:1:i1380\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:572
+msgid ""
+"[Die Fuhrpark-App muss die Rolle einer Person bei jeder Anmeldung aus dem"
+" Firmenkonto übernehmen.](../elements/1476.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:574
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1476</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:576
+msgid ""
+"[CS#1146 Will die App betreiben, ohne nachts geweckt zu "
+"werden](../elements/1146.md): Felix pflegt Rollen nur an einer Stelle, im"
+" Verzeichnisdienst."
+msgstr ""
+"[CS#1146 Wants to run the app without being woken up at "
+"night](../elements/1146.md): Felix maintains roles in only one place, in "
+"the directory service."
+
+#: ../../source/communication-strategy/situation-analysis.md:581
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1478\" data-id=\"1478\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:582
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1381)\" data-k=\"pr:1:i1381\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:583
+msgid ""
+"[Wenn ein Firmenkonto gesperrt ist, muss die Fuhrpark-App die Anmeldung "
+"innerhalb von 5 Minuten nach der Sperre ablehnen.](../elements/1478.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:585
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1478</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:590
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1462\" data-id=\"1462\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:591
+#: ../../source/communication-strategy/situation-analysis.md:602
+#: ../../source/communication-strategy/situation-analysis.md:615
+#: ../../source/communication-strategy/situation-analysis.md:624
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Basic "
+"Flow #1365)\" data-k=\"pr:2:i1365\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:592
+msgid ""
+"[Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je "
+"Fahrerin und Fahrer auswerten können.](../elements/1462.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:594
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1462</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:596
+msgid ""
+"[CS#1143 Will Kosten und Haftung senken](../elements/1143.md): Heiko "
+"sieht, ob die Zahl der Tempoverstöße sinkt."
+msgstr ""
+"[CS#1143 Wants to lower costs and liability](../elements/1143.md): Heiko "
+"sees whether the number of speeding violations goes down."
+
+#: ../../source/communication-strategy/situation-analysis.md:601
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1463\" data-id=\"1463\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:603
+msgid ""
+"[Die Fuhrpark-App muss die Rangliste der Tempoverstöße mit Namen nur der "
+"Fuhrparkleitung zeigen.](../elements/1463.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:605
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1463</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:607
+msgid ""
+"[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
+" Dennis wird nicht vor dem ganzen Team vorgeführt."
+msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Dennis is not shown up in front of the whole team."
+
+#: ../../source/communication-strategy/situation-analysis.md:609
+msgid ""
+"[CS#1147 Will jede Verarbeitung von Fahrerdaten belegen "
+"können](../elements/1147.md): Der Datenschutz kann zeigen, dass nur eine "
+"Rolle die Namen sieht."
+msgstr ""
+"[CS#1147 Wants to be able to prove every processing of driver "
+"data](../elements/1147.md): Data protection can show that only one role "
+"sees the names."
+
+#: ../../source/communication-strategy/situation-analysis.md:611
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:614
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"rejected\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1464\" data-id=\"1464\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:616
+msgid ""
+"[Die Fuhrpark-App muss allen Beschäftigten die Person mit den meisten "
+"Tempoverstößen des Monats als „Bleifuß des Monats“ "
+"zeigen.](../elements/1464.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:618
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1464</span> · "
+"Kano-Kategorie: indifferentes Merkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:619
+msgid ""
+"<span class=\"c-st\" title=\"rejected\" data-k=\"st:rejected\"><span "
+"class=\"ss\" data-v=\"rejected\"></span><span class=\"proreq-visually-"
+"hidden\">rejected</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:620
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2 (geerbt von Basic Flow "
+"#1365)\" data-k=\"pl:&lt;=v2:i1365\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2 (geerbt von Basic Flow #1365)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:623
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1465\" data-id=\"1465\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:625
+msgid ""
+"[Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je "
+"Fahrerin und Fahrer im Monat ohne Namen zeigen.](../elements/1465.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:627
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1465</span> · "
+"Kano-Kategorie: Leistungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:629
+msgid ""
+"[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
+" Lena sieht, wo das Team steht, ohne dass jemand bloßgestellt wird."
+msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Lena sees where the team stands without anyone being exposed."
+
+#: ../../source/communication-strategy/situation-analysis.md:634
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/1466\" data-"
+"id=\"1466\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:635
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #1366)\" data-k=\"pr:2:i1366\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:636
+msgid ""
+"[Wenn ein Verstoß nach dem Ende eines Monats diesem Monat zugeordnet "
+"wird, muss die Fuhrpark-App den Monat als nachträglich geändert "
+"kennzeichnen.](../elements/1466.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:638
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1466</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:639
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:643
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1467\" data-id=\"1467\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:644
+#: ../../source/communication-strategy/situation-analysis.md:655
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Basic "
+"Flow #1370)\" data-k=\"pr:2:i1370\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:645
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die eigenen Tempoverstöße mit Tatzeit,"
+" Tatort und Betrag sehen können.](../elements/1467.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:647
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1467</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:649
+msgid ""
+"[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
+" Dennis kennt seine Zahlen vor dem Gespräch und wird nicht überrascht."
+msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Dennis knows his figures before the talk and is not taken by surprise."
+
+#: ../../source/communication-strategy/situation-analysis.md:654
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1468\" data-id=\"1468\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:656
+msgid ""
+"[Die Fahrerin oder der Fahrer sollte den Verlauf der eigenen "
+"Tempoverstöße der letzten zwölf Monate sehen "
+"können.](../elements/1468.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:658
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1468</span> · "
+"Kano-Kategorie: Begeisterungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:663
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1469\" data-id=\"1469\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:664
+#: ../../source/communication-strategy/situation-analysis.md:675
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #1371)\" data-k=\"pr:2:i1371\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:665
+msgid ""
+"[Die Fuhrpark-App muss eine Fahrerin oder einen Fahrer nur nach eigener "
+"Zustimmung am Schutzengel des Monats teilnehmen "
+"lassen.](../elements/1469.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:667
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1469</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:669
+msgid ""
+"[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
+" Lena entscheidet selbst, ob ihr Name in der App erscheint."
+msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Lena decides herself whether her name appears in the app."
+
+#: ../../source/communication-strategy/situation-analysis.md:674
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1470\" data-id=\"1470\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:676
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die Teilnahme am Schutzengel des "
+"Monats jederzeit beenden können.](../elements/1470.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:678
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1470</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:683
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1471\" data-id=\"1471\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:684
+#: ../../source/communication-strategy/situation-analysis.md:693
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4 (geerbt von Basic "
+"Flow #1375)\" data-k=\"pr:4:i1375\"><span class=\"proreq-visually-"
+"hidden\">Priorität 4 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:685
+msgid ""
+"[Die Fuhrpark-App muss der Fuhrparkleitung als Kandidaten für den "
+"Schutzengel des Monats nur Teilnehmende ohne Tempoverstoß im Monat "
+"zeigen.](../elements/1471.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:687
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1471</span> · "
+"Kano-Kategorie: Basismerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:692
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1472\" data-id=\"1472\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:694
+msgid ""
+"[Die Fuhrpark-App muss den Schutzengel des Monats allen Beschäftigten "
+"einen Monat lang zeigen.](../elements/1472.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:696
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1472</span> · "
+"Kano-Kategorie: Begeisterungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:698
+msgid ""
+"[CS#1144 Will nicht an den Pranger gestellt werden](../elements/1144.md):"
+" Gelobt wird öffentlich, getadelt wird unter vier Augen."
+msgstr ""
+"[CS#1144 Does not want to be put in the pillory](../elements/1144.md): "
+"Praise is given in public, criticism is given in private."
+
+#: ../../source/communication-strategy/situation-analysis.md:703
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-im=\"not_implemented\" "
+"data-va=\"v:v2\" data-pr=\"4\" data-doc=\"elements/1473\" data-"
+"id=\"1473\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:704
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4 (geerbt von Alternate"
+" Flow #1376)\" data-k=\"pr:4:i1376\"><span class=\"proreq-visually-"
+"hidden\">Priorität 4 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:705
+msgid ""
+"[Die Fuhrparkleitung kann mehrere Teilnehmende zugleich als Schutzengel "
+"des Monats wählen.](../elements/1473.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:707
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-no\">#1473</span> · "
+"Kano-Kategorie: Begeisterungsmerkmal</span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:708
+msgid ""
+"<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span class=\"ss\""
+" data-v=\"idea\"></span><span class=\"proreq-visually-"
+"hidden\">idea</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/situation-analysis.md:709
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2 (geerbt von Alternate Flow "
+"#1376)\" data-k=\"pl:&lt;=v2:i1376\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2 (geerbt von Alternate Flow #1376)</span></span>"
+msgstr ""
+

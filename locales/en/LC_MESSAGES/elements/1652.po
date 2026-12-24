@@ -1,0 +1,56 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1652.md:3
+msgid "ARC5#1652 Buchungsdienst"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1652.md:11
+msgid ""
+"Der Buchungsdienst verwaltet Fahrzeuge, Buchungen, Reservierungen und "
+"Rückgaben. Er beantwortet die Frage „Wer hatte das Fahrzeug zu dieser "
+"Zeit?“ für den Belegdienst (ARC5#1653)."
+msgstr ""
+"The booking service manages vehicles, bookings, reservations and returns."
+" It answers the question “Who had the vehicle at this time?” for the "
+"receipt service (ARC5#1653)."
+
+#: ../../../../../elements/1000-1999/1652.md:13
+msgid ""
+"**Er verbirgt:** wie Buchungen ohne Netz nachträglich eingespielt und "
+"Konflikte gelöst werden (ARC9#1685)."
+msgstr ""
+"**It hides:** how bookings made without a network are added later and how"
+" conflicts are solved (ARC9#1685)."
+
+#: ../../../../../elements/1000-1999/1652.md:15
+msgid ""
+"Er ist der einzige Baustein, der eine Buchung einem Namen zuordnet. Der "
+"Auswertungsdienst bekommt von ihm nur Pseudonyme (RQ#1669)."
+msgstr ""
+"It is the only building block that links a booking to a name. The "
+"evaluation service gets only pseudonyms from it (RQ#1669)."
+
+#: ../../source/elements/1652.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

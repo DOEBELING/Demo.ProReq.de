@@ -1,0 +1,146 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1681.md:3
+msgid "ARC9#1681 Texterkennung über einen EU-Dienst statt auf dem Gerät"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1681.md:10
+msgid "Kontext"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1681.md:12
+msgid ""
+"Die Fuhrparkleitung fotografiert Strafzettel mit dem Smartphone "
+"(EV#1029). Die App soll Kennzeichen, Tatzeit, Aktenzeichen und Frist aus "
+"dem Foto lesen. Bescheide kommen von vielen Bußgeldstellen mit "
+"verschiedenen Formularen."
+msgstr ""
+"Fleet management photographs tickets with the smartphone (EV#1029). The "
+"app should read the licence plate, the time of the offence, the file "
+"number and the deadline from the photo. Notices come from many fine "
+"offices with different forms."
+
+#: ../../../../../elements/1000-1999/1681.md:14
+msgid "Entscheidungstreiber"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1681.md:16
+msgid "Personendaten liegen im Rechenzentrum des Kurierdienstes (RQ#1610)."
+msgstr "Personal data is stored in the courier service's data centre (RQ#1610)."
+
+#: ../../../../../elements/1000-1999/1681.md:17
+msgid "Fotos dienen nur dem festgelegten Zweck (RQ#1611)."
+msgstr "Photos serve only the set purpose (RQ#1611)."
+
+#: ../../../../../elements/1000-1999/1681.md:18
+msgid "Fotos sind verschlüsselt gespeichert (RQ#1638)."
+msgstr "Photos are stored encrypted (RQ#1638)."
+
+#: ../../../../../elements/1000-1999/1681.md:19
+msgid ""
+"Die Erkennung muss so gut sein, dass die Fuhrparkleitung selten von Hand "
+"nachträgt."
+msgstr ""
+"The recognition must be good enough that fleet management rarely has to "
+"add data by hand."
+
+#: ../../../../../elements/1000-1999/1681.md:21
+msgid "Optionen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1681.md:23
+msgid "**A:** Texterkennung auf dem Smartphone mit der Bibliothek der Plattform."
+msgstr "**A:** Text recognition on the smartphone with the platform's library."
+
+#: ../../../../../elements/1000-1999/1681.md:24
+msgid ""
+"**B:** Texterkennung über einen Dienst mit Rechenzentren nur in der EU, "
+"mit Vertrag zur Auftragsverarbeitung."
+msgstr ""
+"**B:** Text recognition (OCR) through a service with data centres only in"
+" the EU, with a data processing agreement."
+
+#: ../../../../../elements/1000-1999/1681.md:25
+msgid "**C:** eine eigene Texterkennung im Rechenzentrum des Kurierdienstes."
+msgstr "**C:** its own text recognition in the data centre of the courier service."
+
+#: ../../../../../elements/1000-1999/1681.md:27
+msgid "Entscheidung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1681.md:29
+#, python-format
+msgid ""
+"B. Im Test mit 40 alten Bescheiden las der EU-Dienst 96 % der Felder "
+"richtig, die Erkennung auf dem Gerät nur 71 %. Die Tatzeit war auf dem "
+"Gerät besonders oft falsch, und die Tatzeit entscheidet über den Fahrer."
+msgstr ""
+"B. In a test with 40 old notices, the EU service read 96 % of the fields "
+"correctly, the recognition on the device only 71 %. On the device, the "
+"time of the offence was wrong especially often, and the time of the "
+"offence decides who the driver is."
+
+#: ../../../../../elements/1000-1999/1681.md:31
+msgid ""
+"A verliert bei der Qualität der Erkennung. C verliert bei den Kosten: "
+"Eigene Modelle für Formulare zu trainieren, lohnt sich bei etwa 40 "
+"Bescheiden im Monat nicht. Die Datenschutzbeauftragte Dr. Miriam Sauer "
+"(PE#1112) hat B im Workshop zur DSFA geprüft (EV#1027). Bedingungen: Der "
+"Dienst speichert nichts, und die App entfernt die EXIF-Daten vorher "
+"(RQ#1662)."
+msgstr ""
+"A loses on the quality of the recognition. C loses on cost: training our "
+"own models for forms does not pay off at about 40 notices a month. The "
+"data protection officer Dr. Miriam Sauer (PE#1112) checked B in the "
+"workshop on the DPIA (EV#1027). Conditions: the service stores nothing, "
+"and the app removes the EXIF data first (RQ#1662)."
+
+#: ../../../../../elements/1000-1999/1681.md:33
+msgid "Konsequenzen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1681.md:35
+#, python-format
+msgid "Gut: Die Fuhrparkleitung trägt bei 96 % der Felder nichts von Hand ein."
+msgstr "Good: fleet management enters nothing by hand for 96 % of the fields."
+
+#: ../../../../../elements/1000-1999/1681.md:36
+msgid ""
+"Schlecht: Das Foto verlässt für Sekunden das Rechenzentrum des "
+"Kurierdienstes. Das ist eine Ausnahme von der Vorgabe zum Speicherort "
+"(RQ#1610), die die Geschäftsführung freigegeben hat (CO#1701)."
+msgstr ""
+"Bad: for a few seconds the photo leaves the courier service's data "
+"centre. This is an exception to the rule on the storage location "
+"(RQ#1610), which the management has approved (CO#1701)."
+
+#: ../../../../../elements/1000-1999/1681.md:37
+msgid ""
+"Schlecht: Ohne den Dienst muss die Fuhrparkleitung alle Felder von Hand "
+"eintragen."
+msgstr "Bad: without the service, fleet management must enter all fields by hand."
+
+#: ../../source/elements/1681.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

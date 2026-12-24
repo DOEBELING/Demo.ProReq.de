@@ -1,0 +1,285 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/slices/1577.md:3
+msgid "SL#1577 Unlesbare Fotos und Folgebriefe"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1577.md:13
+#: ../../source/project-management/slices/1577.md:83
+msgid ""
+"Petra tippt die Angaben eines unlesbaren Fotos ein und hängt Folgebriefe "
+"an bestehende Fälle."
+msgstr ""
+"Petra types in the details of an unreadable photo and attaches follow-up "
+"letters to existing cases."
+
+#: ../../source/project-management/slices/1577.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:18
+msgid "Größe (Personentage)"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:19
+msgid "3.0"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:20
+msgid "Ticket"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:21
+msgid "<https://github.com/example-bleifuss/fuhrpark-app/issues/33>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:24
+msgid "Anforderungen der abgedeckten Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:38
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1440\" data-id=\"1440\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:39
+#: ../../source/project-management/slices/1577.md:48
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1351)\" data-k=\"pr:1:i1351\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:40
+msgid ""
+"[Wenn die Texterkennung keine Tatzeit findet, muss die Fuhrpark-App die "
+"Fuhrparkleitung innerhalb von 10 Sekunden darauf "
+"hinweisen.](../../elements/1440.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:42
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1440</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:43
+#: ../../source/project-management/slices/1577.md:52
+#: ../../source/project-management/slices/1577.md:61
+#: ../../source/project-management/slices/1577.md:104
+#: ../../source/project-management/slices/1577.md:115
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:44
+#: ../../source/project-management/slices/1577.md:53
+#: ../../source/project-management/slices/1577.md:62
+#: ../../source/project-management/slices/1577.md:105
+#: ../../source/project-management/slices/1577.md:116
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:45
+#: ../../source/project-management/slices/1577.md:54
+#: ../../source/project-management/slices/1577.md:63
+#: ../../source/project-management/slices/1577.md:106
+#: ../../source/project-management/slices/1577.md:117
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:46
+#: ../../source/project-management/slices/1577.md:55
+#: ../../source/project-management/slices/1577.md:64
+#: ../../source/project-management/slices/1577.md:107
+#: ../../source/project-management/slices/1577.md:118
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:47
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1441\" data-id=\"1441\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:49
+msgid ""
+"[Die Fuhrparkleitung muss Kennzeichen, Tatzeit, Tatort und Art des "
+"Verstoßes von Hand eingeben können.](../../elements/1441.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:51
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1441</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:56
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1442\" data-id=\"1442\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:57
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1352)\" data-k=\"pr:1:i1352\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:58
+msgid ""
+"[Wenn ein Strafzettel dasselbe Aktenzeichen wie ein bestehender Fall "
+"trägt, muss die Fuhrpark-App ihn diesem Fall "
+"zuordnen.](../../elements/1442.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:60
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1442</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:71
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:79
+msgid ""
+"**Größe:** 3 Personentage · **Ticket:** <https://github.com/example-"
+"bleifuss/fuhrpark-app/issues/33>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:81
+msgid "Umfang"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:85
+msgid "Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:97
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1351\" data-id=\"1351\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:98
+#: ../../source/project-management/slices/1577.md:109
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:99
+msgid "[Foto ist nicht lesbar](../../elements/1351.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:101
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1351</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:103
+#: ../../source/project-management/slices/1577.md:114
+msgid "ganzer Flow"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:108
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1352\" data-id=\"1352\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:110
+msgid "[Folgebrief zu einem bestehenden Fall](../../elements/1352.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:112
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1352</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:123
+msgid "Implementierung der Flows: 2 not implemented."
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:125
+msgid "Akzeptanzkriterien"
+msgstr ""
+
+#: ../../source/project-management/slices/1577.md:127
+#, python-brace-format
+msgid ""
+"{need}`TC#1513 [[title]] <1513>`. Erwartet: Höchstens 10 Sekunden nach "
+"dem Hochladen zeigt die App den Hinweis und die Felder für die Eingabe "
+"von Hand. Der Fall wird mit den eingetippten Angaben gespeichert."
+msgstr ""
+"{need}`TC#1513 [[title]] <1513>`. Expected: At most 10 seconds after the "
+"upload, the app shows the notice and the fields for entering data by "
+"hand. The case is saved with the typed details."
+
+#: ../../source/project-management/slices/1577.md:128
+#, python-brace-format
+msgid ""
+"{need}`TC#1514 [[title]] <1514>`. Erwartet: Die App legt keinen neuen "
+"Fall an. Der bestehende Fall hat zwei Belege."
+msgstr ""
+"{need}`TC#1514 [[title]] <1514>`. Expected: the app does not create a new"
+" case. The existing case has two receipts."
+
+#: ../../source/project-management/slices/1577.md:130
+msgid ""
+"Zum Teilen, Zusammenlegen oder neu Schätzen dieses Slices den Auftrag in "
+"ein Ticket schreiben, z. B. „Teile SL#1577 in zwei Slices“."
+msgstr ""
+

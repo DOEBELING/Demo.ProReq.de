@@ -1,0 +1,1371 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/roles/business-analysis/business-analyst.md:3
+msgid "Business Analyst"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:22
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-"
+"kd=\"business_opportunity\" data-pr=\"none\" data-doc=\"elements/1213\" "
+"data-id=\"1213\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:23
+#: ../../source/roles/business-analysis/business-analyst.md:46
+#: ../../source/roles/business-analysis/business-analyst.md:55
+#: ../../source/roles/business-analysis/business-analyst.md:64
+#: ../../source/roles/business-analysis/business-analyst.md:92
+#: ../../source/roles/business-analysis/business-analyst.md:105
+#: ../../source/roles/business-analysis/business-analyst.md:118
+#: ../../source/roles/business-analysis/business-analyst.md:131
+#: ../../source/roles/business-analysis/business-analyst.md:144
+#: ../../source/roles/business-analysis/business-analyst.md:157
+#: ../../source/roles/business-analysis/business-analyst.md:207
+#: ../../source/roles/business-analysis/business-analyst.md:216
+#: ../../source/roles/business-analysis/business-analyst.md:225
+#: ../../source/roles/business-analysis/business-analyst.md:248
+#: ../../source/roles/business-analysis/business-analyst.md:255
+#: ../../source/roles/business-analysis/business-analyst.md:262
+#: ../../source/roles/business-analysis/business-analyst.md:269
+#: ../../source/roles/business-analysis/business-analyst.md:276
+#: ../../source/roles/business-analysis/business-analyst.md:283
+#: ../../source/roles/business-analysis/business-analyst.md:290
+#: ../../source/roles/business-analysis/business-analyst.md:297
+#: ../../source/roles/business-analysis/business-analyst.md:304
+#: ../../source/roles/business-analysis/business-analyst.md:311
+#: ../../source/roles/business-analysis/business-analyst.md:318
+#: ../../source/roles/business-analysis/business-analyst.md:351
+#: ../../source/roles/business-analysis/business-analyst.md:358
+#: ../../source/roles/business-analysis/business-analyst.md:365
+#: ../../source/roles/business-analysis/business-analyst.md:372
+#: ../../source/roles/business-analysis/business-analyst.md:386
+#: ../../source/roles/business-analysis/business-analyst.md:393
+#: ../../source/roles/business-analysis/business-analyst.md:407
+#: ../../source/roles/business-analysis/business-analyst.md:414
+#: ../../source/roles/business-analysis/business-analyst.md:421
+#: ../../source/roles/business-analysis/business-analyst.md:428
+#: ../../source/roles/business-analysis/business-analyst.md:456
+#: ../../source/roles/business-analysis/business-analyst.md:463
+#: ../../source/roles/business-analysis/business-analyst.md:477
+#: ../../source/roles/business-analysis/business-analyst.md:491
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:24
+msgid ""
+"[Daten der Buchungen zeigen den wahren Bedarf an "
+"Fahrzeugen](../../elements/1213.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:26
+msgid ""
+"<span class=\"tb-sl\">Geschäftschance <span class=\"tb-"
+"no\">#1213</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:27
+#: ../../source/roles/business-analysis/business-analyst.md:50
+#: ../../source/roles/business-analysis/business-analyst.md:59
+#: ../../source/roles/business-analysis/business-analyst.md:68
+#: ../../source/roles/business-analysis/business-analyst.md:520
+#: ../../source/roles/business-analysis/business-analyst.md:529
+#: ../../source/roles/business-analysis/business-analyst.md:538
+#: ../../source/roles/business-analysis/business-analyst.md:547
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:28
+#: ../../source/roles/business-analysis/business-analyst.md:51
+#: ../../source/roles/business-analysis/business-analyst.md:60
+#: ../../source/roles/business-analysis/business-analyst.md:69
+#: ../../source/roles/business-analysis/business-analyst.md:212
+#: ../../source/roles/business-analysis/business-analyst.md:221
+#: ../../source/roles/business-analysis/business-analyst.md:230
+#: ../../source/roles/business-analysis/business-analyst.md:521
+#: ../../source/roles/business-analysis/business-analyst.md:530
+#: ../../source/roles/business-analysis/business-analyst.md:539
+#: ../../source/roles/business-analysis/business-analyst.md:548
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:29
+#: ../../source/roles/business-analysis/business-analyst.md:52
+#: ../../source/roles/business-analysis/business-analyst.md:61
+#: ../../source/roles/business-analysis/business-analyst.md:70
+#: ../../source/roles/business-analysis/business-analyst.md:195
+#: ../../source/roles/business-analysis/business-analyst.md:204
+#: ../../source/roles/business-analysis/business-analyst.md:213
+#: ../../source/roles/business-analysis/business-analyst.md:222
+#: ../../source/roles/business-analysis/business-analyst.md:231
+#: ../../source/roles/business-analysis/business-analyst.md:522
+#: ../../source/roles/business-analysis/business-analyst.md:531
+#: ../../source/roles/business-analysis/business-analyst.md:540
+#: ../../source/roles/business-analysis/business-analyst.md:549
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:30
+msgid ""
+"<span class=\"c-co\" title=\"Open business opportunity\" "
+"data-k=\"cs:business_opportunity:occurred:0\"><span class=\"cs\" "
+"data-c=\"chance\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 "
+"3.8-10.2 10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span><span class=\"proreq-visually-hidden\">Open business"
+" opportunity</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:45
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-"
+"kd=\"business_problem\" data-pr=\"none\" data-doc=\"elements/1210\" data-"
+"id=\"1210\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:47
+msgid "[Strafzettel erreichen den Fahrer zu spät](../../elements/1210.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:49
+msgid ""
+"<span class=\"tb-sl\">Geschäftsproblem <span class=\"tb-"
+"no\">#1210</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:53
+#: ../../source/roles/business-analysis/business-analyst.md:62
+#: ../../source/roles/business-analysis/business-analyst.md:71
+msgid ""
+"<span class=\"c-co\" title=\"Open business problem\" "
+"data-k=\"cs:business_problem:occurred:0\"><span class=\"cs\" "
+"data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.2 13.9 6.3 17.5 3.2 17 7.6 22.1 6.4 "
+"18.7 10.4 22.4 12 18.7 13.6 22.1 17.6 17 16.4 17.5 20.8 13.9 17.7 12 22.8"
+" 10.1 17.7 6.5 20.8 7 16.4 1.9 17.6 5.3 13.6 1.6 12 5.3 10.4 1.9 6.4 7 "
+"7.6 6.5 3.2 10.1 6.3z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">Open business problem</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:54
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-"
+"kd=\"business_problem\" data-pr=\"none\" data-doc=\"elements/1211\" data-"
+"id=\"1211\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:56
+msgid "[Fahrzeuge stehen, während andere suchen](../../elements/1211.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:58
+msgid ""
+"<span class=\"tb-sl\">Geschäftsproblem <span class=\"tb-"
+"no\">#1211</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:63
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-"
+"kd=\"business_problem\" data-pr=\"none\" data-doc=\"elements/1212\" data-"
+"id=\"1212\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:65
+msgid "[Tempoverstöße sind ein Kostentreiber](../../elements/1212.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:67
+msgid ""
+"<span class=\"tb-sl\">Geschäftsproblem <span class=\"tb-"
+"no\">#1212</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:91
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1220\" data-id=\"1220\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:93
+msgid ""
+"[Der Fahrer ist innerhalb von 5 Arbeitstagen "
+"benannt](../../elements/1220.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:95
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1220</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:96
+#: ../../source/roles/business-analysis/business-analyst.md:99
+#: ../../source/roles/business-analysis/business-analyst.md:109
+#: ../../source/roles/business-analysis/business-analyst.md:112
+#: ../../source/roles/business-analysis/business-analyst.md:122
+#: ../../source/roles/business-analysis/business-analyst.md:125
+#: ../../source/roles/business-analysis/business-analyst.md:135
+#: ../../source/roles/business-analysis/business-analyst.md:138
+#: ../../source/roles/business-analysis/business-analyst.md:148
+#: ../../source/roles/business-analysis/business-analyst.md:151
+#: ../../source/roles/business-analysis/business-analyst.md:161
+#: ../../source/roles/business-analysis/business-analyst.md:164
+msgid "<span class=\"c-gl\"><span class=\"c-gap\">–</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:98
+#: ../../source/roles/business-analysis/business-analyst.md:111
+#: ../../source/roles/business-analysis/business-analyst.md:124
+#: ../../source/roles/business-analysis/business-analyst.md:137
+#: ../../source/roles/business-analysis/business-analyst.md:150
+#: ../../source/roles/business-analysis/business-analyst.md:163
+msgid "<span class=\"tb-sl\">Termin</span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:101
+#: ../../source/roles/business-analysis/business-analyst.md:114
+#: ../../source/roles/business-analysis/business-analyst.md:127
+#: ../../source/roles/business-analysis/business-analyst.md:140
+#: ../../source/roles/business-analysis/business-analyst.md:153
+#: ../../source/roles/business-analysis/business-analyst.md:166
+msgid "<span class=\"tb-sl\">Messgröße</span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:102
+#: ../../source/roles/business-analysis/business-analyst.md:115
+#: ../../source/roles/business-analysis/business-analyst.md:128
+#: ../../source/roles/business-analysis/business-analyst.md:141
+#: ../../source/roles/business-analysis/business-analyst.md:167
+#: ../../source/roles/business-analysis/business-analyst.md:193
+#: ../../source/roles/business-analysis/business-analyst.md:202
+#: ../../source/roles/business-analysis/business-analyst.md:211
+#: ../../source/roles/business-analysis/business-analyst.md:220
+#: ../../source/roles/business-analysis/business-analyst.md:252
+#: ../../source/roles/business-analysis/business-analyst.md:259
+#: ../../source/roles/business-analysis/business-analyst.md:266
+#: ../../source/roles/business-analysis/business-analyst.md:273
+#: ../../source/roles/business-analysis/business-analyst.md:280
+#: ../../source/roles/business-analysis/business-analyst.md:287
+#: ../../source/roles/business-analysis/business-analyst.md:294
+#: ../../source/roles/business-analysis/business-analyst.md:301
+#: ../../source/roles/business-analysis/business-analyst.md:348
+#: ../../source/roles/business-analysis/business-analyst.md:355
+#: ../../source/roles/business-analysis/business-analyst.md:362
+#: ../../source/roles/business-analysis/business-analyst.md:369
+#: ../../source/roles/business-analysis/business-analyst.md:376
+#: ../../source/roles/business-analysis/business-analyst.md:383
+#: ../../source/roles/business-analysis/business-analyst.md:390
+#: ../../source/roles/business-analysis/business-analyst.md:397
+#: ../../source/roles/business-analysis/business-analyst.md:404
+#: ../../source/roles/business-analysis/business-analyst.md:411
+#: ../../source/roles/business-analysis/business-analyst.md:418
+#: ../../source/roles/business-analysis/business-analyst.md:425
+#: ../../source/roles/business-analysis/business-analyst.md:432
+#: ../../source/roles/business-analysis/business-analyst.md:439
+#: ../../source/roles/business-analysis/business-analyst.md:446
+#: ../../source/roles/business-analysis/business-analyst.md:453
+#: ../../source/roles/business-analysis/business-analyst.md:460
+#: ../../source/roles/business-analysis/business-analyst.md:467
+#: ../../source/roles/business-analysis/business-analyst.md:474
+#: ../../source/roles/business-analysis/business-analyst.md:481
+#: ../../source/roles/business-analysis/business-analyst.md:488
+#: ../../source/roles/business-analysis/business-analyst.md:495
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:103
+#: ../../source/roles/business-analysis/business-analyst.md:116
+#: ../../source/roles/business-analysis/business-analyst.md:129
+#: ../../source/roles/business-analysis/business-analyst.md:142
+#: ../../source/roles/business-analysis/business-analyst.md:155
+#: ../../source/roles/business-analysis/business-analyst.md:168
+#: ../../source/roles/business-analysis/business-analyst.md:196
+#: ../../source/roles/business-analysis/business-analyst.md:205
+#: ../../source/roles/business-analysis/business-analyst.md:214
+#: ../../source/roles/business-analysis/business-analyst.md:223
+#: ../../source/roles/business-analysis/business-analyst.md:232
+#: ../../source/roles/business-analysis/business-analyst.md:253
+#: ../../source/roles/business-analysis/business-analyst.md:274
+#: ../../source/roles/business-analysis/business-analyst.md:281
+#: ../../source/roles/business-analysis/business-analyst.md:288
+#: ../../source/roles/business-analysis/business-analyst.md:295
+#: ../../source/roles/business-analysis/business-analyst.md:302
+#: ../../source/roles/business-analysis/business-analyst.md:309
+#: ../../source/roles/business-analysis/business-analyst.md:316
+#: ../../source/roles/business-analysis/business-analyst.md:323
+#: ../../source/roles/business-analysis/business-analyst.md:356
+#: ../../source/roles/business-analysis/business-analyst.md:363
+#: ../../source/roles/business-analysis/business-analyst.md:370
+#: ../../source/roles/business-analysis/business-analyst.md:377
+#: ../../source/roles/business-analysis/business-analyst.md:384
+#: ../../source/roles/business-analysis/business-analyst.md:391
+#: ../../source/roles/business-analysis/business-analyst.md:398
+#: ../../source/roles/business-analysis/business-analyst.md:412
+#: ../../source/roles/business-analysis/business-analyst.md:419
+#: ../../source/roles/business-analysis/business-analyst.md:426
+#: ../../source/roles/business-analysis/business-analyst.md:433
+#: ../../source/roles/business-analysis/business-analyst.md:440
+#: ../../source/roles/business-analysis/business-analyst.md:447
+#: ../../source/roles/business-analysis/business-analyst.md:454
+#: ../../source/roles/business-analysis/business-analyst.md:461
+#: ../../source/roles/business-analysis/business-analyst.md:468
+#: ../../source/roles/business-analysis/business-analyst.md:475
+#: ../../source/roles/business-analysis/business-analyst.md:482
+#: ../../source/roles/business-analysis/business-analyst.md:489
+#: ../../source/roles/business-analysis/business-analyst.md:496
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:104
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1221\" data-id=\"1221\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:106
+msgid ""
+"[Der Kurierdienst bekommt keine "
+"Fahrtenbuchauflage](../../elements/1221.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:108
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1221</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:117
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1222\" data-id=\"1222\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:119
+msgid "[Ein Drittel weniger Tempoverstöße](../../elements/1222.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:121
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1222</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:130
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1223\" data-id=\"1223\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:132
+msgid "[Niemand sucht mehr nach Schlüssel oder Fahrzeug](../../elements/1223.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:134
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1223</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:143
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"none\" data-"
+"doc=\"elements/1224\" data-id=\"1224\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:145
+msgid "[Der Fuhrpark hat die richtige Größe](../../elements/1224.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:147
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1224</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:154
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:156
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1225\" data-id=\"1225\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:158
+msgid "[Jedes Bußgeld ist vollständig belegt](../../elements/1225.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:160
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1225</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:188
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"now\" data-"
+"pr=\"1\" data-doc=\"elements/1202\" data-id=\"1202\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"business_process\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:189
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Use Case "
+"#1320)\" data-k=\"pr:1:i1320\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:190
+msgid "[Fahrzeugvergabe mit der App](../../elements/1202.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:192
+msgid ""
+"<span class=\"tb-sl\">Soll-Prozess <span class=\"tb-"
+"no\">#1202</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:194
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1 (geerbt von Use Case "
+"#1323)\" data-k=\"pl:&lt;=v1:i1323\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v1 (geerbt von Use Case #1323)</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:197
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"now\" data-"
+"pr=\"1\" data-doc=\"elements/1204\" data-id=\"1204\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"business_process\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:198
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Use Case "
+"#1324)\" data-k=\"pr:1:i1324\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:199
+msgid "[Bußgeldbearbeitung mit der App](../../elements/1204.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:201
+msgid ""
+"<span class=\"tb-sl\">Soll-Prozess <span class=\"tb-"
+"no\">#1204</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:203
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1 (geerbt von Use Case "
+"#1326)\" data-k=\"pl:&lt;=v1:i1326\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">≤ v1</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v1 (geerbt von Use Case #1326)</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:206
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"none\" data-"
+"pr=\"none\" data-doc=\"elements/1201\" data-id=\"1201\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"business_process\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:208
+msgid "[Fahrzeugvergabe heute](../../elements/1201.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:210
+msgid ""
+"<span class=\"tb-sl\">Ist-Prozess <span class=\"tb-"
+"no\">#1201</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:215
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"none\" data-"
+"pr=\"none\" data-doc=\"elements/1203\" data-id=\"1203\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"business_process\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:217
+msgid "[Bußgeldbearbeitung heute](../../elements/1203.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:219
+msgid ""
+"<span class=\"tb-sl\">Ist-Prozess <span class=\"tb-"
+"no\">#1203</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:224
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-va=\"none\" "
+"data-pr=\"none\" data-doc=\"elements/1205\" data-id=\"1205\"></span><span"
+" class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"business_process\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:226
+msgid "[Führerscheinkontrolle](../../elements/1205.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:228
+msgid ""
+"<span class=\"tb-sl\">Ist-Prozess <span class=\"tb-"
+"no\">#1205</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:229
+#: ../../source/roles/business-analysis/business-analyst.md:308
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:247
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1230\" data-id=\"1230\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"rule\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:249
+msgid ""
+"[Eine Buchung muss spätestens 12 Stunden nach ihrem Beginn "
+"enden.](../../elements/1230.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:251
+msgid ""
+"<span class=\"tb-sl\">Geschäftsregel <span class=\"tb-"
+"no\">#1230</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:254
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-co=\"o\" data-"
+"pr=\"none\" data-doc=\"elements/1231\" data-id=\"1231\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-rule\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:256
+msgid ""
+"[Wer ein Fahrzeug bucht, muss eine Führerscheinkontrolle haben, die "
+"höchstens 6 Monate alt ist.](../../elements/1231.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:258
+msgid ""
+"<span class=\"tb-sl\">Geschäftsregel <span class=\"tb-"
+"no\">#1231</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:260
+#: ../../source/roles/business-analysis/business-analyst.md:267
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1291.html\" title=\"1 Offener "
+"Punkt\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">1 Offener "
+"Punkt</span></a>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:261
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-co=\"o\" data-"
+"pr=\"none\" data-doc=\"elements/1232\" data-id=\"1232\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-rule\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:263
+msgid ""
+"[Die Fuhrparkleitung muss den Führerschein jeder Fahrerin und jedes "
+"Fahrers spätestens alle 6 Monate kontrollieren.](../../elements/1232.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:265
+msgid ""
+"<span class=\"tb-sl\">Geschäftsregel <span class=\"tb-"
+"no\">#1232</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:268
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1233\" data-id=\"1233\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"rule\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:270
+msgid ""
+"[Als Fahrer zur Tatzeit muss die Person gelten, deren Buchung des "
+"Fahrzeugs die Tatzeit umfasst.](../../elements/1233.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:272
+msgid ""
+"<span class=\"tb-sl\">Geschäftsregel <span class=\"tb-"
+"no\">#1233</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:275
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1234\" data-id=\"1234\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"rule\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:277
+msgid ""
+"[Wenn ein Verstoß auf einer Privatfahrt geschieht, muss die Fahrerin oder"
+" der Fahrer das Bußgeld selbst zahlen.](../../elements/1234.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:279
+msgid ""
+"<span class=\"tb-sl\">Geschäftsregel <span class=\"tb-"
+"no\">#1234</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:282
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1235\" data-id=\"1235\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"rule\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:284
+msgid ""
+"[Wenn niemand das Fahrzeug 30 Minuten nach Beginn der Reservierung "
+"übernommen hat, muss die Reservierung verfallen.](../../elements/1235.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:286
+msgid ""
+"<span class=\"tb-sl\">Geschäftsregel <span class=\"tb-"
+"no\">#1235</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:289
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1236\" data-id=\"1236\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"rule\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:291
+msgid ""
+"[Wenn ein Anhörungsbogen eingeht, muss die Fuhrparkleitung den Fahrer zur"
+" Tatzeit innerhalb von 5 Arbeitstagen der Bußgeldstelle "
+"benennen.](../../elements/1236.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:293
+msgid ""
+"<span class=\"tb-sl\">Geschäftsregel <span class=\"tb-"
+"no\">#1236</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:296
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1237\" data-id=\"1237\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"rule\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:298
+msgid ""
+"[Die Fuhrparkleitung muss zu jedem Verstoß das Schreiben der "
+"Bußgeldstelle als Beleg ablegen.](../../elements/1237.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:300
+msgid ""
+"<span class=\"tb-sl\">Geschäftsregel <span class=\"tb-"
+"no\">#1237</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:303
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-pr=\"none\" "
+"data-doc=\"elements/1238\" data-id=\"1238\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-rule\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:305
+msgid ""
+"[Wenn eine Kundentour und eine Privatfahrt dasselbe Fahrzeug zur selben "
+"Zeit brauchen, muss die Kundentour Vorrang "
+"haben.](../../elements/1238.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:307
+msgid ""
+"<span class=\"tb-sl\">Geschäftsregel <span class=\"tb-"
+"no\">#1238</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:310
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-pr=\"none\" data-"
+"doc=\"elements/1239\" data-id=\"1239\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"rule\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:312
+msgid ""
+"[Wer ein Fahrzeug zurückgibt, sollte mindestens ein Viertel Tankfüllung "
+"oder 25 % Akkuladung im Fahrzeug lassen.](../../elements/1239.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:314
+msgid ""
+"<span class=\"tb-sl\">Geschäftsregel <span class=\"tb-"
+"no\">#1239</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:315
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:317
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-pr=\"none\" data-"
+"doc=\"elements/1240\" data-id=\"1240\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"rule\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:319
+msgid ""
+"[Eine Fahrerin oder ein Fahrer sollte höchstens eine Privatfahrt pro "
+"Woche buchen.](../../elements/1240.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:321
+msgid ""
+"<span class=\"tb-sl\">Geschäftsregel <span class=\"tb-"
+"no\">#1240</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:322
+msgid ""
+"<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span class=\"ss\""
+" data-v=\"idea\"></span><span class=\"proreq-visually-"
+"hidden\">idea</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:343
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-co=\"o\" "
+"data-pr=\"1\" data-doc=\"elements/1120\" data-id=\"1120\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:344
+#: ../../source/roles/business-analysis/business-analyst.md:379
+#: ../../source/roles/business-analysis/business-analyst.md:400
+#: ../../source/roles/business-analysis/business-analyst.md:435
+#: ../../source/roles/business-analysis/business-analyst.md:442
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:345
+msgid "[Kurierfahrerinnen und Kurierfahrer](../../elements/1120.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:347
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1120</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:349
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1052.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:350
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1130\" data-id=\"1130\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:352
+msgid "[Sofort ein freies Fahrzeug finden](../../elements/1130.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:354
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1130</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:357
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1134\" data-id=\"1134\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:359
+msgid "[Fair und nachvollziehbar behandelt werden](../../elements/1134.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:361
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1134</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:364
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1140\" data-id=\"1140\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:366
+msgid ""
+"[Will pünktlich zur Tour, ohne Schlüssel zu "
+"suchen](../../elements/1140.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:368
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1140</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:371
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1144\" data-id=\"1144\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:373
+msgid "[Will nicht an den Pranger gestellt werden](../../elements/1144.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:375
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1144</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:378
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"1\" "
+"data-doc=\"elements/1121\" data-id=\"1121\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:380
+msgid "[Disposition](../../elements/1121.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:382
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1121</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:385
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1131\" data-id=\"1131\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:387
+msgid "[Wissen, wer welches Fahrzeug hat](../../elements/1131.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:389
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1131</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:392
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1141\" data-id=\"1141\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:394
+msgid "[Will den Überblick, ohne herumzutelefonieren](../../elements/1141.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:396
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1141</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:399
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-co=\"o\" "
+"data-pr=\"1\" data-doc=\"elements/1122\" data-id=\"1122\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:401
+msgid "[Fuhrparkleitung](../../elements/1122.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:403
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1122</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:405
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1050.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:406
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1132\" data-id=\"1132\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:408
+msgid ""
+"[Strafzettel fristgerecht dem richtigen Fahrer "
+"zuordnen](../../elements/1132.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:410
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1132</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:413
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1133\" data-id=\"1133\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:415
+msgid "[Weniger Bußgelder zahlen](../../elements/1133.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:417
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1133</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:420
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1142\" data-id=\"1142\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:422
+msgid "[Will keinen Ärger mit der Bußgeldstelle](../../elements/1142.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:424
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1142</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:427
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1143\" data-id=\"1143\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:429
+msgid "[Will Kosten und Haftung senken](../../elements/1143.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:431
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1143</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:434
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"1\" "
+"data-doc=\"elements/1123\" data-id=\"1123\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:436
+msgid "[Geschäftsführung](../../elements/1123.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:438
+msgid ""
+"<span class=\"tb-sl\">Indirekter Bedarfsträger <span class=\"tb-"
+"no\">#1123</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:441
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"1\" "
+"data-doc=\"elements/1124\" data-id=\"1124\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:443
+msgid "[Betriebsrat](../../elements/1124.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:445
+msgid ""
+"<span class=\"tb-sl\">Sonstige Relevante <span class=\"tb-"
+"no\">#1124</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:448
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"2\" "
+"data-doc=\"elements/1125\" data-id=\"1125\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:449
+#: ../../source/roles/business-analysis/business-analyst.md:470
+#: ../../source/roles/business-analysis/business-analyst.md:516
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:450
+msgid "[Buchhaltung](../../elements/1125.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:452
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1125</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:455
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1135\" data-id=\"1135\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:457
+msgid "[Bußgelder sauber verbuchen](../../elements/1135.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:459
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1135</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:462
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1145\" data-id=\"1145\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:464
+msgid "[Will Belege vollständig haben](../../elements/1145.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:466
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1145</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:469
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"2\" "
+"data-doc=\"elements/1127\" data-id=\"1127\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:471
+msgid "[Datenschutz](../../elements/1127.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:473
+msgid ""
+"<span class=\"tb-sl\">Sonstige Relevante <span class=\"tb-"
+"no\">#1127</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:476
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1147\" data-id=\"1147\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:478
+msgid ""
+"[Will jede Verarbeitung von Fahrerdaten belegen "
+"können](../../elements/1147.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:480
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1147</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:483
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"4\" "
+"data-doc=\"elements/1126\" data-id=\"1126\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:484
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:485
+msgid "[IT des Kurierdienstes](../../elements/1126.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:487
+msgid ""
+"<span class=\"tb-sl\">Sonstige Relevante <span class=\"tb-"
+"no\">#1126</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:490
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1146\" data-id=\"1146\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:492
+msgid ""
+"[Will die App betreiben, ohne nachts geweckt zu "
+"werden](../../elements/1146.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:494
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1146</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:515
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/1704\" data-id=\"1704\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:517
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../../elements/1704.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:519
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1704</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:523
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:524
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1057\" data-id=\"1057\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:525
+#: ../../source/roles/business-analysis/business-analyst.md:534
+#: ../../source/roles/business-analysis/business-analyst.md:543
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:526
+msgid ""
+"[Wer pflegt nach dem Projekt die Fahrzeuge in der "
+"App?](../../elements/1057.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:528
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1057</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:532
+#: ../../source/roles/business-analysis/business-analyst.md:541
+#: ../../source/roles/business-analysis/business-analyst.md:550
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:533
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1291\" data-id=\"1291\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:535
+msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](../../elements/1291.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:537
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1291</span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:542
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1880\" data-id=\"1880\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:544
+msgid "[Name der Fuhrpark-App in den App-Stores](../../elements/1880.md)"
+msgstr ""
+
+#: ../../source/roles/business-analysis/business-analyst.md:546
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1880</span></span>"
+msgstr ""
+

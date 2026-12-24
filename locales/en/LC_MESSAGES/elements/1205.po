@@ -1,0 +1,70 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1205.md:3
+msgid "UC#1205 Führerscheinkontrolle"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1205.md:12
+msgid ""
+"Der Halter muss prüfen, ob die Fahrer seiner Fahrzeuge eine gültige "
+"Fahrerlaubnis haben. Beim Kurierdienst Bleifuß läuft das so:"
+msgstr ""
+"The keeper must check whether the drivers of their vehicles hold a valid "
+"driving licence. At Kurierdienst Bleifuß it works like this:"
+
+#: ../../../../../elements/1000-1999/1205.md:14
+msgid ""
+"Die Regeln dazu: Die Kontrolle findet spätestens alle 6 Monate statt "
+"(RQ#1232). Ohne gültige Kontrolle bucht niemand ein Fahrzeug (RQ#1231)."
+msgstr ""
+"The rules for this: The check takes place at least every 6 months "
+"(RQ#1232). Without a valid check, nobody can book a vehicle (RQ#1231)."
+
+#: ../../../../../elements/1000-1999/1205.md:16
+msgid "**Schwachstellen**"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1205.md:18
+msgid ""
+"**Schritt 4:** Die Kontrollliste ist aus Papier. Die Disposition sieht "
+"sie nicht."
+msgstr "**Step 4:** The checklist is on paper. Dispatch does not see it."
+
+#: ../../../../../elements/1000-1999/1205.md:19
+msgid ""
+"**Schritt 6:** Die Liste kommt bei der Disposition oft erst Wochen später"
+" an. Bis dahin vergibt die Disposition Fahrzeuge ohne Prüfung."
+msgstr ""
+"**Step 6:** The list often reaches dispatch only weeks later. Until then,"
+" dispatch gives out vehicles without a check."
+
+#: ../../../../../elements/1000-1999/1205.md:21
+msgid ""
+"Einen eigenen Soll-Prozess gibt es noch nicht. Die Fuhrpark-App übernimmt"
+" ab v1 nur das Datum der letzten Kontrolle und sperrt die Buchung danach."
+" Ob die Kontrolle selbst in die App wandert, ist offen (CO#1291)."
+msgstr ""
+"There is no target process of its own yet. From v1, the Fleet App only "
+"takes over the date of the last check and blocks booking after it. "
+"Whether the check itself moves into the app is open (CO#1291)."
+

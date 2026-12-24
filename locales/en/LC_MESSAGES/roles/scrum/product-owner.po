@@ -1,0 +1,1344 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/roles/scrum/product-owner.md:3
+msgid "Scrum Product Owner"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:21
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1001\" data-id=\"1001\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:22
+#: ../../source/roles/scrum/product-owner.md:53
+#: ../../source/roles/scrum/product-owner.md:80
+#: ../../source/roles/scrum/product-owner.md:98
+#: ../../source/roles/scrum/product-owner.md:116
+#: ../../source/roles/scrum/product-owner.md:143
+#: ../../source/roles/scrum/product-owner.md:170
+#: ../../source/roles/scrum/product-owner.md:206
+#: ../../source/roles/scrum/product-owner.md:233
+#: ../../source/roles/scrum/product-owner.md:260
+#: ../../source/roles/scrum/product-owner.md:296
+#: ../../source/roles/scrum/product-owner.md:332
+#: ../../source/roles/scrum/product-owner.md:359
+#: ../../source/roles/scrum/product-owner.md:386
+#: ../../source/roles/scrum/product-owner.md:404
+#: ../../source/roles/scrum/product-owner.md:422
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:23
+msgid "[Jede Fahrt hat einen Namen](../../elements/1001.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:25
+msgid ""
+"<span class=\"tb-sl\">Produktziel <span class=\"tb-"
+"no\">#1001</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:26
+#: ../../source/roles/scrum/product-owner.md:29
+msgid "<span class=\"c-gl\"><span class=\"c-gap\">–</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:28
+msgid "<span class=\"tb-sl\">Termin</span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:31
+msgid "<span class=\"tb-sl\">Messgröße</span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:32
+#: ../../source/roles/scrum/product-owner.md:57
+#: ../../source/roles/scrum/product-owner.md:66
+#: ../../source/roles/scrum/product-owner.md:75
+#: ../../source/roles/scrum/product-owner.md:84
+#: ../../source/roles/scrum/product-owner.md:93
+#: ../../source/roles/scrum/product-owner.md:102
+#: ../../source/roles/scrum/product-owner.md:111
+#: ../../source/roles/scrum/product-owner.md:120
+#: ../../source/roles/scrum/product-owner.md:129
+#: ../../source/roles/scrum/product-owner.md:138
+#: ../../source/roles/scrum/product-owner.md:147
+#: ../../source/roles/scrum/product-owner.md:156
+#: ../../source/roles/scrum/product-owner.md:165
+#: ../../source/roles/scrum/product-owner.md:174
+#: ../../source/roles/scrum/product-owner.md:183
+#: ../../source/roles/scrum/product-owner.md:192
+#: ../../source/roles/scrum/product-owner.md:201
+#: ../../source/roles/scrum/product-owner.md:210
+#: ../../source/roles/scrum/product-owner.md:219
+#: ../../source/roles/scrum/product-owner.md:237
+#: ../../source/roles/scrum/product-owner.md:246
+#: ../../source/roles/scrum/product-owner.md:255
+#: ../../source/roles/scrum/product-owner.md:264
+#: ../../source/roles/scrum/product-owner.md:273
+#: ../../source/roles/scrum/product-owner.md:282
+#: ../../source/roles/scrum/product-owner.md:291
+#: ../../source/roles/scrum/product-owner.md:300
+#: ../../source/roles/scrum/product-owner.md:309
+#: ../../source/roles/scrum/product-owner.md:318
+#: ../../source/roles/scrum/product-owner.md:327
+#: ../../source/roles/scrum/product-owner.md:336
+#: ../../source/roles/scrum/product-owner.md:345
+#: ../../source/roles/scrum/product-owner.md:354
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:33
+#: ../../source/roles/scrum/product-owner.md:60
+#: ../../source/roles/scrum/product-owner.md:69
+#: ../../source/roles/scrum/product-owner.md:78
+#: ../../source/roles/scrum/product-owner.md:87
+#: ../../source/roles/scrum/product-owner.md:96
+#: ../../source/roles/scrum/product-owner.md:105
+#: ../../source/roles/scrum/product-owner.md:114
+#: ../../source/roles/scrum/product-owner.md:123
+#: ../../source/roles/scrum/product-owner.md:132
+#: ../../source/roles/scrum/product-owner.md:141
+#: ../../source/roles/scrum/product-owner.md:150
+#: ../../source/roles/scrum/product-owner.md:159
+#: ../../source/roles/scrum/product-owner.md:168
+#: ../../source/roles/scrum/product-owner.md:177
+#: ../../source/roles/scrum/product-owner.md:186
+#: ../../source/roles/scrum/product-owner.md:195
+#: ../../source/roles/scrum/product-owner.md:204
+#: ../../source/roles/scrum/product-owner.md:213
+#: ../../source/roles/scrum/product-owner.md:222
+#: ../../source/roles/scrum/product-owner.md:231
+#: ../../source/roles/scrum/product-owner.md:240
+#: ../../source/roles/scrum/product-owner.md:249
+#: ../../source/roles/scrum/product-owner.md:258
+#: ../../source/roles/scrum/product-owner.md:267
+#: ../../source/roles/scrum/product-owner.md:276
+#: ../../source/roles/scrum/product-owner.md:285
+#: ../../source/roles/scrum/product-owner.md:294
+#: ../../source/roles/scrum/product-owner.md:303
+#: ../../source/roles/scrum/product-owner.md:312
+#: ../../source/roles/scrum/product-owner.md:321
+#: ../../source/roles/scrum/product-owner.md:330
+#: ../../source/roles/scrum/product-owner.md:339
+#: ../../source/roles/scrum/product-owner.md:348
+#: ../../source/roles/scrum/product-owner.md:357
+#: ../../source/roles/scrum/product-owner.md:366
+#: ../../source/roles/scrum/product-owner.md:375
+#: ../../source/roles/scrum/product-owner.md:384
+#: ../../source/roles/scrum/product-owner.md:393
+#: ../../source/roles/scrum/product-owner.md:402
+#: ../../source/roles/scrum/product-owner.md:411
+#: ../../source/roles/scrum/product-owner.md:420
+#: ../../source/roles/scrum/product-owner.md:429
+#: ../../source/roles/scrum/product-owner.md:438
+#: ../../source/roles/scrum/product-owner.md:447
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:52
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1570\" data-id=\"1570\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:54
+msgid ""
+"[Freies oder reserviertes Fahrzeug buchen](../../project-"
+"management/slices/1570.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:56
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1570</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/12\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#12</a></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:58
+#: ../../source/roles/scrum/product-owner.md:85
+#: ../../source/roles/scrum/product-owner.md:103
+#: ../../source/roles/scrum/product-owner.md:121
+#: ../../source/roles/scrum/product-owner.md:148
+#: ../../source/roles/scrum/product-owner.md:175
+#: ../../source/roles/scrum/product-owner.md:211
+#: ../../source/roles/scrum/product-owner.md:238
+#: ../../source/roles/scrum/product-owner.md:265
+#: ../../source/roles/scrum/product-owner.md:301
+#: ../../source/roles/scrum/product-owner.md:337
+#: ../../source/roles/scrum/product-owner.md:364
+#: ../../source/roles/scrum/product-owner.md:391
+#: ../../source/roles/scrum/product-owner.md:409
+#: ../../source/roles/scrum/product-owner.md:427
+#: ../../source/roles/scrum/product-owner.md:472
+#: ../../source/roles/scrum/product-owner.md:481
+#: ../../source/roles/scrum/product-owner.md:490
+#: ../../source/roles/scrum/product-owner.md:499
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:59
+#: ../../source/roles/scrum/product-owner.md:86
+#: ../../source/roles/scrum/product-owner.md:104
+#: ../../source/roles/scrum/product-owner.md:122
+#: ../../source/roles/scrum/product-owner.md:149
+#: ../../source/roles/scrum/product-owner.md:176
+#: ../../source/roles/scrum/product-owner.md:212
+#: ../../source/roles/scrum/product-owner.md:239
+#: ../../source/roles/scrum/product-owner.md:266
+#: ../../source/roles/scrum/product-owner.md:302
+#: ../../source/roles/scrum/product-owner.md:338
+#: ../../source/roles/scrum/product-owner.md:365
+#: ../../source/roles/scrum/product-owner.md:392
+#: ../../source/roles/scrum/product-owner.md:410
+#: ../../source/roles/scrum/product-owner.md:428
+msgid ""
+"<span class=\"c-im tb-only\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:61
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1330\" data-id=\"1330\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:62
+#: ../../source/roles/scrum/product-owner.md:71
+#: ../../source/roles/scrum/product-owner.md:89
+#: ../../source/roles/scrum/product-owner.md:107
+#: ../../source/roles/scrum/product-owner.md:125
+#: ../../source/roles/scrum/product-owner.md:134
+#: ../../source/roles/scrum/product-owner.md:152
+#: ../../source/roles/scrum/product-owner.md:161
+#: ../../source/roles/scrum/product-owner.md:179
+#: ../../source/roles/scrum/product-owner.md:188
+#: ../../source/roles/scrum/product-owner.md:197
+#: ../../source/roles/scrum/product-owner.md:215
+#: ../../source/roles/scrum/product-owner.md:224
+#: ../../source/roles/scrum/product-owner.md:242
+#: ../../source/roles/scrum/product-owner.md:251
+#: ../../source/roles/scrum/product-owner.md:269
+#: ../../source/roles/scrum/product-owner.md:278
+#: ../../source/roles/scrum/product-owner.md:287
+#: ../../source/roles/scrum/product-owner.md:305
+#: ../../source/roles/scrum/product-owner.md:314
+#: ../../source/roles/scrum/product-owner.md:323
+#: ../../source/roles/scrum/product-owner.md:341
+#: ../../source/roles/scrum/product-owner.md:350
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:63
+msgid "[Ein freies Fahrzeug sofort buchen](../../elements/1330.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:65
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1330</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:67
+#: ../../source/roles/scrum/product-owner.md:76
+#: ../../source/roles/scrum/product-owner.md:94
+#: ../../source/roles/scrum/product-owner.md:112
+#: ../../source/roles/scrum/product-owner.md:130
+#: ../../source/roles/scrum/product-owner.md:139
+#: ../../source/roles/scrum/product-owner.md:157
+#: ../../source/roles/scrum/product-owner.md:166
+#: ../../source/roles/scrum/product-owner.md:184
+#: ../../source/roles/scrum/product-owner.md:193
+#: ../../source/roles/scrum/product-owner.md:202
+#: ../../source/roles/scrum/product-owner.md:220
+#: ../../source/roles/scrum/product-owner.md:229
+#: ../../source/roles/scrum/product-owner.md:247
+#: ../../source/roles/scrum/product-owner.md:256
+#: ../../source/roles/scrum/product-owner.md:274
+#: ../../source/roles/scrum/product-owner.md:283
+#: ../../source/roles/scrum/product-owner.md:292
+#: ../../source/roles/scrum/product-owner.md:310
+#: ../../source/roles/scrum/product-owner.md:319
+#: ../../source/roles/scrum/product-owner.md:328
+#: ../../source/roles/scrum/product-owner.md:346
+#: ../../source/roles/scrum/product-owner.md:355
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:68
+#: ../../source/roles/scrum/product-owner.md:77
+#: ../../source/roles/scrum/product-owner.md:95
+#: ../../source/roles/scrum/product-owner.md:113
+#: ../../source/roles/scrum/product-owner.md:131
+#: ../../source/roles/scrum/product-owner.md:140
+#: ../../source/roles/scrum/product-owner.md:158
+#: ../../source/roles/scrum/product-owner.md:167
+#: ../../source/roles/scrum/product-owner.md:185
+#: ../../source/roles/scrum/product-owner.md:194
+#: ../../source/roles/scrum/product-owner.md:203
+#: ../../source/roles/scrum/product-owner.md:221
+#: ../../source/roles/scrum/product-owner.md:230
+#: ../../source/roles/scrum/product-owner.md:248
+#: ../../source/roles/scrum/product-owner.md:257
+#: ../../source/roles/scrum/product-owner.md:275
+#: ../../source/roles/scrum/product-owner.md:284
+#: ../../source/roles/scrum/product-owner.md:293
+#: ../../source/roles/scrum/product-owner.md:311
+#: ../../source/roles/scrum/product-owner.md:320
+#: ../../source/roles/scrum/product-owner.md:329
+#: ../../source/roles/scrum/product-owner.md:347
+#: ../../source/roles/scrum/product-owner.md:356
+#: ../../source/roles/scrum/product-owner.md:374
+#: ../../source/roles/scrum/product-owner.md:383
+#: ../../source/roles/scrum/product-owner.md:401
+#: ../../source/roles/scrum/product-owner.md:419
+#: ../../source/roles/scrum/product-owner.md:437
+#: ../../source/roles/scrum/product-owner.md:446
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:70
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1331\" data-id=\"1331\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:72
+msgid "[Reserviertes Fahrzeug übernehmen](../../elements/1331.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:74
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1331</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:79
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1571\" data-id=\"1571\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:81
+msgid "[Kein Fahrzeug frei](../../project-management/slices/1571.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:83
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1571</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/18\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#18</a></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:88
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1332\" data-id=\"1332\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:90
+msgid "[Kein Fahrzeug frei](../../elements/1332.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:92
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1332</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:97
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1572\" data-id=\"1572\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:99
+msgid "[Fehlenden Schlüssel melden](../../project-management/slices/1572.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:101
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1572</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/41\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#41</a></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:106
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1333\" data-id=\"1333\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:108
+msgid "[Schlüssel hängt nicht am Haken](../../elements/1333.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:110
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1333</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:115
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1573\" data-id=\"1573\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:117
+msgid "[Fahrzeug reservieren](../../project-management/slices/1573.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:119
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1573</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/15\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#15</a></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:124
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1335\" data-id=\"1335\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:126
+msgid "[Fahrzeug für eine geplante Tour reservieren](../../elements/1335.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:128
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1335</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:133
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1336\" data-id=\"1336\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:135
+msgid "[Wunschfahrzeug ist schon vergeben](../../elements/1336.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:137
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1336</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:142
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1574\" data-id=\"1574\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:144
+msgid "[Fuhrpark-Übersicht](../../project-management/slices/1574.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:146
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1574</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/20\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#20</a></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:151
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1340\" data-id=\"1340\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:153
+msgid "[Den Fuhrpark auf einen Blick sehen](../../elements/1340.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:155
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1340</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:160
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1341\" data-id=\"1341\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:162
+msgid "[Fahrzeug ist überfällig](../../elements/1341.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:164
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1341</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:169
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1575\" data-id=\"1575\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:171
+msgid "[Fahrzeug zurückgeben](../../project-management/slices/1575.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:173
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1575</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/22\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#22</a></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:178
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1345\" data-id=\"1345\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:180
+msgid "[Fahrzeug nach der Tour zurückgeben](../../elements/1345.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:182
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1345</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:187
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1346\" data-id=\"1346\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:189
+msgid "[Schaden bei der Rückgabe melden](../../elements/1346.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:191
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1346</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:196
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1347\" data-id=\"1347\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:198
+msgid "[Rückgabe vergessen](../../elements/1347.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:200
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1347</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:205
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1576\" data-id=\"1576\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:207
+msgid "[Anhörungsbogen erfassen](../../project-management/slices/1576.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:209
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1576</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/30\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#30</a></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:214
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1350\" data-id=\"1350\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:216
+msgid "[Anhörungsbogen fotografieren und erfassen](../../elements/1350.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:218
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1350</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:223
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1353\" data-id=\"1353\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:225
+msgid "[Strafzettel kommt von der Fahrerin](../../elements/1353.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:227
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1353</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:228
+#: ../../source/roles/scrum/product-owner.md:363
+#: ../../source/roles/scrum/product-owner.md:372
+#: ../../source/roles/scrum/product-owner.md:390
+#: ../../source/roles/scrum/product-owner.md:399
+#: ../../source/roles/scrum/product-owner.md:408
+#: ../../source/roles/scrum/product-owner.md:417
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:232
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1577\" data-id=\"1577\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:234
+msgid "[Unlesbare Fotos und Folgebriefe](../../project-management/slices/1577.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:236
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1577</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/33\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#33</a></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:241
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1351\" data-id=\"1351\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:243
+msgid "[Foto ist nicht lesbar](../../elements/1351.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:245
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1351</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:250
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1352\" data-id=\"1352\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:252
+msgid "[Folgebrief zu einem bestehenden Fall](../../elements/1352.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:254
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1352</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:259
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1578\" data-id=\"1578\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:261
+msgid "[Fahrer zur Tatzeit ermitteln](../../project-management/slices/1578.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:263
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1578</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/35\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#35</a></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:268
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1355\" data-id=\"1355\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:270
+msgid "[Fahrer aus der Buchung ermitteln](../../elements/1355.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:272
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1355</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:277
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1356\" data-id=\"1356\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:279
+msgid "[Keine Buchung zur Tatzeit](../../elements/1356.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:281
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1356</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:286
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1357\" data-id=\"1357\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:288
+msgid "[Fahrer bestreitet den Verstoß](../../elements/1357.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:290
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1357</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:295
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1579\" data-id=\"1579\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:297
+msgid "[Fahrer benennen](../../project-management/slices/1579.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:299
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1579</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/38\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#38</a></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:304
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1360\" data-id=\"1360\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:306
+msgid "[Fahrer fristgerecht benennen](../../elements/1360.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:308
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1360</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:313
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1361\" data-id=\"1361\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:315
+msgid "[Verstoß auf einer Privatfahrt](../../elements/1361.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:317
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1361</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:322
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1362\" data-id=\"1362\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:324
+msgid "[Frist läuft bald ab](../../elements/1362.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:326
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1362</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:331
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1580\" data-id=\"1580\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:333
+msgid "[Mit dem Firmenkonto anmelden](../../project-management/slices/1580.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:335
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1580</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/8\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#8</a></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:340
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1380\" data-id=\"1380\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:342
+msgid "[Mit dem Firmenkonto anmelden](../../elements/1380.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:344
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1380</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:349
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1381\" data-id=\"1381\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:351
+msgid "[Firmenkonto ist gesperrt](../../elements/1381.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:353
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1381</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:358
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1581\" data-id=\"1581\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:360
+msgid "[Monatsauswertung](../../project-management/slices/1581.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:362
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1581</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:367
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1365\" data-id=\"1365\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:368
+#: ../../source/roles/scrum/product-owner.md:377
+#: ../../source/roles/scrum/product-owner.md:395
+#: ../../source/roles/scrum/product-owner.md:413
+#: ../../source/roles/scrum/product-owner.md:467
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:369
+msgid "[Tempoverstöße eines Monats auswerten](../../elements/1365.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:371
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1365</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:373
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:376
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1366\" data-id=\"1366\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:378
+msgid "[Verstoß wird nachträglich zugeordnet](../../elements/1366.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:380
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1366</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:381
+#: ../../source/roles/scrum/product-owner.md:444
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:382
+#: ../../source/roles/scrum/product-owner.md:400
+#: ../../source/roles/scrum/product-owner.md:418
+#: ../../source/roles/scrum/product-owner.md:436
+#: ../../source/roles/scrum/product-owner.md:445
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:385
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1582\" data-id=\"1582\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:387
+msgid "[Eigene Verstöße einsehen](../../project-management/slices/1582.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:389
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1582</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:394
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1370\" data-id=\"1370\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:396
+msgid "[Eigene Tempoverstöße ansehen](../../elements/1370.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:398
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1370</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:403
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1583\" data-id=\"1583\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:405
+msgid "[Am Schutzengel teilnehmen](../../project-management/slices/1583.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:407
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1583</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:412
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1371\" data-id=\"1371\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:414
+msgid "[Am Schutzengel des Monats teilnehmen](../../elements/1371.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:416
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1371</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:421
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1584\" data-id=\"1584\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:423
+msgid "[Schutzengel ehren](../../project-management/slices/1584.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:425
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1584</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:426
+#: ../../source/roles/scrum/product-owner.md:435
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:430
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1375\" data-id=\"1375\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:431
+#: ../../source/roles/scrum/product-owner.md:440
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:432
+msgid "[Schutzengel des Monats ehren](../../elements/1375.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:434
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1375</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:439
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1376\" data-id=\"1376\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:441
+msgid "[Mehrere Schutzengel im selben Monat](../../elements/1376.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:443
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1376</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:466
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/1704\" data-id=\"1704\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:468
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../../elements/1704.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:470
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1704</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:471
+#: ../../source/roles/scrum/product-owner.md:480
+#: ../../source/roles/scrum/product-owner.md:489
+#: ../../source/roles/scrum/product-owner.md:498
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:473
+#: ../../source/roles/scrum/product-owner.md:482
+#: ../../source/roles/scrum/product-owner.md:491
+#: ../../source/roles/scrum/product-owner.md:500
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:474
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:475
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1057\" data-id=\"1057\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:476
+#: ../../source/roles/scrum/product-owner.md:485
+#: ../../source/roles/scrum/product-owner.md:494
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:477
+msgid ""
+"[Wer pflegt nach dem Projekt die Fahrzeuge in der "
+"App?](../../elements/1057.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:479
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1057</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:483
+#: ../../source/roles/scrum/product-owner.md:492
+#: ../../source/roles/scrum/product-owner.md:501
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:484
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1291\" data-id=\"1291\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:486
+msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](../../elements/1291.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:488
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1291</span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:493
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1880\" data-id=\"1880\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:495
+msgid "[Name der Fuhrpark-App in den App-Stores](../../elements/1880.md)"
+msgstr ""
+
+#: ../../source/roles/scrum/product-owner.md:497
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1880</span></span>"
+msgstr ""
+

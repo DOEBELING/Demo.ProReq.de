@@ -1,0 +1,71 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1604.md:3
+msgid "CX#1604 Texterkennungsdienst"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1604.md:9
+msgid ""
+"Ein Dienst zur Texterkennung (OCR) mit Rechenzentren nur in der EU. Er "
+"liest aus dem Foto eines Strafzettels die Felder heraus."
+msgstr ""
+"A text recognition (OCR) service with data centres only in the EU. It "
+"reads the fields from the photo of a ticket."
+
+#: ../../../../../elements/1000-1999/1604.md:11
+msgid ""
+"**Die Fuhrpark-App sendet:** das Foto eines Anhörungsbogens, "
+"Verwarnungsgelds oder Bußgeldbescheids, ohne EXIF-Daten (RQ#1662)."
+msgstr ""
+"**The Fleet App sends:** the photo of a hearing form, warning fine or "
+"penalty notice, without EXIF data (RQ#1662)."
+
+#: ../../../../../elements/1000-1999/1604.md:12
+msgid ""
+"**Die Fuhrpark-App erhält:** Kennzeichen, Tatzeit, Tatort, Aktenzeichen, "
+"Betrag und Frist als Vorschlag, den die Fuhrparkleitung prüft."
+msgstr ""
+"**The Fleet App receives:** licence plate, time of the offence, place of "
+"the offence, file number, amount and deadline as a proposal that fleet "
+"management checks."
+
+#: ../../../../../elements/1000-1999/1604.md:13
+msgid ""
+"**Verantwortlich:** ein Anbieter mit Vertrag zur Auftragsverarbeitung "
+"nach Art. 28 DSGVO; den Vertrag hält der Kurierdienst."
+msgstr ""
+"**Responsible:** a provider with a data processing agreement under Art. "
+"28 GDPR; the courier service holds the contract."
+
+#: ../../../../../elements/1000-1999/1604.md:15
+msgid ""
+"Warum die App einen Dienst nutzt und nicht auf dem Gerät erkennt, sagt "
+"die Entscheidung zur Texterkennung (ARC9#1681)."
+msgstr ""
+"The decision on text recognition says why the app uses a service and does"
+" not recognise the text on the device (ARC9#1681)."
+
+#: ../../source/elements/1604.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

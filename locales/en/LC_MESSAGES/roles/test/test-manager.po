@@ -1,0 +1,439 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/roles/test/test-manager.md:3
+msgid "Testmanager:in"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:29
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"now\" data-"
+"co=\"o\" data-pr=\"1\" data-doc=\"elements/1320\" data-id=\"1320\" data-"
+"go=\"\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:30
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1330)\" data-k=\"pr:1:i1330\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:31
+msgid "[Fahrzeug buchen](../../elements/1320.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:33
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1320</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:34
+#: ../../source/roles/test/test-manager.md:43
+#: ../../source/roles/test/test-manager.md:52
+#: ../../source/roles/test/test-manager.md:61
+#: ../../source/roles/test/test-manager.md:70
+#: ../../source/roles/test/test-manager.md:79
+#: ../../source/roles/test/test-manager.md:88
+#: ../../source/roles/test/test-manager.md:97
+msgid ""
+"<span class=\"c-st\" title=\"nicht gelaufen\"><span class=\"test "
+"none\"></span><span class=\"proreq-visually-hidden\">nicht "
+"gelaufen</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:35
+#: ../../source/roles/test/test-manager.md:44
+#: ../../source/roles/test/test-manager.md:53
+#: ../../source/roles/test/test-manager.md:62
+#: ../../source/roles/test/test-manager.md:71
+#: ../../source/roles/test/test-manager.md:80
+#: ../../source/roles/test/test-manager.md:89
+#: ../../source/roles/test/test-manager.md:98
+#: ../../source/roles/test/test-manager.md:125
+#: ../../source/roles/test/test-manager.md:134
+#: ../../source/roles/test/test-manager.md:143
+#: ../../source/roles/test/test-manager.md:152
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:36
+#: ../../source/roles/test/test-manager.md:72
+msgid "<span class=\"c-im tb-cnt tb-cnt-bad\">0 von 4</span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:37
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1052.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:38
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"now\" data-"
+"co=\"o\" data-pr=\"1\" data-doc=\"elements/1321\" data-id=\"1321\" data-"
+"go=\"\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:39
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1335)\" data-k=\"pr:1:i1335\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:40
+msgid "[Fahrzeug reservieren](../../elements/1321.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:42
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1321</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:45
+#: ../../source/roles/test/test-manager.md:54
+#: ../../source/roles/test/test-manager.md:99
+msgid "<span class=\"c-im tb-cnt tb-cnt-bad\">0 von 2</span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:46
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1062.html\" title=\"1 "
+"Änderungsantrag\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 "
+"24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 "
+"0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 "
+"2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">1 "
+"Änderungsantrag</span></a>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:47
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"now\" data-"
+"co=\"o\" data-pr=\"1\" data-doc=\"elements/1322\" data-id=\"1322\" data-"
+"go=\"\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:48
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1340)\" data-k=\"pr:1:i1340\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:49
+msgid "[Fuhrpark-Übersicht ansehen](../../elements/1322.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:51
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1322</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:55
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1061.html\" title=\"1 "
+"Änderungsantrag\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 "
+"24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 "
+"0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 "
+"2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">1 "
+"Änderungsantrag</span></a>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:56
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"now\" data-"
+"pr=\"1\" data-doc=\"elements/1323\" data-id=\"1323\" data-"
+"go=\"\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:57
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1345)\" data-k=\"pr:1:i1345\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:58
+msgid "[Fahrzeug zurückgeben](../../elements/1323.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:60
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1323</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:63
+#: ../../source/roles/test/test-manager.md:81
+#: ../../source/roles/test/test-manager.md:90
+msgid "<span class=\"c-im tb-cnt tb-cnt-bad\">0 von 3</span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:64
+#: ../../source/roles/test/test-manager.md:73
+#: ../../source/roles/test/test-manager.md:82
+#: ../../source/roles/test/test-manager.md:91
+#: ../../source/roles/test/test-manager.md:100
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:65
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"now\" data-"
+"pr=\"1\" data-doc=\"elements/1324\" data-id=\"1324\" data-"
+"go=\"\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:66
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1350)\" data-k=\"pr:1:i1350\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:67
+msgid "[Strafzettel hochladen](../../elements/1324.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:69
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1324</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:74
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"now\" data-"
+"pr=\"1\" data-doc=\"elements/1325\" data-id=\"1325\" data-"
+"go=\"\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:75
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1355)\" data-k=\"pr:1:i1355\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:76
+msgid "[Fahrer zur Tatzeit ermitteln](../../elements/1325.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:78
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1325</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:83
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"now\" data-"
+"pr=\"1\" data-doc=\"elements/1326\" data-id=\"1326\" data-"
+"go=\"\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:84
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1360)\" data-k=\"pr:1:i1360\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:85
+msgid "[Fahrer der Bußgeldstelle benennen](../../elements/1326.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:87
+msgid "<span class=\"tb-sl\">Use Case <span class=\"tb-no\">#1326</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:92
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-va=\"now\" data-"
+"pr=\"1\" data-doc=\"elements/1329\" data-id=\"1329\" data-"
+"go=\"\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"supporting_use_case\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:93
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1380)\" data-k=\"pr:1:i1380\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:94
+msgid "[Mit dem Firmenkonto anmelden](../../elements/1329.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:96
+msgid ""
+"<span class=\"tb-sl\">Supporting Use Case <span class=\"tb-"
+"no\">#1329</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:119
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/1704\" data-id=\"1704\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:120
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:121
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../../elements/1704.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:123
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1704</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:124
+#: ../../source/roles/test/test-manager.md:133
+#: ../../source/roles/test/test-manager.md:142
+#: ../../source/roles/test/test-manager.md:151
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:126
+#: ../../source/roles/test/test-manager.md:135
+#: ../../source/roles/test/test-manager.md:144
+#: ../../source/roles/test/test-manager.md:153
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:127
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:128
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1057\" data-id=\"1057\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:129
+#: ../../source/roles/test/test-manager.md:138
+#: ../../source/roles/test/test-manager.md:147
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:130
+msgid ""
+"[Wer pflegt nach dem Projekt die Fahrzeuge in der "
+"App?](../../elements/1057.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:132
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1057</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:136
+#: ../../source/roles/test/test-manager.md:145
+#: ../../source/roles/test/test-manager.md:154
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:137
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1291\" data-id=\"1291\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:139
+msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](../../elements/1291.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:141
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1291</span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:146
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1880\" data-id=\"1880\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:148
+msgid "[Name der Fuhrpark-App in den App-Stores](../../elements/1880.md)"
+msgstr ""
+
+#: ../../source/roles/test/test-manager.md:150
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1880</span></span>"
+msgstr ""
+

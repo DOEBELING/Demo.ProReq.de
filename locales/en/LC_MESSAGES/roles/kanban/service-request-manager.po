@@ -1,0 +1,1653 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/roles/kanban/service-request-manager.md:3
+msgid "Kanban Service Request Manager"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:21
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1570\" data-id=\"1570\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:22
+#: ../../source/roles/kanban/service-request-manager.md:49
+#: ../../source/roles/kanban/service-request-manager.md:67
+#: ../../source/roles/kanban/service-request-manager.md:85
+#: ../../source/roles/kanban/service-request-manager.md:112
+#: ../../source/roles/kanban/service-request-manager.md:139
+#: ../../source/roles/kanban/service-request-manager.md:175
+#: ../../source/roles/kanban/service-request-manager.md:202
+#: ../../source/roles/kanban/service-request-manager.md:229
+#: ../../source/roles/kanban/service-request-manager.md:265
+#: ../../source/roles/kanban/service-request-manager.md:301
+#: ../../source/roles/kanban/service-request-manager.md:328
+#: ../../source/roles/kanban/service-request-manager.md:355
+#: ../../source/roles/kanban/service-request-manager.md:373
+#: ../../source/roles/kanban/service-request-manager.md:391
+#: ../../source/roles/kanban/service-request-manager.md:473
+#: ../../source/roles/kanban/service-request-manager.md:480
+#: ../../source/roles/kanban/service-request-manager.md:487
+#: ../../source/roles/kanban/service-request-manager.md:494
+#: ../../source/roles/kanban/service-request-manager.md:501
+#: ../../source/roles/kanban/service-request-manager.md:508
+#: ../../source/roles/kanban/service-request-manager.md:529
+#: ../../source/roles/kanban/service-request-manager.md:542
+#: ../../source/roles/kanban/service-request-manager.md:555
+#: ../../source/roles/kanban/service-request-manager.md:568
+#: ../../source/roles/kanban/service-request-manager.md:581
+#: ../../source/roles/kanban/service-request-manager.md:594
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:23
+msgid ""
+"[Freies oder reserviertes Fahrzeug buchen](../../project-"
+"management/slices/1570.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:25
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1570</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/12\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#12</a></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:26
+#: ../../source/roles/kanban/service-request-manager.md:35
+#: ../../source/roles/kanban/service-request-manager.md:44
+#: ../../source/roles/kanban/service-request-manager.md:53
+#: ../../source/roles/kanban/service-request-manager.md:62
+#: ../../source/roles/kanban/service-request-manager.md:71
+#: ../../source/roles/kanban/service-request-manager.md:80
+#: ../../source/roles/kanban/service-request-manager.md:89
+#: ../../source/roles/kanban/service-request-manager.md:98
+#: ../../source/roles/kanban/service-request-manager.md:107
+#: ../../source/roles/kanban/service-request-manager.md:116
+#: ../../source/roles/kanban/service-request-manager.md:125
+#: ../../source/roles/kanban/service-request-manager.md:134
+#: ../../source/roles/kanban/service-request-manager.md:143
+#: ../../source/roles/kanban/service-request-manager.md:152
+#: ../../source/roles/kanban/service-request-manager.md:161
+#: ../../source/roles/kanban/service-request-manager.md:170
+#: ../../source/roles/kanban/service-request-manager.md:179
+#: ../../source/roles/kanban/service-request-manager.md:188
+#: ../../source/roles/kanban/service-request-manager.md:206
+#: ../../source/roles/kanban/service-request-manager.md:215
+#: ../../source/roles/kanban/service-request-manager.md:224
+#: ../../source/roles/kanban/service-request-manager.md:233
+#: ../../source/roles/kanban/service-request-manager.md:242
+#: ../../source/roles/kanban/service-request-manager.md:251
+#: ../../source/roles/kanban/service-request-manager.md:260
+#: ../../source/roles/kanban/service-request-manager.md:269
+#: ../../source/roles/kanban/service-request-manager.md:278
+#: ../../source/roles/kanban/service-request-manager.md:287
+#: ../../source/roles/kanban/service-request-manager.md:296
+#: ../../source/roles/kanban/service-request-manager.md:305
+#: ../../source/roles/kanban/service-request-manager.md:314
+#: ../../source/roles/kanban/service-request-manager.md:323
+#: ../../source/roles/kanban/service-request-manager.md:477
+#: ../../source/roles/kanban/service-request-manager.md:484
+#: ../../source/roles/kanban/service-request-manager.md:491
+#: ../../source/roles/kanban/service-request-manager.md:498
+#: ../../source/roles/kanban/service-request-manager.md:505
+#: ../../source/roles/kanban/service-request-manager.md:512
+#: ../../source/roles/kanban/service-request-manager.md:539
+#: ../../source/roles/kanban/service-request-manager.md:552
+#: ../../source/roles/kanban/service-request-manager.md:565
+#: ../../source/roles/kanban/service-request-manager.md:578
+#: ../../source/roles/kanban/service-request-manager.md:604
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:27
+#: ../../source/roles/kanban/service-request-manager.md:54
+#: ../../source/roles/kanban/service-request-manager.md:72
+#: ../../source/roles/kanban/service-request-manager.md:90
+#: ../../source/roles/kanban/service-request-manager.md:117
+#: ../../source/roles/kanban/service-request-manager.md:144
+#: ../../source/roles/kanban/service-request-manager.md:180
+#: ../../source/roles/kanban/service-request-manager.md:207
+#: ../../source/roles/kanban/service-request-manager.md:234
+#: ../../source/roles/kanban/service-request-manager.md:270
+#: ../../source/roles/kanban/service-request-manager.md:306
+#: ../../source/roles/kanban/service-request-manager.md:333
+#: ../../source/roles/kanban/service-request-manager.md:360
+#: ../../source/roles/kanban/service-request-manager.md:378
+#: ../../source/roles/kanban/service-request-manager.md:396
+#: ../../source/roles/kanban/service-request-manager.md:441
+#: ../../source/roles/kanban/service-request-manager.md:450
+#: ../../source/roles/kanban/service-request-manager.md:631
+#: ../../source/roles/kanban/service-request-manager.md:640
+#: ../../source/roles/kanban/service-request-manager.md:649
+#: ../../source/roles/kanban/service-request-manager.md:658
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:28
+#: ../../source/roles/kanban/service-request-manager.md:55
+#: ../../source/roles/kanban/service-request-manager.md:73
+#: ../../source/roles/kanban/service-request-manager.md:91
+#: ../../source/roles/kanban/service-request-manager.md:118
+#: ../../source/roles/kanban/service-request-manager.md:145
+#: ../../source/roles/kanban/service-request-manager.md:181
+#: ../../source/roles/kanban/service-request-manager.md:208
+#: ../../source/roles/kanban/service-request-manager.md:235
+#: ../../source/roles/kanban/service-request-manager.md:271
+#: ../../source/roles/kanban/service-request-manager.md:307
+#: ../../source/roles/kanban/service-request-manager.md:334
+#: ../../source/roles/kanban/service-request-manager.md:361
+#: ../../source/roles/kanban/service-request-manager.md:379
+#: ../../source/roles/kanban/service-request-manager.md:397
+msgid ""
+"<span class=\"c-im tb-only\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:29
+#: ../../source/roles/kanban/service-request-manager.md:38
+#: ../../source/roles/kanban/service-request-manager.md:47
+#: ../../source/roles/kanban/service-request-manager.md:56
+#: ../../source/roles/kanban/service-request-manager.md:65
+#: ../../source/roles/kanban/service-request-manager.md:74
+#: ../../source/roles/kanban/service-request-manager.md:83
+#: ../../source/roles/kanban/service-request-manager.md:92
+#: ../../source/roles/kanban/service-request-manager.md:101
+#: ../../source/roles/kanban/service-request-manager.md:110
+#: ../../source/roles/kanban/service-request-manager.md:119
+#: ../../source/roles/kanban/service-request-manager.md:128
+#: ../../source/roles/kanban/service-request-manager.md:137
+#: ../../source/roles/kanban/service-request-manager.md:146
+#: ../../source/roles/kanban/service-request-manager.md:155
+#: ../../source/roles/kanban/service-request-manager.md:164
+#: ../../source/roles/kanban/service-request-manager.md:173
+#: ../../source/roles/kanban/service-request-manager.md:182
+#: ../../source/roles/kanban/service-request-manager.md:191
+#: ../../source/roles/kanban/service-request-manager.md:200
+#: ../../source/roles/kanban/service-request-manager.md:209
+#: ../../source/roles/kanban/service-request-manager.md:218
+#: ../../source/roles/kanban/service-request-manager.md:227
+#: ../../source/roles/kanban/service-request-manager.md:236
+#: ../../source/roles/kanban/service-request-manager.md:245
+#: ../../source/roles/kanban/service-request-manager.md:254
+#: ../../source/roles/kanban/service-request-manager.md:263
+#: ../../source/roles/kanban/service-request-manager.md:272
+#: ../../source/roles/kanban/service-request-manager.md:281
+#: ../../source/roles/kanban/service-request-manager.md:290
+#: ../../source/roles/kanban/service-request-manager.md:299
+#: ../../source/roles/kanban/service-request-manager.md:308
+#: ../../source/roles/kanban/service-request-manager.md:317
+#: ../../source/roles/kanban/service-request-manager.md:326
+#: ../../source/roles/kanban/service-request-manager.md:335
+#: ../../source/roles/kanban/service-request-manager.md:344
+#: ../../source/roles/kanban/service-request-manager.md:353
+#: ../../source/roles/kanban/service-request-manager.md:362
+#: ../../source/roles/kanban/service-request-manager.md:371
+#: ../../source/roles/kanban/service-request-manager.md:380
+#: ../../source/roles/kanban/service-request-manager.md:389
+#: ../../source/roles/kanban/service-request-manager.md:398
+#: ../../source/roles/kanban/service-request-manager.md:407
+#: ../../source/roles/kanban/service-request-manager.md:416
+#: ../../source/roles/kanban/service-request-manager.md:478
+#: ../../source/roles/kanban/service-request-manager.md:485
+#: ../../source/roles/kanban/service-request-manager.md:492
+#: ../../source/roles/kanban/service-request-manager.md:499
+#: ../../source/roles/kanban/service-request-manager.md:506
+#: ../../source/roles/kanban/service-request-manager.md:513
+#: ../../source/roles/kanban/service-request-manager.md:540
+#: ../../source/roles/kanban/service-request-manager.md:553
+#: ../../source/roles/kanban/service-request-manager.md:566
+#: ../../source/roles/kanban/service-request-manager.md:579
+#: ../../source/roles/kanban/service-request-manager.md:592
+#: ../../source/roles/kanban/service-request-manager.md:605
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:30
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1330\" data-id=\"1330\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:31
+#: ../../source/roles/kanban/service-request-manager.md:40
+#: ../../source/roles/kanban/service-request-manager.md:58
+#: ../../source/roles/kanban/service-request-manager.md:76
+#: ../../source/roles/kanban/service-request-manager.md:94
+#: ../../source/roles/kanban/service-request-manager.md:103
+#: ../../source/roles/kanban/service-request-manager.md:121
+#: ../../source/roles/kanban/service-request-manager.md:130
+#: ../../source/roles/kanban/service-request-manager.md:148
+#: ../../source/roles/kanban/service-request-manager.md:157
+#: ../../source/roles/kanban/service-request-manager.md:166
+#: ../../source/roles/kanban/service-request-manager.md:184
+#: ../../source/roles/kanban/service-request-manager.md:193
+#: ../../source/roles/kanban/service-request-manager.md:211
+#: ../../source/roles/kanban/service-request-manager.md:220
+#: ../../source/roles/kanban/service-request-manager.md:238
+#: ../../source/roles/kanban/service-request-manager.md:247
+#: ../../source/roles/kanban/service-request-manager.md:256
+#: ../../source/roles/kanban/service-request-manager.md:274
+#: ../../source/roles/kanban/service-request-manager.md:283
+#: ../../source/roles/kanban/service-request-manager.md:292
+#: ../../source/roles/kanban/service-request-manager.md:310
+#: ../../source/roles/kanban/service-request-manager.md:319
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:32
+msgid "[Ein freies Fahrzeug sofort buchen](../../elements/1330.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:34
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1330</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:36
+#: ../../source/roles/kanban/service-request-manager.md:45
+#: ../../source/roles/kanban/service-request-manager.md:63
+#: ../../source/roles/kanban/service-request-manager.md:81
+#: ../../source/roles/kanban/service-request-manager.md:99
+#: ../../source/roles/kanban/service-request-manager.md:108
+#: ../../source/roles/kanban/service-request-manager.md:126
+#: ../../source/roles/kanban/service-request-manager.md:135
+#: ../../source/roles/kanban/service-request-manager.md:153
+#: ../../source/roles/kanban/service-request-manager.md:162
+#: ../../source/roles/kanban/service-request-manager.md:171
+#: ../../source/roles/kanban/service-request-manager.md:189
+#: ../../source/roles/kanban/service-request-manager.md:198
+#: ../../source/roles/kanban/service-request-manager.md:216
+#: ../../source/roles/kanban/service-request-manager.md:225
+#: ../../source/roles/kanban/service-request-manager.md:243
+#: ../../source/roles/kanban/service-request-manager.md:252
+#: ../../source/roles/kanban/service-request-manager.md:261
+#: ../../source/roles/kanban/service-request-manager.md:279
+#: ../../source/roles/kanban/service-request-manager.md:288
+#: ../../source/roles/kanban/service-request-manager.md:297
+#: ../../source/roles/kanban/service-request-manager.md:315
+#: ../../source/roles/kanban/service-request-manager.md:324
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:37
+#: ../../source/roles/kanban/service-request-manager.md:46
+#: ../../source/roles/kanban/service-request-manager.md:64
+#: ../../source/roles/kanban/service-request-manager.md:82
+#: ../../source/roles/kanban/service-request-manager.md:100
+#: ../../source/roles/kanban/service-request-manager.md:109
+#: ../../source/roles/kanban/service-request-manager.md:127
+#: ../../source/roles/kanban/service-request-manager.md:136
+#: ../../source/roles/kanban/service-request-manager.md:154
+#: ../../source/roles/kanban/service-request-manager.md:163
+#: ../../source/roles/kanban/service-request-manager.md:172
+#: ../../source/roles/kanban/service-request-manager.md:190
+#: ../../source/roles/kanban/service-request-manager.md:199
+#: ../../source/roles/kanban/service-request-manager.md:217
+#: ../../source/roles/kanban/service-request-manager.md:226
+#: ../../source/roles/kanban/service-request-manager.md:244
+#: ../../source/roles/kanban/service-request-manager.md:253
+#: ../../source/roles/kanban/service-request-manager.md:262
+#: ../../source/roles/kanban/service-request-manager.md:280
+#: ../../source/roles/kanban/service-request-manager.md:289
+#: ../../source/roles/kanban/service-request-manager.md:298
+#: ../../source/roles/kanban/service-request-manager.md:316
+#: ../../source/roles/kanban/service-request-manager.md:325
+#: ../../source/roles/kanban/service-request-manager.md:343
+#: ../../source/roles/kanban/service-request-manager.md:352
+#: ../../source/roles/kanban/service-request-manager.md:370
+#: ../../source/roles/kanban/service-request-manager.md:388
+#: ../../source/roles/kanban/service-request-manager.md:406
+#: ../../source/roles/kanban/service-request-manager.md:415
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:39
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1331\" data-id=\"1331\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:41
+msgid "[Reserviertes Fahrzeug übernehmen](../../elements/1331.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:43
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1331</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:48
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1571\" data-id=\"1571\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:50
+msgid "[Kein Fahrzeug frei](../../project-management/slices/1571.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:52
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1571</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/18\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#18</a></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:57
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1332\" data-id=\"1332\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:59
+msgid "[Kein Fahrzeug frei](../../elements/1332.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:61
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1332</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:66
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1572\" data-id=\"1572\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:68
+msgid "[Fehlenden Schlüssel melden](../../project-management/slices/1572.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:70
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1572</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/41\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#41</a></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:75
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1333\" data-id=\"1333\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:77
+msgid "[Schlüssel hängt nicht am Haken](../../elements/1333.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:79
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1333</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:84
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1573\" data-id=\"1573\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:86
+msgid "[Fahrzeug reservieren](../../project-management/slices/1573.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:88
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1573</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/15\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#15</a></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:93
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1335\" data-id=\"1335\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:95
+msgid "[Fahrzeug für eine geplante Tour reservieren](../../elements/1335.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:97
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1335</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:102
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1336\" data-id=\"1336\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:104
+msgid "[Wunschfahrzeug ist schon vergeben](../../elements/1336.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:106
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1336</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:111
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1574\" data-id=\"1574\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:113
+msgid "[Fuhrpark-Übersicht](../../project-management/slices/1574.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:115
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1574</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/20\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#20</a></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:120
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1340\" data-id=\"1340\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:122
+msgid "[Den Fuhrpark auf einen Blick sehen](../../elements/1340.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:124
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1340</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:129
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1341\" data-id=\"1341\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:131
+msgid "[Fahrzeug ist überfällig](../../elements/1341.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:133
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1341</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:138
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1575\" data-id=\"1575\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:140
+msgid "[Fahrzeug zurückgeben](../../project-management/slices/1575.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:142
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1575</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/22\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#22</a></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:147
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1345\" data-id=\"1345\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:149
+msgid "[Fahrzeug nach der Tour zurückgeben](../../elements/1345.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:151
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1345</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:156
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1346\" data-id=\"1346\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:158
+msgid "[Schaden bei der Rückgabe melden](../../elements/1346.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:160
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1346</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:165
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1347\" data-id=\"1347\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:167
+msgid "[Rückgabe vergessen](../../elements/1347.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:169
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1347</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:174
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1576\" data-id=\"1576\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:176
+msgid "[Anhörungsbogen erfassen](../../project-management/slices/1576.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:178
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1576</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/30\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#30</a></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:183
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1350\" data-id=\"1350\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:185
+msgid "[Anhörungsbogen fotografieren und erfassen](../../elements/1350.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:187
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1350</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:192
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1353\" data-id=\"1353\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:194
+msgid "[Strafzettel kommt von der Fahrerin](../../elements/1353.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:196
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1353</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:197
+#: ../../source/roles/kanban/service-request-manager.md:332
+#: ../../source/roles/kanban/service-request-manager.md:341
+#: ../../source/roles/kanban/service-request-manager.md:359
+#: ../../source/roles/kanban/service-request-manager.md:368
+#: ../../source/roles/kanban/service-request-manager.md:377
+#: ../../source/roles/kanban/service-request-manager.md:386
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:201
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1577\" data-id=\"1577\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:203
+msgid "[Unlesbare Fotos und Folgebriefe](../../project-management/slices/1577.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:205
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1577</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/33\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#33</a></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:210
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1351\" data-id=\"1351\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:212
+msgid "[Foto ist nicht lesbar](../../elements/1351.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:214
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1351</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:219
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1352\" data-id=\"1352\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:221
+msgid "[Folgebrief zu einem bestehenden Fall](../../elements/1352.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:223
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1352</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:228
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1578\" data-id=\"1578\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:230
+msgid "[Fahrer zur Tatzeit ermitteln](../../project-management/slices/1578.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:232
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1578</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/35\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#35</a></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:237
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1355\" data-id=\"1355\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:239
+msgid "[Fahrer aus der Buchung ermitteln](../../elements/1355.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:241
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1355</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:246
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1356\" data-id=\"1356\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:248
+msgid "[Keine Buchung zur Tatzeit](../../elements/1356.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:250
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1356</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:255
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1357\" data-id=\"1357\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:257
+msgid "[Fahrer bestreitet den Verstoß](../../elements/1357.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:259
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1357</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:264
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1579\" data-id=\"1579\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:266
+msgid "[Fahrer benennen](../../project-management/slices/1579.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:268
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1579</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/38\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#38</a></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:273
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1360\" data-id=\"1360\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:275
+msgid "[Fahrer fristgerecht benennen](../../elements/1360.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:277
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1360</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:282
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1361\" data-id=\"1361\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:284
+msgid "[Verstoß auf einer Privatfahrt](../../elements/1361.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:286
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1361</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:291
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1362\" data-id=\"1362\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:293
+msgid "[Frist läuft bald ab](../../elements/1362.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:295
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1362</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:300
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1580\" data-id=\"1580\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:302
+msgid "[Mit dem Firmenkonto anmelden](../../project-management/slices/1580.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:304
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1580</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/8\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#8</a></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:309
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1380\" data-id=\"1380\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:311
+msgid "[Mit dem Firmenkonto anmelden](../../elements/1380.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:313
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1380</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:318
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1381\" data-id=\"1381\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:320
+msgid "[Firmenkonto ist gesperrt](../../elements/1381.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:322
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1381</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:327
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1581\" data-id=\"1581\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:329
+msgid "[Monatsauswertung](../../project-management/slices/1581.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:331
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1581</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:336
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1365\" data-id=\"1365\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:337
+#: ../../source/roles/kanban/service-request-manager.md:346
+#: ../../source/roles/kanban/service-request-manager.md:364
+#: ../../source/roles/kanban/service-request-manager.md:382
+#: ../../source/roles/kanban/service-request-manager.md:626
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:338
+msgid "[Tempoverstöße eines Monats auswerten](../../elements/1365.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:340
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1365</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:342
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:345
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1366\" data-id=\"1366\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:347
+msgid "[Verstoß wird nachträglich zugeordnet](../../elements/1366.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:349
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1366</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:350
+#: ../../source/roles/kanban/service-request-manager.md:413
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:351
+#: ../../source/roles/kanban/service-request-manager.md:369
+#: ../../source/roles/kanban/service-request-manager.md:387
+#: ../../source/roles/kanban/service-request-manager.md:405
+#: ../../source/roles/kanban/service-request-manager.md:414
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:354
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1582\" data-id=\"1582\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:356
+msgid "[Eigene Verstöße einsehen](../../project-management/slices/1582.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:358
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1582</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:363
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1370\" data-id=\"1370\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:365
+msgid "[Eigene Tempoverstöße ansehen](../../elements/1370.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:367
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1370</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:372
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1583\" data-id=\"1583\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:374
+msgid "[Am Schutzengel teilnehmen](../../project-management/slices/1583.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:376
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1583</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:381
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1371\" data-id=\"1371\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:383
+msgid "[Am Schutzengel des Monats teilnehmen](../../elements/1371.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:385
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1371</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:390
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1584\" data-id=\"1584\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:392
+msgid "[Schutzengel ehren](../../project-management/slices/1584.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:394
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1584</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:395
+#: ../../source/roles/kanban/service-request-manager.md:404
+#: ../../source/roles/kanban/service-request-manager.md:591
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:399
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1375\" data-id=\"1375\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:400
+#: ../../source/roles/kanban/service-request-manager.md:409
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:401
+msgid "[Schutzengel des Monats ehren](../../elements/1375.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:403
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1375</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:408
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1376\" data-id=\"1376\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:410
+msgid "[Mehrere Schutzengel im selben Monat](../../elements/1376.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:412
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1376</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:435
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"requested\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/1061\" data-"
+"id=\"1061\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:436
+#: ../../source/roles/kanban/service-request-manager.md:445
+#: ../../source/roles/kanban/service-request-manager.md:635
+#: ../../source/roles/kanban/service-request-manager.md:644
+#: ../../source/roles/kanban/service-request-manager.md:653
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:437
+msgid ""
+"[Kennzeichen statt interner Fahrzeugnamen in der "
+"Übersicht](../../elements/1061.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:439
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">#1061</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:440
+#: ../../source/roles/kanban/service-request-manager.md:449
+#: ../../source/roles/kanban/service-request-manager.md:630
+#: ../../source/roles/kanban/service-request-manager.md:639
+#: ../../source/roles/kanban/service-request-manager.md:648
+#: ../../source/roles/kanban/service-request-manager.md:657
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:442
+#: ../../source/roles/kanban/service-request-manager.md:451
+#: ../../source/roles/kanban/service-request-manager.md:632
+#: ../../source/roles/kanban/service-request-manager.md:641
+#: ../../source/roles/kanban/service-request-manager.md:650
+#: ../../source/roles/kanban/service-request-manager.md:659
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:443
+#: ../../source/roles/kanban/service-request-manager.md:452
+msgid ""
+"<span class=\"c-co\" title=\"Requested change\" "
+"data-k=\"cs:change_request:requested:0\"><span class=\"cs\" "
+"data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">Requested "
+"change</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:444
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"requested\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/1062\" data-"
+"id=\"1062\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:446
+msgid "[Reservierung über Nacht für Frühtouren](../../elements/1062.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:448
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">#1062</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:472
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1130\" data-id=\"1130\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:474
+msgid "[Sofort ein freies Fahrzeug finden](../../elements/1130.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:476
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1130</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:479
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1131\" data-id=\"1131\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:481
+msgid "[Wissen, wer welches Fahrzeug hat](../../elements/1131.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:483
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1131</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:486
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1132\" data-id=\"1132\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:488
+msgid ""
+"[Strafzettel fristgerecht dem richtigen Fahrer "
+"zuordnen](../../elements/1132.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:490
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1132</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:493
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1133\" data-id=\"1133\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:495
+msgid "[Weniger Bußgelder zahlen](../../elements/1133.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:497
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1133</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:500
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1134\" data-id=\"1134\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:502
+msgid "[Fair und nachvollziehbar behandelt werden](../../elements/1134.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:504
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1134</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:507
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1135\" data-id=\"1135\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:509
+msgid "[Bußgelder sauber verbuchen](../../elements/1135.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:511
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1135</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:528
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1220\" data-id=\"1220\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:530
+msgid ""
+"[Der Fahrer ist innerhalb von 5 Arbeitstagen "
+"benannt](../../elements/1220.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:532
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1220</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:533
+#: ../../source/roles/kanban/service-request-manager.md:536
+#: ../../source/roles/kanban/service-request-manager.md:546
+#: ../../source/roles/kanban/service-request-manager.md:549
+#: ../../source/roles/kanban/service-request-manager.md:559
+#: ../../source/roles/kanban/service-request-manager.md:562
+#: ../../source/roles/kanban/service-request-manager.md:572
+#: ../../source/roles/kanban/service-request-manager.md:575
+#: ../../source/roles/kanban/service-request-manager.md:585
+#: ../../source/roles/kanban/service-request-manager.md:588
+#: ../../source/roles/kanban/service-request-manager.md:598
+#: ../../source/roles/kanban/service-request-manager.md:601
+msgid "<span class=\"c-gl\"><span class=\"c-gap\">–</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:535
+#: ../../source/roles/kanban/service-request-manager.md:548
+#: ../../source/roles/kanban/service-request-manager.md:561
+#: ../../source/roles/kanban/service-request-manager.md:574
+#: ../../source/roles/kanban/service-request-manager.md:587
+#: ../../source/roles/kanban/service-request-manager.md:600
+msgid "<span class=\"tb-sl\">Termin</span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:538
+#: ../../source/roles/kanban/service-request-manager.md:551
+#: ../../source/roles/kanban/service-request-manager.md:564
+#: ../../source/roles/kanban/service-request-manager.md:577
+#: ../../source/roles/kanban/service-request-manager.md:590
+#: ../../source/roles/kanban/service-request-manager.md:603
+msgid "<span class=\"tb-sl\">Messgröße</span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:541
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1221\" data-id=\"1221\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:543
+msgid ""
+"[Der Kurierdienst bekommt keine "
+"Fahrtenbuchauflage](../../elements/1221.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:545
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1221</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:554
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1222\" data-id=\"1222\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:556
+msgid "[Ein Drittel weniger Tempoverstöße](../../elements/1222.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:558
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1222</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:567
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1223\" data-id=\"1223\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:569
+msgid "[Niemand sucht mehr nach Schlüssel oder Fahrzeug](../../elements/1223.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:571
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1223</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:580
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"none\" data-"
+"doc=\"elements/1224\" data-id=\"1224\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:582
+msgid "[Der Fuhrpark hat die richtige Größe](../../elements/1224.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:584
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1224</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:593
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1225\" data-id=\"1225\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:595
+msgid "[Jedes Bußgeld ist vollständig belegt](../../elements/1225.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:597
+msgid ""
+"<span class=\"tb-sl\">Geschäftsziel <span class=\"tb-"
+"no\">#1225</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:625
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/1704\" data-id=\"1704\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:627
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../../elements/1704.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:629
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1704</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:633
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:634
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1057\" data-id=\"1057\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:636
+msgid ""
+"[Wer pflegt nach dem Projekt die Fahrzeuge in der "
+"App?](../../elements/1057.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:638
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1057</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:642
+#: ../../source/roles/kanban/service-request-manager.md:651
+#: ../../source/roles/kanban/service-request-manager.md:660
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:643
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1291\" data-id=\"1291\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:645
+msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](../../elements/1291.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:647
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1291</span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:652
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1880\" data-id=\"1880\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:654
+msgid "[Name der Fuhrpark-App in den App-Stores](../../elements/1880.md)"
+msgstr ""
+
+#: ../../source/roles/kanban/service-request-manager.md:656
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1880</span></span>"
+msgstr ""
+

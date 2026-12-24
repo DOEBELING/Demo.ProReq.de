@@ -1,0 +1,114 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1161.md:3
+msgid "GO#1161 Die Pranger-Gegner sehen die App nicht mehr als Überwachung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1161.md:18
+msgid ""
+"Aufgabe: das Bild korrigieren. Das Gefühl „die App überwacht mich“ ist "
+"falsch und muss korrigiert werden. Die zweite Umfrage des Betriebsrats "
+"folgt im Dezember 2026."
+msgstr ""
+"Task: correct the picture. The feeling “the app watches me” is wrong and "
+"must be corrected. The works council's second survey follows in December "
+"2026."
+
+#: ../../source/elements/1161.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/elements/1161.md:18
+msgid "Kommunikative Aufgabe"
+msgstr ""
+
+#: ../../source/elements/1161.md:19
+msgid "Image aufbauen oder verbessern"
+msgstr ""
+
+#: ../../source/elements/1161.md:20
+msgid "Einstellungskomponente"
+msgstr ""
+
+#: ../../source/elements/1161.md:21
+msgid "emotionale Komponente"
+msgstr ""
+
+#: ../../source/elements/1161.md:22
+msgid "Art der Veränderung"
+msgstr ""
+
+#: ../../source/elements/1161.md:23
+msgid "Korrektur"
+msgstr ""
+
+#: ../../source/elements/1161.md:24
+msgid "Messgröße"
+msgstr ""
+
+#: ../../source/elements/1161.md:25
+msgid ""
+"Anteil der Fahrerinnen und Fahrer, die in der anonymen Umfrage des "
+"Betriebsrats der Aussage zustimmen: Die App dient der Überwachung"
+msgstr ""
+"Share of drivers who agree with this statement in the works council's "
+"anonymous survey: The app is used for surveillance"
+
+#: ../../source/elements/1161.md:26
+msgid "Ausgangswert"
+msgstr ""
+
+#: ../../source/elements/1161.md:27
+msgid "58 % (Umfrage des Betriebsrats, April 2026)"
+msgstr "58 % (survey of the works council, April 2026)"
+
+#: ../../source/elements/1161.md:28
+msgid "Zielwert"
+msgstr ""
+
+#: ../../source/elements/1161.md:29
+msgid "höchstens 20 %"
+msgstr "at most 20 %"
+
+#: ../../source/elements/1161.md:30
+msgid "Termin"
+msgstr ""
+
+#: ../../source/elements/1161.md:31
+msgid "2026-12-31"
+msgstr ""
+
+#: ../../source/elements/1161.md:34
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1161.md:38
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/elements/1161.md:58
+msgid ""
+"Das Ticketsystem war beim Bau des Buchs nicht lesbar, deshalb fehlen hier"
+" die Tickets."
+msgstr ""
+

@@ -1,0 +1,416 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/risk-matrix.md:3
+msgid "Risikomatrix"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:7
+msgid ""
+"Die Risiken im Status open und accepted in vier Tabellen nach "
+"Wahrscheinlichkeit und Impact (D171, D567): oben rechts die Risiken mit "
+"hoher Wahrscheinlichkeit und hohem Impact, unten links die mit niedriger "
+"Wahrscheinlichkeit und niedrigem Impact. Die Mitte der Skala zählt als "
+"hoch. Die Priorität zeigt nur der Streifen jeder Zeile. Risiken im Status"
+" rejected und resolved stehen nicht in der Matrix, Risiken im Status "
+"occurred über ihr (D212)."
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:24
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1050\" data-id=\"1050\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:25
+#: ../../source/project-management/risk-matrix.md:34
+#: ../../source/project-management/risk-matrix.md:43
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:26
+msgid "[Die Product Owner des Kunden fehlt im Sommer](../elements/1050.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:28
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1050</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:29
+#: ../../source/project-management/risk-matrix.md:38
+#: ../../source/project-management/risk-matrix.md:47
+#: ../../source/project-management/risk-matrix.md:56
+#: ../../source/project-management/risk-matrix.md:65
+#: ../../source/project-management/risk-matrix.md:74
+#: ../../source/project-management/risk-matrix.md:99
+#: ../../source/project-management/risk-matrix.md:124
+#: ../../source/project-management/risk-matrix.md:133
+#: ../../source/project-management/risk-matrix.md:142
+#: ../../source/project-management/risk-matrix.md:151
+#: ../../source/project-management/risk-matrix.md:160
+#: ../../source/project-management/risk-matrix.md:169
+#: ../../source/project-management/risk-matrix.md:194
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:30
+#: ../../source/project-management/risk-matrix.md:39
+#: ../../source/project-management/risk-matrix.md:48
+#: ../../source/project-management/risk-matrix.md:57
+#: ../../source/project-management/risk-matrix.md:66
+#: ../../source/project-management/risk-matrix.md:75
+#: ../../source/project-management/risk-matrix.md:100
+#: ../../source/project-management/risk-matrix.md:125
+#: ../../source/project-management/risk-matrix.md:134
+#: ../../source/project-management/risk-matrix.md:143
+#: ../../source/project-management/risk-matrix.md:152
+#: ../../source/project-management/risk-matrix.md:161
+#: ../../source/project-management/risk-matrix.md:170
+#: ../../source/project-management/risk-matrix.md:195
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:31
+#: ../../source/project-management/risk-matrix.md:40
+#: ../../source/project-management/risk-matrix.md:49
+#: ../../source/project-management/risk-matrix.md:58
+#: ../../source/project-management/risk-matrix.md:67
+#: ../../source/project-management/risk-matrix.md:76
+#: ../../source/project-management/risk-matrix.md:101
+#: ../../source/project-management/risk-matrix.md:126
+#: ../../source/project-management/risk-matrix.md:135
+#: ../../source/project-management/risk-matrix.md:144
+#: ../../source/project-management/risk-matrix.md:153
+#: ../../source/project-management/risk-matrix.md:162
+#: ../../source/project-management/risk-matrix.md:171
+#: ../../source/project-management/risk-matrix.md:196
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:32
+#: ../../source/project-management/risk-matrix.md:41
+#: ../../source/project-management/risk-matrix.md:50
+#: ../../source/project-management/risk-matrix.md:59
+#: ../../source/project-management/risk-matrix.md:68
+#: ../../source/project-management/risk-matrix.md:77
+#: ../../source/project-management/risk-matrix.md:102
+#: ../../source/project-management/risk-matrix.md:127
+#: ../../source/project-management/risk-matrix.md:145
+#: ../../source/project-management/risk-matrix.md:154
+#: ../../source/project-management/risk-matrix.md:163
+msgid ""
+"<span class=\"c-co\" title=\"Identified risk\" "
+"data-k=\"cs:risk:identified:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Identified risk</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:33
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1052\" data-id=\"1052\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:35
+msgid "[Fahrerinnen und Fahrer nutzen die App nicht](../elements/1052.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:37
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1052</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:42
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1054\" data-id=\"1054\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:44
+msgid ""
+"[Ohne Betriebsvereinbarung darf die Auswertung nicht "
+"starten](../elements/1054.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:46
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1054</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:51
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"3\" data-doc=\"elements/1190\" data-id=\"1190\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:52
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:53
+msgid ""
+"[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
+"Schlüsselbrett](../elements/1190.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:55
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1190</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:60
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1051\" data-id=\"1051\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:61
+#: ../../source/project-management/risk-matrix.md:70
+#: ../../source/project-management/risk-matrix.md:95
+#: ../../source/project-management/risk-matrix.md:120
+#: ../../source/project-management/risk-matrix.md:129
+#: ../../source/project-management/risk-matrix.md:138
+#: ../../source/project-management/risk-matrix.md:147
+#: ../../source/project-management/risk-matrix.md:156
+#: ../../source/project-management/risk-matrix.md:165
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:62
+msgid ""
+"[Die Prüfung in den App-Stores kann den Go-live "
+"verzögern](../elements/1051.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:64
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1051</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:69
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1703\" data-id=\"1703\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:71
+msgid "[Pseudonyme lassen sich in kleinen Gruppen erraten](../elements/1703.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:73
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1703</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:94
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1706\" data-id=\"1706\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:96
+msgid ""
+"[Der Mock der Texterkennung verhält sich anders als der echte "
+"Dienst](../elements/1706.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:98
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1706</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:119
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1053\" data-id=\"1053\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:121
+msgid "[Das Budget reicht womöglich nicht für Version v2](../elements/1053.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:123
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1053</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:128
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"accepted\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1701\" data-id=\"1701\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:130
+msgid ""
+"[Fotos von Bescheiden verlassen kurz das "
+"Rechenzentrum](../elements/1701.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:132
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1701</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:136
+#: ../../source/project-management/risk-matrix.md:172
+#: ../../source/project-management/risk-matrix.md:197
+msgid ""
+"<span class=\"c-co\" title=\"Accepted risk\" "
+"data-k=\"cs:risk:accepted:0\"><span class=\"cs\" data-c=\"acc\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Accepted risk</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:137
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1702\" data-id=\"1702\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:139
+msgid ""
+"[Ein verlorenes Smartphone zeigt Buchungen und "
+"Strafzettel](../elements/1702.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:141
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1702</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:146
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1705\" data-id=\"1705\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:148
+msgid ""
+"[Ohne Verzeichnisdienst meldet sich am Morgen niemand "
+"an](../elements/1705.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:150
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1705</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:155
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1707\" data-id=\"1707\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:157
+msgid "[Rechte in der Pipeline erlauben signierte Versionen](../elements/1707.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:159
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1707</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:164
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"accepted\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1882\" data-id=\"1882\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:166
+msgid ""
+"[Witze über den Namen könnten als Spott über die Fahrer verstanden "
+"werden](../elements/1882.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:168
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1882</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:189
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"accepted\" data-kd=\"risk\" data-"
+"pr=\"5\" data-doc=\"elements/1700\" data-id=\"1700\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:190
+msgid ""
+"<span class=\"ps\" data-p=\"5\" title=\"Priorität 5\" "
+"data-k=\"pr:5\"><span class=\"proreq-visually-hidden\">Priorität "
+"5</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:191
+msgid ""
+"[Konflikte nach Rückgaben ohne Netz löst nur eine einfache "
+"Regel](../elements/1700.md)"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:193
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1700</span></span>"
+msgstr ""
+
+#: ../../source/project-management/risk-matrix.md:207
+msgid "Jedes Risiko im Status open oder accepted ist bewertet."
+msgstr ""
+

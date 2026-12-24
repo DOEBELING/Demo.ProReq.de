@@ -1,0 +1,72 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2206.md:3
+msgid "FL#2206 Führerscheinkontrolle"
+msgstr ""
+
+#: ../../source/elements/2206.md:10
+msgid ""
+"Das Halbjahr beginnt im Januar oder Juli, oder eine neue Fahrerin fängt "
+"an."
+msgstr "The half-year starts in January or July, or a new driver starts work."
+
+#: ../../../../../elements/2000-2999/2206.md:11
+msgid ""
+"Die Fuhrparkleiterin hängt im Depot einen Aushang mit den Terminen der "
+"Kontrolle auf."
+msgstr ""
+"The fleet manager puts up a notice in the depot with the dates of the "
+"check."
+
+#: ../../../../../elements/2000-2999/2206.md:12
+msgid "Die Fahrerin zeigt ihren Führerschein im Büro der Fuhrparkleitung vor."
+msgstr "The driver shows her driving licence in the fleet management office."
+
+#: ../../../../../elements/2000-2999/2206.md:13
+msgid ""
+"Die Fuhrparkleiterin prüft Klasse, Gültigkeit und Auflagen des "
+"Führerscheins."
+msgstr ""
+"The fleet manager checks the class, validity and conditions of the "
+"driving licence."
+
+#: ../../../../../elements/2000-2999/2206.md:14
+msgid "Die Fuhrparkleiterin trägt Datum und Ergebnis in die Kontrollliste ein."
+msgstr "The fleet manager enters the date and the result in the check list."
+
+#: ../../../../../elements/2000-2999/2206.md:15
+msgid "Die Fuhrparkleiterin erinnert alle, die nach zwei Wochen noch fehlen."
+msgstr "The fleet manager reminds everyone who is still missing after two weeks."
+
+#: ../../../../../elements/2000-2999/2206.md:16
+msgid ""
+"Die Fuhrparkleiterin gibt die Liste der kontrollierten Fahrer an die "
+"Disposition."
+msgstr "The fleet manager gives the list of checked drivers to dispatch."
+
+#: ../../source/elements/2206.md:10
+msgid ""
+"Für jede Fahrerin und jeden Fahrer liegt eine Kontrolle vor, die "
+"höchstens 6 Monate alt ist."
+msgstr "For each driver there is a check that is at most 6 months old."
+

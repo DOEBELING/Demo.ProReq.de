@@ -1,0 +1,770 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/quality-assurance/test-cases.md:2
+msgid "Testfälle des Release"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:6
+msgid ""
+"Ein schlanker Bericht nach ISO/IEC/IEEE 29119-3, per Skript aus dem Buch "
+"und der Test-Pipeline erstellt. Er zeigt die Ergebnisse der "
+"Softwareversion, die zu diesem Release gehört."
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:10
+msgid "Release"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:10
+msgid "v1"
+msgstr "v1"
+
+#: ../../source/quality-assurance/test-cases.md:11
+msgid "Baseline"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:11
+msgid "aktueller Stand, keine Baseline"
+msgstr "current state, no baseline"
+
+#: ../../source/quality-assurance/test-cases.md:12
+msgid "Getestete Softwareversion"
+msgstr "Tested software version"
+
+#: ../../source/quality-assurance/test-cases.md:12
+#: ../../source/quality-assurance/test-cases.md:13
+#: ../../source/quality-assurance/test-cases.md:70
+#: ../../source/quality-assurance/test-cases.md:71
+#: ../../source/quality-assurance/test-cases.md:72
+#: ../../source/quality-assurance/test-cases.md:73
+msgid "–"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:13
+msgid "Datum"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:15
+msgid "Zusammenfassung"
+msgstr "Summary"
+
+#: ../../source/quality-assurance/test-cases.md:17
+#: ../../source/quality-assurance/test-cases.md:25
+msgid "Bestanden"
+msgstr "Passed"
+
+#: ../../source/quality-assurance/test-cases.md:17
+msgid "Fehlgeschlagen"
+msgstr "Failed"
+
+#: ../../source/quality-assurance/test-cases.md:17
+msgid "Nicht gelaufen"
+msgstr "Not run"
+
+#: ../../source/quality-assurance/test-cases.md:17
+msgid "Anteil getesteter Flows"
+msgstr "Share of tested flows"
+
+#: ../../source/quality-assurance/test-cases.md:19
+#: ../../source/quality-assurance/test-cases.md:27
+#: ../../source/quality-assurance/test-cases.md:28
+#: ../../source/quality-assurance/test-cases.md:29
+#: ../../source/quality-assurance/test-cases.md:30
+#: ../../source/quality-assurance/test-cases.md:31
+#: ../../source/quality-assurance/test-cases.md:32
+#: ../../source/quality-assurance/test-cases.md:33
+#: ../../source/quality-assurance/test-cases.md:34
+msgid "0"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:19
+msgid "28"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:19
+msgid "0 %"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:21
+msgid ""
+"Die Zahlen zählen die Test Cases, die in v1 gefordert sind. Früh "
+"implementiert: 0, davon 0 Verstöße und 0 in Arbeit. Später geplant: 4."
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:23
+msgid "Abdeckung je Use Case"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:25
+#: ../../source/quality-assurance/test-cases.md:44
+#: ../../source/quality-assurance/test-cases.md:83
+msgid "Use Case"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:25
+msgid "Flows"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:25
+msgid "Getestet"
+msgstr "Tested"
+
+#: ../../source/quality-assurance/test-cases.md:25
+msgid "Implementierung (abgeleitet aus den Flows)"
+msgstr "Implementation (derived from the flows)"
+
+#: ../../source/quality-assurance/test-cases.md:27
+#: ../../source/quality-assurance/test-cases.md:46
+#: ../../source/quality-assurance/test-cases.md:47
+#: ../../source/quality-assurance/test-cases.md:48
+#: ../../source/quality-assurance/test-cases.md:49
+#: ../../source/quality-assurance/test-cases.md:50
+#, python-brace-format
+msgid "{need}`1320`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:27
+#: ../../source/quality-assurance/test-cases.md:31
+msgid "4"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:27
+#: ../../source/quality-assurance/test-cases.md:28
+#: ../../source/quality-assurance/test-cases.md:29
+#: ../../source/quality-assurance/test-cases.md:30
+#: ../../source/quality-assurance/test-cases.md:31
+#: ../../source/quality-assurance/test-cases.md:32
+#: ../../source/quality-assurance/test-cases.md:33
+#: ../../source/quality-assurance/test-cases.md:34
+#: ../../source/quality-assurance/test-cases.md:46
+#: ../../source/quality-assurance/test-cases.md:47
+#: ../../source/quality-assurance/test-cases.md:48
+#: ../../source/quality-assurance/test-cases.md:49
+#: ../../source/quality-assurance/test-cases.md:50
+#: ../../source/quality-assurance/test-cases.md:51
+#: ../../source/quality-assurance/test-cases.md:52
+#: ../../source/quality-assurance/test-cases.md:53
+#: ../../source/quality-assurance/test-cases.md:54
+#: ../../source/quality-assurance/test-cases.md:55
+#: ../../source/quality-assurance/test-cases.md:56
+#: ../../source/quality-assurance/test-cases.md:57
+#: ../../source/quality-assurance/test-cases.md:58
+#: ../../source/quality-assurance/test-cases.md:59
+#: ../../source/quality-assurance/test-cases.md:60
+#: ../../source/quality-assurance/test-cases.md:61
+#: ../../source/quality-assurance/test-cases.md:62
+#: ../../source/quality-assurance/test-cases.md:63
+#: ../../source/quality-assurance/test-cases.md:64
+#: ../../source/quality-assurance/test-cases.md:65
+#: ../../source/quality-assurance/test-cases.md:66
+#: ../../source/quality-assurance/test-cases.md:67
+#: ../../source/quality-assurance/test-cases.md:68
+#: ../../source/quality-assurance/test-cases.md:69
+#: ../../source/quality-assurance/test-cases.md:70
+#: ../../source/quality-assurance/test-cases.md:71
+#: ../../source/quality-assurance/test-cases.md:72
+#: ../../source/quality-assurance/test-cases.md:73
+msgid "not implemented"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:28
+#: ../../source/quality-assurance/test-cases.md:51
+#: ../../source/quality-assurance/test-cases.md:52
+#, python-brace-format
+msgid "{need}`1321`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:28
+#: ../../source/quality-assurance/test-cases.md:29
+#: ../../source/quality-assurance/test-cases.md:34
+msgid "2"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:29
+#: ../../source/quality-assurance/test-cases.md:53
+#: ../../source/quality-assurance/test-cases.md:54
+#, python-brace-format
+msgid "{need}`1322`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:30
+#: ../../source/quality-assurance/test-cases.md:55
+#: ../../source/quality-assurance/test-cases.md:56
+#: ../../source/quality-assurance/test-cases.md:57
+#, python-brace-format
+msgid "{need}`1323`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:30
+#: ../../source/quality-assurance/test-cases.md:32
+#: ../../source/quality-assurance/test-cases.md:33
+msgid "3"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:31
+#: ../../source/quality-assurance/test-cases.md:58
+#: ../../source/quality-assurance/test-cases.md:59
+#: ../../source/quality-assurance/test-cases.md:60
+#: ../../source/quality-assurance/test-cases.md:61
+#, python-brace-format
+msgid "{need}`1324`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:32
+#: ../../source/quality-assurance/test-cases.md:62
+#: ../../source/quality-assurance/test-cases.md:63
+#: ../../source/quality-assurance/test-cases.md:64
+#, python-brace-format
+msgid "{need}`1325`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:33
+#: ../../source/quality-assurance/test-cases.md:65
+#: ../../source/quality-assurance/test-cases.md:66
+#: ../../source/quality-assurance/test-cases.md:67
+#, python-brace-format
+msgid "{need}`1326`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:34
+#: ../../source/quality-assurance/test-cases.md:68
+#: ../../source/quality-assurance/test-cases.md:69
+#, python-brace-format
+msgid "{need}`1329`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:36
+msgid "Fehlgeschlagene Tests"
+msgstr "Failed tests"
+
+#: ../../source/quality-assurance/test-cases.md:38
+msgid "Kein Test schlägt so fehl, dass er v1 blockiert."
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:40
+msgid "Gefordert in diesem Release"
+msgstr "Required in this release"
+
+#: ../../source/quality-assurance/test-cases.md:42
+msgid ""
+"Test Cases von Flows, die dieses Release enthalten muss. Ein "
+"fehlgeschlagener Test hier blockiert das Release."
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:44
+#: ../../source/quality-assurance/test-cases.md:83
+msgid "Test Case"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:44
+#: ../../source/quality-assurance/test-cases.md:83
+msgid "Flow"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:44
+#: ../../source/quality-assurance/test-cases.md:83
+msgid "Ergebnis"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:44
+#: ../../source/quality-assurance/test-cases.md:83
+msgid "Bewertung"
+msgstr "Assessment"
+
+#: ../../source/quality-assurance/test-cases.md:46
+#, python-brace-format
+msgid "{need}`1500`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:46
+#: ../../source/quality-assurance/test-cases.md:47
+#, python-brace-format
+msgid "{need}`1330`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:46
+#: ../../source/quality-assurance/test-cases.md:47
+#: ../../source/quality-assurance/test-cases.md:48
+#: ../../source/quality-assurance/test-cases.md:49
+#: ../../source/quality-assurance/test-cases.md:50
+#: ../../source/quality-assurance/test-cases.md:51
+#: ../../source/quality-assurance/test-cases.md:52
+#: ../../source/quality-assurance/test-cases.md:53
+#: ../../source/quality-assurance/test-cases.md:54
+#: ../../source/quality-assurance/test-cases.md:55
+#: ../../source/quality-assurance/test-cases.md:56
+#: ../../source/quality-assurance/test-cases.md:57
+#: ../../source/quality-assurance/test-cases.md:58
+#: ../../source/quality-assurance/test-cases.md:59
+#: ../../source/quality-assurance/test-cases.md:60
+#: ../../source/quality-assurance/test-cases.md:61
+#: ../../source/quality-assurance/test-cases.md:62
+#: ../../source/quality-assurance/test-cases.md:63
+#: ../../source/quality-assurance/test-cases.md:64
+#: ../../source/quality-assurance/test-cases.md:65
+#: ../../source/quality-assurance/test-cases.md:66
+#: ../../source/quality-assurance/test-cases.md:67
+#: ../../source/quality-assurance/test-cases.md:68
+#: ../../source/quality-assurance/test-cases.md:69
+#: ../../source/quality-assurance/test-cases.md:70
+#: ../../source/quality-assurance/test-cases.md:71
+#: ../../source/quality-assurance/test-cases.md:72
+#: ../../source/quality-assurance/test-cases.md:73
+#: ../../source/quality-assurance/test-cases.md:85
+#: ../../source/quality-assurance/test-cases.md:86
+#: ../../source/quality-assurance/test-cases.md:87
+#: ../../source/quality-assurance/test-cases.md:88
+msgid "nicht gelaufen"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:47
+#, python-brace-format
+msgid "{need}`1501`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:48
+#, python-brace-format
+msgid "{need}`1502`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:48
+#, python-brace-format
+msgid "{need}`1331`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:49
+#, python-brace-format
+msgid "{need}`1503`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:49
+#, python-brace-format
+msgid "{need}`1332`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:50
+#, python-brace-format
+msgid "{need}`1504`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:50
+#, python-brace-format
+msgid "{need}`1333`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:51
+#, python-brace-format
+msgid "{need}`1505`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:51
+#, python-brace-format
+msgid "{need}`1335`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:52
+#, python-brace-format
+msgid "{need}`1506`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:52
+#, python-brace-format
+msgid "{need}`1336`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:53
+#, python-brace-format
+msgid "{need}`1507`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:53
+#, python-brace-format
+msgid "{need}`1340`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:54
+#, python-brace-format
+msgid "{need}`1508`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:54
+#, python-brace-format
+msgid "{need}`1341`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:55
+#, python-brace-format
+msgid "{need}`1509`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:55
+#, python-brace-format
+msgid "{need}`1345`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:56
+#, python-brace-format
+msgid "{need}`1510`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:56
+#, python-brace-format
+msgid "{need}`1346`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:57
+#, python-brace-format
+msgid "{need}`1511`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:57
+#, python-brace-format
+msgid "{need}`1347`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:58
+#, python-brace-format
+msgid "{need}`1512`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:58
+#, python-brace-format
+msgid "{need}`1350`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:59
+#, python-brace-format
+msgid "{need}`1513`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:59
+#, python-brace-format
+msgid "{need}`1351`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:60
+#, python-brace-format
+msgid "{need}`1514`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:60
+#, python-brace-format
+msgid "{need}`1352`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:61
+#, python-brace-format
+msgid "{need}`1515`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:61
+#, python-brace-format
+msgid "{need}`1353`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:62
+#, python-brace-format
+msgid "{need}`1516`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:62
+#, python-brace-format
+msgid "{need}`1355`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:63
+#, python-brace-format
+msgid "{need}`1517`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:63
+#, python-brace-format
+msgid "{need}`1356`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:64
+#, python-brace-format
+msgid "{need}`1518`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:64
+#, python-brace-format
+msgid "{need}`1357`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:65
+#, python-brace-format
+msgid "{need}`1519`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:65
+#, python-brace-format
+msgid "{need}`1360`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:66
+#, python-brace-format
+msgid "{need}`1520`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:66
+#, python-brace-format
+msgid "{need}`1361`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:67
+#, python-brace-format
+msgid "{need}`1521`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:67
+#, python-brace-format
+msgid "{need}`1362`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:68
+#, python-brace-format
+msgid "{need}`1526`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:68
+#, python-brace-format
+msgid "{need}`1380`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:69
+#, python-brace-format
+msgid "{need}`1527`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:69
+#, python-brace-format
+msgid "{need}`1381`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:70
+#, python-brace-format
+msgid "{need}`1530`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:70
+#, python-brace-format
+msgid "{need}`1630`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:71
+#, python-brace-format
+msgid "{need}`1531`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:71
+#, python-brace-format
+msgid "{need}`1636`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:72
+#, python-brace-format
+msgid "{need}`1532`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:72
+#, python-brace-format
+msgid "{need}`1644`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:73
+#, python-brace-format
+msgid "{need}`1533`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:73
+#, python-brace-format
+msgid "{need}`1635`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:75
+msgid "Früh implementiert"
+msgstr "Implemented early"
+
+#: ../../source/quality-assurance/test-cases.md:77
+msgid ""
+"Gebaut, obwohl später geplant, und Funktionen mit Status „tolerated“. Mit"
+" `<=` ist das eine gute Nachricht; mit `>=` ist es ein Verstoß. Ein "
+"fehlgeschlagener eigener Test einer abgeschalteten Funktion ist „in "
+"Arbeit“, kein Fehler."
+msgstr ""
+"Built although planned for later, and functions with the status "
+"\"tolerated\". With `<=` this is good news; with `>=` it is a violation. "
+"A failed own test of a switched-off function is \"in progress\", not an "
+"error."
+
+#: ../../source/quality-assurance/test-cases.md:79
+msgid "Später geplant"
+msgstr "Planned for later"
+
+#: ../../source/quality-assurance/test-cases.md:81
+msgid "Nur ein Ausblick; nie ein Fehler. Test Cases vor dem Code sind normal."
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:85
+#, python-brace-format
+msgid "{need}`1522`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:85
+#, python-brace-format
+msgid "{need}`1365`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:85
+#, python-brace-format
+msgid "{need}`1327`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:85
+#: ../../source/quality-assurance/test-cases.md:86
+#: ../../source/quality-assurance/test-cases.md:87
+#: ../../source/quality-assurance/test-cases.md:88
+msgid "Ausblick"
+msgstr "Outlook"
+
+#: ../../source/quality-assurance/test-cases.md:86
+#, python-brace-format
+msgid "{need}`1523`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:86
+#, python-brace-format
+msgid "{need}`1370`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:86
+#: ../../source/quality-assurance/test-cases.md:87
+#, python-brace-format
+msgid "{need}`1328`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:87
+#, python-brace-format
+msgid "{need}`1524`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:87
+#, python-brace-format
+msgid "{need}`1371`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:88
+#, python-brace-format
+msgid "{need}`1525`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:88
+#, python-brace-format
+msgid "{need}`1375`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:88
+#, python-brace-format
+msgid "{need}`1319`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:90
+msgid "Abweichungen"
+msgstr "Deviations"
+
+#: ../../source/quality-assurance/test-cases.md:92
+msgid "Keine."
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:94
+msgid "Offene Risks"
+msgstr "Open Risks"
+
+#: ../../source/quality-assurance/test-cases.md:96
+msgid "Risk"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:98
+#, python-brace-format
+msgid "{need}`1050`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:99
+#, python-brace-format
+msgid "{need}`1051`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:100
+#, python-brace-format
+msgid "{need}`1052`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:101
+#, python-brace-format
+msgid "{need}`1053`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:102
+#, python-brace-format
+msgid "{need}`1054`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:103
+#, python-brace-format
+msgid "{need}`1190`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:104
+#, python-brace-format
+msgid "{need}`1702`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:105
+#, python-brace-format
+msgid "{need}`1703`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:106
+#, python-brace-format
+msgid "{need}`1705`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:107
+#, python-brace-format
+msgid "{need}`1706`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:108
+#, python-brace-format
+msgid "{need}`1707`"
+msgstr ""
+
+#: ../../source/quality-assurance/test-cases.md:110
+msgid "Testumgebung"
+msgstr "Test environment"
+
+#: ../../source/quality-assurance/test-cases.md:112
+msgid "Von der Pipeline nicht gemeldet."
+msgstr ""
+

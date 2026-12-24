@@ -1,0 +1,92 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/proreq/index.md:3
+msgid "ProReq"
+msgstr "ProReq"
+
+#: ../../source/proreq/index.md:7
+msgid ""
+"ProReq sortiert, was ein Kunde über seine Pläne erzählt, und bringt es in"
+" eine systematische Struktur. Dafür nutzt es die anerkannten Modelle der "
+"jeweiligen Fachgebiete: Hartleben für die Kommunikation, BABOK für das "
+"Geschäft, Use-Case 3.0 für die Nutzung des Systems, arc42 für die "
+"Architektur, IREB und VDI 2519 für die Anforderungen und das Lastenheft, "
+"Scrum für das Projekt und bald ArchiMate und BMM."
+msgstr ""
+"ProReq sorts what a customer tells about their plans and puts it into a "
+"systematic structure. For this it uses the recognised models of each "
+"field: Hartleben for communication, BABOK for the business, Use-Case 3.0 "
+"for the use of the system, arc42 for the architecture, IREB and VDI 2519 "
+"for the requirements and the tender specification, Scrum for the project,"
+" and soon ArchiMate and BMM."
+
+#: ../../source/proreq/index.md:9
+msgid ""
+"Dieselben Menschen und Dinge kommen in mehreren dieser Modelle vor, jedes"
+" Mal aus einem anderen Blickwinkel. ProReq verknüpft sie, sodass man von "
+"einem Modell zum nächsten wechseln kann."
+msgstr ""
+"The same people and things appear in several of these models, each time "
+"from a different point of view. ProReq links them, so you can move from "
+"one model to the next."
+
+#: ../../source/proreq/index.md:11
+msgid ""
+"Vor allem zeigt ProReq, was fehlt. Ein Beispiel: Wir wissen, dass die "
+"Fahrer:innen die App jeden Tag nutzen, aber niemand hat festgehalten, was"
+" sie antreibt oder wie wir sie ansprechen. ProReq erfindet dazu nichts. "
+"Es zeigt die Lücke und stellt die Frage, die als Nächstes an den Kunden "
+"geht."
+msgstr ""
+"Above all, ProReq shows what is missing. An example: we know that the "
+"drivers use the app every day, but nobody has recorded what drives them "
+"or how we address them. ProReq does not invent anything here. It shows "
+"the gap and asks the question that goes to the customer next."
+
+#: ../../source/proreq/index.md:13
+msgid ""
+"Aus dem, was es gesammelt hat, leitet ProReq ab, was zu tun ist, auf "
+"beiden Seiten. Für Marketing und Kommunikation sind das Zielgruppen, "
+"Kernbotschaften und Maßnahmen. Für die Software sind das User Journeys, "
+"Use Cases nach Use-Case 3.0 und Anforderungen bis hinunter zum "
+"Lastenheft. Beide hängen an denselben Menschen und Zielen. So wird "
+"Schritt für Schritt aus dem, was ein Kunde erzählt, eine Strategie, ein "
+"Marketing und eine Software, die zusammenpassen."
+msgstr ""
+"From what it has collected, ProReq derives what has to be done, on both "
+"sides. For marketing and communication, these are target groups, core "
+"messages and measures. For the software, these are user journeys, use "
+"cases after Use-Case 3.0 and requirements down to the tender "
+"specification. Both are tied to the same people and goals. So, step by "
+"step, what a customer tells becomes a strategy, marketing and software "
+"that fit together."
+
+#: ../../source/proreq/index.md:15
+msgid ""
+"Die KI arbeitet nach Regeln, die ProReq aus diesen Modellen abgeleitet "
+"hat. Gewöhnlicher Code prüft und schreibt jeden Vorschlag, und Menschen "
+"entscheiden."
+msgstr ""
+"The AI works by rules that ProReq has derived from these models. Ordinary"
+" code checks and writes every proposal, and people decide."
+

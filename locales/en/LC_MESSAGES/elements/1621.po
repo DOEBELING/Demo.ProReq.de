@@ -1,0 +1,50 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1621.md:3
+msgid "RQ#1621 Fahrerinnen und Fahrer haben ein verwaltetes Smartphone"
+msgstr ""
+
+#: ../../source/elements/1621.md:8
+msgid ""
+"Jede Fahrerin und jeder Fahrer nutzt ein Smartphone, das die IT des "
+"Kurierdienstes verwaltet: ein Android-Firmenhandy oder das eigene iPhone "
+"mit Arbeitsprofil."
+msgstr ""
+"Every driver uses a smartphone that the IT of the courier service "
+"manages: an Android company phone or their own iPhone with a work "
+"profile."
+
+#: ../../../../../elements/1000-1999/1621.md:10
+msgid ""
+"Etwa ein Drittel nutzt das eigene iPhone (CO#1056). Die Annahme ist "
+"falsch für Aushilfen im Weihnachtsgeschäft, die bisher kein Firmen-"
+"Smartphone bekommen. Sie könnten dann kein Fahrzeug buchen."
+msgstr ""
+"About a third use their own iPhone (CO#1056). The assumption is wrong for"
+" temporary staff in the Christmas business, who do not get a company "
+"smartphone so far. They could then not book a vehicle."
+
+#: ../../source/elements/1621.md:11
+msgid "Verknüpfungen"
+msgstr ""
+

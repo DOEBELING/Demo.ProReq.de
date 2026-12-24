@@ -1,0 +1,782 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/concerns/index.md:3
+msgid "Concerns"
+msgstr ""
+
+#: ../../source/concerns/index.md:7
+msgid "28 Concerns, davon 18 offen; 1 offene blockieren ein Element."
+msgstr ""
+
+#: ../../source/concerns/index.md:19
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"resolved\" data-"
+"kd=\"open_point\" data-pr=\"1\" data-doc=\"elements/1063\" data-"
+"id=\"1063\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:20
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:21
+msgid "[Wer erstellt die Datenschutz-Folgenabschätzung?](../elements/1063.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:23
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1063</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:24 ../../source/concerns/index.md:33
+#: ../../source/concerns/index.md:42 ../../source/concerns/index.md:51
+#: ../../source/concerns/index.md:60 ../../source/concerns/index.md:69
+#: ../../source/concerns/index.md:78 ../../source/concerns/index.md:87
+#: ../../source/concerns/index.md:96 ../../source/concerns/index.md:105
+#: ../../source/concerns/index.md:114 ../../source/concerns/index.md:123
+#: ../../source/concerns/index.md:132 ../../source/concerns/index.md:141
+#: ../../source/concerns/index.md:150 ../../source/concerns/index.md:159
+#: ../../source/concerns/index.md:168 ../../source/concerns/index.md:177
+#: ../../source/concerns/index.md:186 ../../source/concerns/index.md:195
+#: ../../source/concerns/index.md:204 ../../source/concerns/index.md:213
+#: ../../source/concerns/index.md:222 ../../source/concerns/index.md:231
+#: ../../source/concerns/index.md:240 ../../source/concerns/index.md:249
+#: ../../source/concerns/index.md:258 ../../source/concerns/index.md:267
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:25 ../../source/concerns/index.md:34
+#: ../../source/concerns/index.md:43 ../../source/concerns/index.md:52
+#: ../../source/concerns/index.md:61 ../../source/concerns/index.md:70
+#: ../../source/concerns/index.md:79 ../../source/concerns/index.md:88
+#: ../../source/concerns/index.md:97 ../../source/concerns/index.md:106
+#: ../../source/concerns/index.md:115 ../../source/concerns/index.md:124
+#: ../../source/concerns/index.md:133 ../../source/concerns/index.md:142
+#: ../../source/concerns/index.md:151 ../../source/concerns/index.md:160
+#: ../../source/concerns/index.md:169 ../../source/concerns/index.md:178
+#: ../../source/concerns/index.md:187 ../../source/concerns/index.md:196
+#: ../../source/concerns/index.md:205 ../../source/concerns/index.md:214
+#: ../../source/concerns/index.md:223 ../../source/concerns/index.md:232
+#: ../../source/concerns/index.md:241 ../../source/concerns/index.md:250
+#: ../../source/concerns/index.md:259 ../../source/concerns/index.md:268
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:26 ../../source/concerns/index.md:35
+#: ../../source/concerns/index.md:44 ../../source/concerns/index.md:53
+#: ../../source/concerns/index.md:62 ../../source/concerns/index.md:71
+#: ../../source/concerns/index.md:80 ../../source/concerns/index.md:89
+#: ../../source/concerns/index.md:98 ../../source/concerns/index.md:107
+#: ../../source/concerns/index.md:116 ../../source/concerns/index.md:125
+#: ../../source/concerns/index.md:134 ../../source/concerns/index.md:143
+#: ../../source/concerns/index.md:152 ../../source/concerns/index.md:161
+#: ../../source/concerns/index.md:170 ../../source/concerns/index.md:179
+#: ../../source/concerns/index.md:188 ../../source/concerns/index.md:197
+#: ../../source/concerns/index.md:206 ../../source/concerns/index.md:215
+#: ../../source/concerns/index.md:224 ../../source/concerns/index.md:233
+#: ../../source/concerns/index.md:242 ../../source/concerns/index.md:251
+#: ../../source/concerns/index.md:260 ../../source/concerns/index.md:269
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:27 ../../source/concerns/index.md:63
+#: ../../source/concerns/index.md:81 ../../source/concerns/index.md:90
+#: ../../source/concerns/index.md:108
+msgid ""
+"<span class=\"c-co\" title=\"Resolved point\" "
+"data-k=\"cs:open_point:resolved:0\"><span class=\"cs\" data-c=\"ok\"><svg"
+" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Resolved point</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:28
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1050\" data-id=\"1050\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:29 ../../source/concerns/index.md:38
+#: ../../source/concerns/index.md:47 ../../source/concerns/index.md:56
+#: ../../source/concerns/index.md:65 ../../source/concerns/index.md:74
+#: ../../source/concerns/index.md:83 ../../source/concerns/index.md:92
+#: ../../source/concerns/index.md:101
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:30
+msgid "[Die Product Owner des Kunden fehlt im Sommer](../elements/1050.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:32
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1050</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:36 ../../source/concerns/index.md:45
+#: ../../source/concerns/index.md:54 ../../source/concerns/index.md:153
+#: ../../source/concerns/index.md:180 ../../source/concerns/index.md:189
+#: ../../source/concerns/index.md:207 ../../source/concerns/index.md:216
+#: ../../source/concerns/index.md:225 ../../source/concerns/index.md:234
+#: ../../source/concerns/index.md:243
+msgid ""
+"<span class=\"c-co\" title=\"Identified risk\" "
+"data-k=\"cs:risk:identified:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Identified risk</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:37
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1052\" data-id=\"1052\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:39
+msgid "[Fahrerinnen und Fahrer nutzen die App nicht](../elements/1052.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:41
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1052</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:46
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1054\" data-id=\"1054\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:48
+msgid ""
+"[Ohne Betriebsvereinbarung darf die Auswertung nicht "
+"starten](../elements/1054.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:50
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1054</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:55
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"resolved\" data-"
+"kd=\"open_point\" data-pr=\"2\" data-doc=\"elements/1056\" data-"
+"id=\"1056\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:57
+msgid "[Nur Android oder auch iOS in Version v1?](../elements/1056.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:59
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1056</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:64
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"rejected\" data-"
+"kd=\"change_request\" data-pr=\"2\" data-doc=\"elements/1060\" data-"
+"id=\"1060\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:66
+msgid "[Rangliste „Bleifuß des Monats“ öffentlich zeigen](../elements/1060.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:68
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">#1060</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:72
+msgid ""
+"<span class=\"c-co\" title=\"Declined change request\" "
+"data-k=\"cs:change_request:rejected:0\"><span class=\"cs\" "
+"data-c=\"rej\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">Declined "
+"change request</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:73
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"resolved\" data-"
+"kd=\"open_point\" data-pr=\"2\" data-doc=\"elements/1191\" data-"
+"id=\"1191\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:75
+msgid ""
+"[Wie messen wir die Haltung der Fahrer, ohne sie zu "
+"überwachen?](../elements/1191.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:77
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1191</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:82
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"resolved\" data-"
+"kd=\"open_point\" data-pr=\"2\" data-doc=\"elements/1292\" data-"
+"id=\"1292\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:84
+msgid "[Wer zahlt das Bußgeld einer Privatfahrt?](../elements/1292.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:86
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1292</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:91
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/1704\" data-id=\"1704\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:93
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../elements/1704.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:95
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1704</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:99
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:100
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"resolved\" data-"
+"kd=\"open_point\" data-pr=\"2\" data-doc=\"elements/1881\" data-"
+"id=\"1881\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:102
+msgid ""
+"[Bleifuß-Orange auf Weiß hat zu wenig Kontrast für "
+"Text](../elements/1881.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:104
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1881</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:109
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1057\" data-id=\"1057\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:110 ../../source/concerns/index.md:119
+#: ../../source/concerns/index.md:128 ../../source/concerns/index.md:137
+#: ../../source/concerns/index.md:146 ../../source/concerns/index.md:155
+#: ../../source/concerns/index.md:164
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:111
+msgid ""
+"[Wer pflegt nach dem Projekt die Fahrzeuge in der "
+"App?](../elements/1057.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:113
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1057</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:117 ../../source/concerns/index.md:162
+#: ../../source/concerns/index.md:171
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:118
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-"
+"kd=\"opportunity\" data-pr=\"3\" data-doc=\"elements/1059\" data-"
+"id=\"1059\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 "
+"3.8-10.2 10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:120
+msgid ""
+"[Der ruhige Januar kann den Beta-Test von v2 "
+"vorziehen](../elements/1059.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:122
+msgid "<span class=\"tb-sl\">Chance <span class=\"tb-no\">#1059</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:126
+msgid ""
+"<span class=\"c-co\" title=\"Identified opportunity\" "
+"data-k=\"cs:opportunity:identified:0\"><span class=\"cs\" "
+"data-c=\"chance\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 "
+"3.8-10.2 10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span><span class=\"proreq-visually-hidden\">Identified "
+"opportunity</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:127
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"requested\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/1061\" data-"
+"id=\"1061\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:129
+msgid ""
+"[Kennzeichen statt interner Fahrzeugnamen in der "
+"Übersicht](../elements/1061.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:131
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">#1061</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:135 ../../source/concerns/index.md:144
+msgid ""
+"<span class=\"c-co\" title=\"Requested change\" "
+"data-k=\"cs:change_request:requested:0\"><span class=\"cs\" "
+"data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">Requested "
+"change</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:136
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"requested\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/1062\" data-"
+"id=\"1062\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:138
+msgid "[Reservierung über Nacht für Frühtouren](../elements/1062.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:140
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">#1062</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:145
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"3\" data-doc=\"elements/1190\" data-id=\"1190\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:147
+msgid ""
+"[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
+"Schlüsselbrett](../elements/1190.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:149
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1190</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:154
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1291\" data-id=\"1291\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:156
+msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](../elements/1291.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:158
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1291</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:163
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1880\" data-id=\"1880\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:165
+msgid "[Name der Fuhrpark-App in den App-Stores](../elements/1880.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:167
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1880</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:172
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1051\" data-id=\"1051\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:173 ../../source/concerns/index.md:182
+#: ../../source/concerns/index.md:191 ../../source/concerns/index.md:200
+#: ../../source/concerns/index.md:209 ../../source/concerns/index.md:218
+#: ../../source/concerns/index.md:227 ../../source/concerns/index.md:236
+#: ../../source/concerns/index.md:245
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:174
+msgid ""
+"[Die Prüfung in den App-Stores kann den Go-live "
+"verzögern](../elements/1051.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:176
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1051</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:181
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1053\" data-id=\"1053\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:183
+msgid "[Das Budget reicht womöglich nicht für Version v2](../elements/1053.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:185
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1053</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:190
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"accepted\" data-kd=\"risk\" "
+"data-pr=\"4\" data-doc=\"elements/1701\" data-id=\"1701\"></span><span "
+"class=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 "
+"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:192
+msgid ""
+"[Fotos von Bescheiden verlassen kurz das "
+"Rechenzentrum](../elements/1701.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:194
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1701</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:198 ../../source/concerns/index.md:252
+#: ../../source/concerns/index.md:270
+msgid ""
+"<span class=\"c-co\" title=\"Accepted risk\" "
+"data-k=\"cs:risk:accepted:0\"><span class=\"cs\" data-c=\"acc\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Accepted risk</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:199
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1702\" data-id=\"1702\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:201
+msgid ""
+"[Ein verlorenes Smartphone zeigt Buchungen und "
+"Strafzettel](../elements/1702.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:203
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1702</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:208
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1703\" data-id=\"1703\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:210
+msgid "[Pseudonyme lassen sich in kleinen Gruppen erraten](../elements/1703.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:212
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1703</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:217
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1705\" data-id=\"1705\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:219
+msgid ""
+"[Ohne Verzeichnisdienst meldet sich am Morgen niemand "
+"an](../elements/1705.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:221
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1705</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:226
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1706\" data-id=\"1706\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:228
+msgid ""
+"[Der Mock der Texterkennung verhält sich anders als der echte "
+"Dienst](../elements/1706.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:230
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1706</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:235
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1707\" data-id=\"1707\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:237
+msgid "[Rechte in der Pipeline erlauben signierte Versionen](../elements/1707.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:239
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1707</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:244
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"accepted\" data-kd=\"risk\" "
+"data-pr=\"4\" data-doc=\"elements/1882\" data-id=\"1882\"></span><span "
+"class=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 "
+"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:246
+msgid ""
+"[Witze über den Namen könnten als Spott über die Fahrer verstanden "
+"werden](../elements/1882.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:248
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1882</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:253
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"rejected\" data-kd=\"risk\" "
+"data-pr=\"5\" data-doc=\"elements/1064\" data-id=\"1064\"></span><span "
+"class=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 "
+"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:254 ../../source/concerns/index.md:263
+msgid ""
+"<span class=\"ps\" data-p=\"5\" title=\"Priorität 5\" "
+"data-k=\"pr:5\"><span class=\"proreq-visually-hidden\">Priorität "
+"5</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:255
+msgid "[Die Konzeptphase kollidiert mit den Osterferien](../elements/1064.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:257
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1064</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:261
+msgid ""
+"<span class=\"c-co\" title=\"Dismissed risk\" "
+"data-k=\"cs:risk:rejected:0\"><span class=\"cs\" data-c=\"rej\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Dismissed risk</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:262
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"accepted\" data-kd=\"risk\" "
+"data-pr=\"5\" data-doc=\"elements/1700\" data-id=\"1700\"></span><span "
+"class=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 "
+"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:264
+msgid ""
+"[Konflikte nach Rückgaben ohne Netz löst nur eine einfache "
+"Regel](../elements/1700.md)"
+msgstr ""
+
+#: ../../source/concerns/index.md:266
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1700</span></span>"
+msgstr ""
+
+#: ../../source/concerns/index.md:277
+msgid "[Risikomatrix](../project-management/risk-matrix.md)"
+msgstr ""
+

@@ -1,0 +1,87 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1350.md:3
+msgid "FL#1350 Anhörungsbogen fotografieren und erfassen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1350.md:18
+msgid ""
+"Am 17.03.2026 gibt Sandra Petra einen Anhörungsbogen der Stadt Fürth. Er "
+"betrifft „N-BF 412“ am 03.03.2026 um 14:37 Uhr."
+msgstr ""
+"On 17.03.2026 Sandra gives Petra a hearing form from the city of Fürth. "
+"It concerns “N-BF 412” on 03.03.2026 at 14:37."
+
+#: ../../../../../elements/1000-1999/1350.md:20
+msgid "**Anmelden.** Petra meldet sich mit ihrem Firmenkonto an (UC#1329)."
+msgstr "**Sign in.** Petra signs in with her company account (UC#1329)."
+
+#: ../../../../../elements/1000-1999/1350.md:21
+msgid ""
+"**Brief fotografieren.** Petra fotografiert den Anhörungsbogen mit ihrem "
+"Smartphone (RQ#1435)."
+msgstr ""
+"**Photograph the letter.** Petra photographs the hearing form with her "
+"smartphone (RQ#1435)."
+
+#: ../../../../../elements/1000-1999/1350.md:22
+msgid ""
+"**Angaben erkennen.** Die Fuhrpark-App liest Kennzeichen, Tatzeit, Tatort"
+" und Art des Verstoßes aus dem Foto (RQ#1436)."
+msgstr ""
+"**Recognise the details.** The Fleet App reads the licence plate, time of"
+" the offence, place of the offence and type of violation from the photo "
+"(RQ#1436)."
+
+#: ../../../../../elements/1000-1999/1350.md:23
+msgid ""
+"**Angaben prüfen.** Petra prüft die Angaben: „N-BF 412“, 03.03.2026, "
+"14:37 Uhr, Fürth, 23 km/h zu schnell innerorts (RQ#1437)."
+msgstr ""
+"**Check the details.** Petra checks the details: “N-BF 412”, 03.03.2026, "
+"14:37, Fürth, 23 km/h too fast in a built-up area (RQ#1437)."
+
+#: ../../../../../elements/1000-1999/1350.md:24
+msgid ""
+"**Frist zeigen.** Die Fuhrpark-App zeigt die Frist für die Antwort: fünf "
+"Arbeitstage ab Eingang, also bis 24.03.2026 (RQ#1438, RQ#1236)."
+msgstr ""
+"**Show the deadline.** The Fleet App shows the deadline for the answer: "
+"five working days from receipt, so by 24.03.2026 (RQ#1438, RQ#1236)."
+
+#: ../../../../../elements/1000-1999/1350.md:25
+msgid ""
+"**Fall anlegen.** Die Fuhrpark-App legt den Fall mit dem Foto als Beleg "
+"an (RQ#1439, RQ#1237). Der Brief ist erfasst, und die Frist läuft "
+"sichtbar mit."
+msgstr ""
+"**Create the case.** The Fleet App creates the case with the photo as a "
+"receipt (RQ#1439, RQ#1237). The letter is recorded, and the deadline runs"
+" visibly alongside."
+
+#: ../../source/elements/1350.md:10
+msgid ""
+"Petra hat den Strafzettel mit seinen Angaben als Beleg erfasst, und die "
+"Frist läuft sichtbar mit."
+msgstr ""
+

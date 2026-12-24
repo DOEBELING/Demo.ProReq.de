@@ -1,0 +1,74 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1345.md:3
+msgid "FL#1345 Fahrzeug nach der Tour zurückgeben"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1345.md:18
+msgid "Lena ist um 16:50 Uhr zurück im Depot und parkt den Sprinter 7."
+msgstr "Lena is back at the depot at 16:50 and parks Sprinter 7."
+
+#: ../../../../../elements/1000-1999/1345.md:20
+msgid ""
+"**Rückgabe starten.** Lena beendet in der Fuhrpark-App ihre Buchung des "
+"Sprinter 7 (RQ#1427)."
+msgstr ""
+"**Start the return.** In the Fleet App, Lena ends her booking of the "
+"Sprinter 7 (RQ#1427)."
+
+#: ../../../../../elements/1000-1999/1345.md:21
+msgid ""
+"**Kilometerstand eingeben.** Lena gibt den Kilometerstand 48.213 ein "
+"(RQ#1428)."
+msgstr "**Enter the mileage.** Lena enters the mileage 48,213 (RQ#1428)."
+
+#: ../../../../../elements/1000-1999/1345.md:22
+msgid ""
+"**Tankstand prüfen.** Lena bestätigt, dass mehr als ein Viertel Diesel im"
+" Tank ist (RQ#1239)."
+msgstr ""
+"**Check the fuel level.** Lena confirms that the tank holds more than a "
+"quarter of diesel (RQ#1239)."
+
+#: ../../../../../elements/1000-1999/1345.md:23
+msgid ""
+"**Fahrzeug freigeben.** Die Fuhrpark-App gibt den Sprinter 7 für neue "
+"Buchungen frei (RQ#1429)."
+msgstr ""
+"**Release the vehicle.** The Fleet App releases Sprinter 7 for new "
+"bookings (RQ#1429)."
+
+#: ../../../../../elements/1000-1999/1345.md:24
+msgid ""
+"**Schlüssel aufhängen.** Lena hängt den Schlüssel an den Haken 12. Die "
+"Fahrt ist beendet, und der Sprinter 7 ist frei."
+msgstr ""
+"**Hang up the key.** Lena hangs the key on hook 12. The trip is over, and"
+" Sprinter 7 is free."
+
+#: ../../source/elements/1345.md:10
+msgid ""
+"Lena hat ihre Fahrt beendet, und das Fahrzeug ist für die nächste Tour "
+"frei."
+msgstr ""
+

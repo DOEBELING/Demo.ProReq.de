@@ -1,0 +1,215 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1124.md:3
+msgid "PE#1124 Betriebsrat"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1124.md:13
+msgid ""
+"Der Betriebsrat bestimmt bei technischer Überwachung von Verhalten mit (§"
+" 87 Abs. 1 Nr. 6 BetrVG). Er nutzt die App nicht für eine eigene Aufgabe."
+" Ohne ihn gibt es keine Betriebsvereinbarung und keinen Go-live. Viele "
+"Fahrerinnen und Fahrer glauben ihm mehr als der Geschäftsführung."
+msgstr ""
+"The works council has a say in technical monitoring of behaviour (§ 87 "
+"Abs. 1 Nr. 6 BetrVG). It does not use the app for a task of its own. "
+"Without it, there is no works agreement and no go-live. Many drivers "
+"trust it more than the management."
+
+#: ../../source/elements/1124.md:23
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1124\" data-id=\"1124\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:24 ../../source/elements/1124.md:72
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:25
+msgid "[Betriebsrat](1124.md)"
+msgstr ""
+
+#: ../../source/elements/1124.md:27
+msgid ""
+"<span class=\"tb-sl\">Sonstige Relevante <span class=\"tb-"
+"no\">#1124</span></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:28 ../../source/elements/1124.md:51
+#: ../../source/elements/1124.md:76 ../../source/elements/1124.md:97
+#: ../../source/elements/1124.md:119 ../../source/elements/1124.md:126
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:29 ../../source/elements/1124.md:52
+#: ../../source/elements/1124.md:98 ../../source/elements/1124.md:120
+#: ../../source/elements/1124.md:127 ../../source/elements/1124.md:134
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:46
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1144\" data-id=\"1144\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:47 ../../source/elements/1124.md:93
+#: ../../source/elements/1124.md:115 ../../source/elements/1124.md:122
+#: ../../source/elements/1124.md:129
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:48
+msgid "[Will nicht an den Pranger gestellt werden](1144.md)"
+msgstr ""
+
+#: ../../source/elements/1124.md:50
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1144</span></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:71
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-co=\"o\" data-"
+"pr=\"1\" data-doc=\"elements/1151\" data-id=\"1151\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:73
+msgid "[Die Pranger-Gegner](1151.md)"
+msgstr ""
+
+#: ../../source/elements/1124.md:75
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1151</span></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:77
+msgid ""
+"<a class=\"c-co\" href=\"1190.html\" title=\"1 Risiko\"><span "
+"class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 13.6h7l-1.6 "
+"8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/elements/1124.md:92
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1171\" data-id=\"1171\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"key_message\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:94
+msgid "[Deine Werte siehst nur du](1171.md)"
+msgstr ""
+
+#: ../../source/elements/1124.md:96
+msgid ""
+"<span class=\"tb-sl\">Kernbotschaft <span class=\"tb-"
+"no\">#1171</span></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:114
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1182\" data-id=\"1182\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:116
+msgid "[Fragestunde mit Betriebsrat und Datenschutz](1182.md)"
+msgstr ""
+
+#: ../../source/elements/1124.md:118
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1182</span></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:121
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1183\" data-id=\"1183\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:123
+msgid "[Merkblatt „Wer sieht was?“](1183.md)"
+msgstr ""
+
+#: ../../source/elements/1124.md:125
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1183</span></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:128
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"none\" data-"
+"doc=\"elements/1184\" data-id=\"1184\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:130
+msgid "[Schutzengel des Monats](1184.md)"
+msgstr ""
+
+#: ../../source/elements/1124.md:132
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1184</span></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:133
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/elements/1124.md:151
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1124.md:155
+msgid "Verknüpfungen"
+msgstr ""
+

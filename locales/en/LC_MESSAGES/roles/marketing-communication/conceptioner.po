@@ -1,0 +1,1309 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/roles/marketing-communication/conceptioner.md:3
+msgid "Konzeptioner:in"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:22
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-"
+"kd=\"business_opportunity\" data-pr=\"none\" data-doc=\"elements/1213\" "
+"data-id=\"1213\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:23
+#: ../../source/roles/marketing-communication/conceptioner.md:46
+#: ../../source/roles/marketing-communication/conceptioner.md:55
+#: ../../source/roles/marketing-communication/conceptioner.md:64
+#: ../../source/roles/marketing-communication/conceptioner.md:100
+#: ../../source/roles/marketing-communication/conceptioner.md:107
+#: ../../source/roles/marketing-communication/conceptioner.md:114
+#: ../../source/roles/marketing-communication/conceptioner.md:121
+#: ../../source/roles/marketing-communication/conceptioner.md:135
+#: ../../source/roles/marketing-communication/conceptioner.md:142
+#: ../../source/roles/marketing-communication/conceptioner.md:156
+#: ../../source/roles/marketing-communication/conceptioner.md:163
+#: ../../source/roles/marketing-communication/conceptioner.md:170
+#: ../../source/roles/marketing-communication/conceptioner.md:177
+#: ../../source/roles/marketing-communication/conceptioner.md:205
+#: ../../source/roles/marketing-communication/conceptioner.md:212
+#: ../../source/roles/marketing-communication/conceptioner.md:226
+#: ../../source/roles/marketing-communication/conceptioner.md:240
+#: ../../source/roles/marketing-communication/conceptioner.md:268
+#: ../../source/roles/marketing-communication/conceptioner.md:282
+#: ../../source/roles/marketing-communication/conceptioner.md:296
+#: ../../source/roles/marketing-communication/conceptioner.md:303
+#: ../../source/roles/marketing-communication/conceptioner.md:329
+#: ../../source/roles/marketing-communication/conceptioner.md:342
+#: ../../source/roles/marketing-communication/conceptioner.md:355
+#: ../../source/roles/marketing-communication/conceptioner.md:368
+#: ../../source/roles/marketing-communication/conceptioner.md:400
+#: ../../source/roles/marketing-communication/conceptioner.md:421
+#: ../../source/roles/marketing-communication/conceptioner.md:428
+#: ../../source/roles/marketing-communication/conceptioner.md:435
+#: ../../source/roles/marketing-communication/conceptioner.md:461
+#: ../../source/roles/marketing-communication/conceptioner.md:470
+#: ../../source/roles/marketing-communication/conceptioner.md:479
+#: ../../source/roles/marketing-communication/conceptioner.md:488
+#: ../../source/roles/marketing-communication/conceptioner.md:497
+#: ../../source/roles/marketing-communication/conceptioner.md:506
+#: ../../source/roles/marketing-communication/conceptioner.md:515
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:24
+msgid ""
+"[Daten der Buchungen zeigen den wahren Bedarf an "
+"Fahrzeugen](../../elements/1213.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:26
+msgid ""
+"<span class=\"tb-sl\">Geschäftschance <span class=\"tb-"
+"no\">#1213</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:27
+#: ../../source/roles/marketing-communication/conceptioner.md:50
+#: ../../source/roles/marketing-communication/conceptioner.md:59
+#: ../../source/roles/marketing-communication/conceptioner.md:68
+#: ../../source/roles/marketing-communication/conceptioner.md:546
+#: ../../source/roles/marketing-communication/conceptioner.md:555
+#: ../../source/roles/marketing-communication/conceptioner.md:564
+#: ../../source/roles/marketing-communication/conceptioner.md:573
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:28
+#: ../../source/roles/marketing-communication/conceptioner.md:51
+#: ../../source/roles/marketing-communication/conceptioner.md:60
+#: ../../source/roles/marketing-communication/conceptioner.md:69
+#: ../../source/roles/marketing-communication/conceptioner.md:466
+#: ../../source/roles/marketing-communication/conceptioner.md:475
+#: ../../source/roles/marketing-communication/conceptioner.md:484
+#: ../../source/roles/marketing-communication/conceptioner.md:493
+#: ../../source/roles/marketing-communication/conceptioner.md:502
+#: ../../source/roles/marketing-communication/conceptioner.md:511
+#: ../../source/roles/marketing-communication/conceptioner.md:520
+#: ../../source/roles/marketing-communication/conceptioner.md:547
+#: ../../source/roles/marketing-communication/conceptioner.md:556
+#: ../../source/roles/marketing-communication/conceptioner.md:565
+#: ../../source/roles/marketing-communication/conceptioner.md:574
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:29
+#: ../../source/roles/marketing-communication/conceptioner.md:52
+#: ../../source/roles/marketing-communication/conceptioner.md:61
+#: ../../source/roles/marketing-communication/conceptioner.md:70
+#: ../../source/roles/marketing-communication/conceptioner.md:467
+#: ../../source/roles/marketing-communication/conceptioner.md:476
+#: ../../source/roles/marketing-communication/conceptioner.md:485
+#: ../../source/roles/marketing-communication/conceptioner.md:494
+#: ../../source/roles/marketing-communication/conceptioner.md:503
+#: ../../source/roles/marketing-communication/conceptioner.md:512
+#: ../../source/roles/marketing-communication/conceptioner.md:521
+#: ../../source/roles/marketing-communication/conceptioner.md:548
+#: ../../source/roles/marketing-communication/conceptioner.md:557
+#: ../../source/roles/marketing-communication/conceptioner.md:566
+#: ../../source/roles/marketing-communication/conceptioner.md:575
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:30
+msgid ""
+"<span class=\"c-co\" title=\"Open business opportunity\" "
+"data-k=\"cs:business_opportunity:occurred:0\"><span class=\"cs\" "
+"data-c=\"chance\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 "
+"3.8-10.2 10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span><span class=\"proreq-visually-hidden\">Open business"
+" opportunity</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:45
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-"
+"kd=\"business_problem\" data-pr=\"none\" data-doc=\"elements/1210\" data-"
+"id=\"1210\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:47
+msgid "[Strafzettel erreichen den Fahrer zu spät](../../elements/1210.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:49
+msgid ""
+"<span class=\"tb-sl\">Geschäftsproblem <span class=\"tb-"
+"no\">#1210</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:53
+#: ../../source/roles/marketing-communication/conceptioner.md:62
+#: ../../source/roles/marketing-communication/conceptioner.md:71
+msgid ""
+"<span class=\"c-co\" title=\"Open business problem\" "
+"data-k=\"cs:business_problem:occurred:0\"><span class=\"cs\" "
+"data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.2 13.9 6.3 17.5 3.2 17 7.6 22.1 6.4 "
+"18.7 10.4 22.4 12 18.7 13.6 22.1 17.6 17 16.4 17.5 20.8 13.9 17.7 12 22.8"
+" 10.1 17.7 6.5 20.8 7 16.4 1.9 17.6 5.3 13.6 1.6 12 5.3 10.4 1.9 6.4 7 "
+"7.6 6.5 3.2 10.1 6.3z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">Open business problem</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:54
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-"
+"kd=\"business_problem\" data-pr=\"none\" data-doc=\"elements/1211\" data-"
+"id=\"1211\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:56
+msgid "[Fahrzeuge stehen, während andere suchen](../../elements/1211.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:58
+msgid ""
+"<span class=\"tb-sl\">Geschäftsproblem <span class=\"tb-"
+"no\">#1211</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:63
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"occurred\" data-"
+"kd=\"business_problem\" data-pr=\"none\" data-doc=\"elements/1212\" data-"
+"id=\"1212\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"business_need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:65
+msgid "[Tempoverstöße sind ein Kostentreiber](../../elements/1212.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:67
+msgid ""
+"<span class=\"tb-sl\">Geschäftsproblem <span class=\"tb-"
+"no\">#1212</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:92
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-co=\"o\" "
+"data-pr=\"1\" data-doc=\"elements/1120\" data-id=\"1120\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:93
+#: ../../source/roles/marketing-communication/conceptioner.md:128
+#: ../../source/roles/marketing-communication/conceptioner.md:149
+#: ../../source/roles/marketing-communication/conceptioner.md:184
+#: ../../source/roles/marketing-communication/conceptioner.md:191
+#: ../../source/roles/marketing-communication/conceptioner.md:261
+#: ../../source/roles/marketing-communication/conceptioner.md:275
+#: ../../source/roles/marketing-communication/conceptioner.md:289
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:94
+msgid "[Kurierfahrerinnen und Kurierfahrer](../../elements/1120.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:96
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1120</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:97
+#: ../../source/roles/marketing-communication/conceptioner.md:104
+#: ../../source/roles/marketing-communication/conceptioner.md:111
+#: ../../source/roles/marketing-communication/conceptioner.md:118
+#: ../../source/roles/marketing-communication/conceptioner.md:125
+#: ../../source/roles/marketing-communication/conceptioner.md:132
+#: ../../source/roles/marketing-communication/conceptioner.md:139
+#: ../../source/roles/marketing-communication/conceptioner.md:146
+#: ../../source/roles/marketing-communication/conceptioner.md:153
+#: ../../source/roles/marketing-communication/conceptioner.md:160
+#: ../../source/roles/marketing-communication/conceptioner.md:167
+#: ../../source/roles/marketing-communication/conceptioner.md:174
+#: ../../source/roles/marketing-communication/conceptioner.md:181
+#: ../../source/roles/marketing-communication/conceptioner.md:188
+#: ../../source/roles/marketing-communication/conceptioner.md:195
+#: ../../source/roles/marketing-communication/conceptioner.md:202
+#: ../../source/roles/marketing-communication/conceptioner.md:209
+#: ../../source/roles/marketing-communication/conceptioner.md:216
+#: ../../source/roles/marketing-communication/conceptioner.md:223
+#: ../../source/roles/marketing-communication/conceptioner.md:230
+#: ../../source/roles/marketing-communication/conceptioner.md:237
+#: ../../source/roles/marketing-communication/conceptioner.md:244
+#: ../../source/roles/marketing-communication/conceptioner.md:265
+#: ../../source/roles/marketing-communication/conceptioner.md:272
+#: ../../source/roles/marketing-communication/conceptioner.md:279
+#: ../../source/roles/marketing-communication/conceptioner.md:286
+#: ../../source/roles/marketing-communication/conceptioner.md:293
+#: ../../source/roles/marketing-communication/conceptioner.md:300
+#: ../../source/roles/marketing-communication/conceptioner.md:307
+#: ../../source/roles/marketing-communication/conceptioner.md:339
+#: ../../source/roles/marketing-communication/conceptioner.md:352
+#: ../../source/roles/marketing-communication/conceptioner.md:378
+#: ../../source/roles/marketing-communication/conceptioner.md:404
+#: ../../source/roles/marketing-communication/conceptioner.md:425
+#: ../../source/roles/marketing-communication/conceptioner.md:432
+#: ../../source/roles/marketing-communication/conceptioner.md:439
+#: ../../source/roles/marketing-communication/conceptioner.md:465
+#: ../../source/roles/marketing-communication/conceptioner.md:474
+#: ../../source/roles/marketing-communication/conceptioner.md:483
+#: ../../source/roles/marketing-communication/conceptioner.md:492
+#: ../../source/roles/marketing-communication/conceptioner.md:510
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:98
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1052.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:99
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1130\" data-id=\"1130\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:101
+msgid "[Sofort ein freies Fahrzeug finden](../../elements/1130.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:103
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1130</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:105
+#: ../../source/roles/marketing-communication/conceptioner.md:112
+#: ../../source/roles/marketing-communication/conceptioner.md:119
+#: ../../source/roles/marketing-communication/conceptioner.md:126
+#: ../../source/roles/marketing-communication/conceptioner.md:133
+#: ../../source/roles/marketing-communication/conceptioner.md:140
+#: ../../source/roles/marketing-communication/conceptioner.md:147
+#: ../../source/roles/marketing-communication/conceptioner.md:161
+#: ../../source/roles/marketing-communication/conceptioner.md:168
+#: ../../source/roles/marketing-communication/conceptioner.md:175
+#: ../../source/roles/marketing-communication/conceptioner.md:182
+#: ../../source/roles/marketing-communication/conceptioner.md:189
+#: ../../source/roles/marketing-communication/conceptioner.md:196
+#: ../../source/roles/marketing-communication/conceptioner.md:203
+#: ../../source/roles/marketing-communication/conceptioner.md:210
+#: ../../source/roles/marketing-communication/conceptioner.md:217
+#: ../../source/roles/marketing-communication/conceptioner.md:224
+#: ../../source/roles/marketing-communication/conceptioner.md:231
+#: ../../source/roles/marketing-communication/conceptioner.md:238
+#: ../../source/roles/marketing-communication/conceptioner.md:245
+#: ../../source/roles/marketing-communication/conceptioner.md:266
+#: ../../source/roles/marketing-communication/conceptioner.md:273
+#: ../../source/roles/marketing-communication/conceptioner.md:287
+#: ../../source/roles/marketing-communication/conceptioner.md:294
+#: ../../source/roles/marketing-communication/conceptioner.md:301
+#: ../../source/roles/marketing-communication/conceptioner.md:308
+#: ../../source/roles/marketing-communication/conceptioner.md:340
+#: ../../source/roles/marketing-communication/conceptioner.md:366
+#: ../../source/roles/marketing-communication/conceptioner.md:379
+#: ../../source/roles/marketing-communication/conceptioner.md:405
+#: ../../source/roles/marketing-communication/conceptioner.md:426
+#: ../../source/roles/marketing-communication/conceptioner.md:433
+#: ../../source/roles/marketing-communication/conceptioner.md:440
+#: ../../source/roles/marketing-communication/conceptioner.md:468
+#: ../../source/roles/marketing-communication/conceptioner.md:477
+#: ../../source/roles/marketing-communication/conceptioner.md:486
+#: ../../source/roles/marketing-communication/conceptioner.md:495
+#: ../../source/roles/marketing-communication/conceptioner.md:504
+#: ../../source/roles/marketing-communication/conceptioner.md:513
+#: ../../source/roles/marketing-communication/conceptioner.md:522
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:106
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1134\" data-id=\"1134\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:108
+msgid "[Fair und nachvollziehbar behandelt werden](../../elements/1134.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:110
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1134</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:113
+#: ../../source/roles/marketing-communication/conceptioner.md:267
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1140\" data-id=\"1140\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:115
+#: ../../source/roles/marketing-communication/conceptioner.md:269
+msgid ""
+"[Will pünktlich zur Tour, ohne Schlüssel zu "
+"suchen](../../elements/1140.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:117
+#: ../../source/roles/marketing-communication/conceptioner.md:271
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1140</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:120
+#: ../../source/roles/marketing-communication/conceptioner.md:281
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1144\" data-id=\"1144\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:122
+#: ../../source/roles/marketing-communication/conceptioner.md:283
+msgid "[Will nicht an den Pranger gestellt werden](../../elements/1144.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:124
+#: ../../source/roles/marketing-communication/conceptioner.md:285
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1144</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:127
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"1\" "
+"data-doc=\"elements/1121\" data-id=\"1121\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:129
+msgid "[Disposition](../../elements/1121.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:131
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1121</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:134
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1131\" data-id=\"1131\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:136
+msgid "[Wissen, wer welches Fahrzeug hat](../../elements/1131.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:138
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1131</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:141
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1141\" data-id=\"1141\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:143
+msgid "[Will den Überblick, ohne herumzutelefonieren](../../elements/1141.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:145
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1141</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:148
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-co=\"o\" "
+"data-pr=\"1\" data-doc=\"elements/1122\" data-id=\"1122\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:150
+msgid "[Fuhrparkleitung](../../elements/1122.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:152
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1122</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:154
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1050.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:155
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1132\" data-id=\"1132\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:157
+msgid ""
+"[Strafzettel fristgerecht dem richtigen Fahrer "
+"zuordnen](../../elements/1132.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:159
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1132</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:162
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1133\" data-id=\"1133\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:164
+msgid "[Weniger Bußgelder zahlen](../../elements/1133.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:166
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1133</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:169
+#: ../../source/roles/marketing-communication/conceptioner.md:295
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1142\" data-id=\"1142\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:171
+#: ../../source/roles/marketing-communication/conceptioner.md:297
+msgid "[Will keinen Ärger mit der Bußgeldstelle](../../elements/1142.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:173
+#: ../../source/roles/marketing-communication/conceptioner.md:299
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1142</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:176
+#: ../../source/roles/marketing-communication/conceptioner.md:302
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1143\" data-id=\"1143\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:178
+#: ../../source/roles/marketing-communication/conceptioner.md:304
+msgid "[Will Kosten und Haftung senken](../../elements/1143.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:180
+#: ../../source/roles/marketing-communication/conceptioner.md:306
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1143</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:183
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"1\" "
+"data-doc=\"elements/1123\" data-id=\"1123\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:185
+msgid "[Geschäftsführung](../../elements/1123.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:187
+msgid ""
+"<span class=\"tb-sl\">Indirekter Bedarfsträger <span class=\"tb-"
+"no\">#1123</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:190
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"1\" "
+"data-doc=\"elements/1124\" data-id=\"1124\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:192
+msgid "[Betriebsrat](../../elements/1124.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:194
+msgid ""
+"<span class=\"tb-sl\">Sonstige Relevante <span class=\"tb-"
+"no\">#1124</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:197
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"2\" "
+"data-doc=\"elements/1125\" data-id=\"1125\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:198
+#: ../../source/roles/marketing-communication/conceptioner.md:219
+#: ../../source/roles/marketing-communication/conceptioner.md:542
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:199
+msgid "[Buchhaltung](../../elements/1125.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:201
+msgid ""
+"<span class=\"tb-sl\">Direkter Bedarfsträger <span class=\"tb-"
+"no\">#1125</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:204
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1135\" data-id=\"1135\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:206
+msgid "[Bußgelder sauber verbuchen](../../elements/1135.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:208
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1135</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:211
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1145\" data-id=\"1145\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:213
+msgid "[Will Belege vollständig haben](../../elements/1145.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:215
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1145</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:218
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"2\" "
+"data-doc=\"elements/1127\" data-id=\"1127\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:220
+msgid "[Datenschutz](../../elements/1127.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:222
+msgid ""
+"<span class=\"tb-sl\">Sonstige Relevante <span class=\"tb-"
+"no\">#1127</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:225
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1147\" data-id=\"1147\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:227
+msgid ""
+"[Will jede Verarbeitung von Fahrerdaten belegen "
+"können](../../elements/1147.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:229
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1147</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:232
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"4\" "
+"data-doc=\"elements/1126\" data-id=\"1126\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:233
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:234
+msgid "[IT des Kurierdienstes](../../elements/1126.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:236
+msgid ""
+"<span class=\"tb-sl\">Sonstige Relevante <span class=\"tb-"
+"no\">#1126</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:239
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-pr=\"none\" "
+"data-doc=\"elements/1146\" data-id=\"1146\" data-y=\"-\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:241
+msgid ""
+"[Will die App betreiben, ohne nachts geweckt zu "
+"werden](../../elements/1146.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:243
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1146</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:260
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"1\" "
+"data-doc=\"elements/1150\" data-id=\"1150\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:262
+msgid "[Die Pünktlichstarter](../../elements/1150.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:264
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1150</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:274
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-co=\"o\" "
+"data-pr=\"1\" data-doc=\"elements/1151\" data-id=\"1151\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:276
+msgid "[Die Pranger-Gegner](../../elements/1151.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:278
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1151</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:280
+#: ../../source/roles/marketing-communication/conceptioner.md:353
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1190.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:288
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-pr=\"1\" "
+"data-doc=\"elements/1152\" data-id=\"1152\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:290
+msgid "[Die Fristenwahrer](../../elements/1152.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:292
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1152</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:328
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1160\" data-id=\"1160\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:330
+msgid ""
+"[Die Pünktlichstarter greifen zuerst zur App statt zum "
+"Schlüsselbrett](../../elements/1160.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:332
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsziel <span class=\"tb-"
+"no\">#1160</span><span class=\"c-lx\"> · 0 % (Nullmessung im September "
+"2026: Die App gibt es noch nicht) → mindestens 80 % · fällig "
+"30.11.2026</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:333
+msgid "<span class=\"c-gl\">30.11.2026</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:335
+#: ../../source/roles/marketing-communication/conceptioner.md:348
+#: ../../source/roles/marketing-communication/conceptioner.md:361
+#: ../../source/roles/marketing-communication/conceptioner.md:374
+msgid "<span class=\"tb-sl\">Termin</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:336
+msgid ""
+"<span class=\"c-gl\">Anteil der Pünktlichstarter, die in der anonymen "
+"Kurzumfrage auf Papier in der Frühbesprechung sagen: Ich buche mein "
+"Fahrzeug zuerst in der App</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:338
+msgid ""
+"<span class=\"tb-sl\">0 % (Nullmessung im September 2026: Die App gibt es"
+" noch nicht) → mindestens 80 %</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:341
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-co=\"o\" data-"
+"pr=\"none\" data-doc=\"elements/1161\" data-id=\"1161\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:343
+msgid ""
+"[Die Pranger-Gegner sehen die App nicht mehr als "
+"Überwachung](../../elements/1161.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:345
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsziel <span class=\"tb-"
+"no\">#1161</span><span class=\"c-lx\"> · 58 % (Umfrage des Betriebsrats, "
+"April 2026) → höchstens 20 % · fällig 31.12.2026</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:346
+msgid "<span class=\"c-gl\">31.12.2026</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:349
+msgid ""
+"<span class=\"c-gl\">Anteil der Fahrerinnen und Fahrer, die in der "
+"anonymen Umfrage des Betriebsrats der Aussage zustimmen: Die App dient "
+"der Überwachung</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:351
+msgid ""
+"<span class=\"tb-sl\">58 % (Umfrage des Betriebsrats, April 2026) → "
+"höchstens 20 %</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:354
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"none\" data-"
+"doc=\"elements/1162\" data-id=\"1162\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:356
+msgid ""
+"[Die Pranger-Gegner erleben den Schutzengel des Monats als "
+"Anerkennung](../../elements/1162.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:358
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsziel <span class=\"tb-"
+"no\">#1162</span><span class=\"c-lx\"> · 0 % (der Schutzengel startet "
+"erst mit v2) → mindestens 60 % · fällig 31.07.2027</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:359
+msgid "<span class=\"c-gl\">31.07.2027</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:362
+msgid ""
+"<span class=\"c-gl\">Anteil der Fahrerinnen und Fahrer, die in der "
+"Umfrage des Betriebsrats zustimmen: Der Schutzengel des Monats ist eine "
+"faire Anerkennung</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:364
+msgid ""
+"<span class=\"tb-sl\">0 % (der Schutzengel startet erst mit v2) → "
+"mindestens 60 %</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:365
+#: ../../source/roles/marketing-communication/conceptioner.md:501
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:367
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1163\" data-id=\"1163\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:369
+msgid ""
+"[Die Fristenwahrer sind sicher, dass die App jede Frist "
+"hält](../../elements/1163.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:371
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsziel <span class=\"tb-"
+"no\">#1163</span><span class=\"c-lx\"> · 3 von 5 (Konzeptabnahme, Mai "
+"2026) → mindestens 4 von 5 · fällig 18.11.2026</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:372
+msgid "<span class=\"c-gl\">18.11.2026</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:375
+msgid ""
+"<span class=\"c-gl\">Zustimmung von Fuhrparkleitung und Geschäftsführung "
+"zur Aussage: Mit der App halten wir jede Frist der Bußgeldstelle (Skala 1"
+" bis 5)</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:377
+msgid ""
+"<span class=\"tb-sl\">3 von 5 (Konzeptabnahme, Mai 2026) → mindestens 4 "
+"von 5</span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:399
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1155\" data-id=\"1155\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"sales_positioning\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:401
+msgid ""
+"[Die Fuhrpark-App verbindet Buchung und Strafzettel für kleine "
+"Kurierflotten im eigenen Rechenzentrum](../../elements/1155.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:403
+msgid ""
+"<span class=\"tb-sl\">Verkaufspositionierung <span class=\"tb-"
+"no\">#1155</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:420
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1170\" data-id=\"1170\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"key_message\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:422
+msgid ""
+"[Du siehst morgens auf einen Blick, welcher Wagen frei ist, und buchst "
+"ihn mit zwei Tipps. Kein Suchen am Schlüsselbrett, kein Anruf in der "
+"Disposition.](../../elements/1170.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:424
+msgid ""
+"<span class=\"tb-sl\">Kernbotschaft <span class=\"tb-"
+"no\">#1170</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:427
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1171\" data-id=\"1171\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"key_message\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:429
+msgid ""
+"[Deine Tempoverstöße siehst nur du und die Fuhrparkleitung. Niemand hängt"
+" eine Rangliste mit Namen aus. Was die App speichert, regelt die "
+"Betriebsvereinbarung.](../../elements/1171.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:431
+msgid ""
+"<span class=\"tb-sl\">Kernbotschaft <span class=\"tb-"
+"no\">#1171</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:434
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1172\" data-id=\"1172\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"key_message\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:436
+msgid ""
+"[Ein Foto des Briefs genügt, und die App nennt den Fahrer zur Tatzeit. So"
+" halten Sie jede Frist der Bußgeldstelle, ohne in Excel zu "
+"suchen.](../../elements/1172.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:438
+msgid ""
+"<span class=\"tb-sl\">Kernbotschaft <span class=\"tb-"
+"no\">#1172</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:460
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"pr=\"none\" data-doc=\"elements/1180\" data-id=\"1180\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:462
+msgid "[Vorführung in der Frühbesprechung zum Go-live](../../elements/1180.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:464
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1180</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:469
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"pr=\"none\" data-doc=\"elements/1181\" data-id=\"1181\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:471
+msgid "[Plakat „Das Schlüsselbrett zieht in die App“](../../elements/1181.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:473
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1181</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:478
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"pr=\"none\" data-doc=\"elements/1182\" data-id=\"1182\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:480
+msgid "[Fragestunde mit Betriebsrat und Datenschutz](../../elements/1182.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:482
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1182</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:487
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"pr=\"none\" data-doc=\"elements/1183\" data-id=\"1183\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:489
+msgid "[Merkblatt „Wer sieht was?“](../../elements/1183.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:491
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1183</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:496
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-im=\"\" data-"
+"pr=\"none\" data-doc=\"elements/1184\" data-id=\"1184\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:498
+msgid "[Schutzengel des Monats](../../elements/1184.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:500
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1184</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:505
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"pr=\"none\" data-doc=\"elements/1185\" data-id=\"1185\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:507
+msgid "[Rückblick nach sechs Wochen Betrieb](../../elements/1185.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:509
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1185</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:514
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-im=\"\" data-"
+"pr=\"none\" data-doc=\"elements/1186\" data-id=\"1186\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:516
+msgid "[Aufkleber am Armaturenbrett](../../elements/1186.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:518
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1186</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:519
+msgid ""
+"<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span class=\"ss\""
+" data-v=\"idea\"></span><span class=\"proreq-visually-"
+"hidden\">idea</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:541
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/1704\" data-id=\"1704\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:543
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../../elements/1704.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:545
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1704</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:549
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:550
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1057\" data-id=\"1057\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:551
+#: ../../source/roles/marketing-communication/conceptioner.md:560
+#: ../../source/roles/marketing-communication/conceptioner.md:569
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:552
+msgid ""
+"[Wer pflegt nach dem Projekt die Fahrzeuge in der "
+"App?](../../elements/1057.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:554
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1057</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:558
+#: ../../source/roles/marketing-communication/conceptioner.md:567
+#: ../../source/roles/marketing-communication/conceptioner.md:576
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:559
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1291\" data-id=\"1291\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:561
+msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](../../elements/1291.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:563
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1291</span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:568
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1880\" data-id=\"1880\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:570
+msgid "[Name der Fuhrpark-App in den App-Stores](../../elements/1880.md)"
+msgstr ""
+
+#: ../../source/roles/marketing-communication/conceptioner.md:572
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1880</span></span>"
+msgstr ""
+

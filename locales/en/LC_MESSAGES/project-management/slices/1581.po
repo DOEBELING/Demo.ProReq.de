@@ -1,0 +1,419 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/slices/1581.md:3
+msgid "SL#1581 Monatsauswertung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1581.md:13
+#: ../../source/project-management/slices/1581.md:116
+msgid ""
+"Petra wertet die Tempoverstöße eines Monats aus, auch nach nachträglichen"
+" Änderungen."
+msgstr ""
+"Petra evaluates the speeding violations of a month, also after later "
+"changes."
+
+#: ../../source/project-management/slices/1581.md:10
+msgid "Angaben"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:18
+msgid "Größe (Personentage)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:19
+msgid "5.0"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:20
+msgid "Rang"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:21
+msgid "1"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:24
+msgid "Anforderungen der abgedeckten Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:38
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1462\" data-id=\"1462\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:39
+#: ../../source/project-management/slices/1581.md:48
+#: ../../source/project-management/slices/1581.md:57
+#: ../../source/project-management/slices/1581.md:66
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Basic "
+"Flow #1365)\" data-k=\"pr:2:i1365\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:40
+msgid ""
+"[Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je "
+"Fahrerin und Fahrer auswerten können.](../../elements/1462.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:42
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1462</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:43
+#: ../../source/project-management/slices/1581.md:52
+#: ../../source/project-management/slices/1581.md:70
+#: ../../source/project-management/slices/1581.md:137
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:44
+#: ../../source/project-management/slices/1581.md:71
+#: ../../source/project-management/slices/1581.md:80
+#: ../../source/project-management/slices/1581.md:89
+#: ../../source/project-management/slices/1581.md:149
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:45
+#: ../../source/project-management/slices/1581.md:54
+#: ../../source/project-management/slices/1581.md:63
+#: ../../source/project-management/slices/1581.md:72
+#: ../../source/project-management/slices/1581.md:81
+#: ../../source/project-management/slices/1581.md:139
+#: ../../source/project-management/slices/1581.md:150
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:46
+#: ../../source/project-management/slices/1581.md:55
+#: ../../source/project-management/slices/1581.md:64
+#: ../../source/project-management/slices/1581.md:73
+#: ../../source/project-management/slices/1581.md:82
+#: ../../source/project-management/slices/1581.md:91
+#: ../../source/project-management/slices/1581.md:140
+#: ../../source/project-management/slices/1581.md:151
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:47
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1463\" data-id=\"1463\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:49
+msgid ""
+"[Die Fuhrpark-App muss die Rangliste der Tempoverstöße mit Namen nur der "
+"Fuhrparkleitung zeigen.](../../elements/1463.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:51
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1463</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:53
+#: ../../source/project-management/slices/1581.md:138
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:56
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"rejected\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1464\" data-id=\"1464\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:58
+msgid ""
+"[Die Fuhrpark-App muss allen Beschäftigten die Person mit den meisten "
+"Tempoverstößen des Monats als „Bleifuß des Monats“ "
+"zeigen.](../../elements/1464.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:60
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1464</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:61
+msgid ""
+"<span class=\"c-st\" title=\"rejected\" data-k=\"st:rejected\"><span "
+"class=\"ss\" data-v=\"rejected\"></span><span class=\"proreq-visually-"
+"hidden\">rejected</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:62
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2 (geerbt von Basic Flow "
+"#1365)\" data-k=\"pl:&lt;=v2:i1365\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2 (geerbt von Basic Flow #1365)</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:65
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1465\" data-id=\"1465\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:67
+msgid ""
+"[Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je "
+"Fahrerin und Fahrer im Monat ohne Namen zeigen.](../../elements/1465.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:69
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1465</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:74
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/1466\" data-"
+"id=\"1466\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:75
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #1366)\" data-k=\"pr:2:i1366\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:76
+msgid ""
+"[Wenn ein Verstoß nach dem Ende eines Monats diesem Monat zugeordnet "
+"wird, muss die Fuhrpark-App den Monat als nachträglich geändert "
+"kennzeichnen.](../../elements/1466.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:78
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1466</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:79
+#: ../../source/project-management/slices/1581.md:148
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:83
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"v:v2\" data-pr=\"none\" data-doc=\"elements/1612\" data-"
+"id=\"1612\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:84
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:85
+msgid ""
+"[Die Fuhrpark-App muss Tempoverstöße nur so auswerten, wie es die "
+"Betriebsvereinbarung „Fuhrpark-App“ erlaubt.](../../elements/1612.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:87
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1612</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:88
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:90
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:100
+msgid "Verknüpfungen"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:108
+msgid "**Größe:** 5 Personentage · **Rang:** 1"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:111
+msgid "**Nicht bereit.** FL#1366 hat noch keinen Test Case."
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:114
+msgid "Umfang"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:118
+msgid "Flows"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:130
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1365\" data-id=\"1365\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:131
+#: ../../source/project-management/slices/1581.md:142
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:132
+msgid "[Tempoverstöße eines Monats auswerten](../../elements/1365.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:134
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1365</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:136
+#: ../../source/project-management/slices/1581.md:147
+msgid "ganzer Flow"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:141
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/1366\" data-"
+"id=\"1366\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:143
+msgid "[Verstoß wird nachträglich zugeordnet](../../elements/1366.md)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:145
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1366</span></span>"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:156
+msgid "Implementierung der Flows: 2 not implemented."
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:158
+msgid "Akzeptanzkriterien"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:160
+#, python-brace-format
+msgid ""
+"{need}`TC#1522 [[title]] <1522>`. Erwartet: Die Fuhrparkleitung sieht "
+"„fahrer-02“ mit 4 Verstößen oben und den Teamwert 0,6. Die Fahrerin sieht"
+" keine Rangliste."
+msgstr ""
+"{need}`TC#1522 [[title]] <1522>`. Expected: Fleet management sees "
+"\"fahrer-02\" with 4 violations at the top and the team value 0.6. The "
+"driver sees no ranking."
+
+#: ../../source/project-management/slices/1581.md:162
+msgid "Ticket anlegen"
+msgstr "Create a ticket"
+
+#: ../../source/project-management/slices/1581.md:165
+#, python-format
+msgid ""
+"[Ticket anlegen](https://github.com/example-bleifuss/fuhrpark-"
+"app/issues/new?title=Monatsauswertung&body=Specification%3A%20SL%231581%0A%0ASlice%20im%20Buch%3A%20%5BSL%231581%20Monatsauswertung%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde"
+"%2Fproject-"
+"management%2Fslices%2F1581.html%29%0A%0AGr%C3%B6%C3%9Fe%3A%205%20Personentage%20%28Entwickler%3Ainnen%20mit"
+"%20KI-"
+"Unterst%C3%BCtzung%29%0A%0A%23%23%20Flows%0A%0A-%20%5BFL%231365%20Tempoverst%C3%B6%C3%9Fe%20eines%20Monats%20auswerten%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1365.html%29%20%28Use%20Case%20UC%231327%20Tempoverst%C3%B6%C3%9Fe%20des%20Monats%20auswerten%29%0A-%20%5BFL%231366%20Versto%C3%9F%20wird%20nachtr%C3%A4glich%20zugeordnet%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1366.html%29%20%28Use%20Case%20UC%231327%20Tempoverst%C3%B6%C3%9Fe%20des%20Monats%20auswerten%29%0A%0A%23%23%20Akzeptanzkriterien%0A%0A-%20%5B%20%5D%20%5BTC%231522%20Monatsauswertung%20mit%20Namen%20nur%20f%C3%BCr%20die%20Fuhrparkleitung%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1522.html%29.%20Erwartet%3A%20Die%20Fuhrparkleitung%20sieht%20%E2%80%9Efahrer-02%E2%80%9C%20mit%204%20Verst%C3%B6%C3%9Fen%20oben%20und%20den%20Teamwert%200%2C6.%20Die%20Fahrerin%20sieht%20keine%20Rangliste.)"
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:168
+msgid ""
+"Der Link öffnet ein neues Ticket, in dem Titel, Feld „Specification“, "
+"Flows, Akzeptanzkriterien und Größe schon ausgefüllt sind. Eine Person "
+"prüft es und legt es an. ProReq legt das Ticket nur an, wenn eine Person,"
+" die Slices ändern darf, es ausdrücklich beauftragt."
+msgstr ""
+
+#: ../../source/project-management/slices/1581.md:170
+msgid ""
+"Zum Teilen, Zusammenlegen, neu Schätzen oder neu Einreihen dieses Slices "
+"den Auftrag in ein Ticket schreiben, z. B. „Teile SL#1581 in zwei "
+"Slices“."
+msgstr ""
+

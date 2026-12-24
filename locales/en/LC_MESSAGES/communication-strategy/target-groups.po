@@ -1,0 +1,106 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/communication-strategy/target-groups.md:3
+msgid "Zielgruppen"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:17
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1150\" data-id=\"1150\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:18
+#: ../../source/communication-strategy/target-groups.md:25
+#: ../../source/communication-strategy/target-groups.md:32
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:19
+msgid "[Die Pünktlichstarter](../elements/1150.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:21
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1150</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:22
+#: ../../source/communication-strategy/target-groups.md:29
+#: ../../source/communication-strategy/target-groups.md:36
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:23
+#: ../../source/communication-strategy/target-groups.md:37
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:24
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-co=\"o\" data-"
+"pr=\"1\" data-doc=\"elements/1151\" data-id=\"1151\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:26
+msgid "[Die Pranger-Gegner](../elements/1151.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:28
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1151</span></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:30
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1190.html\" title=\"1 Risiko\"><span"
+" class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 13.6h7l-1.6 "
+"8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:31
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1152\" data-id=\"1152\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:33
+msgid "[Die Fristenwahrer](../elements/1152.md)"
+msgstr ""
+
+#: ../../source/communication-strategy/target-groups.md:35
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1152</span></span>"
+msgstr ""
+

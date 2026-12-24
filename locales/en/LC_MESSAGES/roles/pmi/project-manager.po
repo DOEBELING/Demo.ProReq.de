@@ -1,0 +1,2388 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/roles/pmi/project-manager.md:3
+msgid "PMP Project Manager"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:21
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1002\" data-id=\"1002\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:22
+#: ../../source/roles/pmi/project-manager.md:35
+#: ../../source/roles/pmi/project-manager.md:48
+#: ../../source/roles/pmi/project-manager.md:86
+#: ../../source/roles/pmi/project-manager.md:113
+#: ../../source/roles/pmi/project-manager.md:131
+#: ../../source/roles/pmi/project-manager.md:149
+#: ../../source/roles/pmi/project-manager.md:176
+#: ../../source/roles/pmi/project-manager.md:203
+#: ../../source/roles/pmi/project-manager.md:239
+#: ../../source/roles/pmi/project-manager.md:266
+#: ../../source/roles/pmi/project-manager.md:293
+#: ../../source/roles/pmi/project-manager.md:329
+#: ../../source/roles/pmi/project-manager.md:365
+#: ../../source/roles/pmi/project-manager.md:392
+#: ../../source/roles/pmi/project-manager.md:419
+#: ../../source/roles/pmi/project-manager.md:437
+#: ../../source/roles/pmi/project-manager.md:455
+#: ../../source/roles/pmi/project-manager.md:730
+#: ../../source/roles/pmi/project-manager.md:737
+#: ../../source/roles/pmi/project-manager.md:744
+#: ../../source/roles/pmi/project-manager.md:751
+#: ../../source/roles/pmi/project-manager.md:758
+#: ../../source/roles/pmi/project-manager.md:765
+#: ../../source/roles/pmi/project-manager.md:772
+#: ../../source/roles/pmi/project-manager.md:779
+#: ../../source/roles/pmi/project-manager.md:786
+#: ../../source/roles/pmi/project-manager.md:811
+#: ../../source/roles/pmi/project-manager.md:820
+#: ../../source/roles/pmi/project-manager.md:829
+#: ../../source/roles/pmi/project-manager.md:838
+#: ../../source/roles/pmi/project-manager.md:847
+#: ../../source/roles/pmi/project-manager.md:856
+#: ../../source/roles/pmi/project-manager.md:865
+#: ../../source/roles/pmi/project-manager.md:874
+#: ../../source/roles/pmi/project-manager.md:883
+#: ../../source/roles/pmi/project-manager.md:892
+#: ../../source/roles/pmi/project-manager.md:901
+#: ../../source/roles/pmi/project-manager.md:910
+#: ../../source/roles/pmi/project-manager.md:919
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:23
+msgid "[Das Konzept ist im Mai 2026 freigegeben](../../elements/1002.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:25
+msgid ""
+"<span class=\"tb-sl\">Projektziel <span class=\"tb-"
+"no\">#1002</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:26
+#: ../../source/roles/pmi/project-manager.md:29
+#: ../../source/roles/pmi/project-manager.md:39
+#: ../../source/roles/pmi/project-manager.md:42
+#: ../../source/roles/pmi/project-manager.md:52
+#: ../../source/roles/pmi/project-manager.md:55
+msgid "<span class=\"c-gl\"><span class=\"c-gap\">–</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:28
+#: ../../source/roles/pmi/project-manager.md:41
+#: ../../source/roles/pmi/project-manager.md:54
+msgid "<span class=\"tb-sl\">Termin</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:31
+#: ../../source/roles/pmi/project-manager.md:44
+#: ../../source/roles/pmi/project-manager.md:57
+msgid "<span class=\"tb-sl\">Messgröße</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:32
+#: ../../source/roles/pmi/project-manager.md:58
+#: ../../source/roles/pmi/project-manager.md:90
+#: ../../source/roles/pmi/project-manager.md:99
+#: ../../source/roles/pmi/project-manager.md:108
+#: ../../source/roles/pmi/project-manager.md:117
+#: ../../source/roles/pmi/project-manager.md:126
+#: ../../source/roles/pmi/project-manager.md:135
+#: ../../source/roles/pmi/project-manager.md:144
+#: ../../source/roles/pmi/project-manager.md:153
+#: ../../source/roles/pmi/project-manager.md:162
+#: ../../source/roles/pmi/project-manager.md:171
+#: ../../source/roles/pmi/project-manager.md:180
+#: ../../source/roles/pmi/project-manager.md:189
+#: ../../source/roles/pmi/project-manager.md:198
+#: ../../source/roles/pmi/project-manager.md:207
+#: ../../source/roles/pmi/project-manager.md:216
+#: ../../source/roles/pmi/project-manager.md:225
+#: ../../source/roles/pmi/project-manager.md:234
+#: ../../source/roles/pmi/project-manager.md:243
+#: ../../source/roles/pmi/project-manager.md:252
+#: ../../source/roles/pmi/project-manager.md:270
+#: ../../source/roles/pmi/project-manager.md:279
+#: ../../source/roles/pmi/project-manager.md:288
+#: ../../source/roles/pmi/project-manager.md:297
+#: ../../source/roles/pmi/project-manager.md:306
+#: ../../source/roles/pmi/project-manager.md:315
+#: ../../source/roles/pmi/project-manager.md:324
+#: ../../source/roles/pmi/project-manager.md:333
+#: ../../source/roles/pmi/project-manager.md:342
+#: ../../source/roles/pmi/project-manager.md:351
+#: ../../source/roles/pmi/project-manager.md:360
+#: ../../source/roles/pmi/project-manager.md:369
+#: ../../source/roles/pmi/project-manager.md:378
+#: ../../source/roles/pmi/project-manager.md:387
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:33
+#: ../../source/roles/pmi/project-manager.md:46
+#: ../../source/roles/pmi/project-manager.md:59
+#: ../../source/roles/pmi/project-manager.md:93
+#: ../../source/roles/pmi/project-manager.md:102
+#: ../../source/roles/pmi/project-manager.md:111
+#: ../../source/roles/pmi/project-manager.md:120
+#: ../../source/roles/pmi/project-manager.md:129
+#: ../../source/roles/pmi/project-manager.md:138
+#: ../../source/roles/pmi/project-manager.md:147
+#: ../../source/roles/pmi/project-manager.md:156
+#: ../../source/roles/pmi/project-manager.md:165
+#: ../../source/roles/pmi/project-manager.md:174
+#: ../../source/roles/pmi/project-manager.md:183
+#: ../../source/roles/pmi/project-manager.md:192
+#: ../../source/roles/pmi/project-manager.md:201
+#: ../../source/roles/pmi/project-manager.md:210
+#: ../../source/roles/pmi/project-manager.md:219
+#: ../../source/roles/pmi/project-manager.md:228
+#: ../../source/roles/pmi/project-manager.md:237
+#: ../../source/roles/pmi/project-manager.md:246
+#: ../../source/roles/pmi/project-manager.md:255
+#: ../../source/roles/pmi/project-manager.md:264
+#: ../../source/roles/pmi/project-manager.md:273
+#: ../../source/roles/pmi/project-manager.md:282
+#: ../../source/roles/pmi/project-manager.md:291
+#: ../../source/roles/pmi/project-manager.md:300
+#: ../../source/roles/pmi/project-manager.md:309
+#: ../../source/roles/pmi/project-manager.md:318
+#: ../../source/roles/pmi/project-manager.md:327
+#: ../../source/roles/pmi/project-manager.md:336
+#: ../../source/roles/pmi/project-manager.md:345
+#: ../../source/roles/pmi/project-manager.md:354
+#: ../../source/roles/pmi/project-manager.md:363
+#: ../../source/roles/pmi/project-manager.md:372
+#: ../../source/roles/pmi/project-manager.md:381
+#: ../../source/roles/pmi/project-manager.md:390
+#: ../../source/roles/pmi/project-manager.md:399
+#: ../../source/roles/pmi/project-manager.md:408
+#: ../../source/roles/pmi/project-manager.md:417
+#: ../../source/roles/pmi/project-manager.md:426
+#: ../../source/roles/pmi/project-manager.md:435
+#: ../../source/roles/pmi/project-manager.md:444
+#: ../../source/roles/pmi/project-manager.md:453
+#: ../../source/roles/pmi/project-manager.md:462
+#: ../../source/roles/pmi/project-manager.md:471
+#: ../../source/roles/pmi/project-manager.md:480
+#: ../../source/roles/pmi/project-manager.md:735
+#: ../../source/roles/pmi/project-manager.md:742
+#: ../../source/roles/pmi/project-manager.md:749
+#: ../../source/roles/pmi/project-manager.md:756
+#: ../../source/roles/pmi/project-manager.md:763
+#: ../../source/roles/pmi/project-manager.md:770
+#: ../../source/roles/pmi/project-manager.md:777
+#: ../../source/roles/pmi/project-manager.md:784
+#: ../../source/roles/pmi/project-manager.md:791
+#: ../../source/roles/pmi/project-manager.md:818
+#: ../../source/roles/pmi/project-manager.md:836
+#: ../../source/roles/pmi/project-manager.md:845
+#: ../../source/roles/pmi/project-manager.md:854
+#: ../../source/roles/pmi/project-manager.md:863
+#: ../../source/roles/pmi/project-manager.md:872
+#: ../../source/roles/pmi/project-manager.md:881
+#: ../../source/roles/pmi/project-manager.md:890
+#: ../../source/roles/pmi/project-manager.md:899
+#: ../../source/roles/pmi/project-manager.md:908
+#: ../../source/roles/pmi/project-manager.md:917
+#: ../../source/roles/pmi/project-manager.md:926
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:34
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-pr=\"none\" data-"
+"doc=\"elements/1003\" data-id=\"1003\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:36
+msgid ""
+"[Version v1 ist vor dem Weihnachtsgeschäft 2026 im "
+"Einsatz](../../elements/1003.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:38
+msgid ""
+"<span class=\"tb-sl\">Projektziel <span class=\"tb-"
+"no\">#1003</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:45
+#: ../../source/roles/pmi/project-manager.md:459
+#: ../../source/roles/pmi/project-manager.md:468
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:47
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1004\" data-id=\"1004\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"goal\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:49
+msgid ""
+"[Version v2 mit der Monatsauswertung ist im April 2027 im "
+"Einsatz](../../elements/1004.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:51
+msgid ""
+"<span class=\"tb-sl\">Projektziel <span class=\"tb-"
+"no\">#1004</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:85
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1570\" data-id=\"1570\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:87
+msgid ""
+"[Freies oder reserviertes Fahrzeug buchen](../../project-"
+"management/slices/1570.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:89
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1570</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/12\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#12</a></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:91
+#: ../../source/roles/pmi/project-manager.md:118
+#: ../../source/roles/pmi/project-manager.md:136
+#: ../../source/roles/pmi/project-manager.md:154
+#: ../../source/roles/pmi/project-manager.md:181
+#: ../../source/roles/pmi/project-manager.md:208
+#: ../../source/roles/pmi/project-manager.md:244
+#: ../../source/roles/pmi/project-manager.md:271
+#: ../../source/roles/pmi/project-manager.md:298
+#: ../../source/roles/pmi/project-manager.md:334
+#: ../../source/roles/pmi/project-manager.md:370
+#: ../../source/roles/pmi/project-manager.md:397
+#: ../../source/roles/pmi/project-manager.md:424
+#: ../../source/roles/pmi/project-manager.md:442
+#: ../../source/roles/pmi/project-manager.md:460
+#: ../../source/roles/pmi/project-manager.md:506
+#: ../../source/roles/pmi/project-manager.md:515
+#: ../../source/roles/pmi/project-manager.md:524
+#: ../../source/roles/pmi/project-manager.md:533
+#: ../../source/roles/pmi/project-manager.md:542
+#: ../../source/roles/pmi/project-manager.md:551
+#: ../../source/roles/pmi/project-manager.md:560
+#: ../../source/roles/pmi/project-manager.md:569
+#: ../../source/roles/pmi/project-manager.md:578
+#: ../../source/roles/pmi/project-manager.md:587
+#: ../../source/roles/pmi/project-manager.md:596
+#: ../../source/roles/pmi/project-manager.md:619
+#: ../../source/roles/pmi/project-manager.md:648
+#: ../../source/roles/pmi/project-manager.md:657
+#: ../../source/roles/pmi/project-manager.md:666
+#: ../../source/roles/pmi/project-manager.md:675
+#: ../../source/roles/pmi/project-manager.md:698
+#: ../../source/roles/pmi/project-manager.md:707
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:92
+#: ../../source/roles/pmi/project-manager.md:119
+#: ../../source/roles/pmi/project-manager.md:137
+#: ../../source/roles/pmi/project-manager.md:155
+#: ../../source/roles/pmi/project-manager.md:182
+#: ../../source/roles/pmi/project-manager.md:209
+#: ../../source/roles/pmi/project-manager.md:245
+#: ../../source/roles/pmi/project-manager.md:272
+#: ../../source/roles/pmi/project-manager.md:299
+#: ../../source/roles/pmi/project-manager.md:335
+#: ../../source/roles/pmi/project-manager.md:371
+#: ../../source/roles/pmi/project-manager.md:398
+#: ../../source/roles/pmi/project-manager.md:425
+#: ../../source/roles/pmi/project-manager.md:443
+#: ../../source/roles/pmi/project-manager.md:461
+msgid ""
+"<span class=\"c-im tb-only\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:94
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1330\" data-id=\"1330\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:95
+#: ../../source/roles/pmi/project-manager.md:104
+#: ../../source/roles/pmi/project-manager.md:122
+#: ../../source/roles/pmi/project-manager.md:140
+#: ../../source/roles/pmi/project-manager.md:158
+#: ../../source/roles/pmi/project-manager.md:167
+#: ../../source/roles/pmi/project-manager.md:185
+#: ../../source/roles/pmi/project-manager.md:194
+#: ../../source/roles/pmi/project-manager.md:212
+#: ../../source/roles/pmi/project-manager.md:221
+#: ../../source/roles/pmi/project-manager.md:230
+#: ../../source/roles/pmi/project-manager.md:248
+#: ../../source/roles/pmi/project-manager.md:257
+#: ../../source/roles/pmi/project-manager.md:275
+#: ../../source/roles/pmi/project-manager.md:284
+#: ../../source/roles/pmi/project-manager.md:302
+#: ../../source/roles/pmi/project-manager.md:311
+#: ../../source/roles/pmi/project-manager.md:320
+#: ../../source/roles/pmi/project-manager.md:338
+#: ../../source/roles/pmi/project-manager.md:347
+#: ../../source/roles/pmi/project-manager.md:356
+#: ../../source/roles/pmi/project-manager.md:374
+#: ../../source/roles/pmi/project-manager.md:383
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:96
+msgid "[Ein freies Fahrzeug sofort buchen](../../elements/1330.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:98
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1330</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:100
+#: ../../source/roles/pmi/project-manager.md:109
+#: ../../source/roles/pmi/project-manager.md:127
+#: ../../source/roles/pmi/project-manager.md:145
+#: ../../source/roles/pmi/project-manager.md:163
+#: ../../source/roles/pmi/project-manager.md:172
+#: ../../source/roles/pmi/project-manager.md:190
+#: ../../source/roles/pmi/project-manager.md:199
+#: ../../source/roles/pmi/project-manager.md:217
+#: ../../source/roles/pmi/project-manager.md:226
+#: ../../source/roles/pmi/project-manager.md:235
+#: ../../source/roles/pmi/project-manager.md:253
+#: ../../source/roles/pmi/project-manager.md:262
+#: ../../source/roles/pmi/project-manager.md:280
+#: ../../source/roles/pmi/project-manager.md:289
+#: ../../source/roles/pmi/project-manager.md:307
+#: ../../source/roles/pmi/project-manager.md:316
+#: ../../source/roles/pmi/project-manager.md:325
+#: ../../source/roles/pmi/project-manager.md:343
+#: ../../source/roles/pmi/project-manager.md:352
+#: ../../source/roles/pmi/project-manager.md:361
+#: ../../source/roles/pmi/project-manager.md:379
+#: ../../source/roles/pmi/project-manager.md:388
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:101
+#: ../../source/roles/pmi/project-manager.md:110
+#: ../../source/roles/pmi/project-manager.md:128
+#: ../../source/roles/pmi/project-manager.md:146
+#: ../../source/roles/pmi/project-manager.md:164
+#: ../../source/roles/pmi/project-manager.md:173
+#: ../../source/roles/pmi/project-manager.md:191
+#: ../../source/roles/pmi/project-manager.md:200
+#: ../../source/roles/pmi/project-manager.md:218
+#: ../../source/roles/pmi/project-manager.md:227
+#: ../../source/roles/pmi/project-manager.md:236
+#: ../../source/roles/pmi/project-manager.md:254
+#: ../../source/roles/pmi/project-manager.md:263
+#: ../../source/roles/pmi/project-manager.md:281
+#: ../../source/roles/pmi/project-manager.md:290
+#: ../../source/roles/pmi/project-manager.md:308
+#: ../../source/roles/pmi/project-manager.md:317
+#: ../../source/roles/pmi/project-manager.md:326
+#: ../../source/roles/pmi/project-manager.md:344
+#: ../../source/roles/pmi/project-manager.md:353
+#: ../../source/roles/pmi/project-manager.md:362
+#: ../../source/roles/pmi/project-manager.md:380
+#: ../../source/roles/pmi/project-manager.md:389
+#: ../../source/roles/pmi/project-manager.md:407
+#: ../../source/roles/pmi/project-manager.md:416
+#: ../../source/roles/pmi/project-manager.md:434
+#: ../../source/roles/pmi/project-manager.md:452
+#: ../../source/roles/pmi/project-manager.md:470
+#: ../../source/roles/pmi/project-manager.md:479
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:103
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1331\" data-id=\"1331\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:105
+msgid "[Reserviertes Fahrzeug übernehmen](../../elements/1331.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:107
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1331</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:112
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1571\" data-id=\"1571\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:114
+msgid "[Kein Fahrzeug frei](../../project-management/slices/1571.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:116
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1571</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/18\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#18</a></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:121
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1332\" data-id=\"1332\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:123
+msgid "[Kein Fahrzeug frei](../../elements/1332.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:125
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1332</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:130
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1572\" data-id=\"1572\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:132
+msgid "[Fehlenden Schlüssel melden](../../project-management/slices/1572.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:134
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1572</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/41\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#41</a></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:139
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1333\" data-id=\"1333\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:141
+msgid "[Schlüssel hängt nicht am Haken](../../elements/1333.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:143
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1333</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:148
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1573\" data-id=\"1573\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:150
+msgid "[Fahrzeug reservieren](../../project-management/slices/1573.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:152
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1573</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/15\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#15</a></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:157
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1335\" data-id=\"1335\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:159
+msgid "[Fahrzeug für eine geplante Tour reservieren](../../elements/1335.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:161
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1335</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:166
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1336\" data-id=\"1336\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:168
+msgid "[Wunschfahrzeug ist schon vergeben](../../elements/1336.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:170
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1336</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:175
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1574\" data-id=\"1574\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:177
+msgid "[Fuhrpark-Übersicht](../../project-management/slices/1574.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:179
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1574</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/20\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#20</a></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:184
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1340\" data-id=\"1340\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:186
+msgid "[Den Fuhrpark auf einen Blick sehen](../../elements/1340.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:188
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1340</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:193
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1341\" data-id=\"1341\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:195
+msgid "[Fahrzeug ist überfällig](../../elements/1341.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:197
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1341</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:202
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1575\" data-id=\"1575\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:204
+msgid "[Fahrzeug zurückgeben](../../project-management/slices/1575.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:206
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1575</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/22\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#22</a></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:211
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1345\" data-id=\"1345\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:213
+msgid "[Fahrzeug nach der Tour zurückgeben](../../elements/1345.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:215
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1345</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:220
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1346\" data-id=\"1346\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:222
+msgid "[Schaden bei der Rückgabe melden](../../elements/1346.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:224
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1346</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:229
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1347\" data-id=\"1347\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:231
+msgid "[Rückgabe vergessen](../../elements/1347.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:233
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1347</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:238
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1576\" data-id=\"1576\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:240
+msgid "[Anhörungsbogen erfassen](../../project-management/slices/1576.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:242
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1576</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/30\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#30</a></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:247
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1350\" data-id=\"1350\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:249
+msgid "[Anhörungsbogen fotografieren und erfassen](../../elements/1350.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:251
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1350</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:256
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1353\" data-id=\"1353\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:258
+msgid "[Strafzettel kommt von der Fahrerin](../../elements/1353.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:260
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1353</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:261
+#: ../../source/roles/pmi/project-manager.md:396
+#: ../../source/roles/pmi/project-manager.md:405
+#: ../../source/roles/pmi/project-manager.md:423
+#: ../../source/roles/pmi/project-manager.md:432
+#: ../../source/roles/pmi/project-manager.md:441
+#: ../../source/roles/pmi/project-manager.md:450
+#: ../../source/roles/pmi/project-manager.md:817
+#: ../../source/roles/pmi/project-manager.md:826
+#: ../../source/roles/pmi/project-manager.md:835
+#: ../../source/roles/pmi/project-manager.md:844
+#: ../../source/roles/pmi/project-manager.md:853
+#: ../../source/roles/pmi/project-manager.md:862
+#: ../../source/roles/pmi/project-manager.md:871
+#: ../../source/roles/pmi/project-manager.md:880
+#: ../../source/roles/pmi/project-manager.md:889
+#: ../../source/roles/pmi/project-manager.md:898
+#: ../../source/roles/pmi/project-manager.md:907
+#: ../../source/roles/pmi/project-manager.md:916
+#: ../../source/roles/pmi/project-manager.md:925
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:265
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1577\" data-id=\"1577\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:267
+msgid "[Unlesbare Fotos und Folgebriefe](../../project-management/slices/1577.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:269
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1577</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/33\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#33</a></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:274
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1351\" data-id=\"1351\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:276
+msgid "[Foto ist nicht lesbar](../../elements/1351.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:278
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1351</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:283
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1352\" data-id=\"1352\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:285
+msgid "[Folgebrief zu einem bestehenden Fall](../../elements/1352.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:287
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1352</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:292
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1578\" data-id=\"1578\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:294
+msgid "[Fahrer zur Tatzeit ermitteln](../../project-management/slices/1578.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:296
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1578</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/35\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#35</a></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:301
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1355\" data-id=\"1355\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:303
+msgid "[Fahrer aus der Buchung ermitteln](../../elements/1355.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:305
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1355</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:310
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1356\" data-id=\"1356\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:312
+msgid "[Keine Buchung zur Tatzeit](../../elements/1356.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:314
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1356</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:319
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1357\" data-id=\"1357\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:321
+msgid "[Fahrer bestreitet den Verstoß](../../elements/1357.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:323
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1357</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:328
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1579\" data-id=\"1579\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:330
+msgid "[Fahrer benennen](../../project-management/slices/1579.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:332
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1579</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/38\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#38</a></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:337
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1360\" data-id=\"1360\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:339
+msgid "[Fahrer fristgerecht benennen](../../elements/1360.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:341
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1360</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:346
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1361\" data-id=\"1361\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:348
+msgid "[Verstoß auf einer Privatfahrt](../../elements/1361.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:350
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1361</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:355
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1362\" data-id=\"1362\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:357
+msgid "[Frist läuft bald ab](../../elements/1362.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:359
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1362</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:364
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1580\" data-id=\"1580\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:366
+msgid "[Mit dem Firmenkonto anmelden](../../project-management/slices/1580.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:368
+msgid ""
+"<span class=\"tb-sl\">Slice <span class=\"tb-"
+"no\">#1580</span></span><span class=\"tb-tkl\" hidden><a class=\"tb-tk\" "
+"href=\"https://github.com/example-bleifuss/fuhrpark-app/issues/8\" "
+"title=\"(öffnet in neuem Tab)\" target=\"_blank\" rel=\"noopener "
+"noreferrer\">fuhrpark-app#8</a></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:373
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1380\" data-id=\"1380\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:375
+msgid "[Mit dem Firmenkonto anmelden](../../elements/1380.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:377
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1380</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:382
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1381\" data-id=\"1381\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:384
+msgid "[Firmenkonto ist gesperrt](../../elements/1381.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:386
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1381</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:391
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1581\" data-id=\"1581\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:393
+msgid "[Monatsauswertung](../../project-management/slices/1581.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:395
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1581</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:400
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1365\" data-id=\"1365\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:401
+#: ../../source/roles/pmi/project-manager.md:410
+#: ../../source/roles/pmi/project-manager.md:428
+#: ../../source/roles/pmi/project-manager.md:446
+#: ../../source/roles/pmi/project-manager.md:501
+#: ../../source/roles/pmi/project-manager.md:510
+#: ../../source/roles/pmi/project-manager.md:519
+#: ../../source/roles/pmi/project-manager.md:643
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:402
+msgid "[Tempoverstöße eines Monats auswerten](../../elements/1365.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:404
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1365</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:406
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:409
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1366\" data-id=\"1366\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:411
+msgid "[Verstoß wird nachträglich zugeordnet](../../elements/1366.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:413
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1366</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:414
+#: ../../source/roles/pmi/project-manager.md:477
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:415
+#: ../../source/roles/pmi/project-manager.md:433
+#: ../../source/roles/pmi/project-manager.md:451
+#: ../../source/roles/pmi/project-manager.md:469
+#: ../../source/roles/pmi/project-manager.md:478
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:418
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1582\" data-id=\"1582\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:420
+msgid "[Eigene Verstöße einsehen](../../project-management/slices/1582.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:422
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1582</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:427
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1370\" data-id=\"1370\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:429
+msgid "[Eigene Tempoverstöße ansehen](../../elements/1370.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:431
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1370</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:436
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1583\" data-id=\"1583\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:438
+msgid "[Am Schutzengel teilnehmen](../../project-management/slices/1583.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:440
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1583</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:445
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1371\" data-id=\"1371\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:447
+msgid "[Am Schutzengel des Monats teilnehmen](../../elements/1371.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:449
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1371</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:454
+msgid ""
+"<span class=\"tb-r tb-pa\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-pr=\"none\" data-doc=\"project-"
+"management/slices/1584\" data-id=\"1584\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-slice\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:456
+msgid "[Schutzengel ehren](../../project-management/slices/1584.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:458
+msgid "<span class=\"tb-sl\">Slice <span class=\"tb-no\">#1584</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:463
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1375\" data-id=\"1375\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-basic_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:464
+#: ../../source/roles/pmi/project-manager.md:473
+#: ../../source/roles/pmi/project-manager.md:537
+#: ../../source/roles/pmi/project-manager.md:546
+#: ../../source/roles/pmi/project-manager.md:555
+#: ../../source/roles/pmi/project-manager.md:564
+#: ../../source/roles/pmi/project-manager.md:573
+#: ../../source/roles/pmi/project-manager.md:582
+#: ../../source/roles/pmi/project-manager.md:591
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:465
+msgid "[Schutzengel des Monats ehren](../../elements/1375.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:467
+msgid "<span class=\"tb-sl\">Basic Flow <span class=\"tb-no\">#1375</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:472
+msgid ""
+"<span class=\"tb-r tb-ch\" hidden data-st=\"draft\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1376\" data-id=\"1376\" data-y=\"-\"></span><span class"
+"=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-alternate_flow\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:474
+msgid "[Mehrere Schutzengel im selben Monat](../../elements/1376.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:476
+msgid ""
+"<span class=\"tb-sl\">Alternate Flow <span class=\"tb-"
+"no\">#1376</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:500
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1050\" data-id=\"1050\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:502
+msgid "[Die Product Owner des Kunden fehlt im Sommer](../../elements/1050.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:504
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1050</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:505
+#: ../../source/roles/pmi/project-manager.md:514
+#: ../../source/roles/pmi/project-manager.md:523
+#: ../../source/roles/pmi/project-manager.md:532
+#: ../../source/roles/pmi/project-manager.md:541
+#: ../../source/roles/pmi/project-manager.md:550
+#: ../../source/roles/pmi/project-manager.md:559
+#: ../../source/roles/pmi/project-manager.md:568
+#: ../../source/roles/pmi/project-manager.md:577
+#: ../../source/roles/pmi/project-manager.md:586
+#: ../../source/roles/pmi/project-manager.md:595
+#: ../../source/roles/pmi/project-manager.md:618
+#: ../../source/roles/pmi/project-manager.md:647
+#: ../../source/roles/pmi/project-manager.md:656
+#: ../../source/roles/pmi/project-manager.md:665
+#: ../../source/roles/pmi/project-manager.md:674
+#: ../../source/roles/pmi/project-manager.md:697
+#: ../../source/roles/pmi/project-manager.md:706
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:507
+#: ../../source/roles/pmi/project-manager.md:516
+#: ../../source/roles/pmi/project-manager.md:525
+#: ../../source/roles/pmi/project-manager.md:534
+#: ../../source/roles/pmi/project-manager.md:543
+#: ../../source/roles/pmi/project-manager.md:552
+#: ../../source/roles/pmi/project-manager.md:561
+#: ../../source/roles/pmi/project-manager.md:570
+#: ../../source/roles/pmi/project-manager.md:579
+#: ../../source/roles/pmi/project-manager.md:588
+#: ../../source/roles/pmi/project-manager.md:597
+#: ../../source/roles/pmi/project-manager.md:620
+#: ../../source/roles/pmi/project-manager.md:649
+#: ../../source/roles/pmi/project-manager.md:658
+#: ../../source/roles/pmi/project-manager.md:667
+#: ../../source/roles/pmi/project-manager.md:676
+#: ../../source/roles/pmi/project-manager.md:699
+#: ../../source/roles/pmi/project-manager.md:708
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:508
+#: ../../source/roles/pmi/project-manager.md:517
+#: ../../source/roles/pmi/project-manager.md:526
+#: ../../source/roles/pmi/project-manager.md:535
+#: ../../source/roles/pmi/project-manager.md:544
+#: ../../source/roles/pmi/project-manager.md:553
+#: ../../source/roles/pmi/project-manager.md:562
+#: ../../source/roles/pmi/project-manager.md:571
+#: ../../source/roles/pmi/project-manager.md:580
+#: ../../source/roles/pmi/project-manager.md:589
+#: ../../source/roles/pmi/project-manager.md:598
+msgid ""
+"<span class=\"c-co\" title=\"Identified risk\" "
+"data-k=\"cs:risk:identified:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Identified risk</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:509
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1052\" data-id=\"1052\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:511
+msgid "[Fahrerinnen und Fahrer nutzen die App nicht](../../elements/1052.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:513
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1052</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:518
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1054\" data-id=\"1054\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:520
+msgid ""
+"[Ohne Betriebsvereinbarung darf die Auswertung nicht "
+"starten](../../elements/1054.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:522
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1054</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:527
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"3\" data-doc=\"elements/1190\" data-id=\"1190\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:528
+#: ../../source/roles/pmi/project-manager.md:614
+#: ../../source/roles/pmi/project-manager.md:652
+#: ../../source/roles/pmi/project-manager.md:661
+#: ../../source/roles/pmi/project-manager.md:670
+#: ../../source/roles/pmi/project-manager.md:693
+#: ../../source/roles/pmi/project-manager.md:702
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:529
+msgid ""
+"[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
+"Schlüsselbrett](../../elements/1190.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:531
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1190</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:536
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1051\" data-id=\"1051\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:538
+msgid ""
+"[Die Prüfung in den App-Stores kann den Go-live "
+"verzögern](../../elements/1051.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:540
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1051</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:545
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1053\" data-id=\"1053\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:547
+msgid "[Das Budget reicht womöglich nicht für Version v2](../../elements/1053.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:549
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1053</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:554
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1702\" data-id=\"1702\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:556
+msgid ""
+"[Ein verlorenes Smartphone zeigt Buchungen und "
+"Strafzettel](../../elements/1702.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:558
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1702</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:563
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1703\" data-id=\"1703\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:565
+msgid ""
+"[Pseudonyme lassen sich in kleinen Gruppen "
+"erraten](../../elements/1703.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:567
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1703</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:572
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1705\" data-id=\"1705\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:574
+msgid ""
+"[Ohne Verzeichnisdienst meldet sich am Morgen niemand "
+"an](../../elements/1705.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:576
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1705</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:581
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1706\" data-id=\"1706\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:583
+msgid ""
+"[Der Mock der Texterkennung verhält sich anders als der echte "
+"Dienst](../../elements/1706.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:585
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1706</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:590
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1707\" data-id=\"1707\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:592
+msgid ""
+"[Rechte in der Pipeline erlauben signierte "
+"Versionen](../../elements/1707.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:594
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1707</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:613
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-"
+"kd=\"opportunity\" data-pr=\"3\" data-doc=\"elements/1059\" data-"
+"id=\"1059\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 "
+"3.8-10.2 10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:615
+msgid ""
+"[Der ruhige Januar kann den Beta-Test von v2 "
+"vorziehen](../../elements/1059.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:617
+msgid "<span class=\"tb-sl\">Chance <span class=\"tb-no\">#1059</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:621
+msgid ""
+"<span class=\"c-co\" title=\"Identified opportunity\" "
+"data-k=\"cs:opportunity:identified:0\"><span class=\"cs\" "
+"data-c=\"chance\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M12 1.8c.9 6.4 3.8 9.3 10.2 10.2-6.4.9-9.3 "
+"3.8-10.2 10.2-.9-6.4-3.8-9.3-10.2-10.2C8.2 11.1 11.1 8.2 12 "
+"1.8z\"/></svg></span><span class=\"proreq-visually-hidden\">Identified "
+"opportunity</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:642
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/1704\" data-id=\"1704\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:644
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../../elements/1704.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:646
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1704</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:650
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:651
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1057\" data-id=\"1057\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:653
+msgid ""
+"[Wer pflegt nach dem Projekt die Fahrzeuge in der "
+"App?](../../elements/1057.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:655
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1057</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:659
+#: ../../source/roles/pmi/project-manager.md:668
+#: ../../source/roles/pmi/project-manager.md:677
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:660
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1291\" data-id=\"1291\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:662
+msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](../../elements/1291.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:664
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1291</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:669
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1880\" data-id=\"1880\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:671
+msgid "[Name der Fuhrpark-App in den App-Stores](../../elements/1880.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:673
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1880</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:692
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"requested\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/1061\" data-"
+"id=\"1061\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:694
+msgid ""
+"[Kennzeichen statt interner Fahrzeugnamen in der "
+"Übersicht](../../elements/1061.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:696
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">#1061</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:700
+#: ../../source/roles/pmi/project-manager.md:709
+msgid ""
+"<span class=\"c-co\" title=\"Requested change\" "
+"data-k=\"cs:change_request:requested:0\"><span class=\"cs\" "
+"data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">Requested "
+"change</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:701
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"requested\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/1062\" data-"
+"id=\"1062\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:703
+msgid "[Reservierung über Nacht für Frühtouren](../../elements/1062.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:705
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">#1062</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:729
+msgid ""
+"<span class=\"tb-r\" hidden data-oc=\"planned\" data-pr=\"none\" data-doc"
+"=\"project-management/milestones/1010\" data-id=\"1010\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-milestone\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:731
+msgid "[Kick-off in Nürnberg](../../project-management/milestones/1010.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:733
+msgid ""
+"<span class=\"tb-sl\">Meilenstein <span class=\"tb-no\">#1010</span> · "
+"<span class=\"po-outcome\">planned</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:734
+msgid "<span class=\"pm-dt\">10.02.2026</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:736
+msgid ""
+"<span class=\"tb-r\" hidden data-oc=\"planned\" data-pr=\"none\" data-doc"
+"=\"project-management/milestones/1011\" data-id=\"1011\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-milestone\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:738
+msgid "[Konzeptfreigabe](../../project-management/milestones/1011.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:740
+msgid ""
+"<span class=\"tb-sl\">Meilenstein <span class=\"tb-no\">#1011</span> · "
+"<span class=\"po-outcome\">planned</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:741
+msgid "<span class=\"pm-dt\">Mai 2026</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:743
+msgid ""
+"<span class=\"tb-r\" hidden data-oc=\"planned\" data-pr=\"none\" data-doc"
+"=\"project-management/milestones/1012\" data-id=\"1012\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-milestone\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:745
+msgid ""
+"[Betriebsvereinbarung zur Fuhrpark-App unterschrieben](../../project-"
+"management/milestones/1012.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:747
+msgid ""
+"<span class=\"tb-sl\">Meilenstein <span class=\"tb-no\">#1012</span> · "
+"<span class=\"po-outcome\">planned</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:748
+msgid "<span class=\"pm-dt\">Juli 2026</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:750
+msgid ""
+"<span class=\"tb-r\" hidden data-oc=\"planned\" data-pr=\"none\" data-doc"
+"=\"project-management/milestones/1013\" data-id=\"1013\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-milestone\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:752
+msgid ""
+"[Beta-Test mit zehn Fahrerinnen und Fahrern](../../project-"
+"management/milestones/1013.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:754
+msgid ""
+"<span class=\"tb-sl\">Meilenstein <span class=\"tb-no\">#1013</span> · "
+"<span class=\"po-outcome\">planned</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:755
+msgid "<span class=\"pm-dt\">07.09.2026 bis 25.09.2026</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:757
+msgid ""
+"<span class=\"tb-r\" hidden data-oc=\"planned\" data-pr=\"none\" data-doc"
+"=\"project-management/milestones/1018\" data-id=\"1018\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-milestone\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:759
+msgid ""
+"[Betreuung und Wartung der Fuhrpark-App](../../project-"
+"management/milestones/1018.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:761
+msgid ""
+"<span class=\"tb-sl\">Meilenstein <span class=\"tb-no\">#1018</span> · "
+"<span class=\"po-outcome\">planned</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:762
+msgid "<span class=\"pm-dt\">Oktober 2026 bis 2029</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:764
+msgid ""
+"<span class=\"tb-r\" hidden data-oc=\"planned\" data-pr=\"none\" data-doc"
+"=\"project-management/milestones/1014\" data-id=\"1014\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-milestone\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:766
+msgid "[Go-live von Version v1](../../project-management/milestones/1014.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:768
+msgid ""
+"<span class=\"tb-sl\">Meilenstein <span class=\"tb-no\">#1014</span> · "
+"<span class=\"po-outcome\">planned</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:769
+msgid "<span class=\"pm-dt\">05.10.2026</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:771
+msgid ""
+"<span class=\"tb-r\" hidden data-oc=\"planned\" data-pr=\"none\" data-doc"
+"=\"project-management/milestones/1015\" data-id=\"1015\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-milestone\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:773
+msgid "[Abnahme von Version v1](../../project-management/milestones/1015.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:775
+msgid ""
+"<span class=\"tb-sl\">Meilenstein <span class=\"tb-no\">#1015</span> · "
+"<span class=\"po-outcome\">planned</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:776
+msgid "<span class=\"pm-dt\">November 2026</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:778
+msgid ""
+"<span class=\"tb-r\" hidden data-oc=\"planned\" data-pr=\"none\" data-doc"
+"=\"project-management/milestones/1016\" data-id=\"1016\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-milestone\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:780
+msgid ""
+"[Änderungsstopp im Weihnachtsgeschäft](../../project-"
+"management/milestones/1016.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:782
+msgid ""
+"<span class=\"tb-sl\">Meilenstein <span class=\"tb-no\">#1016</span> · "
+"<span class=\"po-outcome\">planned</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:783
+msgid "<span class=\"pm-dt\">23.11.2026 bis 31.12.2026</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:785
+msgid ""
+"<span class=\"tb-r\" hidden data-oc=\"planned\" data-pr=\"none\" data-doc"
+"=\"project-management/milestones/1017\" data-id=\"1017\"></span><span "
+"class=\"tb-ty\"><svg class=\"ty\" aria-hidden=\"true\" "
+"focusable=\"false\"><use href=\"#ty-milestone\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:787
+msgid "[Go-live von Version v2](../../project-management/milestones/1017.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:789
+msgid ""
+"<span class=\"tb-sl\">Meilenstein <span class=\"tb-no\">#1017</span> · "
+"<span class=\"po-outcome\">planned</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:790
+msgid "<span class=\"pm-dt\">April 2027</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:810
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"project_lead\" data-pr=\"none\" data-doc=\"elements/1101\" data-"
+"id=\"1101\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:812
+msgid "[Clara Neumeier](../../elements/1101.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:814
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1101</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:815
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische "
+"Funktion</span>Projektleiterin und Requirements Engineer, Rautenfink "
+"Digital</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:816
+msgid ""
+"<span class=\"c-tx c-ro\" title=\"Rolle im Projekt\"><span class"
+"=\"proreq-visually-hidden\">Rolle im "
+"Projekt</span>Projektleiter:in</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:819
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-co=\"o\" data-"
+"ro=\"customer_product_owner stakeholder\" data-pr=\"none\" data-"
+"doc=\"elements/1106\" data-id=\"1106\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:821
+msgid "[Petra Wendel](../../elements/1106.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:823
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1106</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:824
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische "
+"Funktion</span>Fuhrparkleiterin, Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:825
+msgid ""
+"<span class=\"c-tx c-ro\" title=\"Rolle im Projekt\"><span class"
+"=\"proreq-visually-hidden\">Rolle im Projekt</span>customer product "
+"owner, Stakeholder</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:827
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1050.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:828
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"architect\" data-pr=\"none\" data-doc=\"elements/1102\" data-"
+"id=\"1102\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:830
+msgid "[Jonas Ebert](../../elements/1102.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:832
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1102</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:833
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Software-"
+"Architekt, Rautenfink Digital</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:834
+msgid ""
+"<span class=\"c-tx c-ro\" title=\"Rolle im Projekt\"><span class"
+"=\"proreq-visually-hidden\">Rolle im Projekt</span>Architekt:in</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:837
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"developer\" data-pr=\"none\" data-doc=\"elements/1103\" data-"
+"id=\"1103\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:839
+msgid "[Mira Haas](../../elements/1103.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:841
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1103</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:842
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>App-"
+"Entwicklerin, Rautenfink Digital</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:843
+#: ../../source/roles/pmi/project-manager.md:852
+msgid ""
+"<span class=\"c-tx c-ro\" title=\"Rolle im Projekt\"><span class"
+"=\"proreq-visually-hidden\">Rolle im Projekt</span>Entwickler:in</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:846
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"developer\" data-pr=\"none\" data-doc=\"elements/1104\" data-"
+"id=\"1104\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:848
+msgid "[Timo Brandl](../../elements/1104.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:850
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1104</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:851
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Tester, "
+"Rautenfink Digital</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:855
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1109\" data-"
+"id=\"1109\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:857
+msgid "[Dennis Brandt](../../elements/1109.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:859
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1109</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:860
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Kurierfahrer,"
+" Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:861
+#: ../../source/roles/pmi/project-manager.md:870
+#: ../../source/roles/pmi/project-manager.md:879
+#: ../../source/roles/pmi/project-manager.md:888
+#: ../../source/roles/pmi/project-manager.md:897
+#: ../../source/roles/pmi/project-manager.md:906
+#: ../../source/roles/pmi/project-manager.md:915
+#: ../../source/roles/pmi/project-manager.md:924
+msgid ""
+"<span class=\"c-tx c-ro\" title=\"Rolle im Projekt\"><span class"
+"=\"proreq-visually-hidden\">Rolle im Projekt</span>Stakeholder</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:864
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1112\" data-"
+"id=\"1112\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:866
+msgid "[Dr. Miriam Sauer](../../elements/1112.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:868
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1112</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:869
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Externe "
+"Datenschutzbeauftragte des Kurierdienstes</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:873
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1111\" data-"
+"id=\"1111\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:875
+msgid "[Felix Rademacher](../../elements/1111.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:877
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1111</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:878
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>IT und "
+"DevOps, Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:882
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1107\" data-"
+"id=\"1107\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:884
+msgid "[Gökhan Yılmaz](../../elements/1107.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:886
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1107</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:887
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Disponent, "
+"Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:891
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1105\" data-"
+"id=\"1105\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:893
+msgid "[Heiko Bleifuß](../../elements/1105.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:895
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1105</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:896
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische "
+"Funktion</span>Geschäftsführer, Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:900
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1108\" data-"
+"id=\"1108\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:902
+msgid "[Lena Hofmann](../../elements/1108.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:904
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1108</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:905
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische "
+"Funktion</span>Kurierfahrerin, Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:909
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1113\" data-"
+"id=\"1113\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:911
+msgid "[Sandra Okafor](../../elements/1113.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:913
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1113</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:914
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Buchhalterin,"
+" Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:918
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"ro=\"stakeholder\" data-pr=\"none\" data-doc=\"elements/1110\" data-"
+"id=\"1110\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:920
+msgid "[Uwe Kessler](../../elements/1110.md)"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:922
+msgid "<span class=\"tb-sl\">Person <span class=\"tb-no\">#1110</span></span>"
+msgstr ""
+
+#: ../../source/roles/pmi/project-manager.md:923
+msgid ""
+"<span class=\"c-tx c-fn\" title=\"Organisatorische Funktion\"><span class"
+"=\"proreq-visually-hidden\">Organisatorische Funktion</span>Vorsitzender "
+"des Betriebsrats, Kurierdienst Bleifuß GmbH</span>"
+msgstr ""
+

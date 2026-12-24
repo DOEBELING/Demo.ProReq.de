@@ -1,0 +1,255 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/roles/information-security/information-security-officer.md:3
+msgid "Informationssicherheitsbeauftragte:r"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:21
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1702\" data-id=\"1702\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:22
+#: ../../source/roles/information-security/information-security-officer.md:31
+#: ../../source/roles/information-security/information-security-officer.md:40
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:23
+msgid ""
+"[Ein verlorenes Smartphone zeigt Buchungen und "
+"Strafzettel](../../elements/1702.md)"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:25
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1702</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:26
+#: ../../source/roles/information-security/information-security-officer.md:35
+#: ../../source/roles/information-security/information-security-officer.md:44
+#: ../../source/roles/information-security/information-security-officer.md:71
+#: ../../source/roles/information-security/information-security-officer.md:80
+#: ../../source/roles/information-security/information-security-officer.md:89
+#: ../../source/roles/information-security/information-security-officer.md:98
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:27
+#: ../../source/roles/information-security/information-security-officer.md:36
+#: ../../source/roles/information-security/information-security-officer.md:45
+#: ../../source/roles/information-security/information-security-officer.md:72
+#: ../../source/roles/information-security/information-security-officer.md:81
+#: ../../source/roles/information-security/information-security-officer.md:90
+#: ../../source/roles/information-security/information-security-officer.md:99
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:28
+#: ../../source/roles/information-security/information-security-officer.md:37
+#: ../../source/roles/information-security/information-security-officer.md:46
+#: ../../source/roles/information-security/information-security-officer.md:73
+#: ../../source/roles/information-security/information-security-officer.md:82
+#: ../../source/roles/information-security/information-security-officer.md:91
+#: ../../source/roles/information-security/information-security-officer.md:100
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:29
+#: ../../source/roles/information-security/information-security-officer.md:38
+#: ../../source/roles/information-security/information-security-officer.md:47
+msgid ""
+"<span class=\"c-co\" title=\"Identified risk\" "
+"data-k=\"cs:risk:identified:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Identified risk</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:30
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1703\" data-id=\"1703\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:32
+msgid ""
+"[Pseudonyme lassen sich in kleinen Gruppen "
+"erraten](../../elements/1703.md)"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:34
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1703</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:39
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1707\" data-id=\"1707\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:41
+msgid ""
+"[Rechte in der Pipeline erlauben signierte "
+"Versionen](../../elements/1707.md)"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:43
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1707</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:66
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/1704\" data-id=\"1704\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:67
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:68
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../../elements/1704.md)"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:70
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1704</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:74
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:75
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1057\" data-id=\"1057\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:76
+#: ../../source/roles/information-security/information-security-officer.md:85
+#: ../../source/roles/information-security/information-security-officer.md:94
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:77
+msgid ""
+"[Wer pflegt nach dem Projekt die Fahrzeuge in der "
+"App?](../../elements/1057.md)"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:79
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1057</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:83
+#: ../../source/roles/information-security/information-security-officer.md:92
+#: ../../source/roles/information-security/information-security-officer.md:101
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:84
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1291\" data-id=\"1291\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:86
+msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](../../elements/1291.md)"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:88
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1291</span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:93
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1880\" data-id=\"1880\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:95
+msgid "[Name der Fuhrpark-App in den App-Stores](../../elements/1880.md)"
+msgstr ""
+
+#: ../../source/roles/information-security/information-security-officer.md:97
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1880</span></span>"
+msgstr ""
+

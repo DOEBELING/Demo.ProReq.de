@@ -1,0 +1,48 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1325.md:3
+msgid "UC#1325 Fahrer zur Tatzeit ermitteln"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1325.md:18
+msgid ""
+"Die Fuhrparkleitung findet zur Tatzeit die Buchung des Fahrzeugs und "
+"damit den Fahrer zur Tatzeit. Die Fahrerin oder der Fahrer bestätigt die "
+"Fahrt oder widerspricht mit einer Begründung."
+msgstr ""
+"Fleet management finds the vehicle's booking at the time of the offence "
+"and with it the driver at the time of the offence. The driver confirms "
+"the trip or objects with a reason."
+
+#: ../../source/elements/1325.md
+msgid "Ziel"
+msgstr ""
+
+#: ../../source/elements/1325.md:16
+msgid ""
+"Petra weiß, wer das Fahrzeug zur Tatzeit gefahren hat, und Dennis weiß es"
+" auch."
+msgstr ""
+"Petra knows who drove the vehicle at the time of the offence, and Dennis "
+"knows it too."
+

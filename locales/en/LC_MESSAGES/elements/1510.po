@@ -1,0 +1,77 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1510.md:3
+msgid "TC#1510 Schaden mit Fotos melden"
+msgstr ""
+
+#: ../../source/elements/1510.md
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/1510.md:15
+msgid "Die Fahrerin gibt „N-TE 107“ zurück."
+msgstr "The driver returns “N-TE 107”."
+
+#: ../../source/elements/1510.md
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/1510.md:22
+msgid ""
+"Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst "
+"(RQ#1668), nur erfundene Testdaten (RQ#1667)."
+msgstr ""
+
+#: ../../source/elements/1510.md
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/1510.md:29
+msgid ""
+"Testkonto „fahrerin-01“ mit der Rolle Fahrerin, Führerscheinkontrolle vom"
+" 01.09.2026; sechs Testfotos von je 2 MB."
+msgstr ""
+"Test account “fahrerin-01” with the role driver, driving licence check on"
+" 01.09.2026; six test photos of 2 MB each."
+
+#: ../../../../../elements/1000-1999/1510.md:14
+msgid "Die Fahrerin meldet einen Schaden."
+msgstr "The driver reports damage."
+
+#: ../../../../../elements/1000-1999/1510.md:15
+msgid "Die Fahrerin fügt sechs Fotos hinzu."
+msgstr "The driver adds six photos."
+
+#: ../../../../../elements/1000-1999/1510.md:16
+msgid "Die Fahrerin sendet die Meldung."
+msgstr "The driver sends the report."
+
+#: ../../../../../elements/1000-1999/1510.md:18
+msgid ""
+"Erwartet: Die App nimmt fünf Fotos an und lehnt das sechste ab. Die "
+"Fuhrparkleitung hat am selben Tag eine Nachricht mit fünf Fotos (RQ#1430,"
+" RQ#1431)."
+msgstr ""
+"Expected: The app accepts five photos and rejects the sixth. On the same "
+"day, fleet management has a message with five photos (RQ#1430, RQ#1431)."
+

@@ -1,0 +1,141 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1683.md:3
+msgid "ARC9#1683 Pseudonyme Auswertung der Tempoverstöße"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:10
+msgid "Kontext"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:12
+msgid ""
+"In v2 zählt die Fuhrpark-App die Tempoverstöße je Monat. Die "
+"Geschäftsführung wollte eine öffentliche Rangliste „Bleifuß des Monats“. "
+"Betriebsrat und Datenschutz haben widersprochen. Die Einigung vom 9. "
+"April 2026 erlaubt die namentliche Sicht nur der Fuhrparkleitung "
+"(EV#1028)."
+msgstr ""
+"In v2, the Fleet App counts the speeding violations per month. The "
+"management wanted a public ranking “Lead Foot of the Month”. The works "
+"council and data protection objected. The agreement of 9 April 2026 "
+"allows the view by name only for fleet management (EV#1028)."
+
+#: ../../../../../elements/1000-1999/1683.md:14
+msgid "Entscheidungstreiber"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:16
+msgid "Die Auswertung folgt der Betriebsvereinbarung (RQ#1612)."
+msgstr "The evaluation follows the works agreement (RQ#1612)."
+
+#: ../../../../../elements/1000-1999/1683.md:17
+msgid "Buchungsdaten dienen nur festgelegten Zwecken (RQ#1611)."
+msgstr "Booking data serves only set purposes (RQ#1611)."
+
+#: ../../../../../elements/1000-1999/1683.md:18
+msgid "Fremde Verstöße bleiben Fahrerinnen und Fahrern verborgen (RQ#1644)."
+msgstr "Other people's violations stay hidden from drivers (RQ#1644)."
+
+#: ../../../../../elements/1000-1999/1683.md:20
+msgid "Optionen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:22
+msgid ""
+"**A:** Der Auswertungsdienst rechnet mit Namen; die Rechte der Rollen "
+"filtern die Anzeige."
+msgstr ""
+"**A:** The evaluation service works with names; the role rights filter "
+"what is shown."
+
+#: ../../../../../elements/1000-1999/1683.md:23
+msgid ""
+"**B:** Der Auswertungsdienst rechnet nur mit Pseudonymen. Einen Namen "
+"löst nur der Buchungsdienst auf, und nur für die Fuhrparkleitung."
+msgstr ""
+"**B:** The evaluation service only works with pseudonyms. Only the "
+"booking service resolves a name, and only for fleet management."
+
+#: ../../../../../elements/1000-1999/1683.md:24
+msgid ""
+"**C:** Der Auswertungsdienst rechnet nur anonyme Summen und kennt keine "
+"einzelnen Personen."
+msgstr ""
+"**C:** The evaluation service only calculates anonymous totals and knows "
+"no single persons."
+
+#: ../../../../../elements/1000-1999/1683.md:26
+msgid "Entscheidung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:28
+msgid ""
+"B. Ein Fehler in den Rechten kann so keine Namen zeigen, weil der "
+"Auswertungsdienst keine kennt. Die Fuhrparkleitung sieht trotzdem, mit "
+"wem sie sprechen muss."
+msgstr ""
+"B. This way, an error in the rights cannot show names, because the "
+"evaluation service knows none. Fleet management still sees whom it needs "
+"to talk to."
+
+#: ../../../../../elements/1000-1999/1683.md:30
+msgid ""
+"A verliert, weil ein einziger Fehler in den Rechten alle Namen offenlegt."
+" C verliert, weil die Fuhrparkleitung nach der Betriebsvereinbarung "
+"namentlich auswerten darf. Auch den „Schutzengel des Monats“ mit Opt-in "
+"könnte C nicht zeigen."
+msgstr ""
+"A loses because a single error in the access rights reveals all names. C "
+"loses because, under the works agreement, fleet management may evaluate "
+"by name. C also could not show the “Guardian Angel of the Month” with "
+"opt-in."
+
+#: ../../../../../elements/1000-1999/1683.md:32
+msgid "Konsequenzen"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1683.md:34
+msgid ""
+"Gut: Der Betriebsrat kann prüfen, dass nur ein Baustein Namen auflöst "
+"(ARC5#1652)."
+msgstr ""
+"Good: the works council can check that only one building block resolves "
+"names (ARC5#1652)."
+
+#: ../../../../../elements/1000-1999/1683.md:35
+msgid ""
+"Gut: Die Datenschutz-Folgenabschätzung bewertet das Risiko der Auswertung"
+" als gering."
+msgstr ""
+"Good: the data protection impact assessment rates the risk of the "
+"evaluation as low."
+
+#: ../../../../../elements/1000-1999/1683.md:36
+msgid "Schlecht: In kleinen Gruppen lassen sich Pseudonyme erraten (CO#1703)."
+msgstr "Bad: in small groups, pseudonyms can be guessed (CO#1703)."
+
+#: ../../source/elements/1683.md:10
+msgid "Verknüpfungen"
+msgstr ""
+

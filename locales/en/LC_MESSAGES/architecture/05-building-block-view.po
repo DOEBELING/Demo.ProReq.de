@@ -1,0 +1,2620 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/architecture/05-building-block-view.md:3
+msgid "5. Bausteinsicht"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:6
+msgid ""
+"[Fuhrpark-App (mobil)<sup class=\"proreq-"
+"id\">ARC5#1650</sup>](../elements/1650.md)"
+msgstr ""
+"[Fleet App (mobile)<sup class=\"proreq-"
+"id\">ARC5#1650</sup>](../elements/1650.md)"
+
+#: ../../source/architecture/05-building-block-view.md:21
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1403\" data-id=\"1403\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:22
+#: ../../source/architecture/05-building-block-view.md:31
+#: ../../source/architecture/05-building-block-view.md:190
+#: ../../source/architecture/05-building-block-view.md:199
+#: ../../source/architecture/05-building-block-view.md:208
+#: ../../source/architecture/05-building-block-view.md:217
+#: ../../source/architecture/05-building-block-view.md:226
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1330)\" data-k=\"pr:1:i1330\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:23
+msgid ""
+"[Wenn eine Buchung gespeichert ist, muss die Fuhrpark-App den Haken am "
+"Schlüsselbrett zeigen, an dem der Schlüssel des Fahrzeugs "
+"hängt.](../elements/1403.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:25
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1403</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:26
+#: ../../source/architecture/05-building-block-view.md:35
+#: ../../source/architecture/05-building-block-view.md:44
+#: ../../source/architecture/05-building-block-view.md:53
+#: ../../source/architecture/05-building-block-view.md:71
+#: ../../source/architecture/05-building-block-view.md:80
+#: ../../source/architecture/05-building-block-view.md:89
+#: ../../source/architecture/05-building-block-view.md:98
+#: ../../source/architecture/05-building-block-view.md:107
+#: ../../source/architecture/05-building-block-view.md:137
+#: ../../source/architecture/05-building-block-view.md:146
+#: ../../source/architecture/05-building-block-view.md:155
+#: ../../source/architecture/05-building-block-view.md:164
+#: ../../source/architecture/05-building-block-view.md:194
+#: ../../source/architecture/05-building-block-view.md:203
+#: ../../source/architecture/05-building-block-view.md:212
+#: ../../source/architecture/05-building-block-view.md:221
+#: ../../source/architecture/05-building-block-view.md:230
+#: ../../source/architecture/05-building-block-view.md:239
+#: ../../source/architecture/05-building-block-view.md:248
+#: ../../source/architecture/05-building-block-view.md:257
+#: ../../source/architecture/05-building-block-view.md:266
+#: ../../source/architecture/05-building-block-view.md:275
+#: ../../source/architecture/05-building-block-view.md:284
+#: ../../source/architecture/05-building-block-view.md:293
+#: ../../source/architecture/05-building-block-view.md:302
+#: ../../source/architecture/05-building-block-view.md:311
+#: ../../source/architecture/05-building-block-view.md:320
+#: ../../source/architecture/05-building-block-view.md:329
+#: ../../source/architecture/05-building-block-view.md:338
+#: ../../source/architecture/05-building-block-view.md:347
+#: ../../source/architecture/05-building-block-view.md:356
+#: ../../source/architecture/05-building-block-view.md:365
+#: ../../source/architecture/05-building-block-view.md:383
+#: ../../source/architecture/05-building-block-view.md:392
+#: ../../source/architecture/05-building-block-view.md:401
+#: ../../source/architecture/05-building-block-view.md:410
+#: ../../source/architecture/05-building-block-view.md:419
+#: ../../source/architecture/05-building-block-view.md:428
+#: ../../source/architecture/05-building-block-view.md:437
+#: ../../source/architecture/05-building-block-view.md:446
+#: ../../source/architecture/05-building-block-view.md:455
+#: ../../source/architecture/05-building-block-view.md:464
+#: ../../source/architecture/05-building-block-view.md:473
+#: ../../source/architecture/05-building-block-view.md:482
+#: ../../source/architecture/05-building-block-view.md:512
+#: ../../source/architecture/05-building-block-view.md:521
+#: ../../source/architecture/05-building-block-view.md:530
+#: ../../source/architecture/05-building-block-view.md:539
+#: ../../source/architecture/05-building-block-view.md:548
+#: ../../source/architecture/05-building-block-view.md:557
+#: ../../source/architecture/05-building-block-view.md:566
+#: ../../source/architecture/05-building-block-view.md:575
+#: ../../source/architecture/05-building-block-view.md:593
+#: ../../source/architecture/05-building-block-view.md:602
+#: ../../source/architecture/05-building-block-view.md:611
+#: ../../source/architecture/05-building-block-view.md:620
+#: ../../source/architecture/05-building-block-view.md:629
+#: ../../source/architecture/05-building-block-view.md:638
+#: ../../source/architecture/05-building-block-view.md:647
+#: ../../source/architecture/05-building-block-view.md:656
+#: ../../source/architecture/05-building-block-view.md:665
+#: ../../source/architecture/05-building-block-view.md:674
+#: ../../source/architecture/05-building-block-view.md:692
+#: ../../source/architecture/05-building-block-view.md:701
+#: ../../source/architecture/05-building-block-view.md:803
+#: ../../source/architecture/05-building-block-view.md:812
+#: ../../source/architecture/05-building-block-view.md:869
+#: ../../source/architecture/05-building-block-view.md:878
+#: ../../source/architecture/05-building-block-view.md:887
+#: ../../source/architecture/05-building-block-view.md:896
+#: ../../source/architecture/05-building-block-view.md:905
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:27
+#: ../../source/architecture/05-building-block-view.md:36
+#: ../../source/architecture/05-building-block-view.md:45
+#: ../../source/architecture/05-building-block-view.md:54
+#: ../../source/architecture/05-building-block-view.md:63
+#: ../../source/architecture/05-building-block-view.md:72
+#: ../../source/architecture/05-building-block-view.md:81
+#: ../../source/architecture/05-building-block-view.md:90
+#: ../../source/architecture/05-building-block-view.md:99
+#: ../../source/architecture/05-building-block-view.md:108
+#: ../../source/architecture/05-building-block-view.md:138
+#: ../../source/architecture/05-building-block-view.md:147
+#: ../../source/architecture/05-building-block-view.md:156
+#: ../../source/architecture/05-building-block-view.md:165
+#: ../../source/architecture/05-building-block-view.md:195
+#: ../../source/architecture/05-building-block-view.md:204
+#: ../../source/architecture/05-building-block-view.md:213
+#: ../../source/architecture/05-building-block-view.md:222
+#: ../../source/architecture/05-building-block-view.md:231
+#: ../../source/architecture/05-building-block-view.md:240
+#: ../../source/architecture/05-building-block-view.md:249
+#: ../../source/architecture/05-building-block-view.md:258
+#: ../../source/architecture/05-building-block-view.md:267
+#: ../../source/architecture/05-building-block-view.md:276
+#: ../../source/architecture/05-building-block-view.md:285
+#: ../../source/architecture/05-building-block-view.md:294
+#: ../../source/architecture/05-building-block-view.md:303
+#: ../../source/architecture/05-building-block-view.md:312
+#: ../../source/architecture/05-building-block-view.md:321
+#: ../../source/architecture/05-building-block-view.md:330
+#: ../../source/architecture/05-building-block-view.md:339
+#: ../../source/architecture/05-building-block-view.md:348
+#: ../../source/architecture/05-building-block-view.md:357
+#: ../../source/architecture/05-building-block-view.md:366
+#: ../../source/architecture/05-building-block-view.md:384
+#: ../../source/architecture/05-building-block-view.md:393
+#: ../../source/architecture/05-building-block-view.md:402
+#: ../../source/architecture/05-building-block-view.md:411
+#: ../../source/architecture/05-building-block-view.md:420
+#: ../../source/architecture/05-building-block-view.md:429
+#: ../../source/architecture/05-building-block-view.md:438
+#: ../../source/architecture/05-building-block-view.md:447
+#: ../../source/architecture/05-building-block-view.md:456
+#: ../../source/architecture/05-building-block-view.md:465
+#: ../../source/architecture/05-building-block-view.md:474
+#: ../../source/architecture/05-building-block-view.md:483
+#: ../../source/architecture/05-building-block-view.md:513
+#: ../../source/architecture/05-building-block-view.md:522
+#: ../../source/architecture/05-building-block-view.md:531
+#: ../../source/architecture/05-building-block-view.md:540
+#: ../../source/architecture/05-building-block-view.md:549
+#: ../../source/architecture/05-building-block-view.md:558
+#: ../../source/architecture/05-building-block-view.md:567
+#: ../../source/architecture/05-building-block-view.md:576
+#: ../../source/architecture/05-building-block-view.md:585
+#: ../../source/architecture/05-building-block-view.md:594
+#: ../../source/architecture/05-building-block-view.md:603
+#: ../../source/architecture/05-building-block-view.md:612
+#: ../../source/architecture/05-building-block-view.md:621
+#: ../../source/architecture/05-building-block-view.md:630
+#: ../../source/architecture/05-building-block-view.md:639
+#: ../../source/architecture/05-building-block-view.md:648
+#: ../../source/architecture/05-building-block-view.md:657
+#: ../../source/architecture/05-building-block-view.md:666
+#: ../../source/architecture/05-building-block-view.md:675
+#: ../../source/architecture/05-building-block-view.md:693
+#: ../../source/architecture/05-building-block-view.md:702
+#: ../../source/architecture/05-building-block-view.md:813
+#: ../../source/architecture/05-building-block-view.md:870
+#: ../../source/architecture/05-building-block-view.md:879
+#: ../../source/architecture/05-building-block-view.md:888
+#: ../../source/architecture/05-building-block-view.md:897
+#: ../../source/architecture/05-building-block-view.md:906
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:28
+#: ../../source/architecture/05-building-block-view.md:37
+#: ../../source/architecture/05-building-block-view.md:46
+#: ../../source/architecture/05-building-block-view.md:55
+#: ../../source/architecture/05-building-block-view.md:64
+#: ../../source/architecture/05-building-block-view.md:91
+#: ../../source/architecture/05-building-block-view.md:100
+#: ../../source/architecture/05-building-block-view.md:109
+#: ../../source/architecture/05-building-block-view.md:148
+#: ../../source/architecture/05-building-block-view.md:157
+#: ../../source/architecture/05-building-block-view.md:166
+#: ../../source/architecture/05-building-block-view.md:196
+#: ../../source/architecture/05-building-block-view.md:205
+#: ../../source/architecture/05-building-block-view.md:214
+#: ../../source/architecture/05-building-block-view.md:223
+#: ../../source/architecture/05-building-block-view.md:232
+#: ../../source/architecture/05-building-block-view.md:241
+#: ../../source/architecture/05-building-block-view.md:250
+#: ../../source/architecture/05-building-block-view.md:259
+#: ../../source/architecture/05-building-block-view.md:268
+#: ../../source/architecture/05-building-block-view.md:277
+#: ../../source/architecture/05-building-block-view.md:286
+#: ../../source/architecture/05-building-block-view.md:295
+#: ../../source/architecture/05-building-block-view.md:304
+#: ../../source/architecture/05-building-block-view.md:313
+#: ../../source/architecture/05-building-block-view.md:322
+#: ../../source/architecture/05-building-block-view.md:331
+#: ../../source/architecture/05-building-block-view.md:340
+#: ../../source/architecture/05-building-block-view.md:349
+#: ../../source/architecture/05-building-block-view.md:358
+#: ../../source/architecture/05-building-block-view.md:367
+#: ../../source/architecture/05-building-block-view.md:376
+#: ../../source/architecture/05-building-block-view.md:385
+#: ../../source/architecture/05-building-block-view.md:394
+#: ../../source/architecture/05-building-block-view.md:403
+#: ../../source/architecture/05-building-block-view.md:412
+#: ../../source/architecture/05-building-block-view.md:421
+#: ../../source/architecture/05-building-block-view.md:430
+#: ../../source/architecture/05-building-block-view.md:439
+#: ../../source/architecture/05-building-block-view.md:448
+#: ../../source/architecture/05-building-block-view.md:457
+#: ../../source/architecture/05-building-block-view.md:466
+#: ../../source/architecture/05-building-block-view.md:475
+#: ../../source/architecture/05-building-block-view.md:484
+#: ../../source/architecture/05-building-block-view.md:514
+#: ../../source/architecture/05-building-block-view.md:523
+#: ../../source/architecture/05-building-block-view.md:532
+#: ../../source/architecture/05-building-block-view.md:541
+#: ../../source/architecture/05-building-block-view.md:550
+#: ../../source/architecture/05-building-block-view.md:559
+#: ../../source/architecture/05-building-block-view.md:568
+#: ../../source/architecture/05-building-block-view.md:577
+#: ../../source/architecture/05-building-block-view.md:586
+#: ../../source/architecture/05-building-block-view.md:595
+#: ../../source/architecture/05-building-block-view.md:604
+#: ../../source/architecture/05-building-block-view.md:613
+#: ../../source/architecture/05-building-block-view.md:622
+#: ../../source/architecture/05-building-block-view.md:631
+#: ../../source/architecture/05-building-block-view.md:640
+#: ../../source/architecture/05-building-block-view.md:649
+#: ../../source/architecture/05-building-block-view.md:658
+#: ../../source/architecture/05-building-block-view.md:667
+#: ../../source/architecture/05-building-block-view.md:676
+#: ../../source/architecture/05-building-block-view.md:694
+#: ../../source/architecture/05-building-block-view.md:703
+#: ../../source/architecture/05-building-block-view.md:733
+#: ../../source/architecture/05-building-block-view.md:742
+#: ../../source/architecture/05-building-block-view.md:751
+#: ../../source/architecture/05-building-block-view.md:760
+#: ../../source/architecture/05-building-block-view.md:769
+#: ../../source/architecture/05-building-block-view.md:778
+#: ../../source/architecture/05-building-block-view.md:787
+#: ../../source/architecture/05-building-block-view.md:796
+#: ../../source/architecture/05-building-block-view.md:814
+#: ../../source/architecture/05-building-block-view.md:823
+#: ../../source/architecture/05-building-block-view.md:832
+#: ../../source/architecture/05-building-block-view.md:841
+#: ../../source/architecture/05-building-block-view.md:871
+#: ../../source/architecture/05-building-block-view.md:880
+#: ../../source/architecture/05-building-block-view.md:898
+#: ../../source/architecture/05-building-block-view.md:907
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:29
+#: ../../source/architecture/05-building-block-view.md:38
+#: ../../source/architecture/05-building-block-view.md:47
+#: ../../source/architecture/05-building-block-view.md:56
+#: ../../source/architecture/05-building-block-view.md:65
+#: ../../source/architecture/05-building-block-view.md:74
+#: ../../source/architecture/05-building-block-view.md:83
+#: ../../source/architecture/05-building-block-view.md:101
+#: ../../source/architecture/05-building-block-view.md:110
+#: ../../source/architecture/05-building-block-view.md:140
+#: ../../source/architecture/05-building-block-view.md:149
+#: ../../source/architecture/05-building-block-view.md:158
+#: ../../source/architecture/05-building-block-view.md:167
+#: ../../source/architecture/05-building-block-view.md:197
+#: ../../source/architecture/05-building-block-view.md:206
+#: ../../source/architecture/05-building-block-view.md:215
+#: ../../source/architecture/05-building-block-view.md:224
+#: ../../source/architecture/05-building-block-view.md:233
+#: ../../source/architecture/05-building-block-view.md:242
+#: ../../source/architecture/05-building-block-view.md:251
+#: ../../source/architecture/05-building-block-view.md:260
+#: ../../source/architecture/05-building-block-view.md:269
+#: ../../source/architecture/05-building-block-view.md:278
+#: ../../source/architecture/05-building-block-view.md:287
+#: ../../source/architecture/05-building-block-view.md:296
+#: ../../source/architecture/05-building-block-view.md:305
+#: ../../source/architecture/05-building-block-view.md:314
+#: ../../source/architecture/05-building-block-view.md:323
+#: ../../source/architecture/05-building-block-view.md:332
+#: ../../source/architecture/05-building-block-view.md:341
+#: ../../source/architecture/05-building-block-view.md:350
+#: ../../source/architecture/05-building-block-view.md:359
+#: ../../source/architecture/05-building-block-view.md:368
+#: ../../source/architecture/05-building-block-view.md:377
+#: ../../source/architecture/05-building-block-view.md:386
+#: ../../source/architecture/05-building-block-view.md:395
+#: ../../source/architecture/05-building-block-view.md:404
+#: ../../source/architecture/05-building-block-view.md:413
+#: ../../source/architecture/05-building-block-view.md:422
+#: ../../source/architecture/05-building-block-view.md:431
+#: ../../source/architecture/05-building-block-view.md:440
+#: ../../source/architecture/05-building-block-view.md:449
+#: ../../source/architecture/05-building-block-view.md:458
+#: ../../source/architecture/05-building-block-view.md:467
+#: ../../source/architecture/05-building-block-view.md:476
+#: ../../source/architecture/05-building-block-view.md:485
+#: ../../source/architecture/05-building-block-view.md:515
+#: ../../source/architecture/05-building-block-view.md:524
+#: ../../source/architecture/05-building-block-view.md:533
+#: ../../source/architecture/05-building-block-view.md:542
+#: ../../source/architecture/05-building-block-view.md:551
+#: ../../source/architecture/05-building-block-view.md:560
+#: ../../source/architecture/05-building-block-view.md:569
+#: ../../source/architecture/05-building-block-view.md:578
+#: ../../source/architecture/05-building-block-view.md:587
+#: ../../source/architecture/05-building-block-view.md:596
+#: ../../source/architecture/05-building-block-view.md:605
+#: ../../source/architecture/05-building-block-view.md:614
+#: ../../source/architecture/05-building-block-view.md:623
+#: ../../source/architecture/05-building-block-view.md:632
+#: ../../source/architecture/05-building-block-view.md:641
+#: ../../source/architecture/05-building-block-view.md:650
+#: ../../source/architecture/05-building-block-view.md:659
+#: ../../source/architecture/05-building-block-view.md:668
+#: ../../source/architecture/05-building-block-view.md:677
+#: ../../source/architecture/05-building-block-view.md:695
+#: ../../source/architecture/05-building-block-view.md:704
+#: ../../source/architecture/05-building-block-view.md:734
+#: ../../source/architecture/05-building-block-view.md:743
+#: ../../source/architecture/05-building-block-view.md:752
+#: ../../source/architecture/05-building-block-view.md:761
+#: ../../source/architecture/05-building-block-view.md:770
+#: ../../source/architecture/05-building-block-view.md:779
+#: ../../source/architecture/05-building-block-view.md:788
+#: ../../source/architecture/05-building-block-view.md:797
+#: ../../source/architecture/05-building-block-view.md:806
+#: ../../source/architecture/05-building-block-view.md:815
+#: ../../source/architecture/05-building-block-view.md:824
+#: ../../source/architecture/05-building-block-view.md:833
+#: ../../source/architecture/05-building-block-view.md:842
+#: ../../source/architecture/05-building-block-view.md:872
+#: ../../source/architecture/05-building-block-view.md:881
+#: ../../source/architecture/05-building-block-view.md:890
+#: ../../source/architecture/05-building-block-view.md:899
+#: ../../source/architecture/05-building-block-view.md:908
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:30
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1407\" data-id=\"1407\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:32
+msgid ""
+"[Die Fahrerin oder der Fahrer muss ein gebuchtes Fahrzeug bei der Abfahrt"
+" in der Fuhrpark-App übernehmen können.](../elements/1407.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:34
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1407</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:39
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1412\" data-id=\"1412\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:40
+#: ../../source/architecture/05-building-block-view.md:271
+#: ../../source/architecture/05-building-block-view.md:280
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1333)\" data-k=\"pr:1:i1333\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:41
+msgid ""
+"[Die Fahrerin oder der Fahrer muss melden können, dass der Schlüssel "
+"eines gebuchten Fahrzeugs fehlt.](../elements/1412.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:43
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1412</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:48
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1430\" data-id=\"1430\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:49
+#: ../../source/architecture/05-building-block-view.md:424
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1346)\" data-k=\"pr:1:i1346\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:50
+msgid ""
+"[Die Fahrerin oder der Fahrer muss bei der Rückgabe einen Schaden mit bis"
+" zu fünf Fotos melden können.](../elements/1430.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:52
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1430</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:57
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1443\" data-id=\"1443\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:58
+#: ../../source/architecture/05-building-block-view.md:580
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1353)\" data-k=\"pr:1:i1353\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:59
+msgid ""
+"[Die Fahrerin oder der Fahrer muss das Foto eines Strafzettels an die "
+"Fuhrparkleitung schicken können.](../elements/1443.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:61
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1443</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:62
+#: ../../source/architecture/05-building-block-view.md:584
+#: ../../source/architecture/05-building-block-view.md:731
+#: ../../source/architecture/05-building-block-view.md:740
+#: ../../source/architecture/05-building-block-view.md:749
+#: ../../source/architecture/05-building-block-view.md:767
+#: ../../source/architecture/05-building-block-view.md:785
+#: ../../source/architecture/05-building-block-view.md:794
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:66
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1613\" data-"
+"id=\"1613\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:67
+#: ../../source/architecture/05-building-block-view.md:76
+#: ../../source/architecture/05-building-block-view.md:85
+#: ../../source/architecture/05-building-block-view.md:94
+#: ../../source/architecture/05-building-block-view.md:103
+#: ../../source/architecture/05-building-block-view.md:133
+#: ../../source/architecture/05-building-block-view.md:142
+#: ../../source/architecture/05-building-block-view.md:151
+#: ../../source/architecture/05-building-block-view.md:160
+#: ../../source/architecture/05-building-block-view.md:469
+#: ../../source/architecture/05-building-block-view.md:478
+#: ../../source/architecture/05-building-block-view.md:679
+#: ../../source/architecture/05-building-block-view.md:688
+#: ../../source/architecture/05-building-block-view.md:697
+#: ../../source/architecture/05-building-block-view.md:799
+#: ../../source/architecture/05-building-block-view.md:808
+#: ../../source/architecture/05-building-block-view.md:883
+#: ../../source/architecture/05-building-block-view.md:892
+#: ../../source/architecture/05-building-block-view.md:901
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:68
+msgid ""
+"[Die Fuhrpark-App muss auf verwalteten Smartphones mit iOS ab Version 17 "
+"laufen.](../elements/1613.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:70
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1613</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:73
+#: ../../source/architecture/05-building-block-view.md:82
+#: ../../source/architecture/05-building-block-view.md:139
+#: ../../source/architecture/05-building-block-view.md:685
+#: ../../source/architecture/05-building-block-view.md:805
+#: ../../source/architecture/05-building-block-view.md:889
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:75
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1614\" data-"
+"id=\"1614\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:77
+msgid ""
+"[Die Fuhrpark-App muss auf Firmen-Smartphones mit Android ab Version 12 "
+"laufen.](../elements/1614.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:79
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1614</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:84
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-co=\"o\" data-pr=\"none\" "
+"data-doc=\"elements/1633\" data-id=\"1633\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:86
+msgid ""
+"[Wenn das Smartphone kein Netz hat, muss die Fuhrpark-App eine eigene "
+"Buchung mit Kennzeichen und Nummer des Hakens am Schlüsselbrett "
+"anzeigen.](../elements/1633.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:88
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1633</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:92
+msgid ""
+"<a class=\"c-co\" href=\"../elements/1702.html\" title=\"1 Risiko\"><span"
+" class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-"
+"hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 13.6h7l-1.6 "
+"8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-visually-"
+"hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:93
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1634\" data-id=\"1634\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:95
+msgid ""
+"[Wenn das Netz nach einer Rückgabe ohne Netz zurückkommt, muss die "
+"Fuhrpark-App die Rückgabe innerhalb einer Minute an das Backend "
+"übertragen.](../elements/1634.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:97
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1634</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:102
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1635\" data-id=\"1635\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:104
+msgid ""
+"[Die Fuhrpark-App muss die Erfolgskriterien der WCAG 2.1 auf Stufe AA "
+"erfüllen.](../elements/1635.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:106
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1635</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:117
+msgid "[Backend<sup class=\"proreq-id\">ARC5#1651</sup>](../elements/1651.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:132
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1610\" data-"
+"id=\"1610\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:134
+msgid ""
+"[Die Fuhrpark-App muss alle personenbezogenen Daten im Rechenzentrum des "
+"Kurierdienstes in Nürnberg speichern.](../elements/1610.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:136
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1610</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:141
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1632\" data-id=\"1632\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:143
+#, python-format
+msgid ""
+"[Das Backend muss von 5 bis 22 Uhr eine Verfügbarkeit von mindestens 99,5"
+" % im Kalendermonat erreichen.](../elements/1632.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:145
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1632</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:150
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1640\" data-id=\"1640\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:152
+msgid ""
+"[Nach dem Ausfall eines Servers muss der Betrieb das Backend in höchstens"
+" vier Stunden wieder bereitstellen.](../elements/1640.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:154
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1640</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:159
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1641\" data-id=\"1641\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:161
+msgid ""
+"[Nach dem Ausfall eines Servers muss der Betrieb die Daten des Backends "
+"mit einem Stand von höchstens einer Stunde vor dem Ausfall "
+"wiederherstellen.](../elements/1641.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:163
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1641</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:174
+msgid ""
+"[Buchungsdienst<sup class=\"proreq-"
+"id\">ARC5#1652</sup>](../elements/1652.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:189
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1400\" data-id=\"1400\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:191
+msgid ""
+"[Die Fahrerin oder der Fahrer muss alle Fahrzeuge sehen können, die zum "
+"aktuellen Zeitpunkt frei sind.](../elements/1400.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:193
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1400</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:198
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1401\" data-id=\"1401\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:200
+msgid ""
+"[Die Fahrerin oder der Fahrer muss beim Buchen das geplante Ende der "
+"Fahrt angeben.](../elements/1401.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:202
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1401</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:207
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1402\" data-id=\"1402\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:209
+msgid ""
+"[Die Fahrerin oder der Fahrer muss ein freies Fahrzeug für einen Zeitraum"
+" buchen können.](../elements/1402.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:211
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1402</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:216
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1404\" data-id=\"1404\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:218
+msgid ""
+"[Die Fahrerin oder der Fahrer muss eine Buchung als Privatfahrt "
+"kennzeichnen können.](../elements/1404.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:220
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1404</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:225
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1405\" data-id=\"1405\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:227
+msgid ""
+"[Die Fuhrpark-App muss eine Buchung ablehnen, die sich mit einer anderen "
+"Buchung oder Reservierung desselben Fahrzeugs "
+"überschneidet.](../elements/1405.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:229
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1405</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:234
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1408\" data-id=\"1408\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:235
+#: ../../source/architecture/05-building-block-view.md:244
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1331)\" data-k=\"pr:1:i1331\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:236
+msgid ""
+"[Wenn die Fahrerin oder der Fahrer für heute eine Reservierung hat, muss "
+"die Fuhrpark-App diese Reservierung vor den freien Fahrzeugen "
+"zeigen.](../elements/1408.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:238
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1408</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:243
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1409\" data-id=\"1409\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:245
+msgid ""
+"[Die Fahrerin oder der Fahrer muss eine eigene offene Reservierung mit "
+"einem Schritt übernehmen können.](../elements/1409.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:247
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1409</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:252
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1410\" data-id=\"1410\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:253
+#: ../../source/architecture/05-building-block-view.md:262
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1332)\" data-k=\"pr:1:i1332\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:254
+msgid ""
+"[Wenn kein Fahrzeug frei ist, muss die Fuhrpark-App das Fahrzeug nennen, "
+"das als nächstes frei wird, mit Uhrzeit.](../elements/1410.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:256
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1410</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:261
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1411\" data-id=\"1411\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:263
+msgid ""
+"[Die Fuhrpark-App muss die Fahrerin oder den Fahrer auf Wunsch per Push-"
+"Nachricht benachrichtigen, sobald ein bestimmtes Fahrzeug frei "
+"ist.](../elements/1411.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:265
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1411</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:270
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1413\" data-id=\"1413\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:272
+msgid ""
+"[Wenn ein Schlüssel als fehlend gemeldet ist, muss die Fuhrpark-App das "
+"Fahrzeug für neue Buchungen sperren.](../elements/1413.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:274
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1413</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:279
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1414\" data-id=\"1414\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:281
+msgid ""
+"[Wenn ein Schlüssel als fehlend gemeldet ist, muss die Fuhrpark-App die "
+"Disposition innerhalb von einer Minute per Push-Nachricht "
+"informieren.](../elements/1414.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:283
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1414</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:288
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1415\" data-id=\"1415\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:289
+#: ../../source/architecture/05-building-block-view.md:298
+#: ../../source/architecture/05-building-block-view.md:307
+#: ../../source/architecture/05-building-block-view.md:316
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1335)\" data-k=\"pr:1:i1335\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:290
+msgid ""
+"[Die Disponentin oder der Disponent muss ein Fahrzeug für einen Beginn am"
+" selben Tag reservieren können.](../elements/1415.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:292
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1415</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:297
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1416\" data-id=\"1416\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:299
+msgid ""
+"[Die Fuhrpark-App muss beim Reservieren die Fahrzeuge zeigen, die ab dem "
+"gewählten Beginn frei sind.](../elements/1416.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:301
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1416</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:306
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1417\" data-id=\"1417\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:308
+msgid ""
+"[Die Disponentin oder der Disponent muss eine Reservierung einer "
+"bestimmten Fahrerin oder einem bestimmten Fahrer zuordnen "
+"können.](../elements/1417.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:310
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1417</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:315
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1418\" data-id=\"1418\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:317
+msgid ""
+"[Wenn die Disposition eine Reservierung speichert, muss die Fuhrpark-App "
+"die Fahrerin oder den Fahrer innerhalb von einer Minute per Push-"
+"Nachricht informieren.](../elements/1418.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:319
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1418</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:324
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1419\" data-id=\"1419\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:325
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1336)\" data-k=\"pr:1:i1336\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:326
+msgid ""
+"[Wenn das gewählte Fahrzeug nicht frei ist, sollte die Fuhrpark-App ein "
+"freies Fahrzeug derselben Klasse vorschlagen.](../elements/1419.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:328
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1419</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:333
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1420\" data-id=\"1420\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:334
+#: ../../source/architecture/05-building-block-view.md:343
+#: ../../source/architecture/05-building-block-view.md:352
+#: ../../source/architecture/05-building-block-view.md:361
+#: ../../source/architecture/05-building-block-view.md:370
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1340)\" data-k=\"pr:1:i1340\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:335
+msgid ""
+"[Die Disponentin oder der Disponent muss für jedes Fahrzeug sehen können,"
+" ob es frei, gebucht, reserviert oder gesperrt ist.](../elements/1420.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:337
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1420</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:342
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1421\" data-id=\"1421\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:344
+msgid ""
+"[Die Disponentin oder der Disponent muss zu jedem gebuchten Fahrzeug die "
+"buchende Person und das Ende der Buchung sehen "
+"können.](../elements/1421.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:346
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1421</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:351
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1422\" data-id=\"1422\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:353
+msgid ""
+"[Die Fuhrpark-App muss den Namen der buchenden Person nur der Disposition"
+" und der Fuhrparkleitung zeigen.](../elements/1422.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:355
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1422</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:360
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1423\" data-id=\"1423\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:362
+msgid ""
+"[Die Fuhrpark-App muss eine neue Buchung innerhalb von 10 Sekunden in "
+"jeder offenen Übersicht zeigen.](../elements/1423.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:364
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1423</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:369
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"1\" data-"
+"doc=\"elements/1424\" data-id=\"1424\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:371
+msgid ""
+"[Die Disponentin oder der Disponent sollte sehen können, wie viele "
+"Stunden jede Fahrzeugklasse in den letzten 30 Tagen gebucht "
+"war.](../elements/1424.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:373
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1424</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:374
+#: ../../source/architecture/05-building-block-view.md:683
+#: ../../source/architecture/05-building-block-view.md:776
+#: ../../source/architecture/05-building-block-view.md:821
+#: ../../source/architecture/05-building-block-view.md:830
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:375
+#: ../../source/architecture/05-building-block-view.md:684
+#: ../../source/architecture/05-building-block-view.md:732
+#: ../../source/architecture/05-building-block-view.md:750
+#: ../../source/architecture/05-building-block-view.md:759
+#: ../../source/architecture/05-building-block-view.md:768
+#: ../../source/architecture/05-building-block-view.md:777
+#: ../../source/architecture/05-building-block-view.md:786
+#: ../../source/architecture/05-building-block-view.md:795
+#: ../../source/architecture/05-building-block-view.md:804
+#: ../../source/architecture/05-building-block-view.md:822
+#: ../../source/architecture/05-building-block-view.md:831
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:378
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1425\" data-id=\"1425\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:379
+#: ../../source/architecture/05-building-block-view.md:388
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1341)\" data-k=\"pr:1:i1341\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:380
+msgid ""
+"[Wenn ein Fahrzeug 30 Minuten nach dem Ende der Buchung nicht "
+"zurückgegeben ist, muss die Fuhrpark-App es in der Übersicht als "
+"überfällig markieren.](../elements/1425.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:382
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1425</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:387
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1426\" data-id=\"1426\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:389
+msgid ""
+"[Die Disponentin oder der Disponent muss das Ende einer laufenden Buchung"
+" verschieben können.](../elements/1426.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:391
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1426</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:396
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1427\" data-id=\"1427\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:397
+#: ../../source/architecture/05-building-block-view.md:406
+#: ../../source/architecture/05-building-block-view.md:415
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1345)\" data-k=\"pr:1:i1345\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:398
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die eigene laufende Buchung jederzeit "
+"beenden können.](../elements/1427.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:400
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1427</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:405
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1428\" data-id=\"1428\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:407
+msgid ""
+"[Die Fuhrpark-App muss bei der Rückgabe einen Kilometerstand verlangen, "
+"der nicht kleiner ist als der letzte.](../elements/1428.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:409
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1428</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:414
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1429\" data-id=\"1429\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:416
+msgid ""
+"[Wenn die Fahrerin oder der Fahrer eine Buchung beendet, muss die "
+"Fuhrpark-App das Fahrzeug innerhalb von 10 Sekunden für neue Buchungen "
+"freigeben.](../elements/1429.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:418
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1429</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:423
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1431\" data-id=\"1431\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:425
+msgid ""
+"[Wenn ein Schaden gemeldet ist, muss die Fuhrpark-App die Fuhrparkleitung"
+" am selben Tag benachrichtigen.](../elements/1431.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:427
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1431</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:432
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1432\" data-id=\"1432\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:433
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1347)\" data-k=\"pr:1:i1347\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:434
+msgid ""
+"[Wenn eine Buchung seit 15 Minuten abgelaufen ist, muss die Fuhrpark-App "
+"die Fahrerin oder den Fahrer per Push-Nachricht an die Rückgabe "
+"erinnern.](../elements/1432.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:436
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1432</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:441
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1445\" data-id=\"1445\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:442
+#: ../../source/architecture/05-building-block-view.md:589
+#: ../../source/architecture/05-building-block-view.md:598
+#: ../../source/architecture/05-building-block-view.md:607
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1355)\" data-k=\"pr:1:i1355\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:443
+msgid ""
+"[Die Fuhrpark-App muss zu Kennzeichen und Tatzeit eines Falls die Buchung"
+" finden, in der die Tatzeit liegt.](../elements/1445.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:445
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1445</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:450
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1449\" data-id=\"1449\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:451
+#: ../../source/architecture/05-building-block-view.md:616
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1356)\" data-k=\"pr:1:i1356\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:452
+msgid ""
+"[Wenn zur Tatzeit keine Buchung besteht, muss die Fuhrpark-App die letzte"
+" Buchung davor und die erste danach zeigen.](../elements/1449.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:454
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1449</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:459
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1458\" data-id=\"1458\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:460
+#: ../../source/architecture/05-building-block-view.md:661
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1361)\" data-k=\"pr:1:i1361\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:461
+msgid ""
+"[Die Fuhrpark-App muss bei jedem Fall zeigen, ob die Buchung zur Tatzeit "
+"eine Privatfahrt war.](../elements/1458.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:463
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1458</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:468
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1630\" data-id=\"1630\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:470
+msgid ""
+"[Wenn 30 Fahrerinnen und Fahrer zwischen 6:30 und 7:00 Uhr gleichzeitig "
+"buchen, muss die Fuhrpark-App jede Buchung in höchstens zwei Sekunden "
+"bestätigen.](../elements/1630.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:472
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1630</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:477
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1631\" data-id=\"1631\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:479
+msgid ""
+"[Die Fuhrpark-App muss die Übersicht aller 38 Fahrzeuge im Mobilnetz in "
+"höchstens drei Sekunden anzeigen.](../elements/1631.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:481
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1631</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:492
+msgid "[Belegdienst<sup class=\"proreq-id\">ARC5#1653</sup>](../elements/1653.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:507
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1435\" data-id=\"1435\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:508
+#: ../../source/architecture/05-building-block-view.md:517
+#: ../../source/architecture/05-building-block-view.md:526
+#: ../../source/architecture/05-building-block-view.md:535
+#: ../../source/architecture/05-building-block-view.md:544
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1350)\" data-k=\"pr:1:i1350\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:509
+msgid ""
+"[Die Fuhrparkleitung muss einen Strafzettel als Foto oder PDF hochladen "
+"können.](../elements/1435.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:511
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1435</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:516
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1436\" data-id=\"1436\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:518
+msgid ""
+"[Die Fuhrpark-App sollte Kennzeichen, Tatzeit, Tatort und Art des "
+"Verstoßes aus dem Foto eines Strafzettels erkennen.](../elements/1436.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:520
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1436</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:525
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1437\" data-id=\"1437\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:527
+msgid ""
+"[Die Fuhrparkleitung muss die erkannten Angaben eines Strafzettels vor "
+"dem Speichern ändern können.](../elements/1437.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:529
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1437</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:534
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1438\" data-id=\"1438\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:536
+msgid ""
+"[Die Fuhrpark-App muss zu jedem offenen Fall das Ende der Frist für die "
+"Antwort an die Bußgeldstelle zeigen.](../elements/1438.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:538
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1438</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:543
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1439\" data-id=\"1439\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:545
+msgid ""
+"[Die Fuhrpark-App muss das Foto eines Strafzettels unverändert als Beleg "
+"zum Fall speichern.](../elements/1439.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:547
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1439</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:552
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1440\" data-id=\"1440\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:553
+#: ../../source/architecture/05-building-block-view.md:562
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1351)\" data-k=\"pr:1:i1351\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:554
+msgid ""
+"[Wenn die Texterkennung keine Tatzeit findet, muss die Fuhrpark-App die "
+"Fuhrparkleitung innerhalb von 10 Sekunden darauf "
+"hinweisen.](../elements/1440.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:556
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1440</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:561
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1441\" data-id=\"1441\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:563
+msgid ""
+"[Die Fuhrparkleitung muss Kennzeichen, Tatzeit, Tatort und Art des "
+"Verstoßes von Hand eingeben können.](../elements/1441.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:565
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1441</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:570
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1442\" data-id=\"1442\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:571
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1352)\" data-k=\"pr:1:i1352\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:572
+msgid ""
+"[Wenn ein Strafzettel dasselbe Aktenzeichen wie ein bestehender Fall "
+"trägt, muss die Fuhrpark-App ihn diesem Fall "
+"zuordnen.](../elements/1442.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:574
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1442</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:579
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1444\" data-id=\"1444\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:581
+msgid ""
+"[Die Fuhrpark-App muss zu jedem eingeschickten Foto die Person nennen, "
+"die es geschickt hat.](../elements/1444.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:583
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1444</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:588
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1446\" data-id=\"1446\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:590
+msgid ""
+"[Die Fuhrparkleitung muss einen Fall der Fahrerin oder dem Fahrer zur "
+"Tatzeit zuordnen können.](../elements/1446.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:592
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1446</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:597
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1447\" data-id=\"1447\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:599
+msgid ""
+"[Wenn die Fuhrparkleitung einen Fall zuordnet, muss die Fuhrpark-App die "
+"Fahrerin oder den Fahrer innerhalb von 5 Minuten "
+"benachrichtigen.](../elements/1447.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:601
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1447</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:606
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1448\" data-id=\"1448\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:608
+msgid ""
+"[Die Fahrerin oder der Fahrer muss auf einen zugeordneten Fall mit „Ich "
+"bin gefahren“ oder „Ich bin nicht gefahren“ antworten "
+"können.](../elements/1448.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:610
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1448</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:615
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1450\" data-id=\"1450\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:617
+msgid ""
+"[Die Fuhrparkleitung muss aus einem Fall eine Rückfrage an die "
+"Disposition schicken können.](../elements/1450.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:619
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1450</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:624
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1451\" data-id=\"1451\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:625
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1357)\" data-k=\"pr:1:i1357\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:626
+msgid ""
+"[Wenn die Fahrerin oder der Fahrer einen Fall bestreitet, muss die "
+"Fuhrpark-App eine Begründung von mindestens 10 Zeichen "
+"verlangen.](../elements/1451.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:628
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1451</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:633
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1455\" data-id=\"1455\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:634
+#: ../../source/architecture/05-building-block-view.md:643
+#: ../../source/architecture/05-building-block-view.md:652
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1360)\" data-k=\"pr:1:i1360\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:635
+msgid ""
+"[Die Fuhrpark-App muss die Angaben zur Fahrerin oder zum Fahrer für die "
+"Antwort an die Bußgeldstelle aus den Stammdaten "
+"vorausfüllen.](../elements/1455.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:637
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1455</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:642
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1456\" data-id=\"1456\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:644
+msgid ""
+"[Die Fuhrparkleitung muss das Datum festhalten können, an dem sie die "
+"Antwort an die Bußgeldstelle geschickt hat.](../elements/1456.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:646
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1456</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:651
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1457\" data-id=\"1457\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:653
+msgid ""
+"[Wenn die Fuhrparkleitung eine Antwort an die Bußgeldstelle festhält, "
+"muss die Fuhrpark-App die Buchhaltung mit dem Beleg "
+"benachrichtigen.](../elements/1457.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:655
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1457</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:660
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1459\" data-id=\"1459\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:662
+msgid ""
+"[Wenn ein Verstoß auf einer Privatfahrt geschah, muss die Fuhrpark-App "
+"das Bußgeld als Abzug für die Lohnbuchhaltung "
+"bereitstellen.](../elements/1459.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:664
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1459</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:669
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1460\" data-id=\"1460\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:670
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1362)\" data-k=\"pr:1:i1362\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:671
+msgid ""
+"[Wenn ein Fall drei Arbeitstage vor dem Ende der Antwortfrist noch offen "
+"ist, muss die Fuhrpark-App die Fuhrparkleitung per Push-Nachricht "
+"warnen.](../elements/1460.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:673
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1460</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:678
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-im=\"\" data-"
+"va=\"v:v2\" data-co=\"b o\" data-pr=\"none\" data-doc=\"elements/1616\" "
+"data-id=\"1616\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:680
+msgid ""
+"[Die Fuhrpark-App muss das Foto eines Strafzettels drei Jahre nach dem "
+"Ende des Verfahrens löschen.](../elements/1616.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:682
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1616</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:686
+msgid ""
+"<a class=\"c-co is-blocked\" href=\"../elements/1704.html\" title=\"1 "
+"Offener Punkt (davon 1 blockiert)\"><span class=\"cs\" "
+"data-c=\"crit\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">1 Offener "
+"Punkt (davon 1 blockiert)</span></a>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:687
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1638\" data-id=\"1638\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:689
+msgid ""
+"[Die Fuhrpark-App muss jedes Foto eines Strafzettels auf dem Smartphone "
+"und im Backend verschlüsselt speichern.](../elements/1638.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:691
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1638</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:696
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1639\" data-id=\"1639\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:698
+msgid ""
+"[Die Fuhrpark-App muss jeden Zugriff auf einen Strafzettel mit Person, "
+"Rolle und Zeitpunkt protokollieren.](../elements/1639.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:700
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1639</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:711
+msgid ""
+"[Auswertungsdienst<sup class=\"proreq-"
+"id\">ARC5#1654</sup>](../elements/1654.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:726
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1462\" data-id=\"1462\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:727
+#: ../../source/architecture/05-building-block-view.md:736
+#: ../../source/architecture/05-building-block-view.md:745
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Basic "
+"Flow #1365)\" data-k=\"pr:2:i1365\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:728
+msgid ""
+"[Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je "
+"Fahrerin und Fahrer auswerten können.](../elements/1462.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:730
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1462</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:735
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1463\" data-id=\"1463\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:737
+msgid ""
+"[Die Fuhrpark-App muss die Rangliste der Tempoverstöße mit Namen nur der "
+"Fuhrparkleitung zeigen.](../elements/1463.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:739
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1463</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:741
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:744
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1465\" data-id=\"1465\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:746
+msgid ""
+"[Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je "
+"Fahrerin und Fahrer im Monat ohne Namen zeigen.](../elements/1465.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:748
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1465</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:753
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/1466\" data-"
+"id=\"1466\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:754
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #1366)\" data-k=\"pr:2:i1366\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:755
+msgid ""
+"[Wenn ein Verstoß nach dem Ende eines Monats diesem Monat zugeordnet "
+"wird, muss die Fuhrpark-App den Monat als nachträglich geändert "
+"kennzeichnen.](../elements/1466.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:757
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1466</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:758
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:762
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1467\" data-id=\"1467\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:763
+#: ../../source/architecture/05-building-block-view.md:772
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Basic "
+"Flow #1370)\" data-k=\"pr:2:i1370\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:764
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die eigenen Tempoverstöße mit Tatzeit,"
+" Tatort und Betrag sehen können.](../elements/1467.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:766
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1467</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:771
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1468\" data-id=\"1468\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:773
+msgid ""
+"[Die Fahrerin oder der Fahrer sollte den Verlauf der eigenen "
+"Tempoverstöße der letzten zwölf Monate sehen "
+"können.](../elements/1468.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:775
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1468</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:780
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1469\" data-id=\"1469\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:781
+#: ../../source/architecture/05-building-block-view.md:790
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #1371)\" data-k=\"pr:2:i1371\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:782
+msgid ""
+"[Die Fuhrpark-App muss eine Fahrerin oder einen Fahrer nur nach eigener "
+"Zustimmung am Schutzengel des Monats teilnehmen "
+"lassen.](../elements/1469.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:784
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1469</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:789
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1470\" data-id=\"1470\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:791
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die Teilnahme am Schutzengel des "
+"Monats jederzeit beenden können.](../elements/1470.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:793
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1470</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:798
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"v:v2\" data-pr=\"none\" data-doc=\"elements/1612\" data-"
+"id=\"1612\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:800
+msgid ""
+"[Die Fuhrpark-App muss Tempoverstöße nur so auswerten, wie es die "
+"Betriebsvereinbarung „Fuhrpark-App“ erlaubt.](../elements/1612.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:802
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1612</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:807
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1644\" data-id=\"1644\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:809
+msgid ""
+"[Wenn eine Fahrerin oder ein Fahrer die Schnittstelle des Backends direkt"
+" aufruft, muss das Backend die Verstöße anderer Personen "
+"verweigern.](../elements/1644.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:811
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1644</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:816
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1471\" data-id=\"1471\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:817
+#: ../../source/architecture/05-building-block-view.md:826
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4 (geerbt von Basic "
+"Flow #1375)\" data-k=\"pr:4:i1375\"><span class=\"proreq-visually-"
+"hidden\">Priorität 4 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:818
+msgid ""
+"[Die Fuhrpark-App muss der Fuhrparkleitung als Kandidaten für den "
+"Schutzengel des Monats nur Teilnehmende ohne Tempoverstoß im Monat "
+"zeigen.](../elements/1471.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:820
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1471</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:825
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1472\" data-id=\"1472\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:827
+msgid ""
+"[Die Fuhrpark-App muss den Schutzengel des Monats allen Beschäftigten "
+"einen Monat lang zeigen.](../elements/1472.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:829
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1472</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:834
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-im=\"not_implemented\" "
+"data-va=\"v:v2\" data-pr=\"4\" data-doc=\"elements/1473\" data-"
+"id=\"1473\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:835
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4 (geerbt von Alternate"
+" Flow #1376)\" data-k=\"pr:4:i1376\"><span class=\"proreq-visually-"
+"hidden\">Priorität 4 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:836
+msgid ""
+"[Die Fuhrparkleitung kann mehrere Teilnehmende zugleich als Schutzengel "
+"des Monats wählen.](../elements/1473.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:838
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1473</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:839
+msgid ""
+"<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span class=\"ss\""
+" data-v=\"idea\"></span><span class=\"proreq-visually-"
+"hidden\">idea</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:840
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2 (geerbt von Alternate Flow "
+"#1376)\" data-k=\"pl:&lt;=v2:i1376\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2 (geerbt von Alternate Flow #1376)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:849
+msgid "[Anmeldung<sup class=\"proreq-id\">ARC5#1655</sup>](../elements/1655.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:864
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1476\" data-id=\"1476\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:865
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1380)\" data-k=\"pr:1:i1380\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:866
+msgid ""
+"[Die Fuhrpark-App muss die Rolle einer Person bei jeder Anmeldung aus dem"
+" Firmenkonto übernehmen.](../elements/1476.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:868
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1476</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:873
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1478\" data-id=\"1478\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:874
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1381)\" data-k=\"pr:1:i1381\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:875
+msgid ""
+"[Wenn ein Firmenkonto gesperrt ist, muss die Fuhrpark-App die Anmeldung "
+"innerhalb von 5 Minuten nach der Sperre ablehnen.](../elements/1478.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:877
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1478</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:882
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1617\" data-"
+"id=\"1617\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:884
+msgid ""
+"[Die Fuhrpark-App muss jede Person über ihr Firmenkonto "
+"anmelden.](../elements/1617.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:886
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1617</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:891
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1636\" data-id=\"1636\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:893
+msgid ""
+"[Die Fuhrpark-App muss bei jeder Anmeldung einen zweiten Faktor des "
+"Firmenkontos verlangen.](../elements/1636.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:895
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1636</span></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:900
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1637\" data-id=\"1637\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:902
+msgid ""
+"[Die Fuhrpark-App muss eine Sitzung spätestens 14 Stunden nach der "
+"Anmeldung beenden.](../elements/1637.md)"
+msgstr ""
+
+#: ../../source/architecture/05-building-block-view.md:904
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1637</span></span>"
+msgstr ""
+

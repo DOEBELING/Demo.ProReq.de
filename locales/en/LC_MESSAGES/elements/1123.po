@@ -1,0 +1,198 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/1123.md:3
+msgid "PE#1123 Geschäftsführung"
+msgstr ""
+
+#: ../../../../../elements/1000-1999/1123.md:14
+msgid ""
+"Die Geschäftsführung nutzt die App nicht selbst. Sie entscheidet über das"
+" Projekt und haftet, wenn eine Frist der Bußgeldstelle verstreicht. "
+"Zweimal stand der Kurierdienst 2025 kurz vor einer Fahrtenbuchauflage. "
+"Seit der Einigung vom 9. April 2026 trägt sie die Lösung ohne "
+"öffentliches Ranking mit."
+msgstr ""
+"The management does not use the app itself. It decides on the project and"
+" is liable when a deadline of the fine office passes. Twice in 2025, the "
+"courier service was close to a logbook order. Since the agreement of 9 "
+"April 2026, it supports the solution without a public ranking."
+
+#: ../../source/elements/1123.md:23
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1123\" data-id=\"1123\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"person_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:24 ../../source/elements/1123.md:98
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1\" "
+"data-k=\"pr:1\"><span class=\"proreq-visually-hidden\">Priorität "
+"1</span></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:25
+msgid "[Geschäftsführung](1123.md)"
+msgstr ""
+
+#: ../../source/elements/1123.md:27
+msgid ""
+"<span class=\"tb-sl\">Indirekter Bedarfsträger <span class=\"tb-"
+"no\">#1123</span></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:28 ../../source/elements/1123.md:49
+#: ../../source/elements/1123.md:70 ../../source/elements/1123.md:77
+#: ../../source/elements/1123.md:102 ../../source/elements/1123.md:123
+#: ../../source/elements/1123.md:145
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:29 ../../source/elements/1123.md:50
+#: ../../source/elements/1123.md:71 ../../source/elements/1123.md:78
+#: ../../source/elements/1123.md:103 ../../source/elements/1123.md:124
+#: ../../source/elements/1123.md:146
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:44
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1133\" data-id=\"1133\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"need\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:45 ../../source/elements/1123.md:66
+#: ../../source/elements/1123.md:73 ../../source/elements/1123.md:119
+#: ../../source/elements/1123.md:141
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:46
+msgid "[Weniger Bußgelder zahlen](1133.md)"
+msgstr ""
+
+#: ../../source/elements/1123.md:48
+msgid "<span class=\"tb-sl\">Bedarf <span class=\"tb-no\">#1133</span></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:65
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1142\" data-id=\"1142\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:67
+msgid "[Will keinen Ärger mit der Bußgeldstelle](1142.md)"
+msgstr ""
+
+#: ../../source/elements/1123.md:69
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1142</span></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:72
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1143\" data-id=\"1143\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"motive\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:74
+msgid "[Will Kosten und Haftung senken](1143.md)"
+msgstr ""
+
+#: ../../source/elements/1123.md:76
+msgid "<span class=\"tb-sl\">Motiv <span class=\"tb-no\">#1143</span></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:97
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"1\" data-"
+"doc=\"elements/1152\" data-id=\"1152\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"target_group\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:99
+msgid "[Die Fristenwahrer](1152.md)"
+msgstr ""
+
+#: ../../source/elements/1123.md:101
+msgid "<span class=\"tb-sl\">Zielgruppe <span class=\"tb-no\">#1152</span></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:118
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1172\" data-id=\"1172\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"key_message\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:120
+msgid "[Jeder Brief findet seinen Fahrer](1172.md)"
+msgstr ""
+
+#: ../../source/elements/1123.md:122
+msgid ""
+"<span class=\"tb-sl\">Kernbotschaft <span class=\"tb-"
+"no\">#1172</span></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:140
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-pr=\"none\" data-"
+"doc=\"elements/1185\" data-id=\"1185\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"communication_action\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:142
+msgid "[Rückblick nach sechs Wochen Betrieb](1185.md)"
+msgstr ""
+
+#: ../../source/elements/1123.md:144
+msgid ""
+"<span class=\"tb-sl\">Kommunikationsmaßnahme <span class=\"tb-"
+"no\">#1185</span></span>"
+msgstr ""
+
+#: ../../source/elements/1123.md:163
+msgid "Kommunikationsstrategie"
+msgstr ""
+
+#: ../../source/elements/1123.md:167
+msgid "Verknüpfungen"
+msgstr ""
+

@@ -1,0 +1,1691 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:3
+msgid "Requirements Engineer"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:21
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"2\" data-doc=\"elements/1704\" data-id=\"1704\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:22
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:23
+msgid ""
+"[Passt die Löschfrist für Fotos zur Aufbewahrung von "
+"Belegen?](../../elements/1704.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:25
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1704</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:26
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:35
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:44
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:53
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:279
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:288
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:27
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:36
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:45
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:54
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:280
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:289
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:28
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:37
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:46
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:55
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:91
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:217
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:235
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:281
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:290
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:340
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:349
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:358
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:367
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:376
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:385
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:394
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:403
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:412
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:520
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:529
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:538
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:547
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:556
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:565
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:574
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:583
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:592
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:601
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:610
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:619
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:628
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:29
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:1\"><span class=\"cs\" data-c=\"crit\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:30
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1057\" data-id=\"1057\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:31
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:40
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:49
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:275
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:284
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:32
+msgid ""
+"[Wer pflegt nach dem Projekt die Fahrzeuge in der "
+"App?](../../elements/1057.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:34
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1057</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:38
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:47
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:56
+msgid ""
+"<span class=\"c-co\" title=\"Open point\" "
+"data-k=\"cs:open_point:open:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0"
+" 0 1 3 13.8V5.2a2 2 0 0 1 2-2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">Open point</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:39
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1291\" data-id=\"1291\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:41
+msgid "[Soll-Prozess für die Führerscheinkontrolle fehlt](../../elements/1291.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:43
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1291</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:48
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"open\" data-kd=\"open_point\" data-"
+"pr=\"3\" data-doc=\"elements/1880\" data-id=\"1880\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21"
+" 5.2v8.6a2 2 0 0 1-2 2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:50
+msgid "[Name der Fuhrpark-App in den App-Stores](../../elements/1880.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:52
+msgid ""
+"<span class=\"tb-sl\">Offener Punkt <span class=\"tb-"
+"no\">#1880</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:75
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:315
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"not_implemented\""
+" data-va=\"v:v2\" data-pr=\"2\" data-doc=\"elements/1466\" data-"
+"id=\"1466\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:76
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:316
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #1366)\" data-k=\"pr:2:i1366\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:77
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:317
+msgid ""
+"[Wenn ein Verstoß nach dem Ende eines Monats diesem Monat zugeordnet "
+"wird, muss die Fuhrpark-App den Monat als nachträglich geändert "
+"kennzeichnen.](../../elements/1466.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:79
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:319
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1466</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:80
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:89
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:320
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:410
+msgid ""
+"<span class=\"c-st\" title=\"draft\" data-k=\"st:draft\"><span "
+"class=\"ss\" data-v=\"draft\"></span><span class=\"proreq-visually-"
+"hidden\">draft</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:81
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:90
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:126
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:153
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:171
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:180
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:189
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:198
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:207
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:216
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:243
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:252
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:312
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:321
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:330
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:357
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:393
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:411
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2\" "
+"data-k=\"pl:&lt;=v2\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:82
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:100
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:127
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:136
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:145
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:154
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:163
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:172
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:181
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:190
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:199
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:208
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:226
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:244
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:253
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:313
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:322
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:331
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:421
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:430
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:439
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:448
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:457
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:466
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:475
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:484
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:493
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:502
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:511
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:637
+msgid ""
+"<span class=\"c-im\" title=\"not implemented\" "
+"data-k=\"im:not_implemented\"><span class=\"impl\" "
+"data-v=\"not_implemented\"><i></i></span><span class=\"proreq-visually-"
+"hidden\">not implemented</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:83
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:92
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:101
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:128
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:137
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:146
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:155
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:164
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:173
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:182
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:191
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:200
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:209
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:227
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:236
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:245
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:254
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:314
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:323
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:332
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:341
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:350
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:359
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:368
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:377
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:404
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:413
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:422
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:431
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:449
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:458
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:467
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:476
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:485
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:494
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:503
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:512
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:521
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:530
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:539
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:548
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:557
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:575
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:584
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:602
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:611
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:620
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:629
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:638
+msgid "<span class=\"c-co\"></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:84
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:405
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"draft\" data-im=\"\" data-"
+"va=\"v:v2\" data-pr=\"none\" data-doc=\"elements/1618\" data-"
+"id=\"1618\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:85
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:211
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:220
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:229
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:334
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:343
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:352
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:361
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:370
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:379
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:388
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:397
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:406
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:415
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:424
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:433
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:442
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:451
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:460
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:469
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:478
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:487
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:496
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:505
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:514
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:523
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:532
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:541
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:550
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:559
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:568
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:577
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:586
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:595
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:604
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:613
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:622
+msgid ""
+"<span class=\"ps\" data-p=\"none\" title=\"Ohne Priorität\" "
+"data-k=\"pr:none\"><span class=\"proreq-visually-hidden\">Ohne "
+"Priorität</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:86
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:407
+msgid ""
+"[Die Fuhrpark-App muss eine Buchung zwei Jahre nach ihrem Ende "
+"löschen.](../../elements/1618.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:88
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:409
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1618</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:93
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:630
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"idea\" data-im=\"not_implemented\" "
+"data-va=\"v:v2\" data-pr=\"4\" data-doc=\"elements/1473\" data-"
+"id=\"1473\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:94
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:631
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4 (geerbt von Alternate"
+" Flow #1376)\" data-k=\"pr:4:i1376\"><span class=\"proreq-visually-"
+"hidden\">Priorität 4 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:95
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:632
+msgid ""
+"[Die Fuhrparkleitung kann mehrere Teilnehmende zugleich als Schutzengel "
+"des Monats wählen.](../../elements/1473.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:97
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:634
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1473</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:98
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:635
+msgid ""
+"<span class=\"c-st\" title=\"idea\" data-k=\"st:idea\"><span class=\"ss\""
+" data-v=\"idea\"></span><span class=\"proreq-visually-"
+"hidden\">idea</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:99
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:636
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v2 (geerbt von Alternate Flow "
+"#1376)\" data-k=\"pl:&lt;=v2:i1376\"><span class=\"c-vx\" aria-"
+"hidden=\"true\">v2</span><span class=\"proreq-visually-"
+"hidden\">spätestens in v2 (geerbt von Alternate Flow #1376)</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:120
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:306
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"1\" data-"
+"doc=\"elements/1424\" data-id=\"1424\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:121
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:307
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Basic "
+"Flow #1340)\" data-k=\"pr:1:i1340\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:122
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:308
+msgid ""
+"[Die Disponentin oder der Disponent sollte sehen können, wie viele "
+"Stunden jede Fahrzeugklasse in den letzten 30 Tagen gebucht "
+"war.](../../elements/1424.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:124
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:310
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1424</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:125
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:188
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:215
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:242
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:251
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:311
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:329
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:392
+msgid ""
+"<span class=\"c-st\" title=\"specified\" data-k=\"st:specified\"><span "
+"class=\"ss\" data-v=\"specified\"></span><span class=\"proreq-visually-"
+"hidden\">specified</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:129
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1443\" data-id=\"1443\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:130
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:139
+msgid ""
+"<span class=\"ps\" data-p=\"1\" title=\"Priorität 1 (geerbt von Alternate"
+" Flow #1353)\" data-k=\"pr:1:i1353\"><span class=\"proreq-visually-"
+"hidden\">Priorität 1 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:131
+msgid ""
+"[Die Fahrerin oder der Fahrer muss das Foto eines Strafzettels an die "
+"Fuhrparkleitung schicken können.](../../elements/1443.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:133
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1443</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:134
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:143
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:152
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:161
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:170
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:179
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:197
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:206
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:224
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:233
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:500
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:617
+msgid ""
+"<span class=\"c-st\" title=\"pre-approved\" "
+"data-k=\"st:pre_approved\"><span class=\"ss\" "
+"data-v=\"pre_approved\"></span><span class=\"proreq-visually-hidden"
+"\">pre-approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:135
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:144
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:225
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:234
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:339
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:348
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:366
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:375
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:384
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:402
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:420
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:429
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:438
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:447
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:456
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:465
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:474
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:483
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:492
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:501
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:510
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:519
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:528
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:537
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:546
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:555
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:564
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:573
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:582
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:591
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:600
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:609
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:618
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:627
+msgid ""
+"<span class=\"c-va\" title=\"spätestens in v1\" "
+"data-k=\"pl:&lt;=v1\"><span class=\"c-vx\" aria-hidden=\"true\">≤ "
+"v1</span><span class=\"proreq-visually-hidden\">spätestens in "
+"v1</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:138
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"1\" data-"
+"doc=\"elements/1444\" data-id=\"1444\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:140
+msgid ""
+"[Die Fuhrpark-App muss zu jedem eingeschickten Foto die Person nennen, "
+"die es geschickt hat.](../../elements/1444.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:142
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1444</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:147
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1462\" data-id=\"1462\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:148
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:157
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:166
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Basic "
+"Flow #1365)\" data-k=\"pr:2:i1365\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:149
+msgid ""
+"[Die Fuhrparkleitung muss die Tempoverstöße eines Kalendermonats je "
+"Fahrerin und Fahrer auswerten können.](../../elements/1462.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:151
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1462</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:156
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1463\" data-id=\"1463\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:158
+msgid ""
+"[Die Fuhrpark-App muss die Rangliste der Tempoverstöße mit Namen nur der "
+"Fuhrparkleitung zeigen.](../../elements/1463.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:160
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1463</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:162
+msgid ""
+"<span class=\"c-va\" title=\"nicht vor v2\" data-k=\"pl:&gt;=v2\"><span "
+"class=\"c-vx\" aria-hidden=\"true\">v2</span><span class=\"proreq-"
+"visually-hidden\">nicht vor v2</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:165
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1465\" data-id=\"1465\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:167
+msgid ""
+"[Die Fuhrpark-App muss den Teamwert als Zahl der Tempoverstöße je "
+"Fahrerin und Fahrer im Monat ohne Namen zeigen.](../../elements/1465.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:169
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1465</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:174
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1467\" data-id=\"1467\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:175
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:184
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:325
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Basic "
+"Flow #1370)\" data-k=\"pr:2:i1370\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:176
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die eigenen Tempoverstöße mit Tatzeit,"
+" Tatort und Betrag sehen können.](../../elements/1467.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:178
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1467</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:183
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:324
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1468\" data-id=\"1468\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:185
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:326
+msgid ""
+"[Die Fahrerin oder der Fahrer sollte den Verlauf der eigenen "
+"Tempoverstöße der letzten zwölf Monate sehen "
+"können.](../../elements/1468.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:187
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:328
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1468</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:192
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1469\" data-id=\"1469\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:193
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:202
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2 (geerbt von Alternate"
+" Flow #1371)\" data-k=\"pr:2:i1371\"><span class=\"proreq-visually-"
+"hidden\">Priorität 2 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:194
+msgid ""
+"[Die Fuhrpark-App muss eine Fahrerin oder einen Fahrer nur nach eigener "
+"Zustimmung am Schutzengel des Monats teilnehmen "
+"lassen.](../../elements/1469.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:196
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1469</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:201
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"2\" data-"
+"doc=\"elements/1470\" data-id=\"1470\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:203
+msgid ""
+"[Die Fahrerin oder der Fahrer muss die Teilnahme am Schutzengel des "
+"Monats jederzeit beenden können.](../../elements/1470.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:205
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1470</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:210
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:387
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-im=\"\" data-"
+"va=\"v:v2\" data-co=\"b o\" data-pr=\"none\" data-doc=\"elements/1616\" "
+"data-id=\"1616\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:212
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:389
+msgid ""
+"[Die Fuhrpark-App muss das Foto eines Strafzettels drei Jahre nach dem "
+"Ende des Verfahrens löschen.](../../elements/1616.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:214
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:391
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1616</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:218
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:395
+msgid ""
+"<a class=\"c-co is-blocked\" href=\"../../elements/1704.html\" title=\"1 "
+"Offener Punkt (davon 1 blockiert)\"><span class=\"cs\" "
+"data-c=\"crit\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">1 Offener "
+"Punkt (davon 1 blockiert)</span></a>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:219
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:495
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1642\" data-id=\"1642\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:221
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:497
+msgid ""
+"[Die Fuhrpark-App muss eine neue Hauptversion von iOS oder Android "
+"spätestens 30 Tage nach deren Erscheinen "
+"unterstützen.](../../elements/1642.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:223
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:499
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1642</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:228
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:612
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"pre_approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1671\" data-"
+"id=\"1671\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:230
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:614
+msgid ""
+"[Jeder Pull Request mit einem neuen oder geänderten Bildschirm enthält "
+"eine Prüfung mit dem Screenreader auf iOS und "
+"Android.](../../elements/1671.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:232
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:616
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1671</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:237
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1471\" data-id=\"1471\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:238
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:247
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4 (geerbt von Basic "
+"Flow #1375)\" data-k=\"pr:4:i1375\"><span class=\"proreq-visually-"
+"hidden\">Priorität 4 (geerbt)</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:239
+msgid ""
+"[Die Fuhrpark-App muss der Fuhrparkleitung als Kandidaten für den "
+"Schutzengel des Monats nur Teilnehmende ohne Tempoverstoß im Monat "
+"zeigen.](../../elements/1471.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:241
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1471</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:246
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"specified\" data-"
+"im=\"not_implemented\" data-va=\"v:v2\" data-pr=\"4\" data-"
+"doc=\"elements/1472\" data-id=\"1472\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:248
+msgid ""
+"[Die Fuhrpark-App muss den Schutzengel des Monats allen Beschäftigten "
+"einen Monat lang zeigen.](../../elements/1472.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:250
+msgid ""
+"<span class=\"tb-sl\">Requirement <span class=\"tb-"
+"no\">#1472</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:274
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"requested\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/1061\" data-"
+"id=\"1061\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:276
+msgid ""
+"[Kennzeichen statt interner Fahrzeugnamen in der "
+"Übersicht](../../elements/1061.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:278
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">#1061</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:282
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:291
+msgid ""
+"<span class=\"c-co\" title=\"Requested change\" "
+"data-k=\"cs:change_request:requested:0\"><span class=\"cs\" "
+"data-c=\"warn\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span><span class=\"proreq-visually-hidden\">Requested "
+"change</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:283
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"requested\" data-"
+"kd=\"change_request\" data-pr=\"3\" data-doc=\"elements/1062\" data-"
+"id=\"1062\"></span><span class=\"tb-ty\"><span class=\"cs\" "
+"data-c=\"base\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" "
+"focusable=\"false\"><path d=\"M5 3.2h14A2 2 0 0 1 21 5.2v8.6a2 2 0 0 1-2 "
+"2h-7.6l-6.4 5.6v-5.6A2 2 0 0 1 3 13.8V5.2a2 2 0 0 1 "
+"2-2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:285
+msgid "[Reservierung über Nacht für Frühtouren](../../elements/1062.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:287
+msgid ""
+"<span class=\"tb-sl\">Änderungsantrag <span class=\"tb-"
+"no\">#1062</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:333
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1610\" data-"
+"id=\"1610\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:335
+msgid ""
+"[Die Fuhrpark-App muss alle personenbezogenen Daten im Rechenzentrum des "
+"Kurierdienstes in Nürnberg speichern.](../../elements/1610.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:337
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1610</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:338
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:347
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:356
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:365
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:374
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:383
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:401
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:419
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:428
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:437
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:446
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:455
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:464
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:473
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:482
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:491
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:509
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:518
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:527
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:536
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:545
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:554
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:563
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:572
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:581
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:590
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:599
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:608
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:626
+msgid ""
+"<span class=\"c-st\" title=\"approved\" data-k=\"st:approved\"><span "
+"class=\"ss\" data-v=\"approved\"></span><span class=\"proreq-visually-"
+"hidden\">approved</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:342
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1611\" data-"
+"id=\"1611\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:344
+msgid ""
+"[Die Fuhrpark-App muss Buchungsdaten nur zur Fahrzeugvergabe, zur "
+"Ermittlung des Fahrers bei einem Verstoß und zur vereinbarten "
+"Monatsauswertung verarbeiten.](../../elements/1611.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:346
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1611</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:351
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"v:v2\" data-pr=\"none\" data-doc=\"elements/1612\" data-"
+"id=\"1612\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:353
+msgid ""
+"[Die Fuhrpark-App muss Tempoverstöße nur so auswerten, wie es die "
+"Betriebsvereinbarung „Fuhrpark-App“ erlaubt.](../../elements/1612.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:355
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1612</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:360
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1613\" data-"
+"id=\"1613\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:362
+msgid ""
+"[Die Fuhrpark-App muss auf verwalteten Smartphones mit iOS ab Version 17 "
+"laufen.](../../elements/1613.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:364
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1613</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:369
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1614\" data-"
+"id=\"1614\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:371
+msgid ""
+"[Die Fuhrpark-App muss auf Firmen-Smartphones mit Android ab Version 12 "
+"laufen.](../../elements/1614.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:373
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1614</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:378
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-co=\"o\" data-pr=\"none\" data-doc=\"elements/1615\" "
+"data-id=\"1615\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:380
+msgid ""
+"[Jede Version der Fuhrpark-App muss über die GitLab-Pipeline des "
+"Kurierdienstes gebaut und ausgeliefert werden.](../../elements/1615.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:382
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1615</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:386
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:566
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1707.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:396
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1617\" data-"
+"id=\"1617\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:398
+msgid ""
+"[Die Fuhrpark-App muss jede Person über ihr Firmenkonto "
+"anmelden.](../../elements/1617.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:400
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1617</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:414
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1631\" data-id=\"1631\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:416
+msgid ""
+"[Die Fuhrpark-App muss die Übersicht aller 38 Fahrzeuge im Mobilnetz in "
+"höchstens drei Sekunden anzeigen.](../../elements/1631.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:418
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1631</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:423
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1632\" data-id=\"1632\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:425
+#, python-format
+msgid ""
+"[Das Backend muss von 5 bis 22 Uhr eine Verfügbarkeit von mindestens 99,5"
+" % im Kalendermonat erreichen.](../../elements/1632.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:427
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1632</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:432
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-co=\"o\" data-pr=\"none\" "
+"data-doc=\"elements/1633\" data-id=\"1633\"></span><span class=\"tb-"
+"ty\"><svg class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href"
+"=\"#ty-requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:434
+msgid ""
+"[Wenn das Smartphone kein Netz hat, muss die Fuhrpark-App eine eigene "
+"Buchung mit Kennzeichen und Nummer des Hakens am Schlüsselbrett "
+"anzeigen.](../../elements/1633.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:436
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1633</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:440
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1702.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:441
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1634\" data-id=\"1634\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:443
+msgid ""
+"[Wenn das Netz nach einer Rückgabe ohne Netz zurückkommt, muss die "
+"Fuhrpark-App die Rückgabe innerhalb einer Minute an das Backend "
+"übertragen.](../../elements/1634.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:445
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1634</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:450
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1637\" data-id=\"1637\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:452
+msgid ""
+"[Die Fuhrpark-App muss eine Sitzung spätestens 14 Stunden nach der "
+"Anmeldung beenden.](../../elements/1637.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:454
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1637</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:459
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1638\" data-id=\"1638\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:461
+msgid ""
+"[Die Fuhrpark-App muss jedes Foto eines Strafzettels auf dem Smartphone "
+"und im Backend verschlüsselt speichern.](../../elements/1638.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:463
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1638</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:468
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1639\" data-id=\"1639\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:470
+msgid ""
+"[Die Fuhrpark-App muss jeden Zugriff auf einen Strafzettel mit Person, "
+"Rolle und Zeitpunkt protokollieren.](../../elements/1639.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:472
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1639</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:477
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1640\" data-id=\"1640\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:479
+msgid ""
+"[Nach dem Ausfall eines Servers muss der Betrieb das Backend in höchstens"
+" vier Stunden wieder bereitstellen.](../../elements/1640.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:481
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1640</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:486
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1641\" data-id=\"1641\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:488
+msgid ""
+"[Nach dem Ausfall eines Servers muss der Betrieb die Daten des Backends "
+"mit einem Stand von höchstens einer Stunde vor dem Ausfall "
+"wiederherstellen.](../../elements/1641.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:490
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1641</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:504
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-"
+"im=\"not_implemented\" data-va=\"now\" data-pr=\"none\" data-"
+"doc=\"elements/1643\" data-id=\"1643\"></span><span class=\"tb-ty\"><svg "
+"class=\"ty\" aria-hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:506
+msgid ""
+"[Wenn niemand mehr buchen kann, muss der Servicedesk die Störung in der "
+"Servicezeit innerhalb von 30 Minuten annehmen.](../../elements/1643.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:508
+msgid ""
+"<span class=\"tb-sl\">Qualitätsanforderung <span class=\"tb-"
+"no\">#1643</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:513
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1660\" data-"
+"id=\"1660\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:515
+msgid ""
+"[Backend und App speichern jeden Zeitpunkt in "
+"UTC.](../../elements/1660.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:517
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1660</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:522
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1661\" data-"
+"id=\"1661\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:524
+msgid ""
+"[Die App zeigt jeden Zeitpunkt in der Zeitzone Europe/Berlin "
+"an.](../../elements/1661.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:526
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1661</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:531
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1662\" data-"
+"id=\"1662\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:533
+msgid ""
+"[Die App entfernt alle EXIF-Daten aus einem Foto, bevor sie es "
+"hochlädt.](../../elements/1662.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:535
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1662</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:540
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1663\" data-"
+"id=\"1663\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:542
+msgid ""
+"[Push-Hinweise und technische Protokolle enthalten weder Namen noch "
+"Kennzeichen, sondern nur interne Nummern.](../../elements/1663.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:544
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1663</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:549
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1664\" data-"
+"id=\"1664\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:551
+msgid ""
+"[Jeder Merge nach main startet die Pipeline des Kurierdienstes mit Tests,"
+" statischer Sicherheitsanalyse (SAST) und "
+"Signatur.](../../elements/1664.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:553
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1664</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:558
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-co=\"o\" data-pr=\"none\" data-doc=\"elements/1665\" "
+"data-id=\"1665\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:560
+msgid ""
+"[Nur die Pipeline des Kurierdienstes signiert App und Backend; kein "
+"Rechner im Team hält einen Signaturschlüssel.](../../elements/1665.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:562
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1665</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:567
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1666\" data-"
+"id=\"1666\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:569
+msgid ""
+"[Code für eine Funktion von v2 liegt hinter einem Feature-Flag, das in "
+"Produktion ausgeschaltet bleibt, bis v2 abgenommen "
+"ist.](../../elements/1666.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:571
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1666</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:576
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1667\" data-"
+"id=\"1667\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:578
+msgid ""
+"[Automatische Tests und Lasttests nutzen nur erfundene Personen, "
+"Kennzeichen und Strafzettel.](../../elements/1667.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:580
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1667</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:585
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-co=\"o\" data-pr=\"none\" data-doc=\"elements/1668\" "
+"data-id=\"1668\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:587
+msgid ""
+"[Auf der Testumgebung ersetzt je ein Mock den Texterkennungsdienst, das "
+"Firmenkonto und den Push-Dienst.](../../elements/1668.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:589
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1668</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:593
+msgid ""
+"<a class=\"c-co\" href=\"../../elements/1706.html\" title=\"1 "
+"Risiko\"><span class=\"cs\" data-c=\"warn\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span class=\"proreq-"
+"visually-hidden\">1 Risiko</span></a>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:594
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1669\" data-"
+"id=\"1669\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:596
+msgid ""
+"[Der Auswertungsdienst liest Verstöße nur mit Pseudonym; einen Namen löst"
+" nur der Buchungsdienst für die Fuhrparkleitung "
+"auf.](../../elements/1669.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:598
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1669</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:603
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1670\" data-"
+"id=\"1670\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:605
+msgid ""
+"[Das Backend prüft bei jeder Anfrage Signatur, Ablauf, Aussteller und "
+"Zielgruppe des Tokens.](../../elements/1670.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:607
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1670</span></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:621
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"approved\" data-im=\"\" data-"
+"va=\"now\" data-pr=\"none\" data-doc=\"elements/1672\" data-"
+"id=\"1672\"></span><span class=\"tb-ty\"><svg class=\"ty\" aria-"
+"hidden=\"true\" focusable=\"false\"><use href=\"#ty-"
+"requirement\"></use></svg></span>"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:623
+msgid ""
+"[Die App speichert Aktionen ohne Netz in einer lokalen Warteschlange und "
+"überträgt sie in der Reihenfolge ihrer "
+"Entstehung.](../../elements/1672.md)"
+msgstr ""
+
+#: ../../source/roles/requirements-engineering/requirements-engineer.md:625
+msgid ""
+"<span class=\"tb-sl\">Randbedingung <span class=\"tb-"
+"no\">#1672</span></span>"
+msgstr ""
+

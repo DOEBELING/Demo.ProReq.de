@@ -1,0 +1,447 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Fuhrpark-App für
+# den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:38+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:3
+msgid "11. Risiken und technische Schulden"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:5
+msgid "11.1 Risiken"
+msgstr "11.1 Risks"
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:17
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1050\" data-id=\"1050\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:18
+#: ../../source/architecture/11-risks-and-technical-debt.md:27
+#: ../../source/architecture/11-risks-and-technical-debt.md:36
+msgid ""
+"<span class=\"ps\" data-p=\"2\" title=\"Priorität 2\" "
+"data-k=\"pr:2\"><span class=\"proreq-visually-hidden\">Priorität "
+"2</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:19
+msgid "[Die Product Owner des Kunden fehlt im Sommer](../elements/1050.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:21
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1050</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:22
+#: ../../source/architecture/11-risks-and-technical-debt.md:31
+#: ../../source/architecture/11-risks-and-technical-debt.md:40
+#: ../../source/architecture/11-risks-and-technical-debt.md:49
+#: ../../source/architecture/11-risks-and-technical-debt.md:58
+#: ../../source/architecture/11-risks-and-technical-debt.md:67
+#: ../../source/architecture/11-risks-and-technical-debt.md:76
+#: ../../source/architecture/11-risks-and-technical-debt.md:85
+#: ../../source/architecture/11-risks-and-technical-debt.md:94
+#: ../../source/architecture/11-risks-and-technical-debt.md:103
+#: ../../source/architecture/11-risks-and-technical-debt.md:112
+#: ../../source/architecture/11-risks-and-technical-debt.md:121
+#: ../../source/architecture/11-risks-and-technical-debt.md:130
+#: ../../source/architecture/11-risks-and-technical-debt.md:139
+#: ../../source/architecture/11-risks-and-technical-debt.md:170
+msgid "<span class=\"c-st\"></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:23
+#: ../../source/architecture/11-risks-and-technical-debt.md:32
+#: ../../source/architecture/11-risks-and-technical-debt.md:41
+#: ../../source/architecture/11-risks-and-technical-debt.md:50
+#: ../../source/architecture/11-risks-and-technical-debt.md:59
+#: ../../source/architecture/11-risks-and-technical-debt.md:68
+#: ../../source/architecture/11-risks-and-technical-debt.md:77
+#: ../../source/architecture/11-risks-and-technical-debt.md:86
+#: ../../source/architecture/11-risks-and-technical-debt.md:95
+#: ../../source/architecture/11-risks-and-technical-debt.md:104
+#: ../../source/architecture/11-risks-and-technical-debt.md:113
+#: ../../source/architecture/11-risks-and-technical-debt.md:122
+#: ../../source/architecture/11-risks-and-technical-debt.md:131
+#: ../../source/architecture/11-risks-and-technical-debt.md:140
+#: ../../source/architecture/11-risks-and-technical-debt.md:171
+msgid "<span class=\"c-va\"></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:24
+#: ../../source/architecture/11-risks-and-technical-debt.md:33
+#: ../../source/architecture/11-risks-and-technical-debt.md:42
+#: ../../source/architecture/11-risks-and-technical-debt.md:51
+#: ../../source/architecture/11-risks-and-technical-debt.md:60
+#: ../../source/architecture/11-risks-and-technical-debt.md:69
+#: ../../source/architecture/11-risks-and-technical-debt.md:78
+#: ../../source/architecture/11-risks-and-technical-debt.md:87
+#: ../../source/architecture/11-risks-and-technical-debt.md:96
+#: ../../source/architecture/11-risks-and-technical-debt.md:105
+#: ../../source/architecture/11-risks-and-technical-debt.md:114
+#: ../../source/architecture/11-risks-and-technical-debt.md:123
+#: ../../source/architecture/11-risks-and-technical-debt.md:132
+#: ../../source/architecture/11-risks-and-technical-debt.md:141
+#: ../../source/architecture/11-risks-and-technical-debt.md:172
+msgid "<span class=\"c-im\"></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:25
+#: ../../source/architecture/11-risks-and-technical-debt.md:34
+#: ../../source/architecture/11-risks-and-technical-debt.md:43
+#: ../../source/architecture/11-risks-and-technical-debt.md:52
+#: ../../source/architecture/11-risks-and-technical-debt.md:61
+#: ../../source/architecture/11-risks-and-technical-debt.md:70
+#: ../../source/architecture/11-risks-and-technical-debt.md:88
+#: ../../source/architecture/11-risks-and-technical-debt.md:97
+#: ../../source/architecture/11-risks-and-technical-debt.md:106
+#: ../../source/architecture/11-risks-and-technical-debt.md:115
+#: ../../source/architecture/11-risks-and-technical-debt.md:124
+msgid ""
+"<span class=\"c-co\" title=\"Identified risk\" "
+"data-k=\"cs:risk:identified:0\"><span class=\"cs\" data-c=\"warn\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Identified risk</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:26
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1052\" data-id=\"1052\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:28
+msgid "[Fahrerinnen und Fahrer nutzen die App nicht](../elements/1052.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:30
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1052</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:35
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"2\" data-doc=\"elements/1054\" data-id=\"1054\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:37
+msgid ""
+"[Ohne Betriebsvereinbarung darf die Auswertung nicht "
+"starten](../elements/1054.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:39
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1054</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:44
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"3\" data-doc=\"elements/1190\" data-id=\"1190\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:45
+msgid ""
+"<span class=\"ps\" data-p=\"3\" title=\"Priorität 3\" "
+"data-k=\"pr:3\"><span class=\"proreq-visually-hidden\">Priorität "
+"3</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:46
+msgid ""
+"[Fahrerinnen und Fahrer buchen aus Misstrauen weiter am "
+"Schlüsselbrett](../elements/1190.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:48
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1190</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:53
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1051\" data-id=\"1051\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:54
+#: ../../source/architecture/11-risks-and-technical-debt.md:63
+#: ../../source/architecture/11-risks-and-technical-debt.md:72
+#: ../../source/architecture/11-risks-and-technical-debt.md:81
+#: ../../source/architecture/11-risks-and-technical-debt.md:90
+#: ../../source/architecture/11-risks-and-technical-debt.md:99
+#: ../../source/architecture/11-risks-and-technical-debt.md:108
+#: ../../source/architecture/11-risks-and-technical-debt.md:117
+#: ../../source/architecture/11-risks-and-technical-debt.md:126
+msgid ""
+"<span class=\"ps\" data-p=\"4\" title=\"Priorität 4\" "
+"data-k=\"pr:4\"><span class=\"proreq-visually-hidden\">Priorität "
+"4</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:55
+msgid ""
+"[Die Prüfung in den App-Stores kann den Go-live "
+"verzögern](../elements/1051.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:57
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1051</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:62
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1053\" data-id=\"1053\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:64
+msgid "[Das Budget reicht womöglich nicht für Version v2](../elements/1053.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:66
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1053</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:71
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"accepted\" data-kd=\"risk\" "
+"data-pr=\"4\" data-doc=\"elements/1701\" data-id=\"1701\"></span><span "
+"class=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 "
+"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:73
+msgid ""
+"[Fotos von Bescheiden verlassen kurz das "
+"Rechenzentrum](../elements/1701.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:75
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1701</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:79
+#: ../../source/architecture/11-risks-and-technical-debt.md:133
+#: ../../source/architecture/11-risks-and-technical-debt.md:173
+msgid ""
+"<span class=\"c-co\" title=\"Accepted risk\" "
+"data-k=\"cs:risk:accepted:0\"><span class=\"cs\" data-c=\"acc\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Accepted risk</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:80
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1702\" data-id=\"1702\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:82
+msgid ""
+"[Ein verlorenes Smartphone zeigt Buchungen und "
+"Strafzettel](../elements/1702.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:84
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1702</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:89
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1703\" data-id=\"1703\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:91
+msgid "[Pseudonyme lassen sich in kleinen Gruppen erraten](../elements/1703.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:93
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1703</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:98
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1705\" data-id=\"1705\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:100
+msgid ""
+"[Ohne Verzeichnisdienst meldet sich am Morgen niemand "
+"an](../elements/1705.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:102
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1705</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:107
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1706\" data-id=\"1706\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:109
+msgid ""
+"[Der Mock der Texterkennung verhält sich anders als der echte "
+"Dienst](../elements/1706.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:111
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1706</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:116
+msgid ""
+"<span class=\"tb-r\" hidden data-st=\"identified\" data-kd=\"risk\" data-"
+"pr=\"4\" data-doc=\"elements/1707\" data-id=\"1707\"></span><span class"
+"=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 24\" "
+"aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:118
+msgid "[Rechte in der Pipeline erlauben signierte Versionen](../elements/1707.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:120
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1707</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:125
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"accepted\" data-kd=\"risk\" "
+"data-pr=\"4\" data-doc=\"elements/1882\" data-id=\"1882\"></span><span "
+"class=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 "
+"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:127
+msgid ""
+"[Witze über den Namen könnten als Spott über die Fahrer verstanden "
+"werden](../elements/1882.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:129
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1882</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:134
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"rejected\" data-kd=\"risk\" "
+"data-pr=\"5\" data-doc=\"elements/1064\" data-id=\"1064\"></span><span "
+"class=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 "
+"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:135
+#: ../../source/architecture/11-risks-and-technical-debt.md:166
+msgid ""
+"<span class=\"ps\" data-p=\"5\" title=\"Priorität 5\" "
+"data-k=\"pr:5\"><span class=\"proreq-visually-hidden\">Priorität "
+"5</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:136
+msgid "[Die Konzeptphase kollidiert mit den Osterferien](../elements/1064.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:138
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1064</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:142
+msgid ""
+"<span class=\"c-co\" title=\"Dismissed risk\" "
+"data-k=\"cs:risk:rejected:0\"><span class=\"cs\" data-c=\"rej\"><svg "
+"viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path "
+"d=\"M14.2 1.8 3.8 13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span><span "
+"class=\"proreq-visually-hidden\">Dismissed risk</span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:149
+msgid "2 accepted"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:151
+msgid "[Risikomatrix](../project-management/risk-matrix.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:153
+msgid "11.2 Technische Schulden"
+msgstr "11.2 Technical debt"
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:165
+msgid ""
+"<span class=\"tb-r tb-off\" hidden data-st=\"accepted\" data-kd=\"risk\" "
+"data-pr=\"5\" data-doc=\"elements/1700\" data-id=\"1700\"></span><span "
+"class=\"tb-ty\"><span class=\"cs\" data-c=\"base\"><svg viewBox=\"0 0 24 "
+"24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M14.2 1.8 3.8 "
+"13.6h7l-1.6 8.6 10.6-12.4h-7.2z\"/></svg></span></span>"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:167
+msgid ""
+"[Konflikte nach Rückgaben ohne Netz löst nur eine einfache "
+"Regel](../elements/1700.md)"
+msgstr ""
+
+#: ../../source/architecture/11-risks-and-technical-debt.md:169
+msgid "<span class=\"tb-sl\">Risiko <span class=\"tb-no\">#1700</span></span>"
+msgstr ""
+
