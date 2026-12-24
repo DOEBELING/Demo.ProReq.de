@@ -13,7 +13,8 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/170
 ---
 1. **Übernächsten Tag wählen.** dispo-01 wählt den Beginn 15.04.2027, 5:30 Uhr (RQ#2238).
    - Erwartet: Die App bietet diesen Beginn nicht an.
-2. **Nächsten Tag wählen.** dispo-01 wählt den Beginn 14.04.2027, 5:30 Uhr (RQ#2238).
+2. **Nächsten Tag wählen.** dispo-01 wählt den Beginn 14.04.2027, 5:30 Uhr (RQ#2238, RQ#1416).
    - Erwartet: Die App zeigt „N-TE 107“ als frei.
-3. **Reservierung speichern.** dispo-01 reserviert „N-TE 107“ für „fahrer-02“.
-   - Erwartet: Die Reservierung für den 14.04.2027, 5:30 Uhr, ist gespeichert.
+3. **Fahrzeug und Fahrer wählen.** dispo-01 wählt „N-TE 107“ und „fahrer-02“ (RQ#1417).
+4. **Reservierung speichern.** dispo-01 speichert die Reservierung (RQ#1418).
+   - Erwartet: Die Reservierung für den 14.04.2027, 5:30 Uhr, ist gespeichert, und beim Mock des Push-Dienstes kommt innerhalb einer Minute eine Nachricht für „fahrer-02“ an.
