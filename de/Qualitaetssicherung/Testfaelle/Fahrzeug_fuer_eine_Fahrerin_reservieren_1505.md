@@ -5,8 +5,8 @@ title: Fahrzeug für eine Fahrerin reservieren
 preconditions: Testtag 10.11.2026, 5:50 Uhr. „N-TE 107“ ist ab 6:30 Uhr frei.
 environment: Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst (RQ#1668), nur erfundene Testdaten (RQ#1667).
 test_data: Testkonto „dispo-01“ mit der Rolle Disponentin; Beginn 10.11.2026, 6:30 Uhr, und als Grenzwert 11.11.2026, 6:30 Uhr; Fahrerin „fahrerin-01“.
-effectivity: "<=v1"
-status: approved
+effectivity: "<=v1 - <v2"
+status: specified
 links:
   belongs_to: [1335]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/72

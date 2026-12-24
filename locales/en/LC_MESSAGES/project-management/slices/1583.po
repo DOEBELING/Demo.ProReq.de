@@ -24,11 +24,9 @@ msgstr ""
 msgid "SL#1583 Am Schutzengel teilnehmen"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1583.md:13
-#: ../../source/project-management/slices/1583.md:77
-msgid ""
-"Fahrerinnen und Fahrer melden sich für den Schutzengel des Monats an und "
-"wieder ab."
+#: ../../../../../de/Projektorganisation/Slices/Am_Schutzengel_teilnehmen_1583.md:13
+#: ../../source/project-management/slices/1583.md:83
+msgid "Fahrer:innen melden sich für den Schutzengel des Monats an und wieder ab."
 msgstr "Drivers sign up for the Guardian Angel of the Month and sign off again."
 
 #: ../../source/project-management/slices/1583.md:10
@@ -319,6 +317,30 @@ msgstr ""
 "To split, merge, re-estimate or re-order this slice, write the request in"
 " a ticket, e.g. “Split SL#1583 into two slices”."
 
+#, python-brace-format
+msgid ""
+"{need}`TC#1524 [[title]] <1524>`. Erwartet: fahrerin-01 nimmt teil. "
+"fahrerin-01 ist nicht mehr unter den Kandidaten."
+msgstr ""
+"{need}`TC#1524 [[title]] <1524>`. Expected: fahrerin-01 takes part. "
+"fahrerin-01 is no longer among the candidates."
+
+#, python-format
+msgid ""
+"[Ticket anlegen](https://github.com/example-bleifuss/fuhrpark-"
+"app/issues/new?title=Am%20Schutzengel%20teilnehmen&body=Specification%3A%20SL%231583%0A%0ASlice%20im%20Buch%3A%20%5BSL%231583%20Am%20Schutzengel%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde"
+"%2Fproject-"
+"management%2Fslices%2F1583.html%29%0A%0AGr%C3%B6%C3%9Fe%3A%201%2C5%20Personentage%20%28Entwickler%3Ainnen%20mit"
+"%20KI-"
+"Unterst%C3%BCtzung%29%0A%0A%23%23%20Flows%0A%0A-%20%5BFL%231371%20Am%20Schutzengel%20des%20Monats%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1371.html%29%20%28Use%20Case%20UC%231328%20Eigene%20Verst%C3%B6%C3%9Fe%20einsehen%29%0A%0A%23%23%20Akzeptanzkriterien%0A%0A-%20%5B%20%5D%20%5BTC%231524%20Am%20Schutzengel%20teilnehmen%20und%20austreten%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1524.html%29.%20Erwartet%3A%20fahrerin-01%20nimmt%20teil.%20fahrerin-01%20ist%20nicht%20mehr%20unter%20den%20Kandidaten.)"
+msgstr ""
+"[Create ticket](https://github.com/example-bleifuss/fuhrpark-"
+"app/issues/new?title=Am%20Schutzengel%20teilnehmen&body=Specification%3A%20SL%231583%0A%0ASlice%20im%20Buch%3A%20%5BSL%231583%20Am%20Schutzengel%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde"
+"%2Fproject-"
+"management%2Fslices%2F1583.html%29%0A%0AGr%C3%B6%C3%9Fe%3A%201%2C5%20Personentage%20%28Entwickler%3Ainnen%20mit"
+"%20KI-"
+"Unterst%C3%BCtzung%29%0A%0A%23%23%20Flows%0A%0A-%20%5BFL%231371%20Am%20Schutzengel%20des%20Monats%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1371.html%29%20%28Use%20Case%20UC%231328%20Eigene%20Verst%C3%B6%C3%9Fe%20einsehen%29%0A%0A%23%23%20Akzeptanzkriterien%0A%0A-%20%5B%20%5D%20%5BTC%231524%20Am%20Schutzengel%20teilnehmen%20und%20austreten%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1524.html%29.%20Erwartet%3A%20fahrerin-01%20nimmt%20teil.%20fahrerin-01%20ist%20nicht%20mehr%20unter%20den%20Kandidaten.)"
+
 #~ msgid ""
 #~ "<span class=\"tt-c\" hidden "
 #~ "data-c=\"{&quot;k&quot;:&quot;n&quot;,&quot;s&quot;:1}\" "
@@ -354,24 +376,3 @@ msgstr ""
 #~ "implemented</span></span>"
 #~ msgstr ""
 
-msgid ""
-"{need}`TC#1524 [[title]] <1524>`. Erwartet: fahrerin-01 nimmt teil. "
-"fahrerin-01 ist nicht mehr unter den Kandidaten."
-msgstr ""
-"{need}`TC#1524 [[title]] <1524>`. Expected: fahrerin-01 takes part. "
-"fahrerin-01 is no longer among the candidates."
-
-msgid ""
-"[Ticket anlegen](https://github.com/example-bleifuss/fuhrpark-"
-"app/issues/new?title=Am%20Schutzengel%20teilnehmen&body=Specification%3A%20SL%231583%0A%0ASlice%20im%20Buch%3A%20%5BSL%231583%20Am%20Schutzengel%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde"
-"%2Fproject-"
-"management%2Fslices%2F1583.html%29%0A%0AGr%C3%B6%C3%9Fe%3A%201%2C5%20Personentage%20%28Entwickler%3Ainnen%20mit"
-"%20KI-"
-"Unterst%C3%BCtzung%29%0A%0A%23%23%20Flows%0A%0A-%20%5BFL%231371%20Am%20Schutzengel%20des%20Monats%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1371.html%29%20%28Use%20Case%20UC%231328%20Eigene%20Verst%C3%B6%C3%9Fe%20einsehen%29%0A%0A%23%23%20Akzeptanzkriterien%0A%0A-%20%5B%20%5D%20%5BTC%231524%20Am%20Schutzengel%20teilnehmen%20und%20austreten%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1524.html%29.%20Erwartet%3A%20fahrerin-01%20nimmt%20teil.%20fahrerin-01%20ist%20nicht%20mehr%20unter%20den%20Kandidaten.)"
-msgstr ""
-"[Create ticket](https://github.com/example-bleifuss/fuhrpark-"
-"app/issues/new?title=Am%20Schutzengel%20teilnehmen&body=Specification%3A%20SL%231583%0A%0ASlice%20im%20Buch%3A%20%5BSL%231583%20Am%20Schutzengel%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde"
-"%2Fproject-"
-"management%2Fslices%2F1583.html%29%0A%0AGr%C3%B6%C3%9Fe%3A%201%2C5%20Personentage%20%28Entwickler%3Ainnen%20mit"
-"%20KI-"
-"Unterst%C3%BCtzung%29%0A%0A%23%23%20Flows%0A%0A-%20%5BFL%231371%20Am%20Schutzengel%20des%20Monats%20teilnehmen%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1371.html%29%20%28Use%20Case%20UC%231328%20Eigene%20Verst%C3%B6%C3%9Fe%20einsehen%29%0A%0A%23%23%20Akzeptanzkriterien%0A%0A-%20%5B%20%5D%20%5BTC%231524%20Am%20Schutzengel%20teilnehmen%20und%20austreten%5D%28https%3A%2F%2Fdemo.proreq.de%2Fde%2Felements%2F1524.html%29.%20Erwartet%3A%20fahrerin-01%20nimmt%20teil.%20fahrerin-01%20ist%20nicht%20mehr%20unter%20den%20Kandidaten.)"

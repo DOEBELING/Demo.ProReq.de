@@ -90,27 +90,30 @@ msgstr "Not included, with reason"
 msgid "Funktionen"
 msgstr "Functions"
 
-#: ../../source/context/introduction.md:27
+#: ../../source/context/introduction.md:31
 msgid ""
 "Fahrzeugvergabe mit Buchung, Reservierung für denselben Tag, Rückgabe und"
 " Übersicht; Strafzettel mit Foto, Fahrerermittlung, Fahrerbenennung und "
-"Monatsliste für die Lohnbuchhaltung; ab v2 die Monatsauswertung"
+"Monatsliste für die Lohnbuchhaltung; ab v2 die Monatsauswertung und die "
+"Reservierung für den nächsten Tag"
 msgstr ""
 "Vehicle allocation with booking, same-day reservation, return and "
 "overview; tickets with photo, finding the driver, naming the driver and "
-"monthly list for payroll accounting; from v2 the monthly evaluation"
+"monthly list for payroll accounting; from v2 the monthly evaluation and "
+"the reservation for the next day"
 
-#: ../../source/context/introduction.md:27
+#: ../../source/context/introduction.md:31
 msgid ""
 "geschätzte Rückkehrzeit der Fahrzeuge: erst eine Erprobung, Entscheidung "
 "2027 (EV#2024); Tourenplanung: bleibt im eigenen System des "
-"Kurierdienstes; Reservierung für spätere Tage: nicht in v1 (CO#1062); "
-"Schlüsselbox mit Code: hat der Kurierdienst nicht (CX#1764)"
+"Kurierdienstes; Reservierung für mehr als einen Tag im Voraus: hat "
+"niemand beantragt; Schlüsselbox mit Code: hat der Kurierdienst nicht "
+"(CX#1764)"
 msgstr ""
 "Estimated return time of the vehicles: a trial first, decision in 2027 "
 "(EV#2024); route planning: stays in the courier service's own system; "
-"reservation for later days: not in v1 (CO#1062); key box with a code: the"
-" courier service does not have one (CX#1764)"
+"reservation more than one day ahead: nobody has asked for it; key box "
+"with a code: the courier service does not have one (CX#1764)"
 
 #: ../../source/context/introduction.md:28
 msgid "Standorte"

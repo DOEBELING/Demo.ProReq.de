@@ -8,7 +8,7 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 |---|---|---|
 | [CO#1060](Rangliste_Bleifuss_des_Monats_oeffentlich_zeigen_1060.md) | Rangliste „Bleifuß des Monats“ öffentlich zeigen | rejected |
 | [CO#1061](Kennzeichen_statt_interner_Fahrzeugnamen_in_der_Uebersicht_1061.md) | Kennzeichen statt interner Fahrzeugnamen in der Übersicht | implemented |
-| [CO#1062](Reservierung_ueber_Nacht_fuer_Fruehtouren_1062.md) | Reservierung über Nacht für Frühtouren | requested |
+| [CO#1062](Reservierung_ueber_Nacht_fuer_Fruehtouren_1062.md) | Reservierung über Nacht für Frühtouren | accepted |
 | [CO#1955](project_profile_from_the_kick_off_EV_1020_EV_1021_9_1955.md) | project profile from the kick-off (EV#1020, EV#1021 +9) | implemented |
 | [CO#1956](people_and_person_groups_of_the_project_PE_1101_PE_1102_19_1956.md) | people and person groups of the project (PE#1101, PE#1102 +19) | implemented |
 | [CO#1957](working_agreements_and_the_plan_up_to_go_live_RQ_1040_RQ_1957.md) | working agreements and the plan up to go-live (RQ#1040, RQ#1041 +12) | implemented |
@@ -67,6 +67,7 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [CO#2017](Fill_the_gaps_of_people_needs_and_communication_2017.md) | Fill the gaps of people, needs and communication | implemented |
 | [CO#2018](Fill_the_chapters_of_the_tender_and_performance_2018.md) | Fill the chapters of the tender and performance specification | implemented |
 | [CO#2019](Give_the_project_lead_of_the_demo_her_AI_and_GitHub_accounts_2019.md) | Give the project lead of the demo her AI and GitHub accounts (D311) | implemented |
-| [CO#2135](Bonuspunkte_fuer_jede_Bestellung_2135.md) | Bonuspunkte für jede Bestellung | requested |
+| [CO#2135](Bonuspunkte_fuer_jede_Bestellung_2135.md) | Bonuspunkte für jede Bestellung | accepted |
 | [CO#2190](Texterkennung_vom_Smartphone_zum_EU_Dienst_verlegen_2190.md) | Texterkennung vom Smartphone zum EU-Dienst verlegen | implemented |
 | [CO#2191](Eigene_Rechnungsadresse_fuer_jeden_Geschaeftskunden_2191.md) | Eigene Rechnungsadresse für jeden Geschäftskunden | accepted |
+| [CO#2241](Wiederkehrende_Kurierfahrten_beauftragen_2241.md) | Wiederkehrende Kurierfahrten beauftragen | requested |

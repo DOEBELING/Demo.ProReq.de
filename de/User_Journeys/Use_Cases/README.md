@@ -16,9 +16,10 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1332](Kein_Fahrzeug_frei_1332.md) | ↳ Kein Fahrzeug frei | specified |
 | [FL#1333](Schluessel_haengt_nicht_am_Haken_1333.md) | ↳ Schlüssel hängt nicht am Haken | specified |
 | [FL#2230](Buchung_vor_der_Tour_stornieren_2230.md) | ↳ Buchung vor der Tour stornieren | draft |
-| [UC#1321](Fahrzeug_reservieren_1321.md) | Fahrzeug reservieren | approved |
+| [UC#1321](Fahrzeug_reservieren_1321.md) | Fahrzeug reservieren | specified |
 | [FL#1335](Fahrzeug_fuer_eine_geplante_Tour_reservieren_1335.md) | ↳ Fahrzeug für eine geplante Tour reservieren | approved |
 | [FL#1336](Wunschfahrzeug_ist_schon_vergeben_1336.md) | ↳ Wunschfahrzeug ist schon vergeben | approved |
+| [FL#2239](Fahrzeug_fuer_den_naechsten_Morgen_reservieren_2239.md) | ↳ Fahrzeug für den nächsten Morgen reservieren | draft |
 | [UC#1322](Fuhrpark_Uebersicht_ansehen_1322.md) | Fuhrpark-Übersicht ansehen | approved |
 | [FL#1340](Den_Fuhrpark_auf_einen_Blick_sehen_1340.md) | ↳ Den Fuhrpark auf einen Blick sehen | approved |
 | [FL#1341](Fahrzeug_ist_ueberfaellig_1341.md) | ↳ Fahrzeug ist überfällig | approved |
@@ -32,11 +33,11 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1351](Foto_ist_nicht_lesbar_1351.md) | ↳ Foto ist nicht lesbar | approved |
 | [FL#1352](Folgebrief_zu_einem_bestehenden_Fall_1352.md) | ↳ Folgebrief zu einem bestehenden Fall | approved |
 | [FL#1353](Strafzettel_kommt_von_der_Fahrerin_1353.md) | ↳ Strafzettel kommt von der Fahrerin | pre-approved |
-| [UC#1325](Fahrer_zur_Tatzeit_ermitteln_1325.md) | Fahrer zur Tatzeit ermitteln | approved |
+| [UC#1325](Fahrer_zur_Tatzeit_ermitteln_1325.md) | Fahrer zur Tatzeit ermitteln | specified |
 | [FL#1355](Fahrer_aus_der_Buchung_ermitteln_1355.md) | ↳ Fahrer aus der Buchung ermitteln | approved |
 | [FL#1356](Keine_Buchung_zur_Tatzeit_1356.md) | ↳ Keine Buchung zur Tatzeit | approved |
 | [FL#1357](Fahrer_bestreitet_den_Verstoss_1357.md) | ↳ Fahrer bestreitet den Verstoß | approved |
-| [UC#1326](Fahrer_der_Bussgeldstelle_benennen_1326.md) | Fahrer der Bußgeldstelle benennen | approved |
+| [UC#1326](Fahrer_der_Bussgeldstelle_benennen_1326.md) | Fahrer der Bußgeldstelle benennen | specified |
 | [FL#1360](Fahrer_fristgerecht_benennen_1360.md) | ↳ Fahrer fristgerecht benennen | approved |
 | [FL#1361](Verstoss_auf_einer_Privatfahrt_1361.md) | ↳ Verstoß auf einer Privatfahrt | approved |
 | [FL#1362](Frist_laeuft_bald_ab_1362.md) | ↳ Frist läuft bald ab | approved |
@@ -44,7 +45,7 @@ _ProReq schreibt diese Übersicht nach jeder Änderung aus den Dateien dieses Or
 | [FL#1365](Tempoverstoesse_eines_Monats_auswerten_1365.md) | ↳ Tempoverstöße eines Monats auswerten | pre-approved |
 | [FL#1366](Verstoss_wird_nachtraeglich_zugeordnet_1366.md) | ↳ Verstoß wird nachträglich zugeordnet | draft |
 | [UC#1328](Eigene_Verstoesse_einsehen_1328.md) | Eigene Verstöße einsehen | pre-approved |
-| [FL#1370](Eigene_Tempoverstoesse_ansehen_1370.md) | ↳ Eigene Tempoverstöße ansehen | pre-approved |
+| [FL#1370](Eigene_Tempoverstoesse_ansehen_1370.md) | ↳ Eigene Tempoverstöße ansehen | specified |
 | [FL#1371](Am_Schutzengel_des_Monats_teilnehmen_1371.md) | ↳ Am Schutzengel des Monats teilnehmen | approved |
 | [FL#2232](Auskunft_zu_den_eigenen_Daten_ansehen_2232.md) | ↳ Auskunft zu den eigenen Daten ansehen | draft |
 | [UC#1905](Version_bauen_und_ausliefern_1905.md) | Version bauen und ausliefern | specified |

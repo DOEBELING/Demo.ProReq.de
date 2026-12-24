@@ -13,7 +13,7 @@ Dieses Kapitel enthält die Testfälle des Projekts, den Wohnort jedes Testfalls
 | [TC#1502](Reservierung_innerhalb_von_30_Minuten_uebernehmen_1502.md) | Reservierung innerhalb von 30 Minuten übernehmen | approved |
 | [TC#1503](Kein_Fahrzeug_frei_Nachricht_bei_Rueckgabe_1503.md) | Kein Fahrzeug frei, Nachricht bei Rückgabe | approved |
 | [TC#1504](Fehlenden_Schluessel_melden_1504.md) | Fehlenden Schlüssel melden | approved |
-| [TC#1505](Fahrzeug_fuer_eine_Fahrerin_reservieren_1505.md) | Fahrzeug für eine Fahrerin reservieren | approved |
+| [TC#1505](Fahrzeug_fuer_eine_Fahrerin_reservieren_1505.md) | Fahrzeug für eine Fahrerin reservieren | specified |
 | [TC#1506](Ersatz_derselben_Klasse_vorschlagen_1506.md) | Ersatz derselben Klasse vorschlagen | approved |
 | [TC#1507](Fuhrpark_Uebersicht_mit_Namen_nur_fuer_berechtigte_Rollen_1507.md) | Fuhrpark-Übersicht mit Namen nur für berechtigte Rollen | approved |
 | [TC#1508](Ueberfaelliges_Fahrzeug_verlaengern_1508.md) | Überfälliges Fahrzeug verlängern | approved |
@@ -57,3 +57,4 @@ Dieses Kapitel enthält die Testfälle des Projekts, den Wohnort jedes Testfalls
 | [TC#2173](Zugang_sperren_und_Verwaltung_behalten_2173.md) | Zugang sperren und Verwaltung behalten | draft |
 | [TC#2174](Passwort_vergessen_mit_unbekannter_Adresse_2174.md) | Passwort vergessen mit unbekannter Adresse | draft |
 | [TC#2175](Uebergabe_an_die_Finanzbuchhaltung_bricht_ab_2175.md) | Übergabe an die Finanzbuchhaltung bricht ab | draft |
+| [TC#2240](Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md) | Fahrzeug für die Frühtour am nächsten Tag reservieren | draft |

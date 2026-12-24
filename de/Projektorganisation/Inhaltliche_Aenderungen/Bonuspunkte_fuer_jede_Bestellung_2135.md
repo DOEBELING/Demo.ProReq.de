@@ -3,7 +3,7 @@ id: 2135
 type: change_request
 title: Bonuspunkte für jede Bestellung
 kind: content_change
-status: requested
+status: accepted
 priority: 2
 links:
   affects: [2057, 2108, 2046]
@@ -17,4 +17,4 @@ Ines Hartwig (PE#2027) will jede Bestellung im Kundenportal mit Punkten belohnen
 
 Der Wunsch dahinter ist echt: Kunden sollen bleiben (CS#2034). Beim Vorführen kamen aber Fragen auf, die der Prototyp nicht beantwortet (EV#2136).
 
-**Stand:** nicht entschieden. Zuerst muss klar sein, wem ein Bonus gehört (CO#2137). Bis dahin gilt ein Treuebonus für die Firma als vorläufiger Weg (RQ#2142).
+**Entscheidung:** in geänderter Form angenommen, am 23. Dezember 2026 von Heiko Bleifuß (EV#2237). Aus den Punkten für die Person wird ein Treuebonus für die Firma (CO#2137). Er steht als Zeile auf der Sammelrechnung (RQ#2142) und startet mit dem Kundenportal im April 2027 (EV#2044).
