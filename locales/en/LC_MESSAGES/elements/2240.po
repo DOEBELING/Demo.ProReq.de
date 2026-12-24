@@ -74,10 +74,10 @@ msgstr ""
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:16
 msgid ""
 "**Nächsten Tag wählen.** dispo-01 wählt den Beginn 14.04.2027, 5:30 Uhr "
-"(RQ#2238)."
+"(RQ#2238, RQ#1416)."
 msgstr ""
 "**Choose the next day.** dispo-01 chooses the start 14 April 2027, 5:30 "
-"(RQ#2238)."
+"(RQ#2238, RQ#1416)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:17
 msgid "Erwartet: Die App zeigt „N-TE 107“ als frei."
@@ -85,13 +85,23 @@ msgstr "Expected: The app shows \"N-TE 107\" as free."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:18
 msgid ""
-"**Reservierung speichern.** dispo-01 reserviert „N-TE 107“ für "
-"„fahrer-02“."
+"**Fahrzeug und Fahrer wählen.** dispo-01 wählt „N-TE 107“ und "
+"„fahrer-02“ (RQ#1417)."
 msgstr ""
-"**Save the reservation.** dispo-01 reserves \"N-TE 107\" for "
-"\"fahrer-02\"."
+"**Choose vehicle and driver.** dispo-01 chooses \"N-TE 107\" and "
+"\"fahrer-02\" (RQ#1417)."
 
 #: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:19
-msgid "Erwartet: Die Reservierung für den 14.04.2027, 5:30 Uhr, ist gespeichert."
-msgstr "Expected: The reservation for 14 April 2027, 5:30, is saved."
+msgid "**Reservierung speichern.** dispo-01 speichert die Reservierung (RQ#1418)."
+msgstr "**Save the reservation.** dispo-01 saves the reservation (RQ#1418)."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:20
+msgid ""
+"Erwartet: Die Reservierung für den 14.04.2027, 5:30 Uhr, ist gespeichert, "
+"und beim Mock des Push-Dienstes kommt innerhalb einer Minute eine "
+"Nachricht für „fahrer-02“ an."
+msgstr ""
+"Expected: The reservation for 14 April 2027, 5:30, is saved, and a message "
+"for \"fahrer-02\" arrives at the mock of the push service within one "
+"minute."
 
