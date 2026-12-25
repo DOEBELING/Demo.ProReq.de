@@ -13,7 +13,7 @@ dort NUR den Default erleben"). This script fails the build when the project has
 - the architecture holds only arc42 pages with `arc42_chapter: 1` to `12` in the header, no chapter page;
 - the communication strategy holds only pages of the situation analysis, no chapter page;
 - `context/` holds only `corporate-identity/<element>/` with the files of a primary element of the Corporate
-  Identity pages (logo, colour, typeface, icons); folder and elements come from the installed ProReq (D319);
+  Identity pages (logo, colour, typeface, icons; ProReq D319), see `FILES_FOLDER` and `ELEMENTS` below;
 - besides the pages only images (SVG, PNG, JPEG, GIF, WebP) that a page shows, e.g. the logo;
 - no `contents`, `part` or `group` in a front matter; no folder `elements/`;
 - no own schema (`schemas.json`): the default schema of ProReq applies;
@@ -34,8 +34,12 @@ from proreq.schema import load_project_settings
 from proreq.schema.folders import fold_all
 from proreq.schema.layout import element_number
 from proreq.schema.standard_navigation import AREAS
-from proreq.sphinx.identity_pages import ELEMENTS, FILES_FOLDER
 
+# The folder of the brand files below `context/` and its sub-folders. They stand here and not in an import, because they
+# are private names of ProReq that move: a moved one stopped the delivery of the demo (ProReq #797). ProReq keeps them
+# in `proreq/migrate/design_elements.py` (`FOLDER`, `_FOLDERS`).
+FILES_FOLDER = "corporate-identity"
+ELEMENTS = ("logo", "colour", "typeface", "icons")
 EXTENSIONS = ["myst_parser", "sphinx_needs", "proreq.sphinx"]
 IMAGES = (".svg", ".png", ".jpg", ".jpeg", ".gif", ".webp")
 
