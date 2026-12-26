@@ -13,13 +13,16 @@ Commands (run in the work tree of the project, after `git fetch --tags`):
     python .github/scripts/baselines.py build SITE
         Make sure that SITE/baselines/<name>/ exists for every baseline tag: a folder that was restored from
         the cache stays as it is (it must name the commit of its tag); a missing one is built from its tag
-        with `proreq book --baseline`, in a work tree of its own, in the primary language of the project.
+        with `proreq book --baseline`, in a work tree of its own, in every language of the project. Before the build
+        `proreq migrate` brings that work tree to the format of the installed ProReq, because an old state
+        does not build with a newer version. This changes only the temporary copy, never the tag or a branch.
 """
 
 from __future__ import annotations
 
 import hashlib
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -60,6 +63,44 @@ def key(root: Path) -> str:
     return hashlib.sha256(text.encode()).hexdigest()[:16]
 
 
+def migrate(tree: Path) -> str | None:
+    """Bring the temporary copy of a tag to the format of the installed ProReq.
+
+    `proreq book --baseline` builds only a clean commit, so the migrated files become a commit that no branch has.
+    Returns that commit, "" when nothing was to migrate, or None when the migration failed."""
+
+    def git(*args: str) -> str:
+        return subprocess.run(
+            ["git", *args], cwd=tree, check=True, capture_output=True, text=True
+        ).stdout.strip()
+
+    print("baselines: carry out the open migrations in a temporary copy")
+    if subprocess.run(["proreq", "migrate"], cwd=tree, check=False).returncode != 0:
+        return None
+    git("add", "--all")
+    if not git("status", "--porcelain"):
+        return ""
+    who = ["-c", "user.name=baselines.py", "-c", "user.email=baselines@users.invalid"]
+    git(*who, "commit", "--quiet", "--no-gpg-sign", "-m", "Temporary: migrated copy")
+    return git("rev-parse", "HEAD")
+
+
+def name_commit(folder: Path, migrated: str, commit: str) -> None:
+    """Name the commit of the tag in the frozen book, not the temporary one, in its full and its short form."""
+    pattern = re.compile(migrated[:7] + "[0-9a-f]*")
+
+    def original(match: re.Match[str]) -> str:
+        found = match.group()
+        return commit[: len(found)] if migrated.startswith(found) else found
+
+    for path in folder.rglob("*"):
+        if path.suffix in {".html", ".json", ".js", ".md", ".txt", ".xml"}:
+            text = path.read_bytes().decode("utf-8", "surrogateescape")
+            changed = pattern.sub(original, text)
+            if changed != text:
+                path.write_bytes(changed.encode("utf-8", "surrogateescape"))
+
+
 def build(root: Path, site: Path) -> int:
     tags = baseline_tags(root)
     print(f"baselines: {len(tags)} tag(s): {', '.join(tags) or 'none'}")
@@ -86,6 +127,11 @@ def build(root: Path, site: Path) -> int:
                 check=True,
             )
             try:
+                migrated = migrate(tree)
+                if migrated is None:
+                    print(f"::error::baseline {name}: its copy does not migrate")
+                    problems += 1
+                    continue
                 command = [
                     "proreq",
                     "book",
@@ -105,6 +151,8 @@ def build(root: Path, site: Path) -> int:
                         f"::error::baseline {name}: the book of its tag does not build"
                     )
                     problems += 1
+                elif migrated:
+                    name_commit(folder, migrated, commit)
             finally:
                 subprocess.run(
                     ["git", "worktree", "remove", "--force", str(tree)],
