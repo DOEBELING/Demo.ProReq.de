@@ -13,6 +13,7 @@ implementation:
   status: implemented
   missing: null
   evidence:
+  - https://github.com/example-bleifuss/fuhrpark-app/pull/40
   - https://github.com/example-bleifuss/fuhrpark-app/blob/3f9c2a1/docs/betriebshandbuch.md#L40
 links: {}
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/55
