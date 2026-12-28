@@ -8,7 +8,7 @@ description: "Dienstgütevereinbarung für die Stufe „kritisch“; die Stufen 
 level: system
 classification: stakeholder
 effectivity: "<=v1"
-status: approved
+status: specified
 implementation:
   status: implemented
   missing: null
