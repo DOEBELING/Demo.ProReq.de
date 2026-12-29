@@ -38,17 +38,20 @@ import yaml
 from proreq.schema import load_schema, read_project
 from proreq.schema.standard_navigation import AREAS, fixed_docname
 
-# Private names of ProReq: where the page of a chapter or of a view category lies. A rename breaks the import,
-# so the check cannot pass by mistake.
-from proreq.sphinx.parts import _EMPTY_DOCS
+# Where the page of a chapter lies. A rename in ProReq breaks the import, so the check cannot pass by mistake.
+from proreq.sphinx.areas.sources import EMPTY_DOCS
 from proreq.views.catalog import VIEW_SPECS
-from proreq.views.generators import _slug_key
 
 LIST_FILE = ".github/completeness.yml"
 LANGUAGE = "de"
 
 # an entry of the tree that the book marks as empty (grey and italic)
 EMPTY_ENTRY = re.compile(r'class="[^"]*\bempty\b[^"]*"[^>]*><a[^>]*href="([^"#]*)')
+
+
+def slug_key(key: str) -> str:
+    """The file name of the page of a view category, as ProReq builds it."""
+    return key.lower().replace(".", "-").replace(" ", "-")
 
 
 def schema_universe(schema) -> dict[str, str]:
@@ -128,9 +131,9 @@ def view_gaps(book: Path) -> tuple[dict[str, str], set[str]]:
     for area in AREAS:
         for chapter in area.chapters:
             # views, check lists, appendix: no page of their own while they have nothing to show
-            if chapter.generated and chapter.generated not in _EMPTY_DOCS:
+            if chapter.generated and chapter.generated not in EMPTY_DOCS:
                 continue
-            docname = _EMPTY_DOCS.get(chapter.generated) or fixed_docname(area.key, chapter.key)
+            docname = EMPTY_DOCS.get(chapter.generated) or fixed_docname(area.key, chapter.key)
             chapter_docs.add(docname)
             key = f"page:{area.key}/{chapter.key}"
             wanted[key] = f"page „{chapter.title.get(LANGUAGE)}“ ({area.title.get(LANGUAGE)})"
@@ -150,7 +153,7 @@ def view_gaps(book: Path) -> tuple[dict[str, str], set[str]]:
                 continue  # its work products live outside the book: never a page
             key = f"view:{name}/{chapter.key}"
             wanted[key] = f"category {chapter.key} of the view {view.title}"
-            if (book / f"{folder}/{_slug_key(chapter.key)}.html").is_file():
+            if (book / f"{folder}/{slug_key(chapter.key)}.html").is_file():
                 found.add(key)
     # a view that is off has one gap, not one for each of its categories
     for name in VIEW_SPECS:
