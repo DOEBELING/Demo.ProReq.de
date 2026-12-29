@@ -1,0 +1,310 @@
+[
+ {
+  "catalog": "titles.po",
+  "msgid": "Bleifuß-Orange",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "de/Corporate_Identity/Grundelemente/Bleifuss_Orange_2252.md"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "titles.po",
+  "msgid": "Die Texterkennung liest Kennzeichen und Tatzeit richtig",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Die_Texterkennung_liest_Kennzeichen_und_Tatzeit_richtig_2242.md"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "titles.po",
+  "msgid": "Ein Ersatzhandy im Büro bereithalten",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "de/Kommunikationsstrategie/Bedarfe/Ein_Ersatzhandy_im_Buero_bereithalten_2251.md"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "titles.po",
+  "msgid": "Ein kaputtes Diensthandy ersetzen",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "de/Kommunikationsstrategie/Bedarfe/Ein_kaputtes_Diensthandy_ersetzen_2250.md"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "titles.po",
+  "msgid": "Ein neues Diensthandy ist ohne Einrichtung nutzbar",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Ein_neues_Diensthandy_ist_ohne_Einrichtung_nutzbar_2245.md"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "titles.po",
+  "msgid": "Eine begonnene Übernahme übersteht einen Absturz",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Eine_begonnene_Uebernahme_uebersteht_einen_Absturz_2244.md"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "titles.po",
+  "msgid": "Eine fertige Texterkennung in die App einbauen",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "de/Kommunikationsstrategie/Bedarfe/Eine_fertige_Texterkennung_in_die_App_einbauen_2249.md"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "titles.po",
+  "msgid": "Einkauf des Kurierdienstes",
+  "msgstr": "IT of the courier service",
+  "fuzzy": true,
+  "previous_msgid": "IT des Kurierdienstes",
+  "locations": [
+   "de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Einkauf_des_Kurierdienstes_2248.md"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "titles.po",
+  "msgid": "Kalender der Fuhrparkleitung bleibt nutzbar",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Kalender_der_Fuhrparkleitung_bleibt_nutzbar_2243.md"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "titles.po",
+  "msgid": "Keine Bedienung während der Fahrt",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "de/Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Keine_Bedienung_waehrend_der_Fahrt_2246.md"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "titles.po",
+  "msgid": "Versicherer und Datenhändler",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "de/Kommunikationsstrategie/Ausgeschlossene_Bedarfstraeger/Versicherer_und_Datenhaendler_2247.md"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "communication-strategy/need-owners.po",
+  "msgid": "Ausgeschlossene Bedarfsträger",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../source-de/communication-strategy/need-owners.md:146"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2242.po",
+  "msgid": "Die Fuhrpark-App muss aus einem lesbaren Foto eines Strafzettels Kennzeichen und Tatzeit richtig übernehmen.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../source-de/elements/2242.md:11"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2242.po",
+  "msgid": "Funktionale Korrektheit. Nachweis: Die Strafzettel aus dem Test werden mit den erkannten Werten von Hand verglichen.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../source-de/elements/2242.md:17"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2243.po",
+  "msgid": "Die Fuhrpark-App muss Reservierungen im Format iCalendar ausgeben, sodass der Kalender des Kurierdienstes sie ohne Zusatzprogramm anzeigt.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../source-de/elements/2243.md:11"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2243.po",
+  "msgid": "Interoperabilität. Die Disposition plant Werkstatttermine im Kalender. Nachweis: Abonnement im Testkalender.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../source-de/elements/2243.md:17"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2244.po",
+  "msgid": "Die Fuhrpark-App muss eine begonnene Fahrzeugübernahme nach einem Absturz oder Neustart mit allen Eingaben fortsetzen.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../source-de/elements/2244.md:11"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2244.po",
+  "msgid": "Wiederherstellbarkeit. Fotos vom Schaden soll niemand zweimal machen. Nachweis: App während der Übernahme beenden und neu öffnen.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../source-de/elements/2244.md:17"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2245.po",
+  "msgid": "Die Fuhrpark-App muss auf einem neuen Diensthandy nach der Anmeldung ohne weitere Einrichtung nutzbar sein.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../source-de/elements/2245.md:11"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2245.po",
+  "msgid": "Austauschbarkeit. Ein Ersatzgerät aus dem Büro soll sofort helfen. Nachweis: Anmeldung auf einem frischen Gerät.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../source-de/elements/2245.md:17"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2246.po",
+  "msgid": "Die Fuhrpark-App muss Eingaben sperren, solange sich das Fahrzeug schneller als Schrittgeschwindigkeit bewegt.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../source-de/elements/2246.md:11"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2246.po",
+  "msgid": "Gefahrenvermeidung: Niemand soll am Steuer tippen (§ 23 Abs. 1a StVO). Nachweis: Testfahrt mit Beifahrer.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../source-de/elements/2246.md:17"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2247.po",
+  "msgid": "Sie wüssten gern, wer wann wie schnell gefahren ist. Die Fuhrpark-App bedient diesen Wunsch nicht: Die Fahrtdaten dienen allein dem Kurierdienst, und nichts davon wird weitergegeben oder verkauft.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../../../../de/Kommunikationsstrategie/Ausgeschlossene_Bedarfstraeger/Versicherer_und_Datenhaendler_2247.md:11"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2248.po",
+  "msgid": "Eine Person kauft die Geräte und schließt die Verträge mit Lieferanten. Sie nutzt die Fuhrpark-App nicht selbst. Sie achtet auf Laufzeit, Preis und darauf, dass sich ein Vertrag kündigen lässt.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../../../../de/Kommunikationsstrategie/Indirekte_Bedarfstraeger/Einkauf_des_Kurierdienstes_2248.md:14"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2249.po",
+  "msgid": "Die Agentur Rautenfink Digital baut die Texterkennung für Strafzettel nicht selbst. Sie braucht einen fertigen Baustein, der Teil ihrer App wird und den der Kurierdienst nicht gesondert bemerkt.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../../../../de/Kommunikationsstrategie/Bedarfe/Eine_fertige_Texterkennung_in_die_App_einbauen_2249.md:11"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2250.po",
+  "msgid": "Fällt ein Handy vom Armaturenbrett, braucht die fahrende Person am selben Tag ein neues, auf dem die Fuhrpark-App ohne neue Einrichtung läuft.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../../../../de/Kommunikationsstrategie/Bedarfe/Ein_kaputtes_Diensthandy_ersetzen_2250.md:11"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2251.po",
+  "msgid": "Die Disposition will zwei geladene Handys auf Vorrat haben, damit eine Schicht nicht ausfällt, wenn ein Gerät streikt.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../../../../de/Kommunikationsstrategie/Bedarfe/Ein_Ersatzhandy_im_Buero_bereithalten_2251.md:11"
+  ],
+  "rejected": ""
+ },
+ {
+  "catalog": "elements/2252.po",
+  "msgid": "Die Akzentfarbe der Marke: das Orange von Logo, aktivem Reiter in der App und Streifen am Fahrzeug. Ihre Farbwerte stehen in der Farbpalette auf der Seite „Logo, Farben und Schrift“, ihr Einsatz folgt RQ#1790.",
+  "msgstr": "",
+  "fuzzy": false,
+  "previous_msgid": null,
+  "locations": [
+   "../../../../../de/Corporate_Identity/Grundelemente/Bleifuss_Orange_2252.md:9"
+  ],
+  "rejected": ""
+ }
+]
