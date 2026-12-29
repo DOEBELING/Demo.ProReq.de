@@ -48,13 +48,16 @@ msgstr ""
 
 #: ../../../../../de/Projektorganisation/Inhaltliche_Aenderungen/Bonuspunkte_fuer_jede_Bestellung_2135.md:20
 msgid ""
-"**Stand:** nicht entschieden. Zuerst muss klar sein, wem ein Bonus gehört"
-" (CO#2137). Bis dahin gilt ein Treuebonus für die Firma als vorläufiger "
-"Weg (RQ#2142)."
+"**Entscheidung:** in geänderter Form angenommen, am 23. Dezember 2026 von"
+" Heiko Bleifuß (EV#2237). Aus den Punkten für die Person wird ein "
+"Treuebonus für die Firma (CO#2137). Er steht als Zeile auf der "
+"Sammelrechnung (RQ#2142) und startet mit dem Kundenportal im April 2027 "
+"(EV#2044)."
 msgstr ""
-"**State:** not decided. First it must be clear who owns a bonus "
-"(CO#2137). Until then, a loyalty bonus for the company is the provisional"
-" way (RQ#2142)."
+"**Decision:** accepted in a changed form by Heiko Bleifuß on 23 December "
+"2026 (EV#2237). The points for the person become a loyalty bonus for the "
+"company (CO#2137). It is a line on the collective invoice (RQ#2142) and "
+"starts with the customer portal in April 2027 (EV#2044)."
 
 #: ../../source/elements/2135.md
 msgid "Bilder und Dateien"

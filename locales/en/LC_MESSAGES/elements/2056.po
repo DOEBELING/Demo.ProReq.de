@@ -44,33 +44,23 @@ msgstr ""
 "A business customer orders a courier trip at a fixed price and follows it"
 " until the handover. The courier service reports every step itself."
 
-#: ../../source/elements/2056.md:43
-msgid "Aylin muss am Vormittag eine Krone in eine Zahnarztpraxis schicken."
-msgstr "In the morning, Aylin has to send a crown to a dental practice."
-
 #: ../../../../../de/User_Journeys/User_Journeys/Von_der_Bestellung_bis_zur_Uebergabe_2056.md:17
 msgid "**Beispiel**"
 msgstr "**Example**"
 
-#: ../../../../../de/User_Journeys/User_Journeys/Von_der_Bestellung_bis_zur_Uebergabe_2056.md:19
+#: ../../../../../de/User_Journeys/User_Journeys/Von_der_Bestellung_bis_zur_Uebergabe_2056.md:17
 msgid ""
-"Aylin arbeitet im Dentallabor Wackelzahn. Eine Krone muss vor 13:00 Uhr "
-"in einer Praxis in Erlangen sein. Sie sieht im Kundenportal den Festpreis"
-" und beauftragt die Fahrt. Lena holt die Krone ab und stellt sie zu. Um "
-"12:20 Uhr sieht Aylin, wer die Krone angenommen hat."
+"Aylin arbeitet im Dentallabor Wackelzahn. Eine Krone muss am Vormittag "
+"los und vor 13:00 Uhr in einer Praxis in Erlangen sein. Sie sieht im "
+"Kundenportal den Festpreis, gibt die Kostenstelle an und beauftragt die "
+"Fahrt. Lena holt die Krone ab und stellt sie zu. Um 12:20 Uhr sieht "
+"Aylin, wer die Krone angenommen hat."
 msgstr ""
-"Aylin works at the dental lab Wackelzahn. A crown has to be at a practice"
-" in Erlangen before 13:00. She sees the fixed price in the customer "
-"portal and orders the trip. Lena picks up the crown and delivers it. At "
-"12:20 Aylin sees who accepted the crown."
-
-#: ../../source/elements/2056.md:50
-msgid ""
-"Die Sendung ist im zugesagten Zeitfenster zugestellt. Preis und "
-"Kostenstelle stehen fest."
-msgstr ""
-"The shipment is delivered in the promised time slot. The price and the "
-"cost centre are fixed."
+"Aylin works at the dental lab Wackelzahn. A crown has to leave in the "
+"morning and be at a practice in Erlangen before 13:00. She sees the fixed"
+" price in the customer portal, gives the cost centre and orders the trip."
+" Lena picks up the crown and delivers it. At 12:20 Aylin sees who "
+"accepted the crown."
 
 #: ../../source/elements/2056.md:91
 msgid "[PE#1301 Fahrer:in](1301.md)"

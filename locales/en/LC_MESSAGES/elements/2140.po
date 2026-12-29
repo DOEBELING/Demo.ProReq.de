@@ -38,13 +38,13 @@ msgstr ""
 
 #: ../../source/elements/2140.md:13
 msgid ""
-"Definitionsregel. Sie gilt vorläufig, bis der offene Punkt zum Bonus "
-"entschieden ist (CO#2137). Die Höhe steht im Rahmenvertrag. Ändern darf "
-"die Regel der Vertrieb."
+"Definitionsregel. Heiko Bleifuß hat sie am 23. Dezember 2026 beschlossen "
+"(EV#2237). Die Höhe steht im Rahmenvertrag. Ändern darf die Regel der "
+"Vertrieb."
 msgstr ""
-"Definitional rule. It holds provisionally until the open point on the "
-"bonus is decided (CO#2137). The amount is in the framework contract. "
-"Sales may change the rule."
+"Definitional rule. Heiko Bleifuß decided it on 23 December 2026 "
+"(EV#2237). The amount is in the framework contract. Sales may change the "
+"rule."
 
 #: ../../source/elements/2140.md:16
 msgid "Angaben"

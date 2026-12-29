@@ -45,35 +45,23 @@ msgstr ""
 "The courier service puts all courier trips of a month into one invoice. "
 "The business customer recognises every trip and approves the invoice."
 
-#: ../../source/elements/2106.md:43
-msgid ""
-"Der Mai ist zu Ende, und das Dentallabor Wackelzahn hat 22 Kurierfahrten "
-"beauftragt."
-msgstr "May is over, and the dental lab Wackelzahn has ordered 22 courier trips."
-
 #: ../../../../../de/User_Journeys/User_Journeys/Die_Sammelrechnung_ohne_Anruf_2106.md:17
 msgid "**Beispiel**"
 msgstr "**Example**"
 
-#: ../../../../../de/User_Journeys/User_Journeys/Die_Sammelrechnung_ohne_Anruf_2106.md:19
+#: ../../../../../de/User_Journeys/User_Journeys/Die_Sammelrechnung_ohne_Anruf_2106.md:18
 msgid ""
 "Am 2. Juni verschickt Sandra die Sammelrechnungen für Mai. Aylin öffnet "
 "die Rechnung des Dentallabors und sieht 22 Positionen, geordnet nach "
 "Kostenstelle. Bei einer steht ein Zuschlag mit dem Grund „14 Minuten "
-"Wartezeit“. Aylin erinnert sich an den Tag und gibt die Rechnung frei."
+"Wartezeit“. Aylin erinnert sich an den Tag und gibt die Rechnung frei. "
+"Beim Kurierdienst musste sie nicht nachfragen."
 msgstr ""
 "On 2 June, Sandra sends the collective invoices for May. Aylin opens the "
 "invoice of the dental lab and sees 22 items, ordered by cost centre. One "
 "has a surcharge with the reason \"14 minutes of waiting time\". Aylin "
-"remembers the day and approves the invoice."
-
-#: ../../source/elements/2106.md:50
-msgid ""
-"Die Sammelrechnung ist freigegeben, und beim Kurierdienst hat niemand "
-"nachgefragt."
-msgstr ""
-"The collective invoice is approved, and nobody has asked the courier "
-"service a question."
+"remembers the day and approves the invoice. She did not have to ask the "
+"courier service."
 
 #: ../../source/elements/2106.md:88 ../../source/elements/2106.md:103
 msgid "[PE#1304 Buchhaltung](1304.md)"

@@ -947,6 +947,14 @@ msgstr "Book a vehicle: realisation"
 msgid "Fahrzeug derselben Klasse vorschlagen"
 msgstr "Suggest a vehicle of the same class"
 
+#: de/User_Journeys/Use_Cases/Fahrzeug_fuer_den_naechsten_Morgen_reservieren_2239.md
+msgid "Fahrzeug für den nächsten Morgen reservieren"
+msgstr "Reserve a vehicle for the next morning"
+
+#: de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md
+msgid "Fahrzeug für die Frühtour am nächsten Tag reservieren"
+msgstr "Reserve a vehicle for the early route on the next day"
+
 #: de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_eine_Fahrerin_reservieren_1505.md
 msgid "Fahrzeug für eine Fahrerin reservieren"
 msgstr "Reserve a vehicle for a driver"
@@ -1340,6 +1348,10 @@ msgstr "Rear stickers of the vehicles"
 #: de/Ueberblick/Personen/Heiko_Bleifuss_1105.md
 msgid "Heiko Bleifuß"
 msgstr "Heiko Bleifuß"
+
+#: de/Projektorganisation/Termine/Heiko_entscheidet_vor_Weihnachten_2237.md
+msgid "Heiko entscheidet vor Weihnachten"
+msgstr "Heiko decides before Christmas"
 
 #: de/Anhang/Explorations/Hinweis_auf_eine_gefaehrdete_Reservierung_2021.md
 msgid "Hinweis auf eine gefährdete Reservierung"
@@ -1884,6 +1896,10 @@ msgstr "Take over a reserved vehicle"
 #: de/Geschaeftsprozesse/Geschaeftsobjekte_und_Informationen/Reservierung_1252.md
 msgid "Reservierung"
 msgstr "Reservation"
+
+#: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Reservieren/Reservierung_fuer_den_naechsten_Tag_2238.md
+msgid "Reservierung für den nächsten Tag"
+msgstr "Reservation for the next day"
 
 #: de/Lasten_und_Pflichtenheft/Aufgabenstellung_Soll_Zustand/Fuhrpark_App/Fahrzeuge_vergeben/Reservieren/Reservierung_fuer_denselben_Tag_1415.md
 msgid "Reservierung für denselben Tag"
@@ -2455,6 +2471,10 @@ msgstr "Who pays the fine for a private trip?"
 msgid "Wie messen wir die Haltung der Fahrer, ohne sie zu überwachen?"
 msgstr "How do we measure the drivers' attitude without watching them?"
 
+#: de/Projektorganisation/Inhaltliche_Aenderungen/Wiederkehrende_Kurierfahrten_beauftragen_2241.md
+msgid "Wiederkehrende Kurierfahrten beauftragen"
+msgstr "Order recurring courier trips"
+
 #: de/Kommunikationsstrategie/Motive/Will_Belege_vollstaendig_haben_1145.md
 msgid "Will Belege vollständig haben"
 msgstr "Wants complete receipts"
@@ -2861,18 +2881,6 @@ msgstr "Overview up to date without reloading"
 msgid "„War das nicht im Preis drin?“"
 msgstr "\"Was that not part of the price?\""
 
-#~ msgid "Marktrecherche und rechtlicher Rahmen der Fuhrpark-App."
-#~ msgstr "Market research and legal framework of the Fleet App."
-
-#~ msgid "Weiterer Kontext"
-#~ msgstr "Further context"
-
-#~ msgid "für alle, die den Hintergrund suchen"
-#~ msgstr "for everyone who wants the background"
-
-#~ msgid "Hinweis auf erkannten Verstoß nach der Fahrt"
-#~ msgstr "Notice of a detected violation after the trip"
-
 #: de/Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_per_Telefon_und_Excel_1201.md
 msgid "Fahrzeugvergabe per Telefon und Excel"
 msgstr "Vehicle allocation by phone and Excel"
@@ -2922,10 +2930,8 @@ msgstr "Every fifth return is missing from the list"
 msgid "Alle Fahrten und Strafzettel laufen über die App"
 msgstr "All trips and tickets go through the app"
 
-msgid ""
-"Fuhrparkleitung und Fahrer:innen kennen die Tempoverstöße jedes Monats"
-msgstr ""
-"Fleet management and drivers know the speeding violations of every month"
+msgid "Fuhrparkleitung und Fahrer:innen kennen die Tempoverstöße jedes Monats"
+msgstr "Fleet management and drivers know the speeding violations of every month"
 
 msgid "Geschäftskunden beauftragen und prüfen ihre Kurierfahrten selbst"
 msgstr "Business customers order and check their courier trips themselves"
@@ -2975,5 +2981,15 @@ msgstr "The text recognition does not answer"
 msgid "Buchung prüfen und speichern"
 msgstr "Check and store a booking"
 
-msgid "Buchung zur Tatzeit finden"
-msgstr "Find the booking at the time of the offence"
+#~ msgid "Marktrecherche und rechtlicher Rahmen der Fuhrpark-App."
+#~ msgstr "Market research and legal framework of the Fleet App."
+
+#~ msgid "Weiterer Kontext"
+#~ msgstr "Further context"
+
+#~ msgid "für alle, die den Hintergrund suchen"
+#~ msgstr "for everyone who wants the background"
+
+#~ msgid "Hinweis auf erkannten Verstoß nach der Fahrt"
+#~ msgstr "Notice of a detected violation after the trip"
+

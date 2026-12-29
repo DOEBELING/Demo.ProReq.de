@@ -6,7 +6,7 @@ primary_actor: 1303
 goal: Petra weiß, wer das Fahrzeug zur Tatzeit gefahren hat, und Dennis weiß es auch.
 narrative_level: fully_described
 effectivity: "<=v1"
-status: approved
+status: specified
 process_steps:
   2205: [4, 5]
 links:
@@ -15,4 +15,4 @@ links:
   fulfils: [1132, 1134, 1210]
 source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/30
 ---
-Die Fuhrparkleitung findet zur Tatzeit die Buchung des Fahrzeugs und damit den Fahrer zur Tatzeit. Die zugeordnete Person bestätigt die Fahrt oder widerspricht mit einer Begründung.
+Die Fuhrparkleitung findet zur Tatzeit die Buchung des Fahrzeugs und damit die Fahrer:in zur Tatzeit. Die zugeordnete Person bestätigt die Fahrt oder widerspricht mit einer Begründung.

@@ -1,0 +1,107 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:33+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/elements/2240.md:3
+msgid "TC#2240 Fahrzeug für die Frühtour am nächsten Tag reservieren"
+msgstr ""
+
+#: ../../source/elements/2240.md
+msgid "Vorbedingungen"
+msgstr ""
+
+#: ../../source/elements/2240.md:15
+msgid ""
+"Testtag 13.04.2027, 17:00 Uhr. „N-TE 107“ ist am 14.04.2027 ab 5:30 Uhr "
+"frei."
+msgstr ""
+"Test day 13 April 2027, 17:00. \"N-TE 107\" is free on 14 April 2027 from"
+" 5:30."
+
+#: ../../source/elements/2240.md
+msgid "Umgebung"
+msgstr ""
+
+#: ../../source/elements/2240.md:22
+msgid ""
+"Testumgebung mit Mocks für Texterkennung, Firmenkonto und Push-Dienst "
+"(RQ#1668), nur erfundene Testdaten (RQ#1667)."
+msgstr ""
+
+#: ../../source/elements/2240.md
+msgid "Testdaten"
+msgstr ""
+
+#: ../../source/elements/2240.md:29
+msgid ""
+"Testkonto „dispo-01“ mit der Rolle Disponent; Beginn 14.04.2027, 5:30 "
+"Uhr, und als Grenzwert 15.04.2027, 5:30 Uhr; Fahrer „fahrer-02“."
+msgstr ""
+"Test account \"dispo-01\" with the role dispatcher; start 14 April 2027, "
+"5:30, and as the boundary value 15 April 2027, 5:30; driver "
+"\"fahrer-02\"."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:14
+msgid ""
+"**Übernächsten Tag wählen.** dispo-01 wählt den Beginn 15.04.2027, 5:30 "
+"Uhr (RQ#2238)."
+msgstr ""
+"**Choose the day after next.** dispo-01 chooses the start 15 April 2027, "
+"5:30 (RQ#2238)."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:15
+msgid "Erwartet: Die App bietet diesen Beginn nicht an."
+msgstr ""
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:16
+msgid ""
+"**Nächsten Tag wählen.** dispo-01 wählt den Beginn 14.04.2027, 5:30 Uhr "
+"(RQ#2238, RQ#1416)."
+msgstr ""
+"**Choose the next day.** dispo-01 chooses the start 14 April 2027, 5:30 "
+"(RQ#2238, RQ#1416)."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:17
+msgid "Erwartet: Die App zeigt „N-TE 107“ als frei."
+msgstr "Expected: The app shows \"N-TE 107\" as free."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:18
+msgid ""
+"**Fahrzeug und Fahrer wählen.** dispo-01 wählt „N-TE 107“ und "
+"„fahrer-02“ (RQ#1417)."
+msgstr ""
+"**Choose vehicle and driver.** dispo-01 chooses \"N-TE 107\" and "
+"\"fahrer-02\" (RQ#1417)."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:19
+msgid "**Reservierung speichern.** dispo-01 speichert die Reservierung (RQ#1418)."
+msgstr "**Save the reservation.** dispo-01 saves the reservation (RQ#1418)."
+
+#: ../../../../../de/Qualitaetssicherung/Testfaelle/Fahrzeug_fuer_die_Fruehtour_am_naechsten_Tag_reservieren_2240.md:20
+msgid ""
+"Erwartet: Die Reservierung für den 14.04.2027, 5:30 Uhr, ist gespeichert, "
+"und beim Mock des Push-Dienstes kommt innerhalb einer Minute eine "
+"Nachricht für „fahrer-02“ an."
+msgstr ""
+"Expected: The reservation for 14 April 2027, 5:30, is saved, and a message "
+"for \"fahrer-02\" arrives at the mock of the push service within one "
+"minute."
+

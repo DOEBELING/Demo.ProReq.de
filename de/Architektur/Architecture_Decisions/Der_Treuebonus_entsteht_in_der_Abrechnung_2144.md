@@ -9,7 +9,7 @@ source: https://github.com/example-bleifuss/fuhrpark-konzept/issues/165
 ---
 ## Context
 
-Der Prototyp zählt bei jeder Bestellung Punkte und speichert sie je Person. Der vorläufige Weg ist ein Treuebonus für die Firma (CO#2137). Dafür muss das Kundenportal die zugestellten Sendungen eines Monats kennen.
+Der Prototyp zählt bei jeder Bestellung Punkte und speichert sie je Person. Heiko Bleifuß hat stattdessen einen Treuebonus für die Firma beschlossen (CO#2137). Dafür muss das Kundenportal die zugestellten Sendungen eines Monats kennen.
 
 ## Decision Drivers
 
@@ -27,7 +27,7 @@ Der Prototyp zählt bei jeder Bestellung Punkte und speichert sie je Person. Der
 
 A. Beim Erstellen der Sammelrechnung stehen alle zugestellten Sendungen fest. Ein eigener Speicher ist nicht nötig.
 
-B verliert, weil ein Punktekonto stornierte Fahrten zurückrechnen muss und Daten je Person sammelt. C verliert, weil Handarbeit bei 600 Rechnungen Fehler macht. Wählt Heiko Bleifuß Punkte für die Person, gilt diese Entscheidung nicht mehr.
+B verliert, weil ein Punktekonto stornierte Fahrten zurückrechnen muss und Daten je Person sammelt. C verliert, weil Handarbeit bei 600 Rechnungen Fehler macht.
 
 ## Consequences
 

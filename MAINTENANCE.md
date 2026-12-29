@@ -171,3 +171,16 @@ the work with the AI follows on the default branch (D965).
 
 **A session never prints, copies or asks for the value of a secret**, and never moves one: say in the ticket that a
 secret is missing or in the wrong place and ask the project lead, who asks an administrator.
+
+## 9. This project is the demo of ProReq
+
+These points hold only for this repository and add to the sections above.
+
+- **Sessions keep the content good on their own.** An AI session may change the content of the demo without a ticket of
+  the invented customer; an order in ProReq is enough. It sets the lock (section 2) while it writes, and it still
+  approves nothing (section 4).
+- **The Git history stays.** No session rewrites it, moves a tag or deletes one: no force-push to `main`.
+- **Every new function of ProReq gets an example here** in the same piece of work: a new type, kind, state, link, field
+  or page with realistic, invented data in German and English. `.github/scripts/completeness.py` finds what is missing.
+- **Baselines need space.** Each one is a complete book in two languages (120 to 190 MB), and GitHub Pages holds about
+  1 GB in all. Beside the current book there is room for the two baselines of today and at most one more.

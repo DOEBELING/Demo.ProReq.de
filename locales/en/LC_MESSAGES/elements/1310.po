@@ -40,12 +40,6 @@ msgstr ""
 msgid "Ablauf"
 msgstr ""
 
-#: ../../source/elements/1310.md:12
-msgid ""
-"Lena kommt um 6:40 Uhr ins Depot und braucht für ihre Tour einen "
-"Transporter."
-msgstr "Lena arrives at the depot at 6:40 and needs a van for her route."
-
 #: ../../../../../elements/1000-1999/1310.md:20
 msgid ""
 "**Fahrzeug finden.** Lena will wissen, welches Fahrzeug heute frei ist. "
@@ -78,12 +72,6 @@ msgid ""
 msgstr ""
 "**Return.** After the route, Lena returns the vehicle in the app and "
 "hangs the key on its hook. The vehicle is free again at once."
-
-#: ../../source/elements/1310.md:24
-msgid ""
-"Das Fahrzeug ist gebucht, abgeholt und zurückgegeben. Jede Fahrt hat "
-"einen Namen."
-msgstr "The vehicle is booked, picked up and returned. Every trip has a name."
 
 #: ../../source/elements/1310.md:31
 msgid "Etappen"
@@ -224,26 +212,26 @@ msgstr ""
 
 #: ../../source/elements/1310.md:185
 msgid ""
-"[Fahrzeug buchen<sup "
-"class=\"proreq-id\">UC#1320</sup>](../Use_Cases/Fahrzeug_buchen_1320.md)"
+"[Fahrzeug buchen<sup class=\"proreq-"
+"id\">UC#1320</sup>](../Use_Cases/Fahrzeug_buchen_1320.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:186
 msgid ""
-"[Fahrzeug reservieren<sup "
-"class=\"proreq-id\">UC#1321</sup>](../Use_Cases/Fahrzeug_reservieren_1321.md)"
+"[Fahrzeug reservieren<sup class=\"proreq-"
+"id\">UC#1321</sup>](../Use_Cases/Fahrzeug_reservieren_1321.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:187
 msgid ""
-"[Fuhrpark-Übersicht ansehen<sup "
-"class=\"proreq-id\">UC#1322</sup>](../Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md)"
+"[Fuhrpark-Übersicht ansehen<sup class=\"proreq-"
+"id\">UC#1322</sup>](../Use_Cases/Fuhrpark_Uebersicht_ansehen_1322.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md:188
 msgid ""
-"[Fahrzeug zurückgeben<sup "
-"class=\"proreq-id\">UC#1323</sup>](../Use_Cases/Fahrzeug_zurueckgeben_1323.md)"
+"[Fahrzeug zurückgeben<sup class=\"proreq-"
+"id\">UC#1323</sup>](../Use_Cases/Fahrzeug_zurueckgeben_1323.md)"
 msgstr ""
 
 #: ../../source/elements/1310.md
@@ -256,8 +244,8 @@ msgstr ""
 
 #: ../../source/elements/1310.md:196
 msgid ""
-"[Fahrer:in<sup "
-"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrer_in_1301.md)"
+"[Fahrer:in<sup class=\"proreq-"
+"id\">PE#1301</sup>](../Actors/Fahrer_in_1301.md)"
 msgstr ""
 
 msgid ""
@@ -265,22 +253,25 @@ msgid ""
 "Fuhrpark. Diese User Journey umfasst alles vom Finden und Buchen bis zur "
 "Rückgabe."
 msgstr ""
-"Anyone who drives a route quickly needs a suitable vehicle from the fleet. "
-"This user journey covers everything from finding and booking to the return."
+"Anyone who drives a route quickly needs a suitable vehicle from the "
+"fleet. This user journey covers everything from finding and booking to "
+"the return."
 
 msgid "Beispiel"
 msgstr "Example"
 
+#: ../../../../../de/User_Journeys/User_Journeys/Vom_Schluesselbrett_zur_Tour_1310.md:17
 msgid ""
 "Lena kommt um 6:40 Uhr ins Depot und braucht für ihre Tour einen "
 "Transporter. In der App sieht sie, welche Fahrzeuge frei sind, und bucht "
 "den Sprinter 7. Die App zeigt ihr den Haken, an dem der Schlüssel hängt, "
-"und sie fährt pünktlich los. Nach der Tour gibt sie das Fahrzeug in der App"
-" zurück und hängt den Schlüssel wieder auf. Niemand musste dafür die "
-"Disposition anrufen."
+"und sie fährt pünktlich los. Nach der Tour gibt sie das Fahrzeug in der "
+"App zurück und hängt den Schlüssel wieder auf. Zu ihrer Fahrt steht ihr "
+"Name in der App, und niemand musste die Disposition anrufen."
 msgstr ""
-"Lena comes to the depot at 6:40 and needs a van for her route. In the app "
-"she sees which vehicles are free, and she books Sprinter 7. The app shows "
-"her the hook where the key hangs, and she leaves on time. After the route "
-"she returns the vehicle in the app and hangs the key back. Nobody had to "
-"call dispatch for this."
+"Lena comes to the depot at 6:40 and needs a van for her route. In the app"
+" she sees which vehicles are free, and she books Sprinter 7. The app "
+"shows her the hook where the key hangs, and she leaves on time. After the"
+" route she returns the vehicle in the app and hangs the key back. The app"
+" shows her name with the trip, and nobody had to call dispatch."
+

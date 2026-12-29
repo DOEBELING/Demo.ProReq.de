@@ -24,12 +24,12 @@ msgstr ""
 msgid "GO#1001 Jede Fahrt hat einen Namen"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1001.md:10
+#: ../../../../../de/Lasten_und_Pflichtenheft/Beschreibung_der_Ausgangssituation_Ist_Zustand/Jede_Fahrt_hat_einen_Namen_1001.md:13
 msgid ""
 "Zu jeder Fahrt mit einem Firmenfahrzeug zeigt die Fuhrpark-App, wer "
 "gefahren ist und von wann bis wann. Das Ziel ist erreicht, wenn die "
-"Fuhrparkleitung zu jedem Strafzettel den Fahrer zur Tatzeit in unter fünf"
-" Minuten findet. Petra Wendel (PE#1106) hat das Ziel beim Kick-off "
+"Fuhrparkleitung zu jedem Strafzettel die Fahrer:in zur Tatzeit in unter "
+"fünf Minuten findet. Petra Wendel (PE#1106) hat das Ziel beim Kick-off "
 "(EV#1021) gesetzt."
 msgstr ""
 "For every trip with a company vehicle, the Fleet App shows who drove and "
@@ -37,19 +37,21 @@ msgstr ""
 "driver at the time of the offence for every ticket in under five minutes."
 " Petra Wendel (PE#1106) set the goal at the kick-off (EV#1021)."
 
-#: ../../source/elements/1001.md:10
-msgid "Verknüpfungen"
-msgstr ""
-
+#: ../../source/elements/1001.md:19
 msgid ""
-"Zeit, in der die Fuhrparkleitung zu einem Strafzettel den Fahrer zur "
+"Zeit, in der die Fuhrparkleitung zu einem Strafzettel die Fahrer:in zur "
 "Tatzeit findet"
 msgstr ""
 "Time that fleet management needs to find the driver at the time of the "
 "offence for a ticket"
+
+#: ../../source/elements/1001.md:10
+msgid "Verknüpfungen"
+msgstr ""
 
 msgid "bis zu zwei Wochen, wenn die Excel-Liste eine Lücke hat (2025)"
 msgstr "up to two weeks if the Excel list has a gap (2025)"
 
 msgid "unter fünf Minuten"
 msgstr "under five minutes"
+

@@ -28,11 +28,10 @@ msgstr ""
 msgid "Kontext"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1685.md:12
+#: ../../../../../de/Architektur/Architecture_Decisions/Schluessel_und_Rueckgabe_ohne_Netz_mit_lokaler_Warteschlange_1685.md:12
 msgid ""
 "In der Tiefgarage des Depots gibt es kein Mobilnetz. Dort holen die "
-"Fahrerinnen und Fahrer am Morgen die Fahrzeuge und geben sie am Abend "
-"zurück."
+"Fahrer:innen am Morgen die Fahrzeuge und geben sie am Abend zurück."
 msgstr ""
 "There is no mobile network in the depot's underground car park. That is "
 "where the drivers pick up the vehicles in the morning and return them in "
@@ -102,8 +101,8 @@ msgstr ""
 msgid "Konsequenzen"
 msgstr ""
 
-#: ../../../../../elements/1000-1999/1685.md:33
-msgid "Gut: Fahrerinnen und Fahrer finden auch ohne Netz Fahrzeug und Haken."
+#: ../../../../../de/Architektur/Architecture_Decisions/Schluessel_und_Rueckgabe_ohne_Netz_mit_lokaler_Warteschlange_1685.md:33
+msgid "Gut: Fahrer:innen finden auch ohne Netz Fahrzeug und Haken."
 msgstr "Good: drivers find the vehicle and the hook even without a network."
 
 #: ../../../../../elements/1000-1999/1685.md:34
@@ -132,14 +131,14 @@ msgstr ""
 
 #: ../../source/elements/1685.md:26
 msgid ""
-"[Eigene Buchung ohne Netz anzeigen<sup "
-"class=\"proreq-id\">RQ#1633</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Eigene_Buchung_ohne_Netz_anzeigen_1633.md)"
+"[Eigene Buchung ohne Netz anzeigen<sup class=\"proreq-"
+"id\">RQ#1633</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Eigene_Buchung_ohne_Netz_anzeigen_1633.md)"
 msgstr ""
 
 #: ../../source/elements/1685.md:27
 msgid ""
-"[Rückgabe ohne Netz wird nachgereicht<sup "
-"class=\"proreq-id\">RQ#1634</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Rueckgabe_ohne_Netz_wird_nachgereicht_1634.md)"
+"[Rückgabe ohne Netz wird nachgereicht<sup class=\"proreq-"
+"id\">RQ#1634</sup>](../../Lasten_und_Pflichtenheft/Anforderungen_an_die_Qualitaet/Rueckgabe_ohne_Netz_wird_nachgereicht_1634.md)"
 msgstr ""
 
 #: ../../source/elements/1685.md:28
@@ -148,8 +147,8 @@ msgstr ""
 
 #: ../../source/elements/1685.md:29
 msgid ""
-"[Offline-Aktionen in Reihenfolge nachreichen<sup "
-"class=\"proreq-id\">RQ#1672</sup>](../Randbedingungen/Offline/Offline_Aktionen_in_Reihenfolge_nachreichen_1672.md)"
+"[Offline-Aktionen in Reihenfolge nachreichen<sup class=\"proreq-"
+"id\">RQ#1672</sup>](../Randbedingungen/Offline/Offline_Aktionen_in_Reihenfolge_nachreichen_1672.md)"
 msgstr ""
 
 #: ../../source/elements/1685.md:37

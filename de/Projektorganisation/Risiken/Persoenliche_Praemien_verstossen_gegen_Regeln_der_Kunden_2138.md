@@ -15,6 +15,6 @@ Viele Firmen verbieten ihren Beschäftigten Geschenke von Lieferanten. Nimmt jem
 
 **Wenn nichts geschieht:** Ein Großkunde sperrt das Kundenportal für seine Beschäftigten oder kündigt den Rahmenvertrag.
 
-**Vorgeschlagene Maßnahme:** Der Bonus geht an die Firma (CO#2137). Ines Hartwig (PE#2027) fragt die zehn größten Kunden vorher nach ihren Regeln.
+**Maßnahme:** Der Bonus geht an die Firma (CO#2137). Persönliche Prämien gibt es damit nicht. Offen bleibt, ob ein Kunde auch eine Gutschrift für die Firma ablehnt.
 
-**Verantwortlich:** Ines Hartwig trägt das Risiko, bis Heiko Bleifuß über den Bonus entschieden hat.
+**Verantwortlich:** Ines Hartwig (PE#2027) trägt das Risiko, bis die zehn größten Kunden ihre Regeln bestätigt haben.

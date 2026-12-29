@@ -1,0 +1,79 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C)
+# This file is distributed under the same license as the Demo: Fuhrpark-App
+# für den Kurierdienst Bleifuß package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Demo: Fuhrpark-App für den Kurierdienst Bleifuß \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 19:33+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/project-management/events/2237.md:3
+msgid "EV#2237 Heiko entscheidet vor Weihnachten"
+msgstr ""
+
+#: ../../../../../de/Projektorganisation/Termine/Heiko_entscheidet_vor_Weihnachten_2237.md:12
+msgid ""
+"Heiko Bleifuß (PE#1105) wartet nicht bis Januar. Einen Tag nach dem Anruf"
+" (EV#2149) schreibt er an Clara Neumeier (PE#1101): „Zwei Dinge, dann ist"
+" Weihnachten. Diesmal schriftlich.“"
+msgstr ""
+"Heiko Bleifuß (PE#1105) does not wait until January. One day after the "
+"call (EV#2149) he writes to Clara Neumeier (PE#1101): \"Two things, then "
+"it is Christmas. In writing this time.\""
+
+#: ../../../../../de/Projektorganisation/Termine/Heiko_entscheidet_vor_Weihnachten_2237.md:14
+msgid ""
+"**Bonus:** Er geht an die Firma, nicht an die Person, die bestellt "
+"(CO#2137). Zwei Tage vorher hatte Ines den Prototyp gezeigt (EV#2136). Ab"
+" 20 Sendungen im Monat steht er als Zeile auf der Sammelrechnung "
+"(RQ#2142). Prämien gibt es nicht."
+msgstr ""
+"**Bonus:** It goes to the company, not to the person who orders "
+"(CO#2137). Two days before, Ines had shown the prototype (EV#2136). From "
+"20 shipments a month it is a line on the collective invoice (RQ#2142). "
+"There are no rewards."
+
+#: ../../../../../de/Projektorganisation/Termine/Heiko_entscheidet_vor_Weihnachten_2237.md:15
+msgid ""
+"**Reservierung über Nacht:** Er beauftragt die zwei Personentage aus dem "
+"Antrag (CO#1062). Petra Wendel (PE#1106) ist einverstanden. Die Funktion "
+"kommt mit Version v2 (EV#1017), nicht während des Änderungsstopps "
+"(EV#1016)."
+msgstr ""
+"**Reservation overnight:** He orders the two person-days from the request"
+" (CO#1062). Petra Wendel (PE#1106) agrees. The function comes with "
+"version v2 (EV#1017), not during the change freeze (EV#1016)."
+
+#: ../../../../../de/Projektorganisation/Termine/Heiko_entscheidet_vor_Weihnachten_2237.md:17
+msgid ""
+"Ines Hartwig (PE#2027) antwortet: „Kein Kinogutschein. Aber eine Zeile, "
+"die der Kunde annehmen darf.“"
+msgstr ""
+"Ines Hartwig (PE#2027) answers: \"No cinema voucher. But a line that the "
+"customer may accept.\""
+
+#: ../../../../../de/Projektorganisation/Termine/Heiko_entscheidet_vor_Weihnachten_2237.md:19
+msgid ""
+"Das Konzept mit beiden Änderungen ist der neue Stand des Vertrags. Er "
+"löst den Stand vom 12. Mai 2026 ab (EV#1032)."
+msgstr ""
+"The concept with both changes is the new state of the contract. It "
+"replaces the state of 12 May 2026 (EV#1032)."
+
+#: ../../source/project-management/events/2237.md:12
+msgid "Ergebnisse"
+msgstr ""
+

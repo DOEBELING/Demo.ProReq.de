@@ -25,7 +25,7 @@ Wofür das gut ist, sagen das Produktziel und die Geschäftsziele:
 
 | Bereich | Enthalten | Nicht enthalten, mit Grund |
 |---|---|---|
-| Funktionen | Fahrzeugvergabe mit Buchung, Reservierung für denselben Tag, Rückgabe und Übersicht; Strafzettel mit Foto, Fahrerermittlung, Fahrerbenennung und Monatsliste für die Lohnbuchhaltung; ab v2 die Monatsauswertung | geschätzte Rückkehrzeit der Fahrzeuge: erst eine Erprobung, Entscheidung 2027 (EV#2024); Tourenplanung: bleibt im eigenen System des Kurierdienstes; Reservierung für spätere Tage: nicht in v1 (CO#1062); Schlüsselbox mit Code: hat der Kurierdienst nicht (CX#1764) |
+| Funktionen | Fahrzeugvergabe mit Buchung, Reservierung für denselben Tag, Rückgabe und Übersicht; Strafzettel mit Foto, Fahrerermittlung, Fahrerbenennung und Monatsliste für die Lohnbuchhaltung; ab v2 die Monatsauswertung und die Reservierung für den nächsten Tag | geschätzte Rückkehrzeit der Fahrzeuge: erst eine Erprobung, Entscheidung 2027 (EV#2024); Tourenplanung: bleibt im eigenen System des Kurierdienstes; Reservierung für mehr als einen Tag im Voraus: hat niemand beantragt; Schlüsselbox mit Code: hat der Kurierdienst nicht (CX#1764) |
 | Standorte | das Depot in Nürnberg | weitere Standorte: es gibt keine |
 | Nutzergruppen | Kurierfahrer:innen, Disposition, Fuhrparkleitung, Buchhaltung | Kunden des Kurierdienstes: Sie sehen die App nie |
 | Bestehende Systeme | Firmenkonto und Lohnbuchhaltung werden angebunden; die Excel-Datei wird abgelöst; das Schlüsselbrett bleibt, die App nennt den Haken | Tankkarten und Werkstattrechnungen: bleiben in der Buchhaltung |

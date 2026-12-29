@@ -24,6 +24,16 @@ msgstr ""
 msgid "UC#1321 Fahrzeug reservieren"
 msgstr ""
 
+#: ../../../../../de/User_Journeys/Use_Cases/Fahrzeug_reservieren_1321.md:18
+msgid ""
+"Die Disposition reserviert ein Fahrzeug für eine geplante Tour am selben "
+"Tag. Fahrer:innen übernehmen die Reservierung später beim Abholen. Ab "
+"Version v2 geht das auch für den nächsten Tag (CO#1062)."
+msgstr ""
+"Dispatch reserves a vehicle for a planned route on the same day. The "
+"driver takes over the reservation later when picking it up. From version "
+"v2 this also works for the next day (CO#1062)."
+
 #: ../../source/elements/1321.md:8
 msgid "Ziel"
 msgstr ""
@@ -36,16 +46,6 @@ msgstr ""
 "Gökhan has secured a vehicle for a planned route that is ready when the "
 "route starts."
 
-#: ../../../../../elements/1000-1999/1321.md:23
-msgid ""
-"Die Disposition reserviert ein Fahrzeug für eine geplante Tour am selben "
-"Tag. Fahrer:innen übernehmen die Reservierung später beim Abholen. Eine "
-"Reservierung über Nacht ist noch offen (CO#1062)."
-msgstr ""
-"Dispatch reserves a vehicle for a planned route on the same day. The "
-"driver takes over the reservation later when picking it up. A reservation"
-" overnight is still open (CO#1062)."
-
 #: ../../source/elements/1321.md:14
 msgid "Angaben"
 msgstr ""
@@ -57,8 +57,8 @@ msgstr ""
 #: ../../source/elements/1321.md:23
 msgid ""
 "[UC#1202 Fahrzeugvergabe mit der "
-"App](../../Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md): "
-"2, 4"
+"App](../../Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md):"
+" 2, 4"
 msgstr ""
 
 #: ../../source/elements/1321.md:28
@@ -68,8 +68,8 @@ msgstr ""
 #: ../../source/elements/1321.md:34
 msgid ""
 "<span class=\"proreq-flow-tile-t\">[Fahrzeug für eine geplante Tour "
-"reservieren](Fahrzeug_fuer_eine_geplante_Tour_reservieren_1335.md)</span> "
-"`FL#1335`"
+"reservieren](Fahrzeug_fuer_eine_geplante_Tour_reservieren_1335.md)</span>"
+" `FL#1335`"
 msgstr ""
 
 #: ../../source/elements/1321.md:38
@@ -100,8 +100,8 @@ msgstr ""
 
 #: ../../source/elements/1321.md:68
 msgid ""
-"[Mit dem Firmenkonto anmelden<sup "
-"class=\"proreq-id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
+"[Mit dem Firmenkonto anmelden<sup class=\"proreq-"
+"id\">UC#1329</sup>](../Supporting_Use_Cases/Mit_dem_Firmenkonto_anmelden_1329.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:69
@@ -110,17 +110,17 @@ msgstr ""
 
 #: ../../source/elements/1321.md:70
 msgid ""
-"[Sofort ein freies Fahrzeug finden<sup "
-"class=\"proreq-id\">CS#1130</sup>](../../Kommunikationsstrategie/Bedarfe/Sofort_ein_freies_Fahrzeug_finden_1130.md)"
+"[Sofort ein freies Fahrzeug finden<sup class=\"proreq-"
+"id\">CS#1130</sup>](../../Kommunikationsstrategie/Bedarfe/Sofort_ein_freies_Fahrzeug_finden_1130.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:71
 msgid ""
-"[Fahrzeuge stehen, während andere suchen<sup "
-"class=\"proreq-id\">CO#1211</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md)"
+"[Fahrzeuge stehen, während andere suchen<sup class=\"proreq-"
+"id\">CO#1211</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md)"
 msgstr ""
-"[Vehicles stand idle while others search<sup "
-"class=\"proreq-id\">CO#1211</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md)"
+"[Vehicles stand idle while others search<sup class=\"proreq-"
+"id\">CO#1211</sup>](../../Geschaeftsprozesse/Bedarf_und_Ausgangslage/Fahrzeuge_stehen_waehrend_andere_suchen_1211.md)"
 
 #: ../../source/elements/1321.md
 msgid "Verweise"
@@ -132,14 +132,14 @@ msgstr ""
 
 #: ../../source/elements/1321.md:79
 msgid ""
-"[Fahrer:in<sup "
-"class=\"proreq-id\">PE#1301</sup>](../Actors/Fahrer_in_1301.md)"
+"[Fahrer:in<sup class=\"proreq-"
+"id\">PE#1301</sup>](../Actors/Fahrer_in_1301.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:80
 msgid ""
-"[Push-Dienst der Mobilplattformen<sup "
-"class=\"proreq-id\">CX#1602</sup>](../../Architektur/External_Systems/Push_Dienst_der_Mobilplattformen_1602.md)"
+"[Push-Dienst der Mobilplattformen<sup class=\"proreq-"
+"id\">CX#1602</sup>](../../Architektur/External_Systems/Push_Dienst_der_Mobilplattformen_1602.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:81
@@ -148,8 +148,8 @@ msgstr ""
 
 #: ../../source/elements/1321.md:82
 msgid ""
-"[Fahrzeugvergabe mit der App<sup "
-"class=\"proreq-id\">UC#1202</sup>](../../Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md)"
+"[Fahrzeugvergabe mit der App<sup class=\"proreq-"
+"id\">UC#1202</sup>](../../Geschaeftsprozesse/Geschaeftsprozesse/Fahrzeugvergabe_mit_der_App_1202.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:83
@@ -158,8 +158,8 @@ msgstr ""
 
 #: ../../source/elements/1321.md:84
 msgid ""
-"[Disponent:in<sup "
-"class=\"proreq-id\">PE#1302</sup>](../Actors/Disponent_in_1302.md)"
+"[Disponent:in<sup class=\"proreq-"
+"id\">PE#1302</sup>](../Actors/Disponent_in_1302.md)"
 msgstr ""
 
 #: ../../source/elements/1321.md:92

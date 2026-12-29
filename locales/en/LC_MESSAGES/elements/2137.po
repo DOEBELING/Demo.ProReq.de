@@ -68,12 +68,12 @@ msgstr ""
 "talks in spring."
 
 #: ../../../../../de/Projektorganisation/Offene_Punkte/Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md:21
-msgid "**Vorläufige Annahme:** Option A, gültig bis zur Antwort."
-msgstr "**Provisional assumption:** Option A, valid until the answer."
-
-#: ../../../../../de/Projektorganisation/Offene_Punkte/Wem_gehoert_ein_Bonus_der_Firma_oder_der_Person_die_bestellt_2137.md:23
-msgid "**Wer entscheidet:** Heiko Bleifuß (PE#1105) bis 15. Januar 2027."
-msgstr "**Who decides:** Heiko Bleifuß (PE#1105) by 15 January 2027."
+msgid ""
+"**Entscheidung:** Option A. Heiko Bleifuß (PE#1105) hat sie am 23. "
+"Dezember 2026 per Mail gewählt (EV#2237), drei Wochen vor dem Termin."
+msgstr ""
+"**Decision:** Option A. Heiko Bleifuß (PE#1105) chose it by mail on 23 "
+"December 2026 (EV#2237), three weeks before the date."
 
 #: ../../source/elements/2137.md:12
 msgid "Verknüpfungen"
